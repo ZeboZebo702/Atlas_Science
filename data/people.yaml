@@ -9,6 +9,9 @@
 same: []
 
 different:
+  - ids: [arith/dblp:10/9996, rm/name:m-r-rahman]
+    confidence: high
+    evidence: "ARITH 2011 'Mujibur Rahman' is a co-author of a Texas Instruments VLIW DSP CPU paper; RM 2011/2013 'M. R. Rahman' / 'M. Rahman' writes on ternary and reversible circuits with J. E. Rice (Lethbridge) and G. Dueck (UNB) (Md. Mazder Rahman)"
   - ids: [iwsbp/name:j-shi, iwls/name:jian-shi]
     confidence: medium
     evidence: "IWSBP 2004 'J. Shi' writes on BDD circuits with G. Fey and R. Drechsler in Bremen (Junhao Shi); IWLS 'Jian Shi' (2025) writes on approximate logic with Weikang Qian in Shanghai"
