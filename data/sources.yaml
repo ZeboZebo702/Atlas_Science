@@ -1,8 +1,8 @@
 # The combined atlas: settings, and the conference atlases it reads.
 id: atlas
-short: IWLS + IWSBP
+short: IWLS + IWSBP + ARITH
 name: Atlas of Science Conferences
-edition_word: workshop
+edition_word: meeting
 repo: https://github.com/ZeboZebo702/Atlas_Science
 site: https://zebozebo702.github.io/Atlas_Science/
 intro: >-
@@ -31,3 +31,5 @@ conferences:
     exchange: https://raw.githubusercontent.com/ZeboZebo702/IWLS_ATLAS/main/docs/exchange.json
   - id: iwsbp
     exchange: https://raw.githubusercontent.com/ZeboZebo702/IWSBP_Atlas/main/docs/exchange.json
+  - id: arith
+    exchange: https://raw.githubusercontent.com/ZeboZebo702/ARITH_Atlas/main/docs/exchange.json

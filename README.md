@@ -10,6 +10,7 @@ one person can be followed **across conferences**, and co-author links can be se
 |---|---|
 | IWLS: International Workshop on Logic & Synthesis (1987-2026) | [site](https://zebozebo702.github.io/IWLS_ATLAS/) · [repository](https://github.com/ZeboZebo702/IWLS_ATLAS) |
 | IWSBP: International Workshop on Boolean Problems (1994-2026) | [site](https://zebozebo702.github.io/IWSBP_Atlas/) · [repository](https://github.com/ZeboZebo702/IWSBP_Atlas) |
+| ARITH: IEEE Symposium on Computer Arithmetic (1969-2026) | [site](https://zebozebo702.github.io/ARITH_Atlas/) · [repository](https://github.com/ZeboZebo702/ARITH_Atlas) |
 
 ## What you see
 
