@@ -149,7 +149,8 @@ def main():
     nodes, info, root, how = join_people(confs, decisions)
 
     conferences = [{"id": ex["conference"]["id"], "short": ex["conference"]["short"], "name": ex["conference"]["name"],
-                    "site": ex["conference"]["site"], "repo": ex["conference"]["repo"]} for ex in confs]
+                    "site": ex["conference"]["site"], "repo": ex["conference"]["repo"],
+                    "edition_word": ex["conference"].get("edition_word") or "meeting"} for ex in confs]
     # one combined person per root
     groups = collections.defaultdict(list)
     for n in nodes:
@@ -237,6 +238,10 @@ def main():
     group_of = {p: rank[uf.find(p)] if papers_of[p] else -1 for p in people}
 
     old = json.loads((DATA / "layout.json").read_text(encoding="utf-8")) if (DATA / "layout.json").exists() else {}
+    # a new conference brings many people without a place: then place everyone again,
+    # otherwise the newcomers would only be put on the outer ring
+    if sum(1 for p in people if p not in old) > 0.1 * len(people):
+        recompute = True
     pos = layout(people, edges + talk_edges, old, recompute)
     write_json(DATA / "layout.json", dict(sorted(pos.items())))
 
