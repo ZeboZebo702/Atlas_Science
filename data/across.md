@@ -3,7 +3,7 @@
 Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 `data/people.yaml` (`same` or `different`) and run the build again.
 
-201 people took part in more than one of: IWLS, IWSBP, ARITH, RM.
+200 people took part in more than one of: IWLS, IWSBP, ARITH, RM.
 
 | Person | Conferences | Papers | How they were joined |
 |---|---|---|---|
@@ -148,7 +148,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Micah Thornton | IWSBP 1, RM 2 | 3 | joined across conferences: initials |
 | Michael Robert | IWLS 2, IWSBP 1 | 3 | joined across conferences: same name |
 | Mikael Kerttu | IWLS 2, RM 1 | 3 | joined across conferences: same name |
-| Mujibur Rahman | ARITH 1, RM 2 | 3 | joined across conferences: initials |
 | Nicole Drechsler | IWLS 2, IWSBP 1 | 3 | joined across conferences: initials |
 | Ning Song | IWLS 1, RM 2 | 3 | joined across conferences: initials |
 | S.B.K. Vrudhula | IWLS 2, RM 1 | 3 | joined across conferences: initials |
