@@ -15,6 +15,9 @@ one person can be followed **across conferences**, and co-author links can be se
 
 - The **Conferences** button (top right) lists every conference in the atlas, with its full name, years and numbers,
   a link to its own atlas, and a button to show it alone.
+- **←** goes one step back (the browser's Back button does the same), **⌂** starts again with everything.
+  The address of the page keeps the view (conference, years, chosen person), so a copied link opens the same view.
+- Search finds people by any order of name words and by initials: "Alan Mishchenko" also finds "A. Mishchenko".
 - Every circle is a person; a line joins two people who wrote a paper together.
 - A person who took part in several conferences is **one** circle. Click it: the card says
   "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
@@ -56,6 +59,14 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/layout.json` | positions of the circles (kept between builds) |
 | `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
 | `tools/fetch_sources.py`, `tools/build_combined.py` | the scripts; `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
+
+## Private conference repositories
+
+The weekly update reads the conference atlases from `data/sources.yaml`. A public repository needs nothing.
+A private one can be read with a GitHub token: make a fine-grained token with read access to the contents
+of that repository, and save it in this repository as the Actions secret `ATLAS_READ_TOKEN`
+(*Settings > Secrets and variables > Actions*). Note that a private repository on a free account has no
+GitHub Pages site, so its own atlas page is not public; the combined atlas shows its data all the same.
 
 ## Building it by hand
 

@@ -24,6 +24,8 @@ jobs:
       - run: pip install pyyaml networkx scipy
       - name: Read the exchange files of all conference atlases
         run: python3 tools/fetch_sources.py
+        env:
+          ATLAS_READ_TOKEN: ${{ secrets.ATLAS_READ_TOKEN }}   # only needed for private conference repositories
       - name: Build the combined atlas
         run: python3 tools/build_combined.py
       - name: Save it if something changed

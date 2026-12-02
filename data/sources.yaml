@@ -20,8 +20,12 @@ talks_note: >-
   the chair of every session. They are shown with a label and counted apart; turn them off with the box
   “talks, panels and session chairs”. A dashed line means a joint talk, not a joint paper.
 
-# Each conference atlas is a public repository that publishes docs/exchange.json
-# (format: CONFERENCE-ATLAS.md). tools/fetch_sources.py copies it to sources/<id>.json.
+# Each conference atlas publishes docs/exchange.json (format: CONFERENCE-ATLAS.md).
+# tools/fetch_sources.py copies it to sources/<id>.json.
+# - exchange: the address of the file. A private repository can be read too, when the secret
+#   ATLAS_READ_TOKEN is set (see README, "Private conference repositories").
+# - no exchange line: the copy in sources/<id>.json is kept up to date by hand.
+# A new conference: add "- id: <id>" and its "exchange:" address, then run the update workflow.
 conferences:
   - id: iwls
     exchange: https://raw.githubusercontent.com/ZeboZebo702/IWLS_ATLAS/main/docs/exchange.json
