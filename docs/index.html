@@ -91,25 +91,30 @@ th { color: var(--muted); font-weight: 600; font-size: 0.75rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: 0.7; vertical-align: 1px; }
 /* "Conferences" button: a pop-up list of the conferences joined in a combined atlas */
-.cfs { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
-.cfs label { gap: 4px; }
 .confs { position: relative; }
 .confs > summary { list-style: none; }
 .confs > summary::-webkit-details-marker { display: none; }
 .confs > summary::after { content: " ▾"; color: var(--muted); }
 .confs[open] > summary::after { content: " ▴"; }
 .confs .pop {
-  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: min(560px, calc(100vw - 32px));
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: min(660px, calc(100vw - 32px));
   max-height: min(70vh, 620px); overflow-y: auto; box-sizing: border-box; padding: 12px 14px;
   background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); font-size: 0.88rem;
 }
 .confs .pop h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 0 0 6px; }
-.confs .row { padding: 9px 0; border-top: 1px solid var(--line); }
-.confs .row:first-of-type { border-top: 0; }
+.confs .ctl { display: flex; gap: 8px; margin: 0 0 6px; position: sticky; top: -12px; background: var(--surface); padding: 4px 0; }
+.confs .ctl input { flex: 1; width: auto; }
+.confs .row { padding: 6px 0; border-top: 1px solid var(--line); }
+.confs .row:first-child { border-top: 0; }
+.confs .row > label { display: flex; gap: 7px; align-items: baseline; cursor: pointer; }
+.confs .row .name { color: var(--muted); }
 .confs .row b { font-family: var(--font-display); }
 .confs .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 7px; vertical-align: 0; }
-.confs .nums { color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; margin: 2px 0 5px; }
+.confs .nums { color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; margin: 1px 0 0 22px; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: center; }
+.confs .nums a { color: var(--accent); text-underline-offset: 2px; }
+.confs .nums button { font: inherit; font-size: 0.76rem; padding: 0 8px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.confs .nums button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 .confs .acts { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
 .confs .acts a { color: var(--accent); text-underline-offset: 2px; font-size: 0.82rem; }
 .confs .acts button { font: inherit; font-size: 0.8rem; padding: 2px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
@@ -136,7 +141,15 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     <div class="tools">
       <details class="confs" id="w-confs" hidden>
         <summary class="plain" id="confs-btn">Conferences</summary>
-        <div class="pop" id="confs-pop"></div>
+        <div class="pop" id="confs-pop">
+          <h3 id="confs-h"></h3>
+          <div class="ctl">
+            <input type="search" id="confs-q" placeholder="Find a conference…" aria-label="Find a conference">
+            <button type="button" class="plain" data-cf="all">all</button>
+          </div>
+          <div id="confs-rows"></div>
+          <p class="foot" id="confs-foot"></p>
+        </div>
       </details>
       <input type="search" id="q" placeholder="Find an author or a paper…" aria-label="Find an author or a paper">
     </div>
@@ -150,7 +163,6 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <option value="conf">confidence</option>
         <option value="cfr" hidden>conference</option>
       </select></label>
-    <span id="w-cf" class="cfs" hidden><span>Conferences</span></span>
     <label>Bright
       <select id="hl">
         <option value="all">everyone</option>
@@ -534,13 +546,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     paint();
     focus === null ? overview() : (net.selectNodes([focus]), show(focus));
   }
-  if (MULTI) {
-    const w = document.getElementById("w-cf");
-    w.hidden = false;
-    document.querySelector('#color option[value="cfr"]').hidden = false;
-    ABC.forEach(x => w.insertAdjacentHTML("beforeend",
-      `<label title="${esc(CONFS[x].name)}"><input type="checkbox" data-cfx="${x}" checked> ${esc(CONFS[x].short)}</label>`));
-  }
+  if (MULTI) document.querySelector('#color option[value="cfr"]').hidden = false;
   // Show these conferences (a list of numbers), then draw again.
   function setCF(list) { CF.clear(); list.forEach(x => CF.add(x)); syncCF(); }
   function syncCF() {
@@ -548,31 +554,46 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     if (MULTI) confList();
   }
   function cfChanged() { syncCF(); paint(); net.fit(); remember(); }
-  // The pop-up list of all conferences in this atlas: full name, years, numbers, links.
-  function confList() {
-    const box = document.getElementById("w-confs"), pop = document.getElementById("confs-pop");
-    const rows = ABC.map(x => { const c = CONFS[x];
-      const ws = A.workshops.filter(w => (w.c || 0) === x && w.has), ys = ws.map(w => w.year);
-      const papers = PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length;
-      const people = P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length;
-      const range = ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "";
-      const on = CF.size === 1 && CF.has(x);
-      return `<div class="row"><b><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span>${esc(c.short)}</b> · ${esc(c.name)}` +
-        `<div class="nums">${range} · ${ws.length} ${c.edition_word || Ed}${ws.length === 1 ? "" : "s"} · ${papers} papers · ${people} people</div>` +
-        `<div class="acts"><label><input type="checkbox" data-cfx="${x}"${CF.has(x) ? " checked" : ""}> shown</label>` +
-        `<button type="button" data-cf="${x}" aria-pressed="${on}">${on ? "shown alone" : "only this"}</button>` +
-        (c.site ? `<a href="${esc(c.site)}">its own atlas →</a>` : "") +
-        (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data and sources ↗</a>` : "") + `</div></div>`;
+  // The pop-up list of all conferences in this atlas: a tick box for each (show it or not), the full name,
+  // years, numbers and links. It is made for many conferences: a search box, short rows, a scroll bar.
+  const CSTAT = CONFS.map((c, x) => {
+    const ys = A.workshops.filter(w => (w.c || 0) === x && w.has).map(w => w.year);
+    return { eds: ys.length, range: ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "",
+             papers: PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length,
+             people: P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length };
+  });
+  function confRows() {
+    document.getElementById("confs-rows").innerHTML = ABC.map(x => { const c = CONFS[x], n = CSTAT[x];
+      return `<div class="row" data-k="${esc(fold(c.short + " " + c.name + " " + (c.id || "")))}">` +
+        `<label><input type="checkbox" data-cfx="${x}"${CF.has(x) ? " checked" : ""}>` +
+        `<span><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span><b>${esc(c.short)}</b> <span class="name">${esc(c.name)}</span></span></label>` +
+        `<div class="nums"><span>${n.range} · ${n.eds} ${c.edition_word || Ed}${n.eds === 1 ? "" : "s"} · ${n.papers} papers · ${n.people} people</span>` +
+        `<button type="button" data-cf="${x}" aria-pressed="false">only this</button>` +
+        (c.site ? `<a href="${esc(c.site)}">own atlas →</a>` : "") +
+        (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data ↗</a>` : "") + `</div></div>`;
     }).join("");
-    const several = nConfs.filter(n => n > 1).length;
-    pop.innerHTML = `<h3>Conferences in this atlas: ${CONFS.length}</h3>${rows}` +
-      `<div class="acts" style="margin-top:8px"><button type="button" data-cf="all" aria-pressed="${allOn()}">show all together</button></div>` +
-      `<p class="foot">Tick any of them to see those conferences together. ${several} people took part in more than one; choose “Colour: conference” to see them.</p>`;
+    filterRows();
+  }
+  function filterRows() {
+    const q = fold(document.getElementById("confs-q").value.trim());
+    document.querySelectorAll("#confs-rows .row").forEach(r => { r.hidden = !!q && !r.getAttribute("data-k").includes(q); });
+  }
+  function confList() {
+    document.querySelectorAll("#confs-rows [data-cf]").forEach(b => {
+      const on = CF.size === 1 && CF.has(+b.getAttribute("data-cf"));
+      b.setAttribute("aria-pressed", on); b.textContent = on ? "shown alone" : "only this";
+    });
+    document.querySelector('#confs-pop .ctl [data-cf="all"]').setAttribute("aria-pressed", allOn());
+    document.getElementById("confs-h").textContent = allOn() ? `Conferences in this atlas: ${CONFS.length}, all shown`
+      : `Conferences in this atlas: ${CONFS.length}, shown: ${CF.size}`;
     document.getElementById("confs-btn").textContent = allOn() ? `Conferences (${CONFS.length})` : `Conferences (${CF.size} of ${CONFS.length})`;
-    box.hidden = false;
+    document.getElementById("w-confs").hidden = false;
   }
   if (MULTI) {
-    confList();
+    confRows(); confList();
+    const several = nConfs.filter(n => n > 1).length;
+    document.getElementById("confs-foot").textContent = `Tick the conferences you want to see together. ${several} people took part in more than one; choose “Colour: conference” to see them.`;
+    document.getElementById("confs-q").addEventListener("input", filterRows);
     const box = document.getElementById("w-confs");
     document.getElementById("confs-pop").addEventListener("click", ev => {
       const b = ev.target.closest("button[data-cf]"); if (!b) return;

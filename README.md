@@ -14,8 +14,6 @@ one person can be followed **across conferences**, and co-author links can be se
 
 ## What you see
 
-- The **Conferences** button (top right) lists every conference in the atlas, with its full name, years and numbers,
-  a link to its own atlas, and a button to show it alone.
 - **←** goes one step back (the browser's Back button does the same), **⌂** starts again with everything.
   The address of the page keeps the view (conference, years, chosen person), so a copied link opens the same view.
 - Search finds people by any order of name words and by initials: "Alan Mishchenko" also finds "A. Mishchenko".
@@ -24,8 +22,9 @@ one person can be followed **across conferences**, and co-author links can be se
   "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
 - "Colour: conference" paints every person by the conference where they have most papers;
   people of several conferences are drawn in the text colour.
-- The tick boxes "Conferences" choose which conferences are shown: one, several (for example IWLS + ARITH) or all.
-  The same boxes are in the **Conferences** list, with "only this" and "show all together".
+- The **Conferences** list (top right) chooses which conferences are shown: tick one, several (for example
+  IWLS + ARITH) or all; "only this" and "all" are one click. The list has a search box, so it stays usable
+  with many conferences.
 
 ## What is inside
 
