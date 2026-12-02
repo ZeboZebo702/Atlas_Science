@@ -1,0 +1,65 @@
+# Conference atlases: one format for all
+
+Each conference has its own atlas in its own public repository
+(for example [IWLS](https://github.com/ZeboZebo702/IWLS_ATLAS) and
+[IWSBP](https://github.com/ZeboZebo702/IWSBP_Atlas)).
+All of them use **the same tools and the same web page**; only the data differ.
+This file describes what is shared, so that a combined atlas can follow one person
+across all conferences.
+
+## What is the same in every atlas
+
+| File | Same everywhere? |
+|---|---|
+| `tools/atlas_lib.py`, `tools/build_atlas.py`, `tools/check_atlas.py` | yes, copied as they are |
+| `docs/index.html` | yes (the build writes only the title into it) |
+| `data/programs/README.md` | the format part is the same |
+| `data/atlas.yaml` | no: the name, links and texts of this conference |
+| `data/workshops.yaml`, `data/programs/*.txt`, `data/people.yaml` | no: the data |
+
+To start an atlas for a new conference: copy the tools and `docs/index.html`, write
+`data/atlas.yaml`, `data/workshops.yaml` and one programme file per year, then run
+`python3 tools/check_atlas.py && python3 tools/build_atlas.py --layout`.
+
+## The exchange file: `docs/exchange.json`
+
+Every build writes it. It is served by GitHub Pages at `<site>/exchange.json`, so any other
+page or program can read it. Version 1:
+
+```json
+{
+  "format": "conference-atlas-exchange",
+  "version": 1,
+  "conference": {"id": "iwsbp", "short": "IWSBP", "name": "International Workshop on Boolean Problems",
+                 "edition_word": "workshop", "repo": "https://github.com/...", "site": "https://...github.io/.../"},
+  "editions": [{"n": 13, "year": 2018, "dates": "September 19-21, 2018", "place": "Bremen, Germany",
+                "web": "https://...", "programme": true}],
+  "people": [{"id": "name:bernd-steinbach", "name": "Bernd Steinbach", "aliases": ["B. Steinbach"],
+              "dblp": [], "orcid": "", "affiliations": [], "confidence": "high", "why": "..."}],
+  "items": [{"id": "iwsbp2018:001", "edition": 13, "year": 2018, "kind": "paper",
+             "title": "Derivative Operations for Classes CN of Boolean Functions", "session": "Session 1",
+             "people": [{"id": "name:bernd-steinbach", "as_printed": "Bernd Steinbach"}]}]
+}
+```
+
+- `people[].id` is the person inside **this** conference: `name:` + the folded name
+  (no accents, lower case, words joined by `-`).
+- `items[].kind` is `paper`, `keynote`, `invited`, `talk`, `panel` or `session`
+  (a session lists its chairs, role `chair`). Only papers make co-author links.
+- `people[].dblp` (dblp person ids) and `people[].orcid` are filled when known.
+  They are the safest way to say that two people of two conferences are one person.
+
+## How the combined atlas joins people of different conferences
+
+A separate repository (the *combined atlas*) reads the `exchange.json` of every conference
+atlas and builds one web page with the same viewer. Two people of two conferences become
+one person when:
+
+1. they have the same ORCID or the same dblp id; or
+2. their names fold to the same key, or a short spelling fits exactly one full name
+   (the same rule as inside one atlas: "B. Steinbach" = "Bernd Steinbach"); or
+3. the combined atlas's own `people.yaml` says `same` (with evidence); it can also say
+   `different` to keep namesakes apart.
+
+The viewer then shows, for every person, the conferences they took part in, and can colour
+the circles by conference.

@@ -1,0 +1,29 @@
+# The combined atlas: settings, and the conference atlases it reads.
+id: atlas
+short: IWLS + IWSBP
+name: Atlas of Science Conferences
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/Atlas_Science
+site: https://zebozebo702.github.io/Atlas_Science/
+intro: >-
+  One map for the authors of several scientific workshops and conferences. Every circle is a person
+  who wrote a paper, gave a talk or chaired a session at one of them; a line joins two people who wrote
+  a paper together. A person who took part in several conferences is one circle: click it to see all of
+  their papers, conference by conference. Choose “Colour: conference” to see where people come from,
+  or pick one conference in the “Conference” box.
+gaps: >-
+  Each conference has its own atlas, with its own sources and gaps; follow the links in the table below.
+  People of two conferences are joined by ORCID or dblp id when known, otherwise by the name (only when
+  there is exactly one way to do it).
+talks_note: >-
+  Besides papers, the programmes have keynotes, invited talks, other talks and panels, and they often name
+  the chair of every session. They are shown with a label and counted apart; turn them off with the box
+  “talks, panels and session chairs”. A dashed line means a joint talk, not a joint paper.
+
+# Each conference atlas is a public repository that publishes docs/exchange.json
+# (format: CONFERENCE-ATLAS.md). tools/fetch_sources.py copies it to sources/<id>.json.
+conferences:
+  - id: iwls
+    exchange: https://raw.githubusercontent.com/ZeboZebo702/IWLS_ATLAS/main/docs/exchange.json
+  - id: iwsbp
+    exchange: https://raw.githubusercontent.com/ZeboZebo702/IWSBP_Atlas/main/docs/exchange.json

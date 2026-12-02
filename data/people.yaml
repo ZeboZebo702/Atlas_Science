@@ -1,0 +1,17 @@
+# Our own decisions about people of DIFFERENT conferences. Read by tools/build_combined.py.
+# Decisions inside one conference belong to that conference's atlas (its data/people.yaml).
+#
+# same:      these people of different conferences are ONE person
+# different: these are DIFFERENT people (the build must not join them)
+# ids are "<conference id>/<person id in that atlas>", e.g. "iwls/name:rolf-drechsler".
+# confidence: high / medium / low.  evidence: what we checked, in one line.
+
+same: []
+
+different:
+  - ids: [iwsbp/name:j-shi, iwls/name:jian-shi]
+    confidence: medium
+    evidence: "IWSBP 2004 'J. Shi' writes on BDD circuits with G. Fey and R. Drechsler in Bremen (Junhao Shi); IWLS 'Jian Shi' (2025) writes on approximate logic with Weikang Qian in Shanghai"
+  - ids: [iwsbp/name:s-chakraborty, iwls/name:supratik-chakraborty]
+    confidence: medium
+    evidence: "IWSBP 2000 'S. Chakraborty' writes on fault behaviour with D. K. Das and B. B. Bhattacharya (Susanta Chakraborty works with them); Supratik Chakraborty (IIT Bombay) has no paper with them at IWLS"
