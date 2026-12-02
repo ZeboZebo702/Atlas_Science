@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IWSBP Authors Atlas</title>
+<meta name="description" content="Who wrote with whom at the International Workshop on Boolean Problems (IWSBP).">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: the web of co-authors on the left, a reading card on the right; stacked on phones. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #17202b; --muted: #5b6676; --line: #d9dee6;
+  --accent: #2f5bd3; --edge: #a3adbb;
+  --g1: #2f5bd3; --g2: #c2410c; --g3: #0f8a6c; --g4: #8b3fb8; --g5: #b7791f; --g6: #0e7490; --gx: #8a94a3;
+  --hi: #0f8a6c; --mid: #b7791f; --lo: #c2410c;
+  --font-display: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f141b; --surface: #161d27; --fg: #e6ebf2; --muted: #9aa6b6; --line: #2a3441;
+    --accent: #7ea2ff; --edge: #3a4554;
+    --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
+    --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f141b; --surface: #161d27; --fg: #e6ebf2; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #7ea2ff; --edge: #3a4554;
+  --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
+  --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
+}
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+.app {
+  height: 100%; display: grid; grid-template-rows: auto auto 1fr; gap: 10px; padding-block: 14px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  box-sizing: border-box;
+}
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+h1 { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+.sub { color: var(--muted); font-size: 0.85rem; }
+.tools, .filters { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.tools { margin-left: auto; }
+.filters { font-size: 0.85rem; color: var(--muted); }
+.filters label { display: inline-flex; gap: 6px; align-items: center; }
+input[type="search"], input[type="number"], select {
+  font: inherit; font-size: 0.9rem; padding: 5px 9px; border-radius: 6px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--fg);
+}
+input[type="search"] { width: 220px; max-width: 100%; }
+input[type="number"] { width: 5.2em; font-variant-numeric: tabular-nums; }
+.plain { font: inherit; font-size: 0.9rem; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 470px); gap: 12px; min-height: 0; }
+.netwrap { position: relative; min-height: 0; min-width: 0; }
+#net { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; height: 100%; box-sizing: border-box; }
+.legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.75rem; color: var(--muted); pointer-events: none; }
+.legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: var(--c); }
+aside { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; overflow-y: auto; min-height: 0; min-width: 0; }
+.eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.pill { font-family: var(--font-mono); font-size: 0.7rem; text-transform: none; letter-spacing: 0; padding: 1px 7px; border-radius: 99px; border: 1px solid currentColor; }
+.pill.high { color: var(--hi); } .pill.medium { color: var(--mid); } .pill.low { color: var(--lo); }
+.pill.talk { color: var(--accent); margin-right: 6px; }
+aside h2 { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.25; margin: 6px 0 4px; text-wrap: balance; }
+aside h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 16px 0 6px; }
+aside p { margin: 0 0 8px; }
+aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+.muted { color: var(--muted); }
+.plist { list-style: none; padding: 0; margin: 0; }
+.plist li { padding: 5px 0; border-top: 1px solid var(--line); }
+.plist li:first-child { border-top: 0; }
+.plist .yr { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); margin-right: 6px; }
+.plist .au { color: var(--muted); font-size: 0.85rem; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.links button { font: inherit; font-size: 0.8rem; padding: 3px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.links button small { color: var(--muted); font-family: var(--font-mono); font-size: 0.68rem; margin-right: 4px; }
+.links button:hover { border-color: var(--accent); }
+.kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; margin: 6px 0 4px; }
+.kpi { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.kpi b { display: block; font-size: 1.25rem; font-variant-numeric: tabular-nums; font-family: var(--font-display); }
+.kpi span { font-size: 0.75rem; color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+td, th { text-align: left; padding: 3px 6px 3px 0; border-top: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 0.75rem; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: 0.7; vertical-align: 1px; }
+code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
+@media (max-width: 760px) {
+  html, body { height: auto; }
+  .app { height: auto; }
+  .main { grid-template-columns: minmax(0, 1fr); }
+  .netwrap, #net { height: 62vh; }
+  .tools { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <h1 id="h1">IWSBP Authors Atlas</h1>
+      <div class="sub" id="stats"></div>
+    </div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Find an author or a paper…" aria-label="Find an author or a paper">
+    </div>
+  </header>
+  <div class="filters">
+    <label><span id="l-years">Years</span> <input type="number" id="y0" min="1987" max="2030"> – <input type="number" id="y1" min="1987" max="2030"></label>
+    <label><span id="l-color">Colour</span>
+      <select id="color">
+        <option value="group">group</option>
+        <option value="first">first year</option>
+        <option value="conf">confidence</option>
+        <option value="cfr" hidden>conference</option>
+      </select></label>
+    <label id="w-cf" hidden><span>Conference</span> <select id="cf"><option value="all">all</option></select></label>
+    <label>Bright
+      <select id="hl">
+        <option value="all">everyone</option>
+        <option value="authors">paper authors</option>
+        <option value="speakers">speakers of talks</option>
+        <option value="chairs">session chairs</option>
+        <option value="panels">panel members</option>
+      </select></label>
+    <label><input type="checkbox" id="big"> <span id="l-big">only the largest group</span></label>
+    <label><input type="checkbox" id="solo"> <span id="l-solo">hide authors without co-authors</span></label>
+    <label><input type="checkbox" id="talks" checked> <span id="l-talks">talks, panels and session chairs</span></label>
+    <button class="plain" id="home" aria-label="Show everything">⌂</button>
+  </div>
+  <div class="main">
+    <div class="netwrap">
+      <div id="net" aria-label="Co-authorship graph"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <aside id="card" aria-live="polite"></aside>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<script src="atlas.js"></script>
+<script>
+(function () {
+  const A = window.ATLAS || { workshops: [], papers: [], people: [], edges: [], groups: [] };
+  const P = A.people, PP = A.papers;
+  // meta: the settings of this atlas (data/atlas.yaml). A combined atlas of several conferences
+  // also has A.conferences, and every workshop and paper has "c", the number of its conference.
+  const M = A.meta || { short: "", name: "", edition_word: "workshop", repo: "", intro: "", gaps: "", talks_note: "" };
+  const CONFS = A.conferences || [{ short: M.short, name: M.name, site: M.site || "", repo: M.repo }];
+  const MULTI = CONFS.length > 1;
+  const cOf = x => CONFS[x.c || 0];
+  const Ed = M.edition_word || "workshop", Eds = Ed.charAt(0).toUpperCase() + Ed.slice(1) + "s";
+  const AT = MULTI ? "these conferences" : M.short;     // "at IWLS", or "at these conferences"
+  const T = {
+    en: { title: MULTI ? M.name : `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
+          big: "only the largest group", solo: "hide authors without co-authors",
+          group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "conference",
+          stats: (a, p, s, k) => `${a} people · ${p} papers${k ? ` + ${k} talks` : ""} · ${s} ${Ed}s · click a circle`,
+          talksBox: "talks, panels and session chairs", talksH: "Talks and panels", kTalks: "keynotes, invited talks, other talks, panels", nt: "Talks",
+          chairH: "Chaired sessions", kSess: "sessions with a named chair",
+          dblpLink: d => `dblp page ${d}`,
+          kind: { keynote: "keynote", invited: "invited talk", talk: "talk", panel: "panel", session: "session" },
+          role: { moderator: "panel moderator", organizer: "panel organizer", chair: "session chair" },
+          papersShort: "papers", talksShort: "talks",
+          talksNote: M.talks_note,
+          person: "author", participant: "participant", papers: MULTI ? "Papers" : `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
+          sure: { high: "sure", medium: "check", low: "unsure" }, why: "How sure",
+          whyText: {},
+          intro: M.intro,
+          gaps: M.gaps,
+          about: "How it is made, the data files and how to correct a name: ",
+          kAuthors: "authors", kPapers: "papers", kLinks: "co-author links", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
+          top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
+          missing: "programme not found yet", upcoming: "upcoming", matches: "Matches",
+          legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
+          group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
+  };
+  const lang = "en";
+  const t = () => T[lang];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const years = PP.map(p => p.y);
+  const Y0 = years.length ? Math.min(...years) : 1987, Y1 = years.length ? Math.max(...years) : 2026;
+  const firstYear = P.map(p => Math.min(...p.p.map(i => PP[i].y)));
+  // A "talk" is an item of the programme that is not a paper (keynote, invited talk, panel...).
+  const isTalk = k => PP[k].k && PP[k].k !== "paper";
+  const nPap = P.map(p => p.p.filter(k => !isTalk(k)).length);
+  const isChair = k => PP[k].k === "session";        // a chaired session: a role, not a talk
+  const nTalk = P.map(p => p.p.filter(k => isTalk(k) && !isChair(k)).length);
+  const NPAPERS = PP.filter((p, k) => !isTalk(k)).length, NSESS = PP.filter((p, k) => isChair(k)).length;
+  const NTALKS = PP.length - NPAPERS - NSESS;
+  const talksOn = () => document.getElementById("talks").checked;
+  // Items that join their authors with lines: papers, and talks (not panels) when talks are on.
+  const joins = k => !isTalk(k) || (talksOn() && PP[k].k !== "panel" && !isChair(k));
+  const coCount = P.map(() => 0);
+  A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
+  const GROUP_TOKENS = ["--g1", "--g2", "--g3", "--g4", "--g5", "--g6"];
+
+  // In a combined atlas: the conference where a person has most items.
+  const mainConf = P.map(p => { const n = new Map(); p.p.forEach(k => n.set(PP[k].c || 0, (n.get(PP[k].c || 0) || 0) + 1));
+    return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0]; });
+  const nConfs = P.map(p => new Set(p.p.map(k => PP[k].c || 0)).size);
+  function colorOf(i, mode) {
+    const p = P[i];
+    if (mode === "cfr") return css(nConfs[i] > 1 ? "--fg" : mainConf[i] < 6 ? GROUP_TOKENS[mainConf[i]] : "--gx");
+    if (mode === "conf") return css(p.c === "high" ? "--hi" : p.c === "medium" ? "--mid" : "--lo");
+    if (mode === "first") {
+      // sequential: early years = light, recent = dark accent
+      const f = (firstYear[i] - Y0) / Math.max(1, Y1 - Y0);
+      return `color-mix(in oklab, var(--accent) ${Math.round(25 + 75 * f)}%, var(--surface))`;
+    }
+    return css(p.g >= 0 && p.g < 6 ? GROUP_TOKENS[p.g] : "--gx");
+  }
+  function resolve(c) {   // vis-network draws on canvas: turn color-mix() into a plain colour
+    if (!c.startsWith("color-mix")) return c;
+    const el = document.createElement("span"); el.style.color = c; document.body.appendChild(el);
+    const v = getComputedStyle(el).color; el.remove(); return v;
+  }
+
+  const nodes = new vis.DataSet(), edges = new vis.DataSet();
+  function visible() {
+    const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
+    const big = document.getElementById("big").checked, solo = document.getElementById("solo").checked;
+    const tk = talksOn();
+    const cf = document.getElementById("cf").value;
+    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && (tk || !isTalk(k)) && (cf === "all" || String(p.c || 0) === cf));
+    const showN = P.map((p, i) => p.p.some(k => inRange[k]) && (!big || p.g === 0));
+    const pair = new Map(), byPaper = new Set();   // byPaper: pairs who wrote a paper together
+    PP.forEach((p, k) => {
+      if (!inRange[k] || !joins(k)) return;
+      for (let x = 0; x < p.a.length; x++) for (let z = x + 1; z < p.a.length; z++) {
+        const a = Math.min(p.a[x], p.a[z]), b = Math.max(p.a[x], p.a[z]);
+        if (!showN[a] || !showN[b]) continue;
+        const key = a + "-" + b; pair.set(key, (pair.get(key) || 0) + 1);
+        if (!isTalk(k)) byPaper.add(key);
+      }
+    });
+    if (solo) {
+      const has = new Set(); pair.forEach((w, k) => { const [a, b] = k.split("-"); has.add(+a); has.add(+b); });
+      P.forEach((p, i) => { if (!has.has(i)) showN[i] = false; });
+    }
+    return { showN, pair, byPaper, y0, y1, inRange };
+  }
+  // Names of all people would cover the picture when it is zoomed out.
+  // So far away we write only the names of the most active authors; close up, everyone's.
+  const ranks = P.map((p, i) => i).sort((a, b) => P[b].p.length - P[a].p.length || coCount[b] - coCount[a]);
+  const keyPeople = new Set(ranks.slice(0, 40));
+  let closeUp = false;
+  // Focus: when one author is chosen, only this author and the co-authors stay bright;
+  // everything else fades, so the names of other people do not cover the picture.
+  let focus = null, focusSet = null;
+  function setFocus(i) {
+    focus = i;
+    focusSet = null;
+    if (i === null || i === undefined) { focus = null; return; }
+    focusSet = new Set([i]);
+    P[i].p.forEach(k => { if (joins(k)) PP[k].a.forEach(j => focusSet.add(j)); });
+  }
+  // "Bright": show only one kind of taking part brightly, fade everybody else.
+  const SPEAK = new Set(["keynote", "invited", "talk"]);
+  const ROLE = {
+    authors: i => nPap[i] > 0,
+    speakers: i => P[i].p.some(k => SPEAK.has(PP[k].k)),
+    chairs: i => P[i].p.some(k => PP[k].k === "session"),
+    panels: i => P[i].p.some(k => PP[k].k === "panel"),
+  };
+  let hlSet = null;
+  function setHighlight(v) {
+    hlSet = ROLE[v] ? new Set(P.map((p, i) => i).filter(ROLE[v])) : null;
+  }
+  // With "Bright" on and no author chosen, the bright people keep a readable size on screen
+  // however far the picture is zoomed out: sizes are divided by the zoom.
+  const hlBig = i => hlSet && !focusSet && hlSet.size <= 150 && hlSet.has(i);
+  function hlLook(i) {
+    const sc = (typeof net !== "undefined" && net.getScale()) || 1;
+    return { size: Math.min(9, 3 + Math.sqrt(P[i].p.length)) / Math.min(1, sc),
+             font: { size: 13 / Math.min(1, sc), color: css("--fg"), face: "Instrument Sans, system-ui, sans-serif",
+                     strokeWidth: 3 / Math.min(1, sc), strokeColor: css("--surface") } };
+  }
+  const bright = i => (!focusSet || focusSet.has(i)) && (!hlSet || hlSet.has(i));
+  const labelFor = i => focusSet ? (focusSet.has(i) ? P[i].name : undefined)
+    : hlSet ? (hlSet.has(i) && (hlSet.size <= 150 || closeUp || keyPeople.has(i)) ? P[i].name : undefined)
+    : ((closeUp || keyPeople.has(i)) ? P[i].name : undefined);
+  function paint() {
+    const mode = document.getElementById("color").value;
+    const { showN, pair, byPaper, inRange } = visible();
+    const fg = css("--fg"), surface = css("--surface"), edge = css("--edge"), accent = css("--accent");
+    const faded = resolve("color-mix(in oklab, var(--edge) 22%, var(--surface))");
+    const fadedEdge = resolve("color-mix(in oklab, var(--edge) 14%, var(--surface))");
+    nodes.clear(); edges.clear();
+    // In focus, the co-authors are put on a ring around the chosen author, so their names
+    // do not lie on top of each other. The order on the ring follows their real directions.
+    const ring = new Map();
+    if (focusSet) {
+      const c = P[focus], others = [...focusSet].filter(j => j !== focus && showN[j]);
+      others.sort((a, b) => Math.atan2(P[a].y - c.y, P[a].x - c.x) - Math.atan2(P[b].y - c.y, P[b].x - c.x));
+      const R = Math.max(110, others.length * 34 / (2 * Math.PI) * 2.2);
+      const a0 = others.length ? Math.atan2(P[others[0]].y - c.y, P[others[0]].x - c.x) : 0;
+      others.forEach((j, k) => {
+        const a = a0 + 2 * Math.PI * k / others.length;
+        ring.set(j, [c.x + R * Math.cos(a), c.y + R * Math.sin(a)]);
+      });
+    }
+    const rows = [];
+    P.forEach((p, i) => {
+      if (!showN[i]) return;
+      const off = !bright(i);
+      const c = off ? faded : resolve(colorOf(i, mode));
+      const rim = i === focus ? fg : c;
+      const [x, y] = ring.get(i) || [p.x, p.y];
+      const on = focusSet && !off;
+      const row = { id: i, label: labelFor(i), x, y,
+        title: `${p.name} · ${nPap[i]} ${t().papersShort}` + (nTalk[i] && talksOn() ? ` + ${nTalk[i]} ${t().talksShort}` : ""),
+        borderWidth: i === focus ? 3 : 1,
+        color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
+        font: { color: fg, face: "Instrument Sans, system-ui, sans-serif", strokeWidth: 3, strokeColor: surface,
+                bold: i === focus ? { color: fg } : undefined } };
+      // Bright circles get a fixed label size; their size follows the number of papers by hand.
+      const n = p.p.filter(k => inRange[k]).length;
+      if (on) { row.size = Math.min(20, 6 + 2.2 * Math.sqrt(n)); row.font.size = i === focus ? 17 : 14; }
+      else if (hlBig(i)) Object.assign(row, hlLook(i));
+      else row.value = n;
+      rows.push(row);
+    });
+    nodes.add(rows);
+    const er = [];
+    pair.forEach((w, k) => {
+      const [a, b] = k.split("-").map(Number);
+      const mine = focus !== null && (a === focus || b === focus);
+      const inner = bright(a) && bright(b);
+      const col = mine ? accent : inner ? edge : fadedEdge;
+      // a dashed line: these two only gave a talk together, no joint paper
+      er.push({ id: k, from: a, to: b, value: w, dashes: !byPaper.has(k), color: { color: col, highlight: accent, hover: accent } });
+    });
+    edges.add(er);
+    stats(rows.length);
+    legend(mode);
+  }
+  const net = new vis.Network(document.getElementById("net"), { nodes, edges }, {
+    physics: false,
+    nodes: { shape: "dot", borderWidth: 1, scaling: { min: 5, max: 20, label: { enabled: true, min: 12, max: 24, drawThreshold: 7, maxVisible: 40 } } },
+    edges: { smooth: false, scaling: { min: 2, max: 10 }, selectionWidth: 2 },
+    interaction: { hover: true, tooltipDelay: 120, hideEdgesOnDrag: true, hideEdgesOnZoom: true },
+  });
+
+  function paperLine(k, skip) {
+    const p = PP[k];
+    // role of a person in a talk ("moderator"), if the programme names one
+    const roleOf = i => { const r = (p.r || []).find(x => x[0] === i); return r ? (t().role[r[1]] || r[1]) : ""; };
+    const au = p.a.filter(i => i !== skip).map(i => `<a href="#" data-go="${i}">${esc(P[i].name)}</a>` +
+      (roleOf(i) ? ` (${esc(roleOf(i))})` : "")).join(", ");
+    // Workshop papers often have no DOI: the year links to the programme page of that workshop
+    const ttl = esc(p.t);
+    const lab = `${cOf(p).short} ${p.y}`;
+    const yr = p.u ? `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(lab)}</a>` : esc(lab);
+    const sess = p.s && p.k !== "session" ? `<div class="au">${esc(p.s)}</div>` : "";
+    const mine = skip !== undefined && roleOf(skip);
+    const kind = isTalk(k) ? `<span class="pill talk">${esc(mine || t().kind[p.k] || p.k)}</span>` : "";
+    return `<li><span class="yr">${yr}</span>${kind}${ttl}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
+  }
+  function show(i) {
+    const p = P[i], L = t();
+    const co = new Map();
+    p.p.forEach(k => { if (joins(k)) PP[k].a.forEach(j => { if (j !== i) co.set(j, (co.get(j) || 0) + 1); }); });
+    const mine = p.p.filter(k => !isTalk(k)), spoke = talksOn() ? p.p.filter(k => isTalk(k) && !isChair(k)) : [];
+    const chaired = talksOn() ? p.p.filter(isChair) : [];
+    const coRows = [...co.entries()].sort((a, b) => b[1] - a[1] || P[a[0]].name.localeCompare(P[b[0]].name))
+      .map(([j, w]) => `<button data-go="${j}"><small>${w}</small>${esc(P[j].name)}</button>`).join("");
+    const ids = [];
+    p.dblp.forEach(d => ids.push(`<a href="https://dblp.org/pid/${esc(d)}.html" target="_blank" rel="noopener">${esc(L.dblpLink(d))}</a>`));
+    if (p.orcid) ids.push(`<a href="https://orcid.org/${esc(p.orcid)}" target="_blank" rel="noopener">ORCID ${esc(p.orcid)}</a>`);
+    const size = A.groups[p.g] || 1;
+    document.getElementById("card").innerHTML =
+      `<div class="eyebrow">${nPap[i] ? L.person : L.participant} <span class="pill ${esc(p.c)}">${esc(L.sure[p.c])}</span></div>` +
+      `<h2>${esc(p.name)}</h2>` +
+      (p.al.length ? `<p class="muted">${L.also}: ${p.al.map(esc).join("; ")}</p>` : "") +
+      (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
+      (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
+      (MULTI ? `<p>${L.inConf}: ${CONFS.map((c, x) => [c.short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[1]).map(z => `<b>${esc(z[0])}</b> ${z[1]}`).join(" · ")}</p>` : "") +
+      `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
+      `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
+      (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
+      (mine.length ? `<h3>${L.papers} (${mine.length})</h3><ul class="plist">${mine.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (spoke.length ? `<h3>${L.talksH} (${spoke.length})</h3><ul class="plist">${spoke.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (chaired.length ? `<h3>${L.chairH} (${chaired.length})</h3><ul class="plist">${chaired.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (coRows ? `<h3>${L.coauthors} (${co.size})</h3><div class="links">${coRows}</div>` : "");
+  }
+  // With "Bright" on: the list of the bright people, most active first.
+  const HL_COUNT = {
+    authors: i => nPap[i], speakers: i => P[i].p.filter(k => SPEAK.has(PP[k].k)).length,
+    chairs: i => P[i].p.filter(k => PP[k].k === "session").length,
+    panels: i => P[i].p.filter(k => PP[k].k === "panel").length,
+  };
+  const HL_TITLE = { authors: "Paper authors", speakers: "Speakers of keynotes and other talks",
+                     chairs: "Session chairs", panels: "Panel members" };
+  function hlList() {
+    const v = document.getElementById("hl").value;
+    if (!hlSet || !HL_COUNT[v]) return "";
+    const ids = [...hlSet].sort((a, b) => HL_COUNT[v](b) - HL_COUNT[v](a) || P[a].name.localeCompare(P[b].name)).slice(0, 60);
+    return `<h3>${HL_TITLE[v]} (${hlSet.size})</h3><div class="links">` +
+      ids.map(i => `<button data-go="${i}"><small>${HL_COUNT[v](i)}</small>${esc(P[i].name)}</button>`).join("") + `</div>`;
+  }
+  function overview() {
+    const L = t(), S = A.workshops;
+    const withData = S.filter(s => s.has).length;
+    const big = A.groups[0] || 0;
+    const kpi = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
+    const topP = P.map((p, i) => i).sort((a, b) => nPap[b] - nPap[a]).slice(0, 12);
+    const topC = P.map((p, i) => i).sort((a, b) => coCount[b] - coCount[a]).slice(0, 12);
+    const maxN = Math.max(1, ...S.map(s => s.papers));
+    document.getElementById("card").innerHTML =
+      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="${esc(M.repo)}" target="_blank" rel="noopener">${esc(M.repo.replace(/^https:\/\//, ""))}</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      `<div class="kpis">${kpi(nPap.filter(n => n).length, L.kAuthors)}${kpi(NPAPERS, L.kPapers)}${kpi(A.edges.length, L.kLinks)}` +
+      `${kpi(A.groups.length, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
+      (NTALKS ? kpi(NTALKS, L.kTalks) : "") + (NSESS ? kpi(NSESS, L.kSess) : "") + `</div>` +
+      `<h3>${L.top}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${nPap[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      `<h3>${L.topCo}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${coCount[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      `<h3>${L.sym}</h3><table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
+      S.slice().sort((a, b) => b.year - a.year || (a.c || 0) - (b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
+        `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
+        `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
+        `${s.has ? "" : ` <span class="muted">${s.place ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
+  }
+  function stats(shown) {
+    document.getElementById("stats").textContent = t().stats(shown, NPAPERS, A.workshops.filter(s => s.has).length, talksOn() ? NTALKS : 0);
+  }
+  function legend(mode) {
+    const L = t();
+    let items;
+    if (mode === "conf") items = [["--hi", L.legendConf[0]], ["--mid", L.legendConf[1]], ["--lo", L.legendConf[2]]];
+    else if (mode === "first") items = [["--accent", `${L.first}: ${Y0} → ${Y1}`]];
+    else if (mode === "cfr") items = CONFS.slice(0, 6).map((c, k) => [GROUP_TOKENS[k], c.short]).concat([["--fg", "several conferences"]]);
+    else items = GROUP_TOKENS.map((g, k) => [g, L.legendGroup[k]]).concat([["--gx", L.legendGroup[6]]]);
+    document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("");
+  }
+  document.getElementById("card").addEventListener("click", ev => {
+    const b = ev.target.closest("[data-go]"); if (!b) return;
+    ev.preventDefault();
+    const i = +b.getAttribute("data-go");
+    choose(i);
+  });
+  // Choose one author: fade everything else and zoom to the author and the co-authors.
+  function choose(i) {
+    setFocus(i);
+    paint();
+    if (nodes.get(i)) {
+      net.selectNodes([i]);
+      fitFocus();
+    }
+    show(i);
+  }
+  // Show the chosen author and the ring of co-authors, with room left for the names at the edge.
+  function fitFocus() {
+    const ids = [...focusSet].filter(j => nodes.get(j));
+    net.fit({ nodes: ids, animation: false, maxZoomLevel: 1.6 });
+    net.moveTo({ scale: net.getScale() * 0.85, animation: { duration: 700 } });
+  }
+  function clearFocus() {
+    if (focus === null) return;
+    setFocus(null); net.unselectAll(); paint(); overview();
+  }
+  net.on("click", p => { if (p.nodes.length) choose(p.nodes[0]); else clearFocus(); });
+  const relabel = () => {
+    if (focusSet) return;
+    if (hlSet && hlSet.size <= 150) { nodes.update([...hlSet].filter(j => nodes.get(j)).map(j => ({ id: j, ...hlLook(j) }))); return; }
+    const near = net.getScale() > 1.3;
+    if (near === closeUp) return;
+    closeUp = near;
+    nodes.update(nodes.getIds().map(i => ({ id: i, label: labelFor(i) || "" })));
+  };
+  net.on("zoom", relabel);
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") clearFocus(); });
+  net.on("animationFinished", relabel);
+
+  function setTexts() {
+    const L = t();
+    document.getElementById("h1").textContent = L.title;
+    document.getElementById("q").placeholder = L.find;
+    document.getElementById("l-years").textContent = L.years;
+    document.getElementById("l-color").textContent = L.color;
+    document.getElementById("l-big").textContent = L.big;
+    document.getElementById("l-solo").textContent = L.solo;
+    document.getElementById("l-talks").textContent = L.talksBox;
+    const sel = document.getElementById("color");
+    ["group", "first", "conf", "cfr"].forEach((v, k) => { sel.options[k].text = L[v]; });
+    document.title = L.title;
+    paint();
+    focus === null ? overview() : (net.selectNodes([focus]), show(focus));
+  }
+  if (MULTI) {
+    document.getElementById("w-cf").hidden = false;
+    document.querySelector('#color option[value="cfr"]').hidden = false;
+    const cfSel = document.getElementById("cf");
+    CONFS.forEach((c, x) => cfSel.add(new Option(c.short, String(x))));
+  }
+  ["y0", "y1", "big", "solo", "cf"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); }));
+  document.getElementById("talks").addEventListener("change", () => {
+    if (focus !== null && (nPap[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
+    else { setFocus(null); net.unselectAll(); paint(); overview(); }
+  });
+  document.getElementById("color").addEventListener("change", paint);
+  document.getElementById("hl").addEventListener("change", ev => {
+    setHighlight(ev.target.value); paint();
+    if (focus === null) overview();
+    // zoom to the bright people, so that their names can be read
+    const ids = hlSet ? [...hlSet].filter(j => nodes.get(j)) : [];
+    if (focus === null) net.fit(ids.length && ids.length < 300 ? { nodes: ids, animation: { duration: 600 } } : { animation: { duration: 600 } });
+  });
+  document.getElementById("home").onclick = () => { setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 800 } }); overview(); };
+  document.getElementById("q").addEventListener("input", ev => {
+    const q = fold(ev.target.value.trim()); if (q.length < 2) return;
+    const L = t();
+    const who = P.map((p, i) => [i, (nPap[i] || talksOn()) && [p.name].concat(p.al).some(n => fold(n).includes(q)) ? (fold(p.name).startsWith(q) ? 3 : 2) : 0])
+      .filter(x => x[1]).sort((a, b) => b[1] - a[1] || P[b[0]].p.length - P[a[0]].p.length).slice(0, 20);
+    const what = PP.map((p, k) => [k, (talksOn() || !isTalk(k)) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
+    if (who.length && nodes.get(who[0][0])) {
+      const i = who[0][0];
+      setFocus(i); paint(); net.selectNodes([i]);
+      fitFocus();
+    }
+    document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3>` +
+      (who.length ? `<div class="links">${who.map(([i]) => `<button data-go="${i}"><small>${P[i].p.length}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
+      (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "");
+  });
+  document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
+  const repaint = () => paint();
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  mq.addEventListener && mq.addEventListener("change", repaint);
+  new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  setTexts();
+  net.fit();
+  window.addEventListener("resize", () => net.fit());
+})();
+</script>
+</body>
+</html>

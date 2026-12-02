@@ -1,3 +1,70 @@
 # Atlas of Science Conferences
 
+**Open the combined atlas: https://zebozebo702.github.io/Atlas_Science/**
+
 One map for the authors of several scientific workshops and conferences.
+Each conference has its own atlas in its own repository; this repository joins them, so that
+one person can be followed **across conferences**, and co-author links can be seen across all of them.
+
+| Conference | Its own atlas |
+|---|---|
+| IWLS: International Workshop on Logic & Synthesis (1987-2026) | [site](https://zebozebo702.github.io/IWLS_ATLAS/) · [repository](https://github.com/ZeboZebo702/IWLS_ATLAS) |
+| IWSBP: International Workshop on Boolean Problems (1994-2026) | [site](https://zebozebo702.github.io/IWSBP_Atlas/) · [repository](https://github.com/ZeboZebo702/IWSBP_Atlas) |
+
+## What you see
+
+- Every circle is a person; a line joins two people who wrote a paper together.
+- A person who took part in several conferences is **one** circle. Click it: the card says
+  "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
+- "Colour: conference" paints every person by the conference where they have most papers;
+  people of several conferences are drawn in the text colour. The "Conference" box shows one conference only.
+
+## What is inside
+
+The numbers of the current build are in [`data/stats.json`](data/stats.json).
+The people who took part in more than one conference are listed in [`data/across.md`](data/across.md),
+with the reason they were joined; all people are in [`data/people.csv`](data/people.csv).
+
+## How it works
+
+1. Every conference atlas publishes its data in one shared format, `docs/exchange.json`
+   (described in [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)).
+2. Once a week (and by hand: *Actions > update > Run workflow*) this repository copies these files
+   into [`sources/`](sources/), builds the combined atlas and saves it. Nothing has to be copied by hand.
+3. People of two conferences are joined by ORCID or dblp id when known; otherwise by the same name,
+   or by a short spelling ("R. Drechsler") that fits exactly one full name ("Rolf Drechsler").
+   We never join two people that a conference atlas keeps apart.
+4. Our own checked decisions about people of different conferences are in
+   [`data/people.yaml`](data/people.yaml) (`same` / `different`, with the evidence).
+
+## Adding a conference
+
+1. Make its atlas in its own public repository with the same tools (see `CONFERENCE-ATLAS.md`).
+2. Add two lines to [`data/sources.yaml`](data/sources.yaml): its id and the address of its `exchange.json`.
+3. Run the *update* workflow (or wait for Monday).
+
+## Files
+
+| File | What it is |
+|---|---|
+| `data/sources.yaml` | settings and the list of conference atlases that are read |
+| `sources/<id>.json` | copies of their exchange files |
+| `data/people.yaml` | decisions checked by hand about people of different conferences |
+| `data/people.csv`, `data/across.md`, `data/stats.json` | results of the build |
+| `data/layout.json` | positions of the circles (kept between builds) |
+| `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
+| `tools/fetch_sources.py`, `tools/build_combined.py` | the scripts; `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
+
+## Building it by hand
+
+```
+pip install -r requirements.txt
+python3 tools/fetch_sources.py              # copy the newest exchange files
+python3 tools/build_combined.py             # build docs/atlas.js and data/*
+python3 tools/build_combined.py --layout    # the same, with new positions for everyone
+```
+
+## Support the project
+
+The atlases are free and open. If they are useful to you, you can support the work of keeping them
+complete and up to date: see the **Sponsor** button at the top of this page (when it is set up).
