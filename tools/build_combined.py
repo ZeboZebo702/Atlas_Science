@@ -30,7 +30,7 @@ import pathlib
 import sys
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, fold, load_yaml, name_key, name_parts, write_json
-from build_atlas import Union, given_compatible, has_initial, layout, pair_ok
+from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, stamp_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, SOURCES = ROOT / "data", ROOT / "sources"
@@ -256,6 +256,9 @@ def main():
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
     }
+    shorts = [c["conference"]["short"] for c in confs]
+    names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)
+    stamp_page(ROOT, cfg["name"], f"Who wrote with whom at {names}: one map of authors across scientific conferences.")
     (ROOT / "docs" / "atlas.js").write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
                                             encoding="utf-8")
 
