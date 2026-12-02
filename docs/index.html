@@ -55,6 +55,7 @@ input[type="search"], input[type="number"], select {
 input[type="search"] { width: 220px; max-width: 100%; }
 input[type="number"] { width: 5.2em; font-variant-numeric: tabular-nums; }
 .plain { font: inherit; font-size: 0.9rem; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.plain:disabled { opacity: 0.4; cursor: default; }
 button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 470px); gap: 12px; min-height: 0; }
 .netwrap { position: relative; min-height: 0; min-width: 0; }
@@ -159,7 +160,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     <label><input type="checkbox" id="big"> <span id="l-big">only the largest group</span></label>
     <label><input type="checkbox" id="solo"> <span id="l-solo">hide authors without co-authors</span></label>
     <label><input type="checkbox" id="talks" checked> <span id="l-talks">talks, panels and session chairs</span></label>
-    <button class="plain" id="home" aria-label="Show everything">⌂</button>
+    <button class="plain" id="back" aria-label="Back to the previous view" title="Back to the previous view" disabled>←</button>
+    <button class="plain" id="home" aria-label="Start again: show everything" title="Start again: show everything">⌂</button>
   </div>
   <div class="main">
     <div class="netwrap">
@@ -212,6 +214,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
   const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const words = s => fold(s).split(/[\s.,'’-]+/).filter(Boolean);
   const years = PP.map(p => p.y);
   const Y0 = years.length ? Math.min(...years) : 1987, Y1 = years.length ? Math.max(...years) : 2026;
   const firstYear = P.map(p => Math.min(...p.p.map(i => PP[i].y)));
@@ -484,6 +487,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       fitFocus();
     }
     show(i);
+    remember();
   }
   // Show the chosen author and the ring of co-authors, with room left for the names at the edge.
   function fitFocus() {
@@ -493,7 +497,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   }
   function clearFocus() {
     if (focus === null) return;
-    setFocus(null); net.unselectAll(); paint(); overview();
+    setFocus(null); net.unselectAll(); paint(); overview(); remember();
   }
   net.on("click", p => { if (p.nodes.length) choose(p.nodes[0]); else clearFocus(); });
   const relabel = () => {
@@ -540,9 +544,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       const range = ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "";
       const on = cf === String(x);
       return `<div class="row"><b><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span>${esc(c.short)}</b> · ${esc(c.name)}` +
-        `<div class="nums">${range} · ${ws.length} ${Ed}s · ${papers} papers · ${people} people</div>` +
+        `<div class="nums">${range} · ${ws.length} ${c.edition_word || Ed}${ws.length === 1 ? "" : "s"} · ${papers} papers · ${people} people</div>` +
         `<div class="acts"><button type="button" data-cf="${x}" aria-pressed="${on}">${on ? "shown alone" : "show only this"}</button>` +
-        (c.site ? `<a href="${esc(c.site)}" target="_blank" rel="noopener">its own atlas ↗</a>` : "") +
+        (c.site ? `<a href="${esc(c.site)}">its own atlas →</a>` : "") +
         (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data and sources ↗</a>` : "") + `</div></div>`;
     }).join("");
     const several = nConfs.filter(n => n > 1).length;
@@ -566,7 +570,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.addEventListener("click", ev => { if (box.open && !box.contains(ev.target)) box.open = false; });
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") box.open = false; });
   }
-  ["y0", "y1", "big", "solo", "cf"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); }));
+  ["y0", "y1", "big", "solo", "cf"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); remember(); }));
   document.getElementById("talks").addEventListener("change", () => {
     if (focus !== null && (nPap[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
     else { setFocus(null); net.unselectAll(); paint(); overview(); }
@@ -579,11 +583,71 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const ids = hlSet ? [...hlSet].filter(j => nodes.get(j)) : [];
     if (focus === null) net.fit(ids.length && ids.length < 300 ? { nodes: ids, animation: { duration: 600 } } : { animation: { duration: 600 } });
   });
-  document.getElementById("home").onclick = () => { setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 800 } }); overview(); };
+  // ⌂ starts again: every conference, all years, nobody chosen.
+  document.getElementById("home").onclick = () => {
+    document.getElementById("cf").value = "all"; document.getElementById("q").value = "";
+    document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
+    if (MULTI) confList();
+    setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 800 } }); overview(); remember();
+  };
+
+  // The address of the page remembers the view (#c=iwsbp&a=person:...): the conference, the years
+  // and the chosen person. So the ← button and the browser's Back button go one step back,
+  // and a copied address opens the same view.
+  let applying = false;
+  const confId = x => CONFS[x].id || String(x);
+  function hashNow() {
+    const h = new URLSearchParams();
+    const cf = document.getElementById("cf").value;
+    if (cf !== "all") h.set("c", confId(+cf));
+    const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
+    if (y0 !== Y0 || y1 !== Y1) h.set("y", `${y0}-${y1}`);
+    if (focus !== null) h.set("a", P[focus].id);
+    const v = h.toString(); return v ? "#" + v : "";
+  }
+  const depth = () => (history.state && history.state.atlasDepth) || 0;
+  const backBtn = () => { document.getElementById("back").disabled = depth() === 0; };
+  function remember() {
+    if (applying) return;
+    const h = hashNow();
+    if (h === location.hash) return;
+    history.pushState({ atlasDepth: depth() + 1 }, "", h || location.pathname + location.search);
+    backBtn();
+  }
+  function applyHash() {
+    const h = new URLSearchParams(location.hash.slice(1));
+    applying = true;
+    const c = h.get("c"), x = c ? CONFS.findIndex((k, n) => confId(n) === c) : -1;
+    document.getElementById("cf").value = x >= 0 ? String(x) : "all";
+    const y = (h.get("y") || "").split("-").map(Number);
+    document.getElementById("y0").value = y[0] || Y0; document.getElementById("y1").value = y[1] || Y1;
+    if (MULTI) confList();
+    const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
+    if (i >= 0) choose(i);
+    else { setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 600 } }); overview(); }
+    applying = false;
+    backBtn();
+  }
+  window.addEventListener("popstate", applyHash);
+  document.getElementById("back").onclick = () => { if (depth() > 0) history.back(); };
   document.getElementById("q").addEventListener("input", ev => {
     const q = fold(ev.target.value.trim()); if (q.length < 2) return;
     const L = t();
-    const who = P.map((p, i) => [i, (nPap[i] || talksOn()) && [p.name].concat(p.al).some(n => fold(n).includes(q)) ? (fold(p.name).startsWith(q) ? 3 : 2) : 0])
+    // A name matches when it contains the text, or when every word typed matches a word of the name:
+    // "alan mishchenko" finds "A. Mishchenko" (an initial fits the full first name), in any order.
+    const qw = words(q);
+    const hit = n => { const f = fold(n); if (f.startsWith(q)) return 4; if (f.includes(q)) return 3;
+      if (qw.length < 2) return 0;
+      // each typed word takes its own word of the name; at least one must be a whole word, not an initial
+      const nw = words(n), used = new Set(); let whole = false;
+      for (const w of qw) {
+        let j = nw.findIndex((x, k) => !used.has(k) && x.length > 1 && x.startsWith(w));
+        if (j >= 0) whole = true; else j = nw.findIndex((x, k) => !used.has(k) && x.length === 1 && w.startsWith(x));
+        if (j < 0) return 0;
+        used.add(j);
+      }
+      return whole ? 1 : 0; };
+    const who = P.map((p, i) => [i, (nPap[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
       .filter(x => x[1]).sort((a, b) => b[1] - a[1] || P[b[0]].p.length - P[a[0]].p.length).slice(0, 20);
     const what = PP.map((p, k) => [k, (talksOn() || !isTalk(k)) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
     if (who.length && nodes.get(who[0][0])) {
@@ -602,6 +666,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   setTexts();
   net.fit();
+  if (location.hash.length > 1) applyHash();
   window.addEventListener("resize", () => net.fit());
 })();
 </script>
