@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IWSBP Authors Atlas</title>
-<meta name="description" content="Who wrote with whom at the International Workshop on Boolean Problems (IWSBP).">
+<title>Atlas of Science Conferences</title>
+<meta name="description" content="Who wrote with whom at IWLS and IWSBP: one map of authors across scientific conferences.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -89,6 +89,29 @@ td, th { text-align: left; padding: 3px 6px 3px 0; border-top: 1px solid var(--l
 th { color: var(--muted); font-weight: 600; font-size: 0.75rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: 0.7; vertical-align: 1px; }
+/* "Conferences" button: a pop-up list of the conferences joined in a combined atlas */
+.confs { position: relative; }
+.confs > summary { list-style: none; }
+.confs > summary::-webkit-details-marker { display: none; }
+.confs > summary::after { content: " ▾"; color: var(--muted); }
+.confs[open] > summary::after { content: " ▴"; }
+.confs .pop {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: min(560px, calc(100vw - 32px));
+  max-height: min(70vh, 620px); overflow-y: auto; box-sizing: border-box; padding: 12px 14px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); font-size: 0.88rem;
+}
+.confs .pop h3 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 0 0 6px; }
+.confs .row { padding: 9px 0; border-top: 1px solid var(--line); }
+.confs .row:first-of-type { border-top: 0; }
+.confs .row b { font-family: var(--font-display); }
+.confs .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 7px; vertical-align: 0; }
+.confs .nums { color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; margin: 2px 0 5px; }
+.confs .acts { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+.confs .acts a { color: var(--accent); text-underline-offset: 2px; font-size: 0.82rem; }
+.confs .acts button { font: inherit; font-size: 0.8rem; padding: 2px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.confs .acts button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.confs .foot { color: var(--muted); font-size: 0.8rem; margin: 8px 0 0; }
 code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 @media (max-width: 760px) {
   html, body { height: auto; }
@@ -96,6 +119,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   .main { grid-template-columns: minmax(0, 1fr); }
   .netwrap, #net { height: 62vh; }
   .tools { margin-left: 0; }
+  .confs .pop { right: auto; left: 0; }
 }
 </style>
 </head>
@@ -103,10 +127,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 <div class="app">
   <header>
     <div>
-      <h1 id="h1">IWSBP Authors Atlas</h1>
+      <h1 id="h1">Atlas of Science Conferences</h1>
       <div class="sub" id="stats"></div>
     </div>
     <div class="tools">
+      <details class="confs" id="w-confs" hidden>
+        <summary class="plain" id="confs-btn">Conferences</summary>
+        <div class="pop" id="confs-pop"></div>
+      </details>
       <input type="search" id="q" placeholder="Find an author or a paper…" aria-label="Find an author or a paper">
     </div>
   </header>
@@ -427,7 +455,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         `${s.has ? "" : ` <span class="muted">${s.place ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
   }
   function stats(shown) {
-    document.getElementById("stats").textContent = t().stats(shown, NPAPERS, A.workshops.filter(s => s.has).length, talksOn() ? NTALKS : 0);
+    // with one conference chosen, count only its papers, talks and workshops
+    const cf = document.getElementById("cf").value, inCf = x => cf === "all" || String(x.c || 0) === cf;
+    const nP = PP.filter((p, k) => inCf(p) && !isTalk(k)).length, nT = PP.filter((p, k) => inCf(p) && isTalk(k) && !isChair(k)).length;
+    document.getElementById("stats").textContent = t().stats(shown, nP, A.workshops.filter(s => s.has && inCf(s)).length, talksOn() ? nT : 0);
   }
   function legend(mode) {
     const L = t();
@@ -497,6 +528,43 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.querySelector('#color option[value="cfr"]').hidden = false;
     const cfSel = document.getElementById("cf");
     CONFS.forEach((c, x) => cfSel.add(new Option(c.short, String(x))));
+  }
+  // The pop-up list of all conferences in this atlas: full name, years, numbers, links.
+  function confList() {
+    const box = document.getElementById("w-confs"), pop = document.getElementById("confs-pop");
+    const cf = document.getElementById("cf").value;
+    const rows = CONFS.map((c, x) => {
+      const ws = A.workshops.filter(w => (w.c || 0) === x && w.has), ys = ws.map(w => w.year);
+      const papers = PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length;
+      const people = P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length;
+      const range = ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "";
+      const on = cf === String(x);
+      return `<div class="row"><b><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span>${esc(c.short)}</b> · ${esc(c.name)}` +
+        `<div class="nums">${range} · ${ws.length} ${Ed}s · ${papers} papers · ${people} people</div>` +
+        `<div class="acts"><button type="button" data-cf="${x}" aria-pressed="${on}">${on ? "shown alone" : "show only this"}</button>` +
+        (c.site ? `<a href="${esc(c.site)}" target="_blank" rel="noopener">its own atlas ↗</a>` : "") +
+        (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data and sources ↗</a>` : "") + `</div></div>`;
+    }).join("");
+    const several = nConfs.filter(n => n > 1).length;
+    pop.innerHTML = `<h3>Conferences in this atlas: ${CONFS.length}</h3>${rows}` +
+      `<div class="acts" style="margin-top:8px"><button type="button" data-cf="all" aria-pressed="${cf === "all"}">show all together</button></div>` +
+      `<p class="foot">${several} people took part in more than one of them. Choose “Colour: conference” to see them.</p>`;
+    document.getElementById("confs-btn").textContent = `Conferences (${CONFS.length})`;
+    box.hidden = false;
+  }
+  if (MULTI) {
+    confList();
+    const box = document.getElementById("w-confs");
+    document.getElementById("confs-pop").addEventListener("click", ev => {
+      const b = ev.target.closest("[data-cf]"); if (!b) return;
+      const sel = document.getElementById("cf");
+      sel.value = b.getAttribute("data-cf");
+      sel.dispatchEvent(new Event("change"));
+      box.open = false;
+    });
+    document.getElementById("cf").addEventListener("change", confList);
+    document.addEventListener("click", ev => { if (box.open && !box.contains(ev.target)) box.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") box.open = false; });
   }
   ["y0", "y1", "big", "solo", "cf"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); }));
   document.getElementById("talks").addEventListener("change", () => {

@@ -239,6 +239,18 @@ def layout(people, edges, old, recompute):
     return pos
 
 
+def stamp_page(root, title, desc):
+    """The page docs/index.html is the same in every atlas; only its title and description differ."""
+    page = root / "docs" / "index.html"
+    html = page.read_text(encoding="utf-8")
+    t = title.replace("&", "&amp;")
+    html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1)
+    html = re.sub(r'<meta name="description" content="[^"]*">',
+                  '<meta name="description" content="' + desc.replace("&", "&amp;") + '">', html, count=1)
+    html = re.sub(r'<h1 id="h1">.*?</h1>', f'<h1 id="h1">{t}</h1>', html, count=1)
+    page.write_text(html, encoding="utf-8")
+
+
 def main():
     recompute = "--layout" in sys.argv
     cfg = config()
@@ -364,15 +376,7 @@ def main():
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
     }
-    # the page itself is the same in every atlas; only its title and description name the conference
-    page = ROOT / "docs" / "index.html"
-    html = page.read_text(encoding="utf-8")
-    html = re.sub(r"<title>.*?</title>", f"<title>{cfg['short']} Authors Atlas</title>", html, count=1)
-    desc = f"Who wrote with whom at the {cfg['name']} ({cfg['short']})."
-    html = re.sub(r'<meta name="description" content="[^"]*">',
-                  '<meta name="description" content="' + desc.replace("&", "&amp;") + '">', html, count=1)
-    html = re.sub(r'<h1 id="h1">.*?</h1>', f'<h1 id="h1">{cfg["short"]} Authors Atlas</h1>', html, count=1)
-    page.write_text(html, encoding="utf-8")
+    stamp_page(ROOT, f"{cfg['short']} Authors Atlas", f"Who wrote with whom at the {cfg['name']} ({cfg['short']}).")
     out = ROOT / "docs" / "atlas.js"
     out.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
                    encoding="utf-8")
