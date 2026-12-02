@@ -23,7 +23,9 @@ one person can be followed **across conferences**, and co-author links can be se
 - A person who took part in several conferences is **one** circle. Click it: the card says
   "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
 - "Colour: conference" paints every person by the conference where they have most papers;
-  people of several conferences are drawn in the text colour. The "Conference" box shows one conference only.
+  people of several conferences are drawn in the text colour.
+- The tick boxes "Conferences" choose which conferences are shown: one, several (for example IWLS + ARITH) or all.
+  The same boxes are in the **Conferences** list, with "only this" and "show all together".
 
 ## What is inside
 

@@ -91,6 +91,8 @@ th { color: var(--muted); font-weight: 600; font-size: 0.75rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: 0.7; vertical-align: 1px; }
 /* "Conferences" button: a pop-up list of the conferences joined in a combined atlas */
+.cfs { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.cfs label { gap: 4px; }
 .confs { position: relative; }
 .confs > summary { list-style: none; }
 .confs > summary::-webkit-details-marker { display: none; }
@@ -148,7 +150,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <option value="conf">confidence</option>
         <option value="cfr" hidden>conference</option>
       </select></label>
-    <label id="w-cf" hidden><span>Conference</span> <select id="cf"><option value="all">all</option></select></label>
+    <span id="w-cf" class="cfs" hidden><span>Conferences</span></span>
     <label>Bright
       <select id="hl">
         <option value="all">everyone</option>
@@ -231,6 +233,12 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const coCount = P.map(() => 0);
   A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
   const GROUP_TOKENS = ["--g1", "--g2", "--g3", "--g4", "--g5", "--g6"];
+  // The conferences shown (a combined atlas): any set of them, all at the start.
+  const CF = new Set(CONFS.map((c, x) => x));
+  // lists of conferences are shown in alphabetical order of their short names
+  const ABC = CONFS.map((c, x) => x).sort((a, b) => CONFS[a].short.localeCompare(CONFS[b].short));
+  const cfOn = x => CF.has(x.c || 0);
+  const allOn = () => CF.size === CONFS.length;
 
   // In a combined atlas: the conference where a person has most items.
   const mainConf = P.map(p => { const n = new Map(); p.p.forEach(k => n.set(PP[k].c || 0, (n.get(PP[k].c || 0) || 0) + 1));
@@ -258,8 +266,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
     const big = document.getElementById("big").checked, solo = document.getElementById("solo").checked;
     const tk = talksOn();
-    const cf = document.getElementById("cf").value;
-    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && (tk || !isTalk(k)) && (cf === "all" || String(p.c || 0) === cf));
+    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && (tk || !isTalk(k)) && cfOn(p));
     const showN = P.map((p, i) => p.p.some(k => inRange[k]) && (!big || p.g === 0));
     const pair = new Map(), byPaper = new Set();   // byPaper: pairs who wrote a paper together
     PP.forEach((p, k) => {
@@ -412,7 +419,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (p.al.length ? `<p class="muted">${L.also}: ${p.al.map(esc).join("; ")}</p>` : "") +
       (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
-      (MULTI ? `<p>${L.inConf}: ${CONFS.map((c, x) => [c.short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[1]).map(z => `<b>${esc(z[0])}</b> ${z[1]}`).join(" · ")}</p>` : "") +
+      (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[1]).map(z => `<b>${esc(z[0])}</b> ${z[1]}`).join(" · ")}</p>` : "") +
       `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
       `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
       (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
@@ -452,14 +459,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       `<h3>${L.top}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${nPap[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
       `<h3>${L.topCo}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${coCount[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
       `<h3>${L.sym}</h3><table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
-      S.slice().sort((a, b) => b.year - a.year || (a.c || 0) - (b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
+      S.slice().sort((a, b) => b.year - a.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
         `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
         `${s.has ? "" : ` <span class="muted">${s.place ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
   }
   function stats(shown) {
     // with one conference chosen, count only its papers, talks and workshops
-    const cf = document.getElementById("cf").value, inCf = x => cf === "all" || String(x.c || 0) === cf;
+    const inCf = cfOn;
     const nP = PP.filter((p, k) => inCf(p) && !isTalk(k)).length, nT = PP.filter((p, k) => inCf(p) && isTalk(k) && !isChair(k)).length;
     document.getElementById("stats").textContent = t().stats(shown, nP, A.workshops.filter(s => s.has && inCf(s)).length, talksOn() ? nT : 0);
   }
@@ -468,7 +475,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     let items;
     if (mode === "conf") items = [["--hi", L.legendConf[0]], ["--mid", L.legendConf[1]], ["--lo", L.legendConf[2]]];
     else if (mode === "first") items = [["--accent", `${L.first}: ${Y0} → ${Y1}`]];
-    else if (mode === "cfr") items = CONFS.slice(0, 6).map((c, k) => [GROUP_TOKENS[k], c.short]).concat([["--fg", "several conferences"]]);
+    else if (mode === "cfr") items = ABC.filter(x => x < 6).map(x => [GROUP_TOKENS[x], CONFS[x].short]).concat([["--fg", "several conferences"]]);
     else items = GROUP_TOKENS.map((g, k) => [g, L.legendGroup[k]]).concat([["--gx", L.legendGroup[6]]]);
     document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("");
   }
@@ -528,49 +535,63 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     focus === null ? overview() : (net.selectNodes([focus]), show(focus));
   }
   if (MULTI) {
-    document.getElementById("w-cf").hidden = false;
+    const w = document.getElementById("w-cf");
+    w.hidden = false;
     document.querySelector('#color option[value="cfr"]').hidden = false;
-    const cfSel = document.getElementById("cf");
-    CONFS.forEach((c, x) => cfSel.add(new Option(c.short, String(x))));
+    ABC.forEach(x => w.insertAdjacentHTML("beforeend",
+      `<label title="${esc(CONFS[x].name)}"><input type="checkbox" data-cfx="${x}" checked> ${esc(CONFS[x].short)}</label>`));
   }
+  // Show these conferences (a list of numbers), then draw again.
+  function setCF(list) { CF.clear(); list.forEach(x => CF.add(x)); syncCF(); }
+  function syncCF() {
+    document.querySelectorAll("[data-cfx]").forEach(b => { b.checked = CF.has(+b.getAttribute("data-cfx")); });
+    if (MULTI) confList();
+  }
+  function cfChanged() { syncCF(); paint(); net.fit(); remember(); }
   // The pop-up list of all conferences in this atlas: full name, years, numbers, links.
   function confList() {
     const box = document.getElementById("w-confs"), pop = document.getElementById("confs-pop");
-    const cf = document.getElementById("cf").value;
-    const rows = CONFS.map((c, x) => {
+    const rows = ABC.map(x => { const c = CONFS[x];
       const ws = A.workshops.filter(w => (w.c || 0) === x && w.has), ys = ws.map(w => w.year);
       const papers = PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length;
       const people = P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length;
       const range = ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "";
-      const on = cf === String(x);
+      const on = CF.size === 1 && CF.has(x);
       return `<div class="row"><b><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span>${esc(c.short)}</b> · ${esc(c.name)}` +
         `<div class="nums">${range} · ${ws.length} ${c.edition_word || Ed}${ws.length === 1 ? "" : "s"} · ${papers} papers · ${people} people</div>` +
-        `<div class="acts"><button type="button" data-cf="${x}" aria-pressed="${on}">${on ? "shown alone" : "show only this"}</button>` +
+        `<div class="acts"><label><input type="checkbox" data-cfx="${x}"${CF.has(x) ? " checked" : ""}> shown</label>` +
+        `<button type="button" data-cf="${x}" aria-pressed="${on}">${on ? "shown alone" : "only this"}</button>` +
         (c.site ? `<a href="${esc(c.site)}">its own atlas →</a>` : "") +
         (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data and sources ↗</a>` : "") + `</div></div>`;
     }).join("");
     const several = nConfs.filter(n => n > 1).length;
     pop.innerHTML = `<h3>Conferences in this atlas: ${CONFS.length}</h3>${rows}` +
-      `<div class="acts" style="margin-top:8px"><button type="button" data-cf="all" aria-pressed="${cf === "all"}">show all together</button></div>` +
-      `<p class="foot">${several} people took part in more than one of them. Choose “Colour: conference” to see them.</p>`;
-    document.getElementById("confs-btn").textContent = `Conferences (${CONFS.length})`;
+      `<div class="acts" style="margin-top:8px"><button type="button" data-cf="all" aria-pressed="${allOn()}">show all together</button></div>` +
+      `<p class="foot">Tick any of them to see those conferences together. ${several} people took part in more than one; choose “Colour: conference” to see them.</p>`;
+    document.getElementById("confs-btn").textContent = allOn() ? `Conferences (${CONFS.length})` : `Conferences (${CF.size} of ${CONFS.length})`;
     box.hidden = false;
   }
   if (MULTI) {
     confList();
     const box = document.getElementById("w-confs");
     document.getElementById("confs-pop").addEventListener("click", ev => {
-      const b = ev.target.closest("[data-cf]"); if (!b) return;
-      const sel = document.getElementById("cf");
-      sel.value = b.getAttribute("data-cf");
-      sel.dispatchEvent(new Event("change"));
+      const b = ev.target.closest("button[data-cf]"); if (!b) return;
+      const v = b.getAttribute("data-cf");
+      setCF(v === "all" ? CONFS.map((c, x) => x) : [+v]);
+      cfChanged();
       box.open = false;
     });
-    document.getElementById("cf").addEventListener("change", confList);
+    // a tick box (in the filter row or in the list) adds or removes one conference; at least one stays
+    document.addEventListener("change", ev => {
+      const b = ev.target.closest && ev.target.closest("[data-cfx]"); if (!b) return;
+      const x = +b.getAttribute("data-cfx");
+      if (b.checked) CF.add(x); else if (CF.size > 1) CF.delete(x);
+      cfChanged();
+    });
     document.addEventListener("click", ev => { if (box.open && !box.contains(ev.target)) box.open = false; });
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") box.open = false; });
   }
-  ["y0", "y1", "big", "solo", "cf"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); remember(); }));
+  ["y0", "y1", "big", "solo"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); remember(); }));
   document.getElementById("talks").addEventListener("change", () => {
     if (focus !== null && (nPap[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
     else { setFocus(null); net.unselectAll(); paint(); overview(); }
@@ -585,25 +606,24 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   });
   // ⌂ starts again: every conference, all years, nobody chosen.
   document.getElementById("home").onclick = () => {
-    document.getElementById("cf").value = "all"; document.getElementById("q").value = "";
+    document.getElementById("q").value = "";
     document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
-    if (MULTI) confList();
+    setCF(CONFS.map((c, x) => x));
     setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 800 } }); overview(); remember();
   };
 
-  // The address of the page remembers the view (#c=iwsbp&a=person:...): the conference, the years
+  // The address of the page remembers the view (#c=iwls,iwsbp&a=person:...): the conferences, the years
   // and the chosen person. So the ← button and the browser's Back button go one step back,
   // and a copied address opens the same view.
   let applying = false;
   const confId = x => CONFS[x].id || String(x);
   function hashNow() {
     const h = new URLSearchParams();
-    const cf = document.getElementById("cf").value;
-    if (cf !== "all") h.set("c", confId(+cf));
+    if (!allOn()) h.set("c", [...CF].sort((a, b) => a - b).map(confId).join(","));
     const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
     if (y0 !== Y0 || y1 !== Y1) h.set("y", `${y0}-${y1}`);
     if (focus !== null) h.set("a", P[focus].id);
-    const v = h.toString(); return v ? "#" + v : "";
+    const v = h.toString().replace(/%2C/gi, ","); return v ? "#" + v : "";
   }
   const depth = () => (history.state && history.state.atlasDepth) || 0;
   const backBtn = () => { document.getElementById("back").disabled = depth() === 0; };
@@ -617,11 +637,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   function applyHash() {
     const h = new URLSearchParams(location.hash.slice(1));
     applying = true;
-    const c = h.get("c"), x = c ? CONFS.findIndex((k, n) => confId(n) === c) : -1;
-    document.getElementById("cf").value = x >= 0 ? String(x) : "all";
+    const xs = (h.get("c") || "").split(",").map(c => CONFS.findIndex((k, n) => confId(n) === c)).filter(x => x >= 0);
+    setCF(xs.length ? xs : CONFS.map((c, x) => x));
     const y = (h.get("y") || "").split("-").map(Number);
     document.getElementById("y0").value = y[0] || Y0; document.getElementById("y1").value = y[1] || Y1;
-    if (MULTI) confList();
     const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
     if (i >= 0) choose(i);
     else { setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 600 } }); overview(); }
