@@ -83,3 +83,9 @@ python3 tools/build_combined.py --layout    # the same, with new positions for e
 
 The atlases are free and open. If they are useful to you, you can support the work of keeping them
 complete and up to date: see the **Sponsor** button at the top of this page (when it is set up).
+
+## Visit counter
+
+The page counts visits with [GoatCounter](https://www.goatcounter.com/). It sets no cookies and
+stores no personal data: only the page, the site a visitor came from, the country, the browser
+and the screen size.
