@@ -462,16 +462,28 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const withData = S.filter(s => s.has).length;
     const big = A.groups[0] || 0;
     const kpi = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
-    const topP = P.map((p, i) => i).sort((a, b) => nPap[b] - nPap[a]).slice(0, 12);
-    const topC = P.map((p, i) => i).sort((a, b) => coCount[b] - coCount[a]).slice(0, 12);
+    // The two "most" lists follow the conferences ticked in the Conferences list (all by default).
+    let tP = nPap, tC = coCount, which = "";
+    if (!allOn()) {
+      tP = P.map(() => 0);
+      const co = P.map(() => new Set());
+      PP.forEach((p, k) => {
+        if (isTalk(k) || !cfOn(p)) return;
+        p.a.forEach(a => { tP[a]++; p.a.forEach(b => { if (b !== a) co[a].add(b); }); });
+      });
+      tC = co.map(x => x.size);
+      which = ` <span class="muted">(${ABC.filter(x => CF.has(x)).map(x => esc(CONFS[x].short)).join(", ")})</span>`;
+    }
+    const most = v => P.map((p, i) => i).filter(i => v[i] > 0).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12);
+    const topP = most(tP), topC = most(tC);
     const maxN = Math.max(1, ...S.map(s => s.papers));
     document.getElementById("card").innerHTML =
       `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="${esc(M.repo)}" target="_blank" rel="noopener">${esc(M.repo.replace(/^https:\/\//, ""))}</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
       `<div class="kpis">${kpi(nPap.filter(n => n).length, L.kAuthors)}${kpi(NPAPERS, L.kPapers)}${kpi(A.edges.length, L.kLinks)}` +
       `${kpi(A.groups.length, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
       (NTALKS ? kpi(NTALKS, L.kTalks) : "") + (NSESS ? kpi(NSESS, L.kSess) : "") + `</div>` +
-      `<h3>${L.top}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${nPap[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
-      `<h3>${L.topCo}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${coCount[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      `<h3>${L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
       `<h3>${L.sym}</h3><table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
       S.slice().sort((a, b) => b.year - a.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
@@ -555,7 +567,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.querySelectorAll("[data-cfx]").forEach(b => { b.checked = CF.has(+b.getAttribute("data-cfx")); });
     if (MULTI) confList();
   }
-  function cfChanged() { syncCF(); paint(); net.fit(); remember(); }
+  function cfChanged() { syncCF(); paint(); net.fit(); if (focus === null) overview(); remember(); }
   // The pop-up list of all conferences in this atlas: a tick box for each (show it or not), the full name,
   // years, numbers and links. It is made for many conferences: a search box, short rows, a scroll bar.
   const CSTAT = CONFS.map((c, x) => {
