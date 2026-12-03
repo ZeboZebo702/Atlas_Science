@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas of Science Conferences</title>
-<meta name="description" content="Who wrote with whom at IWLS, IWSBP, ARITH, RM and DATE: one map of authors across scientific conferences.">
+<meta name="description" content="Who wrote with whom at IWLS, IWSBP, ARITH, RM, DATE and DAC: one map of authors across scientific conferences.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>/* View mode: Galaxy (dark) unless the visitor chose Star Chart (light) earlier; set before drawing to avoid a flash. */
 (function () { var m = "dark"; try { var s = localStorage.getItem("atlas-mode"); if (s === "dark" || s === "light") m = s; } catch (e) {}
@@ -680,7 +680,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       S.slice().sort((a, b) => b.year - a.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
         `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
-        `${s.has ? "" : ` <span class="muted">${s.place ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
+        `${s.has ? "" : ` <span class="muted">${s.place && s.year >= new Date().getFullYear() ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
   }
   function stats(shown) {
     // with one conference chosen, count only its papers, talks and workshops
