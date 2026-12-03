@@ -13,7 +13,7 @@ Output: docs/atlas.js           data for the viewer (the same page as in every c
 How people of two conferences become one person (in simple words):
 1. Inside one conference the conference atlas has already decided who is who.
    We never join two people that one conference keeps apart.
-2. Same ORCID or same dblp id: one person.
+2. Same ORCID or same dblp id: one person. Two different dblp ids: never joined by name.
 3. The same name (ignoring accents, dots and case), as a name or as one of the other
    spellings: one person.
 4. A short spelling ("R. Drechsler") is joined to a full one ("Rolf Drechsler") of another
@@ -139,7 +139,10 @@ def join_people(confs, decisions):
                 if a != b:
                     blocked.add((a, b))
 
-    def can_join(a, b):
+    def dblp_ids(ms):
+        return {d for n in ms for d in info[n]["dblp"]}
+
+    def can_join(a, b, checked=False):
         ra, rb = uf.find(a), uf.find(b)
         if ra == rb:
             return False
@@ -147,12 +150,16 @@ def join_people(confs, decisions):
         # one conference never has the same person twice: that would undo its own decision
         if {c for c, _ in ma} & {c for c, _ in mb}:
             return False
+        # two different dblp people are two people, even with the same name (unless checked by hand)
+        da, db = dblp_ids(ma), dblp_ids(mb)
+        if not checked and da and db and not (da & db):
+            return False
         return not any((x, y) in blocked for x in ma for y in mb)
 
     how = {}
 
     def join(a, b, why):
-        if not can_join(a, b):
+        if not can_join(a, b, checked=why == "checked"):
             return False
         ra, rb = uf.find(a), uf.find(b)
         uf.join(ra, rb)
@@ -306,7 +313,8 @@ def main():
     old = json.loads((DATA / "layout.json").read_text(encoding="utf-8")) if (DATA / "layout.json").exists() else {}
     # a new conference brings many people without a place: then place everyone again,
     # otherwise the newcomers would only be put on the outer ring
-    if sum(1 for p in people if p not in old) > 0.1 * len(people):
+    # (the "galaxies" layout has its own rule below: it keeps data/galaxies.json while homes stay the same)
+    if cfg.get("layout") != "galaxies" and sum(1 for p in people if p not in old) > 0.1 * len(people):
         recompute = True
     galaxies = links = None
     if cfg.get("layout") == "galaxies":
