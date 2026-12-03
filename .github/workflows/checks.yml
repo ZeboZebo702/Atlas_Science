@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
+      - run: pip install pyyaml networkx scipy
       - name: Build the combined atlas from the saved exchange files
         run: python3 tools/build_combined.py
       - name: The committed atlas must be up to date
