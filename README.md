@@ -24,7 +24,7 @@ one person can be followed **across conferences**, and co-author links can be se
   of people from different conferences. From far away the names of the galaxies are large; come closer and
   they fade, and the names of the people appear.
 - Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
-  like the night sky). Until a visitor picks one, the page follows the setting of the device.
+  like the night sky). The atlas opens in Galaxy; a visitor's choice is remembered.
 - A person who took part in several conferences is **one** circle. Click it: the card says
   "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
 - "Colour: conference" paints every person by the conference where they have most papers;

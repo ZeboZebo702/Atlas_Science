@@ -6,8 +6,9 @@
 <title>Atlas of Science Conferences</title>
 <meta name="description" content="Who wrote with whom at IWLS, IWSBP, ARITH and RM: one map of authors across scientific conferences.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<script>/* View mode chosen earlier (Star Chart = light, Galaxy = dark), set before drawing to avoid a flash. */
-try { var m = localStorage.getItem("atlas-mode"); if (m === "dark" || m === "light") document.documentElement.dataset.theme = m; } catch (e) {}</script>
+<script>/* View mode: Galaxy (dark) unless the visitor chose Star Chart (light) earlier; set before drawing to avoid a flash. */
+(function () { var m = "dark"; try { var s = localStorage.getItem("atlas-mode"); if (s === "dark" || s === "light") m = s; } catch (e) {}
+  document.documentElement.dataset.theme = m; })();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
@@ -981,7 +982,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const mq = window.matchMedia("(prefers-color-scheme: dark)");
   mq.addEventListener && mq.addEventListener("change", repaint);
   new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-  // Two view modes: "Star Chart" (light) and "Galaxy" (dark). Until a visitor picks one, the page follows the device setting.
+  // Two view modes: "Galaxy" (dark, the default) and "Star Chart" (light). A visitor's choice is remembered.
   const modeBtns = document.querySelectorAll("[data-mode]");
   const showMode = () => {
     const cur = document.documentElement.dataset.theme || (mq.matches ? "dark" : "light");
