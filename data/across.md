@@ -10,26 +10,26 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Robert K. Brayton | IWLS 174, IWSBP 2, RM 1 | 169 | joined across conferences: same name |
 | Alan Mishchenko | IWLS 132, IWSBP 4, RM 6 | 122 | joined across conferences: same name |
 | Marek Perkowski | IWLS 17, IWSBP 17, RM 48 | 78 | joined across conferences: same name |
-| Tsutomu Sasao | IWLS 46, IWSBP 4, RM 34 | 71 | joined across conferences: same name |
+| Tsutomu Sasao | IWLS 46, IWSBP 4, RM 35 | 71 | joined across conferences: same name |
 | Rolf Drechsler | IWLS 26, IWSBP 26, ARITH 1, RM 23 | 69 | joined across conferences: same name |
 | Bernd Steinbach | IWLS 2, IWSBP 45, RM 15 | 57 | joined across conferences: same name |
 | Radomir S. Stanković | IWLS 1, IWSBP 26, RM 30 | 57 | joined across conferences: same name |
 | Giovanni De Micheli | IWLS 55, IWSBP 2, RM 1 | 50 | joined across conferences: same name |
 | Masahiro Fujita | IWLS 42, IWSBP 1, RM 8 | 46 | joined across conferences: same name |
 | Andre Inacio Reis | IWLS 48, IWSBP 1 | 44 | joined across conferences: same name |
-| Claudio Moraga | IWSBP 17, RM 20 | 34 | joined across conferences: same name |
+| Claudio Moraga | IWSBP 17, RM 21 | 34 | joined across conferences: same name |
 | Pawel Kerntopf | IWLS 13, IWSBP 9, RM 10 | 30 | joined across conferences: same name |
 | Jaakko T. Astola | IWLS 1, IWSBP 16, RM 13 | 30 | joined across conferences: same name |
-| Mathias Soeken | IWLS 26, IWSBP 4, RM 5 | 27 | joined across conferences: same name |
 | Elena Dubrova | IWLS 26, RM 7 | 27 | joined across conferences: same name |
+| Mathias Soeken | IWLS 26, IWSBP 4, RM 6 | 26 | joined across conferences: same name |
 | Igor L. Markov | IWLS 34, RM 1 | 26 | joined across conferences: same name |
 | Mitchell Aaron Thornton | IWLS 6, IWSBP 3, ARITH 1, RM 18 | 25 | joined across conferences: initials, same name |
 | Petr Fišer | IWLS 10, IWSBP 19 | 24 | joined across conferences: same name |
 | Christoph Meinel | IWLS 17, IWSBP 1, RM 8 | 24 | joined across conferences: same name |
 | Tiziano Villa | IWLS 22, IWSBP 2, ARITH 1 | 22 | joined across conferences: same name |
 | Milena Stanković | IWSBP 12, RM 10 | 22 | joined across conferences: same name |
-| Gerhard Dueck | IWLS 3, IWSBP 10, RM 11 | 21 | joined across conferences: same name |
-| D. Michael Miller | IWLS 3, IWSBP 6, RM 14 | 21 | joined across conferences: same name |
+| Gerhard Dueck | IWLS 3, IWSBP 10, RM 12 | 21 | joined across conferences: same name |
+| D. Michael Miller | IWLS 3, IWSBP 6, RM 15 | 21 | joined across conferences: same name |
 | Christian Posthoff | IWSBP 16, RM 4 | 20 | joined across conferences: same name |
 | Robert Wille | IWLS 16, IWSBP 2, RM 4 | 19 | joined across conferences: same name |
 | Yusuke Matsunaga | IWLS 18, RM 1 | 18 | joined across conferences: same name |
@@ -91,10 +91,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Munehiro Matsuura | IWLS 3, RM 3 | 6 | joined across conferences: same name |
 | Yu.V. Pottosin | IWSBP 5, RM 1 | 6 | joined across conferences: same name |
 | Theo Drane | IWLS 1, ARITH 10 | 5 | joined across conferences: same name |
+| Shinobu Nagayama | IWLS 2, IWSBP 1, RM 4 | 5 | joined across conferences: same name |
 | E.M. Clarke | IWLS 3, RM 3 | 5 | joined across conferences: initials |
 | Michael Theobald | IWLS 4, IWSBP 1, RM 1 | 5 | joined across conferences: same name |
 | Samuel Coward | IWLS 1, ARITH 5 | 5 | joined across conferences: same name |
-| Shinobu Nagayama | IWLS 2, IWSBP 1, RM 3 | 5 | joined across conferences: same name |
 | Ajay Kumar Verma | IWLS 4, ARITH 1 | 5 | joined across conferences: same name |
 | Christian Lang | IWSBP 3, RM 2 | 5 | joined across conferences: initials |
 | Chung-Kuan Cheng | IWLS 4, ARITH 1 | 5 | joined across conferences: same name |

@@ -111,7 +111,7 @@
    "year": 2017,
    "dates": "May 24-25, 2017",
    "place": "Novi Sad, Serbia",
-   "web": "https://www.lsi-cad.com/RM/RM2017.pdf",
+   "web": "https://www.lsi-cad.com/RM/RM2017_pro.pdf",
    "programme": true
   },
   {
@@ -516,16 +516,6 @@
    "why": "short and full spellings of one name, with shared co-authors"
   },
   {
-   "id": "name:mathias-soeken",
-   "name": "Mathias Soeken",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:c-posthoff",
    "name": "Christian Posthoff",
    "aliases": [
@@ -623,6 +613,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:mathias-soeken",
+   "name": "Mathias Soeken",
+   "aliases": [
+    "M. Soeken"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
    "id": "name:b-bhattacharya",
@@ -833,6 +835,18 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
+   "id": "name:s-nagayama",
+   "name": "Shinobu Nagayama",
+   "aliases": [
+    "S. Nagayama"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
    "id": "name:w-rosenstiel",
    "name": "W. Rosenstiel",
    "aliases": [],
@@ -851,18 +865,6 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
-  },
-  {
-   "id": "name:s-nagayama",
-   "name": "Shinobu Nagayama",
-   "aliases": [
-    "S. Nagayama"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
    "id": "name:u-kebschull",
@@ -9080,9 +9082,15 @@
    "edition": 13,
    "year": 2017,
    "kind": "session",
-   "title": "Invited talk",
+   "title": "Invited Address",
    "session": "",
-   "people": []
+   "people": [
+    {
+     "id": "name:claudio-moraga",
+     "as_printed": "C. Moraga",
+     "role": "chair"
+    }
+   ]
   },
   {
    "id": "rm2017:001",
@@ -9090,7 +9098,7 @@
    "year": 2017,
    "kind": "invited",
    "title": "Energy-Efficient Cryptographic Primitives",
-   "session": "Invited talk",
+   "session": "Invited Address",
    "people": [
     {
      "id": "name:elena-dubrova",
@@ -9105,7 +9113,13 @@
    "kind": "session",
    "title": "Session 1",
    "session": "",
-   "people": []
+   "people": [
+    {
+     "id": "name:t-sasao",
+     "as_printed": "T. Sasao",
+     "role": "chair"
+    }
+   ]
   },
   {
    "id": "rm2017:003",
@@ -9168,7 +9182,13 @@
    "kind": "session",
    "title": "Session 2",
    "session": "",
-   "people": []
+   "people": [
+    {
+     "id": "name:gerhard-w-dueck",
+     "as_printed": "G. W. Dueck",
+     "role": "chair"
+    }
+   ]
   },
   {
    "id": "rm2017:007",
@@ -9239,7 +9259,13 @@
    "kind": "session",
    "title": "Session 3",
    "session": "",
-   "people": []
+   "people": [
+    {
+     "id": "name:s-nagayama",
+     "as_printed": "S. Nagayama",
+     "role": "chair"
+    }
+   ]
   },
   {
    "id": "rm2017:011",
@@ -9298,7 +9324,13 @@
    "kind": "session",
    "title": "Session 4",
    "session": "",
-   "people": []
+   "people": [
+    {
+     "id": "name:mathias-soeken",
+     "as_printed": "M. Soeken",
+     "role": "chair"
+    }
+   ]
   },
   {
    "id": "rm2017:015",
@@ -9355,7 +9387,13 @@
    "kind": "session",
    "title": "Plenary Session: Reed-Muller - Past, Present and Future",
    "session": "",
-   "people": []
+   "people": [
+    {
+     "id": "name:d-michael-miller",
+     "as_printed": "D. M. Miller",
+     "role": "chair"
+    }
+   ]
   },
   {
    "id": "rm2017:018",
@@ -9599,7 +9637,7 @@
    "id": "rm2021:001",
    "edition": 15,
    "year": 2021,
-   "kind": "paper",
+   "kind": "invited",
    "title": "The Multiplicative Complexity of Boolean Functions",
    "session": "Session I",
    "people": [
