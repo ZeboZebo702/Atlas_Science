@@ -313,7 +313,8 @@ def main():
     old = json.loads((DATA / "layout.json").read_text(encoding="utf-8")) if (DATA / "layout.json").exists() else {}
     # a new conference brings many people without a place: then place everyone again,
     # otherwise the newcomers would only be put on the outer ring
-    if sum(1 for p in people if p not in old) > 0.1 * len(people):
+    # (the "galaxies" layout has its own rule below: it keeps data/galaxies.json while homes stay the same)
+    if cfg.get("layout") != "galaxies" and sum(1 for p in people if p not in old) > 0.1 * len(people):
         recompute = True
     galaxies = links = None
     if cfg.get("layout") == "galaxies":
