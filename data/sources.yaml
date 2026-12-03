@@ -1,6 +1,6 @@
 # The combined atlas: settings, and the conference atlases it reads.
 id: atlas
-short: IWLS + IWSBP + ARITH + RM
+short: IWLS + IWSBP + ARITH + RM + DATE
 name: Atlas of Science Conferences
 edition_word: meeting
 # layout: "galaxies" puts every conference in its own part of the map (a galaxy); leave it out for one big map.
@@ -51,3 +51,5 @@ conferences:
     exchange: https://raw.githubusercontent.com/ZeboZebo702/ARITH_Atlas/main/docs/exchange.json
   - id: rm
     exchange: https://raw.githubusercontent.com/ZeboZebo702/RM_Atlas/main/docs/exchange.json
+  - id: date
+    exchange: https://raw.githubusercontent.com/ZeboZebo702/DATE_atlas/main/docs/exchange.json
