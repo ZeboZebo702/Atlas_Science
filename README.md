@@ -87,6 +87,10 @@ python3 tools/build_combined.py             # build docs/atlas.js and data/*
 python3 tools/build_combined.py --layout    # the same, with new positions for everyone
 ```
 
+## Suggestions and corrections
+
+Use the button **Suggestions & corrections** at the top of the page.
+
 ## Support the project
 
 The atlases are free and open. If they are useful to you, you can support the work of keeping them

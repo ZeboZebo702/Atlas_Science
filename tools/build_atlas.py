@@ -356,6 +356,7 @@ def main():
     is_talk = lambda it: it["kind"] in TALK_KINDS            # noqa: E731
 
     meta = {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps", "talks_note")}
+    meta.update({k: cfg[k] for k in ("contact_code",) if cfg.get(k)})   # e-mail for suggestions and corrections
     atlas = {
         "meta": meta,
         "workshops": [{"n": w["n"], "year": w["year"], "place": w["place"], "dates": w["dates"],

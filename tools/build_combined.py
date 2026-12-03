@@ -333,6 +333,7 @@ def main():
     idx = {p: i for i, p in enumerate(order)}
     meta = {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps", "talks_note")}
     meta.update({k: cfg[k] for k in ("support", "support_note") if cfg.get(k)})   # the "Support" button
+    meta.update({k: cfg[k] for k in ("contact_code",) if cfg.get(k)})   # e-mail for suggestions and corrections
     atlas = {
         "meta": meta, "conferences": conferences, "workshops": workshops,
         "papers": [{"c": it["c"], "n": it["edition"], "y": it["year"], "t": it["title"], "u": it["u"], "k": it["kind"],
