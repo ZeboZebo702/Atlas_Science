@@ -18,6 +18,13 @@ one person can be followed **across conferences**, and co-author links can be se
   The address of the page keeps the view (conference, years, chosen person), so a copied link opens the same view.
 - Search finds people by any order of name words and by initials: "Alan Mishchenko" also finds "A. Mishchenko".
 - Every circle is a person; a line joins two people who wrote a paper together.
+- The map is a **universe of galaxies**: every conference is its own galaxy, with its name written over it.
+  A person lives in the galaxy of the conference where they have most papers. Big circles are people with
+  many papers; people without co-authors sit on the outer rings. Pale lines between galaxies are joint papers
+  of people from different conferences. From far away the names of the galaxies are large; come closer and
+  they fade, and the names of the people appear.
+- Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
+  like the night sky). Until a visitor picks one, the page follows the setting of the device.
 - A person who took part in several conferences is **one** circle. Click it: the card says
   "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
 - "Colour: conference" paints every person by the conference where they have most papers;
@@ -59,6 +66,7 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
 | `data/people.csv`, `data/across.md`, `data/stats.json` | results of the build |
 | `data/layout.json` | positions of the circles (kept between builds) |
+| `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`): laid out again only when people or their home conferences change |
 | `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
 | `tools/fetch_sources.py`, `tools/build_combined.py` | the scripts; `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
 
