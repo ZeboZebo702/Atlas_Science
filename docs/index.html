@@ -112,7 +112,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .confs .row b { font-family: var(--font-display); }
 .confs .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 7px; vertical-align: 0; }
 .confs .nums { color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; margin: 1px 0 0 22px; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: center; }
-.confs .nums a { color: var(--accent); text-underline-offset: 2px; }
 .confs .nums button { font: inherit; font-size: 0.76rem; padding: 0 8px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
 .confs .nums button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 .confs .acts { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
@@ -476,14 +475,15 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     }
     const most = v => P.map((p, i) => i).filter(i => v[i] > 0).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12);
     const topP = most(tP), topC = most(tC);
+    const tops = `<h3>${L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
     const maxN = Math.max(1, ...S.map(s => s.papers));
     document.getElementById("card").innerHTML =
-      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="${esc(M.repo)}" target="_blank" rel="noopener">${esc(M.repo.replace(/^https:\/\//, ""))}</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      `<h2>${L.title}</h2>` + hlList() + (which ? tops : "") + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="${esc(M.repo)}" target="_blank" rel="noopener">${esc(M.repo.replace(/^https:\/\//, ""))}</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
       `<div class="kpis">${kpi(nPap.filter(n => n).length, L.kAuthors)}${kpi(NPAPERS, L.kPapers)}${kpi(A.edges.length, L.kLinks)}` +
       `${kpi(A.groups.length, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
       (NTALKS ? kpi(NTALKS, L.kTalks) : "") + (NSESS ? kpi(NSESS, L.kSess) : "") + `</div>` +
-      `<h3>${L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
-      `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      (which ? "" : tops) +
       `<h3>${L.sym}</h3><table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
       S.slice().sort((a, b) => b.year - a.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
@@ -583,8 +583,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         `<span><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span><b>${esc(c.short)}</b> <span class="name">${esc(c.name)}</span></span></label>` +
         `<div class="nums"><span>${n.range} · ${n.eds} ${c.edition_word || Ed}${n.eds === 1 ? "" : "s"} · ${n.papers} papers · ${n.people} people</span>` +
         `<button type="button" data-cf="${x}" aria-pressed="false">only this</button>` +
-        (c.site ? `<a href="${esc(c.site)}">own atlas →</a>` : "") +
-        (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data ↗</a>` : "") + `</div></div>`;
+        `</div></div>`;
     }).join("");
     filterRows();
   }
