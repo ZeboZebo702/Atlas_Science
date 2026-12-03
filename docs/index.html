@@ -81,6 +81,10 @@ aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywh
 .muted { color: var(--muted); }
 .rev .pop .ctl { position: static; }
 .rev .pop .ctl input { min-width: 0; }
+.rev .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.rev .chips span { display: inline-flex; align-items: center; gap: 4px; padding: 2px 4px 2px 10px; border-radius: 99px; border: 1px solid var(--accent); color: var(--fg); font-size: 0.85rem; }
+.rev .chips button { font: inherit; border: 0; background: transparent; color: var(--muted); cursor: pointer; padding: 0 4px; }
+.rev .pop .go { width: 100%; background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 600; }
 .revlist { list-style: none; padding: 0; margin: 8px 0 0; }
 .revlist li { padding: 9px 0; border-top: 1px solid var(--line); }
 .revlist li:first-child { border-top: 0; }
@@ -173,11 +177,13 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <summary class="plain" id="rev-btn">🔍 Find reviewers</summary>
         <div class="pop">
           <h3>Find reviewers</h3>
-          <p>Type the name of an author, for example of a submitted paper. The atlas lists people who write on similar topics but have no joint papers with this author.</p>
+          <p>Type the authors of a paper, one by one: a name, then Enter or “Add”. One author is enough. The atlas lists people who write on similar topics but have no joint papers with any of them.</p>
           <div class="ctl">
             <input type="search" id="rev-q" list="rev-names" placeholder="Author name…" aria-label="Author name" autocomplete="off">
-            <button type="button" class="plain" id="rev-go">Find reviewers</button>
+            <button type="button" class="plain" id="rev-add">Add</button>
           </div>
+          <div class="chips" id="rev-chips"></div>
+          <button type="button" class="plain go" id="rev-go">🔍 Find reviewers</button>
           <datalist id="rev-names"></datalist>
           <p class="foot" id="rev-msg"></p>
         </div>
@@ -561,50 +567,62 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const adj = P.map(() => new Set()); A.edges.forEach(([a, b]) => { adj[a].add(b); adj[b].add(a); });
     return (REV = { vec, adj });
   }
-  function findReviewers(t0) {
-    const { vec, adj } = revData(), L = t(), me = vec[t0];
-    // steps from the author in the co-author web (1 = co-author, 2 = co-author of a co-author, ...)
-    const dist = new Map([[t0, 0]]); let ring = [t0];
+  // T: one author, or all authors of a paper (a list). A possible reviewer has no joint paper with ANY of them.
+  function findReviewers(T) {
+    T = [...new Set([].concat(T))];
+    const { vec, adj } = revData(), inT = new Set(T), names = T.map(a => esc(P[a].name));
+    const nameList = names.length > 2 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names.join(" and ");
+    // the topic of the paper: the words of all its authors' titles together
+    const me = new Map(); T.forEach(a => vec[a].forEach((x, w) => me.set(w, (me.get(w) || 0) + x)));
+    let n = 0; me.forEach(x => { n += x * x; }); n = Math.sqrt(n) || 1; me.forEach((x, w) => me.set(w, x / n));
+    // steps from the nearest of the authors in the co-author web (1 = co-author, 2 = co-author of a co-author, ...)
+    const dist = new Map(T.map(a => [a, 0])); let ring = [...T];
     while (ring.length) { const nx = []; ring.forEach(a => adj[a].forEach(b => { if (!dist.has(b)) { dist.set(b, dist.get(a) + 1); nx.push(b); } })); ring = nx; }
+    const coOf = new Set(); T.forEach(a => adj[a].forEach(c => { if (!inT.has(c)) coOf.add(c); }));
     const rows = [];
     P.forEach((p, j) => {
-      if (j === t0 || !nPap[j] || dist.get(j) === 1 || !p.p.some(k => !isTalk(k) && cfOn(PP[k]))) return;
+      if (inT.has(j) || !nPap[j] || dist.get(j) === 1 || !p.p.some(k => !isTalk(k) && cfOn(PP[k]))) return;
       let sim = 0; const share = [];
       vec[j].forEach((x, w) => { const y = me.get(w); if (y) { sim += x * y; share.push([w, x * y]); } });
       if (sim <= 0) return;
-      const common = [...adj[t0]].filter(c => adj[j].has(c));
+      // shared co-authors, author by author
+      const common = T.map(a => [a, [...adj[a]].filter(c => adj[j].has(c) && !inT.has(c))]).filter(z => z[1].length);
+      const nCommon = new Set(common.flatMap(z => z[1])).size;
       // more papers = more experience; a long pause since the last paper = probably no longer active
       const last = Math.max(...p.p.filter(k => !isTalk(k)).map(k => PP[k].y));
       const exp = nPap[j] / (nPap[j] + 2), rec = 1 / (1 + Math.max(0, Y1 - last - 5) / 10);
-      rows.push({ j, sim, score: sim * exp * rec / (1 + common.length), common, d: dist.get(j),
+      rows.push({ j, sim, score: sim * exp * rec / (1 + nCommon), common, nCommon, d: dist.get(j),
                   words: share.sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]) });
     });
     rows.sort((a, b) => b.score - a.score || P[a.j].name.localeCompare(P[b.j].name));
-    const top = rows.slice(0, 20), best = top.length ? top[0].sim : 1, nCo = adj[t0].size;
+    const top = rows.slice(0, 20), best = top.length ? top[0].sim : 1, nCo = coOf.size, many = T.length > 1;
     const confsOf = j => ABC.map(x => [CONFS[x].short, P[j].p.filter(k => !isTalk(k) && (PP[k].c || 0) === x).length]).filter(z => z[1]);
     const lastYear = j => Math.max(...P[j].p.filter(k => !isTalk(k)).map(k => PP[k].y));
+    const go = c => `<a href="#" data-go="${c}">${esc(P[c].name)}</a>`;
     const note = r => r.common.length
-      ? `<p class="note warn">No joint papers, but ${r.common.length} shared co-author${r.common.length > 1 ? "s" : ""}: ` +
-        r.common.map(c => `<a href="#" data-go="${c}">${esc(P[c].name)}</a>`).join(", ") + `</p>`
-      : `<p class="note ok">No joint papers and no shared co-authors` +
+      ? `<p class="note warn">No joint papers${many ? " with any of them" : ""}, but ${r.nCommon} shared co-author${r.nCommon > 1 ? "s" : ""}: ` +
+        r.common.map(([a, cs]) => (many ? `with ${esc(P[a].name)}: ` : "") + cs.map(go).join(", ")).join("; ") + `</p>`
+      : `<p class="note ok">No joint papers and no shared co-authors${many ? " with any of them" : ""}` +
         (r.d ? ` (${r.d} steps apart in the co-author web)` : ` (not linked at all in the co-author web)`) + `</p>`;
+    const noPap = T.filter(a => !nPap[a]);
     document.getElementById("card").innerHTML =
-      `<div class="eyebrow">Find reviewers</div><h2>Possible reviewers for ${esc(P[t0].name)}</h2>` +
-      `<p class="muted">People who write on similar topics (judged by the words of paper titles) and have no joint papers with ` +
-      `${esc(P[t0].name)}. ${nCo ? `${nCo} co-author${nCo > 1 ? "s were" : " was"} left out. ` : ""}People with many papers and recent papers come first; people with shared co-authors are lower in the list. ` +
+      `<div class="eyebrow">Find reviewers</div><h2>Possible reviewers for ${nameList}</h2>` +
+      `<p class="muted">People who write on similar topics (judged by the words of paper titles${many ? " of all these authors together" : ""}) and have no joint papers with ` +
+      `${many ? "any of these authors" : names[0]}. ${nCo ? `${nCo} co-author${nCo > 1 ? "s were" : " was"} left out. ` : ""}People with many papers and recent papers come first; people with shared co-authors are lower in the list. ` +
       `${allOn() ? "" : "Only the ticked conferences are searched. "}This is a first version: please check every name before you invite anyone.</p>` +
+      (noPap.length ? `<p class="muted">No papers in this atlas: ${noPap.map(a => esc(P[a].name)).join(", ")}.</p>` : "") +
       (top.length ? `<ul class="revlist">${top.map(r => `<li><div class="who"><a href="#" data-go="${r.j}">${esc(P[r.j].name)}</a>` +
         `<span class="score"><span class="bar" style="width:${Math.max(4, Math.round(48 * r.sim / best))}px"></span> topic match ${Math.round(100 * r.sim)}%</span></div>` +
         note(r) +
         `<p class="meta">Similar topic: ${r.words.map(esc).join(", ")} · ${nPap[r.j]} paper${nPap[r.j] > 1 ? "s" : ""}` +
         `${MULTI ? " (" + confsOf(r.j).map(z => `${esc(z[0])} ${z[1]}`).join(" · ") + ")" : ""} · latest ${lastYear(r.j)}</p></li>`).join("")}</ul>`
-        : `<p>No one with a similar topic was found${nPap[t0] ? "" : `: ${esc(P[t0].name)} has no papers in this atlas`}.</p>`) +
-      `<button type="button" class="revbtn" data-go="${t0}">← Back to ${esc(P[t0].name)}</button>`;
+        : `<p>No one with a similar topic was found.</p>`) +
+      T.map(a => `<button type="button" class="revbtn" data-go="${a}">← ${esc(P[a].name)}</button>`).join(" ");
     document.getElementById("card").scrollTop = 0;
-    // on the map: the author in the middle, the possible reviewers on a ring around (co-authors fade)
-    focus = t0; focusSet = new Set([t0, ...top.map(r => r.j)]); revMode = true;
+    // on the map: the (first) author in the middle, the other authors and the possible reviewers on a ring around
+    focus = T[0]; focusSet = new Set([...T, ...top.map(r => r.j)]); revMode = true;
     paint(); net.unselectAll();
-    if (nodes.get(t0)) fitFocus();
+    if (nodes.get(T[0])) fitFocus();
   }
   // With "Bright" on: the list of the bright people, most active first.
   const HL_COUNT = {
@@ -800,20 +818,37 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         .sort((a, b) => a[1].localeCompare(b[1])).map(([, n]) => `<option value="${esc(n)}">`).join("");
       q.focus();
     });
-    const go = () => {
-      const f = fold(q.value.trim()); if (!f) return;
-      const qw = words(f);
+    // the chosen authors (a paper can have several); a name is matched like in the search box
+    const chosen = [];
+    const find = text => { const f = fold(text.trim()); if (!f) return -1; const qw = words(f);
       const score = i => { const ns = [P[i].name].concat(P[i].al).map(fold);
         if (ns.includes(f)) return 3; if (ns.some(n => n.startsWith(f))) return 2;
         return ns.some(n => qw.every(w => words(n).some(x => x.startsWith(w)))) ? 1 : 0; };
       const hits = P.map((p, i) => [i, nPap[i] ? score(i) : 0]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || nPap[b[0]] - nPap[a[0]]);
-      if (!hits.length) { msg.textContent = "No author with this name in the atlas."; return; }
-      msg.textContent = "";
-      findReviewers(hits[0][0]);
+      return hits.length ? hits[0][0] : -1; };
+    const chips = () => { document.getElementById("rev-chips").innerHTML = chosen.map((i, k) =>
+      `<span>${esc(P[i].name)}<button type="button" data-unchip="${k}" aria-label="Remove ${esc(P[i].name)}">×</button></span>`).join(""); };
+    // add what is typed; several names can be pasted at once, separated by ";" "," or new lines
+    const add = () => {
+      const parts = q.value.split(/[;,\n]+/).map(x => x.trim()).filter(Boolean), miss = [];
+      parts.forEach(x => { const i = find(x); if (i < 0) miss.push(x); else if (!chosen.includes(i)) chosen.push(i); });
+      q.value = ""; chips();
+      msg.textContent = miss.length ? `Not found in the atlas: ${miss.join("; ")}` : "";
+      return !miss.length;
+    };
+    const go = () => {
+      if (q.value.trim() && !add()) return;
+      if (!chosen.length) { msg.textContent = "Type at least one author."; return; }
+      findReviewers(chosen.slice());
       rev.open = false;
     };
+    document.getElementById("rev-add").addEventListener("click", () => { add(); q.focus(); });
     document.getElementById("rev-go").addEventListener("click", go);
-    q.addEventListener("keydown", ev => { if (ev.key === "Enter") go(); });
+    document.getElementById("rev-chips").addEventListener("click", ev => {
+      const b = ev.target.closest("[data-unchip]"); if (!b) return;
+      ev.stopPropagation(); chosen.splice(+b.getAttribute("data-unchip"), 1); chips();
+    });
+    q.addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); q.value.trim() ? add() : go(); } });
     document.addEventListener("click", ev => { if (rev.open && !rev.contains(ev.target)) rev.open = false; });
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") rev.open = false; });
   }
