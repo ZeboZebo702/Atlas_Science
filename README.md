@@ -94,7 +94,7 @@ Use the button **Suggestions & corrections** at the top of the page.
 ## Support the project
 
 The atlases are free and open. If they are useful to you, you can support the work of keeping them
-complete and up to date: see the **Sponsor** button at the top of this page (when it is set up).
+complete and up to date: see the **Sponsor** button at the top of this page or the **♥ Support** button on the atlas.
 
 ## Visit counter
 
