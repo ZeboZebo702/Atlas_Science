@@ -79,6 +79,7 @@ aside h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em
 aside p { margin: 0 0 8px; }
 aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
 .muted { color: var(--muted); }
+.sup .pop p.mail { color: var(--fg); font-weight: 600; word-break: break-all; }
 .plist { list-style: none; padding: 0; margin: 0; }
 .plist li { padding: 5px 0; border-top: 1px solid var(--line); }
 .plist li:first-child { border-top: 0; }
@@ -155,6 +156,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <button type="button" class="plain" data-mode="light" title="Light view, like a printed star atlas">☉ Star Chart</button>
         <button type="button" class="plain" data-mode="dark" title="Dark view, like the night sky">✦ Galaxy</button>
       </div>
+      <details class="confs sup" id="w-msg" hidden>
+        <summary class="plain" id="msg-btn">✉ Suggestions &amp; corrections</summary>
+        <div class="pop" id="msg-pop"></div>
+      </details>
       <details class="confs sup" id="w-sup" hidden>
         <summary class="plain" id="sup-btn">♥ Support</summary>
         <div class="pop" id="sup-pop"></div>
@@ -423,6 +428,18 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   // The "universe" view of a combined atlas: every conference is a galaxy with a soft glow
   // behind its people and its name; the name is big when the whole map is seen from far away
   // and fades when you come close to read the names of the people.
+  // Show the whole map. In the universe view: exactly the galaxies of the ticked conferences, glow and name
+  // included (people of a ticked conference who live in another galaxy may then be outside the view).
+  function fitAll(opt) {
+    const gs = GAL ? GAL.filter(g => CF.has(g.c)) : [];
+    if (!gs.length) return net.fit(opt);
+    const R = g => g.r * 1.15;
+    const x0 = Math.min(...gs.map(g => g.x - R(g))), x1 = Math.max(...gs.map(g => g.x + R(g)));
+    const y0 = Math.min(...gs.map(g => g.y - R(g))), y1 = Math.max(...gs.map(g => g.y + R(g)));
+    const box = document.getElementById("net");
+    const scale = 0.96 * Math.min(box.clientWidth / (x1 - x0), box.clientHeight / (y1 - y0));
+    net.moveTo({ position: { x: (x0 + x1) / 2, y: (y0 + y1) / 2 }, scale, animation: (opt && opt.animation) || false });
+  }
   if (GAL) {
     const galColor = c => css(c < 6 ? GROUP_TOKENS[c] : "--gx");
     net.on("beforeDrawing", ctx => {
@@ -629,7 +646,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.querySelectorAll("[data-cfx]").forEach(b => { b.checked = CF.has(+b.getAttribute("data-cfx")); });
     if (MULTI) confList();
   }
-  function cfChanged() { syncCF(); paint(); net.fit(); if (focus === null) overview(); remember(); }
+  function cfChanged() { syncCF(); paint(); fitAll(); if (focus === null) overview(); remember(); }
   // The pop-up list of all conferences in this atlas: a tick box for each (show it or not), the full name,
   // years, numbers and links. It is made for many conferences: a search box, short rows, a scroll bar.
   const CSTAT = CONFS.map((c, x) => {
@@ -676,6 +693,22 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.addEventListener("click", ev => { if (sup.open && !sup.contains(ev.target)) sup.open = false; });
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") sup.open = false; });
   }
+  // "Suggestions & corrections": the e-mail address is kept coded (meta.contact_code) and is put together
+  // only when the button is pressed, so that robots that collect addresses from pages do not find it.
+  if (M.contact_code) {
+    const msg = document.getElementById("w-msg");
+    msg.hidden = false;
+    msg.addEventListener("toggle", () => {
+      if (!msg.open || document.getElementById("msg-pop").childElementCount) return;
+      let addr = "";
+      try { addr = atob(M.contact_code); } catch (e) { return; }
+      document.getElementById("msg-pop").innerHTML = `<h3>Suggestions and corrections</h3>` +
+        `<p>Found a mistake, a missing paper or a missing programme? Have an idea for the atlas? Please write:</p>` +
+        `<p class="mail">${esc(addr)}</p><a href="mailto:${esc(addr)}?subject=${encodeURIComponent(MULTI ? M.name : `${M.short} atlas`)}">Write an e-mail ↗</a>`;
+    });
+    document.addEventListener("click", ev => { if (msg.open && !msg.contains(ev.target)) msg.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") msg.open = false; });
+  }
   if (MULTI) {
     confRows(); confList();
     document.getElementById("confs-q").addEventListener("input", filterRows);
@@ -697,7 +730,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.addEventListener("click", ev => { if (box.open && !box.contains(ev.target)) box.open = false; });
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") box.open = false; });
   }
-  ["y0", "y1", "big", "solo"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); net.fit(); remember(); }));
+  ["y0", "y1", "big", "solo"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); fitAll(); remember(); }));
   document.getElementById("talks").addEventListener("change", () => {
     if (focus !== null && (nPap[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
     else { setFocus(null); net.unselectAll(); paint(); overview(); }
@@ -708,14 +741,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     if (focus === null) overview();
     // zoom to the bright people, so that their names can be read
     const ids = hlSet ? [...hlSet].filter(j => nodes.get(j)) : [];
-    if (focus === null) net.fit(ids.length && ids.length < 300 ? { nodes: ids, animation: { duration: 600 } } : { animation: { duration: 600 } });
+    if (focus === null) ids.length && ids.length < 300 ? net.fit({ nodes: ids, animation: { duration: 600 } }) : fitAll({ animation: { duration: 600 } });
   });
   // ⌂ starts again: every conference, all years, nobody chosen.
   document.getElementById("home").onclick = () => {
     document.getElementById("q").value = "";
     document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
     setCF(CONFS.map((c, x) => x));
-    setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 800 } }); overview(); remember();
+    setFocus(null); net.unselectAll(); paint(); fitAll({ animation: { duration: 800 } }); overview(); remember();
   };
 
   // The address of the page remembers the view (#c=iwls,iwsbp&a=person:...): the conferences, the years
@@ -749,7 +782,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.getElementById("y0").value = y[0] || Y0; document.getElementById("y1").value = y[1] || Y1;
     const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
     if (i >= 0) choose(i);
-    else { setFocus(null); net.unselectAll(); paint(); net.fit({ animation: { duration: 600 } }); overview(); }
+    else { setFocus(null); net.unselectAll(); paint(); fitAll({ animation: { duration: 600 } }); overview(); }
     applying = false;
     backBtn();
   }
@@ -803,9 +836,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   mq.addEventListener && mq.addEventListener("change", showMode);
   showMode();
   setTexts();
-  net.fit();
+  fitAll();
   if (location.hash.length > 1) applyHash();
-  window.addEventListener("resize", () => net.fit());
+  window.addEventListener("resize", () => fitAll());
 })();
 </script>
 </body>
