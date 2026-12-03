@@ -79,6 +79,19 @@ aside h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em
 aside p { margin: 0 0 8px; }
 aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
 .muted { color: var(--muted); }
+.rev .pop .ctl { position: static; }
+.rev .pop .ctl input { min-width: 0; }
+.revlist { list-style: none; padding: 0; margin: 8px 0 0; }
+.revlist li { padding: 9px 0; border-top: 1px solid var(--line); }
+.revlist li:first-child { border-top: 0; }
+.revlist .who { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.revlist .who a { font-weight: 600; color: var(--fg); }
+.revlist .score { margin-left: auto; color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.revlist .note { font-size: 0.88rem; margin: 2px 0 0; }
+.revlist .note.ok::before { content: "✓ "; color: var(--hi); font-weight: 700; }
+.revlist .note.warn::before { content: "! "; color: var(--mid); font-weight: 700; }
+.revlist .meta { color: var(--muted); font-size: 0.8rem; margin: 2px 0 0; }
+.revbtn { font: inherit; font-size: 0.85rem; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; margin: 4px 0 8px; }
 .sup .pop p.mail { color: var(--fg); font-weight: 600; word-break: break-all; }
 .plist { list-style: none; padding: 0; margin: 0; }
 .plist li { padding: 5px 0; border-top: 1px solid var(--line); }
@@ -156,6 +169,19 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <button type="button" class="plain" data-mode="light" title="Light view, like a printed star atlas">☉ Star Chart</button>
         <button type="button" class="plain" data-mode="dark" title="Dark view, like the night sky">✦ Galaxy</button>
       </div>
+      <details class="confs sup rev" id="w-rev">
+        <summary class="plain" id="rev-btn">🔍 Find reviewers</summary>
+        <div class="pop">
+          <h3>Find reviewers</h3>
+          <p>Type the name of an author, for example of a submitted paper. The atlas lists people who write on similar topics but have no joint papers with this author.</p>
+          <div class="ctl">
+            <input type="search" id="rev-q" list="rev-names" placeholder="Author name…" aria-label="Author name" autocomplete="off">
+            <button type="button" class="plain" id="rev-go">Find reviewers</button>
+          </div>
+          <datalist id="rev-names"></datalist>
+          <p class="foot" id="rev-msg"></p>
+        </div>
+      </details>
       <details class="confs sup" id="w-msg" hidden>
         <summary class="plain" id="msg-btn">✉ Suggestions &amp; corrections</summary>
         <div class="pop" id="msg-pop"></div>
@@ -328,9 +354,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   let closeUp = false;
   // Focus: when one author is chosen, only this author and the co-authors stay bright;
   // everything else fades, so the names of other people do not cover the picture.
-  let focus = null, focusSet = null;
+  let focus = null, focusSet = null, revMode = false;   // revMode: the possible reviewers are shown around the author
   function setFocus(i) {
-    focus = i;
+    focus = i; revMode = false;
     focusSet = null;
     if (i === null || i === undefined) { focus = null; return; }
     focusSet = new Set([i]);
@@ -408,7 +434,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const er = [];
     pair.forEach((w, k) => {
       const [a, b] = k.split("-").map(Number);
-      const mine = focus !== null && (a === focus || b === focus);
+      const mine = focus !== null && !revMode && (a === focus || b === focus);
       const inner = bright(a) && bright(b);
       const cross = GAL && P[a].h !== P[b].h;
       const col = mine ? accent : inner ? (cross ? crossEdge : edge) : fadedEdge;
@@ -503,6 +529,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
       (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[1]).map(z => `<b>${esc(z[0])}</b> ${z[1]}`).join(" · ")}</p>` : "") +
+      (nPap[i] ? `<button type="button" class="revbtn" data-rev="${i}">🔍 Find reviewers for this author</button>` : "") +
       `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
       `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
       (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
@@ -510,6 +537,74 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (spoke.length ? `<h3>${L.talksH} (${spoke.length})</h3><ul class="plist">${spoke.map(k => paperLine(k, i)).join("")}</ul>` : "") +
       (chaired.length ? `<h3>${L.chairH} (${chaired.length})</h3><ul class="plist">${chaired.map(k => paperLine(k, i)).join("")}</ul>` : "") +
       (coRows ? `<h3>${L.coauthors} (${co.size})</h3><div class="links">${coRows}</div>` : "");
+  }
+  // "Find reviewers": people who write on similar topics but are far from the author in the co-author web.
+  // Topic = the words of the paper titles (common words like "a", "for", "design" are left out; a word used
+  // by few papers counts more than a word used by many). Co-authors of the author are left out; people with
+  // shared co-authors are moved down the list. First version: titles only, this atlas only.
+  const STOP = new Set(("a an the of for and or in on with to by from using based via into its their at as is are be " +
+    "new novel approach approaches method methods technique techniques design designs efficient fast high low toward towards " +
+    "analysis study use under over between some how what why can than this that these two three one non").split(" "));
+  const stem = w => w.length > 4 && w.endsWith("ies") ? w.slice(0, -3) + "y" : w.length > 3 && w.endsWith("s") && !/(ss|us|is)$/.test(w) ? w.slice(0, -1) : w;
+  let REV = null;                                 // built on first use: word weights and a vector per person
+  function revData() {
+    if (REV) return REV;
+    const pw = PP.map((p, k) => isTalk(k) ? [] : [...new Set(fold(p.t).split(/[^a-z0-9]+/)
+      .filter(w => w.length > 2 && !STOP.has(w) && !/^[0-9]+$/.test(w)).map(stem))]);
+    const df = new Map(); pw.forEach(ws => ws.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
+    const idf = w => Math.log(NPAPERS / df.get(w));
+    const vec = P.map(p => {
+      const v = new Map(); p.p.forEach(k => pw[k].forEach(w => { if (df.get(w) > 1) v.set(w, (v.get(w) || 0) + idf(w)); }));
+      let n = 0; v.forEach(x => { n += x * x; }); n = Math.sqrt(n) || 1; v.forEach((x, w) => v.set(w, x / n));
+      return v;
+    });
+    const adj = P.map(() => new Set()); A.edges.forEach(([a, b]) => { adj[a].add(b); adj[b].add(a); });
+    return (REV = { vec, adj });
+  }
+  function findReviewers(t0) {
+    const { vec, adj } = revData(), L = t(), me = vec[t0];
+    // steps from the author in the co-author web (1 = co-author, 2 = co-author of a co-author, ...)
+    const dist = new Map([[t0, 0]]); let ring = [t0];
+    while (ring.length) { const nx = []; ring.forEach(a => adj[a].forEach(b => { if (!dist.has(b)) { dist.set(b, dist.get(a) + 1); nx.push(b); } })); ring = nx; }
+    const rows = [];
+    P.forEach((p, j) => {
+      if (j === t0 || !nPap[j] || dist.get(j) === 1 || !p.p.some(k => !isTalk(k) && cfOn(PP[k]))) return;
+      let sim = 0; const share = [];
+      vec[j].forEach((x, w) => { const y = me.get(w); if (y) { sim += x * y; share.push([w, x * y]); } });
+      if (sim <= 0) return;
+      const common = [...adj[t0]].filter(c => adj[j].has(c));
+      // more papers = more experience; a long pause since the last paper = probably no longer active
+      const last = Math.max(...p.p.filter(k => !isTalk(k)).map(k => PP[k].y));
+      const exp = nPap[j] / (nPap[j] + 2), rec = 1 / (1 + Math.max(0, Y1 - last - 5) / 10);
+      rows.push({ j, sim, score: sim * exp * rec / (1 + common.length), common, d: dist.get(j),
+                  words: share.sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]) });
+    });
+    rows.sort((a, b) => b.score - a.score || P[a.j].name.localeCompare(P[b.j].name));
+    const top = rows.slice(0, 20), best = top.length ? top[0].sim : 1, nCo = adj[t0].size;
+    const confsOf = j => ABC.map(x => [CONFS[x].short, P[j].p.filter(k => !isTalk(k) && (PP[k].c || 0) === x).length]).filter(z => z[1]);
+    const lastYear = j => Math.max(...P[j].p.filter(k => !isTalk(k)).map(k => PP[k].y));
+    const note = r => r.common.length
+      ? `<p class="note warn">No joint papers, but ${r.common.length} shared co-author${r.common.length > 1 ? "s" : ""}: ` +
+        r.common.map(c => `<a href="#" data-go="${c}">${esc(P[c].name)}</a>`).join(", ") + `</p>`
+      : `<p class="note ok">No joint papers and no shared co-authors` +
+        (r.d ? ` (${r.d} steps apart in the co-author web)` : ` (not linked at all in the co-author web)`) + `</p>`;
+    document.getElementById("card").innerHTML =
+      `<div class="eyebrow">Find reviewers</div><h2>Possible reviewers for ${esc(P[t0].name)}</h2>` +
+      `<p class="muted">People who write on similar topics (judged by the words of paper titles) and have no joint papers with ` +
+      `${esc(P[t0].name)}. ${nCo ? `${nCo} co-author${nCo > 1 ? "s were" : " was"} left out. ` : ""}People with many papers and recent papers come first; people with shared co-authors are lower in the list. ` +
+      `${allOn() ? "" : "Only the ticked conferences are searched. "}This is a first version: please check every name before you invite anyone.</p>` +
+      (top.length ? `<ul class="revlist">${top.map(r => `<li><div class="who"><a href="#" data-go="${r.j}">${esc(P[r.j].name)}</a>` +
+        `<span class="score"><span class="bar" style="width:${Math.max(4, Math.round(48 * r.sim / best))}px"></span> topic match ${Math.round(100 * r.sim)}%</span></div>` +
+        note(r) +
+        `<p class="meta">Similar topic: ${r.words.map(esc).join(", ")} · ${nPap[r.j]} paper${nPap[r.j] > 1 ? "s" : ""}` +
+        `${MULTI ? " (" + confsOf(r.j).map(z => `${esc(z[0])} ${z[1]}`).join(" · ") + ")" : ""} · latest ${lastYear(r.j)}</p></li>`).join("")}</ul>`
+        : `<p>No one with a similar topic was found${nPap[t0] ? "" : `: ${esc(P[t0].name)} has no papers in this atlas`}.</p>`) +
+      `<button type="button" class="revbtn" data-go="${t0}">← Back to ${esc(P[t0].name)}</button>`;
+    document.getElementById("card").scrollTop = 0;
+    // on the map: the author in the middle, the possible reviewers on a ring around (co-authors fade)
+    focus = t0; focusSet = new Set([t0, ...top.map(r => r.j)]); revMode = true;
+    paint(); net.unselectAll();
+    if (nodes.get(t0)) fitFocus();
   }
   // With "Bright" on: the list of the bright people, most active first.
   const HL_COUNT = {
@@ -584,6 +679,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("");
   }
   document.getElementById("card").addEventListener("click", ev => {
+    const rv = ev.target.closest("[data-rev]");
+    if (rv) { findReviewers(+rv.getAttribute("data-rev")); return; }
     const b = ev.target.closest("[data-go]"); if (!b) return;
     ev.preventDefault();
     const i = +b.getAttribute("data-go");
@@ -692,6 +789,33 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     sup.hidden = false;
     document.addEventListener("click", ev => { if (sup.open && !sup.contains(ev.target)) sup.open = false; });
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") sup.open = false; });
+  }
+  // "Find reviewers" pop-up: type a name (the list suggests names), press the button.
+  {
+    const rev = document.getElementById("w-rev"), q = document.getElementById("rev-q"), msg = document.getElementById("rev-msg");
+    rev.addEventListener("toggle", () => {
+      if (!rev.open) return;
+      const dl = document.getElementById("rev-names");
+      if (!dl.childElementCount) dl.innerHTML = P.map((p, i) => [i, p.name]).filter(([i]) => nPap[i])
+        .sort((a, b) => a[1].localeCompare(b[1])).map(([, n]) => `<option value="${esc(n)}">`).join("");
+      q.focus();
+    });
+    const go = () => {
+      const f = fold(q.value.trim()); if (!f) return;
+      const qw = words(f);
+      const score = i => { const ns = [P[i].name].concat(P[i].al).map(fold);
+        if (ns.includes(f)) return 3; if (ns.some(n => n.startsWith(f))) return 2;
+        return ns.some(n => qw.every(w => words(n).some(x => x.startsWith(w)))) ? 1 : 0; };
+      const hits = P.map((p, i) => [i, nPap[i] ? score(i) : 0]).filter(x => x[1]).sort((a, b) => b[1] - a[1] || nPap[b[0]] - nPap[a[0]]);
+      if (!hits.length) { msg.textContent = "No author with this name in the atlas."; return; }
+      msg.textContent = "";
+      findReviewers(hits[0][0]);
+      rev.open = false;
+    };
+    document.getElementById("rev-go").addEventListener("click", go);
+    q.addEventListener("keydown", ev => { if (ev.key === "Enter") go(); });
+    document.addEventListener("click", ev => { if (rev.open && !rev.contains(ev.target)) rev.open = false; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") rev.open = false; });
   }
   // "Suggestions & corrections": the e-mail address is kept coded (meta.contact_code) and is put together
   // only when the button is pressed, so that robots that collect addresses from pages do not find it.
