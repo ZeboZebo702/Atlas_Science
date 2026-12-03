@@ -217,7 +217,6 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
           whyText: {},
           intro: M.intro,
           gaps: M.gaps,
-          about: "How it is made, the data files and how to correct a name: ",
           kAuthors: "authors", kPapers: "papers", kLinks: "co-author links", nums: "Numbers", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
           top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
           missing: "programme not found yet", upcoming: "upcoming", matches: "Matches",
@@ -484,14 +483,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const topP = most(tP), topC = most(tC);
     const tops = `<h3>${L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
       `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
-    const kpis = (which ? `<h3>${L.nums}${which}</h3>` : "") +
+    const kpis = `<h3>${L.nums}${which}</h3>` +
       `<div class="kpis">${kpi(tP.filter(n => n).length, L.kAuthors)}${kpi(nPapers, L.kPapers)}${kpi(nLinks, L.kLinks)}` +
       `${kpi(gsize.size, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
       (nTalks ? kpi(nTalks, L.kTalks) : "") + (nSess ? kpi(nSess, L.kSess) : "") + `</div>`;
     const maxN = Math.max(1, ...S.map(s => s.papers));
     document.getElementById("card").innerHTML =
-      `<h2>${L.title}</h2>` + hlList() + (which ? kpis + tops : "") + `<p>${L.intro}</p><p class="muted">${L.gaps} ${L.about}<a href="${esc(M.repo)}" target="_blank" rel="noopener">${esc(M.repo.replace(/^https:\/\//, ""))}</a>.</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
-      (which ? "" : kpis + tops) +
+      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      kpis + tops +
       `<h3>${L.sym}${which}</h3><table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th><th class="num">${L.nt}</th><th></th></tr>` +
       S.slice().sort((a, b) => b.year - a.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
