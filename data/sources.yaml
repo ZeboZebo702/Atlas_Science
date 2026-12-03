@@ -19,6 +19,18 @@ talks_note: >-
   the chair of every session. They are shown with a label and counted apart; turn them off with the box
   “talks, panels and session chairs”. A dashed line means a joint talk, not a joint paper.
 
+# The "Support" button at the top of the page: the ways to support the atlas.
+support_note: >-
+  The atlas is free and open. If it is useful to you, you can support the work of keeping it complete
+  and up to date.
+support:
+  - name: Buy Me a Coffee
+    url: https://buymeacoffee.com/zebozebo702
+  - name: PayPal
+    url: https://paypal.me/TwoHandsArmy
+  - name: Card (Stripe)
+    url: https://donate.stripe.com/28E9ATeowdhlbVy6jn6sw00
+
 # Each conference atlas publishes docs/exchange.json (format: CONFERENCE-ATLAS.md).
 # tools/fetch_sources.py copies it to sources/<id>.json.
 # - exchange: the address of the file. A private repository can be read too, when the secret
