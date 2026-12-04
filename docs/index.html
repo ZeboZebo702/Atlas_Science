@@ -677,7 +677,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         // the number of links next to each bridge, in the gap between the two galaxies; the strongest
         // bridges first, and a number that would cover another one is left out
         if (fade > 0) {
-          const fs = (Math.min(innerWidth, innerHeight) < 700 ? 10 : 12) / scB;
+          const fs = (Math.min(innerWidth, innerHeight) < 700 ? 9 : 12) / scB;
           // the names of the galaxies (and their "... people" line) are taken first, so numbers do not cover them
           const placed = GAL.filter(g => CF.has(g.c)).map(g => {
             const px = Math.max(9, Math.min(22, g.r * scB * 0.45)) / scB;
@@ -690,24 +690,19 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
             const a = byC.get(ca), b = byC.get(cb);
             if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
             const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
-            const txt = `${w.toLocaleString("en")} link${w > 1 ? "s" : ""}`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
+            const pairName = [CONFS[ca].short, CONFS[cb].short].sort((u, v) => u.localeCompare(v)).join("–");
+            const txt = `${w.toLocaleString("en")} link${w > 1 ? "s" : ""} (${pairName})`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
             // in the gap between the two galaxies (its middle if possible), not inside a third galaxy
             // (there it would seem to belong to that one) and not on top of another number
             const ux = dx / d, uy = dy / d, ax = a.x + ux * a.r, ay = a.y + uy * a.r, len = Math.max(0, d - a.r - b.r);
             let at = null;
-            for (const f of [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8]) {
-              const x = len ? ax + ux * len * f : (a.x + b.x) / 2, y = len ? ay + uy * len * f : (a.y + b.y) / 2;
-              if (GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 1.05 + hw)) continue;
-              if (placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh)) continue;
-              at = [x, y]; break;
-            }
-            // no room in the gap: anywhere on the band, away from third galaxies
-            if (!at) for (const f of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74]) {
-              const x = a.x + dx * f, y = a.y + dy * f;
-              if (GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 1.05 + hw)) continue;
-              if (placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh)) continue;
-              at = [x, y]; break;
-            }
+            const clear = (x, y) => !GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 0.85)
+              && !placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh);
+            // first in the gap between the two galaxies (its middle first), then anywhere on the band
+            const cands = [];
+            [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8].forEach(f => cands.push(len ? [ax + ux * len * f, ay + uy * len * f] : [(a.x + b.x) / 2, (a.y + b.y) / 2]));
+            for (let f = 0.5, st = 0.04; f > 0.1; f -= st) { cands.push([a.x + dx * f, a.y + dy * f], [a.x + dx * (1 - f), a.y + dy * (1 - f)]); }
+            for (const [x, y] of cands) if (clear(x, y)) { at = [x, y]; break; }
             if (!at) return;
             const [x, y] = at;
             placed.push([x, y, hw]);
