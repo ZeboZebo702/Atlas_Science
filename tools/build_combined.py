@@ -81,6 +81,26 @@ def galaxy_layout(people, edges, home, nconf):
                 f[b][0] += dx / d * m; f[b][1] += dy / d * m
         for c in gs:
             centre[c][0] += 0.5 * f[c][0]; centre[c][1] += 0.5 * f[c][1]
+    # The pull of tied galaxies can win over the push, and then galaxies lie on top of each other.
+    # So finish with pushes only, until no two galaxies (with the glow the page draws, 1.15 x radius) overlap.
+    # The smaller galaxy moves more, so the big ones stay where the ties put them.
+    for step in range(5000):
+        moved = False
+        for i, a in enumerate(gs):
+            for b in gs[i + 1:]:
+                dx, dy = centre[b][0] - centre[a][0], centre[b][1] - centre[a][1]
+                d = math.hypot(dx, dy)
+                need = 1.15 * (size[a] + size[b]) + gap
+                if d >= need:
+                    continue
+                if d < 1e-6:
+                    dx, dy, d = 1.0, 0.0, 1.0
+                m, wa = need - d + 1, size[b] ** 2 / (size[a] ** 2 + size[b] ** 2)
+                centre[a][0] -= dx / d * m * wa; centre[a][1] -= dy / d * m * wa
+                centre[b][0] += dx / d * m * (1 - wa); centre[b][1] += dy / d * m * (1 - wa)
+                moved = True
+        if not moved:
+            break
     for c in gs:
         for p, (x, y) in local[c].items():
             pos[p] = [round(centre[c][0] + x, 1), round(centre[c][1] + y, 1)]
