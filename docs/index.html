@@ -402,6 +402,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const LOD = !!GAL;
   const NEAR = 0.2;                                         // zoom from which real circles are drawn
   const NMAX = Math.min(innerWidth, innerHeight) < 700 ? 900 : 2500;
+  const BRIDGE_T0 = 0.05, BRIDGE_T1 = 0.14;                // zoom where bridges give way to the real lines
+  let CROSS = new Float32Array(0), CROSS_MID = CROSS;       // lines between people of two galaxies: x0 y0 x1 y1 ...
+  const CROSS_TOP = 150;
   let VIS = null, look = null, lastView = "", fitted = false, adj = null, drawn = new Set(), drawnE = new Set(), capHit = false, dust = [];
   // after every move or zoom: which people are in view now (a short pause first, so a quick pinch is not slowed)
   let lodT = null;
@@ -527,6 +530,28 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     };
     setTimeout(one, 0);
   }
+  // The middle-view lines between galaxies, drawn once into an image of the whole universe (a picture
+  // is redrawn on every move in no time; thousands of long lines are not).
+  let crossImg = null;
+  function makeCrossImg() {
+    crossImg = null;
+    const gs = GAL.filter(g => CF.has(g.c));
+    if (!CROSS_MID.length || !gs.length) return;
+    const x0 = Math.min(...GAL.map(g => g.x - g.r)), x1 = Math.max(...GAL.map(g => g.x + g.r));
+    const y0 = Math.min(...GAL.map(g => g.y - g.r)), y1 = Math.max(...GAL.map(g => g.y + g.r));
+    const k = 2048 / Math.max(x1 - x0, y1 - y0), cv = document.createElement("canvas");
+    cv.width = Math.ceil((x1 - x0) * k); cv.height = Math.ceil((y1 - y0) * k);
+    const c = cv.getContext("2d");
+    c.strokeStyle = look.crossEdge; c.globalAlpha = 0.9; c.lineWidth = 1;
+    for (let s = 0; s < CROSS_MID.length; s += 800) {
+      c.beginPath();
+      for (let j = s; j < Math.min(CROSS_MID.length, s + 800); j += 4) {
+        c.moveTo((CROSS_MID[j] - x0) * k, (CROSS_MID[j + 1] - y0) * k); c.lineTo((CROSS_MID[j + 2] - x0) * k, (CROSS_MID[j + 3] - y0) * k);
+      }
+      c.stroke();
+    }
+    crossImg = { cv, x0, y0, w: x1 - x0, h: y1 - y0 };
+  }
   function paint() {
     const mode = document.getElementById("color").value;
     VIS = visible();
@@ -556,6 +581,22 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     adj = new Map();
     pair.forEach((w, k) => { const [a, b] = k.split("-").map(Number);
       (adj.get(a) || adj.set(a, []).get(a)).push(k); (adj.get(b) || adj.set(b, []).get(b)).push(k); });
+    if (LOD) {
+      // all lines between two galaxies (for the close view), and for the middle view only the strongest
+      // CROSS_TOP of each pair of galaxies (more joint papers, then more active people first): tens of
+      // thousands of long lines would make every move slow, and from there they merge into one band anyway
+      const cr = [], byPair = new Map();
+      pair.forEach((w, k) => { const [a, b] = k.split("-").map(Number);
+        if (P[a].h === P[b].h) return;
+        cr.push(P[a].x, P[a].y, P[b].x, P[b].y);
+        const pk = Math.min(P[a].h, P[b].h) + "-" + Math.max(P[a].h, P[b].h);
+        (byPair.get(pk) || byPair.set(pk, []).get(pk)).push([w * 1000 + P[a].p.length + P[b].p.length, a, b]); });
+      CROSS = Float32Array.from(cr);
+      const top = [];
+      byPair.forEach(l => l.sort((u, v) => v[0] - u[0]).slice(0, CROSS_TOP).forEach(([, a, b]) => top.push(P[a].x, P[a].y, P[b].x, P[b].y)));
+      CROSS_MID = Float32Array.from(top);
+      makeCrossImg();
+    }
     nodes.clear(); edges.clear(); drawn = new Set(); drawnE = new Set();
     syncDrawn();
     makeDust();
@@ -592,9 +633,36 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       // Bright from far away, pale when you come close to read the names. The numbers are already in the
       // atlas file (galaxy_links), so this costs no extra loading.
       {
-        const scB = net.getScale(), fade = scB < NEAR ? 1 : 0.3, byC = new Map(GAL.map(g => [g.c, g]));
+        // From far away: bridges. Coming closer, each bridge fades out and the real lines between the
+        // people of the two galaxies (who wrote a paper together) fade in. t: 0 = far, 1 = close.
+        const scB = net.getScale(), t = Math.max(0, Math.min(1, (scB - BRIDGE_T0) / (BRIDGE_T1 - BRIDGE_T0)));
+        const fade = 1 - t, byC = new Map(GAL.map(g => [g.c, g]));
+        if (t > 0 && scB < NEAR && crossImg) {
+          ctx.save(); ctx.globalAlpha = t * (focusSet ? 0.45 : 1);
+          ctx.drawImage(crossImg.cv, crossImg.x0, crossImg.y0, crossImg.w, crossImg.h);
+          ctx.restore();
+        }
+        if (t > 0 && scB >= NEAR && CROSS.length) {
+          const near = true, L = CROSS;
+          const box = document.getElementById("net");
+          const lo = net.DOMtoCanvas({ x: 0, y: 0 }), hi = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
+          ctx.save(); ctx.globalAlpha = t * (focusSet ? 0.3 : 0.8); ctx.strokeStyle = look.crossEdge;
+          ctx.lineWidth = 1.2 / scB;
+          let n = 0; ctx.beginPath();
+          const inV = (x, y) => x >= lo.x && x <= hi.x && y >= lo.y && y <= hi.y;
+          for (let k = 0; k < L.length; k += 4) {
+            const x0 = L[k], y0 = L[k + 1], x1 = L[k + 2], y1 = L[k + 3];
+            // only the lines that pass through the view; close up, only those that start or end in it
+            if (Math.max(x0, x1) < lo.x || Math.min(x0, x1) > hi.x || Math.max(y0, y1) < lo.y || Math.min(y0, y1) > hi.y) continue;
+            if (near && !inV(x0, y0) && !inV(x1, y1)) continue;
+            ctx.moveTo(x0, y0); ctx.lineTo(x1, y1);
+            // many short paths: one huge path of crossing lines is very slow to draw
+            if (++n % 200 === 0) { ctx.stroke(); ctx.beginPath(); }
+          }
+          ctx.stroke(); ctx.restore();
+        }
         ctx.save(); ctx.lineCap = "round";
-        (A.galaxy_links || []).forEach(([ca, cb, w]) => {
+        if (fade > 0) (A.galaxy_links || []).forEach(([ca, cb, w]) => {
           const a = byC.get(ca), b = byC.get(cb);
           if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
           const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
@@ -606,6 +674,46 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
           ctx.lineWidth = (0.8 + 1.5 * Math.log10(1 + w)) / scB;
           ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
         });
+        // the number of links next to each bridge, in the gap between the two galaxies; the strongest
+        // bridges first, and a number that would cover another one is left out
+        if (fade > 0) {
+          const fs = (Math.min(innerWidth, innerHeight) < 700 ? 10 : 12) / scB;
+          // the names of the galaxies (and their "... people" line) are taken first, so numbers do not cover them
+          const placed = GAL.filter(g => CF.has(g.c)).map(g => {
+            const px = Math.max(9, Math.min(22, g.r * scB * 0.45)) / scB;
+            return [g.x, g.y - g.r * 0.92 + px * 0.9, CONFS[g.c].short.length * px * 0.4 + 30 / scB, px * 1.6];
+          });
+          ctx.globalAlpha = fade; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          ctx.font = `600 ${fs}px Instrument Sans, system-ui, sans-serif`;
+          ctx.lineWidth = 4 / scB; ctx.strokeStyle = css("--surface"); ctx.fillStyle = css("--muted");
+          (A.galaxy_links || []).slice().sort((u, v) => v[2] - u[2]).forEach(([ca, cb, w]) => {
+            const a = byC.get(ca), b = byC.get(cb);
+            if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
+            const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
+            const txt = `${w.toLocaleString("en")} link${w > 1 ? "s" : ""}`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
+            // in the gap between the two galaxies (its middle if possible), not inside a third galaxy
+            // (there it would seem to belong to that one) and not on top of another number
+            const ux = dx / d, uy = dy / d, ax = a.x + ux * a.r, ay = a.y + uy * a.r, len = Math.max(0, d - a.r - b.r);
+            let at = null;
+            for (const f of [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8]) {
+              const x = len ? ax + ux * len * f : (a.x + b.x) / 2, y = len ? ay + uy * len * f : (a.y + b.y) / 2;
+              if (GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 1.05 + hw)) continue;
+              if (placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh)) continue;
+              at = [x, y]; break;
+            }
+            // no room in the gap: anywhere on the band, away from third galaxies
+            if (!at) for (const f of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74]) {
+              const x = a.x + dx * f, y = a.y + dy * f;
+              if (GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 1.05 + hw)) continue;
+              if (placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh)) continue;
+              at = [x, y]; break;
+            }
+            if (!at) return;
+            const [x, y] = at;
+            placed.push([x, y, hw]);
+            ctx.strokeText(txt, x, y); ctx.fillText(txt, x, y);
+          });
+        }
         ctx.restore();
       }
       GAL.forEach(g => {
