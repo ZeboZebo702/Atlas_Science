@@ -405,6 +405,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const BRIDGE_T0 = 0.05, BRIDGE_T1 = 0.14;                // zoom where bridges give way to the real lines
   let CROSS = new Float32Array(0), CROSS_MID = CROSS;       // lines between people of two galaxies: x0 y0 x1 y1 ...
   const CROSS_TOP = 150;
+  let SHARED = [];                                          // bridges: [conference, conference, people in both]
   let VIS = null, look = null, lastView = "", fitted = false, adj = null, drawn = new Set(), drawnE = new Set(), capHit = false, dust = [];
   // after every move or zoom: which people are in view now (a short pause first, so a quick pinch is not slowed)
   let lodT = null;
@@ -596,6 +597,16 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       byPair.forEach(l => l.sort((u, v) => v[0] - u[0]).slice(0, CROSS_TOP).forEach(([, a, b]) => top.push(P[a].x, P[a].y, P[b].x, P[b].y)));
       CROSS_MID = Float32Array.from(top);
       makeCrossImg();
+      // the bridges: for each pair of conferences, the people who took part in both (in the years shown)
+      const sh = new Map();
+      P.forEach((p, i) => {
+        if (!showN[i]) return;
+        const cs = [...new Set(p.p.filter(k => VIS.inRange[k]).map(k => PP[k].c || 0))].sort((u, v) => u - v);
+        for (let x = 0; x < cs.length; x++) for (let z = x + 1; z < cs.length; z++) {
+          const key = cs[x] + "-" + cs[z]; sh.set(key, (sh.get(key) || 0) + 1);
+        }
+      });
+      SHARED = [...sh.entries()].map(([k, n]) => k.split("-").map(Number).concat([n]));
     }
     nodes.clear(); edges.clear(); drawn = new Set(); drawnE = new Set();
     syncDrawn();
@@ -628,10 +639,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   if (GAL) {
     const galColor = c => css(c < 6 ? GROUP_TOKENS[c] : "--gx");
     net.on("beforeDrawing", ctx => {
-      // Bridges between galaxies: one soft band for each pair of galaxies whose people wrote papers together.
-      // The more co-author links between the two, the thicker the band (log scale, so a small tie still shows).
+      // Bridges between galaxies: one soft band for each pair of conferences that share people (someone who
+      // took part in both). The more such people, the thicker the band (log scale, so a small tie still shows).
       // Bright from far away, pale when you come close to read the names. The numbers are already in the
-      // atlas file (galaxy_links), so this costs no extra loading.
+      // atlas file, so this costs no extra loading.
       {
         // From far away: bridges. Coming closer, each bridge fades out and the real lines between the
         // people of the two galaxies (who wrote a paper together) fade in. t: 0 = far, 1 = close.
@@ -662,7 +673,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
           ctx.stroke(); ctx.restore();
         }
         ctx.save(); ctx.lineCap = "round";
-        if (fade > 0) (A.galaxy_links || []).forEach(([ca, cb, w]) => {
+        if (fade > 0) SHARED.forEach(([ca, cb, w]) => {
           const a = byC.get(ca), b = byC.get(cb);
           if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
           const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
@@ -686,12 +697,12 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
           ctx.globalAlpha = fade; ctx.textAlign = "center"; ctx.textBaseline = "middle";
           ctx.font = `600 ${fs}px Instrument Sans, system-ui, sans-serif`;
           ctx.lineWidth = 4 / scB; ctx.strokeStyle = css("--surface"); ctx.fillStyle = css("--muted");
-          (A.galaxy_links || []).slice().sort((u, v) => v[2] - u[2]).forEach(([ca, cb, w]) => {
+          SHARED.slice().sort((u, v) => v[2] - u[2]).forEach(([ca, cb, w]) => {
             const a = byC.get(ca), b = byC.get(cb);
             if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
             const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
             const pairName = [CONFS[ca].short, CONFS[cb].short].sort((u, v) => u.localeCompare(v)).join("–");
-            const txt = `${w.toLocaleString("en")} link${w > 1 ? "s" : ""} (${pairName})`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
+            const txt = `${w.toLocaleString("en")} ${w > 1 ? "people" : "person"} (${pairName})`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
             // in the gap between the two galaxies (its middle if possible), not inside a third galaxy
             // (there it would seem to belong to that one) and not on top of another number
             const ux = dx / d, uy = dy / d, ax = a.x + ux * a.r, ay = a.y + uy * a.r, len = Math.max(0, d - a.r - b.r);
