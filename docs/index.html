@@ -587,6 +587,27 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   if (GAL) {
     const galColor = c => css(c < 6 ? GROUP_TOKENS[c] : "--gx");
     net.on("beforeDrawing", ctx => {
+      // Bridges between galaxies: one soft band for each pair of galaxies whose people wrote papers together.
+      // The more co-author links between the two, the thicker the band (log scale, so a small tie still shows).
+      // Bright from far away, pale when you come close to read the names. The numbers are already in the
+      // atlas file (galaxy_links), so this costs no extra loading.
+      {
+        const scB = net.getScale(), fade = scB < NEAR ? 1 : 0.3, byC = new Map(GAL.map(g => [g.c, g]));
+        ctx.save(); ctx.lineCap = "round";
+        (A.galaxy_links || []).forEach(([ca, cb, w]) => {
+          const a = byC.get(ca), b = byC.get(cb);
+          if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
+          const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
+          // from centre to centre, under the glow of the galaxies: the band shows best in the space between them
+          const x0 = a.x, y0 = a.y, x1 = b.x, y1 = b.y;
+          const g = ctx.createLinearGradient(x0 + ux * a.r, y0 + uy * a.r, x1 - ux * b.r, y1 - uy * b.r);
+          g.addColorStop(0, galColor(ca) + "66"); g.addColorStop(1, galColor(cb) + "66");
+          ctx.globalAlpha = fade; ctx.strokeStyle = g;
+          ctx.lineWidth = (0.8 + 1.5 * Math.log10(1 + w)) / scB;
+          ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+        });
+        ctx.restore();
+      }
       GAL.forEach(g => {
         if (!CF.has(g.c)) return;
         const r = g.r * 1.15, grd = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, r);
