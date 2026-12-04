@@ -12,7 +12,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | IWSBP: International Workshop on Boolean Problems (1994-2026) | [site](https://zebozebo702.github.io/IWSBP_Atlas/) · [repository](https://github.com/ZeboZebo702/IWSBP_Atlas) |
 | ARITH: IEEE Symposium on Computer Arithmetic (1969-2026) | [site](https://zebozebo702.github.io/ARITH_Atlas/) · [repository](https://github.com/ZeboZebo702/ARITH_Atlas) |
 | DATE: Design, Automation and Test in Europe (1998-2026) | [site](https://zebozebo702.github.io/DATE_atlas/) · [repository](https://github.com/ZeboZebo702/DATE_atlas) |
-| DAC: Design Automation Conference (2020-2026 so far) | [site](https://zebozebo702.github.io/DAC_atlas/) · [repository](https://github.com/ZeboZebo702/DAC_atlas) |
+| DAC: Design Automation Conference (1964-2026) | [site](https://zebozebo702.github.io/DAC_atlas/) · [repository](https://github.com/ZeboZebo702/DAC_atlas) |
 
 ## What you see
 
