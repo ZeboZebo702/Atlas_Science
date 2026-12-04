@@ -414,6 +414,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     if (focusSet) focusSet.forEach(i => { if (showN[i]) keep.add(i); });
     if (hlSet && hlSet.size <= 150) hlSet.forEach(i => { if (showN[i]) keep.add(i); });
     capHit = false;
+    // With an author (or the possible reviewers) chosen, only these people are real circles: everyone else
+    // is the faded far picture. So nothing comes and goes while the map flies to them or you move it.
+    if (focusSet) return keep;
     const sc = fitted ? scaleNow() : 0;            // before the first "show all" the zoom means nothing yet
     if (sc >= NEAR) {
       const box = document.getElementById("net");
@@ -592,7 +595,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(g.x, g.y, r, 0, 2 * Math.PI); ctx.fill();
       });
       // the far picture of the people: clear from far away, fading out when the real circles are there
-      const sc = net.getScale(), al = sc < NEAR ? 1 : capHit ? 0.5 : 0;
+      const sc = net.getScale(), al = sc < NEAR || focusSet ? 1 : capHit ? 0.5 : 0;
       // the view was moved by the page itself (no zoom event then): check which people are in view
       const vp = net.getViewPosition(), vk = sc.toFixed(4) + " " + Math.round(vp.x) + " " + Math.round(vp.y);
       if (vk !== lastView) { lastView = vk; lodLater(); }
