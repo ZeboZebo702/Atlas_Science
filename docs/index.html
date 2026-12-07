@@ -110,6 +110,8 @@ aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywh
 .plist { list-style: none; padding: 0; margin: 0; }
 .plist li { padding: 5px 0; border-top: 1px solid var(--line); }
 .plist li:first-child { border-top: 0; }
+.plist li.offcf { opacity: .5; }
+.offcf { opacity: .5; }
 .plist .yr { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); margin-right: 6px; }
 .plist .au { color: var(--muted); font-size: 0.85rem; }
 .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
@@ -284,6 +286,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
           leadNote: "First author = the first name in the list of authors: usually the person who did most of the work (some papers list their authors in the order of the alphabet).",
           role: { moderator: "panel moderator", organizer: "panel organizer", chair: "session chair" },
           papersShort: "papers", talksShort: "talks",
+          partNote: "numbers: ticked conferences (all conferences)",
           talksNote: M.talks_note,
           person: "author", participant: "participant", papers: MULTI ? "Papers" : `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
           sure: { high: "sure", medium: "check", low: "unsure" }, why: "How sure",
@@ -351,6 +354,12 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   // lists of conferences are shown in alphabetical order of their short names
   const ABC = CONFS.map((c, x) => x).sort((a, b) => CONFS[a].short.localeCompare(CONFS[b].short));
   const cfOn = x => CF.has(x.c || 0);
+  // When only some conferences are ticked, a person's numbers are shown for the ticked conferences,
+  // with all of the person's numbers in brackets: "3 (12) papers".
+  const partCf = () => MULTI && CF.size < CONFS.length;
+  const cnt = (i, f) => { const a = P[i].p.filter(f); return [partCf() ? a.filter(k => cfOn(PP[k])).length : a.length, a.length]; };
+  const both = ([s, a]) => partCf() ? `${s} (${a})` : `${a}`;
+  const isLead = i => k => !isTalk(k) && PP[k].a[0] === i;
   const allOn = () => CF.size === CONFS.length;
   const GAL = A.galaxies || null;              // the "universe" view: one galaxy per conference
   // In the universe view a person who took part in several conferences is a circle in EVERY galaxy
@@ -517,9 +526,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const [x, y] = ring.get(v) || [nX(v), nY(v)];
     const on = focusSet && !off;
     const row = { id: v, label: labelFor(i), x, y,
-      title: `${nameWith(i)} · ${nPap[i]} ${t().papersShort}` + (nPost[i] && postersOn() ? ` + ${nPost[i]} ${t().kPosters}` : "") +
-        (nTalk[i] && talksOn() ? ` + ${nTalk[i]} ${t().talksShort}` : "") + (nWork[i] ? ` · ${nLead[i]} as first author` : "") +
-        (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : ""),
+      title: `${nameWith(i)} · ${both(cnt(i, isPaper))} ${t().papersShort}` + (nPost[i] && postersOn() ? ` + ${both(cnt(i, isPoster))} ${t().kPosters}` : "") +
+        (nTalk[i] && talksOn() ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k)))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i)))} as first author` : "") +
+        (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : ""),
       borderWidth: i === focus ? 3 : 1,
       color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
       font: { color: fg, face: "Instrument Sans, system-ui, sans-serif", strokeWidth: 3, strokeColor: surface,
@@ -699,7 +708,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     physics: false,
     nodes: { shape: "dot", borderWidth: 1, scaling: { min: 5, max: 20, label: { enabled: true, min: 12, max: 24, drawThreshold: 7, maxVisible: 40 } } },
     edges: { smooth: false, scaling: { min: 2, max: 10 }, selectionWidth: 2 },
-    interaction: { hover: true, tooltipDelay: 120, hideEdgesOnDrag: true, hideEdgesOnZoom: true },
+    interaction: { dragNodes: false, hover: true, tooltipDelay: 120, hideEdgesOnDrag: true, hideEdgesOnZoom: true },
   });
   // The "universe" view of a combined atlas: every conference is a galaxy with a soft glow
   // behind its people and its name; the name is big when the whole map is seen from far away
@@ -857,7 +866,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const kind = isTalk(k) ? `<span class="pill talk">${esc(mine || t().kind[p.k] || p.k)}</span>`
       : isPoster(k) ? `<span class="pill poster">${esc(t().kind.poster)}</span>` : "";
     const first = skip !== undefined && !isTalk(k) && p.a[0] === skip && p.a.length > 1 ? `<span class="pill lead">${esc(t().leadPill)}</span>` : "";
-    return `<li><span class="yr">${yr}</span>${kind}${ttl}${first}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
+    return `<li${partCf() && !cfOn(p) ? ' class="offcf"' : ""}><span class="yr">${yr}</span>${kind}${ttl}${first}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
   }
   function show(i) {
     const p = P[i], L = t();
@@ -868,6 +877,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const spoke = talksOn() ? byNew(p.p.filter(k => isTalk(k) && !isChair(k))) : [];
     const chaired = talksOn() ? byNew(p.p.filter(isChair)) : [];
     const vars = variants(i);
+    const coSel = partCf() ? [...co.keys()].filter(j => p.p.some(k => joins(k) && cfOn(PP[k]) && PP[k].a.includes(j))).length : co.size;
+    const hd = list => partCf() ? `${list.filter(k => cfOn(PP[k])).length} (${list.length})` : `(${list.length})`;
     const coRows = [...co.entries()].sort((a, b) => b[1] - a[1] || P[a[0]].name.localeCompare(P[b[0]].name))
       .map(([j, w]) => `<button data-go="${j}"><small>${w}</small>${esc(P[j].name)}</button>`).join("");
     const ids = [];
@@ -880,17 +891,18 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (p.al.length ? `<p class="muted">${L.also}: ${p.al.map(esc).join("; ")}</p>` : "") +
       (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
-      (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[1]).map(z => `<b>${esc(z[0])}</b> ${z[1]}`).join(" · ")}</p>` : "") +
-      (nWork[i] ? `<p>${L.leadOf(nLead[i], nWork[i], nPost[i] > 0)}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
+      (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [x, CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[2]).map(z => `<span class="${CF.has(z[0]) ? "" : "offcf"}"><b>${esc(z[1])}</b> ${z[2]}</span>`).join(" · ")}</p>` : "") +
+      (partCf() ? `<p class="muted">${esc(L.partNote)}</p>` : "") +
+      (nWork[i] ? `<p>${L.leadOf(both(cnt(i, isLead(i))), both(cnt(i, k => !isTalk(k))), nPost[i] > 0)}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
       (nWork[i] ? `<button type="button" class="revbtn" data-rev="${i}">🔍 Find reviewers for this author</button>` : "") +
       `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
       `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
       (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
-      (mine.length ? `<h3>${L.papers} (${mine.length})</h3><ul class="plist">${mine.map(k => paperLine(k, i)).join("")}</ul>` : "") +
-      (posters.length ? `<h3>${L.postersH} (${posters.length})</h3><ul class="plist">${posters.map(k => paperLine(k, i)).join("")}</ul>` : "") +
-      (spoke.length ? `<h3>${L.talksH} (${spoke.length})</h3><ul class="plist">${spoke.map(k => paperLine(k, i)).join("")}</ul>` : "") +
-      (chaired.length ? `<h3>${L.chairH} (${chaired.length})</h3><ul class="plist">${chaired.map(k => paperLine(k, i)).join("")}</ul>` : "") +
-      (coRows ? `<h3>${L.coauthors} (${co.size})</h3><div class="links">${coRows}</div>` : "");
+      (mine.length ? `<h3>${L.papers} ${hd(mine)}</h3><ul class="plist">${mine.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (posters.length ? `<h3>${L.postersH} ${hd(posters)}</h3><ul class="plist">${posters.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (spoke.length ? `<h3>${L.talksH} ${hd(spoke)}</h3><ul class="plist">${spoke.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (chaired.length ? `<h3>${L.chairH} ${hd(chaired)}</h3><ul class="plist">${chaired.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      (coRows ? `<h3>${L.coauthors} ${partCf() ? `${coSel} (${co.size})` : `(${co.size})`}</h3><div class="links">${coRows}</div>` : "");
   }
   // "Find reviewers": people who write on similar topics but are far from the author in the co-author web.
   // Topic = the words of the paper titles (common words like "a", "for", "design" are left out; a word used
@@ -907,18 +919,20 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       .filter(w => w.length > 2 && !STOP.has(w) && !/^[0-9]+$/.test(w)).map(stem))]);
     const df = new Map(); pw.forEach(ws => ws.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
     const idf = w => Math.log(NPAPERS / df.get(w));
-    const vec = P.map(p => {
-      const v = new Map(); p.p.forEach(k => pw[k].forEach(w => { if (df.get(w) > 1) v.set(w, (v.get(w) || 0) + idf(w)); }));
+    // the topic of a person: the words of the titles of the given papers
+    const vecOf = ks => {
+      const v = new Map(); ks.forEach(k => pw[k].forEach(w => { if (df.get(w) > 1) v.set(w, (v.get(w) || 0) + idf(w)); }));
       let n = 0; v.forEach(x => { n += x * x; }); n = Math.sqrt(n) || 1; v.forEach((x, w) => v.set(w, x / n));
       return v;
-    });
+    };
+    const vec = P.map(p => vecOf(p.p));
     const adj = P.map(() => new Set()); A.edges.forEach(([a, b]) => { adj[a].add(b); adj[b].add(a); });
-    return (REV = { vec, adj });
+    return (REV = { vec, vecOf, adj });
   }
   // T: one author, or all authors of a paper (a list). A possible reviewer has no joint paper with ANY of them.
   function findReviewers(T) {
     T = [...new Set([].concat(T))];
-    const { vec, adj } = revData(), inT = new Set(T), names = T.map(a => esc(P[a].name));
+    const { vec, vecOf, adj } = revData(), inT = new Set(T), names = T.map(a => esc(P[a].name));
     const nameList = names.length > 2 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names.join(" and ");
     // the topic of the paper: the words of all its authors' titles together
     const me = new Map(); T.forEach(a => vec[a].forEach((x, w) => me.set(w, (me.get(w) || 0) + x)));
@@ -929,23 +943,28 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const coOf = new Set(); T.forEach(a => adj[a].forEach(c => { if (!inT.has(c)) coOf.add(c); }));
     const rows = [];
     P.forEach((p, j) => {
-      if (inT.has(j) || !nWork[j] || dist.get(j) === 1 || !p.p.some(k => !isTalk(k) && cfOn(PP[k]))) return;
+      if (inT.has(j) || !nWork[j] || dist.get(j) === 1) return;
+      // with only some conferences ticked, a possible reviewer is judged ONLY by the papers at these conferences
+      const ks = p.p.filter(k => !isTalk(k) && cfOn(PP[k]));
+      if (!ks.length) return;
+      const vj = partCf() ? vecOf(ks) : vec[j];
       let sim = 0; const share = [];
-      vec[j].forEach((x, w) => { const y = me.get(w); if (y) { sim += x * y; share.push([w, x * y]); } });
+      vj.forEach((x, w) => { const y = me.get(w); if (y) { sim += x * y; share.push([w, x * y]); } });
       if (sim <= 0) return;
       // shared co-authors, author by author
       const common = T.map(a => [a, [...adj[a]].filter(c => adj[j].has(c) && !inT.has(c))]).filter(z => z[1].length);
       const nCommon = new Set(common.flatMap(z => z[1])).size;
       // more papers = more experience; a long pause since the last paper = probably no longer active
-      const last = Math.max(...p.p.filter(k => !isTalk(k)).map(k => PP[k].y));
-      const exp = nWork[j] / (nWork[j] + 2), rec = 1 / (1 + Math.max(0, Y1 - last - 5) / 10);
+      const last = Math.max(...ks.map(k => PP[k].y));
+      const exp = ks.length / (ks.length + 2), rec = 1 / (1 + Math.max(0, Y1 - last - 5) / 10);
       rows.push({ j, sim, score: sim * exp * rec / (1 + nCommon), common, nCommon, d: dist.get(j),
                   words: share.sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]) });
     });
     rows.sort((a, b) => b.score - a.score || P[a.j].name.localeCompare(P[b.j].name));
     const top = rows.slice(0, 20), best = top.length ? top[0].sim : 1, nCo = coOf.size, many = T.length > 1;
-    const confsOf = j => ABC.map(x => [CONFS[x].short, P[j].p.filter(k => !isTalk(k) && (PP[k].c || 0) === x).length]).filter(z => z[1]);
-    const lastYear = j => Math.max(...P[j].p.filter(k => !isTalk(k)).map(k => PP[k].y));
+    const confsOf = j => ABC.filter(x => CF.has(x)).map(x => [CONFS[x].short, P[j].p.filter(k => !isTalk(k) && (PP[k].c || 0) === x).length]).filter(z => z[1]);
+    const nIn = j => P[j].p.filter(k => !isTalk(k) && cfOn(PP[k])).length;
+    const lastYear = j => Math.max(...P[j].p.filter(k => !isTalk(k) && cfOn(PP[k])).map(k => PP[k].y));
     const go = c => `<a href="#" data-go="${c}">${esc(P[c].name)}</a>`;
     const note = r => r.common.length
       ? `<p class="note warn">No joint papers${many ? " with any of them" : ""}, but ${r.nCommon} shared co-author${r.nCommon > 1 ? "s" : ""}: ` +
@@ -957,12 +976,12 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       `<div class="eyebrow">Find reviewers</div><h2>Possible reviewers for ${nameList}</h2>` +
       `<p class="muted">People who write on similar topics (judged by the words of paper titles${many ? " of all these authors together" : ""}) and have no joint papers with ` +
       `${many ? "any of these authors" : names[0]}. ${nCo ? `${nCo} co-author${nCo > 1 ? "s were" : " was"} left out. ` : ""}People with many papers and recent papers come first; people with shared co-authors are lower in the list. ` +
-      `${allOn() ? "" : "Only the ticked conferences are searched. "}This is a first version: please check every name before you invite anyone.</p>` +
+      `${allOn() ? "" : "Only the ticked conferences are searched: a possible reviewer must have papers there and is judged by these papers only (numbers: ticked conferences (all conferences)). "}This is a first version: please check every name before you invite anyone.</p>` +
       (noPap.length ? `<p class="muted">No papers in this atlas: ${noPap.map(a => esc(P[a].name)).join(", ")}.</p>` : "") +
       (top.length ? `<ul class="revlist">${top.map(r => `<li><div class="who"><a href="#" data-go="${r.j}">${esc(P[r.j].name)}</a>` +
         `<span class="score"><span class="bar" style="width:${Math.max(4, Math.round(48 * r.sim / best))}px"></span> topic match ${Math.round(100 * r.sim)}%</span></div>` +
         note(r) +
-        `<p class="meta">Similar topic: ${r.words.map(esc).join(", ")} · ${nWork[r.j]} paper${nWork[r.j] > 1 ? "s" : ""}` +
+        `<p class="meta">Similar topic: ${r.words.map(esc).join(", ")} · ${both([nIn(r.j), nWork[r.j]])} paper${nWork[r.j] > 1 ? "s" : ""}` +
         `${MULTI ? " (" + confsOf(r.j).map(z => `${esc(z[0])} ${z[1]}`).join(" · ") + ")" : ""} · latest ${lastYear(r.j)}</p></li>`).join("")}</ul>`
         : `<p>No one with a similar topic was found.</p>`) +
       T.map(a => `<button type="button" class="revbtn" data-go="${a}">← ${esc(P[a].name)}</button>`).join(" ");
@@ -1100,10 +1119,16 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     remember();
   }
   // Show the chosen author and the ring of co-authors, with room left for the names at the edge.
+  // The chosen circle must stay big enough to see and to click: with very many co-authors the map
+  // shows the author up close (MINF) and the ring of co-authors goes on beyond the edge.
+  const MINF = 0.45;
   function fitFocus() {
     const ids = [...focusSet].filter(j => nodes.get(j));
-    net.fit({ nodes: ids, animation: false, maxZoomLevel: 1.6 });
-    net.moveTo({ scale: net.getScale() * 0.85, animation: { duration: 700 } });
+    if (ids.length > 1) net.fit({ nodes: ids, animation: false, maxZoomLevel: 1.6 });
+    const s = ids.length > 1 ? net.getScale() * 0.85 : 1.2;
+    if (s < MINF && nodes.get(focus)) net.moveTo({ position: net.getPosition(focus), scale: MINF, animation: { duration: 700 } });
+    else if (ids.length > 1) net.moveTo({ scale: s, animation: { duration: 700 } });
+    else if (nodes.get(focus)) net.moveTo({ position: net.getPosition(focus), scale: s, animation: { duration: 700 } });
   }
   function clearFocus() {
     if (focus === null) return;
@@ -1360,6 +1385,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   }
   window.addEventListener("popstate", applyHash);
   document.getElementById("back").onclick = () => { if (depth() > 0) history.back(); };
+  let qT = 0;
   document.getElementById("q").addEventListener("input", ev => {
     const q = fold(ev.target.value.trim()); if (q.length < 2) return;
     const L = t();
@@ -1380,10 +1406,11 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const who = P.map((p, i) => [i, (nWork[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
       .filter(x => x[1]).sort((a, b) => b[1] - a[1] || P[b[0]].p.length - P[a[0]].p.length).slice(0, 20);
     const what = PP.map((p, k) => [k, (talksOn() || !isTalk(k)) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
+    // the map flies to the best match only when typing pauses, so it does not jump at every letter
+    clearTimeout(qT);
     if (who.length && VIS.showN[who[0][0]]) {
       const i = who[0][0];
-      setFocus(i); paint(); net.selectNodes([i]);
-      fitFocus();
+      qT = setTimeout(() => { setFocus(i); paint(); if (nodes.get(i)) { net.selectNodes([i]); fitFocus(); } }, 350);
     }
     document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3>` +
       (who.length ? `<div class="links">${who.map(([i]) => `<button data-go="${i}"><small>${P[i].p.length}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
