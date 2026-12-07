@@ -36,13 +36,13 @@ from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load
 from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
 
 
-def galaxy_layout(people, edges, home, nconf):
+def galaxy_layout(people, edges, home, nconf, ties):
     """The "universe" layout: every conference is a galaxy in its own part of the map.
 
     A person lives in the galaxy of the conference where he or she has most papers (home).
     Inside a galaxy the usual layout is used: the big group of co-authors in the middle,
     small groups and people without co-authors around it. Galaxies that share many people
-    are placed near each other; lines between galaxies are joint papers across them.
+    are placed near each other (`ties`: people who took part in both, see galaxy_ties).
     Returns the positions and, for each galaxy, its centre and radius."""
     pos, size = {}, {}
     local = {}
@@ -50,7 +50,7 @@ def galaxy_layout(people, edges, home, nconf):
         lc = one_galaxy(people, edges, home, c)
         if lc:
             local[c], size[c] = lc
-    tie = collections.Counter({(a, b): w for a, b, w in galaxy_ties(edges, home)})
+    tie = collections.Counter({(a, b): w for a, b, w in ties})
     gs = sorted(local, key=lambda c: -size[c])
     centre = {}
     # start on a spiral, the biggest galaxy in the middle, then let ties pull and sizes push
@@ -154,7 +154,7 @@ def free_spot(r, placed, ties):
     return best[1], best[2]
 
 
-def update_galaxies(people, edges, home, ids, saved):
+def update_galaxies(people, edges, home, ids, saved, ties):
     """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
 
     In simple words: when a new conference comes, only its own galaxy is laid out (this is the slow
@@ -177,7 +177,7 @@ def update_galaxies(people, edges, home, ids, saved):
     pos = {p: saved["pos"][p] for p in people if p not in moved and home[p] not in redo}
     placed = {c: {"c": c, "x": old_gal[c]["x"], "y": old_gal[c]["y"], "r": old_gal[c]["r"]}
               for c in count if c in old_gal and c not in redo}
-    tie = collections.Counter({(a, b): w for a, b, w in galaxy_ties(edges, home)})
+    tie = collections.Counter({(a, b): w for a, b, w in ties})
     local = {}
     for c in redo:
         local[c] = one_galaxy(people, edges, home, c)
@@ -238,12 +238,14 @@ def update_galaxies(people, edges, home, ids, saved):
     return pos, galaxies
 
 
-def galaxy_ties(edges, home):
-    """How strongly two galaxies are tied: joint papers of people who live in different galaxies."""
+def galaxy_ties(people, items, papers_of, talks_of):
+    """How strongly two galaxies are tied: the number of people who took part in both conferences
+    (papers, posters or talks), the same number the page shows on the bridges between galaxies.
+    Galaxies that share many people are placed near each other."""
     tie = collections.Counter()
-    for (a, b), w in edges.items():
-        if home[a] != home[b]:
-            tie[tuple(sorted((home[a], home[b])))] += w
+    for p in people:
+        cs = sorted({items[k]["c"] for k in papers_of[p] + talks_of[p]})
+        tie.update((a, b) for i, a in enumerate(cs) for b in cs[i + 1:])
     return [(a, b, w) for (a, b), w in sorted(tie.items())]
 
 def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies):
@@ -539,13 +541,14 @@ def main():
         gfile = DATA / "galaxies.json"
         saved = json.loads(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
         ids = [c["id"] for c in conferences]
+        ties = galaxy_ties(people, items, papers_of, talks_of)
         if recompute or not saved:
             # --layout (or the very first build): the whole universe is laid out again
-            pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences))
+            pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences), ties)
         else:
             # new people or a new conference: only what changed is laid out, the rest keeps its place
-            pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved)
-            links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
+            pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved, ties)
+            links = [[a, b, w] for a, b, w in ties]
         write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
                            "galaxies": galaxies})
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies)
