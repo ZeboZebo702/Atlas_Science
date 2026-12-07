@@ -21,8 +21,8 @@ How people of two conferences become one person (in simple words):
 5. data/people.yaml can join ("same") or keep apart ("different") people of two conferences;
    ids there are "<conference id>/<person id>", for example "iwls/name:rolf-drechsler".
 
-Run:  python3 tools/build_combined.py            (keeps old positions)
-      python3 tools/build_combined.py --layout   (new positions for everyone; needs networkx)
+Run:  python3 tools/build_combined.py            (keeps old positions; a new conference: only its galaxy is laid out)
+      python3 tools/build_combined.py --layout   (new positions for everyone, the whole universe; needs networkx)
 """
 import collections
 import csv
@@ -47,15 +47,9 @@ def galaxy_layout(people, edges, home, nconf):
     pos, size = {}, {}
     local = {}
     for c in range(nconf):
-        mine = {p: people[p] for p in people if home[p] == c}   # a dict keeps the order: same result every build
-        if not mine:
-            continue
-        e = collections.Counter({k: w for k, w in sorted(edges.items()) if k[0] in mine and k[1] in mine})
-        lp = layout(mine, e, {}, True)
-        xs, ys = [v[0] for v in lp.values()], [v[1] for v in lp.values()]
-        cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
-        local[c] = {p: (x - cx, y - cy) for p, (x, y) in lp.items()}
-        size[c] = max(math.hypot(x, y) for x, y in local[c].values()) + 30
+        lc = one_galaxy(people, edges, home, c)
+        if lc:
+            local[c], size[c] = lc
     tie = collections.Counter({(a, b): w for a, b, w in galaxy_ties(edges, home)})
     gs = sorted(local, key=lambda c: -size[c])
     centre = {}
@@ -109,6 +103,139 @@ def galaxy_layout(people, edges, home, nconf):
                  "n": len(local[c])} for c in gs]
     links = [[a, b, w] for (a, b), w in sorted(tie.items())]
     return pos, galaxies, links
+
+
+def one_galaxy(people, edges, home, c):
+    """Lay out one galaxy on its own: positions around (0, 0) and the radius, or None when it is empty."""
+    mine = {p: people[p] for p in people if home[p] == c}   # a dict keeps the order: same result every build
+    if not mine:
+        return None
+    e = collections.Counter({k: w for k, w in sorted(edges.items()) if k[0] in mine and k[1] in mine})
+    lp = layout(mine, e, {}, True)
+    xs, ys = [v[0] for v in lp.values()], [v[1] for v in lp.values()]
+    cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+    local = {p: (x - cx, y - cy) for p, (x, y) in lp.items()}
+    return local, max(math.hypot(x, y) for x, y in local.values()) + 30
+
+
+GAP = 140          # empty space between two galaxies (besides their glow, 1.15 x radius)
+REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share of its people are new in it
+
+
+def apart(a, b):
+    """How far apart the centres of two galaxies must be so that their glows do not touch."""
+    return 1.15 * (a["r"] + b["r"]) + GAP
+
+
+def free_spot(r, placed, ties):
+    """A place for a new galaxy of radius r: free of all galaxies in `placed`, and as close as
+    possible to the galaxies it shares most people with (`ties`: galaxy -> weight).
+    We try points on rings around the three most tied galaxies (or the biggest one) and keep the best."""
+    me = {"r": r}
+    near = {t: w for t, w in sorted(ties.items()) if t in placed and w > 0}
+    tw = sum(near.values())
+    anchors = sorted(placed, key=lambda c: (-ties.get(c, 0), -placed[c]["r"], c))[:3]
+    best = None
+    for c in anchors:
+        g = placed[c]
+        for ring in range(40):
+            d = apart(g, me) + ring * 0.5 * r
+            for k in range(72):
+                a = 2 * math.pi * k / 72
+                x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
+                if any(math.hypot(x - h["x"], y - h["y"]) < apart(h, me) for h in placed.values()):
+                    continue
+                score = (sum(w * math.hypot(x - placed[t]["x"], y - placed[t]["y"]) for t, w in near.items()) / tw
+                         if tw else math.hypot(x - g["x"], y - g["y"]))
+                if best is None or score < best[0] - 1e-9:
+                    best = (score, x, y)
+            if best:
+                break          # the nearest free ring around this galaxy is found
+    return best[1], best[2]
+
+
+def update_galaxies(people, edges, home, ids, saved):
+    """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
+
+    In simple words: when a new conference comes, only its own galaxy is laid out (this is the slow
+    part, and its time depends on the size of that conference only), and it is put into a free place
+    near the galaxies it shares most people with. All other galaxies keep their places.
+    A person new in an old galaxy (or one whose home changed) stands next to a co-author there,
+    or near its edge. An old galaxy is laid out again (in its own place) only when more than
+    REDO_SHARE of its people are new in it. `python3 tools/build_combined.py --layout` still lays out
+    the whole universe again, for a "general clean-up" now and then.
+    Returns the positions and the galaxies."""
+    old_ids = saved.get("confs") or ids     # files from before 2026-12-07 have no list: the order was the same as now
+    index = {cid: i for i, cid in enumerate(ids)}
+    move = lambda c: index.get(old_ids[c]) if 0 <= c < len(old_ids) else None   # noqa: E731
+    old_home = {p: move(c) for p, c in saved["home"].items()}
+    old_gal = {move(g["c"]): g for g in saved["galaxies"] if move(g["c"]) is not None}
+    count = collections.Counter(home.values())
+    moved = [p for p in people if old_home.get(p) != home[p] or p not in saved["pos"]]
+    moved_in = collections.Counter(home[p] for p in moved)
+    redo = sorted(c for c in count if c not in old_gal or moved_in[c] > REDO_SHARE * count[c])
+    pos = {p: saved["pos"][p] for p in people if p not in moved and home[p] not in redo}
+    placed = {c: {"c": c, "x": old_gal[c]["x"], "y": old_gal[c]["y"], "r": old_gal[c]["r"]}
+              for c in count if c in old_gal and c not in redo}
+    tie = collections.Counter({(a, b): w for a, b, w in galaxy_ties(edges, home)})
+    local = {}
+    for c in redo:
+        local[c] = one_galaxy(people, edges, home, c)
+    for c in sorted(redo, key=lambda c: (-local[c][1], c)):     # big galaxies first, small ones find room around them
+        r = local[c][1]
+        if c in old_gal:        # an old galaxy laid out again stays where it was
+            placed[c] = {"c": c, "x": old_gal[c]["x"], "y": old_gal[c]["y"], "r": round(r, 1)}
+            continue
+        ties = {b if a == c else a: w for (a, b), w in tie.items() if c in (a, b)}
+        if not placed:
+            x, y = 0.0, 0.0
+        else:
+            x, y = free_spot(r, placed, ties)
+        placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}
+    # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
+    free = set(redo)
+    for step in range(5000):
+        moved_g = False
+        for a in sorted(placed):
+            for b in sorted(placed):
+                if a >= b or (a not in free and b not in free):
+                    continue
+                ga, gb = placed[a], placed[b]
+                dx, dy = gb["x"] - ga["x"], gb["y"] - ga["y"]
+                d = math.hypot(dx, dy)
+                need = apart(ga, gb)
+                if d >= need:
+                    continue
+                if d < 1e-6:
+                    dx, dy, d = 1.0, 0.0, 1.0
+                m = need - d + 1
+                wa = 0.0 if a not in free else (1.0 if b not in free else gb["r"] ** 2 / (ga["r"] ** 2 + gb["r"] ** 2))
+                ga["x"] = round(ga["x"] - dx / d * m * wa, 1); ga["y"] = round(ga["y"] - dy / d * m * wa, 1)
+                gb["x"] = round(gb["x"] + dx / d * m * (1 - wa), 1); gb["y"] = round(gb["y"] + dy / d * m * (1 - wa), 1)
+                moved_g = True
+        if not moved_g:
+            break
+    for c in redo:
+        for p, (x, y) in local[c][0].items():
+            pos[p] = [round(placed[c]["x"] + x, 1), round(placed[c]["y"] + y, 1)]
+    # newcomers of the kept galaxies: next to a co-author of their galaxy, or near its edge
+    nb = collections.defaultdict(list)
+    for (a, b) in sorted(edges):
+        nb[a].append(b)
+        nb[b].append(a)
+    for p in sorted(p for p in moved if p not in pos):
+        h = int(hashlib.md5(p.encode()).hexdigest()[:8], 16)
+        mate = next((q for q in nb[p] if home[q] == home[p] and q in pos), None)
+        ang = (h % 3600) / 3600 * 2 * math.pi
+        g = placed[home[p]]
+        if mate:
+            x, y = pos[mate][0] + 14 * math.cos(ang), pos[mate][1] + 14 * math.sin(ang)
+        else:
+            x, y = g["x"] + 0.9 * g["r"] * math.cos(ang), g["y"] + 0.9 * g["r"] * math.sin(ang)
+        pos[p] = [round(x, 1), round(y, 1)]
+    order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
+    galaxies = [dict(placed[c], n=count[c]) for c in order]
+    return pos, galaxies
 
 
 def galaxy_ties(edges, home):
@@ -314,6 +441,11 @@ def main():
         for it in ex["items"]:
             for x in it["people"]:
                 printed[root[(c, x["id"])]][x.get("as_printed") or info[(c, x["id"])]["name"]] += 1
+    own_printed = collections.defaultdict(set)     # (conference, person id) -> spellings printed in that conference
+    for c, ex in enumerate(confs):
+        for it in ex["items"]:
+            for x in it["people"]:
+                own_printed[(c, x["id"])].add(x["as_printed"])
     people = {}
     for r, ns in groups.items():
         names = collections.Counter()
@@ -324,7 +456,7 @@ def main():
         # The name: the spelling printed most often, among those with a written-out first name
         # ("Alexandre Petrenko" 30 times before "Alex Petrenko" 4 times; "Lech Jozwiak" before "L. Jóźwiak").
         # A name that a conference atlas chose by hand (it is not one of its printed spellings) comes first.
-        own = {n: {x["as_printed"] for it in confs[n[0]]["items"] for x in it["people"] if x["id"] == n[1]} for n in ns}
+        own = {n: own_printed[n] for n in ns}
         chosen = [n for n in ns if own[n] and info[n]["name"] not in own[n]]
         cnt = printed[r]
         if chosen:
@@ -406,41 +538,16 @@ def main():
         # (or with --layout), so a build without new data gives the same page
         gfile = DATA / "galaxies.json"
         saved = json.loads(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
-        moved = [p for p in people if saved.get("home", {}).get(p) != home[p]] if saved else list(people)
-        if not recompute and saved.get("home") == home:
-            pos, galaxies = saved["pos"], saved["galaxies"]
-            links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
-        elif not recompute and len(moved) <= 0.02 * len(people):
-            # a few new people (or people who moved to another galaxy): everyone else keeps the place,
-            # the newcomers stand next to a co-author of their galaxy, or near its edge
-            pos = {p: saved["pos"][p] for p in people if p not in moved and p in saved["pos"]}
-            galaxies = [dict(g, n=sum(1 for p in people if home[p] == g["c"])) for g in saved["galaxies"]]
-            gal = {g["c"]: g for g in galaxies}
-            nb = collections.defaultdict(list)
-            for (a, b) in sorted(edges + talk_edges):
-                nb[a].append(b)
-                nb[b].append(a)
-            for p in sorted(moved):
-                h = int(hashlib.md5(p.encode()).hexdigest()[:8], 16)
-                mate = next((q for q in nb[p] if home[q] == home[p] and q in pos), None)
-                ang = (h % 3600) / 3600 * 2 * math.pi
-                if mate:
-                    x, y = pos[mate][0] + 14 * math.cos(ang), pos[mate][1] + 14 * math.sin(ang)
-                else:
-                    g = gal.get(home[p])
-                    if not g:          # a new conference: lay out everything again
-                        pos = None
-                        break
-                    x, y = g["x"] + 0.9 * g["r"] * math.cos(ang), g["y"] + 0.9 * g["r"] * math.sin(ang)
-                pos[p] = [round(x, 1), round(y, 1)]
-            if pos is None:
-                pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences))
-            else:
-                links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
-            write_json(gfile, {"home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())), "galaxies": galaxies})
-        else:
+        ids = [c["id"] for c in conferences]
+        if recompute or not saved:
+            # --layout (or the very first build): the whole universe is laid out again
             pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences))
-            write_json(gfile, {"home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())), "galaxies": galaxies})
+        else:
+            # new people or a new conference: only what changed is laid out, the rest keeps its place
+            pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved)
+            links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
+        write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
+                           "galaxies": galaxies})
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies)
     else:
         pos = layout(people, edges + talk_edges, old, recompute)
