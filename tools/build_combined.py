@@ -35,27 +35,27 @@ from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, fold, load_yaml, name_
 from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, stamp_page
 
 
-def galaxy_layout(people, edges, home, nconf):
+def galaxy_layout(people, edges_in, part, home, nconf):
     """The "universe" layout: every conference is a galaxy in its own part of the map.
 
-    A person lives in the galaxy of the conference where he or she has most papers (home).
-    Inside a galaxy the usual layout is used: the big group of co-authors in the middle,
-    small groups and people without co-authors around it. Galaxies that share many people
-    are placed near each other; lines between galaxies are joint papers across them.
-    Returns the positions and, for each galaxy, its centre and radius."""
-    pos, size = {}, {}
-    local = {}
+    A person is drawn in EVERY galaxy where he or she took part (a paper, a talk or a chaired session):
+    one copy per conference. Inside a galaxy the lines are the joint papers of that conference only,
+    and the usual layout is used: the big group of co-authors in the middle, small groups and people
+    without co-authors around it. So each galaxy looks like the atlas of that one conference.
+    Galaxies that share many people are placed near each other.
+    Returns, for each person, the place of each copy {conference: [x, y]}, and for each galaxy
+    its centre, radius and number of people."""
+    size, local = {}, {}
     for c in range(nconf):
-        mine = {p: people[p] for p in people if home[p] == c}   # a dict keeps the order: same result every build
+        mine = {p: people[p] for p in people if c in part[p]}   # a dict keeps the order: same result every build
         if not mine:
             continue
-        e = collections.Counter({k: w for k, w in sorted(edges.items()) if k[0] in mine and k[1] in mine})
-        lp = layout(mine, e, {}, True)
+        lp = layout(mine, edges_in[c], {}, True)
         xs, ys = [v[0] for v in lp.values()], [v[1] for v in lp.values()]
         cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
         local[c] = {p: (x - cx, y - cy) for p, (x, y) in lp.items()}
         size[c] = max(math.hypot(x, y) for x, y in local[c].values()) + 30
-    tie = collections.Counter({(a, b): w for a, b, w in galaxy_ties(edges, home)})
+    tie = collections.Counter({(a, b): w for a, b, w in galaxy_ties(part)})
     gs = sorted(local, key=lambda c: -size[c])
     centre = {}
     # start on a spiral, the biggest galaxy in the middle, then let ties pull and sizes push
@@ -101,21 +101,23 @@ def galaxy_layout(people, edges, home, nconf):
                 moved = True
         if not moved:
             break
+    pos = {p: {} for p in people}
     for c in gs:
         for p, (x, y) in local[c].items():
-            pos[p] = [round(centre[c][0] + x, 1), round(centre[c][1] + y, 1)]
+            pos[p][str(c)] = [round(centre[c][0] + x, 1), round(centre[c][1] + y, 1)]
     galaxies = [{"c": c, "x": round(centre[c][0], 1), "y": round(centre[c][1], 1), "r": round(size[c], 1),
                  "n": len(local[c])} for c in gs]
-    links = [[a, b, w] for (a, b), w in sorted(tie.items())]
-    return pos, galaxies, links
+    return pos, galaxies
 
 
-def galaxy_ties(edges, home):
-    """How strongly two galaxies are tied: joint papers of people who live in different galaxies."""
+def galaxy_ties(part):
+    """How strongly two galaxies are tied: the people who took part in both conferences."""
     tie = collections.Counter()
-    for (a, b), w in edges.items():
-        if home[a] != home[b]:
-            tie[tuple(sorted((home[a], home[b])))] += w
+    for cs in part.values():
+        cs = sorted(cs)
+        for i, a in enumerate(cs):
+            for b in cs[i + 1:]:
+                tie[(a, b)] += 1
     return [(a, b, w) for (a, b), w in sorted(tie.items())]
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -308,6 +310,7 @@ def main():
 
     papers_of, talks_of = collections.defaultdict(list), collections.defaultdict(list)
     edges, talk_edges = collections.Counter(), collections.Counter()
+    edges_in = collections.defaultdict(collections.Counter)    # the lines inside each galaxy: per conference
     for k, it in enumerate(items):
         uniq = list(dict.fromkeys(a["pid"] for a in it["pp"]))
         it["uniq"] = uniq
@@ -317,8 +320,10 @@ def main():
         pairs = [tuple(sorted((a, b))) for i, a in enumerate(uniq) for b in uniq[i + 1:]]
         if not talk:
             edges.update(pairs)
+            edges_in[it["c"]].update(pairs)
         elif it["kind"] not in ("panel",) + ROLE_KINDS:
             talk_edges.update(pairs)
+            edges_in[it["c"]].update(pairs)
 
     uf = Union()
     for p in people:
@@ -333,7 +338,7 @@ def main():
     old = json.loads((DATA / "layout.json").read_text(encoding="utf-8")) if (DATA / "layout.json").exists() else {}
     # a new conference brings many people without a place: then place everyone again,
     # otherwise the newcomers would only be put on the outer ring
-    # (the "galaxies" layout has its own rule below: it keeps data/galaxies.json while homes stay the same)
+    # (the "galaxies" layout has its own rule below: it keeps data/galaxies.json while nobody joins a new conference)
     if cfg.get("layout") != "galaxies" and sum(1 for p in people if p not in old) > 0.1 * len(people):
         recompute = True
     galaxies = links = None
@@ -343,21 +348,34 @@ def main():
         for p in people:
             per = collections.Counter(items[k]["c"] for k in (papers_of[p] or talks_of[p]))
             home[p] = min(per, key=lambda c: (-per[c], conferences[c]["short"])) if per else 0
-        # the galaxies are kept in data/galaxies.json and laid out again only when people or homes change
-        # (or with --layout), so a build without new data gives the same page
+        # the conferences where each person took part: he or she is drawn in each of these galaxies
+        part = {p: sorted({items[k]["c"] for k in papers_of[p] + talks_of[p]}) for p in people}
+        # the galaxies are kept in data/galaxies.json and laid out again only when people or the conferences
+        # they took part in change (or with --layout), so a build without new data gives the same page
         gfile = DATA / "galaxies.json"
         saved = json.loads(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
-        if not recompute and saved.get("home") == home:
+        if not recompute and saved.get("part") == part:
             pos, galaxies = saved["pos"], saved["galaxies"]
-            links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
         else:
-            pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences))
-            write_json(gfile, {"home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())), "galaxies": galaxies})
+            pos, galaxies = galaxy_layout(people, edges_in, part, home, len(conferences))
+            write_json(gfile, {"part": dict(sorted(part.items())), "pos": dict(sorted(pos.items())), "galaxies": galaxies})
+        links = [[a, b, w] for a, b, w in galaxy_ties(part)]
     else:
         pos = layout(people, edges + talk_edges, old, recompute)
         write_json(DATA / "layout.json", dict(sorted(pos.items())))
 
     order = sorted(people, key=lambda p: (-len(papers_of[p]), -len(talks_of[p]), people[p]["name"]))
+
+    def xy(p):
+        """Where the person is drawn: x, y in the home galaxy (h), and "cp": [conference, x, y]
+        for the copy in each other galaxy where he or she took part."""
+        if not galaxies:
+            return {"x": pos[p][0], "y": pos[p][1]}
+        h = home[p]
+        out = {"x": pos[p][str(h)][0], "y": pos[p][str(h)][1], "h": h}
+        cp = [[c, *pos[p][str(c)]] for c in part[p] if c != h]
+        return {**out, "cp": cp} if cp else out
+
     idx = {p: i for i, p in enumerate(order)}
     meta = {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps", "talks_note")}
     meta.update({k: cfg[k] for k in ("support", "support_note") if cfg.get(k)})   # the "Support" button
@@ -370,7 +388,7 @@ def main():
                        if any(a.get("role") and a["role"] != "chair" for a in it["pp"]) else {})} for it in items],
         "people": [{"id": p, "name": people[p]["name"], "al": people[p]["aliases"], "dblp": people[p]["dblp"],
                     "orcid": people[p]["orcid"], "aff": people[p]["aff"], "c": people[p]["c"], "why": people[p]["why"],
-                    "g": group_of[p], "x": pos[p][0], "y": pos[p][1], **({"h": home[p]} if galaxies else {}),
+                    "g": group_of[p], **xy(p),
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
