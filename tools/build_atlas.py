@@ -38,7 +38,7 @@ import math
 import random
 import sys
 
-from atlas_lib import (CONFIDENCE, DATA, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, config, fold, load_yaml, name_key,
+from atlas_lib import (CONFIDENCE, DATA, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, WORK_KINDS, config, fold, load_yaml, name_key,
                        name_parts, parse_program, title_key, workshops, write_json)
 
 
@@ -69,7 +69,7 @@ def load_items(ws, prefix):
         for k, it in enumerate(parse_program(path)):
             it.update({"n": w["n"], "year": w["year"], "url": w.get("web", ""),
                        "id": f"{prefix}{w['year']}:{k:03d}", "file": w["program"]})
-            if it["kind"] == "paper":
+            if it["kind"] in WORK_KINDS:
                 key = (w["n"], title_key(it["title"]))
                 if key in seen:
                     raise SystemExit(f"{path.name}:{it['line']}: the same paper twice: {it['title']}")
@@ -107,6 +107,12 @@ def pair_ok(name1, g1, name2, g2):
 
 def has_initial(given):
     return any(len(w) == 1 for w in given)
+
+
+def short_given(name):
+    """True when the first name is only an initial (or missing): 'R. Brayton', 'Brayton'."""
+    given, _ = name_parts(name)
+    return not given or len(given[0]) == 1
 
 
 def assign_people(items, decisions):
@@ -259,7 +265,7 @@ def main():
     items = load_items(ws, cfg["id"])
     names, keys_of, how, ambiguous = assign_people(items, decisions)
 
-    papers_of = collections.defaultdict(list)    # papers of a person
+    papers_of = collections.defaultdict(list)    # papers and posters of a person (joint work)
     talks_of = collections.defaultdict(list)     # talks, panels and chaired sessions of a person
     coauthors = collections.defaultdict(set)
     edges = collections.Counter()                # co-authors of papers
@@ -267,7 +273,7 @@ def main():
     for it in items:
         uniq = list(dict.fromkeys(a["pid"] for a in it["authors"]))
         it["people"] = uniq
-        talk = it["kind"] != "paper"
+        talk = it["kind"] not in WORK_KINDS
         for a in uniq:
             (talks_of if talk else papers_of)[a].append(it)
         pairs = [(a, b) for i, a in enumerate(uniq) for b in uniq[i + 1:]]
@@ -283,8 +289,10 @@ def main():
 
     people = {}
     for pid, counter in names.items():
-        spell = sorted(counter.items(), key=lambda x: (-len(fold(x[0])), -x[1], x[0]))
-        # the fullest spelling is the name; the others are "also written as"
+        # the name: the spelling used most often, among those with a written-out first name
+        # ("Robert Brayton" 10 times beats "Robert K. Brayton" 3 times and "R. Brayton" 20 times);
+        # then the longer one. The others are "also written as".
+        spell = sorted(counter.items(), key=lambda x: (short_given(x[0]), -x[1], -len(fold(x[0])), x[0]))
         people[pid] = {"id": pid, "name": spell[0][0], "aliases": [s for s, _ in spell[1:]],
                        "dblp": [], "orcid": "", "affiliations": [], "notes": []}
     for inf in decisions.get("info") or []:
@@ -362,6 +370,7 @@ def main():
         "workshops": [{"n": w["n"], "year": w["year"], "place": w["place"], "dates": w["dates"],
                        "web": w.get("web", ""), "has": bool(w.get("program")),
                        "papers": sum(1 for it in items if it["n"] == w["n"] and it["kind"] == "paper"),
+                       "posters": sum(1 for it in items if it["n"] == w["n"] and it["kind"] == "poster"),
                        "talks": sum(1 for it in items if it["n"] == w["n"] and is_talk(it))} for w in ws],
         "papers": [{"n": it["n"], "y": it["year"], "t": it["title"], "u": it["url"], "k": it["kind"],
                     "s": it["session"], "a": [idx[a] for a in it["people"]],
@@ -384,11 +393,13 @@ def main():
 
     with open(DATA / "authors.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["person_id", "name", "other_spellings", "papers", "talks", "sessions_chaired",
+        w.writerow(["person_id", "name", "other_spellings", "papers", "posters", "talks", "sessions_chaired",
                     "first_year", "last_year", "workshops", "coauthors", "group_rank", "confidence", "why"])
         for pid in order:
             pl = papers_of[pid] + talks_of[pid]
-            w.writerow([pid, people[pid]["name"], "; ".join(people[pid]["aliases"]), len(papers_of[pid]),
+            w.writerow([pid, people[pid]["name"], "; ".join(people[pid]["aliases"]),
+                        sum(1 for q in papers_of[pid] if q["kind"] == "paper"),
+                        sum(1 for q in papers_of[pid] if q["kind"] == "poster"),
                         sum(1 for q in talks_of[pid] if q["kind"] in TALK_KINDS),
                         sum(1 for q in talks_of[pid] if q["kind"] in ROLE_KINDS),
                         min(p["year"] for p in pl), max(p["year"] for p in pl),
@@ -426,6 +437,7 @@ def main():
         "workshops_total": len(ws),
         "workshops_with_programme": sum(1 for w in ws if w.get("program")),
         "papers": sum(1 for it in items if it["kind"] == "paper"),
+        "posters": sum(1 for it in items if it["kind"] == "poster"),
         "talks": sum(1 for it in items if is_talk(it)),
         "talks_by_kind": {k: sum(1 for it in items if it["kind"] == k) for k in TALK_KINDS},
         "sessions": sum(1 for it in items if it["kind"] in ROLE_KINDS),
@@ -478,7 +490,7 @@ def main():
             lines.append(f"- {label(a)} / {label(b)}")
     (DATA / "name-review.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    print(f"{stats['papers']} papers + {stats['talks']} talks + {stats['sessions']} sessions, "
+    print(f"{stats['papers']} papers + {stats['posters']} posters + {stats['talks']} talks + {stats['sessions']} sessions, "
           f"{stats['authors']} authors + {stats['people_without_paper']} people without a paper, "
           f"{stats['coauthor_links']} co-author links, {stats['groups']} groups (largest {stats['largest_group']}), "
           f"{stats['ambiguous_initials']} ambiguous initials -> docs/atlas.js")

@@ -3,7 +3,7 @@
 Words used here:
 - *programme file*: one text file per workshop in data/programs/, copied by
   hand from the programme page of that workshop (see data/programs/README.md).
-- *item*: one line of a programme: a paper, a keynote, an invited talk,
+- *item*: one line of a programme: a paper, a poster, a keynote, an invited talk,
   another talk, a panel, or a session with its chair(s).
 - *person*: one real human. Workshop papers are often not in dblp, so a
   person is found by the name. The build joins spellings of one name ("R. Brayton",
@@ -21,12 +21,18 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 PROGRAMS = DATA / "programs"
 CONFIDENCE = ("high", "medium", "low")
-# Kinds of items. "paper" is a paper of the workshop. The others are talks of
-# the programme that are not papers: they count separately and never change
-# the paper numbers. "session" is not a talk: it only records who chaired it.
+# Kinds of items. "paper" is a paper of the workshop. "poster" is a work shown as a poster
+# (a poster session, interactive presentations, late breaking results, a PhD forum): like a
+# paper it is joint work and joins its authors with lines, but it is counted apart.
+# The talks are items of the programme that are not papers: they count separately and never
+# change the paper numbers. "session" is not a talk: it only records who chaired it.
+WORK_KINDS = ("paper", "poster")
 TALK_KINDS = ("keynote", "invited", "talk", "panel")
 ROLE_KINDS = ("session",)
-KINDS = ("paper",) + TALK_KINDS + ROLE_KINDS
+KINDS = WORK_KINDS + TALK_KINDS + ROLE_KINDS
+# A paper in a session with one of these words in its title is a poster
+# ("Poster Session 2", "IP3 Interactive Presentations", "Late Breaking Results", "PhD Forum").
+POSTER_SESSION = re.compile(r"poster|interactive presentation|late[- ]breaking|\bph\.?\s?d\.?\s?forum|\bphdf\b", re.I)
 PARTICLES = {"de", "da", "di", "van", "von", "der", "den", "del", "la", "le", "du", "dos"}
 SUFFIXES = {"jr", "junior"}
 
@@ -111,11 +117,11 @@ def parse_program(path):
         # comment
         @session Session title | Chair One; Chair Two     (chairs may be empty)
         Paper title | Author One; Author Two              (a paper of the workshop)
-        @keynote Title | Speaker                          (also @invited, @talk, @panel)
+        @keynote Title | Speaker                          (also @poster, @invited, @talk, @panel)
     A role in square brackets: "Qiang Xu [moderator]". A fuller name in braces
     when the printed one would be mixed up with another person: "C. Liu {C. L. Liu}".
     Papers and talks after a "@session" line belong to that session until the
-    next "@session" line.
+    next "@session" line. A paper in a poster session (see POSTER_SESSION) is a poster.
     """
     items, session = [], ""
     for no, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
@@ -146,6 +152,8 @@ def parse_program(path):
             authors.append({"name": name, **({"role": role} if role else {}), **({"as": real} if real else {})})
         if kind == "session":
             session = title
+        elif kind == "paper" and POSTER_SESSION.search(session):
+            kind = "poster"
         items.append({"kind": kind, "title": title, "authors": authors,
                       "session": "" if kind == "session" else session, "line": no})
     return items

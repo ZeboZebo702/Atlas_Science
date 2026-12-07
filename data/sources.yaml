@@ -10,8 +10,10 @@ site: https://zebozebo702.github.io/Atlas_Science/
 intro: >-
   One map for the authors of several scientific workshops and conferences. Every circle is a person
   who wrote a paper, gave a talk or chaired a session at one of them; a line joins two people who wrote
-  a paper together. A person who took part in several conferences is one circle: click it to see all of
-  their papers, conference by conference. Choose “Colour: conference” to see where people come from.
+  a paper together. A person who took part in several conferences has a circle in each of their galaxies:
+  click one, and all of them light up and the card lists all of their papers, the newest first. Choose
+  “Colour: conference” to see where people come from, and tick “bridges between conferences” to see how
+  many people two conferences share.
   Open the “Conferences” list (top right) and tick the conferences you want to see: one, several or all.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
@@ -20,15 +22,18 @@ gaps: >-
   People of two conferences are joined by ORCID or dblp id when known, otherwise by the name (only when
   there is exactly one way to do it).
 talks_note: >-
-  Besides papers, the programmes have keynotes, invited talks, other talks and panels, and they often name
-  the chair of every session. They are shown with a label and counted apart; turn them off with the box
-  “talks, panels and session chairs”. A dashed line means a joint talk, not a joint paper.
+  Besides papers, the programmes have posters, keynotes, invited talks, other talks and panels, and they often name
+  the chair of every session. They are shown with a label and counted apart. A poster joins its authors like a
+  paper; turn posters off with the box “posters”, and talks with the box “talks, panels and session chairs”.
+  A dashed line means a joint talk, not a joint paper.
 
 # The "Support" button at the top of the page: the ways to support the atlas.
 support_note: >-
   The atlas is free and open. If it is useful to you, you can support the work of keeping it complete
   and up to date.
 support:
+  - name: GitHub Sponsors
+    url: https://github.com/sponsors/ZeboZebo702
   - name: Buy Me a Coffee
     url: https://buymeacoffee.com/zebozebo702
   - name: PayPal
