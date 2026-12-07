@@ -21,14 +21,24 @@ one person can be followed **across conferences**, and co-author links can be se
 - Search finds people by any order of name words and by initials: "Alan Mishchenko" also finds "A. Mishchenko".
 - Every circle is a person; a line joins two people who wrote a paper together.
 - The map is a **universe of galaxies**: every conference is its own galaxy, with its name written over it.
-  A person lives in the galaxy of the conference where they have most papers. Big circles are people with
-  many papers; people without co-authors sit on the outer rings. Pale lines between galaxies are joint papers
-  of people from different conferences. From far away the names of the galaxies are large; come closer and
-  they fade, and the names of the people appear.
+  A person who took part in several conferences is a circle in **every** galaxy where they have papers or
+  talks (a copy in each); inside a galaxy the lines are the joint papers of that conference. Big circles are
+  people with many papers; people without co-authors sit on the outer rings. From far away the names of the
+  galaxies are large; come closer and they fade, and the names of the people appear.
+- **Bridges between conferences** (a tick box, off at the start): a band between two galaxies of the ticked
+  conferences, with the number of people who took part in both; closer up, the lines join the copies of one person.
 - Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
   like the night sky). The atlas opens in Galaxy; a visitor's choice is remembered.
-- A person who took part in several conferences is **one** circle. Click it: the card says
-  "Took part in: IWLS 12 · IWSBP 5" and lists the papers, conference by conference.
+- Click any circle of a person: all their circles light up (joined by dashed lines), and the card says
+  "Took part in: IWLS 12 · IWSBP 5" and lists the papers, the newest first. Other forms of the name are
+  shown in brackets after it: "Alexandre Petrenko (Alex Petrenko)".
+- **Posters** (poster sessions, interactive presentations, late breaking results, PhD forums) are a category of
+  their own: labelled "poster", counted apart from papers, with a tick box to hide them.
+- **First authors only** (a tick box): the map, the lists and the numbers count only the papers and posters
+  where a person is the first author (usually the one who did most of the work). Every card says
+  "First author of 5 of 12 papers".
+- The meetings of each conference are folded lists under the numbers (one per conference, and one for the
+  upcoming meetings); a list opens with a click.
 - "Colour: conference" paints every person by the conference where they have most papers;
   people of several conferences are drawn in the text colour.
 - The **Conferences** list (top right) chooses which conferences are shown: tick one, several (for example

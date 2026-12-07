@@ -6,7 +6,63 @@
 # ids are "<conference id>/<person id in that atlas>", e.g. "iwls/name:rolf-drechsler".
 # confidence: high / medium / low.  evidence: what we checked, in one line.
 
-same: []
+same:
+  # Found by the co-author link audit of 2026-12-07: the same surname, first names that fit
+  # (initials, Alex / Alexandre, Tim / Timothy) and two or more shared co-authors.
+  - ids: [iwls/name:alex-petrenko, date/name:alexandre-petrenko-dblphcxbfai]
+    confidence: high
+    evidence: "IWLS 'Alex Petrenko' writes with N. Yevtushenko, T. Villa and R. K. Brayton, as does Alexandre Petrenko (CRIM, Montreal; dblp 72/1508) at DATE and DAC"
+  - ids: [iwls/name:tim-sherwood, date/name:timothy-sherwood-dblpcdxdhhi]
+    confidence: high
+    evidence: "IWLS 'Tim Sherwood' writes with R. Kastner, W. Hu and A. Irturk (UCSB), as does Timothy Sherwood at DATE and DAC (5 shared co-authors)"
+  - ids: [iwls/name:x-hao, date/name:xin-hao-dblpibxfade]
+    confidence: high
+    evidence: "IWLS 'X. Hao' writes with R. Kastner, M. Sarrafzadeh and W. Gong, as does Xin Hao at DATE (5 shared co-authors)"
+  - ids: [iwls/name:a-kaplan, date/name:adam-kaplan-dblpcdxgeia]
+    confidence: high
+    evidence: "IWLS 'A. Kaplan' writes with R. Kastner, M. Sarrafzadeh and W. Gong, as does Adam Kaplan at DATE and DAC (5 shared co-authors)"
+  - ids: [iwls/name:s-iyer, dac/name:subramanian-k-iyer-dblpbgxdfei]
+    confidence: high
+    evidence: "IWLS 'Subramanian Iyer' writes with D. Sahoo, E. A. Emerson and D. L. Dill, as does Subramanian K. Iyer at DAC (4 shared co-authors)"
+  - ids: [iwls/name:e-clarke, rm/name:e-m-clarke, dac/name:edmund-m-clarke-dblpcxedmundmclarke]
+    confidence: high
+    evidence: "'E. Clarke' (IWLS) and 'E.M. Clarke' (RM) write with M. Fujita and K. L. McMillan, as does Edmund M. Clarke (CMU) at DAC"
+  - ids: [iwls/name:h-cho, dac/name:hyunwoo-cho-dblpjexjfg]
+    confidence: high
+    evidence: "IWLS 'H. Cho' writes with E. Macii, F. Somenzi and G. D. Hachtel (Colorado), as does Hyunwoo Cho at DAC"
+  - ids: [iwls/name:a-malik, dac/name:abdul-a-malik-dblpdfxgijg]
+    confidence: high
+    evidence: "IWLS 'A. Malik' writes with R. K. Brayton and A. Sangiovanni-Vincentelli (Berkeley), as does Abdul A. Malik at DAC"
+  - ids: [iwls/name:s-dey, date/name:sujit-dey-dblpdxsujitdey]
+    confidence: high
+    evidence: "IWLS 'S. Dey' writes with F. Brglez and G. Kedem (Duke, Sujit Dey's PhD advisers), as does Sujit Dey at DAC"
+  - ids: [iwls/name:h-sato, dac/name:hitomi-sato-dblpchxdech]
+    confidence: high
+    evidence: "IWLS 'H. Sato' writes with M. Fujita and Y. Matsunaga, as does Hitomi Sato at DAC"
+  - ids: [iwsbp/name:j-silva, iwls/name:joao-p-marques-silva]
+    confidence: high
+    evidence: "IWSBP 'J. Silva' writes with A. L. Oliveira and V. M. Manquinho (Lisbon SAT group), as does Joao Marques-Silva at IWLS, DATE and DAC"
+  - ids: [iwls/name:c-visweswariah, date/name:chandu-visweswariah-dblpidxfhhb]
+    confidence: high
+    evidence: "IWLS 'C. Visweswariah' writes with V. Zolotov and N. Venkateswaran (IBM), as does Chandu Visweswariah at DATE and DAC"
+  - ids: [rm/name:robert-m-owens, arith/dblp:56/3346]
+    confidence: high
+    evidence: "RM 'Robert M. Owens' writes with M. J. Irwin and T. Hwang (Penn State), as does Robert Michael Owens at ARITH and DAC"
+  - ids: [iwls/name:j-lou, dac/name:jinan-lou-dblpbfxcgfe]
+    confidence: high
+    evidence: "IWLS 'J. Lou' writes with M. Pedram and A. H. Salek (USC), as does Jinan Lou at DAC"
+  - ids: [iwls/name:y-oh, dac/name:yoonna-oh-dblpdcxfegc]
+    confidence: high
+    evidence: "IWLS 'Y. Oh' writes with K. A. Sakallah and I. L. Markov (Michigan), as does Yoonna Oh at DAC"
+  - ids: [iwls/name:j-rose, dac/name:jonathan-rose-dblprxjonathanrose]
+    confidence: high
+    evidence: "IWLS 'J. Rose' writes with R. J. Francis and Z. G. Vranesic (Toronto), as does Jonathan Rose at DAC"
+  - ids: [rm/name:jon-muzio, date/name:jon-c-muzio-dblpmxjoncmuzio]
+    confidence: high
+    evidence: "RM 'Jon Muzio' writes with M. Miller and E. Dubrova, as does Jon C. Muzio (Victoria) at DATE"
+  - ids: [iwls/name:s-thakur, dac/name:shashidhar-thakur-dblphjxcebd]
+    confidence: high
+    evidence: "IWLS 'S. Thakur' writes with M. D. F. Wong and S. Krishnamoorthy, as does Shashidhar Thakur at DAC"
 
 different:
   - ids: [arith/dblp:10/9996, rm/name:m-r-rahman]

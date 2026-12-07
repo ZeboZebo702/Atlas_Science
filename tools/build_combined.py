@@ -26,13 +26,14 @@ Run:  python3 tools/build_combined.py            (keeps old positions)
 """
 import collections
 import csv
+import hashlib
 import json
 import math
 import pathlib
 import sys
 
-from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, fold, load_yaml, name_key, name_parts, write_json
-from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, stamp_page
+from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
+from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
 
 
 def galaxy_layout(people, edges, home, nconf):
@@ -117,6 +118,52 @@ def galaxy_ties(edges, home):
         if home[a] != home[b]:
             tie[tuple(sorted((home[a], home[b])))] += w
     return [(a, b, w) for (a, b), w in sorted(tie.items())]
+
+def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies):
+    """A person who took part in several conferences is shown in EVERY galaxy where he or she has
+    papers or talks: the circle in the home galaxy, and a copy in each other one. Clicking any copy
+    chooses the person. Inside a galaxy the lines are the joint papers of that conference.
+
+    A copy stands next to the co-authors of that conference who live there (at the middle of them),
+    or, with none, near the edge of the galaxy. Places are worked out from the positions of the
+    people, so they need no stored layout and stay the same from build to build.
+    Returns {person: [[conference, x, y], ...]}."""
+    gal = {g["c"]: g for g in galaxies}
+    taken = collections.defaultdict(set)          # galaxy -> occupied cells of a 12 x 12 grid
+    cell = lambda x, y: (int(x // 12), int(y // 12))   # noqa: E731
+    for p, (x, y) in pos.items():
+        taken[home[p]].add(cell(x, y))
+    near = collections.defaultdict(lambda: collections.defaultdict(set))   # person -> conference -> co-workers
+    for k in {k for p in people for k in papers_of[p] + talks_of[p]}:
+        it = items[k]
+        for a in it["uniq"]:
+            near[a][it["c"]].update(b for b in it["uniq"] if b != a)
+    out = {}
+    for p in sorted(people):
+        confs = sorted(set(near[p]) - {home[p]})
+        for c in confs:
+            g = gal.get(c)
+            if not g:
+                continue
+            h = int(hashlib.md5(f"{p}/{c}".encode()).hexdigest()[:8], 16)
+            mates = [pos[q] for q in sorted(near[p][c]) if home[q] == c]
+            if mates:
+                x0, y0 = sum(m[0] for m in mates) / len(mates), sum(m[1] for m in mates) / len(mates)
+                r0 = 16
+            else:
+                a = (h % 3600) / 3600 * 2 * math.pi
+                x0, y0, r0 = g["x"] + 0.88 * g["r"] * math.cos(a), g["y"] + 0.88 * g["r"] * math.sin(a), 8
+            # walk out on a small spiral until the spot is free
+            a0 = (h % 360) / 360 * 2 * math.pi
+            for step in range(400):
+                rr, a = r0 + 3 * step, a0 + 0.7 * step
+                x, y = x0 + rr * math.cos(a), y0 + rr * math.sin(a)
+                if cell(x, y) not in taken[c]:
+                    break
+            taken[c].add(cell(x, y))
+            out.setdefault(p, []).append([c, round(x, 1), round(y, 1)])
+    return out
+
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, SOURCES = ROOT / "data", ROOT / "sources"
@@ -261,6 +308,12 @@ def main():
     person_of = {n: pid_of[root[n]] for n in nodes}
 
     order_conf = {r: sorted({c for c, _ in ns}) for r, ns in groups.items()}
+    # how often each spelling of a person's name is printed, over all conferences
+    printed = collections.defaultdict(collections.Counter)
+    for c, ex in enumerate(confs):
+        for it in ex["items"]:
+            for x in it["people"]:
+                printed[root[(c, x["id"])]][x.get("as_printed") or info[(c, x["id"])]["name"]] += 1
     people = {}
     for r, ns in groups.items():
         names = collections.Counter()
@@ -268,12 +321,17 @@ def main():
             names[info[n]["name"]] += 3
             for a in info[n]["aliases"]:
                 names[a] += 1
-        # the name used by the conference where the person has most items (its atlas chose it);
-        size = {n: sum(1 for it in confs[n[0]]["items"] for x in it["people"] if x["id"] == n[1]) for n in ns}
-        # a written-out first name beats initials ("Lech Jozwiak" before "L. Jóźwiak")
-        full = {n: not has_initial(name_parts(info[n]["name"])[0]) for n in ns}
-        best = max(ns, key=lambda n: (full[n], size[n], len(fold(info[n]["name"])), info[n]["name"]))
-        name = info[best]["name"]
+        # The name: the spelling printed most often, among those with a written-out first name
+        # ("Alexandre Petrenko" 30 times before "Alex Petrenko" 4 times; "Lech Jozwiak" before "L. Jóźwiak").
+        # A name that a conference atlas chose by hand (it is not one of its printed spellings) comes first.
+        own = {n: {x["as_printed"] for it in confs[n[0]]["items"] for x in it["people"] if x["id"] == n[1]} for n in ns}
+        chosen = [n for n in ns if own[n] and info[n]["name"] not in own[n]]
+        cnt = printed[r]
+        if chosen:
+            name = info[max(chosen, key=lambda n: (len(own[n]), info[n]["name"]))]["name"]
+        else:
+            cand = set(cnt) | {info[n]["name"] for n in ns}
+            name = min(cand, key=lambda s: (short_given(s), -cnt[s], -len(fold(s)), s))
         confs_c = [info[n]["confidence"] for n in ns]
         worst = max(confs_c, key=CONFIDENCE.index)
         why = sorted(how.get(r, set()))
@@ -299,6 +357,7 @@ def main():
             workshops.append({"c": c, "n": e["n"], "year": e["year"], "place": e["place"], "dates": e["dates"],
                               "web": e["web"], "has": e["programme"],
                               "papers": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == "paper"),
+                              "posters": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == "poster"),
                               "talks": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] in TALK_KINDS)})
         for it in ex["items"]:
             items.append({**it, "c": c, "u": web.get(it["edition"], ""),
@@ -311,7 +370,7 @@ def main():
     for k, it in enumerate(items):
         uniq = list(dict.fromkeys(a["pid"] for a in it["pp"]))
         it["uniq"] = uniq
-        talk = it["kind"] != "paper"
+        talk = it["kind"] not in WORK_KINDS
         for a in uniq:
             (talks_of if talk else papers_of)[a].append(k)
         pairs = [tuple(sorted((a, b))) for i, a in enumerate(uniq) for b in uniq[i + 1:]]
@@ -347,15 +406,46 @@ def main():
         # (or with --layout), so a build without new data gives the same page
         gfile = DATA / "galaxies.json"
         saved = json.loads(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
+        moved = [p for p in people if saved.get("home", {}).get(p) != home[p]] if saved else list(people)
         if not recompute and saved.get("home") == home:
             pos, galaxies = saved["pos"], saved["galaxies"]
             links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
+        elif not recompute and len(moved) <= 0.02 * len(people):
+            # a few new people (or people who moved to another galaxy): everyone else keeps the place,
+            # the newcomers stand next to a co-author of their galaxy, or near its edge
+            pos = {p: saved["pos"][p] for p in people if p not in moved and p in saved["pos"]}
+            galaxies = [dict(g, n=sum(1 for p in people if home[p] == g["c"])) for g in saved["galaxies"]]
+            gal = {g["c"]: g for g in galaxies}
+            nb = collections.defaultdict(list)
+            for (a, b) in sorted(edges + talk_edges):
+                nb[a].append(b)
+                nb[b].append(a)
+            for p in sorted(moved):
+                h = int(hashlib.md5(p.encode()).hexdigest()[:8], 16)
+                mate = next((q for q in nb[p] if home[q] == home[p] and q in pos), None)
+                ang = (h % 3600) / 3600 * 2 * math.pi
+                if mate:
+                    x, y = pos[mate][0] + 14 * math.cos(ang), pos[mate][1] + 14 * math.sin(ang)
+                else:
+                    g = gal.get(home[p])
+                    if not g:          # a new conference: lay out everything again
+                        pos = None
+                        break
+                    x, y = g["x"] + 0.9 * g["r"] * math.cos(ang), g["y"] + 0.9 * g["r"] * math.sin(ang)
+                pos[p] = [round(x, 1), round(y, 1)]
+            if pos is None:
+                pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences))
+            else:
+                links = [[a, b, w] for a, b, w in galaxy_ties(edges + talk_edges, home)]
+            write_json(gfile, {"home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())), "galaxies": galaxies})
         else:
             pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences))
             write_json(gfile, {"home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())), "galaxies": galaxies})
+        copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies)
     else:
         pos = layout(people, edges + talk_edges, old, recompute)
         write_json(DATA / "layout.json", dict(sorted(pos.items())))
+        copies = {}
 
     order = sorted(people, key=lambda p: (-len(papers_of[p]), -len(talks_of[p]), people[p]["name"]))
     idx = {p: i for i, p in enumerate(order)}
@@ -371,6 +461,7 @@ def main():
         "people": [{"id": p, "name": people[p]["name"], "al": people[p]["aliases"], "dblp": people[p]["dblp"],
                     "orcid": people[p]["orcid"], "aff": people[p]["aff"], "c": people[p]["c"], "why": people[p]["why"],
                     "g": group_of[p], "x": pos[p][0], "y": pos[p][1], **({"h": home[p]} if galaxies else {}),
+                    **({"cp": copies[p]} if copies.get(p) else {}),
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
@@ -408,6 +499,7 @@ def main():
         "conferences": [c["short"] for c in conferences],
         "editions_with_programme": sum(1 for w in workshops if w["has"]),
         "papers": sum(1 for it in items if it["kind"] == "paper"),
+        "posters": sum(1 for it in items if it["kind"] == "poster"),
         "talks": sum(1 for it in items if it["kind"] in TALK_KINDS),
         "people": len(people),
         "people_in_several_conferences": len(multi),

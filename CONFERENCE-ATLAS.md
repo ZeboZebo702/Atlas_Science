@@ -44,8 +44,11 @@ page or program can read it. Version 1:
 
 - `people[].id` is the person inside **this** conference: `name:` + the folded name
   (no accents, lower case, words joined by `-`).
-- `items[].kind` is `paper`, `keynote`, `invited`, `talk`, `panel` or `session`
-  (a session lists its chairs, role `chair`). Only papers make co-author links.
+- `items[].kind` is `paper`, `poster`, `keynote`, `invited`, `talk`, `panel` or `session`
+  (a session lists its chairs, role `chair`). Only papers and posters make co-author links.
+  A poster is a work shown in a poster session (also: interactive presentations, late breaking
+  results, a PhD forum); it is counted apart from the papers. A programme line `@poster Title | Authors`
+  is a poster, and so is any paper in a session whose title says so (`POSTER_SESSION` in `tools/atlas_lib.py`).
 - `people[].dblp` (dblp person ids) and `people[].orcid` are filled when known.
   They are the safest way to say that two people of two conferences are one person.
 
