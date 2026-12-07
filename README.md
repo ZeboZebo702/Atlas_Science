@@ -14,6 +14,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | DATE: Design, Automation and Test in Europe (1998-2026) | [site](https://zebozebo702.github.io/DATE_atlas/) · [repository](https://github.com/ZeboZebo702/DATE_atlas) |
 | DAC: Design Automation Conference (1964-2026) | [site](https://zebozebo702.github.io/DAC_atlas/) · [repository](https://github.com/ZeboZebo702/DAC_atlas) |
 | ICCAD: IEEE/ACM International Conference on Computer-Aided Design (1988-2025) | [site](https://zebozebo702.github.io/ICCAD_atlas/) · [repository](https://github.com/ZeboZebo702/ICCAD_atlas) |
+| ASP-DAC: Asia and South Pacific Design Automation Conference (1995-2026) | [site](https://zebozebo702.github.io/ASP-DAC_atlas/) · [repository](https://github.com/ZeboZebo702/ASP-DAC_atlas) |
 
 ## What you see
 

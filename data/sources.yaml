@@ -1,6 +1,6 @@
 # The combined atlas: settings, and the conference atlases it reads.
 id: atlas
-short: IWLS + IWSBP + ARITH + RM + DATE + DAC + ICCAD
+short: IWLS + IWSBP + ARITH + RM + DATE + DAC + ICCAD + ASP-DAC
 name: Atlas of Science Conferences
 edition_word: meeting
 # layout: "galaxies" puts every conference in its own part of the map (a galaxy); leave it out for one big map.
@@ -62,3 +62,5 @@ conferences:
     exchange: https://raw.githubusercontent.com/ZeboZebo702/DAC_atlas/main/docs/exchange.json
   - id: iccad
     exchange: https://raw.githubusercontent.com/ZeboZebo702/ICCAD_atlas/main/docs/exchange.json
+  - id: aspdac
+    exchange: https://raw.githubusercontent.com/ZeboZebo702/ASP-DAC_atlas/main/docs/exchange.json
