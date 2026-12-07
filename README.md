@@ -80,7 +80,7 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
 | `data/people.csv`, `data/across.md`, `data/stats.json` | results of the build |
 | `data/layout.json` | positions of the circles (kept between builds) |
-| `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`): laid out again only when people or their home conferences change |
+| `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places (only `--layout` lays out the whole universe again) |
 | `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
 | `tools/fetch_sources.py`, `tools/build_combined.py` | the scripts; `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
 
