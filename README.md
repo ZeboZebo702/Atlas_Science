@@ -15,6 +15,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | DAC: Design Automation Conference (1964-2026) | [site](https://zebozebo702.github.io/DAC_atlas/) · [repository](https://github.com/ZeboZebo702/DAC_atlas) |
 | ICCAD: IEEE/ACM International Conference on Computer-Aided Design (1988-2025) | [site](https://zebozebo702.github.io/ICCAD_atlas/) · [repository](https://github.com/ZeboZebo702/ICCAD_atlas) |
 | ASP-DAC: Asia and South Pacific Design Automation Conference (1995-2026) | [site](https://zebozebo702.github.io/ASP-DAC_atlas/) · [repository](https://github.com/ZeboZebo702/ASP-DAC_atlas) |
+| FPL: International Conference on Field-Programmable Logic and Applications (1992-2026) | [site](https://zebozebo702.github.io/FPL_atlas/) · [repository](https://github.com/ZeboZebo702/FPL_atlas) |
 
 ## What you see
 
