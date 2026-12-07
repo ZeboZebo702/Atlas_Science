@@ -13,6 +13,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | ARITH: IEEE Symposium on Computer Arithmetic (1969-2026) | [site](https://zebozebo702.github.io/ARITH_Atlas/) · [repository](https://github.com/ZeboZebo702/ARITH_Atlas) |
 | DATE: Design, Automation and Test in Europe (1998-2026) | [site](https://zebozebo702.github.io/DATE_atlas/) · [repository](https://github.com/ZeboZebo702/DATE_atlas) |
 | DAC: Design Automation Conference (1964-2026) | [site](https://zebozebo702.github.io/DAC_atlas/) · [repository](https://github.com/ZeboZebo702/DAC_atlas) |
+| ICCAD: IEEE/ACM International Conference on Computer-Aided Design (1988-2025) | [site](https://zebozebo702.github.io/ICCAD_atlas/) · [repository](https://github.com/ZeboZebo702/ICCAD_atlas) |
 
 ## What you see
 
