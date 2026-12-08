@@ -21,6 +21,12 @@ To start an atlas for a new conference: copy the tools and `docs/index.html`, wr
 `data/atlas.yaml`, `data/workshops.yaml` and one programme file per year, then run
 `python3 tools/check_atlas.py && python3 tools/build_atlas.py --layout`.
 
+A workshop that is **always** held inside one conference gets no repository of its own: it lives in a folder
+of that conference's repository, for example `ulsi/` in the ISMVL atlas, with its data in `ulsi/data/` (the same
+files as above) and its page in `docs/ulsi/` (a copy of `docs/index.html`). The same tools build it when
+the environment variable `ATLAS_SUB` names the folder: `ATLAS_SUB=ulsi python3 tools/build_atlas.py`.
+Its exchange file is then `docs/ulsi/exchange.json`.
+
 ## The exchange file: `docs/exchange.json`
 
 Every build writes it. It is served by GitHub Pages at `<site>/exchange.json`, so any other

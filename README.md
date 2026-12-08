@@ -18,6 +18,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | FPL: International Conference on Field-Programmable Logic and Applications (1992-2026) | [site](https://zebozebo702.github.io/FPL_atlas/) · [repository](https://github.com/ZeboZebo702/FPL_atlas) |
 | RM: Reed-Muller Workshop (1993-2025) | [site](https://zebozebo702.github.io/RM_Atlas/) · [repository](https://github.com/ZeboZebo702/RM_Atlas) |
 | ISMVL: IEEE International Symposium on Multiple-Valued Logic (1971-2026) | [site](https://zebozebo702.github.io/ISMVL_atlas/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) |
+| ULSIWS: International Workshop on Post-Binary ULSI Systems (1992-2026, held inside ISMVL) | [site](https://zebozebo702.github.io/ISMVL_atlas/ulsi/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) (folder `ulsi/`) |
 
 ## What you see
 
@@ -33,7 +34,8 @@ one person can be followed **across conferences**, and co-author links can be se
 - A workshop held together with a conference lies **inside that conference's galaxy**, as much as the share of
   its meetings held there: the Reed-Muller Workshop met with ISMVL at 10 of its 17 meetings, so the RM galaxy
   is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
-  with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)).
+  with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
+  under the workshop, so no two circles lie on top of each other.
 - **Bridges between conferences** (a tick box, off at the start): a band between two galaxies of the ticked
   conferences, with the number of people who took part in both; closer up, the lines join the copies of one person.
 - Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
@@ -48,8 +50,13 @@ one person can be followed **across conferences**, and co-author links can be se
   "First author of 5 of 12 papers".
 - The meetings of each conference are folded lists under the numbers (one per conference, and one for the
   upcoming meetings); a list opens with a click.
-- "Colour: conference" paints every person by the conference where they have most papers;
-  people of several conferences are drawn in the text colour.
+- "Colour: conference" with **up to 8 ticked conferences**: each ticked conference has its own colour (its galaxy
+  and its people), and the legend lists exactly them; people of several ticked conferences are drawn in the text colour.
+- With **more than 8 ticked**, the colours are those of **topics** (11 topics, listed in
+  [`data/topics.yaml`](data/topics.yaml) with the words that find them in a paper title): a person has the colour
+  of his or her main topic, a galaxy the mix of the colours of its topics in the shares of its papers (FPL: mostly
+  the FPGA colour, a quarter of "architecture"). Grey: no topic found. Hovering over a person shows the topics:
+  "Topics: Computer arithmetic 60% · FPGA and reconfigurable computing 40%".
 - The **Conferences** list (top right) chooses which conferences are shown: tick one, several (for example
   IWLS + ARITH) or all; "only this" and "all" are one click. The list has a search box, so it stays usable
   with many conferences.
