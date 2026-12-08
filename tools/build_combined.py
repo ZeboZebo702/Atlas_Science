@@ -196,9 +196,9 @@ def nest_offset(rh, rw, share):
 def nest_galaxies(placed, hosts, ties):
     """Put every hosted workshop galaxy into (or partly into) its host galaxy. The workshop sticks out
     towards the other galaxies it shares most people with (or straight up, with none). Two workshops
-    inside one host must not lie on each other: the one least inside takes its place first (where it
-    sticks out matters most), then the others, each turning around the host's centre (5 degrees at a
-    time, both ways) until it is free.
+    inside one host are spread evenly around it (two of them on opposite sides): the one least inside
+    takes its place first (where it sticks out matters most), the others follow at equal angles, each
+    turning a little (5 degrees at a time, both ways) if it would still touch another.
     `placed`: galaxy -> {"x", "y", "r"} (hosts placed already). Returns {workshop: (x, y)}."""
     out = {}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
@@ -217,6 +217,10 @@ def nest_galaxies(placed, hosts, ties):
             vx, vy = 0.0, -1.0
         a0 = math.atan2(vy, vx)
         sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h]
+        if sibs:     # spread the workshops of one host evenly around it: two of them on opposite sides
+            n = sum(1 for v in hosts if hosts[v][0] == h and v in placed)
+            (fx, fy), _ = sibs[0]
+            a0 = math.atan2(fy - g["y"], fx - g["x"]) + 2 * math.pi * len(sibs) / n
         best = None
         for k in range(73):
             a = a0 + math.radians(5 * ((k + 1) // 2) * (1 if k % 2 else -1))
