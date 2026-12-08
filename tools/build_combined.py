@@ -30,6 +30,7 @@ import hashlib
 import json
 import math
 import pathlib
+import re
 import sys
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
@@ -143,6 +144,28 @@ REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share o
 def apart(a, b):
     """How far apart the centres of two galaxies must be so that their glows do not touch."""
     return 1.15 * (a["r"] + b["r"]) + GAP
+
+
+def load_topics():
+    """data/topics.yaml: the topics (base colours) and the words that find them in a title."""
+    out = []
+    for t in (load_yaml(DATA / "topics.yaml", {}) or {}).get("topics") or []:
+        words = [w.strip() for w in str(t.get("words") or "").split(",") if w.strip()]
+        out.append({"id": t["id"], "name": t["name"],
+                    "re": [re.compile(r"(?<![a-z0-9])" + w, re.I) for w in words]})
+    return out
+
+
+def topic_of(title, topics):
+    """The topic of a paper: the one whose words are found most often in its title (the first one on a tie),
+    or -1 when no word is found. Example: "A fast floating-point multiplier for FPGAs" has 2 words of
+    "Computer arithmetic" (floating-point, multiplier) and 1 of "FPGA": its topic is computer arithmetic."""
+    best, k = 0, -1
+    for i, t in enumerate(topics):
+        n = sum(1 for r in t["re"] if r.search(title))
+        if n > best:
+            best, k = n, i
+    return k
 
 
 def galaxy_hosts(confs, ids):
@@ -336,6 +359,46 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
     galaxies = [dict(placed[c], n=count[c], **inside(c, hosts)) for c in order]
     return pos, galaxies
+
+
+def clear_workshops(pos, copies, home, galaxies):
+    """Where a workshop galaxy lies inside its host galaxy, the host's circles must not lie under the workshop's.
+    So the host's people near the workshop are moved out of it, along the line from the workshop's centre:
+    everyone of the host within the distance `outer` of that centre is squeezed into the ring between `inner`
+    (just outside the workshop) and `outer`, keeping his or her direction and order. People further away do
+    not move. Example: RM (radius 750) inside ISMVL: a person of ISMVL 300 from the centre of RM moves to
+    about 960 from it, a person at 1200 moves only a little.
+    Only the positions shown are changed; data/galaxies.json keeps the layout itself.
+    Returns the new positions; the copies (people of other galaxies shown in the host) are moved in place."""
+    out = dict(pos)
+    for g in galaxies:
+        if "in" not in g:
+            continue
+        h, wx, wy = g["in"], g["x"], g["y"]
+        inner = g["r"] + 15
+        outer = inner + max(0.6 * g["r"], 200)
+
+        def move(x, y):
+            dx, dy = x - wx, y - wy
+            d = math.hypot(dx, dy)
+            if d >= outer:
+                return None
+            if d < 1e-6:
+                dx, dy, d = 1.0, 0.0, 1.0
+            nd = inner + d * (outer - inner) / outer
+            return [round(wx + dx / d * nd, 1), round(wy + dy / d * nd, 1)]
+        for p in pos:
+            if home[p] == h:
+                m = move(*pos[p])
+                if m:
+                    out[p] = m
+        for p, cps in copies.items():
+            for cp in cps:
+                if cp[0] == h:
+                    m = move(cp[1], cp[2])
+                    if m:
+                        cp[1], cp[2] = m
+    return out
 
 
 def galaxy_ties(people, items, papers_of, talks_of):
@@ -596,6 +659,14 @@ def main():
         for it in ex["items"]:
             items.append({**it, "c": c, "u": web.get(it["edition"], ""),
                           "pp": [dict(a, pid=person_of[(c, a["id"])]) for a in it["people"]]})
+    # the topic of every paper and poster (by the words of its title), and the share of each topic in a conference
+    topics = load_topics()
+    for it in items:
+        if it["kind"] in WORK_KINDS and topics:
+            it["tp"] = topic_of(it["title"], topics)
+    for c, conf in enumerate(conferences):
+        n = collections.Counter(it["tp"] for it in items if it["c"] == c and it.get("tp", -1) >= 0)
+        conf["tp"] = [[k, v] for k, v in sorted(n.items(), key=lambda x: (-x[1], x[0]))]
     workshops.sort(key=lambda w: (w["year"], w["c"]))
     items.sort(key=lambda it: (it["year"], it["c"], it["id"]))
 
@@ -653,6 +724,7 @@ def main():
         write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
                            "galaxies": galaxies})
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies)
+        pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
     else:
         pos = layout(people, edges + talk_edges, old, recompute)
         write_json(DATA / "layout.json", dict(sorted(pos.items())))
@@ -665,8 +737,9 @@ def main():
     meta.update({k: cfg[k] for k in ("contact_code",) if cfg.get(k)})   # e-mail for suggestions and corrections
     atlas = {
         "meta": meta, "conferences": conferences, "workshops": workshops,
+        **({"topics": [{"id": t["id"], "name": t["name"]} for t in topics]} if topics else {}),
         "papers": [{"c": it["c"], "n": it["edition"], "y": it["year"], "t": it["title"], "u": it["u"], "k": it["kind"],
-                    "s": it["session"], "a": [idx[p] for p in it["uniq"]],
+                    "s": it["session"], "a": [idx[p] for p in it["uniq"]], **({"tp": it["tp"]} if it.get("tp", -1) >= 0 else {}),
                     **({"r": [[idx[a["pid"]], a["role"]] for a in it["pp"] if a.get("role") and a["role"] != "chair"]}
                        if any(a.get("role") and a["role"] != "chair" for a in it["pp"]) else {})} for it in items],
         "people": [{"id": p, "name": people[p]["name"], "al": people[p]["aliases"], "dblp": people[p]["dblp"],
