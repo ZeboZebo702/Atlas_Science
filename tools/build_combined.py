@@ -419,12 +419,19 @@ def write_split(docs, atlas):
         if old.suffix in (".js", ".webp"):
             old.unlink()
     cs_of = [sorted({PP[k]["c"] for k in q["p"]}) for q in P]
+    deg = collections.Counter()                 # co-authors in the whole atlas
+    for a, b, _w in atlas["edges"]:
+        deg[a] += 1
+        deg[b] += 1
+    # what the page counts for a person over the whole atlas, so it is right before all parts are loaded:
+    # papers, posters, talks (not chairs), works as first author, works, items, first year, co-authors
     totals = []
     for i, q in enumerate(P):
         ks = q["p"]
         totals.append([sum(1 for k in ks if PP[k]["k"] == "paper"), sum(1 for k in ks if PP[k]["k"] == "poster"),
                        sum(1 for k in ks if talk(PP[k]) and PP[k]["k"] != "session"),
-                       sum(1 for k in ks if not talk(PP[k]) and PP[k]["a"][0] == i), sum(1 for k in ks if not talk(PP[k]))])
+                       sum(1 for k in ks if not talk(PP[k]) and PP[k]["a"][0] == i), sum(1 for k in ks if not talk(PP[k])),
+                       len(ks), min((PP[k]["y"] for k in ks), default=0), deg[i]])
     files, info = {}, []
     gal = {g["c"]: g for g in atlas.get("galaxies") or []}
     for c, conf in enumerate(confs):
@@ -518,8 +525,8 @@ def start_numbers(atlas, totals, cs_of):
             "sessions": sum(1 for q in PP if q["k"] == "session"),
             "links": len(links), "groups": len(groups), "largest": max(groups.values(), default=0),
             "people": len(P), "several": sum(1 for x in cs_of if len(x) > 1),
-            "top_papers": [[i, n, P[i]["name"]] for i, n in top(lambda i: totals[i][0])],
-            "top_coauthors": [[i, n, P[i]["name"]] for i, n in top(lambda i: len(co.get(i, ())))]}
+            "top_papers": [[i, n, P[i]["name"], P[i]["id"], cs_of[i]] for i, n in top(lambda i: totals[i][0])],
+            "top_coauthors": [[i, n, P[i]["name"], P[i]["id"], cs_of[i]] for i, n in top(lambda i: len(co.get(i, ())))]}
 
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent

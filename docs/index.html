@@ -261,8 +261,16 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 <script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="atlas.js"></script>
 <script>
-(function () {
-  const A = window.ATLAS || { workshops: [], papers: [], people: [], edges: [], groups: [] };
+// The page. It is a function, so that a universe kept in parts (see the loader at the end) can set it up
+// again, with more conferences, whenever more parts have come. API is null for an atlas in one file.
+function atlasBoot(A, API) {
+  const SP = API ? A.split : null, SUM = SP ? SP.summary : null;
+  // every listener added while the page is set up is taken away again when it is set up anew
+  const ac = new AbortController(), addL = EventTarget.prototype.addEventListener;
+  EventTarget.prototype.addEventListener = function (t, f, o) {
+    return addL.call(this, t, f, o === undefined || typeof o === "boolean" ? { capture: !!o, signal: ac.signal } : Object.assign({ signal: ac.signal }, o));
+  };
+  try {
   const P = A.people, PP = A.papers;
   // meta: the settings of this atlas (data/atlas.yaml). A combined atlas of several conferences
   // also has A.conferences, and every workshop and paper has "c", the number of its conference.
@@ -306,22 +314,31 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const words = s => fold(s).split(/[\s.,'’-]+/).filter(Boolean);
   const years = PP.map(p => p.y);
-  const Y0 = years.length ? Math.min(...years) : 1987, Y1 = years.length ? Math.max(...years) : 2026;
-  const firstYear = P.map(p => Math.min(...p.p.map(i => PP[i].y)));
+  const Y0 = SP ? SP.years[0] : years.length ? Math.min(...years) : 1987, Y1 = SP ? SP.years[1] : years.length ? Math.max(...years) : 2026;
+  // A universe in parts: a person's numbers over the whole atlas come with the person (t), since some of
+  // the person's conferences may not be loaded yet: [papers, posters, talks, first author, works, items, first year, co-authors]
+  const TOT = P.map(p => p.t || null);
+  const firstYear = P.map((p, i) => TOT[i] ? TOT[i][6] : Math.min(...p.p.map(k => PP[k].y)));
   // A "talk" is an item of the programme that is not a paper (keynote, invited talk, panel...).
   // A poster is joint work like a paper (it joins its authors with lines) but is counted apart.
   const isTalk = k => !!PP[k].k && PP[k].k !== "paper" && PP[k].k !== "poster";
   const isPoster = k => PP[k].k === "poster";
   const isPaper = k => !isTalk(k) && !isPoster(k);
-  const nWork = P.map(p => p.p.filter(k => !isTalk(k)).length);      // papers and posters
-  const nPap = P.map(p => p.p.filter(isPaper).length), nPost = P.map(p => p.p.filter(isPoster).length);
+  const nWork = P.map((p, i) => TOT[i] ? TOT[i][4] : p.p.filter(k => !isTalk(k)).length);      // papers and posters
+  const nPap = P.map((p, i) => TOT[i] ? TOT[i][0] : p.p.filter(isPaper).length), nPost = P.map((p, i) => TOT[i] ? TOT[i][1] : p.p.filter(isPoster).length);
   // the first author of a paper or poster: usually the person who did most of the work
-  const nLead = P.map((p, i) => p.p.filter(k => !isTalk(k) && PP[k].a[0] === i).length);
+  const nLead = P.map((p, i) => TOT[i] ? TOT[i][3] : p.p.filter(k => !isTalk(k) && PP[k].a[0] === i).length);
   const isChair = k => PP[k].k === "session";        // a chaired session: a role, not a talk
-  const nTalk = P.map(p => p.p.filter(k => isTalk(k) && !isChair(k)).length);
+  const nTalk = P.map((p, i) => TOT[i] ? TOT[i][2] : p.p.filter(k => isTalk(k) && !isChair(k)).length);
+  const nItems = P.map((p, i) => TOT[i] ? TOT[i][5] : p.p.length);
   const NPAPERS = PP.filter((p, k) => isPaper(k)).length, NPOSTERS = PP.filter((p, k) => isPoster(k)).length;
   const NSESS = PP.filter((p, k) => isChair(k)).length;
   const NTALKS = PP.length - NPAPERS - NPOSTERS - NSESS;
+  // A universe in parts: which conferences are here now. Until the parts of the ticked conferences have
+  // come, the start card and the numbers come from the summary the build made (SUM).
+  const LOADED = SP ? new Set(SP.loaded) : null, partIn = c => !SP || LOADED.has(c);
+  const everyPart = () => !SP || LOADED.size === A.conferences.length;
+  const HAS_POSTERS = SUM && !everyPart() ? SUM.posters > 0 : NPOSTERS > 0, HAS_TALKS = SUM && !everyPart() ? SUM.talks + SUM.sessions > 0 : NTALKS > 0;
   const talksOn = () => document.getElementById("talks").checked;
   const postersOn = () => document.getElementById("posters").checked;
   const leadOn = () => document.getElementById("lead").checked;
@@ -348,16 +365,23 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const joins = k => !isTalk(k) || (talksOn() && PP[k].k !== "panel" && !isChair(k));
   const coCount = P.map(() => 0);
   A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
+  TOT.forEach((x, i) => { if (x) coCount[i] = x[7]; });
   const GROUP_TOKENS = ["--g1", "--g2", "--g3", "--g4", "--g5", "--g6"];
   // The conferences shown (a combined atlas): any set of them, all at the start.
   const CF = new Set(CONFS.map((c, x) => x));
   // lists of conferences are shown in alphabetical order of their short names
   const ABC = CONFS.map((c, x) => x).sort((a, b) => CONFS[a].short.localeCompare(CONFS[b].short));
   const cfOn = x => CF.has(x.c || 0);
+  const tickedIn = () => !SP || [...CF].every(partIn);           // are the parts of all ticked conferences here?
+  // the first view: every conference, all years, no filter (the build counted its numbers: SUM)
+  const firstView = () => allOn() && !leadOn() && postersOn() && talksOn() && !document.getElementById("big").checked &&
+    !document.getElementById("solo").checked && document.getElementById("hl").value === "all" && (+document.getElementById("y0").value || Y0) === Y0 && (+document.getElementById("y1").value || Y1) === Y1;
   // When only some conferences are ticked, a person's numbers are shown for the ticked conferences,
   // with all of the person's numbers in brackets: "3 (12) papers".
   const partCf = () => MULTI && CF.size < CONFS.length;
-  const cnt = (i, f) => { const a = P[i].p.filter(f); return [partCf() ? a.filter(k => cfOn(PP[k])).length : a.length, a.length]; };
+  // ti: the place of this number in the person's whole-atlas numbers (TOT)
+  const cnt = (i, f, ti) => { const a = P[i].p.filter(f), all = TOT[i] && ti !== undefined ? TOT[i][ti] : a.length;
+    return [partCf() ? a.filter(k => cfOn(PP[k])).length : all, all]; };
   const both = ([s, a]) => partCf() ? `${s} (${a})` : `${a}`;
   const isLead = i => k => !isTalk(k) && PP[k].a[0] === i;
   const allOn = () => CF.size === CONFS.length;
@@ -375,13 +399,22 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const NORD = [...Array(NP + CP.length).keys()].sort((u, v) => own(u) - own(v) || u - v);   // the most active first
   // A line between two circles a < b has the number key a * NV + b (numbers are much faster than "a-b" texts).
   const NV = NP + CP.length, pkey = (a, b) => a < b ? a * NV + b : b * NV + a, kA = k => Math.floor(k / NV), kB = k => k % NV;
-  const GN = new Map();                          // people in each galaxy (at home or as a copy)
-  if (GAL) NORD.forEach(v => GN.set(gOf(v), (GN.get(gOf(v)) || 0) + 1));
+  // people in each galaxy (at home or as a copy) who are shown now: counted again at every paint, so the
+  // number under a galaxy's name follows the years, "first authors only" and the other options
+  const GN = new Map();
+  const countGN = () => {
+    GN.clear();
+    if (GAL && VIS) P.forEach((p, i) => {
+      if (!VIS.showN[i]) return;
+      const cs = new Set(); p.p.forEach(k => { if (VIS.mine(k, i)) cs.add(PP[k].c || 0); });
+      cs.forEach(c => GN.set(c, (GN.get(c) || 0) + 1));
+    });
+  };
 
   // In a combined atlas: the conference where a person has most items.
   const mainConf = P.map(p => { const n = new Map(); p.p.forEach(k => n.set(PP[k].c || 0, (n.get(PP[k].c || 0) || 0) + 1));
     return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0]; });
-  const nConfs = P.map(p => new Set(p.p.map(k => PP[k].c || 0)).size);
+  const nConfs = P.map(p => p.cs ? p.cs.length : new Set(p.p.map(k => PP[k].c || 0)).size);
   function colorOf(i, mode) {
     const p = P[i];
     if (mode === "cfr") return css(nConfs[i] > 1 ? "--fg" : mainConf[i] < 6 ? GROUP_TOKENS[mainConf[i]] : "--gx");
@@ -437,14 +470,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   }
   // Names of all people would cover the picture when it is zoomed out.
   // So far away we write only the names of the most active authors; close up, everyone's.
-  const ranks = P.map((p, i) => i).sort((a, b) => P[b].p.length - P[a].p.length || coCount[b] - coCount[a]);
+  const ranks = P.map((p, i) => i).sort((a, b) => nItems[b] - nItems[a] || coCount[b] - coCount[a]);
   const keyPeople = new Set(ranks.slice(0, 40));
   let closeUp = false;
   // Focus: when one author is chosen, only this author and the co-authors stay bright;
   // everything else fades, so the names of other people do not cover the picture.
-  let focus = null, focusSet = null, revMode = false;   // revMode: the possible reviewers are shown around the author
+  let focus = null, focusSet = null, revMode = false, revIds = null;   // revMode: the possible reviewers are shown around the author
   function setFocus(i) {
-    focus = i; revMode = false;
+    focus = i; revMode = false; revIds = null;
     focusSet = null;
     if (i === null || i === undefined) { focus = null; return; }
     focusSet = new Set([i]);
@@ -468,7 +501,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const hlBig = i => hlSet && !focusSet && hlSet.size <= 150 && hlSet.has(i);
   function hlLook(i) {
     const sc = (typeof net !== "undefined" && net.getScale()) || 1;
-    return { size: Math.min(9, 3 + Math.sqrt(P[i].p.length)) / Math.min(1, sc),
+    return { size: Math.min(9, 3 + Math.sqrt(nItems[i])) / Math.min(1, sc),
              font: { size: 13 / Math.min(1, sc), color: css("--fg"), face: "Instrument Sans, system-ui, sans-serif",
                      strokeWidth: 3 / Math.min(1, sc), strokeColor: css("--surface") } };
   }
@@ -491,7 +524,28 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   let VIS = null, look = null, lastView = "", fitted = false, adj = null, drawn = new Set(), drawnE = new Set(), capHit = false, dust = [];
   // after every move or zoom: which people are in view now (a short pause first, so a quick pinch is not slowed)
   let lodT = null;
-  const lodLater = () => { if (!LOD || !VIS) return; clearTimeout(lodT); lodT = setTimeout(syncDrawn, 150); };
+  const lodLater = () => { if (!LOD || !VIS) return; clearTimeout(lodT); lodT = setTimeout(() => { syncDrawn(); zoomLoad(); }, 150); };
+  // A universe in parts: what must be here now. The parts of the galaxies you came close to; with any
+  // option changed (years, first authors only...) the parts of all ticked conferences, so that every
+  // number is right; with a person chosen, every conference of this person.
+  const zoomWant = new Set();
+  function needed() {
+    if (!SP) return [];
+    const want = new Set(zoomWant);
+    if (!firstView()) CF.forEach(c => want.add(c));
+    if (focus !== null) (P[focus].cs || []).forEach(c => want.add(c));
+    return [...want].filter(c => !partIn(c) && SP.parts[c]);
+  }
+  // while the page is set up again, nothing is loaded: the boxes still show the old choices until restore()
+  let quiet = !!API;
+  const fetchMore = () => { if (quiet) return false; const m = needed(); return m.length ? API.need(m) : false; };
+  function zoomLoad() {
+    if (!SP || !fitted || scaleNow() < NEAR * 0.6) return;
+    const box = document.getElementById("net");
+    const a = net.DOMtoCanvas({ x: 0, y: 0 }), b = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
+    GAL.forEach(g => { if (CF.has(g.c) && !partIn(g.c) && g.x + g.r > a.x && g.x - g.r < b.x && g.y + g.r > a.y && g.y - g.r < b.y) zoomWant.add(g.c); });
+    fetchMore();
+  }
   const scaleNow = () => { try { return net.getScale(); } catch (e) { return 0; } };   // 0 before the map exists
   function wanted() {
     const { showN, showV, col, same } = VIS;
@@ -528,8 +582,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const [x, y] = ring.get(v) || [nX(v), nY(v)];
     const on = focusSet && !off;
     const row = { id: v, label: labelFor(i), x, y,
-      title: `${nameWith(i)} · ${both(cnt(i, isPaper))} ${t().papersShort}` + (nPost[i] && postersOn() ? ` + ${both(cnt(i, isPoster))} ${t().kPosters}` : "") +
-        (nTalk[i] && talksOn() ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k)))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i)))} as first author` : "") +
+      title: `${nameWith(i)} · ${both(cnt(i, isPaper, 0))} ${t().papersShort}` + (nPost[i] && postersOn() ? ` + ${both(cnt(i, isPoster, 1))} ${t().kPosters}` : "") +
+        (nTalk[i] && talksOn() ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k), 2))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i), 3))} as first author` : "") +
         (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : ""),
       borderWidth: i === focus ? 3 : 1,
       color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
@@ -591,6 +645,19 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const one = () => {
       if (run !== dustRun || !todo.length) return;
       const g = todo.shift();
+      if (!partIn(g.c)) {               // not loaded yet: the far picture the build made, in the colour of the galaxy
+        const far = SP.parts[g.c] && SP.parts[g.c].far, col = css(g.c < 6 ? GROUP_TOKENS[g.c] : "--gx");
+        if (far) API.image(far.src).then(img => {
+          if (run !== dustRun) return;
+          const R = g.r * 1.05, cv = document.createElement("canvas"); cv.width = img.width; cv.height = img.height;
+          const x = cv.getContext("2d"); x.drawImage(img, 0, 0);
+          x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, cv.width, cv.height);
+          dust.push({ g, R, cv });
+          try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+        }).catch(() => {});
+        setTimeout(one, 0);
+        return;
+      }
       // a phone gets smaller pictures: 4 times less memory and much faster to draw, and its screen is small anyway
       const R = g.r * 1.05, S = Math.round(Math.max(256, Math.min(NMAX < 2500 ? 1024 : 2048, R / 3))), k = S / (2 * R);
       const cv = document.createElement("canvas"); cv.width = cv.height = S;
@@ -612,7 +679,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         const v = NORD[j], i = own(v);
         if (gOf(v) !== g.c || !showV(v)) continue;
         x.fillStyle = bright(i) ? look.col(i) : look.faded;
-        const r = dot * (P[i].p.length > 20 ? 1.8 : P[i].p.length > 5 ? 1.3 : 1);
+        const r = dot * (nItems[i] > 20 ? 1.8 : nItems[i] > 5 ? 1.3 : 1);
         x.beginPath(); x.arc(X(nX(v)), Y(nY(v)), r, 0, 2 * Math.PI); x.fill(); any++;
       }
       if (any) dust.push({ g, R, cv });
@@ -646,6 +713,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   function paint() {
     const mode = document.getElementById("color").value;
     VIS = visible();
+    countGN();
     const { showN, pair } = VIS;
     // colours are read once for the whole picture (reading a colour from the page is slow)
     const memo = new Map(), cssM = name => memo.has(name) ? memo.get(name) : (memo.set(name, css(name)), memo.get(name));
@@ -682,7 +750,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       const line = (a, b, w) => {
         cr.push(nX(a), nY(a), nX(b), nY(b));
         const pk = Math.min(gOf(a), gOf(b)) * 100000 + Math.max(gOf(a), gOf(b));
-        (byPair.get(pk) || byPair.set(pk, []).get(pk)).push([w * 1000 + P[own(a)].p.length + P[own(b)].p.length, a, b]); };
+        (byPair.get(pk) || byPair.set(pk, []).get(pk)).push([w * 1000 + nItems[own(a)] + nItems[own(b)], a, b]); };
       if (VIS.col) pair.forEach((w, k) => { const a = kA(k), b = kB(k); if (gOf(a) !== gOf(b) && !VIS.same.has(k)) line(a, b, w); });
       else CP.forEach(([i], k) => { if (VIS.showV(NP + k) && VIS.showV(i)) line(i, NP + k, 1); });
       CROSS = Float32Array.from(cr);
@@ -700,11 +768,13 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         }
       });
       SHARED = [...sh.entries()].map(([k, n]) => k.split("-").map(Number).concat([n]));
+      if (!everyPart()) SHARED = (A.galaxy_links || []).map(x => x.slice());
     }
     nodes.clear(); edges.clear(); drawn = new Set(); drawnE = new Set();
     syncDrawn();
     makeDust();
     stats(showN.reduce((s, v) => s + (v ? 1 : 0), 0));
+    if (SP) fetchMore();
     legend(mode);
   }
   const net = new vis.Network(document.getElementById("net"), { nodes, edges }, {
@@ -727,8 +797,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const y0 = Math.min(...gs.map(g => g.y - R(g))), y1 = Math.max(...gs.map(g => g.y + R(g)));
     const box = document.getElementById("net");
     const scale = 0.96 * Math.min(box.clientWidth / (x1 - x0), box.clientHeight / (y1 - y0));
-    net.moveTo({ position: { x: (x0 + x1) / 2, y: (y0 + y1) / 2 }, scale, animation: (opt && opt.animation) || false });
+    lastFit = { position: { x: (x0 + x1) / 2, y: (y0 + y1) / 2 }, scale, at: opt && opt.animation ? Date.now() : 0 };
+    net.moveTo({ position: lastFit.position, scale, animation: (opt && opt.animation) || false });
   }
+  let lastFit = null;
   if (GAL) {
     const galColor = c => css(c < 6 ? GROUP_TOKENS[c] : "--gx");
     net.on("beforeDrawing", ctx => {
@@ -847,7 +919,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         ctx.lineWidth = 5 / sc; ctx.strokeStyle = css("--surface"); ctx.fillStyle = galColor(g.c);
         ctx.strokeText(cf.short, g.x, ty); ctx.fillText(cf.short, g.x, ty);
         ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
-        const sub = `${(GN.get(g.c) || g.n).toLocaleString("en")} people`;
+        const sub = `${(GN.has(g.c) ? GN.get(g.c) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people`;
         if (px >= 14) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
         ctx.restore();
       });
@@ -896,7 +968,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
       (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [x, CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[2]).map(z => `<span class="${CF.has(z[0]) ? "" : "offcf"}"><b>${esc(z[1])}</b> ${z[2]}</span>`).join(" · ")}</p>` : "") +
       (partCf() ? `<p class="muted">${esc(L.partNote)}</p>` : "") +
-      (nWork[i] ? `<p>${L.leadOf(both(cnt(i, isLead(i))), both(cnt(i, k => !isTalk(k))), nPost[i] > 0)}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
+      (nWork[i] ? `<p>${L.leadOf(both(cnt(i, isLead(i), 3)), both(cnt(i, k => !isTalk(k), 4)), nPost[i] > 0)}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
       (nWork[i] ? `<button type="button" class="revbtn" data-rev="${i}">🔍 Find reviewers for this author</button>` : "") +
       `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
       `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
@@ -935,6 +1007,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   // T: one author, or all authors of a paper (a list). A possible reviewer has no joint paper with ANY of them.
   function findReviewers(T) {
     T = [...new Set([].concat(T))];
+    if (SP && !tickedIn()) { API.need([...CF], { rev: T.map(a => P[a].id) }); return; }
     const { vec, vecOf, adj } = revData(), inT = new Set(T), names = T.map(a => esc(P[a].name));
     const nameList = names.length > 2 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names.join(" and ");
     // the topic of the paper: the words of all its authors' titles together
@@ -990,7 +1063,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       T.map(a => `<button type="button" class="revbtn" data-go="${a}">← ${esc(P[a].name)}</button>`).join(" ");
     document.getElementById("card").scrollTop = 0;
     // on the map: the (first) author in the middle, the other authors and the possible reviewers on a ring around
-    focus = T[0]; focusSet = new Set([...T, ...top.map(r => r.j)]); revMode = true;
+    focus = T[0]; focusSet = new Set([...T, ...top.map(r => r.j)]); revMode = true; revIds = T.map(a => P[a].id);
     paint(); net.unselectAll();
     if (nodes.get(T[0])) fitFocus();
   }
@@ -1017,37 +1090,53 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     // papers per person, co-authors, links, groups of people joined by chains of co-authors.
     // With "first authors only", a paper counts only for its first author.
     const lead = leadOn(), po = postersOn();
-    const tP = new Int32Array(NP), tW = new Int32Array(NP), co = new Array(NP).fill(null), links = new Set();
-    let nPapers = 0, nPosters = 0, nTalks = 0, nSess = 0;
-    PP.forEach((p, k) => {
-      if (!cfOn(p)) return;
-      if (isChair(k)) { nSess++; return; }
-      if (isTalk(k)) { nTalks++; return; }
-      if (isPoster(k)) { if (!po) return; nPosters++; } else nPapers++;
-      (lead ? p.a.slice(0, 1) : p.a).forEach(a => { tW[a]++; if (!isPoster(k)) tP[a]++;
-        p.a.forEach(b => { if (b !== a) { (co[a] || (co[a] = new Set())).add(b); links.add(a < b ? a * NP + b : b * NP + a); } }); });
-    });
-    const tC = Array.from(co, x => x ? x.size : 0);
-    const nLinks = links.size;
-    const up = P.map((p, i) => i);                     // groups: union-find over the co-author links
-    const root = i => { while (up[i] !== i) { up[i] = up[up[i]]; i = up[i]; } return i; };
-    co.forEach((x, a) => { if (x) x.forEach(b => { up[root(a)] = root(b); }); });
-    const gsize = new Map();
-    P.forEach((p, i) => { if (tW[i]) { const r = root(i); gsize.set(r, (gsize.get(r) || 0) + 1); } });
-    const big = Math.max(0, ...gsize.values());
     const withData = S.filter(s => s.has).length;
     const which = allOn() ? "" : ` <span class="muted">(${ABC.filter(x => CF.has(x)).map(x => esc(CONFS[x].short)).join(", ")})</span>`;
-    // the 12 people with the most: first find the 12th largest number, then sort only the people with at least that much
-    const most = v => { const s = Float64Array.from(v).sort().reverse(), cut = Math.max(1, s[Math.min(11, s.length - 1)] || 0);
-      return P.map((p, i) => i).filter(i => v[i] >= cut).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12); };
-    const topP = most(tP), topC = most(tC);
-    const tops = `<h3>${lead ? L.topLead : L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
-      `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
-    const kpis = `<h3>${L.nums}${which}</h3>` +
-      `<div class="kpis">${kpi(tW.filter(n => n).length, lead ? L.kLeads : L.kAuthors)}${kpi(nPapers, L.kPapers)}` +
-      (nPosters ? kpi(nPosters, L.kPosters) : "") + `${kpi(nLinks, L.kLinks)}` +
-      `${kpi(gsize.size, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
-      (nTalks ? kpi(nTalks, L.kTalks) : "") + (nSess ? kpi(nSess, L.kSess) : "") + `</div>`;
+    let kpis, tops;
+    if (SP && !tickedIn()) {
+      // a universe in parts, the parts are not all here yet: the numbers the build counted for the first view
+      const btn = ([g, n, name]) => `<button data-gid="${g}"><small>${n}</small>${esc(name)}</button>`;
+      if (firstView()) {
+        const N = SUM;
+        tops = `<h3>${L.top}</h3><div class="links">${N.top_papers.map(btn).join("")}</div>` +
+          `<h3>${L.topCo}</h3><div class="links">${N.top_coauthors.map(btn).join("")}</div>`;
+        kpis = `<h3>${L.nums}</h3><div class="kpis">${kpi(N.authors, L.kAuthors)}${kpi(N.papers, L.kPapers)}` +
+          (N.posters ? kpi(N.posters, L.kPosters) : "") + `${kpi(N.links, L.kLinks)}${kpi(N.groups, L.kGroups)}${kpi(N.largest, L.kBig)}` +
+          `${kpi(withData + " / " + S.length, L.kSym)}` + (N.talks ? kpi(N.talks, L.kTalks) : "") + (N.sessions ? kpi(N.sessions, L.kSess) : "") + `</div>`;
+      } else {
+        kpis = `<h3>${L.nums}${which}</h3><p class="muted">Loading the data of the ticked conferences…</p>`; tops = "";
+      }
+    } else {
+      const tP = new Int32Array(NP), tW = new Int32Array(NP), co = new Array(NP).fill(null), links = new Set();
+      let nPapers = 0, nPosters = 0, nTalks = 0, nSess = 0;
+      PP.forEach((p, k) => {
+        if (!cfOn(p)) return;
+        if (isChair(k)) { nSess++; return; }
+        if (isTalk(k)) { nTalks++; return; }
+        if (isPoster(k)) { if (!po) return; nPosters++; } else nPapers++;
+        (lead ? p.a.slice(0, 1) : p.a).forEach(a => { tW[a]++; if (!isPoster(k)) tP[a]++;
+          p.a.forEach(b => { if (b !== a) { (co[a] || (co[a] = new Set())).add(b); links.add(a < b ? a * NP + b : b * NP + a); } }); });
+      });
+      const tC = Array.from(co, x => x ? x.size : 0);
+      const nLinks = links.size;
+      const up = P.map((p, i) => i);                     // groups: union-find over the co-author links
+      const root = i => { while (up[i] !== i) { up[i] = up[up[i]]; i = up[i]; } return i; };
+      co.forEach((x, a) => { if (x) x.forEach(b => { up[root(a)] = root(b); }); });
+      const gsize = new Map();
+      P.forEach((p, i) => { if (tW[i]) { const r = root(i); gsize.set(r, (gsize.get(r) || 0) + 1); } });
+      const big = Math.max(0, ...gsize.values());
+      // the 12 people with the most: first find the 12th largest number, then sort only the people with at least that much
+      const most = v => { const s = Float64Array.from(v).sort().reverse(), cut = Math.max(1, s[Math.min(11, s.length - 1)] || 0);
+        return P.map((p, i) => i).filter(i => v[i] >= cut).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12); };
+      const topP = most(tP), topC = most(tC);
+      tops = `<h3>${lead ? L.topLead : L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+        `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
+      kpis = `<h3>${L.nums}${which}</h3>` +
+        `<div class="kpis">${kpi(tW.filter(n => n).length, lead ? L.kLeads : L.kAuthors)}${kpi(nPapers, L.kPapers)}` +
+        (nPosters ? kpi(nPosters, L.kPosters) : "") + `${kpi(nLinks, L.kLinks)}` +
+        `${kpi(gsize.size, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
+        (nTalks ? kpi(nTalks, L.kTalks) : "") + (nSess ? kpi(nSess, L.kSess) : "") + `</div>`;
+    }
     // The meetings: one folded list per conference, and one for the meetings still to come.
     // Nothing is listed until a list is opened (a click on its line).
     const cats = (MULTI ? ABC.filter(x => CF.has(x)) : [0]).map(x => {
@@ -1058,7 +1147,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     }).join("");
     const upc = S.filter(isUpcoming);
     document.getElementById("card").innerHTML =
-      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (NTALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (HAS_TALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
       kpis + tops +
       `<h3>${L.sym}${which}</h3>` + cats +
       (upc.length ? `<details class="cat" data-cat="up"><summary><b>${L.upcomingH}</b> <span class="muted">(${upc.length})</span></summary><div></div></details>` : "");
@@ -1089,6 +1178,11 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     d.lastElementChild.innerHTML = catRows(d.getAttribute("data-cat"));
   }, true);
   function stats(shown) {
+    if (SP && !tickedIn()) {          // a universe in parts, not all here yet: the numbers the build counted
+      document.getElementById("stats").textContent = firstView()
+        ? t().stats(SUM.people, SUM.papers, A.workshops.filter(s => s.has).length, SUM.talks, SUM.posters) : "Loading…";
+      return;
+    }
     // with one conference chosen, count only its papers, talks and workshops
     const inCf = cfOn;
     const nP = PP.filter((p, k) => inCf(p) && isPaper(k)).length, nT = PP.filter((p, k) => inCf(p) && isTalk(k) && !isChair(k)).length;
@@ -1107,13 +1201,26 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   document.getElementById("card").addEventListener("click", ev => {
     const rv = ev.target.closest("[data-rev]");
     if (rv) { findReviewers(+rv.getAttribute("data-rev")); return; }
+    const gb = ev.target.closest("[data-gid]");
+    if (gb) { ev.preventDefault(); goGid(+gb.getAttribute("data-gid")); return; }
     const b = ev.target.closest("[data-go]"); if (!b) return;
     ev.preventDefault();
     const i = +b.getAttribute("data-go");
     choose(i);
   });
   // Choose one author: fade everything else and zoom to the author and the co-authors.
+  // a person by the number in the whole atlas (a universe in parts: maybe not loaded yet)
+  function goGid(g) {
+    const i = SP.local.get(g);
+    if (i !== undefined) return choose(i);
+    const row = (API.namesNow() || [])[g] || (GINFO.get(g) || null);
+    if (row) API.need(row[5], { a: row[0] });
+  }
+  const GINFO = new Map();             // people of the summary lists: number -> [id, name, -, -, -, conferences]
+  if (SUM) SUM.top_papers.concat(SUM.top_coauthors).forEach(([g, n, name, id, cs]) => GINFO.set(g, [id, name, [], 0, 0, cs]));
   function choose(i) {
+    // a universe in parts: first load every conference of this person, then choose (the page is set up again)
+    if (SP && (P[i].cs || []).some(c => !partIn(c))) { API.need(P[i].cs, { a: P[i].id }); return; }
     setFocus(i);
     paint();
     if (nodes.get(i)) {
@@ -1149,6 +1256,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     clearFocus();
   });
   function flyTo(g) {
+    if (SP && !partIn(g.c)) { zoomWant.add(g.c); fetchMore(); }
     const box = document.getElementById("net");
     const scale = Math.max(0.9 * Math.min(box.clientWidth, box.clientHeight) / (2 * g.r), Math.min(NEAR * 1.05, 0.5));
     net.moveTo({ position: { x: g.x, y: g.y }, scale, animation: { duration: 700 } });
@@ -1195,8 +1303,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const CSTAT = CONFS.map((c, x) => {
     const ys = A.workshops.filter(w => (w.c || 0) === x && w.has).map(w => w.year);
     return { eds: ys.length, range: ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "",
-             papers: PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length,
-             people: P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length };
+             papers: SP ? SP.parts[x].works : PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length,
+             people: SP ? SP.parts[x].people : P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length };
   });
   function confRows() {
     document.getElementById("confs-rows").innerHTML = ABC.map(x => { const c = CONFS[x], n = CSTAT[x];
@@ -1223,7 +1331,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       : `Conferences in this atlas: ${CONFS.length}, shown: ${CF.size}`;
     document.getElementById("confs-btn").textContent = allOn() ? `Conferences (${CONFS.length})` : `Conferences (${CF.size} of ${CONFS.length})`;
     document.getElementById("w-confs").hidden = false;
-    const several = P.filter(p => new Set(p.p.map(k => PP[k].c || 0).filter(c => CF.has(c))).size > 1).length;
+    const several = SP && !tickedIn() ? SUM.several : P.filter(p => new Set(p.p.map(k => PP[k].c || 0).filter(c => CF.has(c))).size > 1).length;
     document.getElementById("confs-foot").textContent = `Tick the conferences you want to see together. ${several} people took part in more than one ` +
       (allOn() ? "" : "of the ticked ") + "conference" + (allOn() ? "" : "s") + "; choose “Colour: conference” to see them.";
   }
@@ -1241,6 +1349,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const rev = document.getElementById("w-rev"), q = document.getElementById("rev-q"), msg = document.getElementById("rev-msg");
     rev.addEventListener("toggle", () => {
       if (!rev.open) return;
+      if (SP && !tickedIn()) { msg.textContent = "Loading the data of the ticked conferences…"; API.need([...CF], { revOpen: true }); return; }
       const dl = document.getElementById("rev-names");
       if (!dl.childElementCount) dl.innerHTML = P.map((p, i) => [i, p.name]).filter(([i]) => nWork[i])
         .sort((a, b) => a[1].localeCompare(b[1])).map(([, n]) => `<option value="${esc(n)}">`).join("");
@@ -1324,7 +1433,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     paint(); focus === null ? overview() : show(focus); remember();
   }));
   document.getElementById("bridges").addEventListener("change", () => { net.redraw(); remember(); });
-  if (NPOSTERS) { document.getElementById("w-posters").hidden = false; document.querySelector('#hl option[value="posters"]').hidden = false; }
+  if (HAS_POSTERS) { document.getElementById("w-posters").hidden = false; document.querySelector('#hl option[value="posters"]').hidden = false; }
   if (GAL) document.getElementById("w-bridges").hidden = false;
   document.getElementById("talks").addEventListener("change", () => {
     if (focus !== null && (nWork[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
@@ -1372,8 +1481,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     history.pushState({ atlasDepth: depth() + 1 }, "", h || location.pathname + location.search);
     backBtn();
   }
-  function applyHash() {
-    const h = new URLSearchParams(location.hash.slice(1));
+  function applyHash() { applyParams(new URLSearchParams(location.hash.slice(1)), null); }
+  function applyParams(h, view) {
     applying = true;
     const xs = (h.get("c") || "").split(",").map(c => CONFS.findIndex((k, n) => confId(n) === c)).filter(x => x >= 0);
     setCF(xs.length ? xs : CONFS.map((c, x) => x));
@@ -1383,8 +1492,10 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.getElementById("posters").checked = h.get("posters") !== "0";
     document.getElementById("bridges").checked = h.get("bridges") === "1";
     const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
+    // a universe in parts: a person who is not loaded yet is found in the list of all names
+    if (i < 0 && a && SP) API.names().then(rows => { const g = rows.findIndex(r => r[0] === a); if (g >= 0) API.need(rows[g][5], { a }); });
     if (i >= 0) choose(i);
-    else { setFocus(null); net.unselectAll(); paint(); fitAll({ animation: { duration: 600 } }); overview(); }
+    else { setFocus(null); net.unselectAll(); paint(); view ? net.moveTo(view) : fitAll({ animation: { duration: 600 } }); overview(); }
     applying = false;
     backBtn();
   }
@@ -1408,24 +1519,37 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         used.add(j);
       }
       return whole ? 1 : 0; };
-    const who = P.map((p, i) => [i, (nWork[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
-      .filter(x => x[1]).sort((a, b) => b[1] - a[1] || P[b[0]].p.length - P[a[0]].p.length).slice(0, 20);
+    // a universe in parts: names are looked up in the list of all names (loaded at the first search)
+    const NAMES = SP && !everyPart() ? API.namesNow() : null;
+    if (SP && !everyPart() && !NAMES) {
+      document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3><p class="muted">Loading the list of names…</p>`;
+      API.names().then(() => ev.target.dispatchEvent(new Event("input"))); return;
+    }
+    const who = NAMES
+      ? NAMES.map((r, g) => [g, (r[3] || talksOn()) ? Math.max(...[r[1]].concat(r[2]).map(hit)) : 0]).filter(x => x[1])
+          .sort((a, b) => b[1] - a[1] || NAMES[b[0]][4] - NAMES[a[0]][4]).slice(0, 20)
+      : P.map((p, i) => [i, (nWork[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
+          .filter(x => x[1]).sort((a, b) => b[1] - a[1] || nItems[b[0]] - nItems[a[0]]).slice(0, 20);
     const what = PP.map((p, k) => [k, (talksOn() || !isTalk(k)) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
     // the map flies to the best match only when typing pauses, so it does not jump at every letter
     clearTimeout(qT);
-    if (who.length && VIS.showN[who[0][0]]) {
-      const i = who[0][0];
+    const best = !who.length ? undefined : NAMES ? SP.local.get(who[0][0]) : who[0][0];
+    if (best !== undefined && VIS.showN[best]) {
+      const i = best;
       qT = setTimeout(() => { setFocus(i); paint(); if (nodes.get(i)) { net.selectNodes([i]); fitFocus(); } }, 350);
     }
     document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3>` +
-      (who.length ? `<div class="links">${who.map(([i]) => `<button data-go="${i}"><small>${P[i].p.length}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
-      (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "");
+      (who.length ? `<div class="links">${who.map(([i]) => NAMES ? `<button data-gid="${i}"><small>${NAMES[i][4]}</small>${esc(NAMES[i][1])}</button>`
+        : `<button data-go="${i}"><small>${nItems[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
+      (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "") +
+      (NAMES ? `<p class="muted">Paper titles are searched in the conferences loaded so far: come closer to a galaxy or tick a conference to load it.</p>` : "");
   });
   document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
   const repaint = () => paint();
   const mq = window.matchMedia("(prefers-color-scheme: dark)");
   mq.addEventListener && mq.addEventListener("change", repaint);
-  new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  const themeWatch = new MutationObserver(repaint);
+  themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   // Two view modes: "Galaxy" (dark, the default) and "Star Chart" (light). A visitor's choice is remembered.
   const modeBtns = document.querySelectorAll("[data-mode]");
   const showMode = () => {
@@ -1441,8 +1565,111 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   showMode();
   setTexts();
   fitAll();
-  if (location.hash.length > 1) applyHash();
+  if (!API || API.first) { quiet = false; if (location.hash.length > 1) applyHash(); }
   window.addEventListener("resize", () => fitAll());
+  // A universe in parts: when more parts have come, the page is set up again. These keep what you see.
+  function teardown() {
+    ac.abort(); clearTimeout(lodT); clearTimeout(qT); dustRun++; themeWatch.disconnect();
+    try { net.destroy(); } catch (e) { /* already gone */ }
+    document.getElementById("rev-names").innerHTML = "";
+  }
+  function state() {
+    let view = null;
+    try { view = { position: net.getViewPosition(), scale: net.getScale() }; } catch (e) { /* no map yet */ }
+    // still flying to "show all": keep where it flies to
+    if (lastFit && Date.now() - lastFit.at < 1500) view = { position: lastFit.position, scale: lastFit.scale };
+    return { h: hashNow().replace(/^#/, ""), color: document.getElementById("color").value, view, rev: revIds,
+             revOpen: document.getElementById("w-rev").open };
+  }
+  function restore(st) {
+    quiet = false;
+    if (!st) return;
+    if (st.color) document.getElementById("color").value = st.color;
+    const hv = document.getElementById("hl").value;
+    if (hv) setHighlight(hv);
+    applyParams(new URLSearchParams(st.h || ""), st.view);
+    if (st.push) remember();             // a person chosen before the parts came: a step for the ← button
+    if (st.rev) { const T = st.rev.map(id => P.findIndex(p => p.id === id)).filter(i => i >= 0); if (T.length) findReviewers(T); }
+    if (st.revOpen) document.getElementById("w-rev").open = true;
+  }
+  function loading(cs) {
+    document.getElementById("stats").textContent = `Loading ${cs.map(c => CONFS[c].short).join(", ")}…`;
+  }
+  return { teardown, state, restore, loading };
+  } finally { EventTarget.prototype.addEventListener = addL; }
+}
+</script>
+<script>
+// The loader. A small atlas comes in one file (atlas.js holds everybody): the page is set up once.
+// A big universe comes in parts: atlas.js is only the index (conferences, galaxies, start numbers), and the
+// people and papers of a conference come in parts/<id>.js when they are needed: when you come close to its
+// galaxy, choose a person, change an option or tick a conference. Then the page is set up again with all
+// parts loaded so far, and keeps what you see (view, ticks, options, chosen person).
+(function () {
+  const IDX = window.ATLAS;
+  if (!IDX.split) { atlasBoot(IDX, null); return; }
+  const SP = IDX.split, parts = new Map();
+  window.ATLAS_PART = d => parts.set(d.c, d);
+  let names = null, namesP = null;
+  window.ATLAS_NAMES = rows => { names = rows; };
+  const script = src => new Promise((ok, bad) => {
+    const s = document.createElement("script"); s.src = src; s.async = true;
+    s.onload = () => ok(); s.onerror = () => bad(new Error("could not load " + src));
+    document.head.appendChild(s);
+  });
+  const images = new Map();
+  const image = src => {
+    if (!images.has(src)) images.set(src, new Promise((ok, bad) => { const im = new Image(); im.onload = () => ok(im); im.onerror = bad; im.src = src; }));
+    return images.get(src);
+  };
+  // all loaded parts put together: the same atlas as from one big file, but only with these conferences;
+  // people and papers get new numbers 0, 1, 2... in the order of the whole atlas
+  function merged() {
+    const cs = [...parts.keys()].sort((a, b) => a - b), pm = new Map(), km = new Map(), ew = new Map(), NPG = SP.np;
+    for (const c of cs) {
+      const d = parts.get(c);
+      d.papers.forEach(([k, q]) => km.set(k, q));
+      d.people.forEach(([i, q]) => { const o = pm.get(i); if (o) o.p = o.p.concat(q.p); else pm.set(i, Object.assign({}, q)); });
+      d.edges.forEach(([a, b, w]) => { const key = a * NPG + b; ew.set(key, (ew.get(key) || 0) + w); });
+    }
+    const gi = [...pm.keys()].sort((a, b) => a - b), gk = [...km.keys()].sort((a, b) => a - b);
+    const li = new Map(gi.map((g, j) => [g, j])), lk = new Map(gk.map((g, j) => [g, j]));
+    const people = gi.map(g => { const q = pm.get(g); return Object.assign(q, { p: q.p.sort((a, b) => a - b).map(k => lk.get(k)) }); });
+    const papers = gk.map(k => { const q = km.get(k), o = Object.assign({}, q, { a: q.a.map(a => li.get(a)) });
+      if (q.r) o.r = q.r.map(([a, role]) => [li.get(a), role]); return o; });
+    const edges = [...ew].sort((x, y) => x[0] - y[0]).map(([key, w]) => [li.get(Math.floor(key / NPG)), li.get(key % NPG), w]);
+    return Object.assign({}, IDX, { people, papers, edges, split: Object.assign({}, SP, { loaded: cs, local: li }) });
+  }
+  let app = null, queue = Promise.resolve();
+  const API = {
+    first: true,
+    image,
+    namesNow: () => names,
+    names() { if (!namesP) namesP = script(SP.names).then(() => names); return namesP; },
+    // load the parts of these conferences (if not here yet), then set the page up again;
+    // over: what to change after that (a = the id of a person to choose, rev = find reviewers, revOpen)
+    need(cs, over) {
+      const todo = [...new Set(cs)].filter(c => SP.parts[c] && !parts.has(c));
+      if (!todo.length && !over) return false;
+      queue = queue.then(async () => {
+        const miss = todo.filter(c => !parts.has(c));
+        if (!miss.length && !over) return;
+        app.loading(miss.length ? miss : cs);
+        try { await Promise.all(miss.map(c => script(SP.parts[c].js))); }
+        catch (e) { console.error(e); }
+        const st = app.state();
+        if (over && over.a) { const h = new URLSearchParams(st.h); h.set("a", over.a); st.h = h.toString(); st.view = null; st.push = true; }
+        if (over && over.rev) st.rev = over.rev;
+        if (over && over.revOpen) st.revOpen = true;
+        app.teardown();
+        API.first = false;
+        app = atlasBoot(merged(), API);
+        app.restore(st);
+      });
+      return true;
+    },
+  };
+  app = atlasBoot(merged(), API);
 })();
 </script>
 </body>

@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml networkx scipy
+      - run: pip install pyyaml networkx scipy pillow==13.0.0
       - name: Read the exchange files of all conference atlases
         run: python3 tools/fetch_sources.py
         env:

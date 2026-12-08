@@ -89,6 +89,7 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/layout.json` | positions of the circles (kept between builds) |
 | `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places (only `--layout` lays out the whole universe again) |
 | `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
+| `docs/parts/` | the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.js` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.js` holds every name for the search box |
 | `tools/fetch_sources.py`, `tools/build_combined.py` | the scripts; `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
 
 ## Private conference repositories
@@ -104,7 +105,7 @@ GitHub Pages site, so its own atlas page is not public; the combined atlas shows
 ```
 pip install -r requirements.txt
 python3 tools/fetch_sources.py              # copy the newest exchange files
-python3 tools/build_combined.py             # build docs/atlas.js and data/*
+python3 tools/build_combined.py             # build docs/atlas.js, docs/parts/ and data/*
 python3 tools/build_combined.py --layout    # the same, with new positions for everyone
 ```
 
