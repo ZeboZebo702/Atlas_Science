@@ -539,7 +539,8 @@ function atlasBoot(A, API) {
   let quiet = !!API;
   const fetchMore = () => { if (quiet) return false; const m = needed(); return m.length ? API.need(m) : false; };
   function zoomLoad() {
-    if (!SP || !fitted || scaleNow() < NEAR * 0.6) return;
+    // with a person chosen everybody else is faint dust anyway: the galaxy is loaded only once you let go
+    if (!SP || !fitted || focus !== null || scaleNow() < NEAR * 0.6) return;
     const box = document.getElementById("net");
     const a = net.DOMtoCanvas({ x: 0, y: 0 }), b = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
     GAL.forEach(g => { if (CF.has(g.c) && !partIn(g.c) && g.x + g.r > a.x && g.x - g.r < b.x && g.y + g.r > a.y && g.y - g.r < b.y) zoomWant.add(g.c); });
