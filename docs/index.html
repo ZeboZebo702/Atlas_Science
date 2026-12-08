@@ -373,6 +373,8 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const nodeIn = (i, c) => (P[i].h === c || !cpAt.has(i + "/" + c)) ? i : cpAt.get(i + "/" + c);
   const nodesOf = i => [i].concat((P[i].cp || []).map(([c]) => cpAt.get(i + "/" + c)));
   const NORD = [...Array(NP + CP.length).keys()].sort((u, v) => own(u) - own(v) || u - v);   // the most active first
+  // A line between two circles a < b has the number key a * NV + b (numbers are much faster than "a-b" texts).
+  const NV = NP + CP.length, pkey = (a, b) => a < b ? a * NV + b : b * NV + a, kA = k => Math.floor(k / NV), kB = k => k % NV;
   const GN = new Map();                          // people in each galaxy (at home or as a copy)
   if (GAL) NORD.forEach(v => GN.set(gOf(v), (GN.get(gOf(v)) || 0) + 1));
 
@@ -419,18 +421,18 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       for (let x = 0; x < vs.length; x++) for (let z = x + 1; z < vs.length; z++) {
         const a = Math.min(vs[x], vs[z]), b = Math.max(vs[x], vs[z]);
         if (a === b || !showV(a) || !showV(b)) continue;
-        const key = a + "-" + b; pair.set(key, (pair.get(key) || 0) + 1);
+        const key = a * NV + b; pair.set(key, (pair.get(key) || 0) + 1);
         if (!isTalk(k)) byPaper.add(key);
       }
     });
     if (solo) {
-      const has = new Set(); pair.forEach((w, k) => { const [a, b] = k.split("-"); has.add(own(+a)); has.add(own(+b)); });
+      const has = new Set(); pair.forEach((w, k) => { has.add(own(kA(k))); has.add(own(kB(k))); });
       P.forEach((p, i) => { if (!has.has(i)) showN[i] = false; });
     }
     // the chosen person's circles in other galaxies: a dashed line from the main circle to each
     if (GAL && col && focus !== null && showN[focus])
       nodesOf(focus).slice(1).forEach(v => { if (P[focus].p.some(k => mine(k, focus) && (PP[k].c || 0) === gOf(v))) {
-        const key = focus + "-" + v; pair.set(key, 1); same.add(key); } });
+        const key = pkey(focus, v); pair.set(key, 1); same.add(key); } });
     return { showN, showV, col, mine, pair, byPaper, same, y0, y1, inRange };
   }
   // Names of all people would cover the picture when it is zoomed out.
@@ -496,7 +498,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     if (!LOD) return new Set(NORD.filter(showV));
     const keep = new Set();
     if (focusSet) focusSet.forEach(i => { if (showN[i]) keep.add(i); });
-    same.forEach(k => keep.add(+k.split("-")[1]));
+    same.forEach(k => { keep.add(kA(k)); keep.add(kB(k)); });
     if (hlSet && hlSet.size <= 150) hlSet.forEach(i => { if (showN[i]) (col ? [i] : nodesOf(i)).forEach(v => { if (showV(v)) keep.add(v); }); });
     capHit = false;
     // With an author (or the possible reviewers) chosen, only these people are real circles: everyone else
@@ -542,7 +544,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     return row;
   }
   function edgeOf(k, w) {
-    const [a, b] = k.split("-").map(Number);
+    const a = kA(k), b = kB(k);
     const { accent, edge, crossEdge, fadedEdge } = look;
     // the same person in another galaxy
     if (VIS.same.has(k)) return { id: k, from: a, to: b, width: 1.2, dashes: [2, 6], color: { color: accent, opacity: 0.7, highlight: accent, hover: accent } };
@@ -568,7 +570,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       const er = [];
       come.forEach(i => (adj.get(i) || []).forEach(k => {
         if (drawnE.has(k)) return;
-        const [a, b] = k.split("-").map(Number);
+        const a = kA(k), b = kB(k);
         if (drawn.has(a) && drawn.has(b)) { drawnE.add(k); er.push(edgeOf(k, VIS.pair.get(k))); }
       }));
       edges.add(er);
@@ -583,13 +585,14 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     if (!LOD) return;
     const run = ++dustRun, { showV, pair } = VIS, edgeCol = look.edge;
     const byG = new Map(GAL.map(g => [g.c, []]));
-    pair.forEach((w, key) => { const [a, b] = key.split("-").map(Number);
+    pair.forEach((w, key) => { const a = kA(key), b = kB(key);
       if (gOf(a) === gOf(b) && byG.has(gOf(a))) byG.get(gOf(a)).push(a, b); });
     const todo = GAL.slice().sort((a, b) => a.n - b.n);
     const one = () => {
       if (run !== dustRun || !todo.length) return;
       const g = todo.shift();
-      const R = g.r * 1.05, S = Math.round(Math.max(256, Math.min(2048, R / 3))), k = S / (2 * R);
+      // a phone gets smaller pictures: 4 times less memory and much faster to draw, and its screen is small anyway
+      const R = g.r * 1.05, S = Math.round(Math.max(256, Math.min(NMAX < 2500 ? 1024 : 2048, R / 3))), k = S / (2 * R);
       const cv = document.createElement("canvas"); cv.width = cv.height = S;
       const x = cv.getContext("2d");
       const X = v => (v - g.x + R) * k, Y = v => (v - g.y + R) * k;
@@ -667,7 +670,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       });
     }
     adj = new Map();
-    pair.forEach((w, k) => { const [a, b] = k.split("-").map(Number);
+    pair.forEach((w, k) => { const a = kA(k), b = kB(k);
       (adj.get(a) || adj.set(a, []).get(a)).push(k); (adj.get(b) || adj.set(b, []).get(b)).push(k); });
     if (LOD) {
       // all lines between two galaxies (for the close view), and for the middle view only the strongest
@@ -678,9 +681,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       const cr = [], byPair = new Map();
       const line = (a, b, w) => {
         cr.push(nX(a), nY(a), nX(b), nY(b));
-        const pk = Math.min(gOf(a), gOf(b)) + "-" + Math.max(gOf(a), gOf(b));
+        const pk = Math.min(gOf(a), gOf(b)) * 100000 + Math.max(gOf(a), gOf(b));
         (byPair.get(pk) || byPair.set(pk, []).get(pk)).push([w * 1000 + P[own(a)].p.length + P[own(b)].p.length, a, b]); };
-      if (VIS.col) pair.forEach((w, k) => { const [a, b] = k.split("-").map(Number); if (gOf(a) !== gOf(b) && !VIS.same.has(k)) line(a, b, w); });
+      if (VIS.col) pair.forEach((w, k) => { const a = kA(k), b = kB(k); if (gOf(a) !== gOf(b) && !VIS.same.has(k)) line(a, b, w); });
       else CP.forEach(([i], k) => { if (VIS.showV(NP + k) && VIS.showV(i)) line(i, NP + k, 1); });
       CROSS = Float32Array.from(cr);
       const top = [];
@@ -1014,7 +1017,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     // papers per person, co-authors, links, groups of people joined by chains of co-authors.
     // With "first authors only", a paper counts only for its first author.
     const lead = leadOn(), po = postersOn();
-    const tP = P.map(() => 0), tW = P.map(() => 0), co = P.map(() => new Set()), links = new Set();
+    const tP = new Int32Array(NP), tW = new Int32Array(NP), co = new Array(NP).fill(null), links = new Set();
     let nPapers = 0, nPosters = 0, nTalks = 0, nSess = 0;
     PP.forEach((p, k) => {
       if (!cfOn(p)) return;
@@ -1022,19 +1025,21 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       if (isTalk(k)) { nTalks++; return; }
       if (isPoster(k)) { if (!po) return; nPosters++; } else nPapers++;
       (lead ? p.a.slice(0, 1) : p.a).forEach(a => { tW[a]++; if (!isPoster(k)) tP[a]++;
-        p.a.forEach(b => { if (b !== a) { co[a].add(b); links.add(a < b ? a + "-" + b : b + "-" + a); } }); });
+        p.a.forEach(b => { if (b !== a) { (co[a] || (co[a] = new Set())).add(b); links.add(a < b ? a * NP + b : b * NP + a); } }); });
     });
-    const tC = co.map(x => x.size);
+    const tC = Array.from(co, x => x ? x.size : 0);
     const nLinks = links.size;
     const up = P.map((p, i) => i);                     // groups: union-find over the co-author links
     const root = i => { while (up[i] !== i) { up[i] = up[up[i]]; i = up[i]; } return i; };
-    co.forEach((x, a) => x.forEach(b => { up[root(a)] = root(b); }));
+    co.forEach((x, a) => { if (x) x.forEach(b => { up[root(a)] = root(b); }); });
     const gsize = new Map();
     P.forEach((p, i) => { if (tW[i]) { const r = root(i); gsize.set(r, (gsize.get(r) || 0) + 1); } });
     const big = Math.max(0, ...gsize.values());
     const withData = S.filter(s => s.has).length;
     const which = allOn() ? "" : ` <span class="muted">(${ABC.filter(x => CF.has(x)).map(x => esc(CONFS[x].short)).join(", ")})</span>`;
-    const most = v => P.map((p, i) => i).filter(i => v[i] > 0).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12);
+    // the 12 people with the most: first find the 12th largest number, then sort only the people with at least that much
+    const most = v => { const s = Float64Array.from(v).sort().reverse(), cut = Math.max(1, s[Math.min(11, s.length - 1)] || 0);
+      return P.map((p, i) => i).filter(i => v[i] >= cut).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12); };
     const topP = most(tP), topC = most(tC);
     const tops = `<h3>${lead ? L.topLead : L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
       `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
