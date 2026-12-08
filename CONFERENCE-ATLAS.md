@@ -49,6 +49,11 @@ page or program can read it. Version 1:
   A poster is a work shown in a poster session (also: interactive presentations, late breaking
   results, a PhD forum); it is counted apart from the papers. A programme line `@poster Title | Authors`
   is a poster, and so is any paper in a session whose title says so (`POSTER_SESSION` in `tools/atlas_lib.py`).
+- `editions[].host` (only when set): the short id of another conference atlas that this edition was held
+  together with (same week, usually the same city), e.g. a Reed-Muller Workshop held with ISMVL:
+  `"host": "ismvl"`. In `data/workshops.yaml` it is the field `host`. The combined atlas draws a
+  workshop held inside a conference partly inside that conference's galaxy (fully inside when every
+  edition was held there; half inside when half of them were).
 - `people[].dblp` (dblp person ids) and `people[].orcid` are filled when known.
   They are the safest way to say that two people of two conferences are one person.
 
