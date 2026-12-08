@@ -482,6 +482,197 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies):
     return out
 
 
+def js(x):
+    return json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+
+
+def write_split(docs, atlas):
+    """Write the universe in parts, so that a phone does not load everybody to see the map.
+
+    docs/atlas.js            the index: conferences, meetings, galaxies, the numbers of the start card, and
+                             where the parts are (no people, no papers)
+    docs/parts/<id>.js       one conference: its papers, the people who took part in it (each with only the
+                             papers of this conference) and the co-author links of its papers
+    docs/parts/<id>.webp     the far picture of its galaxy (dots and lines, white on transparent), shown
+                             before the part is loaded
+    docs/parts/names.js      every name (for the search box), loaded at the first search
+    docs/parts/people/<n>.js a people pack: PACK people near each other on the map, with all their papers and
+                             everybody on them, so a person can be shown at once (pk = the pack of a person)
+    Every person and paper keeps its number of the whole atlas, so the page can put any set of parts
+    together and gets exactly the atlas it would get from one big file."""
+    from PIL import Image, ImageDraw            # pip install pillow (only for the far pictures)
+    P, PP, confs = atlas["people"], atlas["papers"], atlas["conferences"]
+    talk = lambda q: q["k"] not in WORK_KINDS                                   # noqa: E731
+    parts_dir = docs / "parts"
+    parts_dir.mkdir(exist_ok=True)
+    for old in parts_dir.iterdir():
+        if old.suffix in (".js", ".webp"):
+            old.unlink()
+    cs_of = [sorted({PP[k]["c"] for k in q["p"]}) for q in P]
+    deg = collections.Counter()                 # co-authors in the whole atlas
+    for a, b, _w in atlas["edges"]:
+        deg[a] += 1
+        deg[b] += 1
+    # what the page counts for a person over the whole atlas, so it is right before all parts are loaded:
+    # papers, posters, talks (not chairs), works as first author, works, items, first year, co-authors
+    totals = []
+    for i, q in enumerate(P):
+        ks = q["p"]
+        totals.append([sum(1 for k in ks if PP[k]["k"] == "paper"), sum(1 for k in ks if PP[k]["k"] == "poster"),
+                       sum(1 for k in ks if talk(PP[k]) and PP[k]["k"] != "session"),
+                       sum(1 for k in ks if not talk(PP[k]) and PP[k]["a"][0] == i), sum(1 for k in ks if not talk(PP[k])),
+                       len(ks), min((PP[k]["y"] for k in ks), default=0), deg[i]])
+    order = sorted(range(len(P)), key=lambda i: (P[i].get("h", 0), morton(P[i]["x"], P[i]["y"]), i))
+    pack_of = [0] * len(P)
+    for n, i in enumerate(order):
+        pack_of[i] = n // PACK
+    files, info = {}, []
+    gal = {g["c"]: g for g in atlas.get("galaxies") or []}
+    for c, conf in enumerate(confs):
+        ks = [k for k, q in enumerate(PP) if q["c"] == c]
+        part = piece(c, ks, P, PP, cs_of, totals, talk, pack_of)
+        who = [i for i, _q in part["people"]]
+        ed = {(a, b): w for a, b, w in part["edges"]}
+        body = "window.ATLAS_PART(" + js(part) + ");\n"
+        name = conf["id"]
+        (parts_dir / f"{name}.js").write_text(body, encoding="utf-8")
+        h = hashlib.md5(body.encode("utf-8")).hexdigest()[:10]
+        entry = {"js": f"parts/{name}.js?v={h}", "bytes": len(body.encode("utf-8")), "people": len(who),
+                 "papers": sum(1 for k in ks if PP[k]["k"] == "paper"), "works": sum(1 for k in ks if not talk(PP[k]))}
+        g = gal.get(c)
+        if g:
+            entry["far"] = far_picture(parts_dir / f"{name}.webp", g, c, P, PP, ks, ed, Image, ImageDraw)
+        files[c] = entry
+    # people packs: to show one person, the page needs this person's papers and co-authors, not whole
+    # conferences. A pack holds PACK people who are near each other on the map (co-authors mostly are),
+    # all their papers and everybody on them.
+    pack_dir = parts_dir / "people"
+    pack_dir.mkdir(exist_ok=True)
+    for old in pack_dir.iterdir():
+        if old.suffix == ".js":
+            old.unlink()
+    members = [order[n:n + PACK] for n in range(0, len(order), PACK)]
+    packs = []
+    for b, mem in enumerate(members):
+        kset = {k for i in mem for k in P[i]["p"]}
+        body = "window.ATLAS_PART(" + js(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem))) + ");\n"
+        (pack_dir / f"{b}.js").write_text(body, encoding="utf-8")
+        packs.append(f"parts/people/{b}.js?v={hashlib.md5(body.encode('utf-8')).hexdigest()[:10]}")
+    # every name, for the search box (and for an address that names a person): number = place in this list
+    names = [[q["id"], q["name"], q["al"], totals[i][4], len(q["p"]), cs_of[i], pack_of[i]] for i, q in enumerate(P)]
+    body = "window.ATLAS_NAMES(" + js(names) + ");\n"
+    (parts_dir / "names.js").write_text(body, encoding="utf-8")
+    index = {k: v for k, v in atlas.items() if k not in ("people", "papers", "edges")}
+    index.update({"people": [], "papers": [], "edges": [],
+                  "split": {"np": len(P), "nk": len(PP), "years": [min(q["y"] for q in PP), max(q["y"] for q in PP)],
+                            "parts": {str(c): f for c, f in files.items()},
+                            "names": f"parts/names.js?v={hashlib.md5(body.encode('utf-8')).hexdigest()[:10]}",
+                            "packs": packs,
+                            "summary": start_numbers(atlas, totals, cs_of, pack_of)}})
+    (docs / "atlas.js").write_text("window.ATLAS = " + js(index) + ";\n", encoding="utf-8")
+
+
+PACK = 300          # people per people pack (docs/parts/people/<n>.js)
+
+
+SLIM = ("why", "dblp", "orcid", "aff")     # not needed to draw a co-author who is not chosen
+
+
+def morton(x, y):
+    """A number that keeps points near each other on the map near each other in a list (Z-order curve)."""
+    xi, yi, z = int(x + 2 ** 19) & 0xFFFFF, int(y + 2 ** 19) & 0xFFFFF, 0
+    for b in range(20):
+        z |= ((xi >> b) & 1) << (2 * b + 1) | ((yi >> b) & 1) << (2 * b)
+    return z
+
+
+def piece(c, ks, P, PP, cs_of, totals, talk, pack_of, slim=None):
+    """A part of the universe: the papers ks, everybody on them (each with only the papers among ks, the
+    numbers of the whole atlas and the number of his or her people pack), and the co-author links of
+    these papers. slim: a people pack, where only its own people come with everything (sl = slim)."""
+    kset = set(ks)
+    who = sorted({a for k in ks for a in PP[k]["a"]} | {r[0] for k in ks for r in PP[k].get("r", [])})
+    ed = collections.Counter()
+    for k in ks if slim is None else ():
+        if not talk(PP[k]):
+            a = PP[k]["a"]
+            ed.update((min(x, y), max(x, y)) for n, x in enumerate(a) for y in a[n + 1:] if x != y)
+
+    def person(i):
+        q = dict(P[i], p=[k for k in P[i]["p"] if k in kset], cs=cs_of[i], t=totals[i], pk=pack_of[i])
+        if len(cs_of[i]) > 1:                   # topics of all the person's papers: [conference, topic, number]
+            n = collections.Counter((PP[k]["c"], PP[k]["tp"]) for k in P[i]["p"] if "tp" in PP[k])
+            q["tq"] = [[c, tp, m] for (c, tp), m in sorted(n.items())]
+        if slim is not None and i not in slim:
+            for f in SLIM:
+                q.pop(f, None)
+            q["sl"] = 1
+        return q
+    return {"c": c,
+            "people": [[i, person(i)] for i in who],
+            "papers": [[k, PP[k]] for k in ks],
+            "edges": [[a, b, w] for (a, b), w in sorted(ed.items())]}
+
+
+def far_picture(path, g, c, P, PP, ks, ed, Image, ImageDraw):
+    """The far picture of one galaxy, like the page draws it: faint lines of joint papers, dots of people."""
+    R = g["r"] * 1.05
+    S = int(round(max(256, min(1024, R / 3))))
+    k = S / (2 * R)
+    X, Y = (lambda v: (v - g["x"] + R) * k), (lambda v: (v - g["y"] + R) * k)    # noqa: E731
+    where = {}                                    # person -> his or her circle in this galaxy
+    for i in {a for kk in ks for a in PP[kk]["a"]}:
+        q = P[i]
+        if q.get("h") == c:
+            where[i] = (q["x"], q["y"])
+        else:
+            for cc, x, y in q.get("cp", []):
+                if cc == c:
+                    where[i] = (x, y)
+    im = Image.new("L", (S, S), 0)
+    d = ImageDraw.Draw(im)
+    for (a, b), w in sorted(ed.items()):
+        if a in where and b in where:
+            d.line([X(where[a][0]), Y(where[a][1]), X(where[b][0]), Y(where[b][1])], fill=56)
+    dot = max(1.0, 9 * k)
+    for i in sorted(where, reverse=True):         # the most active last, so they lie on top
+        n = len(P[i]["p"])
+        r = dot * (1.8 if n > 20 else 1.3 if n > 5 else 1)
+        x, y = X(where[i][0]), Y(where[i][1])
+        d.ellipse([x - r, y - r, x + r, y + r], fill=255)
+    Image.merge("LA", (Image.new("L", (S, S), 255), im)).save(path, "WEBP", quality=60, method=6)
+    body = path.read_bytes()
+    return {"src": f"parts/{path.name}?v={hashlib.md5(body).hexdigest()[:10]}", "bytes": len(body)}
+
+
+def start_numbers(atlas, totals, cs_of, pack_of):
+    """The numbers of the start card for the first view (every conference, all years, posters on), so the
+    page can show them before it has loaded any part. The same counting as overview() in the page."""
+    P, PP, W = atlas["people"], atlas["papers"], atlas["workshops"]
+    work = [q for q in PP if q["k"] in WORK_KINDS]
+    co = collections.defaultdict(set)
+    for q in work:
+        for a in q["a"]:
+            co[a].update(b for b in q["a"] if b != a)
+    links = {(a, b) for a in co for b in co[a] if a < b}
+    uf = Union()
+    for a in co:
+        for b in co[a]:
+            uf.join(a, b)
+    authors = [i for i in range(len(P)) if totals[i][4]]
+    groups = collections.Counter(uf.find(i) for i in authors)
+    top = lambda v: [[i, v(i)] for i in sorted((i for i in range(len(P)) if v(i) > 0),          # noqa: E731
+                                                key=lambda i: (-v(i), P[i]["name"].lower()))[:12]]
+    return {"authors": len(authors), "papers": sum(1 for q in PP if q["k"] == "paper"),
+            "posters": sum(1 for q in PP if q["k"] == "poster"),
+            "talks": sum(1 for q in PP if q["k"] not in WORK_KINDS and q["k"] != "session"),
+            "sessions": sum(1 for q in PP if q["k"] == "session"),
+            "links": len(links), "groups": len(groups), "largest": max(groups.values(), default=0),
+            "people": len(P), "several": sum(1 for x in cs_of if len(x) > 1),
+            "top_papers": [[i, n, P[i]["name"], pack_of[i]] for i, n in top(lambda i: totals[i][0])],
+            "top_coauthors": [[i, n, P[i]["name"], pack_of[i]] for i, n in top(lambda i: len(co.get(i, ())))]}
+
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, SOURCES = ROOT / "data", ROOT / "sources"
 
@@ -779,8 +970,10 @@ def main():
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)
     stamp_page(ROOT, cfg["name"], f"Who wrote with whom at {names}: one map of authors across scientific conferences.")
-    (ROOT / "docs" / "atlas.js").write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
-                                            encoding="utf-8")
+    if galaxies:
+        write_split(ROOT / "docs", atlas)       # a small index + one file per conference, loaded when needed
+    else:
+        (ROOT / "docs" / "atlas.js").write_text("window.ATLAS = " + js(atlas) + ";\n", encoding="utf-8")
 
     with open(DATA / "people.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

@@ -2,3 +2,6 @@ pyyaml>=6
 # only for new positions of the circles (python3 tools/build_combined.py --layout, and new people)
 networkx>=3
 scipy>=1.10
+# the far pictures of the galaxies (docs/parts/*.webp); the same version as in the workflows, so that the
+# pictures come out byte for byte the same
+pillow==13.0.0
