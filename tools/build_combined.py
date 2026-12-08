@@ -195,11 +195,14 @@ def nest_offset(rh, rw, share):
 
 def nest_galaxies(placed, hosts, ties):
     """Put every hosted workshop galaxy into (or partly into) its host galaxy. The workshop sticks out
-    towards the other galaxies it shares most people with (or straight up, with none).
+    towards the other galaxies it shares most people with (or straight up, with none). Two workshops
+    inside one host must not lie on each other: the one least inside takes its place first (where it
+    sticks out matters most), then the others, each turning around the host's centre (5 degrees at a
+    time, both ways) until it is free.
     `placed`: galaxy -> {"x", "y", "r"} (hosts placed already). Returns {workshop: (x, y)}."""
     out = {}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
-    for w, (h, share) in sorted(hosts.items()):
+    for w, (h, share) in sorted(hosts.items(), key=lambda x: (x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
         if h not in placed or w not in placed:
             continue
         g, me = placed[h], placed[w]
@@ -212,8 +215,17 @@ def nest_galaxies(placed, hosts, ties):
                  for t, n in pull)
         if math.hypot(vx, vy) < 1e-9:
             vx, vy = 0.0, -1.0
-        k = d / math.hypot(vx, vy)
-        out[w] = (round(g["x"] + vx * k, 1), round(g["y"] + vy * k, 1))
+        a0 = math.atan2(vy, vx)
+        sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h]
+        best = None
+        for k in range(73):
+            a = a0 + math.radians(5 * ((k + 1) // 2) * (1 if k % 2 else -1))
+            x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
+            if all(math.hypot(x - sx, y - sy) >= me["r"] + sr + 60 for (sx, sy), sr in sibs):
+                best = (x, y)
+                break
+        x, y = best or (g["x"] + d * math.cos(a0), g["y"] + d * math.sin(a0))
+        out[w] = (round(x, 1), round(y, 1))
     return out
 
 
@@ -371,25 +383,34 @@ def clear_workshops(pos, copies, home, galaxies):
     Only the positions shown are changed; data/galaxies.json keeps the layout itself.
     Returns the new positions; the copies (people of other galaxies shown in the host) are moved in place."""
     out = dict(pos)
-    for g in galaxies:
+    # with two workshops in one host, moving circles out of one may move some under the other:
+    # a few rounds settle it
+    nested = [g for g in galaxies if "in" in g]
+    for rnd, g in [(rnd, g) for rnd in range(8) for g in galaxies]:
         if "in" not in g:
             continue
         h, wx, wy = g["in"], g["x"], g["y"]
         inner = g["r"] + 15
         outer = inner + max(0.6 * g["r"], 200)
 
-        def move(x, y):
+        def move(x, y, rnd=rnd):
             dx, dy = x - wx, y - wy
             d = math.hypot(dx, dy)
-            if d >= outer:
+            if d >= (outer if rnd == 0 else inner):      # later rounds: only circles still under it
                 return None
             if d < 1e-6:
                 dx, dy, d = 1.0, 0.0, 1.0
             nd = inner + d * (outer - inner) / outer
-            return [round(wx + dx / d * nd, 1), round(wy + dy / d * nd, 1)]
+            # not under another workshop of the same host either: then a little further out
+            for _ in range(200):
+                x1, y1 = wx + dx / d * nd, wy + dy / d * nd
+                if not any(math.hypot(x1 - o["x"], y1 - o["y"]) < o["r"] + 15 for o in nested if o["in"] == h):
+                    break
+                nd += 20
+            return [round(x1, 1), round(y1, 1)]
         for p in pos:
             if home[p] == h:
-                m = move(*pos[p])
+                m = move(*out[p])
                 if m:
                     out[p] = m
         for p, cps in copies.items():

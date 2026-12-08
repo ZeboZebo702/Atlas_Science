@@ -18,6 +18,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | FPL: International Conference on Field-Programmable Logic and Applications (1992-2026) | [site](https://zebozebo702.github.io/FPL_atlas/) · [repository](https://github.com/ZeboZebo702/FPL_atlas) |
 | RM: Reed-Muller Workshop (1993-2025) | [site](https://zebozebo702.github.io/RM_Atlas/) · [repository](https://github.com/ZeboZebo702/RM_Atlas) |
 | ISMVL: IEEE International Symposium on Multiple-Valued Logic (1971-2026) | [site](https://zebozebo702.github.io/ISMVL_atlas/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) |
+| ULSIWS: International Workshop on Post-Binary ULSI Systems (1992-2026, held inside ISMVL) | [site](https://zebozebo702.github.io/ISMVL_atlas/ulsi/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) (folder `ulsi/`) |
 
 ## What you see
 
@@ -33,7 +34,7 @@ one person can be followed **across conferences**, and co-author links can be se
 - A workshop held together with a conference lies **inside that conference's galaxy**, as much as the share of
   its meetings held there: the Reed-Muller Workshop met with ISMVL at 10 of its 17 meetings, so the RM galaxy
   is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
-  with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). The conference's circles are moved out from
+  with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
   under the workshop, so no two circles lie on top of each other.
 - **Bridges between conferences** (a tick box, off at the start): a band between two galaxies of the ticked
   conferences, with the number of people who took part in both; closer up, the lines join the copies of one person.
