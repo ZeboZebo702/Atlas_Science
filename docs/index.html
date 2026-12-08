@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas of Science Conferences</title>
-<meta name="description" content="Who wrote with whom at IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL and ISMVL: one map of authors across scientific conferences.">
+<meta name="description" content="Who wrote with whom at IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL and ULSIWS: one map of authors across scientific conferences.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>/* View mode: Galaxy (dark) unless the visitor chose Star Chart (light) earlier; set before drawing to avoid a flash. */
 (function () { var m = "dark"; try { var s = localStorage.getItem("atlas-mode"); if (s === "dark" || s === "light") m = s; } catch (e) {}
@@ -17,6 +17,9 @@
   --bg: #f6f7f9; --surface: #ffffff; --fg: #17202b; --muted: #5b6676; --line: #d9dee6;
   --accent: #2f5bd3; --edge: #a3adbb;
   --g1: #2f5bd3; --g2: #c2410c; --g3: #0f8a6c; --g4: #8b3fb8; --g5: #b7791f; --g6: #0e7490; --gx: #8a94a3;
+  --g7: #be185d; --g8: #4d7c0f;
+  --t1: #2f5bd3; --t2: #8b3fb8; --t3: #0f8a6c; --t4: #c2410c; --t5: #b7791f; --t6: #0e7490; --t7: #be185d; --t8: #4d7c0f;
+  --t9: #a21caf; --t10: #92400e; --t11: #b91c1c;
   --hi: #0f8a6c; --mid: #b7791f; --lo: #c2410c;
   --font-display: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
   --font-body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
@@ -27,6 +30,9 @@
     --bg: #0f141b; --surface: #161d27; --fg: #e6ebf2; --muted: #9aa6b6; --line: #2a3441;
     --accent: #7ea2ff; --edge: #3a4554;
     --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
+    --g7: #f472b6; --g8: #a3e635;
+    --t1: #7ea2ff; --t2: #c98cf0; --t3: #4fd1a8; --t4: #ff9a62; --t5: #f2c14e; --t6: #5cc8e0; --t7: #f472b6; --t8: #a3e635;
+    --t9: #e879f9; --t10: #d6a77a; --t11: #f87171;
     --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
   }
 }
@@ -34,6 +40,9 @@
   --bg: #0f141b; --surface: #161d27; --fg: #e6ebf2; --muted: #9aa6b6; --line: #2a3441;
   --accent: #7ea2ff; --edge: #3a4554;
   --g1: #7ea2ff; --g2: #ff9a62; --g3: #4fd1a8; --g4: #c98cf0; --g5: #f2c14e; --g6: #5cc8e0; --gx: #7d8796;
+    --g7: #f472b6; --g8: #a3e635;
+    --t1: #7ea2ff; --t2: #c98cf0; --t3: #4fd1a8; --t4: #ff9a62; --t5: #f2c14e; --t6: #5cc8e0; --t7: #f472b6; --t8: #a3e635;
+    --t9: #e879f9; --t10: #d6a77a; --t11: #f87171;
   --hi: #4fd1a8; --mid: #f2c14e; --lo: #ff9a62; color-scheme: dark;
 }
 [hidden] { display: none !important; }
@@ -69,6 +78,8 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .netwrap { position: relative; min-height: 0; min-width: 0; }
 #net { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; height: 100%; box-sizing: border-box; }
 .legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.75rem; color: var(--muted); pointer-events: none; }
+.legend span.note { font-style: italic; }
+.legend span.note::before { display: none; }
 .legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: var(--c); }
 aside { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; overflow-y: auto; min-height: 0; min-width: 0; }
 .eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -349,10 +360,47 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const coCount = P.map(() => 0);
   A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
   const GROUP_TOKENS = ["--g1", "--g2", "--g3", "--g4", "--g5", "--g6"];
+  // Colour "conference" (a combined atlas). Up to 8 ticked conferences: each has its own colour (--g1 ... --g8,
+  // given in the alphabetical order of the ticked ones), and the legend lists exactly them.
+  // More than 8: colours of TOPICS (data/topics.yaml): a galaxy is the mix of the colours of its topics, in the
+  // shares of its papers (FPL: mostly the FPGA colour with some of "architecture"); a person has the colour of
+  // his or her main topic in the ticked conferences; no topic found = grey.
+  const TOPICS = A.topics || [], CONF_TOKENS = GROUP_TOKENS.concat(["--g7", "--g8"]), MAXC = CONF_TOKENS.length;
+  const TOPIC_TOKENS = TOPICS.map((t, k) => "--t" + (k + 1));
+  const byTopic = () => TOPICS.length > 0 && CF.size > MAXC;
+  let SLOT = new Map(), cfMemo = new Map();      // conference -> its colour place; person -> colour (for these ticks)
+  // colours mixed in the OKLab colour space (mixing there keeps the brightness people see); the mix keeps the
+  // average colourfulness of its parts, so a mix of many topics does not fade to grey
+  const hex2lab = h => { const v = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+    const l = Math.cbrt(0.4122214708 * v[0] + 0.5363325363 * v[1] + 0.0514459929 * v[2]), m = Math.cbrt(0.2119034982 * v[0] + 0.6806995451 * v[1] + 0.1073969566 * v[2]),
+          s = Math.cbrt(0.0883024619 * v[0] + 0.2817188376 * v[1] + 0.6299787005 * v[2]);
+    return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s, 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s]; };
+  const lab2hex = ([L, a, b]) => { const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3, m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3, s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3;
+    return "#" + [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s]
+      .map(c => Math.round(255 * Math.min(1, Math.max(0, c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055)))).map(c => c.toString(16).padStart(2, "0")).join(""); };
+  function mixColours(parts) {     // [[hex, weight], ...] -> hex
+    const w = parts.reduce((s, [, n]) => s + n, 0); if (!w) return css("--gx");
+    const labs = parts.map(([h, n]) => [hex2lab(h), n / w]);
+    const L = labs.reduce((s, [c, f]) => s + f * c[0], 0), a = labs.reduce((s, [c, f]) => s + f * c[1], 0), b = labs.reduce((s, [c, f]) => s + f * c[2], 0);
+    const chroma = labs.reduce((s, [c, f]) => s + f * Math.hypot(c[1], c[2]), 0), k = Math.hypot(a, b) > 1e-6 ? chroma / Math.hypot(a, b) : 0;
+    return lab2hex([L, a * k, b * k]);
+  }
+  let mixMemo = new Map();
+  function confColor(x) {          // the colour of a conference (its galaxy, its dot in the lists): a hex colour
+    if (!byTopic()) return css(SLOT.has(x) ? CONF_TOKENS[SLOT.get(x)] : MULTI && CF.size > MAXC ? CONF_TOKENS[x % MAXC] : "--gx");
+    const key = css("--bg") + "/" + x;
+    if (!mixMemo.has(key)) mixMemo.set(key, mixColours((CONFS[x].tp || []).filter(([k]) => k < TOPIC_TOKENS.length).map(([k, n]) => [css(TOPIC_TOKENS[k]), n])));
+    return mixMemo.get(key);
+  }
+  // a person's topics in the ticked conferences: [[topic, papers], ...], most first
+  const topicsOf = i => { const n = new Map(); P[i].p.forEach(k => { const q = PP[k]; if (q.tp !== undefined && CF.has(q.c || 0)) n.set(q.tp, (n.get(q.tp) || 0) + 1); });
+    return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0]); };
+  function slots() { SLOT = new Map(CF.size <= MAXC ? ABC.filter(x => CF.has(x)).map((x, k) => [x, k]) : []); cfMemo = new Map(); }
   // The conferences shown (a combined atlas): any set of them, all at the start.
   const CF = new Set(CONFS.map((c, x) => x));
   // lists of conferences are shown in alphabetical order of their short names
   const ABC = CONFS.map((c, x) => x).sort((a, b) => CONFS[a].short.localeCompare(CONFS[b].short));
+  slots();
   const cfOn = x => CF.has(x.c || 0);
   // When only some conferences are ticked, a person's numbers are shown for the ticked conferences,
   // with all of the person's numbers in brackets: "3 (12) papers".
@@ -378,13 +426,17 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const GN = new Map();                          // people in each galaxy (at home or as a copy)
   if (GAL) NORD.forEach(v => GN.set(gOf(v), (GN.get(gOf(v)) || 0) + 1));
 
-  // In a combined atlas: the conference where a person has most items.
-  const mainConf = P.map(p => { const n = new Map(); p.p.forEach(k => n.set(PP[k].c || 0, (n.get(PP[k].c || 0) || 0) + 1));
-    return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0]; });
-  const nConfs = P.map(p => new Set(p.p.map(k => PP[k].c || 0)).size);
   function colorOf(i, mode) {
     const p = P[i];
-    if (mode === "cfr") return css(nConfs[i] > 1 ? "--fg" : mainConf[i] < 6 ? GROUP_TOKENS[mainConf[i]] : "--gx");
+    if (mode === "cfr") {
+      if (cfMemo.has(i)) return cfMemo.get(i);
+      let c;
+      if (byTopic()) { const tp = topicsOf(i); c = css(tp.length && tp[0][0] < TOPIC_TOKENS.length ? TOPIC_TOKENS[tp[0][0]] : "--gx"); }
+      else { const cs = new Set(p.p.map(k => PP[k].c || 0).filter(x => CF.has(x)));
+        c = cs.size > 1 ? css("--fg") : cs.size ? confColor([...cs][0]) : css("--gx"); }
+      cfMemo.set(i, c);
+      return c;
+    }
     if (mode === "conf") return css(p.c === "high" ? "--hi" : p.c === "medium" ? "--mid" : "--lo");
     if (mode === "first") {
       // sequential: early years = light, recent = dark accent
@@ -520,6 +572,12 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     }
     return keep;
   }
+  // "Topics: Computer arithmetic 60% · FPGA and reconfigurable computing 40%" (papers in the ticked conferences)
+  function topicLine(i) {
+    if (!TOPICS.length) return "";
+    const tp = topicsOf(i), n = tp.reduce((s, [, m]) => s + m, 0);
+    return n ? "\nTopics: " + tp.slice(0, 4).map(([k, m]) => `${TOPICS[k].name} ${Math.round(100 * m / n)}%`).join(" · ") : "";
+  }
   function rowOf(v) {
     const i = own(v), p = P[i], { mine, col } = VIS, { mode, fg, surface, faded, ring } = look;
     const off = !bright(i);
@@ -530,7 +588,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     const row = { id: v, label: labelFor(i), x, y,
       title: `${nameWith(i)} · ${both(cnt(i, isPaper))} ${t().papersShort}` + (nPost[i] && postersOn() ? ` + ${both(cnt(i, isPoster))} ${t().kPosters}` : "") +
         (nTalk[i] && talksOn() ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k)))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i)))} as first author` : "") +
-        (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : ""),
+        (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
       borderWidth: i === focus ? 3 : 1,
       color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
       font: { color: fg, face: "Instrument Sans, system-ui, sans-serif", strokeWidth: 3, strokeColor: surface,
@@ -730,7 +788,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     net.moveTo({ position: { x: (x0 + x1) / 2, y: (y0 + y1) / 2 }, scale, animation: (opt && opt.animation) || false });
   }
   if (GAL) {
-    const galColor = c => css(c < 6 ? GROUP_TOKENS[c] : "--gx");
+    const galColor = c => confColor(c);
     net.on("beforeDrawing", ctx => {
       // Bridges between galaxies: one soft band for each pair of conferences that share people (someone who
       // took part in both). The more such people, the thicker the band (log scale, so a small tie still shows).
@@ -1100,9 +1158,17 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     let items;
     if (mode === "conf") items = [["--hi", L.legendConf[0]], ["--mid", L.legendConf[1]], ["--lo", L.legendConf[2]]];
     else if (mode === "first") items = [["--accent", `${L.first}: ${Y0} → ${Y1}`]];
-    else if (mode === "cfr") items = ABC.filter(x => x < 6).map(x => [GROUP_TOKENS[x], CONFS[x].short]).concat([["--fg", "several conferences"]]);
+    else if (mode === "cfr" && byTopic()) {
+      // the topics of the ticked conferences, the biggest first, and grey for papers with no topic found
+      const n = new Map(); PP.forEach(q => { if (q.tp !== undefined && CF.has(q.c || 0)) n.set(q.tp, (n.get(q.tp) || 0) + 1); });
+      items = [...n.entries()].filter(([k]) => k < TOPIC_TOKENS.length).sort((a, b) => b[1] - a[1]).map(([k]) => [TOPIC_TOKENS[k], TOPICS[k].name])
+        .concat([["--gx", "other topics"]]);
+    }
+    else if (mode === "cfr") items = ABC.filter(x => SLOT.has(x)).map(x => [CONF_TOKENS[SLOT.get(x)], CONFS[x].short]).concat([["--fg", "several conferences"]]);
     else items = GROUP_TOKENS.map((g, k) => [g, L.legendGroup[k]]).concat([["--gx", L.legendGroup[6]]]);
-    document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("");
+    document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("") +
+      (mode === "cfr" && byTopic() ? `<span class="note">galaxy colour = mix of its topics</span>` : "");
+    document.querySelectorAll("[data-dot]").forEach(d => d.style.setProperty("--c", confColor(+d.getAttribute("data-dot"))));
   }
   document.getElementById("card").addEventListener("click", ev => {
     const rv = ev.target.closest("[data-rev]");
@@ -1186,6 +1252,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   // Show these conferences (a list of numbers), then draw again.
   function setCF(list) { CF.clear(); list.forEach(x => CF.add(x)); syncCF(); }
   function syncCF() {
+    slots();
     document.querySelectorAll("[data-cfx]").forEach(b => { b.checked = CF.has(+b.getAttribute("data-cfx")); });
     if (MULTI) confList();
   }
@@ -1202,7 +1269,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
     document.getElementById("confs-rows").innerHTML = ABC.map(x => { const c = CONFS[x], n = CSTAT[x];
       return `<div class="row" data-k="${esc(fold(c.short + " " + c.name + " " + (c.id || "")))}">` +
         `<label><input type="checkbox" data-cfx="${x}"${CF.has(x) ? " checked" : ""}>` +
-        `<span><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span><b>${esc(c.short)}</b> <span class="name">${esc(c.name)}</span></span></label>` +
+        `<span><span class="dot" data-dot="${x}"></span><b>${esc(c.short)}</b> <span class="name">${esc(c.name)}</span></span></label>` +
         `<div class="nums"><span>${n.range} · ${n.eds} ${c.edition_word || Ed}${n.eds === 1 ? "" : "s"} · ${n.papers} papers · ${n.people} people</span>` +
         `<button type="button" data-cf="${x}" aria-pressed="false">only this</button>` +
         `</div></div>`;
@@ -1422,7 +1489,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "");
   });
   document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
-  const repaint = () => paint();
+  const repaint = () => { cfMemo = new Map(); paint(); };
   const mq = window.matchMedia("(prefers-color-scheme: dark)");
   mq.addEventListener && mq.addEventListener("change", repaint);
   new MutationObserver(repaint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });

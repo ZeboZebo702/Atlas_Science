@@ -1,0 +1,82 @@
+# Topics of the combined atlas: the base colours of the "topic" colouring.
+# Every paper gets the topic whose words are found most often in its title (the first topic on a tie);
+# a paper with none of the words has no topic (grey). A galaxy is coloured by the MIX of the colours of
+# its topics (in the shares of its papers); a person by the colour of his or her main topic.
+# Words (separated by commas) are regular expressions, matched at the start of a word, case ignored
+# ("verif" finds verify, verification, verifying).
+# The colour of a topic is set by its place in this list (1-11) in docs/index.html (--t1 ... --t11).
+topics:
+  - id: logic
+    name: Logic synthesis and Boolean functions
+    words: >-
+      logic synthes, boolean, decision diagram, bdds?\b, zdds?\b, two-level, sum-of-products, reed-muller, esops?\b,
+      and-exor, exor, xor, switching function, technology mapping, and-inverter, aigs?\b, sat\b, satisfiab, logic minimi,
+      logic optimi, logic function, functional decomposition, symmetric function, spectral, walsh, threshold (logic|function|gate),
+      retiming, state assignment, finite state machine, fsms?\b, combinational, logic circuit, logic network, don't care,
+      redundan, rewriting, resynthes, logic design, polarity, boolean matching, prime implicant, unate, majority
+  - id: mvl
+    name: Multiple-valued logic and fuzzy logic
+    words: >-
+      multiple-valued, multi-valued, multivalued, many-valued, ternary, quaternary, fuzzy, clones?\b, post algebra,
+      k-valued, galois field, finite field, mv logic, mvl\b, lukasiewicz, rough set, near.unanimity, semi-?projection,
+      polymorphism, functional complete, closed class, algebras?\b, lattices?\b, t-norm, many-sorted
+  - id: arith
+    name: Computer arithmetic
+    words: >-
+      arithmetic, adders?\b, multiplier, multiplication, divi(sion|der), square root, floating-point, floating point,
+      fixed-point, rounding, cordic, residue number, montgomery, modular (exponentiation|multiplication|reduction),
+      logarithm, elementary function, posits?\b, carry, number system, decimal, reciprocal, macs?\b, dot product,
+      exponentiation, sine, cosine, bfloat, precision, numerical
+  - id: fpga
+    name: FPGA and reconfigurable computing
+    words: >-
+      fpgas?\b, reconfigur, field-programmable, field programmable, cgras?\b, soft processor, overlay, bitstream,
+      programmable logic, lookup table, luts?\b, versal, xilinx, altera, partial reconfig
+  - id: test
+    name: Verification and test
+    words: >-
+      verif, test, fault, atpg, diagnos, debug, equivalence checking, model checking, formal, bist\b, scan\b, reliab,
+      aging, soft error, error detection, coverage, assertion, bugs?\b, emulation, validation, simulation-based, checking,
+      defect, burn-in, failure, resilien, robust, reachability, property
+  - id: phys
+    name: Physical design and manufacturing
+    words: >-
+      placement, placer, routing, router, floorplan, partition, layout, clock tree, clock network, lithograph, opc\b,
+      design rule, drc\b, interconnect, wires?\b, wiring, vias?\b, timing analysis, static timing, sta\b, parasitic,
+      extraction, yield, variation, 3d ic, 3-d, power grid, ir drop, thermal, packag, chiplet, physical design, gate sizing,
+      buffer insertion, timing closure, timing optimi, mask, manufactur, process variation, statistical timing, delay, pcbs?\b, printed circuit, compaction,
+      critical path, slack, pessimism
+  - id: arch
+    name: Architecture, embedded and system design
+    words: >-
+      processors?\b, architecture, cache, memory, memories, embedded, schedul, multicore, multi-core, many-core,
+      multiprocessor, network-on-chip, networks-on-chip, nocs?\b, real-time, operating system, compiler, hardware/software,
+      co-design, codesign, system-level, high-level synthesis, hls\b, socs?\b, system-on-chip, systems-on-chip, dram, sram, gpus?\b,
+      transaction-level, systemc, automotive, iot\b, internet of things, dvfs, power management, energy, battery,
+      accelerat, dataflow, pipelin, instruction, isa\b, risc-v, vliw, simd, microarchitecture, cyber-physical, controller,
+      software, mapping, design space exploration, platform, distributed, cloud, edge computing, storage, flash, ssd, tasks?\b,
+      virtual machine, decod, microcode, heterogeneous
+  - id: ml
+    name: Machine learning and AI hardware
+    words: >-
+      neural, deep learning, machine learning, learning, dnns?\b, cnns?\b, transformers?\b, llms?\b, large language,
+      inference, training, reinforcement, gnns?\b, ai\b, artificial intelligence, attention, generative, diffusion
+  - id: quantum
+    name: Quantum, reversible and emerging technologies
+    words: >-
+      quantum, reversible, qubits?\b, memristi?or, memristive, spintronic, photonic, optical, dna\b, molecular, nano,
+      carbon nanotube, qca\b, superconduct, stochastic computing, in-memory, computing-in-memory, processing-in-memory,
+      cim\b, pim\b, rram, reram, beyond-cmos, beyond cmos, approximate computing, microfluidic, biochip, neuromorphic,
+      ising, emerging technolog, adiabatic
+  - id: analog
+    name: Analog, mixed-signal and circuits
+    words: >-
+      analog, mixed-signal, rf\b, amplifier, plls?\b, adcs?\b, analog-to-digital, digital-to-analog, filters?\b,
+      oscillator, sensors?\b, transistor, mosfet, finfet, spice, circuit simulation, voltage, current, converter, ldo\b,
+      low-power, low power, leakage, power estimation, power analysis, power optimi, power reduction, cmos, device,
+      noise, signal integrity, electromagnetic, substrate, circuit analysis, symbolic analysis, transient, sizing
+  - id: security
+    name: Hardware security and cryptography
+    words: >-
+      secur, trojan, pufs?\b, physically unclonable, side-channel, side channel, crypt, attack, obfuscat, watermark,
+      privacy, aes\b, rsa\b, fault injection, logic locking, locking, counterfeit, tamper, homomorphic, post-quantum, trust
