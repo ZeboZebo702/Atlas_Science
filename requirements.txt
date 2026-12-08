@@ -2,6 +2,8 @@ pyyaml>=6
 # only for new positions of the circles (python3 tools/build_combined.py --layout, and new people)
 networkx>=3
 scipy>=1.10
+# only for laying out a very big galaxy (more than 20,000 people in one group)
+igraph==1.0.0
 # the far pictures of the galaxies (docs/parts/*.webp); the same version as in the workflows, so that the
 # pictures come out byte for byte the same
 pillow==13.0.0

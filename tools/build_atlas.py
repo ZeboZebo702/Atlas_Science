@@ -183,6 +183,26 @@ def assign_people(items, decisions):
     return names, keys_of, how, ambiguous
 
 
+BIG = 20000   # a group bigger than this is laid out by igraph (networkx would need hours for 40,000 circles)
+
+
+def big_layout(sub):
+    """Positions for a very big group: the Fruchterman-Reingold method of igraph with a grid
+    (it compares a circle only with its neighbours on the grid, so it takes seconds, not hours)."""
+    try:
+        import igraph as ig
+    except ImportError:
+        raise SystemExit(f"--layout of a group bigger than {BIG} needs igraph: pip install igraph")
+    nodes = sorted(sub)
+    ix = {n: i for i, n in enumerate(nodes)}
+    g = ig.Graph(n=len(nodes), edges=sorted((min(ix[a], ix[b]), max(ix[a], ix[b])) for a, b in sub.edges()))
+    rnd, side = random.Random(7), math.sqrt(len(nodes))
+    start = [[rnd.uniform(-side, side), rnd.uniform(-side, side)] for _ in nodes]
+    ig.set_random_number_generator(random.Random(7))      # the same positions at every run
+    xy = g.layout_fruchterman_reingold(niter=500, grid="grid", seed=start)
+    return {n: (xy[i][0], xy[i][1]) for i, n in enumerate(nodes)}
+
+
 def layout(people, edges, old, recompute):
     """Positions of the circles. Big groups in the middle, small ones around."""
     pos = {} if recompute else {k: v for k, v in old.items() if k in people}
@@ -198,11 +218,18 @@ def layout(people, edges, old, recompute):
             g.add_edge(a, b, weight=w)
         comps = sorted(nx.connected_components(g), key=lambda c: (-len(c), min(c)))
         placed, ring, angle = [], 0.0, 0.0
+        order = {p: i for i, p in enumerate(people)}
         for comp in comps:
-            sub = g.subgraph(comp)
+            # a new graph with the circles in the order of `people`: a subgraph view would keep the order
+            # of the set, which changes from run to run, and so would the positions
+            sub = nx.Graph()
+            sub.add_nodes_from(sorted(comp, key=order.get))
+            sub.add_edges_from(sorted(g.subgraph(comp).edges(data=True), key=lambda e: (order[e[0]], order[e[1]])))
             k = len(comp)
             if k == 1:
                 local = {next(iter(comp)): (0.0, 0.0)}
+            elif k > BIG:
+                local = big_layout(sub)
             else:
                 local = nx.spring_layout(sub, seed=7, k=1.0 / math.sqrt(k), iterations=200 if k < 400 else 120)
             r = 40 * math.sqrt(k)
@@ -295,8 +322,12 @@ def main():
         spell = sorted(counter.items(), key=lambda x: (short_given(x[0]), -x[1], -len(fold(x[0])), x[0]))
         people[pid] = {"id": pid, "name": spell[0][0], "aliases": [s for s, _ in spell[1:]],
                        "dblp": [], "orcid": "", "affiliations": [], "notes": []}
+    person_of_key = {}                       # key -> first person that has it (one look-up, not a search per line)
+    for p in people:
+        for k in keys_of[p]:
+            person_of_key.setdefault(k, p)
     for inf in decisions.get("info") or []:
-        pid = next((p for p in people if inf["id"] in keys_of[p]), None)
+        pid = person_of_key.get(inf["id"])
         if pid:
             p = people[pid]
             p["dblp"] = [inf["dblp"]] if inf.get("dblp") else p["dblp"]
@@ -484,8 +515,9 @@ def main():
         by_sur[name_parts(people[pid]["name"])[1]].append(pid)
     for sur, ids in sorted(by_sur.items()):
         firsts = [name_parts(people[i]["name"])[0][:1] for i in ids]
-        close = [(a, b) for x, a in enumerate(ids) for b in ids[x + 1:]
-                 if firsts[ids.index(a)] and firsts[ids.index(b)] and firsts[ids.index(a)][0][:3] == firsts[ids.index(b)][0][:3]]
+        f3 = [f[0][:3] if f else None for f in firsts]       # (one look-up per person: big atlases have
+        close = [(a, ids[y]) for x, a in enumerate(ids)       # a thousand people with one surname)
+                 for y in range(x + 1, len(ids)) if f3[x] is not None and f3[x] == f3[y]]
         for a, b in close:
             lines.append(f"- {label(a)} / {label(b)}")
     (DATA / "name-review.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
