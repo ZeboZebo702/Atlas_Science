@@ -3,7 +3,7 @@
 Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 `data/people.yaml` (`same` or `different`) and run the build again.
 
-12903 people took part in more than one of: IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL, ULSIWS.
+12904 people took part in more than one of: IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL, ULSIWS.
 
 | Person | Conferences | Papers | How they were joined |
 |---|---|---|---|
@@ -262,6 +262,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kiyoung Choi | DATE 11, DAC 9, ICCAD 5, ASP-DAC 19 | 44 | joined across conferences: dblp |
 | Leibo Liu | DATE 7, DAC 25, ICCAD 5, ASP-DAC 6, FPL 1 | 44 | joined across conferences: dblp |
 | Maciej J. Ciesielski | IWLS 9, DATE 16, DAC 9, ICCAD 6, ASP-DAC 3, ISMVL 1 | 44 | joined across conferences: dblp, same name |
+| Jan M. Rabaey | DATE 14, DAC 21, ICCAD 10, ASP-DAC 5, FPL 2 | 43 | joined across conferences: dblp |
 | Hugo De Man | IWLS 4, DATE 11, DAC 19, ICCAD 9, ASP-DAC 1, FPL 3 | 43 | joined across conferences: dblp, initials |
 | Lingli Wang | IWLS 4, DATE 3, DAC 4, ICCAD 7, ASP-DAC 5, FPL 21 | 43 | joined across conferences: dblp, same name |
 | Qi Sun | DATE 11, DAC 11, ICCAD 19, ASP-DAC 3 | 43 | joined across conferences: dblp |
@@ -271,7 +272,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Prithviraj Banerjee | DATE 6, DAC 19, ICCAD 10, ASP-DAC 8 | 43 | joined across conferences: dblp |
 | Tatsuo Higuchi | ARITH 1, RM 1, ISMVL 41 | 43 | joined across conferences: dblp, same name |
 | Fabrizio Ferrandi | IWLS 1, DATE 27, DAC 3, ICCAD 8, ASP-DAC 9, FPL 9 | 42 | joined across conferences: dblp, same name |
-| Jan M. Rabaey | DATE 14, DAC 21, ICCAD 10, ASP-DAC 5, FPL 1 | 42 | joined across conferences: dblp |
 | Yiorgos Makris | DATE 26, DAC 6, ICCAD 11, ASP-DAC 2 | 42 | joined across conferences: dblp |
 | Keren Zhu | IWLS 2, DATE 6, DAC 6, ICCAD 22, ASP-DAC 8 | 42 | joined across conferences: dblp, same name |
 | Guangyu Sun | DATE 10, DAC 18, ICCAD 6, ASP-DAC 9 | 42 | joined across conferences: dblp |
@@ -442,6 +442,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mircea R. Stan | ARITH 1, DATE 8, DAC 15, ICCAD 3, ASP-DAC 2, FPL 1 | 30 | joined across conferences: dblp |
 | Muhammad Abdullah Hanif | DATE 15, DAC 11, ICCAD 4 | 30 | joined across conferences: dblp |
 | Srimat T. Chakradhar | DATE 8, DAC 14, ICCAD 6, ASP-DAC 2 | 30 | joined across conferences: dblp |
+| Stephen Dean Brown | IWLS 6, DATE 1, DAC 7, ICCAD 3, ASP-DAC 1, FPL 12 | 30 | joined across conferences: dblp, same name |
 | Takao Waho | ASP-DAC 1, ISMVL 27, ULSIWS 2 | 30 | joined across conferences: dblp, same name |
 | Zongwu Wang | DATE 8, DAC 11, ICCAD 3, ASP-DAC 8 | 30 | joined across conferences: dblp |
 | Yervant Zorian | DATE 36, DAC 9, ICCAD 5, FPL 1 | 29 | joined across conferences: dblp |
@@ -465,7 +466,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mengchu Li | DATE 4, DAC 8, ICCAD 13, ASP-DAC 4 | 29 | joined across conferences: dblp |
 | Pranav Ashar | IWLS 3, DATE 2, DAC 12, ICCAD 10, ASP-DAC 1, FPL 1 | 29 | joined across conferences: dblp, initials |
 | Rajendran Panda | DATE 4, DAC 14, ICCAD 10, ASP-DAC 1 | 29 | joined across conferences: dblp |
-| Stephen Dean Brown | IWLS 6, DATE 1, DAC 7, ICCAD 3, ASP-DAC 1, FPL 11 | 29 | joined across conferences: dblp, same name |
 | Taewhan Kim | DATE 2, DAC 6, ICCAD 10, ASP-DAC 11 | 29 | joined across conferences: dblp |
 | Yu-Liang Wu | DATE 4, DAC 5, ICCAD 2, ASP-DAC 15, FPL 3 | 29 | joined across conferences: dblp |
 | Zhezhi He | IWLS 1, DATE 8, DAC 11, ICCAD 5, ASP-DAC 4 | 29 | joined across conferences: dblp, same name |
@@ -1084,6 +1084,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Haibo Zeng | DATE 10, DAC 4, ICCAD 2, ASP-DAC 1 | 15 | joined across conferences: dblp |
 | Stephan Wong | DATE 9, FPL 8 | 15 | joined across conferences: dblp |
 | Vasilis F. Pavlidis | DATE 10, ICCAD 5, ASP-DAC 1, FPL 1 | 15 | joined across conferences: dblp |
+| Deshanand P. Singh | IWLS 3, DAC 3, ICCAD 2, ASP-DAC 1, FPL 7 | 15 | joined across conferences: dblp, same name |
 | Gengjie Chen | IWLS 1, DATE 1, DAC 5, ICCAD 5, ASP-DAC 4 | 15 | joined across conferences: dblp, same name |
 | James C. Hoe | IWLS 1, DATE 2, DAC 5, ICCAD 2, ASP-DAC 1, FPL 5 | 15 | joined across conferences: dblp, initials |
 | Kunle Olukotun | DATE 1, DAC 6, ICCAD 4, FPL 5 | 15 | joined across conferences: dblp |
@@ -1178,7 +1179,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andre Guntoro | DATE 10, ICCAD 1, ASP-DAC 2, FPL 2 | 14 | joined across conferences: dblp |
 | Anuj Pathania | DATE 9, DAC 6 | 14 | joined across conferences: dblp |
 | Daniel E. Holcomb | DATE 10, DAC 1, ICCAD 1, FPL 3 | 14 | joined across conferences: dblp |
-| Deshanand P. Singh | IWLS 3, DAC 3, ICCAD 2, ASP-DAC 1, FPL 6 | 14 | joined across conferences: dblp, same name |
 | Fengbin Tu | IWLS 1, DATE 4, DAC 6, ICCAD 4 | 14 | joined across conferences: dblp, same name |
 | Florin Balasa | DATE 2, DAC 2, ICCAD 6, ASP-DAC 5 | 14 | joined across conferences: dblp |
 | Hiroshi Nakamura | DATE 5, ASP-DAC 8, FPL 2 | 14 | joined across conferences: dblp |
@@ -12880,6 +12880,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Richard Bushroe | DAC 1, ASP-DAC 1 | 1 | joined across conferences: initials |
 | Robert Bogdan Staszewski | DATE 1, ICCAD 1 | 1 | joined across conferences: middle name |
 | Robert De Simone | IWLS 1, DATE 1 | 1 | joined across conferences: same name |
+| Ronnie Vasishta | DAC 1, FPL 1 | 1 | joined across conferences: same name |
 | Sami Yehia | IWLS 1, DAC 1 | 1 | joined across conferences: same name |
 | Saurabh Kotiyal | DATE 1, ICCAD 1 | 1 | joined across conferences: same name |
 | Scott B. Baden | IWLS 1, ICCAD 1 | 1 | joined across conferences: initials |
