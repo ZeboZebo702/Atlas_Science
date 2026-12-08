@@ -36,13 +36,14 @@ from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load
 from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
 
 
-def galaxy_layout(people, edges, home, nconf, ties):
+def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
     """The "universe" layout: every conference is a galaxy in its own part of the map.
 
     A person lives in the galaxy of the conference where he or she has most papers (home).
     Inside a galaxy the usual layout is used: the big group of co-authors in the middle,
     small groups and people without co-authors around it. Galaxies that share many people
     are placed near each other (`ties`: people who took part in both, see galaxy_ties).
+    A workshop held inside a conference (`hosts`, see galaxy_hosts) is put into its host galaxy.
     Returns the positions and, for each galaxy, its centre and radius."""
     pos, size = {}, {}
     local = {}
@@ -50,12 +51,19 @@ def galaxy_layout(people, edges, home, nconf, ties):
         lc = one_galaxy(people, edges, home, c)
         if lc:
             local[c], size[c] = lc
+    hosts = {w: hs for w, hs in (hosts or {}).items() if w in local and hs[0] in local}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
-    gs = sorted(local, key=lambda c: -size[c])
+    # a hosted workshop moves with its host: the host gets room for it, the workshop is put in at the end
+    room = {c: outer_radius(c, size, hosts) for c in local}
+    for w, (h, _) in hosts.items():
+        for t, n in [(b if a == w else a, n) for (a, b), n in list(tie.items()) if w in (a, b)]:
+            if t != h:
+                tie[tuple(sorted((h, t)))] += n
+    gs = sorted((c for c in local if c not in hosts), key=lambda c: -room[c])
     centre = {}
     # start on a spiral, the biggest galaxy in the middle, then let ties pull and sizes push
     for k, c in enumerate(gs):
-        a, r = 2.4 * k, (0 if k == 0 else 1.2 * size[gs[0]] + 300 * math.sqrt(k))
+        a, r = 2.4 * k, (0 if k == 0 else 1.2 * room[gs[0]] + 300 * math.sqrt(k))
         centre[c] = [r * math.cos(a), r * math.sin(a)]
     gap = 140
     for step in range(600):
@@ -64,7 +72,7 @@ def galaxy_layout(people, edges, home, nconf, ties):
             for b in gs[i + 1:]:
                 dx, dy = centre[b][0] - centre[a][0], centre[b][1] - centre[a][1]
                 d = math.hypot(dx, dy) or 1e-6
-                want = 1.2 * (size[a] + size[b]) + gap
+                want = 1.2 * (room[a] + room[b]) + gap
                 w = tie.get(tuple(sorted((a, b))), 0)
                 if d < want:                                  # too close: push apart
                     m = (want - d) * 0.5
@@ -85,22 +93,27 @@ def galaxy_layout(people, edges, home, nconf, ties):
             for b in gs[i + 1:]:
                 dx, dy = centre[b][0] - centre[a][0], centre[b][1] - centre[a][1]
                 d = math.hypot(dx, dy)
-                need = 1.15 * (size[a] + size[b]) + gap
+                need = 1.15 * (room[a] + room[b]) + gap
                 if d >= need:
                     continue
                 if d < 1e-6:
                     dx, dy, d = 1.0, 0.0, 1.0
-                m, wa = need - d + 1, size[b] ** 2 / (size[a] ** 2 + size[b] ** 2)
+                m, wa = need - d + 1, room[b] ** 2 / (room[a] ** 2 + room[b] ** 2)
                 centre[a][0] -= dx / d * m * wa; centre[a][1] -= dy / d * m * wa
                 centre[b][0] += dx / d * m * (1 - wa); centre[b][1] += dy / d * m * (1 - wa)
                 moved = True
         if not moved:
             break
+    placed = {c: {"x": centre[c][0], "y": centre[c][1], "r": size[c]} for c in local if c in centre}
+    placed.update({w: {"x": 0.0, "y": 0.0, "r": size[w]} for w in hosts})
+    for w, (x, y) in nest_galaxies(placed, hosts, ties).items():
+        centre[w] = [x, y]
+    gs = sorted(local, key=lambda c: -size[c])
     for c in gs:
         for p, (x, y) in local[c].items():
             pos[p] = [round(centre[c][0] + x, 1), round(centre[c][1] + y, 1)]
     galaxies = [{"c": c, "x": round(centre[c][0], 1), "y": round(centre[c][1], 1), "r": round(size[c], 1),
-                 "n": len(local[c])} for c in gs]
+                 "n": len(local[c]), **inside(c, hosts)} for c in gs]
     links = [[a, b, w] for (a, b), w in sorted(tie.items())]
     return pos, galaxies, links
 
@@ -118,6 +131,11 @@ def one_galaxy(people, edges, home, c):
     return local, max(math.hypot(x, y) for x, y in local.values()) + 30
 
 
+def inside(c, hosts):
+    """The note a hosted workshop galaxy carries in atlas.js: in = host galaxy, share = how much is inside."""
+    return {"in": hosts[c][0], "share": round(hosts[c][1], 3)} if c in hosts else {}
+
+
 GAP = 140          # empty space between two galaxies (besides their glow, 1.15 x radius)
 REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share of its people are new in it
 
@@ -125,6 +143,60 @@ REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share o
 def apart(a, b):
     """How far apart the centres of two galaxies must be so that their glows do not touch."""
     return 1.15 * (a["r"] + b["r"]) + GAP
+
+
+def galaxy_hosts(confs, ids):
+    """Workshops held inside a conference: {workshop galaxy: (host galaxy, share)}.
+
+    A conference atlas marks an edition held together with another conference with `host: <its id>`
+    (exchange.json, editions[].host). share = editions held there / editions with a programme:
+    1 = always held there (the workshop galaxy lies fully inside the host galaxy), 0.5 = half of
+    the times (it sticks out by half), and so on. Example: the Reed-Muller Workshop met with ISMVL
+    in 10 of its 17 editions with a programme, so its galaxy is 10/17 inside the ISMVL galaxy."""
+    index = {cid: i for i, cid in enumerate(ids)}
+    out = {}
+    for c, ex in enumerate(confs):
+        eds = [e for e in ex["editions"] if e.get("programme")]
+        by = collections.Counter(index[e["host"]] for e in eds if e.get("host") in index and index[e["host"]] != c)
+        if eds and by:
+            h, n = min(by.items(), key=lambda x: (-x[1], x[0]))
+            out[c] = (h, n / len(eds))
+    return out
+
+
+def nest_offset(rh, rw, share):
+    """Distance from the centre of a host galaxy (radius rh) to the centre of a workshop galaxy
+    (radius rw) that lies inside it by `share` of its width: share 1 = fully inside, 0 = touching."""
+    return max(0.0, rh + rw - 2 * share * rw) if rw <= rh else rh * (1 - share)
+
+
+def nest_galaxies(placed, hosts, ties):
+    """Put every hosted workshop galaxy into (or partly into) its host galaxy. The workshop sticks out
+    towards the other galaxies it shares most people with (or straight up, with none).
+    `placed`: galaxy -> {"x", "y", "r"} (hosts placed already). Returns {workshop: (x, y)}."""
+    out = {}
+    tie = collections.Counter({(a, b): w for a, b, w in ties})
+    for w, (h, share) in sorted(hosts.items()):
+        if h not in placed or w not in placed:
+            continue
+        g, me = placed[h], placed[w]
+        d = nest_offset(g["r"], me["r"], share)
+        pull = [(t, n) for (a, b), n in sorted(tie.items()) for t in [b if a == w else a if b == w else None]
+                if t is not None and t not in (w, h) and t in placed and t not in hosts]
+        vx = sum(n * (placed[t]["x"] - g["x"]) / (math.hypot(placed[t]["x"] - g["x"], placed[t]["y"] - g["y"]) or 1)
+                 for t, n in pull)
+        vy = sum(n * (placed[t]["y"] - g["y"]) / (math.hypot(placed[t]["x"] - g["x"], placed[t]["y"] - g["y"]) or 1)
+                 for t, n in pull)
+        if math.hypot(vx, vy) < 1e-9:
+            vx, vy = 0.0, -1.0
+        k = d / math.hypot(vx, vy)
+        out[w] = (round(g["x"] + vx * k, 1), round(g["y"] + vy * k, 1))
+    return out
+
+
+def outer_radius(c, r, hosts):
+    """The radius a galaxy needs, around its own centre, to hold the workshops held inside it."""
+    return max([r[c]] + [nest_offset(r[c], r[w], s) + r[w] for w, (h, s) in hosts.items() if h == c and w in r])
 
 
 def free_spot(r, placed, ties):
@@ -154,7 +226,7 @@ def free_spot(r, placed, ties):
     return best[1], best[2]
 
 
-def update_galaxies(people, edges, home, ids, saved, ties):
+def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
     """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
 
     In simple words: when a new conference comes, only its own galaxy is laid out (this is the slow
@@ -164,6 +236,8 @@ def update_galaxies(people, edges, home, ids, saved, ties):
     or near its edge. An old galaxy is laid out again (in its own place) only when more than
     REDO_SHARE of its people are new in it. `python3 tools/build_combined.py --layout` still lays out
     the whole universe again, for a "general clean-up" now and then.
+    A workshop held inside a conference (`hosts`, see galaxy_hosts) moves with its host: the host
+    gets room for it, and the workshop galaxy (its people as they were) is put into the host galaxy.
     Returns the positions and the galaxies."""
     old_ids = saved.get("confs") or ids     # files from before 2026-12-07 have no list: the order was the same as now
     index = {cid: i for i, cid in enumerate(ids)}
@@ -181,8 +255,20 @@ def update_galaxies(people, edges, home, ids, saved, ties):
     local = {}
     for c in redo:
         local[c] = one_galaxy(people, edges, home, c)
-    for c in sorted(redo, key=lambda c: (-local[c][1], c)):     # big galaxies first, small ones find room around them
-        r = local[c][1]
+    hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
+    size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
+    room = {c: outer_radius(c, size, hosts) for c in count}
+    for w in hosts:                       # a hosted workshop is put in at the end, after its host
+        placed.pop(w, None)
+        for t, n in [(b if a == w else a, n) for (a, b), n in list(tie.items()) if w in (a, b)]:
+            if t != hosts[w][0]:
+                tie[tuple(sorted((hosts[w][0], t)))] += n
+    for c in placed:
+        placed[c]["r"] = round(room[c], 1)
+    for c in sorted(redo, key=lambda c: (-room[c], c)):     # big galaxies first, small ones find room around them
+        if c in hosts:
+            continue
+        r = room[c]
         if c in old_gal:        # an old galaxy laid out again stays where it was
             placed[c] = {"c": c, "x": old_gal[c]["x"], "y": old_gal[c]["y"], "r": round(r, 1)}
             continue
@@ -193,7 +279,8 @@ def update_galaxies(people, edges, home, ids, saved, ties):
             x, y = free_spot(r, placed, ties)
         placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}
     # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
-    free = set(redo)
+    # (and a host galaxy, which may have got a workshop inside)
+    free = set(redo) | {h for h, _ in hosts.values()}
     for step in range(5000):
         moved_g = False
         for a in sorted(placed):
@@ -215,6 +302,19 @@ def update_galaxies(people, edges, home, ids, saved, ties):
                 moved_g = True
         if not moved_g:
             break
+    for c in placed:
+        placed[c]["r"] = round(size[c], 1)
+    for w in hosts:
+        placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
+    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())]).items():
+        placed[w]["x"], placed[w]["y"] = x, y
+    # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
+    shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])
+             for c in placed if c in old_gal and c not in redo}
+    for p in pos:
+        dx, dy = shift.get(home[p], (0, 0))
+        if dx or dy:
+            pos[p] = [round(pos[p][0] + dx, 1), round(pos[p][1] + dy, 1)]
     for c in redo:
         for p, (x, y) in local[c][0].items():
             pos[p] = [round(placed[c]["x"] + x, 1), round(placed[c]["y"] + y, 1)]
@@ -234,7 +334,7 @@ def update_galaxies(people, edges, home, ids, saved, ties):
             x, y = g["x"] + 0.9 * g["r"] * math.cos(ang), g["y"] + 0.9 * g["r"] * math.sin(ang)
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
-    galaxies = [dict(placed[c], n=count[c]) for c in order]
+    galaxies = [dict(placed[c], n=count[c], **inside(c, hosts)) for c in order]
     return pos, galaxies
 
 
@@ -542,12 +642,13 @@ def main():
         saved = json.loads(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
         ids = [c["id"] for c in conferences]
         ties = galaxy_ties(people, items, papers_of, talks_of)
+        hosts = galaxy_hosts(confs, ids)       # workshops held inside a conference
         if recompute or not saved:
             # --layout (or the very first build): the whole universe is laid out again
-            pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences), ties)
+            pos, galaxies, links = galaxy_layout(people, edges + talk_edges, home, len(conferences), ties, hosts)
         else:
             # new people or a new conference: only what changed is laid out, the rest keeps its place
-            pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved, ties)
+            pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved, ties, hosts)
             links = [[a, b, w] for a, b, w in ties]
         write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
                            "galaxies": galaxies})

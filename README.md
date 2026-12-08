@@ -16,6 +16,8 @@ one person can be followed **across conferences**, and co-author links can be se
 | ICCAD: IEEE/ACM International Conference on Computer-Aided Design (1988-2025) | [site](https://zebozebo702.github.io/ICCAD_atlas/) · [repository](https://github.com/ZeboZebo702/ICCAD_atlas) |
 | ASP-DAC: Asia and South Pacific Design Automation Conference (1995-2026) | [site](https://zebozebo702.github.io/ASP-DAC_atlas/) · [repository](https://github.com/ZeboZebo702/ASP-DAC_atlas) |
 | FPL: International Conference on Field-Programmable Logic and Applications (1992-2026) | [site](https://zebozebo702.github.io/FPL_atlas/) · [repository](https://github.com/ZeboZebo702/FPL_atlas) |
+| RM: Reed-Muller Workshop (1993-2025) | [site](https://zebozebo702.github.io/RM_Atlas/) · [repository](https://github.com/ZeboZebo702/RM_Atlas) |
+| ISMVL: IEEE International Symposium on Multiple-Valued Logic (1971-2026) | [site](https://zebozebo702.github.io/ISMVL_atlas/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) |
 
 ## What you see
 
@@ -28,6 +30,10 @@ one person can be followed **across conferences**, and co-author links can be se
   talks (a copy in each); inside a galaxy the lines are the joint papers of that conference. Big circles are
   people with many papers; people without co-authors sit on the outer rings. From far away the names of the
   galaxies are large; come closer and they fade, and the names of the people appear.
+- A workshop held together with a conference lies **inside that conference's galaxy**, as much as the share of
+  its meetings held there: the Reed-Muller Workshop met with ISMVL at 10 of its 17 meetings, so the RM galaxy
+  is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
+  with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)).
 - **Bridges between conferences** (a tick box, off at the start): a band between two galaxies of the ticked
   conferences, with the number of people who took part in both; closer up, the lines join the copies of one person.
 - Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
