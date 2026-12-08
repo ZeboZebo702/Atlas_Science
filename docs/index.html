@@ -533,7 +533,6 @@ function atlasBoot(A, API) {
     if (!SP) return [];
     const want = new Set(zoomWant);
     if (!firstView()) CF.forEach(c => want.add(c));
-    if (focus !== null) (P[focus].cs || []).forEach(c => want.add(c));
     return [...want].filter(c => !partIn(c) && SP.parts[c]);
   }
   // while the page is set up again, nothing is loaded: the boxes still show the old choices until restore()
@@ -1213,14 +1212,14 @@ function atlasBoot(A, API) {
   function goGid(g) {
     const i = SP.local.get(g);
     if (i !== undefined) return choose(i);
-    const row = (API.namesNow() || [])[g] || (GINFO.get(g) || null);
-    if (row) API.need(row[5], { a: row[0] });
+    API.person(g);
   }
-  const GINFO = new Map();             // people of the summary lists: number -> [id, name, -, -, -, conferences]
-  if (SUM) SUM.top_papers.concat(SUM.top_coauthors).forEach(([g, n, name, id, cs]) => GINFO.set(g, [id, name, [], 0, 0, cs]));
+  // is everything of this person here? (a universe in parts: maybe only the papers shared with someone else)
+  // (sl: a co-author who came with somebody else's people pack, without the details of the card)
+  const complete = i => !SP || (!P[i].sl && P[i].p.length === nItems[i]);
   function choose(i) {
     // a universe in parts: first load every conference of this person, then choose (the page is set up again)
-    if (SP && (P[i].cs || []).some(c => !partIn(c))) { API.need(P[i].cs, { a: P[i].id }); return; }
+    if (!complete(i)) { API.person(SP.gid[i]); return; }
     setFocus(i);
     paint();
     if (nodes.get(i)) {
@@ -1493,7 +1492,7 @@ function atlasBoot(A, API) {
     document.getElementById("bridges").checked = h.get("bridges") === "1";
     const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
     // a universe in parts: a person who is not loaded yet is found in the list of all names
-    if (i < 0 && a && SP) API.names().then(rows => { const g = rows.findIndex(r => r[0] === a); if (g >= 0) API.need(rows[g][5], { a }); });
+    if (i < 0 && a && SP) API.names().then(rows => { const g = rows.findIndex(r => r[0] === a); if (g >= 0) API.person(g); });
     if (i >= 0) choose(i);
     else { setFocus(null); net.unselectAll(); paint(); view ? net.moveTo(view) : fitAll({ animation: { duration: 600 } }); overview(); }
     applying = false;
@@ -1593,7 +1592,7 @@ function atlasBoot(A, API) {
     if (st.revOpen) document.getElementById("w-rev").open = true;
   }
   function loading(cs) {
-    document.getElementById("stats").textContent = `Loading ${cs.map(c => CONFS[c].short).join(", ")}…`;
+    document.getElementById("stats").textContent = cs.length ? `Loading ${cs.map(c => CONFS[c].short).join(", ")}…` : "Loading…";
   }
   return { teardown, state, restore, loading };
   } finally { EventTarget.prototype.addEventListener = addL; }
@@ -1609,7 +1608,7 @@ function atlasBoot(A, API) {
   const IDX = window.ATLAS;
   if (!IDX.split) { atlasBoot(IDX, null); return; }
   const SP = IDX.split, parts = new Map();
-  window.ATLAS_PART = d => parts.set(d.c, d);
+  window.ATLAS_PART = d => parts.set(d.c, d);       // d.c: a conference number, or "p<n>" for a people pack
   let names = null, namesP = null;
   window.ATLAS_NAMES = rows => { names = rows; };
   const script = src => new Promise((ok, bad) => {
@@ -1625,22 +1624,33 @@ function atlasBoot(A, API) {
   // all loaded parts put together: the same atlas as from one big file, but only with these conferences;
   // people and papers get new numbers 0, 1, 2... in the order of the whole atlas
   function merged() {
-    const cs = [...parts.keys()].sort((a, b) => a - b), pm = new Map(), km = new Map(), ew = new Map(), NPG = SP.np;
-    for (const c of cs) {
-      const d = parts.get(c);
+    const cs = [...parts.keys()].filter(c => typeof c === "number").sort((a, b) => a - b);
+    const packs = [...parts.keys()].filter(c => typeof c !== "number");
+    const pm = new Map(), km = new Map(), ew = new Map(), NPG = SP.np;
+    for (const c of cs.concat(packs)) {
+      const d = parts.get(c), pack = typeof c !== "number";
       d.papers.forEach(([k, q]) => km.set(k, q));
-      d.people.forEach(([i, q]) => { const o = pm.get(i); if (o) o.p = o.p.concat(q.p); else pm.set(i, Object.assign({}, q)); });
-      d.edges.forEach(([a, b, w]) => { const key = a * NPG + b; ew.set(key, (ew.get(key) || 0) + w); });
+      d.people.forEach(([i, q]) => {
+        const o = pm.get(i);
+        if (!o) pm.set(i, Object.assign({}, q));
+        else if (o.sl && !q.sl) pm.set(i, Object.assign({}, q, { p: o.p.concat(q.p) }));   // the full record wins
+        else o.p = o.p.concat(q.p);
+      });
+      // a link counts once per conference; a pack only adds the links of papers no loaded conference has
+      d.edges.forEach(([a, b, w]) => { const key = a * NPG + b; if (!pack) ew.set(key, (ew.get(key) || 0) + w); else if (!ew.has(key)) ew.set(key, -w); });
     }
+    ew.forEach((w, key) => { if (w < 0) ew.set(key, -w); });
     const gi = [...pm.keys()].sort((a, b) => a - b), gk = [...km.keys()].sort((a, b) => a - b);
     const li = new Map(gi.map((g, j) => [g, j])), lk = new Map(gk.map((g, j) => [g, j]));
-    const people = gi.map(g => { const q = pm.get(g); return Object.assign(q, { p: q.p.sort((a, b) => a - b).map(k => lk.get(k)) }); });
+    const people = gi.map(g => { const q = pm.get(g); return Object.assign(q, { p: [...new Set(q.p)].sort((a, b) => a - b).map(k => lk.get(k)) }); });
+    lastPm = pm;
     const papers = gk.map(k => { const q = km.get(k), o = Object.assign({}, q, { a: q.a.map(a => li.get(a)) });
       if (q.r) o.r = q.r.map(([a, role]) => [li.get(a), role]); return o; });
     const edges = [...ew].sort((x, y) => x[0] - y[0]).map(([key, w]) => [li.get(Math.floor(key / NPG)), li.get(key % NPG), w]);
-    return Object.assign({}, IDX, { people, papers, edges, split: Object.assign({}, SP, { loaded: cs, local: li }) });
+    return Object.assign({}, IDX, { people, papers, edges, split: Object.assign({}, SP, { loaded: cs, local: li, gid: gi }) });
   }
-  let app = null, queue = Promise.resolve();
+  let app = null, queue = Promise.resolve(), lastPm = new Map();
+  const SUMPK = new Map(SP.summary.top_papers.concat(SP.summary.top_coauthors).map(r => [r[0], r[3]]));
   const API = {
     first: true,
     image,
@@ -1648,16 +1658,28 @@ function atlasBoot(A, API) {
     names() { if (!namesP) namesP = script(SP.names).then(() => names); return namesP; },
     // load the parts of these conferences (if not here yet), then set the page up again;
     // over: what to change after that (a = the id of a person to choose, rev = find reviewers, revOpen)
+    // show one person: load the people pack with this person, the co-authors and all their joint papers
+    person(g) {
+      const q = lastPm.get(g), b = q ? q.pk : names ? names[g][6] : SUMPK.get(g);
+      if (b === undefined) return API.names().then(() => API.person(g));
+      const key = "p" + b;
+      return API.need([key], { g, pack: key });
+    },
     need(cs, over) {
-      const todo = [...new Set(cs)].filter(c => SP.parts[c] && !parts.has(c));
+      const src = c => typeof c === "number" ? SP.parts[c] && SP.parts[c].js : SP.packs[+c.slice(1)];
+      const todo = [...new Set(cs)].filter(c => src(c) && !parts.has(c));
       if (!todo.length && !over) return false;
       queue = queue.then(async () => {
         const miss = todo.filter(c => !parts.has(c));
         if (!miss.length && !over) return;
-        app.loading(miss.length ? miss : cs);
-        try { await Promise.all(miss.map(c => script(SP.parts[c].js))); }
+        app.loading(miss.filter(c => typeof c === "number"));
+        try { await Promise.all(miss.map(c => script(src(c)))); }
         catch (e) { console.error(e); }
         const st = app.state();
+        if (over && over.g !== undefined) {         // a person by number: the id is in the pack just loaded
+          const hit = parts.get(over.pack).people.find(([i]) => i === over.g);
+          if (hit) over.a = hit[1].id;
+        }
         if (over && over.a) { const h = new URLSearchParams(st.h); h.set("a", over.a); st.h = h.toString(); st.view = null; st.push = true; }
         if (over && over.rev) st.rev = over.rev;
         if (over && over.revOpen) st.revOpen = true;
