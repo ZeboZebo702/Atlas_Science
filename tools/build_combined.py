@@ -188,8 +188,10 @@ def galaxy_hosts(confs, ids):
     1 = always held there (the workshop galaxy lies fully inside the host galaxy), 0.5 = half of
     the times (it sticks out by half), and so on. Example: the Reed-Muller Workshop met with ISMVL
     in 10 of its 17 editions with a programme, so its galaxy is 10/17 inside the ISMVL galaxy.
-    An event shared by TWO conferences held together names both (`host: dsd seaa`): its galaxy is put
-    between the two host galaxies (the second host is `also` of the pair, see Host)."""
+    An event shared by TWO conferences held together names both (`host: dsd seaa`): its galaxy lies half
+    inside the first host galaxy and sticks out towards the second one (the second host is `also` of
+    the pair, see Host). Example: the joint Work in Progress session of DSD and SEAA is half inside
+    the DSD galaxy, on the side that faces SEAA."""
     index = {cid: i for i, cid in enumerate(ids)}
     out = {}
     for c, ex in enumerate(confs):
@@ -220,18 +222,20 @@ def nest_galaxies(placed, hosts, ties):
     `placed`: galaxy -> {"x", "y", "r"} (hosts placed already). Returns {workshop: (x, y)}."""
     out = {}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
-    for w, (h, share) in sorted(hosts.items(), key=lambda x: (x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
+    two = lambda v: getattr(hosts[v], "also", None) is not None      # noqa: E731
+    # events of two conferences first: their side (towards the second host) is fixed
+    for w, (h, share) in sorted(hosts.items(), key=lambda x: (not two(x[0]), x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
         if h not in placed or w not in placed:
             continue
         g, me = placed[h], placed[w]
         h2 = getattr(hosts[w], "also", None)
         if h2 is not None and h2 in placed:
-            # an event of two conferences held together: in the middle of the gap between the two host
-            # galaxies (or of the part where they overlap), on the line between their centres
+            # an event of two conferences held together: half inside the first host, on the line
+            # between the centres of the two hosts, sticking out towards the second host
             g2 = placed[h2]
             dx, dy = g2["x"] - g["x"], g2["y"] - g["y"]
             dd = math.hypot(dx, dy) or 1.0
-            m = g["r"] + (dd - g["r"] - g2["r"]) / 2
+            m = nest_offset(g["r"], me["r"], share / 2)
             out[w] = (round(g["x"] + dx / dd * m, 1), round(g["y"] + dy / dd * m, 1))
             continue
         d = nest_offset(g["r"], me["r"], share)
@@ -244,11 +248,12 @@ def nest_galaxies(placed, hosts, ties):
         if math.hypot(vx, vy) < 1e-9:
             vx, vy = 0.0, -1.0
         a0 = math.atan2(vy, vx)
-        sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h and getattr(hosts[v], "also", None) is None]
+        sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h and not two(v)]
         if sibs:     # spread the workshops of one host evenly around it: two of them on opposite sides
-            n = sum(1 for v in hosts if hosts[v][0] == h and v in placed and getattr(hosts[v], "also", None) is None)
+            n = sum(1 for v in hosts if hosts[v][0] == h and v in placed and not two(v))
             (fx, fy), _ = sibs[0]
             a0 = math.atan2(fy - g["y"], fx - g["x"]) + 2 * math.pi * len(sibs) / n
+        sibs += [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h and two(v)]   # do not cover them
         best = None
         for k in range(73):
             a = a0 + math.radians(5 * ((k + 1) // 2) * (1 if k % 2 else -1))
@@ -262,7 +267,8 @@ def nest_galaxies(placed, hosts, ties):
 
 
 def outer_radius(c, r, hosts):
-    """The radius a galaxy needs, around its own centre, to hold the workshops held inside it."""
+    """The radius a galaxy needs, around its own centre, to hold the workshops held inside it.
+    An event of two conferences is left out: it sticks out into the gap towards its second host."""
     return max([r[c]] + [nest_offset(r[c], r[w], s) + r[w] for w, (h, s) in hosts.items()
                          if h == c and w in r and getattr(hosts[w], "also", None) is None])
 

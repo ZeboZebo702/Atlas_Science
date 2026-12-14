@@ -40,9 +40,10 @@ one person can be followed **across conferences**, and co-author links can be se
   is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
   with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
   under the workshop, so no two circles lie on top of each other.
-- An event shared by **two conferences held together** lies **between their two galaxies**, half in each:
-  the Work in Progress session of DSD and SEAA (one session of both conferences) sits in the middle of the gap
-  between the DSD and the SEAA galaxies (its meetings are marked `host: dsd seaa`).
+- An event shared by **two conferences held together** lies **half inside the galaxy of the first one and
+  sticks out towards the second one**: the Work in Progress session of DSD and SEAA (one session of both
+  conferences) is half inside the DSD galaxy, on the side that faces SEAA (its meetings are marked
+  `host: dsd seaa`).
 - **Bridges between conferences** (a tick box, off at the start): a band between two galaxies of the ticked
   conferences, with the number of people who took part in both; closer up, the lines join the copies of one person.
 - Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
