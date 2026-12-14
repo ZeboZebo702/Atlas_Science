@@ -19,6 +19,10 @@ one person can be followed **across conferences**, and co-author links can be se
 | RM: Reed-Muller Workshop (1993-2025) | [site](https://zebozebo702.github.io/RM_Atlas/) · [repository](https://github.com/ZeboZebo702/RM_Atlas) |
 | ISMVL: IEEE International Symposium on Multiple-Valued Logic (1971-2026) | [site](https://zebozebo702.github.io/ISMVL_atlas/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) |
 | ULSIWS: International Workshop on Post-Binary ULSI Systems (1992-2026, held inside ISMVL) | [site](https://zebozebo702.github.io/ISMVL_atlas/ulsi/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) (folder `ulsi/`) |
+| ISCAS: IEEE International Symposium on Circuits and Systems (1988-2026) | [site](https://zebozebo702.github.io/ISCAS_atlas/) · [repository](https://github.com/ZeboZebo702/ISCAS_atlas) |
+| DSD: Euromicro Conference on Digital System Design (1998-2026) | [site](https://zebozebo702.github.io/DSD_atlas/) · [repository](https://github.com/ZeboZebo702/DSD_atlas) |
+| SEAA: Euromicro Conference on Software Engineering and Advanced Applications (EUROMICRO Conference 1994-2004, SEAA 2005-2026) | [site](https://zebozebo702.github.io/SEAA_atlas/) · [repository](https://github.com/ZeboZebo702/SEAA_atlas) |
+| DSD/SEAA WiP: the Work in Progress session of DSD and SEAA (2012, 2015-2018, 2020, 2023-2026 so far) | [site](https://zebozebo702.github.io/DSD_atlas/wip/) · [repository](https://github.com/ZeboZebo702/DSD_atlas) (folder `wip/`) |
 
 ## What you see
 
@@ -36,6 +40,9 @@ one person can be followed **across conferences**, and co-author links can be se
   is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
   with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
   under the workshop, so no two circles lie on top of each other.
+- An event shared by **two conferences held together** lies **between their two galaxies**, half in each:
+  the Work in Progress session of DSD and SEAA (one session of both conferences) sits in the middle of the gap
+  between the DSD and the SEAA galaxies (its meetings are marked `host: dsd seaa`).
 - **Bridges between conferences** (a tick box, off at the start): a band between two galaxies of the ticked
   conferences, with the number of people who took part in both; closer up, the lines join the copies of one person.
 - Two view modes (top right): **Star Chart** (light, like a printed star atlas) and **Galaxy** (dark,
