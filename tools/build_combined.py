@@ -134,7 +134,10 @@ def one_galaxy(people, edges, home, c):
 
 def inside(c, hosts):
     """The note a hosted workshop galaxy carries in atlas.js: in = host galaxy, share = how much is inside."""
-    return {"in": hosts[c][0], "share": round(hosts[c][1], 3)} if c in hosts else {}
+    if c not in hosts:
+        return {}
+    also = getattr(hosts[c], "also", None)
+    return {"in": hosts[c][0], "share": round(hosts[c][1], 3), **({"in2": also} if also is not None else {})}
 
 
 GAP = 140          # empty space between two galaxies (besides their glow, 1.15 x radius)
@@ -168,6 +171,15 @@ def topic_of(title, topics):
     return k
 
 
+class Host(tuple):
+    """(host galaxy, share) of a workshop galaxy, as a pair, with one more field: `also` = a second host
+    galaxy when the workshop belongs to two conferences held together (None otherwise)."""
+    def __new__(cls, h, share, also=None):
+        t = super().__new__(cls, (h, share))
+        t.also = also
+        return t
+
+
 def galaxy_hosts(confs, ids):
     """Workshops held inside a conference: {workshop galaxy: (host galaxy, share)}.
 
@@ -175,15 +187,21 @@ def galaxy_hosts(confs, ids):
     (exchange.json, editions[].host). share = editions held there / editions with a programme:
     1 = always held there (the workshop galaxy lies fully inside the host galaxy), 0.5 = half of
     the times (it sticks out by half), and so on. Example: the Reed-Muller Workshop met with ISMVL
-    in 10 of its 17 editions with a programme, so its galaxy is 10/17 inside the ISMVL galaxy."""
+    in 10 of its 17 editions with a programme, so its galaxy is 10/17 inside the ISMVL galaxy.
+    An event shared by TWO conferences held together names both (`host: dsd seaa`): its galaxy is put
+    between the two host galaxies (the second host is `also` of the pair, see Host)."""
     index = {cid: i for i, cid in enumerate(ids)}
     out = {}
     for c, ex in enumerate(confs):
         eds = [e for e in ex["editions"] if e.get("programme")]
-        by = collections.Counter(index[e["host"]] for e in eds if e.get("host") in index and index[e["host"]] != c)
+        names = [str(e.get("host") or "").split() for e in eds]
+        by = collections.Counter(index[h] for hs in names for h in hs[:1] if h in index and index[h] != c)
         if eds and by:
             h, n = min(by.items(), key=lambda x: (-x[1], x[0]))
-            out[c] = (h, n / len(eds))
+            two = collections.Counter(index[hs[1]] for hs in names
+                                      if len(hs) > 1 and hs[0] in index and index[hs[0]] == h and hs[1] in index)
+            also = min(two.items(), key=lambda x: (-x[1], x[0]))[0] if two else None
+            out[c] = Host(h, n / len(eds), also)
     return out
 
 
@@ -206,6 +224,16 @@ def nest_galaxies(placed, hosts, ties):
         if h not in placed or w not in placed:
             continue
         g, me = placed[h], placed[w]
+        h2 = getattr(hosts[w], "also", None)
+        if h2 is not None and h2 in placed:
+            # an event of two conferences held together: in the middle of the gap between the two host
+            # galaxies (or of the part where they overlap), on the line between their centres
+            g2 = placed[h2]
+            dx, dy = g2["x"] - g["x"], g2["y"] - g["y"]
+            dd = math.hypot(dx, dy) or 1.0
+            m = g["r"] + (dd - g["r"] - g2["r"]) / 2
+            out[w] = (round(g["x"] + dx / dd * m, 1), round(g["y"] + dy / dd * m, 1))
+            continue
         d = nest_offset(g["r"], me["r"], share)
         pull = [(t, n) for (a, b), n in sorted(tie.items()) for t in [b if a == w else a if b == w else None]
                 if t is not None and t not in (w, h) and t in placed and t not in hosts]
@@ -216,9 +244,9 @@ def nest_galaxies(placed, hosts, ties):
         if math.hypot(vx, vy) < 1e-9:
             vx, vy = 0.0, -1.0
         a0 = math.atan2(vy, vx)
-        sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h]
+        sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h and getattr(hosts[v], "also", None) is None]
         if sibs:     # spread the workshops of one host evenly around it: two of them on opposite sides
-            n = sum(1 for v in hosts if hosts[v][0] == h and v in placed)
+            n = sum(1 for v in hosts if hosts[v][0] == h and v in placed and getattr(hosts[v], "also", None) is None)
             (fx, fy), _ = sibs[0]
             a0 = math.atan2(fy - g["y"], fx - g["x"]) + 2 * math.pi * len(sibs) / n
         best = None
@@ -235,7 +263,8 @@ def nest_galaxies(placed, hosts, ties):
 
 def outer_radius(c, r, hosts):
     """The radius a galaxy needs, around its own centre, to hold the workshops held inside it."""
-    return max([r[c]] + [nest_offset(r[c], r[w], s) + r[w] for w, (h, s) in hosts.items() if h == c and w in r])
+    return max([r[c]] + [nest_offset(r[c], r[w], s) + r[w] for w, (h, s) in hosts.items()
+                         if h == c and w in r and getattr(hosts[w], "also", None) is None])
 
 
 def free_spot(r, placed, ties):
@@ -394,6 +423,7 @@ def clear_workshops(pos, copies, home, galaxies):
         if "in" not in g:
             continue
         h, wx, wy = g["in"], g["x"], g["y"]
+        hs = {h, g.get("in2", h)}           # an event of two conferences held together clears both hosts
         inner = g["r"] + 15
         outer = inner + max(0.6 * g["r"], 200)
 
@@ -413,13 +443,13 @@ def clear_workshops(pos, copies, home, galaxies):
                 nd += 20
             return [round(x1, 1), round(y1, 1)]
         for p in pos:
-            if home[p] == h:
+            if home[p] in hs:
                 m = move(*out[p])
                 if m:
                     out[p] = m
         for p, cps in copies.items():
             for cp in cps:
-                if cp[0] == h:
+                if cp[0] in hs:
                     m = move(cp[1], cp[2])
                     if m:
                         cp[1], cp[2] = m
