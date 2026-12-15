@@ -105,6 +105,15 @@ def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
                 moved = True
         if not moved:
             break
+    # two conferences held together touch each other (the second one moves), see touch_pairs
+    pairs = host_pairs(hosts)
+    if pairs:
+        near = {c: {"x": centre[c][0], "y": centre[c][1], "r": room[c]} for c in gs}
+        moved2 = touch_pairs(near, pairs, size)
+        if moved2:
+            push_free(near, moved2, pairs)
+        for c in gs:
+            centre[c] = [near[c]["x"], near[c]["y"]]
     placed = {c: {"x": centre[c][0], "y": centre[c][1], "r": size[c]} for c in local if c in centre}
     placed.update({w: {"x": 0.0, "y": 0.0, "r": size[w]} for w in hosts})
     for w, (x, y) in nest_galaxies(placed, hosts, ties).items():
@@ -188,10 +197,10 @@ def galaxy_hosts(confs, ids):
     1 = always held there (the workshop galaxy lies fully inside the host galaxy), 0.5 = half of
     the times (it sticks out by half), and so on. Example: the Reed-Muller Workshop met with ISMVL
     in 10 of its 17 editions with a programme, so its galaxy is 10/17 inside the ISMVL galaxy.
-    An event shared by TWO conferences held together names both (`host: dsd seaa`): its galaxy lies half
-    inside the first host galaxy and sticks out towards the second one (the second host is `also` of
-    the pair, see Host). Example: the joint Work in Progress session of DSD and SEAA is half inside
-    the DSD galaxy, on the side that faces SEAA."""
+    An event shared by TWO conferences held together names both (`host: dsd seaa`): the two host
+    galaxies touch each other, and the event's galaxy lies where they touch, half in each (the second
+    host is `also` of the pair, see Host and touch_pairs). Example: the joint Work in Progress session
+    of DSD and SEAA lies half in the DSD galaxy and half in the SEAA galaxy."""
     index = {cid: i for i, cid in enumerate(ids)}
     out = {}
     for c, ex in enumerate(confs):
@@ -231,7 +240,8 @@ def nest_galaxies(placed, hosts, ties):
         h2 = getattr(hosts[w], "also", None)
         if h2 is not None and h2 in placed:
             # an event of two conferences held together: half inside the first host, on the line
-            # between the centres of the two hosts, sticking out towards the second host
+            # between the centres of the two hosts, sticking out towards the second host (which
+            # touches the first one there, see touch_pairs: so it is half in each)
             g2 = placed[h2]
             dx, dy = g2["x"] - g["x"], g2["y"] - g["y"]
             dd = math.hypot(dx, dy) or 1.0
@@ -300,6 +310,62 @@ def free_spot(r, placed, ties):
     return best[1], best[2]
 
 
+def host_pairs(hosts):
+    """The pairs of conferences held together that share an event (a workshop galaxy with two hosts):
+    {frozenset((first host, second host)): (first host, second host)}."""
+    return {frozenset((hs[0], hs.also)): (hs[0], hs.also) for w, hs in sorted(hosts.items())
+            if getattr(hs, "also", None) is not None}
+
+
+def touch_pairs(placed, pairs, size):
+    """Two conferences held together (they share an event) touch each other: the second host galaxy is
+    moved along the line between the centres until its edge touches the edge of the first one. Their
+    shared event is then put where they touch, half in each (see nest_galaxies). Example: SEAA is moved
+    to touch DSD, and the joint Work in Progress session lies half in DSD and half in SEAA.
+    Returns the galaxies that moved."""
+    moved = set()
+    for h, h2 in pairs.values():
+        if h not in placed or h2 not in placed:
+            continue
+        g, g2 = placed[h], placed[h2]
+        dx, dy = g2["x"] - g["x"], g2["y"] - g["y"]
+        d = math.hypot(dx, dy) or 1.0
+        want = size[h] + size[h2]
+        if abs(d - want) <= 1:          # touching already (positions are rounded to 0.1)
+            continue
+        g2["x"], g2["y"] = round(g["x"] + dx / d * want, 1), round(g["y"] + dy / d * want, 1)
+        moved.add(h2)
+    return moved
+
+
+def push_free(placed, free, pairs=None):
+    """Push galaxies apart until no two of them (with their glow) overlap; only the galaxies in `free`
+    move. Two conferences held together (`pairs`, see host_pairs) only need not to overlap."""
+    pairs = pairs or {}
+    for step in range(5000):
+        moved_g = False
+        for a in sorted(placed):
+            for b in sorted(placed):
+                if a >= b or (a not in free and b not in free):
+                    continue
+                ga, gb = placed[a], placed[b]
+                dx, dy = gb["x"] - ga["x"], gb["y"] - ga["y"]
+                d = math.hypot(dx, dy)
+                pair = frozenset((a, b)) in pairs
+                need = ga["r"] + gb["r"] - 1 if pair else apart(ga, gb)
+                if d >= need:
+                    continue
+                if d < 1e-6:
+                    dx, dy, d = 1.0, 0.0, 1.0
+                m = need - d + 1
+                wa = 0.0 if a not in free else (1.0 if b not in free else gb["r"] ** 2 / (ga["r"] ** 2 + gb["r"] ** 2))
+                ga["x"] = round(ga["x"] - dx / d * m * wa, 1); ga["y"] = round(ga["y"] - dy / d * m * wa, 1)
+                gb["x"] = round(gb["x"] + dx / d * m * (1 - wa), 1); gb["y"] = round(gb["y"] + dy / d * m * (1 - wa), 1)
+                moved_g = True
+        if not moved_g:
+            break
+
+
 def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
     """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
 
@@ -355,27 +421,12 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
     # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
     # (and a host galaxy, which may have got a workshop inside)
     free = set(redo) | {h for h, _ in hosts.values()}
-    for step in range(5000):
-        moved_g = False
-        for a in sorted(placed):
-            for b in sorted(placed):
-                if a >= b or (a not in free and b not in free):
-                    continue
-                ga, gb = placed[a], placed[b]
-                dx, dy = gb["x"] - ga["x"], gb["y"] - ga["y"]
-                d = math.hypot(dx, dy)
-                need = apart(ga, gb)
-                if d >= need:
-                    continue
-                if d < 1e-6:
-                    dx, dy, d = 1.0, 0.0, 1.0
-                m = need - d + 1
-                wa = 0.0 if a not in free else (1.0 if b not in free else gb["r"] ** 2 / (ga["r"] ** 2 + gb["r"] ** 2))
-                ga["x"] = round(ga["x"] - dx / d * m * wa, 1); ga["y"] = round(ga["y"] - dy / d * m * wa, 1)
-                gb["x"] = round(gb["x"] + dx / d * m * (1 - wa), 1); gb["y"] = round(gb["y"] + dy / d * m * (1 - wa), 1)
-                moved_g = True
-        if not moved_g:
-            break
+    pairs = host_pairs(hosts)
+    push_free(placed, free, pairs)
+    # two conferences held together touch each other, and their shared event lies where they touch
+    moved2 = touch_pairs(placed, pairs, size)
+    if moved2:
+        push_free(placed, moved2, pairs)
     for c in placed:
         placed[c]["r"] = round(size[c], 1)
     for w in hosts:
