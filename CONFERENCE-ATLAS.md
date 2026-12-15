@@ -61,8 +61,8 @@ page or program can read it. Version 1:
   workshop held inside a conference partly inside that conference's galaxy (fully inside when every
   edition was held there; half inside when half of them were). An event that belongs to two conferences held
   together names both, separated by a space, e.g. the Work in Progress session of DSD and SEAA:
-  `"host": "dsd seaa"`; the combined atlas puts its galaxy half inside the galaxy of the first host,
-  sticking out towards the second one.
+  `"host": "dsd seaa"`; in the combined atlas the two host galaxies touch, and the event's galaxy lies
+  where they touch, half in each.
 - `people[].dblp` (dblp person ids) and `people[].orcid` are filled when known.
   They are the safest way to say that two people of two conferences are one person.
 
