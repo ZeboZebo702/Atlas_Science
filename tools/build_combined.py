@@ -149,6 +149,8 @@ def inside(c, hosts):
     return {"in": hosts[c][0], "share": round(hosts[c][1], 3), **({"in2": also} if also is not None else {})}
 
 
+FRAME = 1.6        # the map is seen in a wide screen: width : height = 16 : 10 (see free_spot)
+SPREAD = 3.0       # how much a new galaxy avoids making that frame bigger, against being near its friends
 GAP = 140          # empty space between two galaxies (besides their glow, 1.15 x radius)
 REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share of its people are new in it
 
@@ -283,16 +285,38 @@ def outer_radius(c, r, hosts):
                          if h == c and w in r and getattr(hosts[w], "also", None) is None])
 
 
+def frame_height(boxes):
+    """The height of the smallest frame of the screen's shape (width : height = FRAME) that holds all
+    `boxes` (x0, y0, x1, y1). It says how big the whole map looks when it is fitted into the screen."""
+    if not boxes:
+        return 0.0
+    w = max(b[2] for b in boxes) - min(b[0] for b in boxes)
+    h = max(b[3] for b in boxes) - min(b[1] for b in boxes)
+    return max(w / FRAME, h)
+
+
 def free_spot(r, placed, ties):
-    """A place for a new galaxy of radius r: free of all galaxies in `placed`, and as close as
-    possible to the galaxies it shares most people with (`ties`: galaxy -> weight).
-    We try points on rings around the three most tied galaxies (or the biggest one) and keep the best."""
+    """A place for a new galaxy of radius r: free of all galaxies in `placed`, close to the galaxies it
+    shares most people with (`ties`: galaxy -> weight), and such that the whole map stays even.
+
+    In simple words: the map is shown in a wide screen (16 : 10). A new galaxy should first fill the
+    empty room of that screen (left and right, in gaps between galaxies) and only then make the map
+    bigger. So every possible place gets a score:
+        score = mean distance to its friends (weighted by shared people) + SPREAD x growth of the screen frame
+    and the place with the smallest score wins. Example: a place just above the top galaxy makes the
+    map taller (growth > 0), a place at the same distance on the left side, where the screen still has
+    room, does not (growth 0): the left side wins.
+    We try points on rings around every galaxy (72 directions, rings 0.5 r apart)."""
     me = {"r": r}
     near = {t: w for t, w in sorted(ties.items()) if t in placed and w > 0}
     tw = sum(near.values())
-    anchors = sorted(placed, key=lambda c: (-ties.get(c, 0), -placed[c]["r"], c))[:3]
+    glow = lambda x, y, rr: (x - 1.15 * rr, y - 1.15 * rr, x + 1.15 * rr, y + 1.15 * rr)   # noqa: E731
+    boxes = [glow(g["x"], g["y"], g["r"]) for g in placed.values()]
+    f0 = frame_height(boxes)
+    box = [min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes)]
+    cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
     best = None
-    for c in anchors:
+    for c in sorted(placed, key=lambda c: (-ties.get(c, 0), -placed[c]["r"], c)):
         g = placed[c]
         for ring in range(40):
             d = apart(g, me) + ring * 0.5 * r
@@ -301,12 +325,12 @@ def free_spot(r, placed, ties):
                 x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
                 if any(math.hypot(x - h["x"], y - h["y"]) < apart(h, me) for h in placed.values()):
                     continue
+                b = glow(x, y, r)
+                grow = frame_height([box, b]) - f0
                 score = (sum(w * math.hypot(x - placed[t]["x"], y - placed[t]["y"]) for t, w in near.items()) / tw
-                         if tw else math.hypot(x - g["x"], y - g["y"]))
+                         if tw else math.hypot(x - cx, y - cy)) + SPREAD * FRAME * grow
                 if best is None or score < best[0] - 1e-9:
                     best = (score, x, y)
-            if best:
-                break          # the nearest free ring around this galaxy is found
     return best[1], best[2]
 
 
