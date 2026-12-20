@@ -1,0 +1,2544 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "rexio",
+  "short": "REX-IO",
+  "name": "Workshop on Re-envisioning Extreme-Scale I/O for Emerging Hybrid HPC Workloads",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/REX-IO_atlas",
+  "site": "https://zebozebo702.github.io/REX-IO_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "September 7, 2021",
+   "place": "online (CLUSTER 2021, Portland, Oregon, USA)",
+   "web": "https://sites.google.com/view/rexio/previous-editions/rex-io-2021/rex-io-2021-agenda",
+   "programme": true,
+   "host": "cluster"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "September 6, 2022",
+   "place": "Heidelberg, Germany",
+   "web": "https://sites.google.com/view/rexio/previous-editions/rex-io-2022/rex-io-2022-agenda",
+   "programme": true,
+   "host": "cluster"
+  },
+  {
+   "n": 3,
+   "year": 2023,
+   "dates": "October 31, 2023",
+   "place": "Santa Fe, New Mexico, USA",
+   "web": "https://sites.google.com/view/rexio/previous-editions/rex-io-2023/rex-io-2023-agenda",
+   "programme": true,
+   "host": "cluster"
+  },
+  {
+   "n": 4,
+   "year": 2024,
+   "dates": "September 24, 2024",
+   "place": "Kobe, Japan",
+   "web": "https://sites.google.com/view/rexio/previous-editions/rex-io-2024/rex-io-2024-agenda",
+   "programme": true,
+   "host": "cluster"
+  },
+  {
+   "n": 5,
+   "year": 2025,
+   "dates": "September 2, 2025",
+   "place": "Edinburgh, United Kingdom",
+   "web": "https://sites.google.com/view/rexio/previous-editions/rex-io-2025/rex-io-2025-agenda",
+   "programme": true,
+   "host": "cluster"
+  },
+  {
+   "n": 6,
+   "year": 2026,
+   "dates": "July 13, 2026",
+   "place": "Cleveland, Ohio, USA",
+   "web": "https://sites.google.com/view/rexio/agenda",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sarah-neuwirth-dblpbgaxagda",
+   "name": "Sarah Neuwirth",
+   "aliases": [],
+   "dblp": [
+    "160/0630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnab-k-paul-dblpbjbxdajd",
+   "name": "Arnab K. Paul",
+   "aliases": [
+    "Arnab Kumar Paul"
+   ],
+   "dblp": [
+    "191/3093"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hariharan-devarajan-dblpccaxhfaf",
+   "name": "Hariharan Devarajan",
+   "aliases": [],
+   "dblp": [
+    "220/7505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radita-liem-dblpdajxfdib",
+   "name": "Radita Liem",
+   "aliases": [],
+   "dblp": [
+    "309/5381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jay-f-lofstead-dblpdexgicd",
+   "name": "Jay F. Lofstead",
+   "aliases": [],
+   "dblp": [
+    "34/6823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:osamu-tatebe-dblpfbxdiac",
+   "name": "Osamu Tatebe",
+   "aliases": [],
+   "dblp": [
+    "51/3802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ricardo-macedo-dblpbfjxjfed",
+   "name": "Ricardo Macedo",
+   "aliases": [],
+   "dblp": [
+    "159/9543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joao-paulo-dblpbcixfgjhyb",
+   "name": "João Paulo",
+   "aliases": [],
+   "dblp": [
+    "128/5697-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-kougkas-dblpbgbxggha",
+   "name": "Anthony Kougkas",
+   "aliases": [],
+   "dblp": [
+    "161/6670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sohei-koyama-dblpdcgxaahi",
+   "name": "Sohei Koyama",
+   "aliases": [],
+   "dblp": [
+    "326/0078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-correia-dblpdadxiaci",
+   "name": "Cláudia Correia",
+   "aliases": [],
+   "dblp": [
+    "303/8028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:druva-dhakshinamoorthy-dblpdjaxbjga",
+   "name": "Druva Dhakshinamoorthy",
+   "aliases": [],
+   "dblp": [
+    "390/1960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-haga-dblphixdfig",
+   "name": "Jason Haga",
+   "aliases": [],
+   "dblp": [
+    "78/3586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julian-m-kunkel-dblpgbxbeai",
+   "name": "Julian M. Kunkel",
+   "aliases": [],
+   "dblp": [
+    "61/1408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-dantas-dblpdadxidij",
+   "name": "Marco Dantas",
+   "aliases": [],
+   "dblp": [
+    "303/8389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-markidis-dblpcfxcaga",
+   "name": "Stefano Markidis",
+   "aliases": [],
+   "dblp": [
+    "25/2060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weijia-xu-dblpgixeiig",
+   "name": "Weijia Xu",
+   "aliases": [],
+   "dblp": [
+    "68/4886"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xian-he-sun-dblpsxxhsun",
+   "name": "Xian-He Sun",
+   "aliases": [],
+   "dblp": [
+    "s/XHSun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yusuke-tanimura-dblpbcxfhhj",
+   "name": "Yusuke Tanimura",
+   "aliases": [],
+   "dblp": [
+    "12/5779"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaobin-zhu-dblpddbxhgei",
+   "name": "Zhaobin Zhu",
+   "aliases": [],
+   "dblp": [
+    "331/7648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-jackson-dblpibxcjhe",
+   "name": "Adrian Jackson",
+   "aliases": [],
+   "dblp": [
+    "81/2974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suren-byna-dblpifxbhie",
+   "name": "Suren Byna",
+   "aliases": [],
+   "dblp": [
+    "85/1784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kento-sato-dblphbxdagj",
+   "name": "Kento Sato",
+   "aliases": [],
+   "dblp": [
+    "71/3069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kohei-hiraga-dblpgaxihhd",
+   "name": "Kohei Hiraga",
+   "aliases": [],
+   "dblp": [
+    "60/8773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ales-podolnik-dblpdhfxbcdd",
+   "name": "Ales Podolnik",
+   "aliases": [],
+   "dblp": [
+    "375/1233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-raza-butt-dblpbxalirazabutt",
+   "name": "Ali Raza Butt",
+   "aliases": [],
+   "dblp": [
+    "b/AliRazaButt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amarjit-singh-dblpbexdage",
+   "name": "Amarjit Singh",
+   "aliases": [],
+   "dblp": [
+    "14/3064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-ruhela-dblpabxbafec",
+   "name": "Amit Ruhela",
+   "aliases": [],
+   "dblp": [
+    "01/10542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andong-hu-dblpbhcxgdfd",
+   "name": "Andong Hu",
+   "aliases": [],
+   "dblp": [
+    "172/6353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnav-gupta-dblpddfxcaig",
+   "name": "Arnav Gupta",
+   "aliases": [],
+   "dblp": [
+    "335/2086"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atsushi-hori-dblpibxhabh",
+   "name": "Atsushi Hori",
+   "aliases": [],
+   "dblp": [
+    "81/7017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:axel-huebl-dblpbhgxffji",
+   "name": "Axel Huebl",
+   "aliases": [],
+   "dblp": [
+    "176/5598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balazs-gerofi-dblpjcxbaacd",
+   "name": "Balazs Gerofi",
+   "aliases": [],
+   "dblp": [
+    "92/10023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:boris-kosmynin-dblpcgaxjbic",
+   "name": "Boris Kosmynin",
+   "aliases": [],
+   "dblp": [
+    "260/9182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bronis-r-de-supinski-dblpifxfiea",
+   "name": "Bronis R. de Supinski",
+   "aliases": [],
+   "dblp": [
+    "85/5840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-wang",
+   "name": "Chen Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-wang-dblpicxecagye",
+   "name": "Chen Wang",
+   "aliases": [],
+   "dblp": [
+    "82/4206-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-brito-dblpcajxgbic",
+   "name": "Cláudia Brito",
+   "aliases": [],
+   "dblp": [
+    "209/6182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-medeiros",
+   "name": "Daniel Medeiros",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-tskhakaya-dblpcgxhjib",
+   "name": "David Tskhakaya",
+   "aliases": [],
+   "dblp": [
+    "26/7981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:debasmita-biswas-dblpdbaxbcej",
+   "name": "Debasmita Biswas",
+   "aliases": [],
+   "dblp": [
+    "310/1249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dewi-yokelson-dblpchbxeedh",
+   "name": "Dewi Yokelson",
+   "aliases": [],
+   "dblp": [
+    "271/4437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diogo-leitao-dblpdadxidef",
+   "name": "Diogo Leitão",
+   "aliases": [],
+   "dblp": [
+    "303/8345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erwin-laure-dblpbfxecca",
+   "name": "Erwin Laure",
+   "aliases": [],
+   "dblp": [
+    "15/4220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franz-poeschel-dblpcibxcigb",
+   "name": "Franz Poeschel",
+   "aliases": [],
+   "dblp": [
+    "281/2861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gian-luca-delzanno-dblpeaxihbg",
+   "name": "Gian Luca Delzanno",
+   "aliases": [],
+   "dblp": [
+    "40/8716"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hadi-ahmad-dblpebgxjccd",
+   "name": "Hadi Ahmad",
+   "aliases": [],
+   "dblp": [
+    "416/9223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hari-teja-jajula-dblpebgxbahi",
+   "name": "Hari Teja Jajula",
+   "aliases": [],
+   "dblp": [
+    "416/1078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroki-ohtsuji-dblpbfexiaif",
+   "name": "Hiroki Ohtsuji",
+   "aliases": [],
+   "dblp": [
+    "154/8085"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:houjun-tang-dblpbjxiedi",
+   "name": "Houjun Tang",
+   "aliases": [],
+   "dblp": [
+    "19/8438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-lumsden-dblpcifxfgca",
+   "name": "Ian Lumsden",
+   "aliases": [],
+   "dblp": [
+    "285/5620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivy-peng-dblpbgfxaaid",
+   "name": "Ivy Peng",
+   "aliases": [],
+   "dblp": [
+    "165/0083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:izzet-yildirim-dblpdgaxcieh",
+   "name": "Izzet Yildirim",
+   "aliases": [],
+   "dblp": [
+    "360/2847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jakub-hromadka-dblpdibxeccf",
+   "name": "Jakub Hromadka",
+   "aliases": [],
+   "dblp": [
+    "381/4225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-luca-bez-dblpbhhxceic",
+   "name": "Jean Luca Bez",
+   "aliases": [],
+   "dblp": [
+    "177/2482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeremy-j-williams-dblpdfaxegbh",
+   "name": "Jeremy J. Williams",
+   "aliases": [],
+   "dblp": [
+    "350/4617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-yin-dblpjhxddfi",
+   "name": "Jie Yin",
+   "aliases": [],
+   "dblp": [
+    "97/3358"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karim-youssef-dblpeexjefg",
+   "name": "Karim Youssef",
+   "aliases": [],
+   "dblp": [
+    "44/9456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathryn-mohror-dblpafxhhc",
+   "name": "Kathryn Mohror",
+   "aliases": [],
+   "dblp": [
+    "05/772"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-steiniger-dblpdaexdahj",
+   "name": "Klaus Steiniger",
+   "aliases": [],
+   "dblp": [
+    "304/3079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leon-kos-dblpgdxhjib",
+   "name": "Leon Kos",
+   "aliases": [],
+   "dblp": [
+    "63/7981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonie-derstroff-dblpebgxjehc",
+   "name": "Leonie Derstroff",
+   "aliases": [],
+   "dblp": [
+    "416/9472"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-pennati-dblpeabxjgab",
+   "name": "Luca Pennati",
+   "aliases": [],
+   "dblp": [
+    "401/9601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luke-logan-dblpchaxdicj",
+   "name": "Luke Logan",
+   "aliases": [],
+   "dblp": [
+    "270/3829"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariana-miranda-dblpcjexafje",
+   "name": "Mariana Miranda",
+   "aliases": [],
+   "dblp": [
+    "294/0594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-bussmann-dblpgexefjh",
+   "name": "Michael Bussmann",
+   "aliases": [],
+   "dblp": [
+    "64/4597"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michela-taufer-dblpfcxeade",
+   "name": "Michela Taufer",
+   "aliases": [],
+   "dblp": [
+    "52/4034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mina-yousef-dblpdjaxebac",
+   "name": "Mina Yousef",
+   "aliases": [],
+   "dblp": [
+    "390/4102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neeraj-rajesh-dblpcfixccjj",
+   "name": "Neeraj Rajesh",
+   "aliases": [],
+   "dblp": [
+    "258/2299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikoli-dryden-dblpbeixbchd",
+   "name": "Nikoli Dryden",
+   "aliases": [],
+   "dblp": [
+    "148/1273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norbert-podhorszki-dblpcixcha",
+   "name": "Norbert Podhorszki",
+   "aliases": [],
+   "dblp": [
+    "28/270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-kogiou-dblpdgcxeeda",
+   "name": "Olga Kogiou",
+   "aliases": [],
+   "dblp": [
+    "362/4430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-pearce-dblpdaxicba",
+   "name": "Olga Pearce",
+   "aliases": [],
+   "dblp": [
+    "30/8210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-m-widener-dblpjexhedg",
+   "name": "Patrick M. Widener",
+   "aliases": [],
+   "dblp": [
+    "94/7436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:purushotham-v-bangalore-dblpdjxcaga",
+   "name": "Purushotham V. Bangalore",
+   "aliases": [],
+   "dblp": [
+    "39/2060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ray-a-o-sinurat-dblpdchxebjf",
+   "name": "Ray A. O. Sinurat",
+   "aliases": [],
+   "dblp": [
+    "327/4195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rene-widera-dblpbcbxbjef",
+   "name": "René Widera",
+   "aliases": [],
+   "dblp": [
+    "121/1945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-todd-evans-dblpbhexebfe",
+   "name": "Richard Todd Evans",
+   "aliases": [],
+   "dblp": [
+    "174/4154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-klasky-dblpedxbhfd",
+   "name": "Scott Klasky",
+   "aliases": [],
+   "dblp": [
+    "43/1753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-levy-dblpbdcxbhbd",
+   "name": "Scott Levy",
+   "aliases": [],
+   "dblp": [
+    "132/1713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-oeste-dblpbeexbecf",
+   "name": "Sebastian Oeste",
+   "aliases": [],
+   "dblp": [
+    "144/1425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-costea-dblpbjaxegba",
+   "name": "Stefan Costea",
+   "aliases": [],
+   "dblp": [
+    "190/4610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephanie-brink-dblpcfcxegaf",
+   "name": "Stephanie Brink",
+   "aliases": [],
+   "dblp": [
+    "252/4605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-lien-harrell-dblpbhfxgieb",
+   "name": "Stephen Lien Harrell",
+   "aliases": [],
+   "dblp": [
+    "175/6841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tapish-narwal-dblpdifxadjg",
+   "name": "Tapish Narwal",
+   "aliases": [],
+   "dblp": [
+    "385/0396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-lippert-dblpbdxfbfj",
+   "name": "Thomas Lippert",
+   "aliases": [],
+   "dblp": [
+    "13/5159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-scogland-dblpccxgic",
+   "name": "Tom Scogland",
+   "aliases": [],
+   "dblp": [
+    "22/682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weikuan-yu-dblpfaxbifj",
+   "name": "Weikuan Yu",
+   "aliases": [],
+   "dblp": [
+    "50/1859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yutaka-ishikawa-dblpjhxgcbh",
+   "name": "Yutaka Ishikawa",
+   "aliases": [],
+   "dblp": [
+    "97/6217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoya-masih-dblpcigxifhb",
+   "name": "Zoya Masih",
+   "aliases": [],
+   "dblp": [
+    "286/8571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmad-tarraf-dblpcebxajgj",
+   "name": "Ahmad Tarraf",
+   "aliases": [],
+   "dblp": [
+    "241/0969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frederic-suter-dblpggxddeb",
+   "name": "Frédéric Suter",
+   "aliases": [],
+   "dblp": [
+    "66/3341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jalil-boukhobza-dblpjexcfjd",
+   "name": "Jalil Boukhobza",
+   "aliases": [],
+   "dblp": [
+    "94/2593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rosa-filgueira-dblpdhxeghc",
+   "name": "Rosa Filgueira",
+   "aliases": [],
+   "dblp": [
+    "37/4672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:utz-uwe-haus-dblpebxbfcg",
+   "name": "Utz-Uwe Haus",
+   "aliases": [],
+   "dblp": [
+    "41/1526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arnav-borkar-dblpdgcxedhi",
+   "name": "Arnav Borkar",
+   "aliases": [],
+   "dblp": [
+    "362/4378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:awais-khan",
+   "name": "Awais Khan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hari-vamsi-k-n-dblpdgcxdejf",
+   "name": "Hari Vamsi K. N",
+   "aliases": [],
+   "dblp": [
+    "362/3495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joel-tony-dblpdgcxeeah",
+   "name": "Joel Tony",
+   "aliases": [],
+   "dblp": [
+    "362/4407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julian-kunkel-dblpdajxfdhg",
+   "name": "Julian Kunkel",
+   "aliases": [],
+   "dblp": [
+    "309/5376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthieu-dorier-dblpeexjaic",
+   "name": "Matthieu Dorier",
+   "aliases": [],
+   "dblp": [
+    "44/9082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicolau-manubens-dblpcbgxjhjd",
+   "name": "Nicolau Manubens",
+   "aliases": [],
+   "dblp": [
+    "216/9793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philip-h-carns-dblphexcbdb",
+   "name": "Philip H. Carns",
+   "aliases": [],
+   "dblp": [
+    "74/2131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sreenath-t-m-dblpdgcxedei",
+   "name": "Sreenath T. M.",
+   "aliases": [],
+   "dblp": [
+    "362/4348"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tushar-barman-dblpdgcxecjg",
+   "name": "Tushar Barman",
+   "aliases": [],
+   "dblp": [
+    "362/4296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yash-bhisikar-dblpdgcxeabd",
+   "name": "Yash Bhisikar",
+   "aliases": [],
+   "dblp": [
+    "362/4013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "rexio2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "keynote",
+   "title": "Trends, Challenges, and Potential Solutions in Scalable Storage and I/O",
+   "session": "",
+   "people": [
+    {
+     "id": "name:suren-byna-dblpifxbhie",
+     "as_printed": "Suren Byna"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Scalability Study of Data Exchange in HPC Multi-component Workflows",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jie-yin-dblpjhxddfi",
+     "as_printed": "Jie Yin"
+    },
+    {
+     "id": "name:atsushi-hori-dblpibxhabh",
+     "as_printed": "Atsushi Hori"
+    },
+    {
+     "id": "name:balazs-gerofi-dblpjcxbaacd",
+     "as_printed": "Balazs Gerofi"
+    },
+    {
+     "id": "name:yutaka-ishikawa-dblpjhxgcbh",
+     "as_printed": "Yutaka Ishikawa"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "The Case for Storage Optimization Decoupling in Deep Learning Frameworks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ricardo-macedo-dblpbfjxjfed",
+     "as_printed": "Ricardo Macedo"
+    },
+    {
+     "id": "name:claudia-correia-dblpdadxiaci",
+     "as_printed": "Cláudia Correia"
+    },
+    {
+     "id": "name:marco-dantas-dblpdadxidij",
+     "as_printed": "Marco Dantas"
+    },
+    {
+     "id": "name:claudia-brito-dblpcajxgbic",
+     "as_printed": "Cláudia Brito"
+    },
+    {
+     "id": "name:weijia-xu-dblpgixeiig",
+     "as_printed": "Weijia Xu"
+    },
+    {
+     "id": "name:yusuke-tanimura-dblpbcxfhhj",
+     "as_printed": "Yusuke Tanimura"
+    },
+    {
+     "id": "name:jason-haga-dblphixdfig",
+     "as_printed": "Jason Haga"
+    },
+    {
+     "id": "name:joao-paulo-dblpbcixfgjhyb",
+     "as_printed": "João Paulo"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "MONARCH: Hierarchical Storage Management for Deep Learning Frameworks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-dantas-dblpdadxidij",
+     "as_printed": "Marco Dantas"
+    },
+    {
+     "id": "name:diogo-leitao-dblpdadxidef",
+     "as_printed": "Diogo Leitão"
+    },
+    {
+     "id": "name:claudia-correia-dblpdadxiaci",
+     "as_printed": "Cláudia Correia"
+    },
+    {
+     "id": "name:ricardo-macedo-dblpbfjxjfed",
+     "as_printed": "Ricardo Macedo"
+    },
+    {
+     "id": "name:weijia-xu-dblpgixeiig",
+     "as_printed": "Weijia Xu"
+    },
+    {
+     "id": "name:joao-paulo-dblpbcixfgjhyb",
+     "as_printed": "João Paulo"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "invited",
+   "title": "How to leverage multi-tiered storage to accelerate I/O",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anthony-kougkas-dblpbgbxggha",
+     "as_printed": "Anthony Kougkas"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "pMEMCPY: a simple, lightweight, and portable I/O library for storing data in persistent memory",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luke-logan-dblpchaxdicj",
+     "as_printed": "Luke Logan"
+    },
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    },
+    {
+     "id": "name:scott-levy-dblpbdcxbhbd",
+     "as_printed": "Scott Levy"
+    },
+    {
+     "id": "name:patrick-m-widener-dblpjexhedg",
+     "as_printed": "Patrick M. Widener"
+    },
+    {
+     "id": "name:xian-he-sun-dblpsxxhsun",
+     "as_printed": "Xian-He Sun"
+    },
+    {
+     "id": "name:anthony-kougkas-dblpbgbxggha",
+     "as_printed": "Anthony Kougkas"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Advanced data-driven frameworks to develop reproducible data science applications at scale",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rosa-filgueira-dblpdhxeghc",
+     "as_printed": "Rosa Filgueira"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Parallel I/O Evaluation Techniques and Emerging HPC Workloads: A Perspective",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth"
+    },
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab Kumar Paul"
+    }
+   ]
+  },
+  {
+   "id": "rexio2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Emerging HPC Workloads and the Future Direction of Parallel I/O Research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab K. Paul",
+     "role": "moderator"
+    },
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth",
+     "role": "moderator"
+    },
+    {
+     "id": "name:suren-byna-dblpifxbhie",
+     "as_printed": "Suren Byna"
+    },
+    {
+     "id": "name:anthony-kougkas-dblpbgbxggha",
+     "as_printed": "Anthony Kougkas"
+    },
+    {
+     "id": "name:rosa-filgueira-dblpdhxeghc",
+     "as_printed": "Rosa Filgueira"
+    },
+    {
+     "id": "name:ricardo-macedo-dblpbfjxjfed",
+     "as_printed": "Ricardo Macedo"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Organic HPC - Processing on Heterogeneous (Storage) Landscapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julian-kunkel-dblpdajxfdhg",
+     "as_printed": "Julian Kunkel"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Protecting Metadata Servers From Harm Through Application-level I/O Control",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ricardo-macedo-dblpbfjxjfed",
+     "as_printed": "Ricardo Macedo"
+    },
+    {
+     "id": "name:mariana-miranda-dblpcjexafje",
+     "as_printed": "Mariana Miranda"
+    },
+    {
+     "id": "name:yusuke-tanimura-dblpbcxfhhj",
+     "as_printed": "Yusuke Tanimura"
+    },
+    {
+     "id": "name:jason-haga-dblphixdfig",
+     "as_printed": "Jason Haga"
+    },
+    {
+     "id": "name:amit-ruhela-dblpabxbafec",
+     "as_printed": "Amit Ruhela"
+    },
+    {
+     "id": "name:stephen-lien-harrell-dblpbhfxgieb",
+     "as_printed": "Stephen Lien Harrell"
+    },
+    {
+     "id": "name:richard-todd-evans-dblpbhexebfe",
+     "as_printed": "Richard Todd Evans"
+    },
+    {
+     "id": "name:joao-paulo-dblpbcixfgjhyb",
+     "as_printed": "João Paulo"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "A Comprehensive I/O Knowledge Cycle for Modular and Automated HPC Workload Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhaobin-zhu-dblpddbxhgei",
+     "as_printed": "Zhaobin Zhu"
+    },
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth"
+    },
+    {
+     "id": "name:thomas-lippert-dblpbdxfbfj",
+     "as_printed": "Thomas Lippert"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Assessment of the I/O and Storage Subsystem in Modular Supercomputing Architectures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "invited",
+   "title": "PMEM and NVMe for storage: How do the Different Storage System Approaches Affect Performance?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:005",
+   "edition": 2,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Towards Building a User Centric I/O Performance Tuning Workflow",
+   "session": "",
+   "people": [
+    {
+     "id": "name:radita-liem-dblpdajxfdib",
+     "as_printed": "Radita Liem"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:006",
+   "edition": 2,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Scalable I/O for Node-local Storage in HPC for DL and Checkpointing Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:awais-khan",
+     "as_printed": "Awais Khan"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:007",
+   "edition": 2,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Composing for Supercomputers: HPC, Data Services, and the Mochi Project",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthieu-dorier-dblpeexjaic",
+     "as_printed": "Matthieu Dorier"
+    }
+   ]
+  },
+  {
+   "id": "rexio2022:008",
+   "edition": 2,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Challenges in Characterizing I/O in Large Scientific Workflows",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hariharan-devarajan-dblpccaxhfaf",
+     "as_printed": "Hariharan Devarajan"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:000",
+   "edition": 3,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "HPC Storage: Adapting to Change",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philip-h-carns-dblphexcbdb",
+     "as_printed": "Philip H. Carns"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:001",
+   "edition": 3,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Accelerating I/O in Distributed Data Processing Systems with Apache Arrow CHFS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sohei-koyama-dblpdcgxaahi",
+     "as_printed": "Sohei Koyama"
+    },
+    {
+     "id": "name:kohei-hiraga-dblpgaxihhd",
+     "as_printed": "Kohei Hiraga"
+    },
+    {
+     "id": "name:osamu-tatebe-dblpfbxdiac",
+     "as_printed": "Osamu Tatebe"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:002",
+   "edition": 3,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Does Varying BeeGFS Configuration Affect the I/O Performance of HPC Workloads?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnav-borkar-dblpdgcxedhi",
+     "as_printed": "Arnav Borkar"
+    },
+    {
+     "id": "name:joel-tony-dblpdgcxeeah",
+     "as_printed": "Joel Tony"
+    },
+    {
+     "id": "name:hari-vamsi-k-n-dblpdgcxdejf",
+     "as_printed": "Hari Vamsi K. N"
+    },
+    {
+     "id": "name:tushar-barman-dblpdgcxecjg",
+     "as_printed": "Tushar Barman"
+    },
+    {
+     "id": "name:yash-bhisikar-dblpdgcxeabd",
+     "as_printed": "Yash Bhisikar"
+    },
+    {
+     "id": "name:sreenath-t-m-dblpdgcxedei",
+     "as_printed": "Sreenath T. M."
+    },
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab K. Paul"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:003",
+   "edition": 3,
+   "year": 2023,
+   "kind": "talk",
+   "title": "DAOS as HPC Storage: Exploring Interfaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-jackson-dblpibxcjhe",
+     "as_printed": "Adrian Jackson"
+    },
+    {
+     "id": "name:nicolau-manubens-dblpcbgxjhjd",
+     "as_printed": "Nicolau Manubens"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:004",
+   "edition": 3,
+   "year": 2023,
+   "kind": "paper",
+   "title": "I/O-Aware Flushing for HPC Caching Filesystem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:osamu-tatebe-dblpfbxdiac",
+     "as_printed": "Osamu Tatebe"
+    },
+    {
+     "id": "name:kohei-hiraga-dblpgaxihhd",
+     "as_printed": "Kohei Hiraga"
+    },
+    {
+     "id": "name:hiroki-ohtsuji-dblpbfexiaif",
+     "as_printed": "Hiroki Ohtsuji"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:005",
+   "edition": 3,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Mango-IO: I/O Metrics Consistency Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:radita-liem-dblpdajxfdib",
+     "as_printed": "Radita Liem"
+    },
+    {
+     "id": "name:sebastian-oeste-dblpbeexbecf",
+     "as_printed": "Sebastian Oeste"
+    },
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    },
+    {
+     "id": "name:julian-m-kunkel-dblpgbxbeai",
+     "as_printed": "Julian M. Kunkel"
+    }
+   ]
+  },
+  {
+   "id": "rexio2023:006",
+   "edition": 3,
+   "year": 2023,
+   "kind": "paper",
+   "title": "An I/O Performance Evaluation of Varying CephFS Striping Patterns",
+   "session": "",
+   "people": [
+    {
+     "id": "name:debasmita-biswas-dblpdbaxbcej",
+     "as_printed": "Debasmita Biswas"
+    },
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth"
+    },
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab K. Paul"
+    },
+    {
+     "id": "name:ali-raza-butt-dblpbxalirazabutt",
+     "as_printed": "Ali Raza Butt"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:000",
+   "edition": 4,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Recent Trends in Ad-hoc HPC File Systems and Caching File Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:osamu-tatebe-dblpfbxdiac",
+     "as_printed": "Osamu Tatebe"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:001",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Data in HPC: Data Optimization, Compression and Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kento-sato-dblphbxdagj",
+     "as_printed": "Kento Sato"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:002",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Unveiling I/O Insights of HPC Applications Using the Metric Proxy and FTIO",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ahmad-tarraf-dblpcebxajgj",
+     "as_printed": "Ahmad Tarraf"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:003",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Learning on the Edge: Unlocking the Storage Bottleneck with a Divide and Conquer Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jalil-boukhobza-dblpjexcfjd",
+     "as_printed": "Jalil Boukhobza"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:004",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Measuring Mayhem, why current IO monitoring is not enough and what to do about it",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:005",
+   "edition": 4,
+   "year": 2024,
+   "kind": "panel",
+   "title": "Emerging HPC Workloads and the Future Direction of Parallel I/O Research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab K. Paul",
+     "role": "moderator"
+    },
+    {
+     "id": "name:osamu-tatebe-dblpfbxdiac",
+     "as_printed": "Osamu Tatebe"
+    },
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    },
+    {
+     "id": "name:ahmad-tarraf-dblpcebxajgj",
+     "as_printed": "Ahmad Tarraf"
+    },
+    {
+     "id": "name:jalil-boukhobza-dblpjexcfjd",
+     "as_printed": "Jalil Boukhobza"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:006",
+   "edition": 4,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Enabling High-Throughput Parallel I/O in Particle-in-Cell Monte Carlo Simulations with openPMD and Darshan I/O Monitoring",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeremy-j-williams-dblpdfaxegbh",
+     "as_printed": "Jeremy J. Williams"
+    },
+    {
+     "id": "name:daniel-medeiros",
+     "as_printed": "Daniel Medeiros"
+    },
+    {
+     "id": "name:stefan-costea-dblpbjaxegba",
+     "as_printed": "Stefan Costea"
+    },
+    {
+     "id": "name:david-tskhakaya-dblpcgxhjib",
+     "as_printed": "David Tskhakaya"
+    },
+    {
+     "id": "name:franz-poeschel-dblpcibxcigb",
+     "as_printed": "Franz Poeschel"
+    },
+    {
+     "id": "name:rene-widera-dblpbcbxbjef",
+     "as_printed": "René Widera"
+    },
+    {
+     "id": "name:axel-huebl-dblpbhgxffji",
+     "as_printed": "Axel Huebl"
+    },
+    {
+     "id": "name:scott-klasky-dblpedxbhfd",
+     "as_printed": "Scott Klasky"
+    },
+    {
+     "id": "name:norbert-podhorszki-dblpcixcha",
+     "as_printed": "Norbert Podhorszki"
+    },
+    {
+     "id": "name:leon-kos-dblpgdxhjib",
+     "as_printed": "Leon Kos"
+    },
+    {
+     "id": "name:ales-podolnik-dblpdhfxbcdd",
+     "as_printed": "Ales Podolnik"
+    },
+    {
+     "id": "name:jakub-hromadka-dblpdibxeccf",
+     "as_printed": "Jakub Hromadka"
+    },
+    {
+     "id": "name:tapish-narwal-dblpdifxadjg",
+     "as_printed": "Tapish Narwal"
+    },
+    {
+     "id": "name:klaus-steiniger-dblpdaexdahj",
+     "as_printed": "Klaus Steiniger"
+    },
+    {
+     "id": "name:michael-bussmann-dblpgexefjh",
+     "as_printed": "Michael Bussmann"
+    },
+    {
+     "id": "name:erwin-laure-dblpbfxecca",
+     "as_printed": "Erwin Laure"
+    },
+    {
+     "id": "name:stefano-markidis-dblpcfxcaga",
+     "as_printed": "Stefano Markidis"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:007",
+   "edition": 4,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Understanding Adaptable Storage for Diverse Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:olga-kogiou-dblpdgcxeeda",
+     "as_printed": "Olga Kogiou"
+    },
+    {
+     "id": "name:hariharan-devarajan-dblpccaxhfaf",
+     "as_printed": "Hariharan Devarajan"
+    },
+    {
+     "id": "name:chen-wang",
+     "as_printed": "Chen Wang"
+    },
+    {
+     "id": "name:weikuan-yu-dblpfaxbifj",
+     "as_printed": "Weikuan Yu"
+    },
+    {
+     "id": "name:kathryn-mohror-dblpafxhhc",
+     "as_printed": "Kathryn Mohror"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:008",
+   "edition": 4,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Object-Centric Data Management in HPC Workflows - A Case Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chen-wang-dblpicxecagye",
+     "as_printed": "Chen Wang"
+    },
+    {
+     "id": "name:houjun-tang-dblpbjxiedi",
+     "as_printed": "Houjun Tang"
+    },
+    {
+     "id": "name:jean-luca-bez-dblpbhhxceic",
+     "as_printed": "Jean Luca Bez"
+    },
+    {
+     "id": "name:suren-byna-dblpifxbhie",
+     "as_printed": "Suren Byna"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:009",
+   "edition": 4,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Studying the Effects of Asynchronous I/O on HPC I/O Patterns",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnav-gupta-dblpddfxcaig",
+     "as_printed": "Arnav Gupta"
+    },
+    {
+     "id": "name:druva-dhakshinamoorthy-dblpdjaxbjga",
+     "as_printed": "Druva Dhakshinamoorthy"
+    },
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab K. Paul"
+    }
+   ]
+  },
+  {
+   "id": "rexio2024:010",
+   "edition": 4,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Challenges in Understanding Metadata Performance: A Case of Metadata Analysis Using Score-P",
+   "session": "",
+   "people": [
+    {
+     "id": "name:boris-kosmynin-dblpcgaxjbic",
+     "as_printed": "Boris Kosmynin"
+    },
+    {
+     "id": "name:radita-liem-dblpdajxfdib",
+     "as_printed": "Radita Liem"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:000",
+   "edition": 5,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "I/O Simulation: From Resources to Complex Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frederic-suter-dblpggxddeb",
+     "as_printed": "Frédéric Suter"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:001",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Data centric workflows: The Maestro Middleware in the Destination Earth Twin Engine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:utz-uwe-haus-dblpebxbfcg",
+     "as_printed": "Utz-Uwe Haus"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:002",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Using objects for data storage in high-performance I/O",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-jackson-dblpibxcjhe",
+     "as_printed": "Adrian Jackson"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:003",
+   "edition": 5,
+   "year": 2025,
+   "kind": "paper",
+   "title": "BBView: A View-Aware Burst-Buffer Mechanism for MPI-IO",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sohei-koyama-dblpdcgxaahi",
+     "as_printed": "Sohei Koyama"
+    },
+    {
+     "id": "name:osamu-tatebe-dblpfbxdiac",
+     "as_printed": "Osamu Tatebe"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:004",
+   "edition": 5,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Benchmarking Darshan and Recorder for HPC I/O Profiling and Tracing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhaobin-zhu-dblpddbxhgei",
+     "as_printed": "Zhaobin Zhu"
+    },
+    {
+     "id": "name:leonie-derstroff-dblpebgxjehc",
+     "as_printed": "Leonie Derstroff"
+    },
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:005",
+   "edition": 5,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Towards an Optimal IO500 Configuration: Literature Meets Empirical Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hadi-ahmad-dblpebgxjccd",
+     "as_printed": "Hadi Ahmad"
+    },
+    {
+     "id": "name:radita-liem-dblpdajxfdib",
+     "as_printed": "Radita Liem"
+    },
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:006",
+   "edition": 5,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Optimizing I/O for an Exascale Implicit Kinetic Plasma Simulation using the Rabbit Storage System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ian-lumsden-dblpcifxfgca",
+     "as_printed": "Ian Lumsden"
+    },
+    {
+     "id": "name:hariharan-devarajan-dblpccaxhfaf",
+     "as_printed": "Hariharan Devarajan"
+    },
+    {
+     "id": "name:izzet-yildirim-dblpdgaxcieh",
+     "as_printed": "Izzet Yildirim"
+    },
+    {
+     "id": "name:stefano-markidis-dblpcfxcaga",
+     "as_printed": "Stefano Markidis"
+    },
+    {
+     "id": "name:andong-hu-dblpbhcxgdfd",
+     "as_printed": "Andong Hu"
+    },
+    {
+     "id": "name:ivy-peng-dblpbgfxaaid",
+     "as_printed": "Ivy Peng"
+    },
+    {
+     "id": "name:luca-pennati-dblpeabxjgab",
+     "as_printed": "Luca Pennati"
+    },
+    {
+     "id": "name:dewi-yokelson-dblpchbxeedh",
+     "as_printed": "Dewi Yokelson"
+    },
+    {
+     "id": "name:stephanie-brink-dblpcfcxegaf",
+     "as_printed": "Stephanie Brink"
+    },
+    {
+     "id": "name:olga-pearce-dblpdaxicba",
+     "as_printed": "Olga Pearce"
+    },
+    {
+     "id": "name:tom-scogland-dblpccxgic",
+     "as_printed": "Tom Scogland"
+    },
+    {
+     "id": "name:bronis-r-de-supinski-dblpifxfiea",
+     "as_printed": "Bronis R. de Supinski"
+    },
+    {
+     "id": "name:gian-luca-delzanno-dblpeaxihbg",
+     "as_printed": "Gian Luca Delzanno"
+    },
+    {
+     "id": "name:anthony-kougkas-dblpbgbxggha",
+     "as_printed": "Anthony Kougkas"
+    },
+    {
+     "id": "name:xian-he-sun-dblpsxxhsun",
+     "as_printed": "Xian-He Sun"
+    },
+    {
+     "id": "name:michela-taufer-dblpfcxeade",
+     "as_printed": "Michela Taufer"
+    }
+   ]
+  },
+  {
+   "id": "rexio2025:007",
+   "edition": 5,
+   "year": 2025,
+   "kind": "panel",
+   "title": "The I/O Horizon: Workloads, Storage, and What Comes Next",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead",
+     "role": "moderator"
+    },
+    {
+     "id": "name:frederic-suter-dblpggxddeb",
+     "as_printed": "Frédéric Suter"
+    },
+    {
+     "id": "name:utz-uwe-haus-dblpebxbfcg",
+     "as_printed": "Utz-Uwe Haus"
+    },
+    {
+     "id": "name:adrian-jackson-dblpibxcjhe",
+     "as_printed": "Adrian Jackson"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:000",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "CoDL: A Framework for Studying Cross-Component Interference in Deep Learning Training Pipelines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:druva-dhakshinamoorthy-dblpdjaxbjga",
+     "as_printed": "Druva Dhakshinamoorthy"
+    },
+    {
+     "id": "name:ray-a-o-sinurat-dblpdchxebjf",
+     "as_printed": "Ray A. O. Sinurat"
+    },
+    {
+     "id": "name:nikoli-dryden-dblpbeixbchd",
+     "as_printed": "Nikoli Dryden"
+    },
+    {
+     "id": "name:arnab-k-paul-dblpbjbxdajd",
+     "as_printed": "Arnab K. Paul"
+    },
+    {
+     "id": "name:hariharan-devarajan-dblpccaxhfaf",
+     "as_printed": "Hariharan Devarajan"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:001",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "I/O Optimisation at the Compiler Level: IOOpt",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-jackson-dblpibxcjhe",
+     "as_printed": "Adrian Jackson"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:002",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Analysis of I/O Subsystem Utilization on the Theta Supercomputer",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hari-teja-jajula-dblpebgxbahi",
+     "as_printed": "Hari Teja Jajula"
+    },
+    {
+     "id": "name:purushotham-v-bangalore-dblpdjxcaga",
+     "as_printed": "Purushotham V. Bangalore"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:003",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Lustre Query: Periodic Offline Metadata Monitoring from MDT Backups",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sohei-koyama-dblpdcgxaahi",
+     "as_printed": "Sohei Koyama"
+    },
+    {
+     "id": "name:osamu-tatebe-dblpfbxdiac",
+     "as_printed": "Osamu Tatebe"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:004",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Robust I/O Characterization of Machine Learning Workloads Across Performance Analysis Tools",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zoya-masih-dblpcigxifhb",
+     "as_printed": "Zoya Masih"
+    },
+    {
+     "id": "name:radita-liem-dblpdajxfdib",
+     "as_printed": "Radita Liem"
+    },
+    {
+     "id": "name:julian-m-kunkel-dblpgbxbeai",
+     "as_printed": "Julian M. Kunkel"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:005",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Eliminating Python Overhead in Predictive Neural Compression: A Native C++/LibTorch Implementation of TEZip",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mina-yousef-dblpdjaxebac",
+     "as_printed": "Mina Yousef"
+    },
+    {
+     "id": "name:amarjit-singh-dblpbexdage",
+     "as_printed": "Amarjit Singh"
+    },
+    {
+     "id": "name:kento-sato-dblphbxdagj",
+     "as_printed": "Kento Sato"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:006",
+   "edition": 6,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Metis: Agentic Knowledge Synthesis for Explainable I/O Performance in HPC Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karim-youssef-dblpeexjefg",
+     "as_printed": "Karim Youssef"
+    },
+    {
+     "id": "name:sarah-neuwirth-dblpbgaxagda",
+     "as_printed": "Sarah Neuwirth"
+    },
+    {
+     "id": "name:neeraj-rajesh-dblpcfixccjj",
+     "as_printed": "Neeraj Rajesh"
+    },
+    {
+     "id": "name:hariharan-devarajan-dblpccaxhfaf",
+     "as_printed": "Hariharan Devarajan"
+    }
+   ]
+  },
+  {
+   "id": "rexio2026:007",
+   "edition": 6,
+   "year": 2026,
+   "kind": "keynote",
+   "title": "Why Is My I/O Slow? Rethinking Storage Systems for Explainability",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hariharan-devarajan-dblpccaxhfaf",
+     "as_printed": "Hariharan Devarajan"
+    }
+   ]
+  }
+ ]
+}
