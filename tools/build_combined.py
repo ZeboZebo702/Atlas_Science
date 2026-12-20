@@ -631,6 +631,33 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
     return pos, galaxies
 
 
+def squeeze_hosts(pos, home, galaxies):
+    """A host galaxy grown to hold many workshops (it has "own" in galaxies.json) keeps its own people
+    in the middle, inside the ring of its workshops: its own layout is shrunk towards its centre so that
+    it fits into the free middle. Without this the host's people under the workshops would be pushed
+    out of them by clear_workshops, and many would end up outside the galaxy, alone.
+    Example: HPDC (own layout 3216 wide, workshops start 1993 from the centre): every HPDC circle comes
+    0.6 times as far from the centre, a person at 3000 moves to about 1800.
+    Only the positions shown are changed; data/galaxies.json keeps the layout itself.
+    Returns the new positions and {galaxy: radius of its free middle} for the squeezed galaxies."""
+    out, middle = dict(pos), {}
+    for g in galaxies:
+        ws = [w for w in galaxies if w.get("in") == g["c"] and "in2" not in w]
+        if "own" not in g or not ws:
+            continue
+        free = min(math.hypot(w["x"] - g["x"], w["y"] - g["y"]) - w["r"] for w in ws) - 40
+        mine = [p for p in pos if home[p] == g["c"]]
+        far = max((math.hypot(pos[p][0] - g["x"], pos[p][1] - g["y"]) for p in mine), default=0)
+        if free <= 0 or far <= 0:
+            continue
+        middle[g["c"]] = free
+        f = min(1.0, free / far)
+        for p in mine:
+            x, y = pos[p]
+            out[p] = [round(g["x"] + (x - g["x"]) * f, 1), round(g["y"] + (y - g["y"]) * f, 1)]
+    return out, middle
+
+
 def clear_workshops(pos, copies, home, galaxies):
     """Where a workshop galaxy lies inside its host galaxy, the host's circles must not lie under the workshop's.
     So the host's people near the workshop are moved out of it, along the line from the workshop's centre:
@@ -644,6 +671,7 @@ def clear_workshops(pos, copies, home, galaxies):
     # with two workshops in one host, moving circles out of one may move some under the other:
     # a few rounds settle it
     nested = [g for g in galaxies if "in" in g]
+    gal = {g["c"]: g for g in galaxies}
     for rnd, g in [(rnd, g) for rnd in range(8) for g in galaxies]:
         if "in" not in g:
             continue
@@ -652,7 +680,7 @@ def clear_workshops(pos, copies, home, galaxies):
         inner = g["r"] + 15
         outer = inner + max(0.6 * g["r"], 200)
 
-        def move(x, y, rnd=rnd):
+        def move(x, y, hc, rnd=rnd):
             dx, dy = x - wx, y - wy
             d = math.hypot(dx, dy)
             if d >= (outer if rnd == 0 else inner):      # later rounds: only circles still under it
@@ -660,22 +688,32 @@ def clear_workshops(pos, copies, home, galaxies):
             if d < 1e-6:
                 dx, dy, d = 1.0, 0.0, 1.0
             nd = inner + d * (outer - inner) / outer
-            # not under another workshop of the same host either: then a little further out
-            for _ in range(200):
-                x1, y1 = wx + dx / d * nd, wy + dy / d * nd
-                if not any(math.hypot(x1 - o["x"], y1 - o["y"]) < o["r"] + 15 for o in nested if o["in"] == h):
-                    break
-                nd += 20
-            return [round(x1, 1), round(y1, 1)]
+            # not under another workshop of the same host, and not out of the host either:
+            # turn a little (first to one side, then to the other) until the spot is free
+            a0 = math.atan2(dy, dx)
+            hg = gal[hc]                    # the galaxy the circle belongs to
+            best = None
+            for k in range(72):
+                a = a0 + (k + 1) // 2 * (1 if k % 2 else -1) * math.radians(5)
+                x1, y1 = wx + nd * math.cos(a), wy + nd * math.sin(a)
+                if math.hypot(x1 - hg["x"], y1 - hg["y"]) > hg["r"] - 15:
+                    continue
+                if any(math.hypot(x1 - o["x"], y1 - o["y"]) < o["r"] + 15 for o in nested if hc in (o["in"], o.get("in2"))):
+                    continue
+                best = (x1, y1)
+                break
+            if best is None:        # no free spot around this workshop: as before, straight out
+                best = (wx + dx / d * nd, wy + dy / d * nd)
+            return [round(best[0], 1), round(best[1], 1)]
         for p in pos:
             if home[p] in hs:
-                m = move(*out[p])
+                m = move(*out[p], home[p])
                 if m:
                     out[p] = m
         for p, cps in copies.items():
             for cp in cps:
                 if cp[0] in hs:
-                    m = move(cp[1], cp[2])
+                    m = move(cp[1], cp[2], cp[0])
                     if m:
                         cp[1], cp[2] = m
     return out
@@ -691,7 +729,7 @@ def galaxy_ties(people, items, papers_of, talks_of):
         tie.update((a, b) for i, a in enumerate(cs) for b in cs[i + 1:])
     return [(a, b, w) for (a, b), w in sorted(tie.items())]
 
-def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies):
+def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle=None):
     """A person who took part in several conferences is shown in EVERY galaxy where he or she has
     papers or talks: the circle in the home galaxy, and a copy in each other one. Clicking any copy
     chooses the person. Inside a galaxy the lines are the joint papers of that conference.
@@ -701,6 +739,11 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies):
     people, so they need no stored layout and stay the same from build to build.
     Returns {person: [[conference, x, y], ...]}."""
     gal = {g["c"]: g for g in galaxies}
+    inner = collections.defaultdict(list)         # galaxy -> workshop galaxies inside it
+    for g in galaxies:
+        for k in ("in", "in2"):
+            if k in g:
+                inner[g[k]].append(g)
     taken = collections.defaultdict(set)          # galaxy -> occupied cells of a 12 x 12 grid
     cell = lambda x, y: (int(x // 12), int(y // 12))   # noqa: E731
     for p, (x, y) in pos.items():
@@ -719,12 +762,33 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies):
                 continue
             h = int(hashlib.md5(f"{p}/{c}".encode()).hexdigest()[:8], 16)
             mates = [pos[q] for q in sorted(near[p][c]) if home[q] == c]
+            if not mates:       # no co-author lives here: then next to the copies of co-authors already put here
+                # (the first of them only: the middle of two copies far apart could be an empty place)
+                mates = [xy for q in sorted(near[p][c]) for c2, *xy in out.get(q, []) if c2 == c][:1]
+            ws = sorted((-len(near[p][w["c"]]), w["c"]) for w in inner.get(c, ()) if w["c"] in near[p])
             if mates:
                 x0, y0 = sum(m[0] for m in mates) / len(mates), sum(m[1] for m in mates) / len(mates)
                 r0 = 16
+            elif ws:
+                # alone here, but he or she also took part in a workshop inside this galaxy: next to that
+                # workshop (the one with most co-workers), on its side facing the middle of the galaxy
+                w = gal[ws[0][1]]
+                dx, dy = g["x"] - w["x"], g["y"] - w["y"]
+                d = math.hypot(dx, dy) or 1.0
+                a = math.atan2(dy, dx) + ((h % 1000) / 1000 - 0.5) * 1.6     # spread over about 90 degrees
+                x0, y0 = w["x"] + (w["r"] + 30) * math.cos(a), w["y"] + (w["r"] + 30) * math.sin(a)
+                r0 = 8
             else:
+                # near the edge of the galaxy (of its free middle, when it holds many workshops),
+                # turned a little where that spot lies under a workshop inside it
+                rim = 0.88 * (middle or {}).get(c, g["r"])
                 a = (h % 3600) / 3600 * 2 * math.pi
-                x0, y0, r0 = g["x"] + 0.88 * g["r"] * math.cos(a), g["y"] + 0.88 * g["r"] * math.sin(a), 8
+                for k in range(72):
+                    x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
+                    if not any(math.hypot(x0 - w["x"], y0 - w["y"]) < w["r"] + 15 for w in inner.get(c, ())):
+                        break
+                    a += math.radians(5)
+                r0 = 8
             # walk out on a small spiral until the spot is free
             a0 = (h % 360) / 360 * 2 * math.pi
             for step in range(400):
@@ -1194,7 +1258,8 @@ def main():
             links = [[a, b, w] for a, b, w in ties]
         write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
                            "galaxies": galaxies})
-        copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies)
+        pos, middle = squeeze_hosts(pos, home, galaxies)     # a host full of workshops: its people in the middle
+        copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle)
         pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
     else:
         pos = layout(people, edges + talk_edges, old, recompute)
