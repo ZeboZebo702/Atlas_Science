@@ -10,7 +10,7 @@
 (function () { var m = "dark"; try { var s = localStorage.getItem("atlas-mode"); if (s === "dark" || s === "light") m = s; } catch (e) {}
   document.documentElement.dataset.theme = m; })();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: the web of co-authors on the left, a reading card on the right; stacked on phones. */
 :root {
@@ -437,6 +437,31 @@ function atlasBoot(A, API) {
   const isLead = i => k => !isTalk(k) && PP[k].a[0] === i;
   const allOn = () => CF.size === CONFS.length;
   const GAL = A.galaxies || null;              // the "universe" view: one galaxy per conference
+  // A workshop galaxy lies (partly) inside its host conference: its centre is in a bigger galaxy.
+  // Its name is written in another font, smaller, and only once it is big enough to read on the screen
+  // (it grows when one zooms in). Example: FlexScience inside HPDC.
+  const INSIDE = new Set((GAL || []).filter(g => GAL.some(h => h.r > g.r && Math.hypot(g.x - h.x, g.y - h.y) <= h.r + 1)).map(g => g.c));
+  // A long name is written in two lines: "FlexScience (ScienceCloud)" -> "FlexScience" / "(ScienceCloud)"
+  const twoLines = s => {
+    if (s.length <= 12) return [s];
+    const k = s.indexOf(" (");
+    if (k > 0) return [s.slice(0, k), s.slice(k + 1)];
+    const sp = [...s.matchAll(/ /g)].map(m => m.index);
+    if (s.length <= 18 || !sp.length) return [s];
+    const m = sp.reduce((a, b) => Math.abs(b - s.length / 2) < Math.abs(a - s.length / 2) ? b : a);
+    return [s.slice(0, m), s.slice(m + 1)];
+  };
+  // Where and how the name of galaxy g is written at zoom sc: lines, font size (in map units), the
+  // y of the first line, its font, and whether it is shown at all. The name of a conference with many
+  // workshops inside it ("own": the radius of its own people) stands above its own people in the middle,
+  // not at its top edge, where its workshops are.
+  const galLabel = (g, sc) => {
+    const ws = INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
+    const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45));
+    const fs = px / sc, top = g.own ? 0.45 * g.own : g.r * 0.92;
+    return { lines, px, fs, ws, show: px >= 7, y: g.y - top + fs,
+             font: ws ? `italic ${fs * 1.1}px Instrument Serif, Georgia, serif` : `700 ${fs}px Instrument Sans, system-ui, sans-serif` };
+  };
   // In the universe view a person who took part in several conferences is a circle in EVERY galaxy
   // where he or she has papers or talks: the circle at home (P[i]) and a copy in each other galaxy
   // (P[i].cp: [conference, x, y]). Circles are numbered: 0..NP-1 the people at home, then the copies.
@@ -917,9 +942,9 @@ function atlasBoot(A, API) {
         if (br && fade > 0) {
           const fs = (Math.min(innerWidth, innerHeight) < 700 ? 9 : 12) / scB;
           // the names of the galaxies (and their "... people" line) are taken first, so numbers do not cover them
-          const placed = GAL.filter(g => CF.has(g.c)).map(g => {
-            const px = Math.max(9, Math.min(22, g.r * scB * 0.45)) / scB;
-            return [g.x, g.y - g.r * 0.92 + px * 0.9, CONFS[g.c].short.length * px * 0.4 + 30 / scB, px * 1.6];
+          const placed = GAL.filter(g => CF.has(g.c) && galLabel(g, scB).show).map(g => {
+            const L = galLabel(g, scB), w = Math.max(...L.lines.map(l => l.length));
+            return [g.x, L.y - L.fs * 0.1 + (L.lines.length - 1) * L.fs * 0.5, w * L.fs * 0.4 + 30 / scB, L.fs * (0.8 + 0.5 * L.lines.length)];
           });
           ctx.globalAlpha = fade; ctx.textAlign = "center"; ctx.textBaseline = "middle";
           ctx.font = `600 ${fs}px Instrument Sans, system-ui, sans-serif`;
@@ -972,16 +997,22 @@ function atlasBoot(A, API) {
       if (!a) return;
       GAL.forEach(g => {
         if (!CF.has(g.c)) return;
-        // a small galaxy on a small screen gets a smaller name (and no number), so names do not overlap
-        const px = Math.max(9, Math.min(22, g.r * sc * 0.45));
-        const fs = px / sc, cf = CONFS[g.c], ty = g.y - g.r * 0.92 + fs;
+        // a small galaxy on a small screen gets a smaller name (and no number), so names do not overlap;
+        // a workshop gets another font, smaller, shown once it can be read (see galLabel)
+        const L = galLabel(g, sc);
+        if (!L.show) return;
+        const fs = L.fs;
+        let ty = L.y;
         ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
-        ctx.font = `700 ${fs}px Instrument Sans, system-ui, sans-serif`;
-        ctx.lineWidth = 5 / sc; ctx.strokeStyle = css("--surface"); ctx.fillStyle = galColor(g.c);
-        ctx.strokeText(cf.short, g.x, ty); ctx.fillText(cf.short, g.x, ty);
+        ctx.font = L.font;
+        ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface"); ctx.fillStyle = galColor(g.c);
+        L.lines.forEach((line, i) => {
+          if (i) ty += fs * (L.ws ? 1.05 : 1.0);
+          ctx.strokeText(line, g.x, ty); ctx.fillText(line, g.x, ty);
+        });
         ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
         const sub = `${(GN.has(g.c) ? GN.get(g.c) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people`;
-        if (px >= 14) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
+        if (L.px >= (L.ws ? 11 : 14)) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
         ctx.restore();
       });
     });
