@@ -658,6 +658,74 @@ def squeeze_hosts(pos, home, galaxies):
     return out, middle
 
 
+def pull_lonely(pos, copies, home, galaxies):
+    """A circle far from everyone else of its galaxy, or outside its galaxy (no co-author there, put by the layout or as a copy
+    at an empty place) is pulled towards the middle of its galaxy until it stands among the others.
+    "Far" = its nearest neighbour is more than 3 times as far as usual in that galaxy (the median distance
+    to the nearest neighbour) and more than 80. It walks in steps of half that usual distance and stops
+    where its nearest neighbour is at most twice the usual distance, not on top of anyone and not under a
+    workshop inside the galaxy. Only the positions shown are changed; data/galaxies.json keeps the layout.
+    Returns the new positions; the copies are moved in place."""
+    out = dict(pos)
+    gal = {g["c"]: g for g in galaxies}
+    inner = collections.defaultdict(list)
+    for g in galaxies:
+        for k in ("in", "in2"):
+            if k in g:
+                inner[g[k]].append(g)
+    pts = collections.defaultdict(list)          # galaxy -> [(key, x, y)]; key = person or (person, index)
+    for p in sorted(pos):
+        pts[home[p]].append((p, *out[p]))
+    for p in sorted(copies):
+        for i, cp in enumerate(copies[p]):
+            pts[cp[0]].append(((p, i), cp[1], cp[2]))
+    for c in sorted(pts):
+        if c not in gal:
+            continue
+        g, S = gal[c], 60.0
+        grid = collections.defaultdict(list)
+        for k, x, y in pts[c]:
+            grid[(int(x // S), int(y // S))].append((k, x, y))
+
+        def nearest(x, y, me, reach):
+            n = int(reach // S) + 1
+            gx, gy, best = int(x // S), int(y // S), float("inf")
+            for a in range(-n, n + 1):
+                for b in range(-n, n + 1):
+                    for k, x1, y1 in grid[(gx + a, gy + b)]:
+                        if k != me:
+                            best = min(best, math.hypot(x1 - x, y1 - y))
+            return best
+        nn = sorted(min(nearest(x, y, k, 240), 240) for k, x, y in pts[c])
+        usual = max(nn[len(nn) // 2], 10.0)
+        for k, x, y in list(pts[c]):
+            outside = math.hypot(x - g["x"], y - g["y"]) > g["r"]     # also a circle outside its galaxy
+            if not outside and nearest(x, y, k, max(3 * usual, 80)) <= max(3 * usual, 80):
+                continue
+            dx, dy = g["x"] - x, g["y"] - y
+            d = math.hypot(dx, dy)
+            if d < 1:
+                continue
+            step, nx, ny = usual / 2, x, y
+            for _ in range(int(d / step)):
+                nx, ny = nx + dx / d * step, ny + dy / d * step
+                if any(math.hypot(nx - w["x"], ny - w["y"]) < w["r"] + 15 for w in inner[c]):
+                    continue
+                m = nearest(nx, ny, k, 2 * usual)
+                if 0.5 * usual <= m <= 2 * usual and math.hypot(nx - g["x"], ny - g["y"]) <= g["r"]:
+                    break
+            else:
+                continue                      # nowhere better: stays
+            nx, ny = round(nx, 1), round(ny, 1)
+            grid[(int(x // S), int(y // S))].remove((k, x, y))
+            grid[(int(nx // S), int(ny // S))].append((k, nx, ny))
+            if isinstance(k, tuple):
+                copies[k[0]][k[1]][1:] = [nx, ny]
+            else:
+                out[k] = [nx, ny]
+    return out
+
+
 def clear_workshops(pos, copies, home, galaxies):
     """Where a workshop galaxy lies inside its host galaxy, the host's circles must not lie under the workshop's.
     So the host's people near the workshop are moved out of it, along the line from the workshop's centre:
@@ -768,7 +836,17 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
             ws = sorted((-len(near[p][w["c"]]), w["c"]) for w in inner.get(c, ()) if w["c"] in near[p])
             if mates:
                 x0, y0 = sum(m[0] for m in mates) / len(mates), sum(m[1] for m in mates) / len(mates)
+                # co-authors far apart: their middle may be an empty place, so stand next to the one nearest to it
+                if max(math.hypot(m[0] - x0, m[1] - y0) for m in mates) > 120:
+                    x0, y0 = min(mates, key=lambda m: (math.hypot(m[0] - x0, m[1] - y0), m[0], m[1]))[:2]
                 r0 = 16
+            elif ws and c in (middle or {}):
+                # alone in a host full of workshops, but he or she took part in one of them: at the edge of
+                # the host's own people, on the side facing that workshop (the one with most co-workers)
+                w = gal[ws[0][1]]
+                a = math.atan2(w["y"] - g["y"], w["x"] - g["x"]) + ((h % 1000) / 1000 - 0.5) * 0.5
+                x0, y0 = g["x"] + 0.9 * middle[c] * math.cos(a), g["y"] + 0.9 * middle[c] * math.sin(a)
+                r0 = 8
             elif ws:
                 # alone here, but he or she also took part in a workshop inside this galaxy: next to that
                 # workshop (the one with most co-workers), on its side facing the middle of the galaxy
@@ -1261,6 +1339,7 @@ def main():
         pos, middle = squeeze_hosts(pos, home, galaxies)     # a host full of workshops: its people in the middle
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle)
         pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
+        pos = pull_lonely(pos, copies, home, galaxies)       # a circle far from everyone: in among the others
     else:
         pos = layout(people, edges + talk_edges, old, recompute)
         write_json(DATA / "layout.json", dict(sorted(pos.items())))
