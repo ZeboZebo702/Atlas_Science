@@ -162,6 +162,9 @@ CORE = 0.45        # ... keeping the middle of its own layout (this share of its
 # Rough sizes (2026-12-20): people of all dblp editions, share = editions held with the host.
 # When its workshop comes, the circle stays (the other workshops keep their places) and the workshop
 # takes its direction, lying inside the host by its share of the editions (see reserved, nest_galaxies).
+# A workshop held with a crowded host at least this share of its years is packed inside it like one held
+# with it always (SNTA: 6 of 7 times with HPDC); below it, it sticks out of the edge (see reserved).
+PART = 0.75
 RESERVE = {"hpdc": {"vtdc": 630, "ftxs": 580, "ross": 440, "works": 280}}
 
 
@@ -347,10 +350,10 @@ def reserve(h, ids, all_=False):
 
 
 def reserved(h, hosts, ids):
-    """The workshops of a crowded host galaxy h that lie only partly inside it (share < 1): held with it
-    only some years. They are not packed with the others: each sticks out of the edge, in the direction of
+    """The workshops of a crowded host galaxy h that lie only partly inside it: held with it only some years
+    (share below PART). They are not packed with the others: each sticks out of the edge, in the direction of
     the circle kept for it (see RESERVE), or, without one, where there is room (see nest_galaxies)."""
-    return {w for w, (hh, s) in hosts.items() if hh == h and s < 1 and getattr(hosts[w], "also", None) is None}
+    return {w for w, (hh, s) in hosts.items() if hh == h and s < PART and getattr(hosts[w], "also", None) is None}
 
 
 def grown_radius(own_r, ws_r, keep=()):
