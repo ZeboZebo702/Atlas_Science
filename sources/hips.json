@@ -1,0 +1,886 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "hips",
+  "short": "HiPS",
+  "name": "Workshop on High Performance Serverless Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/hips/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "25 June, 2021",
+   "place": "Stockholm, Sweden (online)",
+   "web": "https://dblp.org/db/conf/hpdc/hips2021.html",
+   "programme": true,
+   "host": "hpdc"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "30 June 2022",
+   "place": "Minneapolis, Minnesota, USA",
+   "web": "https://dblp.org/db/conf/hpdc/hips2022.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:dheeraj-chahal-dblpfgxidfd",
+   "name": "Dheeraj Chahal",
+   "aliases": [],
+   "dblp": [
+    "56/8353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rekha-singhal-dblpjexeff",
+   "name": "Rekha Singhal",
+   "aliases": [],
+   "dblp": [
+    "94/455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:surya-chaitanya-palepu-dblpcjaxdjie",
+   "name": "Surya Chaitanya Palepu",
+   "aliases": [
+    "Surya Palepu"
+   ],
+   "dblp": [
+    "290/3984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-raza-butt-dblpbxalirazabutt",
+   "name": "Ali Raza Butt",
+   "aliases": [],
+   "dblp": [
+    "b/AliRazaButt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-beck-dblpfhxggca",
+   "name": "Andre Beck",
+   "aliases": [],
+   "dblp": [
+    "57/6620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-a-chien-dblpcxaachien",
+   "name": "Andrew A. Chien",
+   "aliases": [],
+   "dblp": [
+    "c/AAChien"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barry-sly-delgado-dblpcijxebdb",
+   "name": "Barry Sly-Delgado",
+   "aliases": [],
+   "dblp": [
+    "289/4131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:behnaz-pourmohseni-dblpbjjxiggb",
+   "name": "Behnaz Pourmohseni",
+   "aliases": [],
+   "dblp": [
+    "199/8661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-tovar-dblpccxdegf",
+   "name": "Ben Tovar",
+   "aliases": [],
+   "dblp": [
+    "22/3465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brett-wiseman-dblpdccxhjhf",
+   "name": "Brett Wiseman",
+   "aliases": [],
+   "dblp": [
+    "322/7975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-simonetti-dblpdccxhijg",
+   "name": "David Simonetti",
+   "aliases": [],
+   "dblp": [
+    "322/7896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:devesh-tiwari-dblphgxjaid",
+   "name": "Devesh Tiwari",
+   "aliases": [],
+   "dblp": [
+    "76/9083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:douglas-thain-dblpidxbihb",
+   "name": "Douglas Thain",
+   "aliases": [],
+   "dblp": [
+    "83/1871"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enric-tejedor-saavedra-dblphdxhae",
+   "name": "Enric Tejedor Saavedra",
+   "aliases": [],
+   "dblp": [
+    "73/704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fedor-smirnov-dblpbiaxdhdg",
+   "name": "Fedor Smirnov",
+   "aliases": [],
+   "dblp": [
+    "180/3736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hai-duc-nguyen-dblphaxbffcyf",
+   "name": "Hai Duc Nguyen",
+   "aliases": [],
+   "dblp": [
+    "70/1552-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-t-foster-dblpfxiantfoster",
+   "name": "Ian T. Foster",
+   "aliases": [],
+   "dblp": [
+    "f/IanTFoster"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:istemi-ekin-akkus-dblpajxgfgc",
+   "name": "Istemi Ekin Akkus",
+   "aliases": [],
+   "dblp": [
+    "09/6562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivica-rimac-dblpbhxfcac",
+   "name": "Ivica Rimac",
+   "aliases": [],
+   "dblp": [
+    "17/5202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacek-kusnierz-dblpcjfxjfcc",
+   "name": "Jacek Kusnierz",
+   "aliases": [],
+   "dblp": [
+    "295/9522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-satzke-dblpbfxbabjb",
+   "name": "Klaus Satzke",
+   "aliases": [],
+   "dblp": [
+    "15/10191"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyle-chard-dblpbaxgggb",
+   "name": "Kyle Chard",
+   "aliases": [],
+   "dblp": [
+    "10/6661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liqing-zhang-dblpcaxegchyc",
+   "name": "Liqing Zhang",
+   "aliases": [],
+   "dblp": [
+    "20/4627-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucas-r-b-brasilino-dblpbhbxfcef",
+   "name": "Lucas R. B. Brasilino",
+   "aliases": [],
+   "dblp": [
+    "171/5245"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luke-dalessandro-dblpdfxcjce",
+   "name": "Luke Dalessandro",
+   "aliases": [],
+   "dblp": [
+    "35/2924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maciej-malawski-dblphaxeadc",
+   "name": "Maciej Malawski",
+   "aliases": [],
+   "dblp": [
+    "70/4032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manju-ramesh-dblpcicxibjb",
+   "name": "Manju Ramesh",
+   "aliases": [],
+   "dblp": [
+    "282/8191"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manohar-vanga-dblpbfhxagig",
+   "name": "Manohar Vanga",
+   "aliases": [],
+   "dblp": [
+    "157/0686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-stein-dblpifxicdj",
+   "name": "Manuel Stein",
+   "aliases": [],
+   "dblp": [
+    "85/8239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-swany-dblpeexdibb",
+   "name": "Martin Swany",
+   "aliases": [],
+   "dblp": [
+    "44/3811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matt-baughman-dblpccaxjchd",
+   "name": "Matt Baughman",
+   "aliases": [],
+   "dblp": [
+    "220/9273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mayank-mishra-dblpcaxcidj",
+   "name": "Mayank Mishra",
+   "aliases": [],
+   "dblp": [
+    "20/2839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-ali-gulzar-dblpbhcxghhg",
+   "name": "Muhammad Ali Gulzar",
+   "aliases": [],
+   "dblp": [
+    "172/6776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-locascio-dblpdbdxbigd",
+   "name": "Nick Locascio",
+   "aliases": [],
+   "dblp": [
+    "313/1863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paarijaat-aditya-dblpdexbaabe",
+   "name": "Paarijaat Aditya",
+   "aliases": [],
+   "dblp": [
+    "34/10014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-alonso-jorda-dblpijxicjg",
+   "name": "Pedro Alonso-Jordá",
+   "aliases": [],
+   "dblp": [
+    "89/8296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rohan-kumar-dblpbecxgfhj",
+   "name": "Rohan Kumar",
+   "aliases": [],
+   "dblp": [
+    "142/6579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruichuan-chen-dblpadxcafa",
+   "name": "Ruichuan Chen",
+   "aliases": [],
+   "dblp": [
+    "03/2050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sabra-ossen-dblpcbixgaij",
+   "name": "Sabra Ossen",
+   "aliases": [],
+   "dblp": [
+    "218/6089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shunyu-david-yao-dblpcjfxjfgc",
+   "name": "Shunyu David Yao",
+   "aliases": [],
+   "dblp": [
+    "295/9562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-fahringer-dblpdbxfeee",
+   "name": "Thomas Fahringer",
+   "aliases": [],
+   "dblp": [
+    "31/5444"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-eduardo-padulano-dblpcjfxjjae",
+   "name": "Vincenzo Eduardo Padulano",
+   "aliases": [],
+   "dblp": [
+    "295/9904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:volker-hilt-dblpcjxbjeh",
+   "name": "Volker Hilt",
+   "aliases": [],
+   "dblp": [
+    "29/1947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhifei-yang-dblpfgxgifa",
+   "name": "Zhifei Yang",
+   "aliases": [],
+   "dblp": [
+    "56/6850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "hips2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "SLA-aware Workload Scheduling Using Hybrid Cloud Services",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dheeraj-chahal-dblpfgxidfd",
+     "as_printed": "Dheeraj Chahal"
+    },
+    {
+     "id": "name:surya-chaitanya-palepu-dblpcjaxdjie",
+     "as_printed": "Surya Palepu"
+    },
+    {
+     "id": "name:mayank-mishra-dblpcaxcidj",
+     "as_printed": "Mayank Mishra"
+    },
+    {
+     "id": "name:rekha-singhal-dblpjexeff",
+     "as_printed": "Rekha Singhal"
+    }
+   ]
+  },
+  {
+   "id": "hips2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Apollo: Modular and Distributed Runtime System for Serverless Function Compositions on Cloud, Edge, and IoT Resources",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fedor-smirnov-dblpbiaxdhdg",
+     "as_printed": "Fedor Smirnov"
+    },
+    {
+     "id": "name:behnaz-pourmohseni-dblpbjjxiggb",
+     "as_printed": "Behnaz Pourmohseni"
+    },
+    {
+     "id": "name:thomas-fahringer-dblpdbxfeee",
+     "as_printed": "Thomas Fahringer"
+    }
+   ]
+  },
+  {
+   "id": "hips2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Expanding Cost-Aware Function Execution with Multidimensional Notions of Cost",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matt-baughman-dblpccaxjchd",
+     "as_printed": "Matt Baughman"
+    },
+    {
+     "id": "name:rohan-kumar-dblpbecxgfhj",
+     "as_printed": "Rohan Kumar"
+    },
+    {
+     "id": "name:ian-t-foster-dblpfxiantfoster",
+     "as_printed": "Ian T. Foster"
+    },
+    {
+     "id": "name:kyle-chard-dblpbaxgggb",
+     "as_printed": "Kyle Chard"
+    }
+   ]
+  },
+  {
+   "id": "hips2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Distributed Parallel Analysis Engine for High Energy Physics Using AWS Lambda",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacek-kusnierz-dblpcjfxjfcc",
+     "as_printed": "Jacek Kusnierz"
+    },
+    {
+     "id": "name:maciej-malawski-dblphaxeadc",
+     "as_printed": "Maciej Malawski"
+    },
+    {
+     "id": "name:vincenzo-eduardo-padulano-dblpcjfxjjae",
+     "as_printed": "Vincenzo Eduardo Padulano"
+    },
+    {
+     "id": "name:enric-tejedor-saavedra-dblphdxhae",
+     "as_printed": "Enric Tejedor Saavedra"
+    },
+    {
+     "id": "name:pedro-alonso-jorda-dblpijxicjg",
+     "as_printed": "Pedro Alonso-Jordá"
+    }
+   ]
+  },
+  {
+   "id": "hips2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Efficient GPU Sharing for Serverless Workflows",
+   "session": "",
+   "people": [
+    {
+     "id": "name:klaus-satzke-dblpbfxbabjb",
+     "as_printed": "Klaus Satzke"
+    },
+    {
+     "id": "name:istemi-ekin-akkus-dblpajxgfgc",
+     "as_printed": "Istemi Ekin Akkus"
+    },
+    {
+     "id": "name:ruichuan-chen-dblpadxcafa",
+     "as_printed": "Ruichuan Chen"
+    },
+    {
+     "id": "name:ivica-rimac-dblpbhxfcac",
+     "as_printed": "Ivica Rimac"
+    },
+    {
+     "id": "name:manuel-stein-dblpifxicdj",
+     "as_printed": "Manuel Stein"
+    },
+    {
+     "id": "name:andre-beck-dblpfhxggca",
+     "as_printed": "Andre Beck"
+    },
+    {
+     "id": "name:paarijaat-aditya-dblpdexbaabe",
+     "as_printed": "Paarijaat Aditya"
+    },
+    {
+     "id": "name:manohar-vanga-dblpbfhxagig",
+     "as_printed": "Manohar Vanga"
+    },
+    {
+     "id": "name:volker-hilt-dblpcjxbjeh",
+     "as_printed": "Volker Hilt"
+    }
+   ]
+  },
+  {
+   "id": "hips2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Motivating High Performance Serverless Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hai-duc-nguyen-dblphaxbffcyf",
+     "as_printed": "Hai Duc Nguyen"
+    },
+    {
+     "id": "name:zhifei-yang-dblpfgxgifa",
+     "as_printed": "Zhifei Yang"
+    },
+    {
+     "id": "name:andrew-a-chien-dblpcxaachien",
+     "as_printed": "Andrew A. Chien"
+    }
+   ]
+  },
+  {
+   "id": "hips2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Towards a Serverless Bioinformatics Cyberinfrastructure Pipeline",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shunyu-david-yao-dblpcjfxjfgc",
+     "as_printed": "Shunyu David Yao"
+    },
+    {
+     "id": "name:muhammad-ali-gulzar-dblpbhcxghhg",
+     "as_printed": "Muhammad Ali Gulzar"
+    },
+    {
+     "id": "name:liqing-zhang-dblpcaxegchyc",
+     "as_printed": "Liqing Zhang"
+    },
+    {
+     "id": "name:ali-raza-butt-dblpbxalirazabutt",
+     "as_printed": "Ali Raza Butt"
+    }
+   ]
+  },
+  {
+   "id": "hips2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Bringing Serverless Computing to the HPC Community",
+   "session": "",
+   "people": [
+    {
+     "id": "name:devesh-tiwari-dblphgxjaid",
+     "as_printed": "Devesh Tiwari"
+    }
+   ]
+  },
+  {
+   "id": "hips2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Benchmarking the Data Layer Across Serverless Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:surya-chaitanya-palepu-dblpcjaxdjie",
+     "as_printed": "Surya Chaitanya Palepu"
+    },
+    {
+     "id": "name:dheeraj-chahal-dblpfgxidfd",
+     "as_printed": "Dheeraj Chahal"
+    },
+    {
+     "id": "name:manju-ramesh-dblpcicxibjb",
+     "as_printed": "Manju Ramesh"
+    },
+    {
+     "id": "name:rekha-singhal-dblpjexeff",
+     "as_printed": "Rekha Singhal"
+    }
+   ]
+  },
+  {
+   "id": "hips2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "PONCHO: Dynamic Package Synthesis for Distributed and Serverless Python Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:barry-sly-delgado-dblpcijxebdb",
+     "as_printed": "Barry Sly-Delgado"
+    },
+    {
+     "id": "name:nick-locascio-dblpdbdxbigd",
+     "as_printed": "Nick Locascio"
+    },
+    {
+     "id": "name:david-simonetti-dblpdccxhijg",
+     "as_printed": "David Simonetti"
+    },
+    {
+     "id": "name:brett-wiseman-dblpdccxhjhf",
+     "as_printed": "Brett Wiseman"
+    },
+    {
+     "id": "name:ben-tovar-dblpccxdegf",
+     "as_printed": "Ben Tovar"
+    },
+    {
+     "id": "name:douglas-thain-dblpidxbihb",
+     "as_printed": "Douglas Thain"
+    }
+   ]
+  },
+  {
+   "id": "hips2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Scalable and Cost-effective Serverless Architecture for Information Extraction Workflows",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dheeraj-chahal-dblpfgxidfd",
+     "as_printed": "Dheeraj Chahal"
+    },
+    {
+     "id": "name:surya-chaitanya-palepu-dblpcjaxdjie",
+     "as_printed": "Surya Chaitanya Palepu"
+    },
+    {
+     "id": "name:rekha-singhal-dblpjexeff",
+     "as_printed": "Rekha Singhal"
+    }
+   ]
+  },
+  {
+   "id": "hips2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Enabling Stateful Functions for Stream Processing in the Programmable Data Plane",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sabra-ossen-dblpcbixgaij",
+     "as_printed": "Sabra Ossen"
+    },
+    {
+     "id": "name:lucas-r-b-brasilino-dblpbhbxfcef",
+     "as_printed": "Lucas R. B. Brasilino"
+    },
+    {
+     "id": "name:luke-dalessandro-dblpdfxcjce",
+     "as_printed": "Luke Dalessandro"
+    },
+    {
+     "id": "name:martin-swany-dblpeexdibb",
+     "as_printed": "Martin Swany"
+    }
+   ]
+  }
+ ]
+}

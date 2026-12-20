@@ -1,0 +1,301 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ormacloud",
+  "short": "ORMaCloud",
+  "name": "Workshop on Optimization Techniques for Resources Management in Clouds",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/ormacloud/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "June 17, 2013",
+   "place": "New York, New York, USA",
+   "web": "https://dblp.org/db/conf/hpdc/ormacloud2013.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alexandra-vintila-dblpbgfxadaa",
+   "name": "Alexandra Vintila",
+   "aliases": [],
+   "dblp": [
+    "165/0300"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ana-maria-oprescu-dblpcaxbcid",
+   "name": "Ana-Maria Oprescu",
+   "aliases": [],
+   "dblp": [
+    "20/1283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christine-morin-dblpdcxdchj",
+   "name": "Christine Morin",
+   "aliases": [],
+   "dblp": [
+    "32/3279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:djawida-dib-dblpbbixaedd",
+   "name": "Djawida Dib",
+   "aliases": [],
+   "dblp": [
+    "118/0433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emanuele-carlini-dblpjgxicic",
+   "name": "Emanuele Carlini",
+   "aliases": [],
+   "dblp": [
+    "96/8282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriele-mencagli-dblpifxffeb",
+   "name": "Gabriele Mencagli",
+   "aliases": [],
+   "dblp": [
+    "85/5541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaetano-f-anastasi-dblpbdxhfgi",
+   "name": "Gaetano F. Anastasi",
+   "aliases": [],
+   "dblp": [
+    "13/7568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-vanneschi-dblpeaxebfh",
+   "name": "Marco Vanneschi",
+   "aliases": [],
+   "dblp": [
+    "40/4157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-j-avis-dblpeixedjj",
+   "name": "Nick J. Avis",
+   "aliases": [],
+   "dblp": [
+    "48/4399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikos-parlavantzas-dblphdxfebc",
+   "name": "Nikos Parlavantzas",
+   "aliases": [],
+   "dblp": [
+    "73/5412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omer-f-rana-dblprxomerfrana",
+   "name": "Omer F. Rana",
+   "aliases": [],
+   "dblp": [
+    "r/OmerFRana"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrizio-dazzi-dblpdxpatriziodazzi",
+   "name": "Patrizio Dazzi",
+   "aliases": [],
+   "dblp": [
+    "d/PatrizioDazzi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thilo-kielmann-dblpkxthilokielmann",
+   "name": "Thilo Kielmann",
+   "aliases": [],
+   "dblp": [
+    "k/ThiloKielmann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-h-beach-dblpbdaxahed",
+   "name": "Thomas H. Beach",
+   "aliases": [],
+   "dblp": [
+    "130/0743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ormacloud2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Meryn: open, SLA-driven, cloud bursting PaaS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:djawida-dib-dblpbbixaedd",
+     "as_printed": "Djawida Dib"
+    },
+    {
+     "id": "name:nikos-parlavantzas-dblphdxfebc",
+     "as_printed": "Nikos Parlavantzas"
+    },
+    {
+     "id": "name:christine-morin-dblpdcxdchj",
+     "as_printed": "Christine Morin"
+    }
+   ]
+  },
+  {
+   "id": "ormacloud2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Smart cloud federation simulations with CloudSim",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gaetano-f-anastasi-dblpbdxhfgi",
+     "as_printed": "Gaetano F. Anastasi"
+    },
+    {
+     "id": "name:emanuele-carlini-dblpjgxicic",
+     "as_printed": "Emanuele Carlini"
+    },
+    {
+     "id": "name:patrizio-dazzi-dblpdxpatriziodazzi",
+     "as_printed": "Patrizio Dazzi"
+    }
+   ]
+  },
+  {
+   "id": "ormacloud2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Integrating acceleration devices using CometCloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-h-beach-dblpbdaxahed",
+     "as_printed": "Thomas H. Beach"
+    },
+    {
+     "id": "name:omer-f-rana-dblprxomerfrana",
+     "as_printed": "Omer F. Rana"
+    },
+    {
+     "id": "name:nick-j-avis-dblpeixedjj",
+     "as_printed": "Nick J. Avis"
+    }
+   ]
+  },
+  {
+   "id": "ormacloud2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Fast (re-)configuration of mixed on-demand and spot instance pools for high-throughput computing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandra-vintila-dblpbgfxadaa",
+     "as_printed": "Alexandra Vintila"
+    },
+    {
+     "id": "name:ana-maria-oprescu-dblpcaxbcid",
+     "as_printed": "Ana-Maria Oprescu"
+    },
+    {
+     "id": "name:thilo-kielmann-dblpkxthilokielmann",
+     "as_printed": "Thilo Kielmann"
+    }
+   ]
+  },
+  {
+   "id": "ormacloud2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Analysis of control-theoretic predictive strategies for the adaptation of distributed parallel computations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriele-mencagli-dblpifxffeb",
+     "as_printed": "Gabriele Mencagli"
+    },
+    {
+     "id": "name:marco-vanneschi-dblpeaxebfh",
+     "as_printed": "Marco Vanneschi"
+    }
+   ]
+  }
+ ]
+}

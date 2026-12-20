@@ -1,0 +1,570 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sem4hpc",
+  "short": "SEM4HPC",
+  "name": "Workshop on Software Engineering Methods for Parallel and High Performance Applications",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/sem4hpc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "May 31 - June 04, 2016",
+   "place": "Kyoto, Japan",
+   "web": "https://dblp.org/db/conf/hpdc/sem4hpc2016.html",
+   "programme": true,
+   "host": "hpdc"
+  },
+  {
+   "n": 2,
+   "year": 2017,
+   "dates": "June 26-30, 2017",
+   "place": "Washington, DC, USA",
+   "web": "https://dblp.org/db/conf/hpdc/sem4hpc2017.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:michael-gerndt-dblpgxmichaelgerndt",
+   "name": "Michael Gerndt",
+   "aliases": [],
+   "dblp": [
+    "g/MichaelGerndt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kunal-banerjee-dblpdaxbaabf",
+   "name": "Kunal Banerjee",
+   "aliases": [],
+   "dblp": [
+    "30/10015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santonu-sarkar-dblpaaxbicg",
+   "name": "Santonu Sarkar",
+   "aliases": [],
+   "dblp": [
+    "00/1826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soumyadip-bandyopadhyay-dblpeixigfh",
+   "name": "Soumyadip Bandyopadhyay",
+   "aliases": [],
+   "dblp": [
+    "48/8657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-bajpai-dblpbiexgdgd",
+   "name": "Abhishek Bajpai",
+   "aliases": [],
+   "dblp": [
+    "184/6363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ajai-v-george-dblpcaexeahc",
+   "name": "Ajai V. George",
+   "aliases": [],
+   "dblp": [
+    "204/4072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anamika-chowdhury-dblpcaexbgga",
+   "name": "Anamika Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "204/1660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-sikora-dblpihxggcj",
+   "name": "Anna Sikora",
+   "aliases": [],
+   "dblp": [
+    "87/6629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-liu-dblpbfxfjcdygb",
+   "name": "Chao Liu",
+   "aliases": [],
+   "dblp": [
+    "15/5923-61"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepak-kapoor-dblpbjxdcb",
+   "name": "Deepak Kapoor",
+   "aliases": [],
+   "dblp": [
+    "19/321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduardo-cesar-dblpgbxbjbi",
+   "name": "Eduardo César",
+   "aliases": [],
+   "dblp": [
+    "61/1918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isaias-a-compres-urena-dblpiaxbabaf",
+   "name": "Isaías A. Comprés Ureña",
+   "aliases": [],
+   "dblp": [
+    "80/10105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janki-bhimani-dblpbhbxbfgh",
+   "name": "Janki Bhimani",
+   "aliases": [],
+   "dblp": [
+    "171/1567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:madhura-kumaraswamy-dblpcaexbgda",
+   "name": "Madhura Kumaraswamy",
+   "aliases": [],
+   "dblp": [
+    "204/1630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-goesele-dblpjexbae",
+   "name": "Michael Goesele",
+   "aliases": [],
+   "dblp": [
+    "94/104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miriam-leeser-dblplxmiriamleeser",
+   "name": "Miriam Leeser",
+   "aliases": [],
+   "dblp": [
+    "l/MiriamLeeser"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-weber-dblpdbxfbf",
+   "name": "Nicolas Weber",
+   "aliases": [],
+   "dblp": [
+    "31/515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rahul-yamasani-dblpbiexgdgj",
+   "name": "Rahul Yamasani",
+   "aliases": [],
+   "dblp": [
+    "184/6369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saket-saurav-dblpbeexiade",
+   "name": "Saket Saurav",
+   "aliases": [],
+   "dblp": [
+    "144/8034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sankar-manoj-dblpcaexeahf",
+   "name": "Sankar Manoj",
+   "aliases": [],
+   "dblp": [
+    "204/4075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanket-r-gupte-dblpcaexeahd",
+   "name": "Sanket R. Gupte",
+   "aliases": [],
+   "dblp": [
+    "204/4073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuo-li-dblpejxfjf",
+   "name": "Shuo Li",
+   "aliases": [],
+   "dblp": [
+    "49/595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuaki-ishizaki-dblpixkazuakiishizaki",
+   "name": "Kazuaki Ishizaki",
+   "aliases": [],
+   "dblp": [
+    "i/KazuakiIshizaki"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sameer-kumar-dblphdxgacgyb",
+   "name": "Sameer Kumar",
+   "aliases": [],
+   "dblp": [
+    "73/6026-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sem4hpc2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "keynote",
+   "title": "Challenges in Transition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kazuaki-ishizaki-dblpixkazuakiishizaki",
+     "as_printed": "Kazuaki Ishizaki"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Implementing an Efficient Path Based Equivalence Checker for Parallel Programs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:soumyadip-bandyopadhyay-dblpeixigfh",
+     "as_printed": "Soumyadip Bandyopadhyay"
+    },
+    {
+     "id": "name:kunal-banerjee-dblpdaxbaabf",
+     "as_printed": "Kunal Banerjee"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The READEX Project for Dynamic Energy Efficiency Tuning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-gerndt-dblpgxmichaelgerndt",
+     "as_printed": "Michael Gerndt"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "LUT Optimization In Implementation Of Combinational Karatsuba Ofman On Virtex-6 FPGA",
+   "session": "",
+   "people": [
+    {
+     "id": "name:deepak-kapoor-dblpbjxdcb",
+     "as_printed": "Deepak Kapoor"
+    },
+    {
+     "id": "name:rahul-yamasani-dblpbiexgdgj",
+     "as_printed": "Rahul Yamasani"
+    },
+    {
+     "id": "name:saket-saurav-dblpbeexiade",
+     "as_printed": "Saket Saurav"
+    },
+    {
+     "id": "name:abhishek-bajpai-dblpbiexgdgd",
+     "as_printed": "Abhishek Bajpai"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Adaptive GPU Array Layout Auto-Tuning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicolas-weber-dblpdbxfbf",
+     "as_printed": "Nicolas Weber"
+    },
+    {
+     "id": "name:michael-goesele-dblpjexbae",
+     "as_printed": "Michael Goesele"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Developer Productivity in HPC Application Development: An Overview of Recent Techniques",
+   "session": "",
+   "people": [
+    {
+     "id": "name:santonu-sarkar-dblpaaxbicg",
+     "as_printed": "Santonu Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Autotuning of MPI Applications Using PTF",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anna-sikora-dblpihxggcj",
+     "as_printed": "Anna Sikora"
+    },
+    {
+     "id": "name:eduardo-cesar-dblpgbxbjbi",
+     "as_printed": "Eduardo César"
+    },
+    {
+     "id": "name:isaias-a-compres-urena-dblpiaxbabaf",
+     "as_printed": "Isaías A. Comprés Ureña"
+    },
+    {
+     "id": "name:michael-gerndt-dblpgxmichaelgerndt",
+     "as_printed": "Michael Gerndt"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Performance Optimization Framework for the Simultaneous Heterogeneous Computing Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shuo-li-dblpejxfjf",
+     "as_printed": "Shuo Li"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2017:000",
+   "edition": 2,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "MPI Acceleration of Image Classification: Are We Seeing the Resurgence of MPI in Solving Big Data Problems?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sameer-kumar-dblphdxgacgyb",
+     "as_printed": "Sameer Kumar"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2017:001",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "How Effective is Design Abstraction in Thrust?: An Empirical Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ajai-v-george-dblpcaexeahc",
+     "as_printed": "Ajai V. George"
+    },
+    {
+     "id": "name:sankar-manoj-dblpcaexeahf",
+     "as_printed": "Sankar Manoj"
+    },
+    {
+     "id": "name:sanket-r-gupte-dblpcaexeahd",
+     "as_printed": "Sanket R. Gupte"
+    },
+    {
+     "id": "name:santonu-sarkar-dblpaaxbicg",
+     "as_printed": "Santonu Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2017:002",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "READEX Tool Suite for Energy-efficiency Tuning of HPC Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anamika-chowdhury-dblpcaexbgga",
+     "as_printed": "Anamika Chowdhury"
+    },
+    {
+     "id": "name:madhura-kumaraswamy-dblpcaexbgda",
+     "as_printed": "Madhura Kumaraswamy"
+    },
+    {
+     "id": "name:michael-gerndt-dblpgxmichaelgerndt",
+     "as_printed": "Michael Gerndt"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2017:003",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "PRESGen: A Fully Automatic Equivalence Checker for Validating Optimizing and Parallelizing Transformations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:soumyadip-bandyopadhyay-dblpeixigfh",
+     "as_printed": "Soumyadip Bandyopadhyay"
+    },
+    {
+     "id": "name:kunal-banerjee-dblpdaxbaabf",
+     "as_printed": "Kunal Banerjee"
+    }
+   ]
+  },
+  {
+   "id": "sem4hpc2017:004",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Using High Level GPU Tasks to Explore Memory and Communications Options on Heterogeneous Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chao-liu-dblpbfxfjcdygb",
+     "as_printed": "Chao Liu"
+    },
+    {
+     "id": "name:janki-bhimani-dblpbhbxbfgh",
+     "as_printed": "Janki Bhimani"
+    },
+    {
+     "id": "name:miriam-leeser-dblplxmiriamleeser",
+     "as_printed": "Miriam Leeser"
+    }
+   ]
+  }
+ ]
+}
