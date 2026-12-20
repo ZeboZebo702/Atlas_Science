@@ -160,7 +160,8 @@ CORE = 0.45        # ... keeping the middle of its own layout (this share of its
 # of the workshop that will lie inside: the host grows once now, and does not move again when they come.
 # Example: WORKS was held with HPDC only in 2006-07 (about 1 edition in 10), so it gets a small circle.
 # Rough sizes (2026-12-20): people of all dblp editions, share = editions held with the host.
-# A reserve is dropped by itself when its workshop is in the atlas.
+# When its workshop comes, the circle stays (the other workshops keep their places) and the workshop
+# takes its direction, lying inside the host by its share of the editions (see reserved, nest_galaxies).
 RESERVE = {"hpdc": {"vtdc": 630, "ftxs": 580, "ross": 440, "works": 280}}
 
 
@@ -248,15 +249,40 @@ def nest_galaxies(placed, hosts, ties, ids=None):
     for h in sorted(many):
         if h not in placed:
             continue
-        ws = sorted((w for w in hosts if hosts[w][0] == h and not two(w) and w in placed),
+        late = reserved(h, hosts, ids)
+        ws = sorted((w for w in hosts if hosts[w][0] == h and not two(w) and w in placed and w not in late),
                     key=lambda w: (-placed[w]["r"], w))
-        # the empty circles kept for later workshops go first, at the edge (see RESERVE)
-        keep = {"reserve:" + k: {"r": r} for k, r in sorted(reserve(h, ids).items(), key=lambda x: (-x[1], x[0]))}
+        # the circles kept for workshops held there only some years go first, at the edge (see RESERVE)
+        keep = {"reserve:" + k: {"r": r} for k, r in sorted(reserve(h, ids, all_=True).items(), key=lambda x: (-x[1], x[0]))}
         core = CORE * placed[h].get("own", placed[h]["r"])
         spots = pack_workshops(placed[h], list(keep) + ws, {**placed, **keep}, -math.pi / 2, core)
         if spots is None:            # (the host was not grown for them: put them in anyway, overlapping)
             spots = pack_workshops(placed[h], ws, placed, -math.pi / 2, -10 ** 9) or {}
         out.update({w: xy for w, xy in spots.items() if w not in keep})
+        # a workshop held there only some years takes the direction of its kept circle and lies inside
+        # the host by its share of the editions, sticking out of the edge (like RM out of ISMVL)
+        # (turning a little, 1 degree at a time both ways, where it would touch another workshop:
+        # the most inside first; and when no turn up to 60 degrees helps, a little further out)
+        g = placed[h]
+        taken = [(spots[v][0], spots[v][1], placed[v]["r"]) for v in ws if v in spots]
+        for w in sorted(late, key=lambda w: (-hosts[w][1], w)):
+            sx, sy = spots.get("reserve:" + ids[w], (g["x"], g["y"] - 1))
+            a0, rw = math.atan2(sy - g["y"], sx - g["x"]), placed[w]["r"]
+            d = nest_offset(g["r"], rw, hosts[w][1])
+            xy = None
+            # (and when no turn up to 60 degrees helps, a little further out, 50 at a time)
+            for out_by in range(0, int(2 * rw) + 50, 50):
+                for k in range(121):
+                    a = a0 + math.radians(((k + 1) // 2) * (1 if k % 2 else -1))
+                    x, y = g["x"] + (d + out_by) * math.cos(a), g["y"] + (d + out_by) * math.sin(a)
+                    if all(math.hypot(x - ox, y - oy) >= rw + orr + 40 for ox, oy, orr in taken):
+                        xy = (x, y)
+                        break
+                if xy:
+                    break
+            x, y = xy or (g["x"] + d * math.cos(a0), g["y"] + d * math.sin(a0))
+            taken.append((x, y, rw))
+            out[w] = (round(x, 1), round(y, 1))
     # events of two conferences first: their side (towards the second host) is fixed
     for w, (h, share) in sorted(hosts.items(), key=lambda x: (not two(x[0]), x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
         if h not in placed or w not in placed or (h in many and not two(w)):
@@ -308,12 +334,22 @@ def crowded(hosts):
     return {h for h, k in n.items() if k > CROWD}
 
 
-def reserve(h, ids):
-    """The empty circles kept in host galaxy h for workshops not yet in the atlas (see RESERVE):
-    name -> radius. `ids`: the conference ids, in galaxy order."""
+def reserve(h, ids, all_=False):
+    """The circles kept in host galaxy h for workshops held there only some years (see RESERVE):
+    name -> radius. `ids`: the conference ids, in galaxy order. The circles stay in the packing also when
+    their workshop has come (all_=True): so the other workshops keep their places, and the workshop that
+    came takes the direction of its circle (see nest_galaxies)."""
     if not ids or not 0 <= h < len(ids):
         return {}
-    return {k: r for k, r in RESERVE.get(ids[h], {}).items() if k not in ids}
+    return {k: r for k, r in RESERVE.get(ids[h], {}).items() if all_ or k not in ids}
+
+
+def reserved(h, hosts, ids):
+    """The workshops of host galaxy h that came into the atlas with a circle kept for them (see RESERVE)
+    and lie only partly inside it (share < 1)."""
+    keep = reserve(h, ids, all_=True)
+    return {w for w, (hh, s) in hosts.items() if hh == h and s < 1 and ids and ids[w] in keep
+            and getattr(hosts[w], "also", None) is None}
 
 
 def grown_radius(own_r, ws_r, keep=()):
@@ -362,11 +398,14 @@ def pack_workshops(g, ws, placed, a0, core=0.0):
     return out
 
 
-def outer_radius(c, r, hosts):
+def outer_radius(c, r, hosts, late=()):
     """The radius a galaxy needs, around its own centre, to hold the workshops held inside it.
-    An event of two conferences is left out: it sticks out into the gap towards its second host."""
+    An event of two conferences is left out: it sticks out into the gap towards its second host.
+    So is a workshop that took a circle kept for it in a crowded host (`late`, see reserved): the host
+    was grown for it once already and does not move again; the part sticking out is kept free of new
+    galaxies in another way (see update_galaxies)."""
     return max([r[c]] + [nest_offset(r[c], r[w], s) + r[w] for w, (h, s) in hosts.items()
-                         if h == c and w in r and getattr(hosts[w], "also", None) is None])
+                         if h == c and w in r and w not in late and getattr(hosts[w], "also", None) is None])
 
 
 def frame_height(boxes):
@@ -510,10 +549,15 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
     own = {}
     for h in sorted(crowded(hosts)):
         own[h] = local[h][1] if h in redo else old_gal[h].get("own", old_gal[h]["r"])
+        late = reserved(h, hosts, ids)
         size[h] = grown_radius(own[h], [size[w] for w in hosts
-                                        if hosts[w][0] == h and getattr(hosts[w], "also", None) is None],
-                               list(reserve(h, ids).values()))
-    room = {c: outer_radius(c, size, hosts) for c in count}
+                                        if hosts[w][0] == h and getattr(hosts[w], "also", None) is None
+                                        and w not in late],
+                               list(reserve(h, ids, all_=True).values()))
+    late = {w for h in crowded(hosts) for w in reserved(h, hosts, ids)}
+    room = {c: outer_radius(c, size, hosts, late) for c in count}
+    # where they stick out of their host, they keep a new galaxy away (at their place of the last build)
+    stick = {w: {"c": w, "x": old_gal[w]["x"], "y": old_gal[w]["y"], "r": old_gal[w]["r"]} for w in late if w in old_gal}
     for w in hosts:                       # a hosted workshop is put in at the end, after its host
         placed.pop(w, None)
         for t, n in [(b if a == w else a, n) for (a, b), n in list(tie.items()) if w in (a, b)]:
@@ -532,7 +576,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
         if not placed:
             x, y = 0.0, 0.0
         else:
-            x, y = free_spot(r, placed, ties)
+            x, y = free_spot(r, {**placed, **stick}, ties)
         placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}
     # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
     # (and a host galaxy, which may have got a workshop inside)
