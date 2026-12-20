@@ -1,0 +1,249 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "seated",
+  "short": "SEATED",
+  "name": "Workshop on Serverless at the Edge",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/seated/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 3-7, 2024",
+   "place": "Pisa, Italy",
+   "web": "https://dblp.org/db/conf/seated/2024.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:emanuele-petriglia-dblpebexdhic",
+   "name": "Emanuele Petriglia",
+   "aliases": [],
+   "dblp": [
+    "414/3782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federica-filippini-dblpcigxhhef",
+   "name": "Federica Filippini",
+   "aliases": [],
+   "dblp": [
+    "286/7745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-savi-dblpbegxibeb",
+   "name": "Marco Savi",
+   "aliases": [],
+   "dblp": [
+    "146/8141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michele-ciavotta-dblpcgxdhai",
+   "name": "Michele Ciavotta",
+   "aliases": [],
+   "dblp": [
+    "26/3708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-virdis-dblpbfaxiidc",
+   "name": "Antonio Virdis",
+   "aliases": [],
+   "dblp": [
+    "150/8832"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlo-puliafito-dblpcabxibcg",
+   "name": "Carlo Puliafito",
+   "aliases": [],
+   "dblp": [
+    "201/8126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enzo-mingozzi-dblpafxbedd",
+   "name": "Enzo Mingozzi",
+   "aliases": [],
+   "dblp": [
+    "05/1433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giacomo-pracucci-dblpecixcfee",
+   "name": "Giacomo Pracucci",
+   "aliases": [],
+   "dblp": [
+    "428/2544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-poggiani-dblpecixcfef",
+   "name": "Leonardo Poggiani",
+   "aliases": [],
+   "dblp": [
+    "428/2545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-cavenaghi-dblpdhixbcgd",
+   "name": "Luca Cavenaghi",
+   "aliases": [],
+   "dblp": [
+    "378/1263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-calmi-dblpdjixdegd",
+   "name": "Nicolas Calmi",
+   "aliases": [],
+   "dblp": [
+    "398/3463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "seated2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Analysis and Evaluation of Load Management Strategies in a Decentralized FaaS Environment: A Simulation-Based Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:federica-filippini-dblpcigxhhef",
+     "as_printed": "Federica Filippini"
+    },
+    {
+     "id": "name:nicolas-calmi-dblpdjixdegd",
+     "as_printed": "Nicolas Calmi"
+    },
+    {
+     "id": "name:luca-cavenaghi-dblpdhixbcgd",
+     "as_printed": "Luca Cavenaghi"
+    },
+    {
+     "id": "name:emanuele-petriglia-dblpebexdhic",
+     "as_printed": "Emanuele Petriglia"
+    },
+    {
+     "id": "name:marco-savi-dblpbegxibeb",
+     "as_printed": "Marco Savi"
+    },
+    {
+     "id": "name:michele-ciavotta-dblpcgxdhai",
+     "as_printed": "Michele Ciavotta"
+    }
+   ]
+  },
+  {
+   "id": "seated2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Live Migration of Multi-Container Kubernetes Pods in Multi-Cluster Serverless Edge Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leonardo-poggiani-dblpecixcfef",
+     "as_printed": "Leonardo Poggiani"
+    },
+    {
+     "id": "name:carlo-puliafito-dblpcabxibcg",
+     "as_printed": "Carlo Puliafito"
+    },
+    {
+     "id": "name:antonio-virdis-dblpbfaxiidc",
+     "as_printed": "Antonio Virdis"
+    },
+    {
+     "id": "name:enzo-mingozzi-dblpafxbedd",
+     "as_printed": "Enzo Mingozzi"
+    }
+   ]
+  },
+  {
+   "id": "seated2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Comparing Actor-Critic and Neuroevolution Approaches for Traffic Offloading in FaaS-powered Edge Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emanuele-petriglia-dblpebexdhic",
+     "as_printed": "Emanuele Petriglia"
+    },
+    {
+     "id": "name:federica-filippini-dblpcigxhhef",
+     "as_printed": "Federica Filippini"
+    },
+    {
+     "id": "name:giacomo-pracucci-dblpecixcfee",
+     "as_printed": "Giacomo Pracucci"
+    },
+    {
+     "id": "name:marco-savi-dblpbegxibeb",
+     "as_printed": "Marco Savi"
+    },
+    {
+     "id": "name:michele-ciavotta-dblpcgxdhai",
+     "as_printed": "Michele Ciavotta"
+    }
+   ]
+  }
+ ]
+}

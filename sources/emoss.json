@@ -1,0 +1,173 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "emoss",
+  "short": "EMOSS",
+  "name": "Workshop on Emerging Open Storage Systems and Solutions for Data Intensive Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/emoss/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "1 July 2022",
+   "place": "Minneapolis, Minnesota, USA",
+   "web": "https://dblp.org/db/conf/hpdc/emoss2022.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:thomas-leibovici-dblpbgdxbjdf",
+   "name": "Thomas Leibovici",
+   "aliases": [],
+   "dblp": [
+    "163/1935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andriy-tkachuk-dblpdbixiehe",
+   "name": "Andriy Tkachuk",
+   "aliases": [],
+   "dblp": [
+    "318/8474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dave-bonnie-dblpdcdxajdh",
+   "name": "Dave Bonnie",
+   "aliases": [],
+   "dblp": [
+    "323/0937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philippe-couvee-dblpcggxccdb",
+   "name": "Philippe Couvée",
+   "aliases": [],
+   "dblp": [
+    "266/2231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shimon-ben-david-dblpdcdxagdg",
+   "name": "Shimon Ben David",
+   "aliases": [],
+   "dblp": [
+    "323/0636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zuhair-alsader-dblpccgxdice",
+   "name": "Zuhair AlSader",
+   "aliases": [],
+   "dblp": [
+    "226/3824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "emoss2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Ephemeral Data Access Environments in the IO-SEA Project",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philippe-couvee-dblpcggxccdb",
+     "as_printed": "Philippe Couvée"
+    }
+   ]
+  },
+  {
+   "id": "emoss2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Hierarchical Storage from NVMe to Tapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-leibovici-dblpbgdxbjdf",
+     "as_printed": "Thomas Leibovici"
+    }
+   ]
+  },
+  {
+   "id": "emoss2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Tiered Storage: A Story of MarFS at LANL",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dave-bonnie-dblpdcdxajdh",
+     "as_printed": "Dave Bonnie"
+    }
+   ]
+  },
+  {
+   "id": "emoss2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "One Big Happy Family: Sharing the S3 Layer between Ceph, CORTX, and DAOS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andriy-tkachuk-dblpdbixiehe",
+     "as_printed": "Andriy Tkachuk"
+    },
+    {
+     "id": "name:zuhair-alsader-dblpccgxdice",
+     "as_printed": "Zuhair AlSader"
+    }
+   ]
+  },
+  {
+   "id": "emoss2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Why a Data Plane Architecture is Critical for Optimizing Next-Generation Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shimon-ben-david-dblpdcdxagdg",
+     "as_printed": "Shimon Ben David"
+    }
+   ]
+  }
+ ]
+}

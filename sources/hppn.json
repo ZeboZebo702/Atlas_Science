@@ -1,0 +1,615 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "hppn",
+  "short": "HPPN",
+  "name": "Workshop on High Performance and Programmable Networking",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/hppn/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "June 18, 2013",
+   "place": "New York, New York, USA",
+   "web": "https://dblp.org/db/conf/hpdc/hppn2013.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:gianni-antichi-dblpaaxejei",
+   "name": "Gianni Antichi",
+   "aliases": [],
+   "dblp": [
+    "00/4948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-giordano-dblpiaxghii",
+   "name": "Stefano Giordano",
+   "aliases": [],
+   "dblp": [
+    "80/6788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stenio-flavio-de-lacerda-fernandes-dblpajxghij",
+   "name": "Stenio Flavio de Lacerda Fernandes",
+   "aliases": [],
+   "dblp": [
+    "09/6789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alban-bourge-dblpbfixibfd",
+   "name": "Alban Bourge",
+   "aliases": [],
+   "dblp": [
+    "158/8153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alysson-feitoza-santos-dblpjbxbaiaa",
+   "name": "Alysson Feitoza Santos",
+   "aliases": [],
+   "dblp": [
+    "91/10800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-w-moore-dblpjfxcchjyc",
+   "name": "Andrew W. Moore",
+   "aliases": [],
+   "dblp": [
+    "95/2279-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-beliveau-dblpcacxcjgc",
+   "name": "André Béliveau",
+   "aliases": [],
+   "dblp": [
+    "202/2962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bingdong-li-dblpjgxjffg",
+   "name": "Bingdong Li",
+   "aliases": [],
+   "dblp": [
+    "96/9556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carla-raffaelli-dblpdixbfba",
+   "name": "Carla Raffaelli",
+   "aliases": [],
+   "dblp": [
+    "38/1510"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-callegari-dblpecxddca",
+   "name": "Christian Callegari",
+   "aliases": [],
+   "dblp": [
+    "42/3320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:djamel-fawzi-hadj-sadok-dblpsxdjamelsadok",
+   "name": "Djamel Fawzi Hadj Sadok",
+   "aliases": [],
+   "dblp": [
+    "s/DjamelSadok"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaia-leli-dblpbgbxcegc",
+   "name": "Gaia Leli",
+   "aliases": [],
+   "dblp": [
+    "161/2462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-bebis-dblpdixgcab",
+   "name": "George Bebis",
+   "aliases": [],
+   "dblp": [
+    "38/6201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geza-szabo-dblpihxbief",
+   "name": "Géza Szabó",
+   "aliases": [],
+   "dblp": [
+    "87/1845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hicham-bougdal-dblpcbexjjhj",
+   "name": "Hicham Bougdal",
+   "aliases": [],
+   "dblp": [
+    "214/9979"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeff-springer-dblpbcixdchi",
+   "name": "Jeff Springer",
+   "aliases": [],
+   "dblp": [
+    "128/3278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-aranaz-padron-dblpcbexjjhe",
+   "name": "Manuel Aranaz Padron",
+   "aliases": [],
+   "dblp": [
+    "214/9974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthieu-arzel-dblpbgxbdjj",
+   "name": "Matthieu Arzel",
+   "aliases": [],
+   "dblp": [
+    "16/1399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehmet-hadi-gunes-dblpbaxbada",
+   "name": "Mehmet Hadi Gunes",
+   "aliases": [],
+   "dblp": [
+    "10/1030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-shahbaz-dblphdxgjebyb",
+   "name": "Muhammad Shahbaz",
+   "aliases": [],
+   "dblp": [
+    "73/6941-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:normand-belanger-dblpgbxgfge",
+   "name": "Normand Bélanger",
+   "aliases": [],
+   "dblp": [
+    "61/6564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omar-cherkaoui-dblpcdxgfig",
+   "name": "Omar Cherkaoui",
+   "aliases": [],
+   "dblp": [
+    "23/6586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petronio-gomes-lopes-junior-dblpcbexjjhg",
+   "name": "Petrônio Gomes Lopes Júnior",
+   "aliases": [],
+   "dblp": [
+    "214/9976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandrine-vaton-dblpggxjec",
+   "name": "Sandrine Vaton",
+   "aliases": [],
+   "dblp": [
+    "66/942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thiago-pereira-de-brito-vieira-dblpcbexjjhf",
+   "name": "Thiago Pereira de Brito Vieira",
+   "aliases": [],
+   "dblp": [
+    "214/9975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thibaut-stimpfling-dblpcacxcjda",
+   "name": "Thibaut Stimpfling",
+   "aliases": [],
+   "dblp": [
+    "202/2930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tristan-groleat-dblpeaxjjia",
+   "name": "Tristan Groleat",
+   "aliases": [],
+   "dblp": [
+    "40/9980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vinicius-cardoso-garcia-dblpgxviniciuscardosogarcia",
+   "name": "Vinicius Cardoso Garcia",
+   "aliases": [],
+   "dblp": [
+    "g/ViniciusCardosoGarcia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walter-cerroni-dblpchxedic",
+   "name": "Walter Cerroni",
+   "aliases": [],
+   "dblp": [
+    "27/4382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannick-le-balch-dblpcbexjjhh",
+   "name": "Yannick Le Balch",
+   "aliases": [],
+   "dblp": [
+    "214/9977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yvon-savaria-dblpsxyvonsavaria",
+   "name": "Yvon Savaria",
+   "aliases": [],
+   "dblp": [
+    "s/YvonSavaria"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "hppn2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Design and test of a software defined hybrid network architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:walter-cerroni-dblpchxedic",
+     "as_printed": "Walter Cerroni"
+    },
+    {
+     "id": "name:gaia-leli-dblpbgbxcegc",
+     "as_printed": "Gaia Leli"
+    },
+    {
+     "id": "name:carla-raffaelli-dblpdixbfba",
+     "as_printed": "Carla Raffaelli"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Optimal packet classification applicable tothe OpenFlow context",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thibaut-stimpfling-dblpcacxcjda",
+     "as_printed": "Thibaut Stimpfling"
+    },
+    {
+     "id": "name:yvon-savaria-dblpsxyvonsavaria",
+     "as_printed": "Yvon Savaria"
+    },
+    {
+     "id": "name:andre-beliveau-dblpcacxcjgc",
+     "as_printed": "André Béliveau"
+    },
+    {
+     "id": "name:normand-belanger-dblpgbxgfge",
+     "as_printed": "Normand Bélanger"
+    },
+    {
+     "id": "name:omar-cherkaoui-dblpcdxgfig",
+     "as_printed": "Omar Cherkaoui"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Implementation of TCP large receive offload on open hardware platform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gianni-antichi-dblpaaxejei",
+     "as_printed": "Gianni Antichi"
+    },
+    {
+     "id": "name:christian-callegari-dblpecxddca",
+     "as_printed": "Christian Callegari"
+    },
+    {
+     "id": "name:stefano-giordano-dblpiaxghii",
+     "as_printed": "Stefano Giordano"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Flexible, extensible, open-source and affordable FPGA-based traffic generator",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tristan-groleat-dblpeaxjjia",
+     "as_printed": "Tristan Groleat"
+    },
+    {
+     "id": "name:matthieu-arzel-dblpbgxbdjj",
+     "as_printed": "Matthieu Arzel"
+    },
+    {
+     "id": "name:sandrine-vaton-dblpggxjec",
+     "as_printed": "Sandrine Vaton"
+    },
+    {
+     "id": "name:alban-bourge-dblpbfixibfd",
+     "as_printed": "Alban Bourge"
+    },
+    {
+     "id": "name:yannick-le-balch-dblpcbexjjhh",
+     "as_printed": "Yannick Le Balch"
+    },
+    {
+     "id": "name:hicham-bougdal-dblpcbexjjhj",
+     "as_printed": "Hicham Bougdal"
+    },
+    {
+     "id": "name:manuel-aranaz-padron-dblpcbexjjhe",
+     "as_printed": "Manuel Aranaz Padron"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "From 1G to 10G: code reuse in action",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gianni-antichi-dblpaaxejei",
+     "as_printed": "Gianni Antichi"
+    },
+    {
+     "id": "name:muhammad-shahbaz-dblphdxgjebyb",
+     "as_printed": "Muhammad Shahbaz"
+    },
+    {
+     "id": "name:stefano-giordano-dblpiaxghii",
+     "as_printed": "Stefano Giordano"
+    },
+    {
+     "id": "name:andrew-w-moore-dblpjfxcchjyc",
+     "as_printed": "Andrew W. Moore"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Multi-gigabit traffic identification on GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alysson-feitoza-santos-dblpjbxbaiaa",
+     "as_printed": "Alysson Feitoza Santos"
+    },
+    {
+     "id": "name:stenio-flavio-de-lacerda-fernandes-dblpajxghij",
+     "as_printed": "Stenio Flavio de Lacerda Fernandes"
+    },
+    {
+     "id": "name:petronio-gomes-lopes-junior-dblpcbexjjhg",
+     "as_printed": "Petrônio Gomes Lopes Júnior"
+    },
+    {
+     "id": "name:djamel-fawzi-hadj-sadok-dblpsxdjamelsadok",
+     "as_printed": "Djamel Fawzi Hadj Sadok"
+    },
+    {
+     "id": "name:geza-szabo-dblpihxbief",
+     "as_printed": "Géza Szabó"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Evaluating MapReduce for profiling application traffic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thiago-pereira-de-brito-vieira-dblpcbexjjhf",
+     "as_printed": "Thiago Pereira de Brito Vieira"
+    },
+    {
+     "id": "name:stenio-flavio-de-lacerda-fernandes-dblpajxghij",
+     "as_printed": "Stenio Flavio de Lacerda Fernandes"
+    },
+    {
+     "id": "name:vinicius-cardoso-garcia-dblpgxviniciuscardosogarcia",
+     "as_printed": "Vinicius Cardoso Garcia"
+    }
+   ]
+  },
+  {
+   "id": "hppn2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A supervised machine learning approach to classify host roles on line using sFlow",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bingdong-li-dblpjgxjffg",
+     "as_printed": "Bingdong Li"
+    },
+    {
+     "id": "name:mehmet-hadi-gunes-dblpbaxbada",
+     "as_printed": "Mehmet Hadi Gunes"
+    },
+    {
+     "id": "name:george-bebis-dblpdixgcab",
+     "as_printed": "George Bebis"
+    },
+    {
+     "id": "name:jeff-springer-dblpbcixdchi",
+     "as_printed": "Jeff Springer"
+    }
+   ]
+  }
+ ]
+}

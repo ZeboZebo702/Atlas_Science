@@ -153,6 +153,15 @@ FRAME = 1.6        # the map is seen in a wide screen: width : height = 16 : 10 
 SPREAD = 3.0       # how much a new galaxy avoids making that frame bigger, against being near its friends
 GAP = 140          # empty space between two galaxies (besides their glow, 1.15 x radius)
 REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share of its people are new in it
+CROWD = 3          # a host with more workshops than this inside it packs them (see crowded, pack_workshops)
+CORE = 0.45        # ... keeping the middle of its own layout (this share of its own radius) free for its own people
+# Room kept free in a crowded host for workshops that will come later, held there only some years (so
+# they will lie partly inside it). Each is an empty circle at the host's edge, about as big as the part
+# of the workshop that will lie inside: the host grows once now, and does not move again when they come.
+# Example: WORKS was held with HPDC only in 2006-07 (about 1 edition in 10), so it gets a small circle.
+# Rough sizes (2026-12-20): people of all dblp editions, share = editions held with the host.
+# A reserve is dropped by itself when its workshop is in the atlas.
+RESERVE = {"hpdc": {"vtdc": 630, "ftxs": 580, "ross": 440, "works": 280}}
 
 
 def apart(a, b):
@@ -224,7 +233,7 @@ def nest_offset(rh, rw, share):
     return max(0.0, rh + rw - 2 * share * rw) if rw <= rh else rh * (1 - share)
 
 
-def nest_galaxies(placed, hosts, ties):
+def nest_galaxies(placed, hosts, ties, ids=None):
     """Put every hosted workshop galaxy into (or partly into) its host galaxy. The workshop sticks out
     towards the other galaxies it shares most people with (or straight up, with none). Two workshops
     inside one host are spread evenly around it (two of them on opposite sides): the one least inside
@@ -234,9 +243,23 @@ def nest_galaxies(placed, hosts, ties):
     out = {}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
     two = lambda v: getattr(hosts[v], "also", None) is not None      # noqa: E731
+    # a crowded host (more than CROWD workshops inside it): pack them, see pack_workshops
+    many = crowded(hosts)
+    for h in sorted(many):
+        if h not in placed:
+            continue
+        ws = sorted((w for w in hosts if hosts[w][0] == h and not two(w) and w in placed),
+                    key=lambda w: (-placed[w]["r"], w))
+        # the empty circles kept for later workshops go first, at the edge (see RESERVE)
+        keep = {"reserve:" + k: {"r": r} for k, r in sorted(reserve(h, ids).items(), key=lambda x: (-x[1], x[0]))}
+        core = CORE * placed[h].get("own", placed[h]["r"])
+        spots = pack_workshops(placed[h], list(keep) + ws, {**placed, **keep}, -math.pi / 2, core)
+        if spots is None:            # (the host was not grown for them: put them in anyway, overlapping)
+            spots = pack_workshops(placed[h], ws, placed, -math.pi / 2, -10 ** 9) or {}
+        out.update({w: xy for w, xy in spots.items() if w not in keep})
     # events of two conferences first: their side (towards the second host) is fixed
     for w, (h, share) in sorted(hosts.items(), key=lambda x: (not two(x[0]), x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
-        if h not in placed or w not in placed:
+        if h not in placed or w not in placed or (h in many and not two(w)):
             continue
         g, me = placed[h], placed[w]
         h2 = getattr(hosts[w], "also", None)
@@ -274,6 +297,67 @@ def nest_galaxies(placed, hosts, ties):
                 best = (x, y)
                 break
         x, y = best or (g["x"] + d * math.cos(a0), g["y"] + d * math.sin(a0))
+        out[w] = (round(x, 1), round(y, 1))
+    return out
+
+
+def crowded(hosts):
+    """Hosts with more than CROWD workshops inside them (events of two conferences not counted).
+    Example: HPDC, with some 30 workshops always held together with it."""
+    n = collections.Counter(h for w, (h, _) in hosts.items() if getattr(hosts[w], "also", None) is None)
+    return {h for h, k in n.items() if k > CROWD}
+
+
+def reserve(h, ids):
+    """The empty circles kept in host galaxy h for workshops not yet in the atlas (see RESERVE):
+    name -> radius. `ids`: the conference ids, in galaxy order."""
+    if not ids or not 0 <= h < len(ids):
+        return {}
+    return {k: r for k, r in RESERVE.get(ids[h], {}).items() if k not in ids}
+
+
+def grown_radius(own_r, ws_r, keep=()):
+    """The radius of a crowded host galaxy grown so that all its workshops (radii `ws_r`, at full size) fit
+    inside it, around the middle of its own layout (radius own_r * CORE), which stays free for its own people.
+    It starts from the radius at which the workshops would cover 60% of the ring and grows by 3% until
+    pack_workshops finds a place for every one. `keep`: radii of empty circles kept for later workshops
+    (see RESERVE), packed first, at the edge. Example: HPDC (own radius 3246) with 30 workshops grows to
+    about 3800."""
+    big = sorted(keep, reverse=True) + sorted(ws_r, reverse=True)
+    total = sum(r * r for r in big)
+    R = max(own_r, math.sqrt(total / 0.6 + (CORE * own_r) ** 2))
+    while True:
+        g = {"x": 0.0, "y": 0.0, "r": R}
+        pl = {k: {"r": r} for k, r in enumerate(big)}
+        if pack_workshops(g, list(pl), pl, -math.pi / 2, CORE * own_r) is not None:
+            return round(R, 1)
+        R *= 1.03
+
+
+def pack_workshops(g, ws, placed, a0, core=0.0):
+    """Places for the many workshops of one crowded host galaxy g ({"x", "y", "r"}): the biggest first,
+    each as close to the host's edge as it can be (the host's own big group stays in the middle), on
+    rings going inwards, starting at the angle a0 and going round in small steps, never on another one.
+    `ws`: the workshops, biggest first; none of them comes nearer to the centre than `core` (with its
+    edge). Returns {workshop: (x, y)}, or None when they do not all fit."""
+    out, done = {}, []
+    for w in ws:
+        r = placed[w]["r"]
+        best = None
+        d = g["r"] - r - 30
+        while best is None and d - r >= core:
+            steps = max(12, int(2 * math.pi * max(d, 1) / 40))
+            for k in range(steps):
+                a = a0 + 2 * math.pi * k / steps
+                x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
+                if all(math.hypot(x - ox, y - oy) >= r + orr + 40 for ox, oy, orr in done):
+                    best = (x, y)
+                    break
+            d -= max(40, r / 2)
+        if best is None:
+            return None
+        x, y = best
+        done.append((x, y, r))
         out[w] = (round(x, 1), round(y, 1))
     return out
 
@@ -421,6 +505,14 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
         local[c] = one_galaxy(people, edges, home, c)
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
+    # a crowded host grows so that its workshops fit inside it at full size (see grown_radius); "own" in
+    # galaxies.json keeps the radius of its own layout, so the next build grows it in the same way
+    own = {}
+    for h in sorted(crowded(hosts)):
+        own[h] = local[h][1] if h in redo else old_gal[h].get("own", old_gal[h]["r"])
+        size[h] = grown_radius(own[h], [size[w] for w in hosts
+                                        if hosts[w][0] == h and getattr(hosts[w], "also", None) is None],
+                               list(reserve(h, ids).values()))
     room = {c: outer_radius(c, size, hosts) for c in count}
     for w in hosts:                       # a hosted workshop is put in at the end, after its host
         placed.pop(w, None)
@@ -444,7 +536,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
         placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}
     # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
     # (and a host galaxy, which may have got a workshop inside)
-    free = set(redo) | {h for h, _ in hosts.values()}
+    # (only a host whose room changed: one that did not grow stays where it is)
+    free = set(redo) | {h for h, _ in hosts.values() if h not in old_gal or abs(room[h] - old_gal[h]["r"]) > 0.05}
     pairs = host_pairs(hosts)
     push_free(placed, free, pairs)
     # two conferences held together touch each other, and their shared event lies where they touch
@@ -453,9 +546,11 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
         push_free(placed, moved2, pairs)
     for c in placed:
         placed[c]["r"] = round(size[c], 1)
+        if c in own:
+            placed[c]["own"] = round(own[c], 1)
     for w in hosts:
         placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
-    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())]).items():
+    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], ids).items():
         placed[w]["x"], placed[w]["y"] = x, y
     # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
     shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])
@@ -483,7 +578,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None):
             x, y = g["x"] + 0.9 * g["r"] * math.cos(ang), g["y"] + 0.9 * g["r"] * math.sin(ang)
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
-    galaxies = [dict(placed[c], n=count[c], **inside(c, hosts)) for c in order]
+    galaxies = [dict(placed[c], n=count[c], **inside(c, hosts), **({"own": round(own[c], 1)} if c in own else {}))
+                for c in order]
     return pos, galaxies
 
 

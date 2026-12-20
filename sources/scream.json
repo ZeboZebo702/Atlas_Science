@@ -1,0 +1,611 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "scream",
+  "short": "SCREAM",
+  "name": "Workshop on The Science of Cyberinfrastructure: Research, Experience, Applications and Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/HPDC_atlas",
+  "site": "https://zebozebo702.github.io/HPDC_atlas/scream/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2015,
+   "dates": "June 16, 2015",
+   "place": "Portland, Oregon, USA",
+   "web": "https://dblp.org/db/conf/hpdc/scream2015.html",
+   "programme": true,
+   "host": "hpdc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:craig-a-stewart-dblpefxcadj",
+   "name": "Craig A. Stewart",
+   "aliases": [],
+   "dblp": [
+    "45/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-t-foster-dblpfxiantfoster",
+   "name": "Ian T. Foster",
+   "aliases": [],
+   "dblp": [
+    "f/IanTFoster"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marlon-e-pierce-dblphcxiid",
+   "name": "Marlon E. Pierce",
+   "aliases": [],
+   "dblp": [
+    "72/883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suresh-marru-dblpajxbhga",
+   "name": "Suresh Marru",
+   "aliases": [],
+   "dblp": [
+    "09/1760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:von-welch-dblpcbxddb",
+   "name": "Von Welch",
+   "aliases": [],
+   "dblp": [
+    "21/331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amy-w-apon-dblpaxamywapon",
+   "name": "Amy W. Apon",
+   "aliases": [],
+   "dblp": [
+    "a/AmyWApon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antoine-h-c-van-kampen-dblpgexgcii",
+   "name": "Antoine H. C. van Kampen",
+   "aliases": [],
+   "dblp": [
+    "64/6288"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-kesselman-dblpagxeehh",
+   "name": "Carl Kesselman",
+   "aliases": [],
+   "dblp": [
+    "06/4477"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chathuri-wimalasena-dblpbdjxfdde",
+   "name": "Chathuri Wimalasena",
+   "aliases": [],
+   "dblp": [
+    "139/5334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-a-wernert-dblpjcxcaai",
+   "name": "Eric A. Wernert",
+   "aliases": [],
+   "dblp": [
+    "92/2008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:flavio-villanustre-dblpbejxhghf",
+   "name": "Flavio Villanustre",
+   "aliases": [],
+   "dblp": [
+    "149/7675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ganesh-gopalakrishnan-dblpgxggopalakrishnan",
+   "name": "Ganesh Gopalakrishnan",
+   "aliases": [],
+   "dblp": [
+    "g/GGopalakrishnan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geof-sawaya-dblpgixfdch",
+   "name": "Geof Sawaya",
+   "aliases": [],
+   "dblp": [
+    "68/5327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeremy-fischer-dblpbeixbcgf",
+   "name": "Jeremy Fischer",
+   "aliases": [],
+   "dblp": [
+    "148/1265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julie-a-wernert-dblpbdfxgach",
+   "name": "Julie A. Wernert",
+   "aliases": [],
+   "dblp": [
+    "135/6027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-czajkowski-dblpgcxfjbc",
+   "name": "Karl Czajkowski",
+   "aliases": [],
+   "dblp": [
+    "62/5912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linh-bao-ngo-dblphexbijf",
+   "name": "Linh Bao Ngo",
+   "aliases": [],
+   "dblp": [
+    "74/1895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-e-payne-dblpbdjxebgh",
+   "name": "Michael E. Payne",
+   "aliases": [],
+   "dblp": [
+    "139/4167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:randy-w-heiland-dblphhxgjgc",
+   "name": "Randy W. Heiland",
+   "aliases": [],
+   "dblp": [
+    "77/6962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-knepper-dblpgexfcgh",
+   "name": "Richard Knepper",
+   "aliases": [],
+   "dblp": [
+    "64/5267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-taylor-dblpjbxdicf",
+   "name": "Richard Taylor",
+   "aliases": [],
+   "dblp": [
+    "91/3825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-schuler-dblpgfxgjab",
+   "name": "Robert Schuler",
+   "aliases": [],
+   "dblp": [
+    "65/6901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-koranda-dblpigxfdbi",
+   "name": "Scott Koranda",
+   "aliases": [],
+   "dblp": [
+    "86/5318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shayan-shahand-dblpfjxihgj",
+   "name": "Shayan Shahand",
+   "aliases": [],
+   "dblp": [
+    "59/8769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-tuecke-dblpgdxfgaf",
+   "name": "Steven Tuecke",
+   "aliases": [],
+   "dblp": [
+    "63/5605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudhakar-pamidighantam-dblpdgxbcbf",
+   "name": "Sudhakar Pamidighantam",
+   "aliases": [],
+   "dblp": [
+    "36/1215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silvia-delgado-olabarriaga-dblpoxsilviadelgadoolabarriaga",
+   "name": "Sílvia Delgado Olabarriaga",
+   "aliases": [],
+   "dblp": [
+    "o/SilviaDelgadoOlabarriaga"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-k-barnett-dblpdaxbaacf",
+   "name": "William K. Barnett",
+   "aliases": [],
+   "dblp": [
+    "30/10025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-a-mattmann-dblpmxchrismattmann",
+   "name": "Chris A. Mattmann",
+   "aliases": [],
+   "dblp": [
+    "m/ChrisMattmann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "scream2015:000",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Lessons from Industry for Science Cyberinfrastructure: Simplicity, Scale, and Sustainability via SaaS/PaaS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ian-t-foster-dblpfxiantfoster",
+     "as_printed": "Ian T. Foster"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:001",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Dynamic Provisioning of Data Intensive Computing Middleware Frameworks: A Case Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:linh-bao-ngo-dblphexbijf",
+     "as_printed": "Linh Bao Ngo"
+    },
+    {
+     "id": "name:michael-e-payne-dblpbdjxebgh",
+     "as_printed": "Michael E. Payne"
+    },
+    {
+     "id": "name:flavio-villanustre-dblpbejxhghf",
+     "as_printed": "Flavio Villanustre"
+    },
+    {
+     "id": "name:richard-taylor-dblpjbxdicf",
+     "as_printed": "Richard Taylor"
+    },
+    {
+     "id": "name:amy-w-apon-dblpaxamywapon",
+     "as_printed": "Amy W. Apon"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:002",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Achieving Formal Parallel Program Debugging by Incentivizing CS/HPC Collaborative Tool Development",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ganesh-gopalakrishnan-dblpgxggopalakrishnan",
+     "as_printed": "Ganesh Gopalakrishnan"
+    },
+    {
+     "id": "name:geof-sawaya-dblpgixfdch",
+     "as_printed": "Geof Sawaya"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:003",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Apache Airavata as a Laboratory: Architecture and Case Study for Component-Based Gateway Middleware",
+   "session": "",
+   "people": [
+    {
+     "id": "name:suresh-marru-dblpajxbhga",
+     "as_printed": "Suresh Marru"
+    },
+    {
+     "id": "name:marlon-e-pierce-dblphcxiid",
+     "as_printed": "Marlon E. Pierce"
+    },
+    {
+     "id": "name:sudhakar-pamidighantam-dblpdgxbcbf",
+     "as_printed": "Sudhakar Pamidighantam"
+    },
+    {
+     "id": "name:chathuri-wimalasena-dblpbdjxfdde",
+     "as_printed": "Chathuri Wimalasena"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:004",
+   "edition": 1,
+   "year": 2015,
+   "kind": "keynote",
+   "title": "A Revisiting of the Anatomy and Physiology of the Grid",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chris-a-mattmann-dblpmxchrismattmann",
+     "as_printed": "Chris A. Mattmann"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:005",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Authentication and Authorization Considerations for a Multi-tenant Service",
+   "session": "",
+   "people": [
+    {
+     "id": "name:randy-w-heiland-dblphhxgjgc",
+     "as_printed": "Randy W. Heiland"
+    },
+    {
+     "id": "name:scott-koranda-dblpigxfdbi",
+     "as_printed": "Scott Koranda"
+    },
+    {
+     "id": "name:suresh-marru-dblpajxbhga",
+     "as_printed": "Suresh Marru"
+    },
+    {
+     "id": "name:marlon-e-pierce-dblphcxiid",
+     "as_printed": "Marlon E. Pierce"
+    },
+    {
+     "id": "name:von-welch-dblpcbxddb",
+     "as_printed": "Von Welch"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:006",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Data Centric Discovery with a Data-Oriented Architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-schuler-dblpgfxgjab",
+     "as_printed": "Robert Schuler"
+    },
+    {
+     "id": "name:carl-kesselman-dblpagxeehh",
+     "as_printed": "Carl Kesselman"
+    },
+    {
+     "id": "name:karl-czajkowski-dblpgcxfjbc",
+     "as_printed": "Karl Czajkowski"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:007",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Science Gateway Canvas: A business reference model for Science Gateways",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shayan-shahand-dblpfjxihgj",
+     "as_printed": "Shayan Shahand"
+    },
+    {
+     "id": "name:antoine-h-c-van-kampen-dblpgexgcii",
+     "as_printed": "Antoine H. C. van Kampen"
+    },
+    {
+     "id": "name:silvia-delgado-olabarriaga-dblpoxsilviadelgadoolabarriaga",
+     "as_printed": "Sílvia Delgado Olabarriaga"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:008",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Jetstream: A Distributed Cloud Infrastructure for Underresourced higher education communities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeremy-fischer-dblpbeixbcgf",
+     "as_printed": "Jeremy Fischer"
+    },
+    {
+     "id": "name:steven-tuecke-dblpgdxfgaf",
+     "as_printed": "Steven Tuecke"
+    },
+    {
+     "id": "name:ian-t-foster-dblpfxiantfoster",
+     "as_printed": "Ian T. Foster"
+    },
+    {
+     "id": "name:craig-a-stewart-dblpefxcadj",
+     "as_printed": "Craig A. Stewart"
+    }
+   ]
+  },
+  {
+   "id": "scream2015:009",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Sustained Software for Cyberinfrastructure: Analyses of Successful Efforts with a Focus on NSF-funded Software",
+   "session": "",
+   "people": [
+    {
+     "id": "name:craig-a-stewart-dblpefxcadj",
+     "as_printed": "Craig A. Stewart"
+    },
+    {
+     "id": "name:william-k-barnett-dblpdaxbaacf",
+     "as_printed": "William K. Barnett"
+    },
+    {
+     "id": "name:eric-a-wernert-dblpjcxcaai",
+     "as_printed": "Eric A. Wernert"
+    },
+    {
+     "id": "name:julie-a-wernert-dblpbdfxgach",
+     "as_printed": "Julie A. Wernert"
+    },
+    {
+     "id": "name:von-welch-dblpcbxddb",
+     "as_printed": "Von Welch"
+    },
+    {
+     "id": "name:richard-knepper-dblpgexfcgh",
+     "as_printed": "Richard Knepper"
+    }
+   ]
+  }
+ ]
+}
