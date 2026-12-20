@@ -10,7 +10,7 @@
 (function () { var m = "dark"; try { var s = localStorage.getItem("atlas-mode"); if (s === "dark" || s === "light") m = s; } catch (e) {}
   document.documentElement.dataset.theme = m; })();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: the web of co-authors on the left, a reading card on the right; stacked on phones. */
 :root {
@@ -438,7 +438,7 @@ function atlasBoot(A, API) {
   const allOn = () => CF.size === CONFS.length;
   const GAL = A.galaxies || null;              // the "universe" view: one galaxy per conference
   // A workshop galaxy lies (partly) inside its host conference: its centre is in a bigger galaxy.
-  // Its name is written in another font, smaller, and only once it is big enough to read on the screen
+  // Its name is written in another, lighter font (IBM Plex Sans Condensed), smaller, and only once it is big enough to read on the screen
   // (it grows when one zooms in). Example: FlexScience inside HPDC.
   const INSIDE = new Set((GAL || []).filter(g => GAL.some(h => h.r > g.r && Math.hypot(g.x - h.x, g.y - h.y) <= h.r + 1)).map(g => g.c));
   // A long name is written in two lines: "FlexScience (ScienceCloud)" -> "FlexScience" / "(ScienceCloud)"
@@ -460,7 +460,7 @@ function atlasBoot(A, API) {
     const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45));
     const fs = px / sc, top = g.own ? 0.45 * g.own : g.r * 0.92;
     return { lines, px, fs, ws, show: px >= 7, y: g.y - top + fs,
-             font: ws ? `italic ${fs * 1.1}px Instrument Serif, Georgia, serif` : `700 ${fs}px Instrument Sans, system-ui, sans-serif` };
+             font: ws ? `500 ${fs * 1.05}px IBM Plex Sans Condensed, Arial Narrow, sans-serif` : `700 ${fs}px Instrument Sans, system-ui, sans-serif` };
   };
   // In the universe view a person who took part in several conferences is a circle in EVERY galaxy
   // where he or she has papers or talks: the circle at home (P[i]) and a copy in each other galaxy
