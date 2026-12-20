@@ -261,18 +261,20 @@ def nest_galaxies(placed, hosts, ties, ids=None):
         out.update({w: xy for w, xy in spots.items() if w not in keep})
         # a workshop held there only some years takes the direction of its kept circle and lies inside
         # the host by its share of the editions, sticking out of the edge (like RM out of ISMVL)
-        # (turning a little, 1 degree at a time both ways, where it would touch another workshop:
-        # the most inside first; and when no turn up to 60 degrees helps, a little further out)
+        # (turning a little, 1 degree at a time both ways, where it would touch another workshop: those with a
+        # kept circle first, the most inside first; and when no turn helps, a little further out)
         g = placed[h]
         taken = [(spots[v][0], spots[v][1], placed[v]["r"]) for v in ws if v in spots]
-        for w in sorted(late, key=lambda w: (-hosts[w][1], w)):
-            sx, sy = spots.get("reserve:" + ids[w], (g["x"], g["y"] - 1))
+        kept = lambda w: ids is not None and "reserve:" + ids[w] in spots      # noqa: E731
+        for w in sorted(late, key=lambda w: (not kept(w), -hosts[w][1], w)):
+            sx, sy = spots.get("reserve:" + ids[w], (g["x"], g["y"] - 1)) if kept(w) else (g["x"], g["y"] - 1)
             a0, rw = math.atan2(sy - g["y"], sx - g["x"]), placed[w]["r"]
+            turns = 121 if kept(w) else 361      # without a kept circle: anywhere round the host, from the top
             d = nest_offset(g["r"], rw, hosts[w][1])
             xy = None
             # (and when no turn up to 60 degrees helps, a little further out, 50 at a time)
             for out_by in range(0, int(2 * rw) + 50, 50):
-                for k in range(121):
+                for k in range(turns):
                     a = a0 + math.radians(((k + 1) // 2) * (1 if k % 2 else -1))
                     x, y = g["x"] + (d + out_by) * math.cos(a), g["y"] + (d + out_by) * math.sin(a)
                     if all(math.hypot(x - ox, y - oy) >= rw + orr + 40 for ox, oy, orr in taken):
@@ -345,11 +347,10 @@ def reserve(h, ids, all_=False):
 
 
 def reserved(h, hosts, ids):
-    """The workshops of host galaxy h that came into the atlas with a circle kept for them (see RESERVE)
-    and lie only partly inside it (share < 1)."""
-    keep = reserve(h, ids, all_=True)
-    return {w for w, (hh, s) in hosts.items() if hh == h and s < 1 and ids and ids[w] in keep
-            and getattr(hosts[w], "also", None) is None}
+    """The workshops of a crowded host galaxy h that lie only partly inside it (share < 1): held with it
+    only some years. They are not packed with the others: each sticks out of the edge, in the direction of
+    the circle kept for it (see RESERVE), or, without one, where there is room (see nest_galaxies)."""
+    return {w for w, (hh, s) in hosts.items() if hh == h and s < 1 and getattr(hosts[w], "also", None) is None}
 
 
 def grown_radius(own_r, ws_r, keep=()):
@@ -401,9 +402,9 @@ def pack_workshops(g, ws, placed, a0, core=0.0):
 def outer_radius(c, r, hosts, late=()):
     """The radius a galaxy needs, around its own centre, to hold the workshops held inside it.
     An event of two conferences is left out: it sticks out into the gap towards its second host.
-    So is a workshop that took a circle kept for it in a crowded host (`late`, see reserved): the host
-    was grown for it once already and does not move again; the part sticking out is kept free of new
-    galaxies in another way (see update_galaxies)."""
+    So is a workshop held only some years with a crowded host (`late`, see reserved): the host does not
+    grow or move for it (it was grown once for the circles kept, see RESERVE); the part sticking out is
+    kept free of new galaxies in another way (see update_galaxies)."""
     return max([r[c]] + [nest_offset(r[c], r[w], s) + r[w] for w, (h, s) in hosts.items()
                          if h == c and w in r and w not in late and getattr(hosts[w], "also", None) is None])
 
