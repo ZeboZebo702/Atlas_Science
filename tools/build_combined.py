@@ -171,9 +171,14 @@ PART = 0.75
 # SC (2026-12-21): radius about 55 x the square root of the people (all editions; times the share of the
 # editions held with SC for those that will stick out): DRBSD, IPDRM, SuperCompCloud, WOLFHPC and
 # SuperCheck were held with SC most years (packed), the others about half of the years or less.
+# ICAC (2026-12-21): SISSY, SOCO and SelfMan are packed; the others stick out. The part of a big galaxy that
+# lies just inside the edge is wide and flat, so MUCS (832, held there once in 8 times) needs a circle of 500 to
+# leave room for it. The sizes were tried out: with these every workshop lies inside by its own share, and ICAC
+# grows least. VTDC lies in HPDC, but its edition of 2009 was held with ICAC: its room is kept here too.
 RESERVE = {"hpdc": {"vtdc": 630, "ftxs": 580, "ross": 440, "works": 280},
            "sc": {"drbsd": 1030, "supercompcloud": 780, "wolfhpc": 720, "ipdrm": 630, "interactivehpc": 390,
-                  "riscvhpc": 370, "supercheck": 350, "whpc": 300, "hmem": 250, "opensuco": 250, "vhpc": 150}}
+                  "riscvhpc": 370, "supercheck": 350, "whpc": 300, "hmem": 250, "opensuco": 250, "vhpc": 150},
+           "icac": {"ecas": 500, "mucs": 500, "feedback": 450, "amgcc": 430, "vtdc": 360, "dss": 290, "soar": 190}}
 
 
 def apart(a, b):

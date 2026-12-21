@@ -1,0 +1,640 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mbds",
+  "short": "MBDS",
+  "name": "Workshop on Management of Big Data Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/ICAC_atlas",
+  "site": "https://zebozebo702.github.io/ICAC_atlas/mbds/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "September 17-21, 2012",
+   "place": "San Jose, CA, USA",
+   "web": "https://dblp.org/db/conf/icac/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 2,
+   "year": 2013,
+   "dates": "June 26-28, 2013",
+   "place": "San Jose, CA, USA",
+   "web": "https://dblp.org/db/conf/icac/",
+   "programme": false,
+   "host": "icac"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amar-phanishayee-dblpbexihh",
+   "name": "Amar Phanishayee",
+   "aliases": [],
+   "dblp": [
+    "14/877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-povzner-dblpdjxcibh",
+   "name": "Anna Povzner",
+   "aliases": [],
+   "dblp": [
+    "39/2817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:archana-ganapathi-dblpiixcacj",
+   "name": "Archana Ganapathi",
+   "aliases": [],
+   "dblp": [
+    "88/2029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cong-xu",
+   "name": "Cong Xu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-g-andersen-dblpaxdavidgandersen",
+   "name": "David G. Andersen",
+   "aliases": [],
+   "dblp": [
+    "a/DavidGAndersen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:himabindu-pucha-dblpjdxfagi",
+   "name": "Himabindu Pucha",
+   "aliases": [],
+   "dblp": [
+    "93/5068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiaqi-tan",
+   "name": "Jiaqi Tan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karsten-schwan-dblpsxkarstenschwan",
+   "name": "Karsten Schwan",
+   "aliases": [],
+   "dblp": [
+    "s/KarstenSchwan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ledion-bitincka-dblpecxfic",
+   "name": "Ledion Bitincka",
+   "aliases": [],
+   "dblp": [
+    "42/582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liting-hu-dblpbaxgegc",
+   "name": "Liting Hu",
+   "aliases": [],
+   "dblp": [
+    "10/6462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:priya-narasimhan-dblpnxpriyanarasimhan",
+   "name": "Priya Narasimhan",
+   "aliases": [],
+   "dblp": [
+    "n/PriyaNarasimhan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajalakshmi-ramesh",
+   "name": "Rajalakshmi Ramesh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajeev-gandhi-dblpbaxdjfe",
+   "name": "Rajeev Gandhi",
+   "aliases": [],
+   "dblp": [
+    "10/3954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soila-kavulya-dblpcaxcaeg",
+   "name": "Soila Kavulya",
+   "aliases": [],
+   "dblp": [
+    "20/2046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steve-zhang-dblpgjxcfdh",
+   "name": "Steve Zhang",
+   "aliases": [],
+   "dblp": [
+    "69/2537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weikuan-yu-dblpfaxbifj",
+   "name": "Weikuan Yu",
+   "aliases": [],
+   "dblp": [
+    "50/1859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wendy-belluomini-dblpaexcefb",
+   "name": "Wendy Belluomini",
+   "aliases": [],
+   "dblp": [
+    "04/2451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinyu-que-dblpgaxcfdi",
+   "name": "Xinyu Que",
+   "aliases": [],
+   "dblp": [
+    "60/2538"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yandong-wang-dblpfexgjcgyb",
+   "name": "Yandong Wang",
+   "aliases": [],
+   "dblp": [
+    "54/6926-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-lamb",
+   "name": "Andrew Lamb",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aravind-menon-dblpjdxgdha",
+   "name": "Aravind Menon",
+   "aliases": [],
+   "dblp": [
+    "93/6370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arif-merchant-dblpeaxdcje",
+   "name": "Arif Merchant",
+   "aliases": [],
+   "dblp": [
+    "40/3294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chaitan-baru",
+   "name": "Chaitan Baru",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chuck-bear-dblpdcxgcih",
+   "name": "Chuck Bear",
+   "aliases": [],
+   "dblp": [
+    "32/6287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-jacobs-dblpbgxecej",
+   "name": "Matthew Jacobs",
+   "aliases": [],
+   "dblp": [
+    "16/4249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:meikel-poess",
+   "name": "Meikel Poess",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:milind-bhandarkar-dblpbdexeafh",
+   "name": "Milind Bhandarkar",
+   "aliases": [],
+   "dblp": [
+    "134/4057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:murray-stokely-dblpjjxfbcb",
+   "name": "Murray Stokely",
+   "aliases": [],
+   "dblp": [
+    "99/5121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nga-tran",
+   "name": "Nga Tran",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raghunath-nambiar",
+   "name": "Raghunath Nambiar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:simone-brunozzi",
+   "name": "Simone Brunozzi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tilmann-rabl-dblpbaxhga",
+   "name": "Tilmann Rabl",
+   "aliases": [],
+   "dblp": [
+    "10/760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mbds2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Hierarchical merge for scalable MapReduce",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xinyu-que-dblpgaxcfdi",
+     "as_printed": "Xinyu Que"
+    },
+    {
+     "id": "name:yandong-wang-dblpfexgjcgyb",
+     "as_printed": "Yandong Wang"
+    },
+    {
+     "id": "name:cong-xu",
+     "as_printed": "Cong Xu"
+    },
+    {
+     "id": "name:weikuan-yu-dblpfaxbifj",
+     "as_printed": "Weikuan Yu"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Project Hoover: auto-scaling streaming map-reduce applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rajalakshmi-ramesh",
+     "as_printed": "Rajalakshmi Ramesh"
+    },
+    {
+     "id": "name:liting-hu-dblpbaxgegc",
+     "as_printed": "Liting Hu"
+    },
+    {
+     "id": "name:karsten-schwan-dblpsxkarstenschwan",
+     "as_printed": "Karsten Schwan"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Light-weight black-box failure detection for distributed systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiaqi-tan",
+     "as_printed": "Jiaqi Tan"
+    },
+    {
+     "id": "name:soila-kavulya-dblpcaxcaeg",
+     "as_printed": "Soila Kavulya"
+    },
+    {
+     "id": "name:rajeev-gandhi-dblpbaxdjfe",
+     "as_printed": "Rajeev Gandhi"
+    },
+    {
+     "id": "name:priya-narasimhan-dblpnxpriyanarasimhan",
+     "as_printed": "Priya Narasimhan"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Flex-KV: enabling high-performance and flexible KV systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amar-phanishayee-dblpbexihh",
+     "as_printed": "Amar Phanishayee"
+    },
+    {
+     "id": "name:david-g-andersen-dblpaxdavidgandersen",
+     "as_printed": "David G. Andersen"
+    },
+    {
+     "id": "name:himabindu-pucha-dblpjdxfagi",
+     "as_printed": "Himabindu Pucha"
+    },
+    {
+     "id": "name:anna-povzner-dblpdjxcibh",
+     "as_printed": "Anna Povzner"
+    },
+    {
+     "id": "name:wendy-belluomini-dblpaexcefb",
+     "as_printed": "Wendy Belluomini"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Experiences with workload management in splunk",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ledion-bitincka-dblpecxfic",
+     "as_printed": "Ledion Bitincka"
+    },
+    {
+     "id": "name:archana-ganapathi-dblpiixcacj",
+     "as_printed": "Archana Ganapathi"
+    },
+    {
+     "id": "name:steve-zhang-dblpgjxcfdh",
+     "as_printed": "Steve Zhang"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "invited",
+   "title": "Big data @ facebook",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aravind-menon-dblpjdxgdha",
+     "as_printed": "Aravind Menon"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "invited",
+   "title": "Challenges and lessons learned building monitoring and diagnostics tools for hadoop",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-jacobs-dblpbgxecej",
+     "as_printed": "Matthew Jacobs"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:007",
+   "edition": 1,
+   "year": 2012,
+   "kind": "invited",
+   "title": "Storage provisioning and allocation in a large cloud environment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:murray-stokely-dblpjjxfbcb",
+     "as_printed": "Murray Stokely"
+    },
+    {
+     "id": "name:arif-merchant-dblpeaxdcje",
+     "as_printed": "Arif Merchant"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:008",
+   "edition": 1,
+   "year": 2012,
+   "kind": "invited",
+   "title": "The vertica database: SQL RDBMS for managing big data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chuck-bear-dblpdcxgcih",
+     "as_printed": "Chuck Bear"
+    },
+    {
+     "id": "name:andrew-lamb",
+     "as_printed": "Andrew Lamb"
+    },
+    {
+     "id": "name:nga-tran",
+     "as_printed": "Nga Tran"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:009",
+   "edition": 1,
+   "year": 2012,
+   "kind": "invited",
+   "title": "Big data benchmarking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chaitan-baru",
+     "as_printed": "Chaitan Baru"
+    },
+    {
+     "id": "name:milind-bhandarkar-dblpbdexeafh",
+     "as_printed": "Milind Bhandarkar"
+    },
+    {
+     "id": "name:raghunath-nambiar",
+     "as_printed": "Raghunath Nambiar"
+    },
+    {
+     "id": "name:meikel-poess",
+     "as_printed": "Meikel Poess"
+    },
+    {
+     "id": "name:tilmann-rabl-dblpbaxhga",
+     "as_printed": "Tilmann Rabl"
+    }
+   ]
+  },
+  {
+   "id": "mbds2012:010",
+   "edition": 1,
+   "year": 2012,
+   "kind": "invited",
+   "title": "Big Data and NoSQL with Amazon DynamoDB",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simone-brunozzi",
+     "as_printed": "Simone Brunozzi"
+    }
+   ]
+  }
+ ]
+}
