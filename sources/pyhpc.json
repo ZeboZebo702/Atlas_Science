@@ -1,0 +1,1637 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "pyhpc",
+  "short": "PyHPC",
+  "name": "Workshop on Python for High-Performance and Scientific Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/SC_atlas",
+  "site": "https://zebozebo702.github.io/SC_atlas/pyhpc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2015,
+   "dates": "November 15, 2015",
+   "place": "Austin, Texas, USA",
+   "web": "https://dblp.org/db/conf/sc/pyhpc2015.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 2,
+   "year": 2016,
+   "dates": "November 14, 2016",
+   "place": "Salt Lake City, Utah, USA",
+   "web": "https://dblp.org/db/conf/sc/pyhpc2016.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 3,
+   "year": 2017,
+   "dates": "November 12, 2017",
+   "place": "Denver, Colorado, USA",
+   "web": "https://dblp.org/db/conf/sc/pyhpc2017.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 4,
+   "year": 2018,
+   "dates": "",
+   "place": "Dallas, Texas, USA",
+   "web": "https://sc18.supercomputing.org/proceedings/workshops/",
+   "programme": false,
+   "host": "sc"
+  },
+  {
+   "n": 5,
+   "year": 2020,
+   "dates": "",
+   "place": "online (planned for Atlanta, Georgia), USA",
+   "web": "https://sc20.supercomputing.org/proceedings/workshops/",
+   "programme": false,
+   "host": "sc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aleksandr-drozd-dblpagxbajfh",
+   "name": "Aleksandr Drozd",
+   "aliases": [],
+   "dblp": [
+    "06/10957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-gomez-iglesias-dblpfcxdjag",
+   "name": "Antonio Gómez-Iglesias",
+   "aliases": [],
+   "dblp": [
+    "52/3906"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satoshi-matsuoka-dblpfhxeege",
+   "name": "Satoshi Matsuoka",
+   "aliases": [],
+   "dblp": [
+    "57/4464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aashish-chaudhary-dblpaexjhbh",
+   "name": "Aashish Chaudhary",
+   "aliases": [],
+   "dblp": [
+    "04/9717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:achim-basermann-dblpgaxcaa",
+   "name": "Achim Basermann",
+   "aliases": [],
+   "dblp": [
+    "60/200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditi-dutta-dblpbjexgfdi",
+   "name": "Aditi Dutta",
+   "aliases": [],
+   "dblp": [
+    "194/6538"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amrey-krause-dblpjbxgchi",
+   "name": "Amrey Krause",
+   "aliases": [],
+   "dblp": [
+    "91/6278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-w-mcnabb-dblpbbxfcif",
+   "name": "Andrew W. McNabb",
+   "aliases": [],
+   "dblp": [
+    "11/5285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-gladkova-dblpcadxjegc",
+   "name": "Anna Gladkova",
+   "aliases": [],
+   "dblp": [
+    "203/9462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annalisa-barla-dblpdcxdjij",
+   "name": "Annalisa Barla",
+   "aliases": [],
+   "dblp": [
+    "32/3989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:breawn-schoun-dblpcbhxidjd",
+   "name": "Breawn Schoun",
+   "aliases": [],
+   "dblp": [
+    "217/8393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chace-ashcraft-dblpbjexgejh",
+   "name": "Chace Ashcraft",
+   "aliases": [],
+   "dblp": [
+    "194/6497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-green-dblpdgxfiji",
+   "name": "Chris Green",
+   "aliases": [],
+   "dblp": [
+    "36/5898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-harris-dblpcadxiefa",
+   "name": "Chris Harris",
+   "aliases": [],
+   "dblp": [
+    "203/8450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-kotfila-dblpbjexgeha",
+   "name": "Chris Kotfila",
+   "aliases": [],
+   "dblp": [
+    "194/6470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-lupo-dblpdgxbajih",
+   "name": "Chris Lupo",
+   "aliases": [],
+   "dblp": [
+    "36/10987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristian-ramon-cortes-dblpbjjxddcf",
+   "name": "Cristian Ramon-Cortes",
+   "aliases": [],
+   "dblp": [
+    "199/3325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:doga-gursoy-dblpifxbaffj",
+   "name": "Doga Gürsoy",
+   "aliases": [],
+   "dblp": [
+    "85/10559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-luporini-dblpdhxbafef",
+   "name": "Fabio Luporini",
+   "aliases": [],
+   "dblp": [
+    "37/10545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-tomasi-dblpbjexgehf",
+   "name": "Federico Tomasi",
+   "aliases": [],
+   "dblp": [
+    "194/6475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felippe-vieira-dblpbifxbbbc",
+   "name": "Felippe Vieira",
+   "aliases": [],
+   "dblp": [
+    "185/1112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felix-heide-dblpabxjdjg",
+   "name": "Felix Heide",
+   "aliases": [],
+   "dblp": [
+    "01/9396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-gorman-dblpaixjjjb",
+   "name": "Gerard Gorman",
+   "aliases": [],
+   "dblp": [
+    "08/9991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-j-zynda-dblpbhexebfj",
+   "name": "Gregory J. Zynda",
+   "aliases": [],
+   "dblp": [
+    "174/4159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henrik-barthels-dblpbbhxbhfj",
+   "name": "Henrik Barthels",
+   "aliases": [],
+   "dblp": [
+    "117/1759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-pachev-dblpceaxcfhf",
+   "name": "Ivan Pachev",
+   "aliases": [],
+   "dblp": [
+    "240/2575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jack-deslippe-dblpbaxbbafd",
+   "name": "Jack Deslippe",
+   "aliases": [],
+   "dblp": [
+    "10/11053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-b-kowalkowski-dblpgdxcjbf",
+   "name": "James B. Kowalkowski",
+   "aliases": [],
+   "dblp": [
+    "63/2915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-alejandro-varela-dblpbgbxaiha",
+   "name": "Javier Alejandro Varela",
+   "aliases": [],
+   "dblp": [
+    "161/0870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-conejero-dblpbbjxefbj",
+   "name": "Javier Conejero",
+   "aliases": [],
+   "dblp": [
+    "119/4519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-lund-dblpbcjxfeje",
+   "name": "Jeffrey Lund",
+   "aliases": [],
+   "dblp": [
+    "129/5494"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joachim-illmer-dblpbhexebid",
+   "name": "Joachim Illmer",
+   "aliases": [],
+   "dblp": [
+    "174/4183"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorge-ejarque-dblpcexgadi",
+   "name": "Jorge Ejarque",
+   "aliases": [],
+   "dblp": [
+    "24/6038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julian-borrill-dblpibxeebe",
+   "name": "Julian Borrill",
+   "aliases": [],
+   "dblp": [
+    "81/4414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-d-seppi-dblpddxbiif",
+   "name": "Kevin D. Seppi",
+   "aliases": [],
+   "dblp": [
+    "33/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:loren-schwiebert-dblphaxdgfd",
+   "name": "Loren Schwiebert",
+   "aliases": [],
+   "dblp": [
+    "70/3653"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:malcolm-p-atkinson-dblpaxmalcolmpatkinson",
+   "name": "Malcolm P. Atkinson",
+   "aliases": [],
+   "dblp": [
+    "a/MalcolmPAtkinson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-krebber-dblpcaaxiccg",
+   "name": "Manuel Krebber",
+   "aliases": [],
+   "dblp": [
+    "200/8226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marat-dukhan-dblpbcbxcech",
+   "name": "Marat Dukhan",
+   "aliases": [],
+   "dblp": [
+    "121/2427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-f-paterno-dblpedxcbij",
+   "name": "Marc F. Paterno",
+   "aliases": [],
+   "dblp": [
+    "43/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mateusz-bysiek-dblpbjexggdb",
+   "name": "Mateusz Bysiek",
+   "aliases": [],
+   "dblp": [
+    "194/6631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathias-louboutin-dblpbifxahah",
+   "name": "Mathias Louboutin",
+   "aliases": [],
+   "dblp": [
+    "185/0707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matt-wytock-dblpbdaxaeef",
+   "name": "Matt Wytock",
+   "aliases": [],
+   "dblp": [
+    "130/0445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-barbieri-dblpjixjife",
+   "name": "Matteo Barbieri",
+   "aliases": [],
+   "dblp": [
+    "98/9854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-w-vaughn-dblpbejxadfa",
+   "name": "Matthew W. Vaughn",
+   "aliases": [],
+   "dblp": [
+    "149/0350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehmet-m-dalkilic-dblpbgxeejj",
+   "name": "Mehmet M. Dalkilic",
+   "aliases": [],
+   "dblp": [
+    "16/4499"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:melven-rohrig-zollner-dblpbffxejfh",
+   "name": "Melven Röhrig-Zöllner",
+   "aliases": [],
+   "dblp": [
+    "155/4957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-grauer-dblpcjxhedi",
+   "name": "Michael Grauer",
+   "aliases": [],
+   "dblp": [
+    "29/7438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-lange-dblpccxbajejyb",
+   "name": "Michael Lange",
+   "aliases": [],
+   "dblp": [
+    "22/10949-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-hyung-choi-dblpacxffff",
+   "name": "Min-Hyung Choi",
+   "aliases": [],
+   "dblp": [
+    "02/5555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:navjot-kukreja-dblpbifxaejd",
+   "name": "Navjot Kukreja",
+   "aliases": [],
+   "dblp": [
+    "185/0493"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niall-gaffney-dblpeaxggji",
+   "name": "Niall Gaffney",
+   "aliases": [],
+   "dblp": [
+    "40/6698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-brown-dblpbcdxgbbhyc",
+   "name": "Nick Brown",
+   "aliases": [],
+   "dblp": [
+    "123/6117-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-hand-dblpceaxdbeb",
+   "name": "Nick Hand",
+   "aliases": [],
+   "dblp": [
+    "240/3141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norbert-wehn-dblpeixgjia",
+   "name": "Norbert Wehn",
+   "aliases": [],
+   "dblp": [
+    "48/6980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-bientinesi-dblpbxpaolobientinesi",
+   "name": "Paolo Bientinesi",
+   "aliases": [],
+   "dblp": [
+    "b/PaoloBientinesi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-o-leary-dblpbexfeeh",
+   "name": "Patrick O'Leary",
+   "aliases": [],
+   "dblp": [
+    "14/5447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paulius-kazakas-dblpbigxhjbf",
+   "name": "Paulius Kazakas",
+   "aliases": [],
+   "dblp": [
+    "186/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paulius-velesko-dblpbigxhhhi",
+   "name": "Paulius Velesko",
+   "aliases": [],
+   "dblp": [
+    "186/7778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-todd-evans-dblpbhexebfe",
+   "name": "R. Todd Evans",
+   "aliases": [],
+   "dblp": [
+    "174/4154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralf-korn-dblphgxhjdd",
+   "name": "Ralf Korn",
+   "aliases": [],
+   "dblp": [
+    "76/7933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramon-amela-dblpccixiebh",
+   "name": "Ramon Amela",
+   "aliases": [],
+   "dblp": [
+    "228/8417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reijo-keskitalo-dblpbgbxhhhg",
+   "name": "Reijo Keskitalo",
+   "aliases": [],
+   "dblp": [
+    "161/7776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-m-o-bara-dblpbdxfegj",
+   "name": "Robert M. O'Bara",
+   "aliases": [],
+   "dblp": [
+    "13/5469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rollin-c-thomas-dblpffxgdhd",
+   "name": "Rollin C. Thomas",
+   "aliases": [],
+   "dblp": [
+    "55/6373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rosa-filgueira-dblpdhxeghc",
+   "name": "Rosa Filgueira",
+   "aliases": [],
+   "dblp": [
+    "37/4672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rosa-m-badia-dblpiixjcj",
+   "name": "Rosa M. Badia",
+   "aliases": [],
+   "dblp": [
+    "88/929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ross-smith-dblpbhxgcbjyi",
+   "name": "Ross Smith",
+   "aliases": [],
+   "dblp": [
+    "17/6219-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saba-sehrish-dblpgfxhchf",
+   "name": "Saba Sehrish",
+   "aliases": [],
+   "dblp": [
+    "65/7275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuele-fiorini-dblpbfdxbgai",
+   "name": "Samuele Fiorini",
+   "aliases": [],
+   "dblp": [
+    "153/1608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sascha-desmettre-dblpbbfxgiad",
+   "name": "Sascha Desmettre",
+   "aliases": [],
+   "dblp": [
+    "115/6803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shane-transue-dblpbfexjajb",
+   "name": "Shane Transue",
+   "aliases": [],
+   "dblp": [
+    "154/9091"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-bailey-dblpjixghdg",
+   "name": "Stephen Bailey",
+   "aliases": [],
+   "dblp": [
+    "98/6736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-p-boyd-dblpbxspboyd",
+   "name": "Stephen P. Boyd",
+   "aliases": [],
+   "dblp": [
+    "b/SPBoyd"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-diamond-dblpbfdxbjib",
+   "name": "Steven Diamond",
+   "aliases": [],
+   "dblp": [
+    "153/1981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theodore-kisner-dblpeexjhah",
+   "name": "Theodore Kisner",
+   "aliases": [],
+   "dblp": [
+    "44/9707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-pandolfo-dblpbigxiajb",
+   "name": "Vincenzo Pandolfo",
+   "aliases": [],
+   "dblp": [
+    "186/8091"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:w-cyrus-proctor-dblpcaixbige",
+   "name": "W. Cyrus Proctor",
+   "aliases": [],
+   "dblp": [
+    "208/1864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wim-t-l-p-lavrijsen-dblpcfxceb",
+   "name": "Wim T. L. P. Lavrijsen",
+   "aliases": [],
+   "dblp": [
+    "25/241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-feng-dblpdaxeffayj",
+   "name": "Yu Feng",
+   "aliases": [],
+   "dblp": [
+    "30/4550-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuanzhe-li-dblpbiexeicf",
+   "name": "Yuanzhe Li",
+   "aliases": [],
+   "dblp": [
+    "184/4825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zahra-ronaghi-dblpcahxbeej",
+   "name": "Zahra Ronaghi",
+   "aliases": [],
+   "dblp": [
+    "207/1449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "pyhpc2015:000",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Python, performance, and natural language processing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aleksandr-drozd-dblpagxbajfh",
+     "as_printed": "Aleksandr Drozd"
+    },
+    {
+     "id": "name:anna-gladkova-dblpcadxjegc",
+     "as_printed": "Anna Gladkova"
+    },
+    {
+     "id": "name:satoshi-matsuoka-dblpfhxeege",
+     "as_printed": "Satoshi Matsuoka"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2015:001",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Performance and productivity of parallel python programming: a study with a CFD test case",
+   "session": "",
+   "people": [
+    {
+     "id": "name:achim-basermann-dblpgaxcaa",
+     "as_printed": "Achim Basermann"
+    },
+    {
+     "id": "name:melven-rohrig-zollner-dblpbffxejfh",
+     "as_printed": "Melven Röhrig-Zöllner"
+    },
+    {
+     "id": "name:joachim-illmer-dblpbhexebid",
+     "as_printed": "Joachim Illmer"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2015:002",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "PeachPy meets Opcodes: direct machine code generation from Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marat-dukhan-dblpbcbxcech",
+     "as_printed": "Marat Dukhan"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2015:003",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "PyTACC: HPC Python at the texas advanced computing center",
+   "session": "",
+   "people": [
+    {
+     "id": "name:r-todd-evans-dblpbhexebfe",
+     "as_printed": "R. Todd Evans"
+    },
+    {
+     "id": "name:antonio-gomez-iglesias-dblpfcxdjag",
+     "as_printed": "Antonio Gómez-Iglesias"
+    },
+    {
+     "id": "name:w-cyrus-proctor-dblpcaixbige",
+     "as_printed": "W. Cyrus Proctor"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2015:004",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Feature frequency profiles for automatic sample identification using PySpark",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gregory-j-zynda-dblpbhexebfj",
+     "as_printed": "Gregory J. Zynda"
+    },
+    {
+     "id": "name:niall-gaffney-dblpeaxggji",
+     "as_printed": "Niall Gaffney"
+    },
+    {
+     "id": "name:mehmet-m-dalkilic-dblpbgxeejj",
+     "as_printed": "Mehmet M. Dalkilic"
+    },
+    {
+     "id": "name:matthew-w-vaughn-dblpbejxadfa",
+     "as_printed": "Matthew W. Vaughn"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2015:005",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "dispel4py: a Python framework for data-intensive eScience",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amrey-krause-dblpjbxgchi",
+     "as_printed": "Amrey Krause"
+    },
+    {
+     "id": "name:rosa-filgueira-dblpdhxeghc",
+     "as_printed": "Rosa Filgueira"
+    },
+    {
+     "id": "name:malcolm-p-atkinson-dblpaxmalcolmpatkinson",
+     "as_printed": "Malcolm P. Atkinson"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2015:006",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Solving large numerical optimization problems in HPC with Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonio-gomez-iglesias-dblpfcxdjag",
+     "as_printed": "Antonio Gómez-Iglesias"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:000",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Dynamic Provisioning and Execution of HPC Workflows Using Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chris-harris-dblpcadxiefa",
+     "as_printed": "Chris Harris"
+    },
+    {
+     "id": "name:patrick-o-leary-dblpbexfeeh",
+     "as_printed": "Patrick O'Leary"
+    },
+    {
+     "id": "name:michael-grauer-dblpcjxhedi",
+     "as_printed": "Michael Grauer"
+    },
+    {
+     "id": "name:aashish-chaudhary-dblpaexjhbh",
+     "as_printed": "Aashish Chaudhary"
+    },
+    {
+     "id": "name:chris-kotfila-dblpbjexgeha",
+     "as_printed": "Chris Kotfila"
+    },
+    {
+     "id": "name:robert-m-o-bara-dblpbdxfegj",
+     "as_printed": "Robert M. O'Bara"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:001",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Migrating Legacy Fortran to Python While Retaining Fortran-Level Performance through Transpilation and Type Hints",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mateusz-bysiek-dblpbjexggdb",
+     "as_printed": "Mateusz Bysiek"
+    },
+    {
+     "id": "name:aleksandr-drozd-dblpagxbajfh",
+     "as_printed": "Aleksandr Drozd"
+    },
+    {
+     "id": "name:satoshi-matsuoka-dblpfhxeege",
+     "as_printed": "Satoshi Matsuoka"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:002",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "PALLADIO: A Parallel Framework for Robust Variable Selection in High-Dimensional Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matteo-barbieri-dblpjixjife",
+     "as_printed": "Matteo Barbieri"
+    },
+    {
+     "id": "name:samuele-fiorini-dblpbfdxbgai",
+     "as_printed": "Samuele Fiorini"
+    },
+    {
+     "id": "name:federico-tomasi-dblpbjexgehf",
+     "as_printed": "Federico Tomasi"
+    },
+    {
+     "id": "name:annalisa-barla-dblpdcxdjij",
+     "as_printed": "Annalisa Barla"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:003",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "High-Performance Python-C++ Bindings with PyPy and Cling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wim-t-l-p-lavrijsen-dblpcfxceb",
+     "as_printed": "Wim T. L. P. Lavrijsen"
+    },
+    {
+     "id": "name:aditi-dutta-dblpbjexgfdi",
+     "as_printed": "Aditi Dutta"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:004",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A New Architecture for Optimization Modeling Frameworks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matt-wytock-dblpbdaxaeef",
+     "as_printed": "Matt Wytock"
+    },
+    {
+     "id": "name:steven-diamond-dblpbfdxbjib",
+     "as_printed": "Steven Diamond"
+    },
+    {
+     "id": "name:felix-heide-dblpabxjdjg",
+     "as_printed": "Felix Heide"
+    },
+    {
+     "id": "name:stephen-p-boyd-dblpbxspboyd",
+     "as_printed": "Stephen P. Boyd"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:005",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Performance of MPI Codes Written in Python with NumPy and mpi4py",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ross-smith-dblpbhxgcbjyi",
+     "as_printed": "Ross Smith"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:006",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Boosting Python Performance on Intel Processors: A Case Study of Optimizing Music Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuanzhe-li-dblpbiexeicf",
+     "as_printed": "Yuanzhe Li"
+    },
+    {
+     "id": "name:loren-schwiebert-dblphaxdgfd",
+     "as_printed": "Loren Schwiebert"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:007",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "ePython: An Implementation of Python for the Many-Core Epiphany Co-processor",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nick-brown-dblpbcdxgbbhyc",
+     "as_printed": "Nick Brown"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:008",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Devito: Towards a Generic Finite Difference DSL Using Symbolic Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-lange-dblpccxbajejyb",
+     "as_printed": "Michael Lange"
+    },
+    {
+     "id": "name:navjot-kukreja-dblpbifxaejd",
+     "as_printed": "Navjot Kukreja"
+    },
+    {
+     "id": "name:mathias-louboutin-dblpbifxahah",
+     "as_printed": "Mathias Louboutin"
+    },
+    {
+     "id": "name:fabio-luporini-dblpdhxbafef",
+     "as_printed": "Fabio Luporini"
+    },
+    {
+     "id": "name:felippe-vieira-dblpbifxbbbc",
+     "as_printed": "Felippe Vieira"
+    },
+    {
+     "id": "name:vincenzo-pandolfo-dblpbigxiajb",
+     "as_printed": "Vincenzo Pandolfo"
+    },
+    {
+     "id": "name:paulius-velesko-dblpbigxhhhi",
+     "as_printed": "Paulius Velesko"
+    },
+    {
+     "id": "name:paulius-kazakas-dblpbigxhjbf",
+     "as_printed": "Paulius Kazakas"
+    },
+    {
+     "id": "name:gerard-gorman-dblpaixjjjb",
+     "as_printed": "Gerard Gorman"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2016:009",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Mrs: High Performance MapReduce for Iterative and Asynchronous Algorithms in Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeffrey-lund-dblpbcjxfeje",
+     "as_printed": "Jeffrey Lund"
+    },
+    {
+     "id": "name:chace-ashcraft-dblpbjexgejh",
+     "as_printed": "Chace Ashcraft"
+    },
+    {
+     "id": "name:andrew-w-mcnabb-dblpbbxfcif",
+     "as_printed": "Andrew W. McNabb"
+    },
+    {
+     "id": "name:kevin-d-seppi-dblpddxbiif",
+     "as_printed": "Kevin D. Seppi"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:000",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Enabling Python to execute efficiently in heterogeneous distributed infrastructures with PyCOMPSs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ramon-amela-dblpccixiebh",
+     "as_printed": "Ramon Amela"
+    },
+    {
+     "id": "name:cristian-ramon-cortes-dblpbjjxddcf",
+     "as_printed": "Cristian Ramon-Cortes"
+    },
+    {
+     "id": "name:jorge-ejarque-dblpcexgadi",
+     "as_printed": "Jorge Ejarque"
+    },
+    {
+     "id": "name:javier-conejero-dblpbbjxefbj",
+     "as_printed": "Javier Conejero"
+    },
+    {
+     "id": "name:rosa-m-badia-dblpiixjcj",
+     "as_printed": "Rosa M. Badia"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:001",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Efficient Pattern Matching in Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manuel-krebber-dblpcaaxiccg",
+     "as_printed": "Manuel Krebber"
+    },
+    {
+     "id": "name:henrik-barthels-dblpbbhxbhfj",
+     "as_printed": "Henrik Barthels"
+    },
+    {
+     "id": "name:paolo-bientinesi-dblpbxpaolobientinesi",
+     "as_printed": "Paolo Bientinesi"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:002",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Real-Time Financial Risk Measurement of Dynamic Complex Portfolios with Python and PyOpenCL",
+   "session": "",
+   "people": [
+    {
+     "id": "name:javier-alejandro-varela-dblpbgbxaiha",
+     "as_printed": "Javier Alejandro Varela"
+    },
+    {
+     "id": "name:norbert-wehn-dblpeixgjia",
+     "as_printed": "Norbert Wehn"
+    },
+    {
+     "id": "name:sascha-desmettre-dblpbbfxgiad",
+     "as_printed": "Sascha Desmettre"
+    },
+    {
+     "id": "name:ralf-korn-dblphgxhjdd",
+     "as_printed": "Ralf Korn"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:003",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Python in the NERSC Exascale Science Applications Program for Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zahra-ronaghi-dblpcahxbeej",
+     "as_printed": "Zahra Ronaghi"
+    },
+    {
+     "id": "name:rollin-c-thomas-dblpffxgdhd",
+     "as_printed": "Rollin C. Thomas"
+    },
+    {
+     "id": "name:jack-deslippe-dblpbaxbbafd",
+     "as_printed": "Jack Deslippe"
+    },
+    {
+     "id": "name:stephen-bailey-dblpjixghdg",
+     "as_printed": "Stephen Bailey"
+    },
+    {
+     "id": "name:doga-gursoy-dblpifxbaffj",
+     "as_printed": "Doga Gürsoy"
+    },
+    {
+     "id": "name:theodore-kisner-dblpeexjhah",
+     "as_printed": "Theodore Kisner"
+    },
+    {
+     "id": "name:reijo-keskitalo-dblpbgbxhhhg",
+     "as_printed": "Reijo Keskitalo"
+    },
+    {
+     "id": "name:julian-borrill-dblpibxeebe",
+     "as_printed": "Julian Borrill"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:004",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Real-time Thermal Medium-based Breathing Analysis with Python",
+   "session": "",
+   "people": [
+    {
+     "id": "name:breawn-schoun-dblpcbhxidjd",
+     "as_printed": "Breawn Schoun"
+    },
+    {
+     "id": "name:shane-transue-dblpbfexjajb",
+     "as_printed": "Shane Transue"
+    },
+    {
+     "id": "name:min-hyung-choi-dblpacxffff",
+     "as_printed": "Min-Hyung Choi"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:005",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "GPUMap: A Transparently GPU-accelerated Python Map Function",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ivan-pachev-dblpceaxcfhf",
+     "as_printed": "Ivan Pachev"
+    },
+    {
+     "id": "name:chris-lupo-dblpdgxbajih",
+     "as_printed": "Chris Lupo"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:006",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "nbodykit: A Python Toolkit for Cosmology Simulations and Data Analysis on Parallel HPC Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nick-hand-dblpceaxdbeb",
+     "as_printed": "Nick Hand"
+    },
+    {
+     "id": "name:yu-feng-dblpdaxeffayj",
+     "as_printed": "Yu Feng"
+    }
+   ]
+  },
+  {
+   "id": "pyhpc2017:007",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Python and HPC for High Energy Physics Data Analyses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saba-sehrish-dblpgfxhchf",
+     "as_printed": "Saba Sehrish"
+    },
+    {
+     "id": "name:james-b-kowalkowski-dblpgdxcjbf",
+     "as_printed": "James B. Kowalkowski"
+    },
+    {
+     "id": "name:marc-f-paterno-dblpedxcbij",
+     "as_printed": "Marc F. Paterno"
+    },
+    {
+     "id": "name:chris-green-dblpdgxfiji",
+     "as_printed": "Chris Green"
+    }
+   ]
+  }
+ ]
+}

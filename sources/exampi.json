@@ -1,0 +1,2382 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "exampi",
+  "short": "ExaMPI",
+  "name": "Workshop on Exascale MPI",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/SC_atlas",
+  "site": "https://zebozebo702.github.io/SC_atlas/exampi/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "November 16-21, 2014",
+   "place": "New Orleans, Louisiana, USA",
+   "web": "https://dblp.org/db/conf/sc/exampi2014.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "November 15, 2015",
+   "place": "Austin, Texas, USA",
+   "web": "https://dblp.org/db/conf/sc/exampi2015.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 3,
+   "year": 2018,
+   "dates": "",
+   "place": "Dallas, Texas, USA",
+   "web": "https://sc18.supercomputing.org/proceedings/workshops/",
+   "programme": false,
+   "host": "sc"
+  },
+  {
+   "n": 4,
+   "year": 2019,
+   "dates": "",
+   "place": "Denver, Colorado, USA",
+   "web": "https://sc19.supercomputing.org/proceedings/workshops/",
+   "programme": false,
+   "host": "sc"
+  },
+  {
+   "n": 5,
+   "year": 2020,
+   "dates": "November 13, 2020",
+   "place": "online (planned for Atlanta, Georgia), USA",
+   "web": "https://dblp.org/db/conf/sc/exampi2020.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 6,
+   "year": 2021,
+   "dates": "",
+   "place": "St. Louis, Missouri, USA",
+   "web": "https://sc21.supercomputing.org/proceedings/workshops/",
+   "programme": false,
+   "host": "sc"
+  },
+  {
+   "n": 7,
+   "year": 2022,
+   "dates": "",
+   "place": "Dallas, Texas, USA",
+   "web": "https://sc22.supercomputing.org/proceedings/workshops/",
+   "programme": false,
+   "host": "sc"
+  },
+  {
+   "n": 8,
+   "year": 2023,
+   "dates": "November 12-17, 2023",
+   "place": "Denver, Colorado, USA",
+   "web": "https://dblp.org/db/conf/sc/sc2023w.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 9,
+   "year": 2024,
+   "dates": "November 17-22, 2024",
+   "place": "Atlanta, Georgia, USA",
+   "web": "https://dblp.org/db/conf/sc/sc2024w.html",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 10,
+   "year": 2025,
+   "dates": "November 16-21, 2025",
+   "place": "St. Louis, Missouri, USA",
+   "web": "https://dblp.org/db/conf/sc/sc2025w.html",
+   "programme": true,
+   "host": "sc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ryan-e-grant-dblpfbxgaag",
+   "name": "Ryan E. Grant",
+   "aliases": [],
+   "dblp": [
+    "51/6006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-skjellum-dblpeaxgffi",
+   "name": "Anthony Skjellum",
+   "aliases": [],
+   "dblp": [
+    "40/6558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:howard-pritchard-dblpaexbabag",
+   "name": "Howard Pritchard",
+   "aliases": [],
+   "dblp": [
+    "04/10106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ken-raffenetti-dblpbfaxjjba",
+   "name": "Ken Raffenetti",
+   "aliases": [
+    "Kenneth Raffenetti"
+   ],
+   "dblp": [
+    "150/9910"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-g-f-dosanjh-dblpbcbxbiii",
+   "name": "Matthew G. F. Dosanjh",
+   "aliases": [],
+   "dblp": [
+    "121/1888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:whit-schonbein-dblpbbhxbghb",
+   "name": "Whit Schonbein",
+   "aliases": [],
+   "dblp": [
+    "117/1671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmad-afsahi-dblpbbxbbbc",
+   "name": "Ahmad Afsahi",
+   "aliases": [],
+   "dblp": [
+    "11/1112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amanda-bienz-dblpbhdxfbdd",
+   "name": "Amanda Bienz",
+   "aliases": [],
+   "dblp": [
+    "173/5133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-hossein-sojoodi-dblpcifxgcha",
+   "name": "Amir Hossein Sojoodi",
+   "aliases": [],
+   "dblp": [
+    "285/6270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-vardas-dblpchhxdcja",
+   "name": "Ioannis Vardas",
+   "aliases": [],
+   "dblp": [
+    "277/3290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jake-tronge-dblpdbbxijae",
+   "name": "Jake Tronge",
+   "aliases": [],
+   "dblp": [
+    "311/8904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jesper-larsson-traff-dblptxjltraff",
+   "name": "Jesper Larsson Träff",
+   "aliases": [],
+   "dblp": [
+    "t/JLTraff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-schuchart-dblpcdxihha",
+   "name": "Joseph Schuchart",
+   "aliases": [],
+   "dblp": [
+    "23/8770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-t-pedretti-dblpjbxbcie",
+   "name": "Kevin T. Pedretti",
+   "aliases": [],
+   "dblp": [
+    "91/1284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-g-bridges-dblpjhxdghh",
+   "name": "Patrick G. Bridges",
+   "aliases": [],
+   "dblp": [
+    "97/3677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavan-balaji-dblphaxcejb",
+   "name": "Pavan Balaji",
+   "aliases": [],
+   "dblp": [
+    "70/2491"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-latham-dblpejxcdif",
+   "name": "Robert Latham",
+   "aliases": [],
+   "dblp": [
+    "49/2385"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ron-brightwell-dblphixged",
+   "name": "Ron Brightwell",
+   "aliases": [],
+   "dblp": [
+    "78/643"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sascha-hunold-dblphxsaschahunold",
+   "name": "Sascha Hunold",
+   "aliases": [],
+   "dblp": [
+    "h/SaschaHunold"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-l-olivier-dblpcaxcgbj",
+   "name": "Stephen L. Olivier",
+   "aliases": [],
+   "dblp": [
+    "20/2619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiro-hayashi-dblpbjxdffa",
+   "name": "Akihiro Hayashi",
+   "aliases": [],
+   "dblp": [
+    "19/3550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-invernizzi-dblpbgexeghc",
+   "name": "Alberto Invernizzi",
+   "aliases": [],
+   "dblp": [
+    "164/4672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-farazdaghi-dblpebexebcf",
+   "name": "Ali Farazdaghi",
+   "aliases": [],
+   "dblp": [
+    "414/4125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amin-hassani-dblpbdexdbfe",
+   "name": "Amin Hassani",
+   "aliases": [],
+   "dblp": [
+    "134/3154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-raoofy-dblpbijxbccj",
+   "name": "Amir Raoofy",
+   "aliases": [],
+   "dblp": [
+    "189/1229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-schafer-dblphixdideyg",
+   "name": "Andreas Schäfer",
+   "aliases": [],
+   "dblp": [
+    "78/3834-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ann-c-gentile-dblpfjxdjjd",
+   "name": "Ann C. Gentile",
+   "aliases": [],
+   "dblp": [
+    "59/3993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atsushi-hori-dblpibxhabh",
+   "name": "Atsushi Hori",
+   "aliases": [],
+   "dblp": [
+    "81/7017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:auriane-reverdell-dblpchjxedib",
+   "name": "Auriane Reverdell",
+   "aliases": [],
+   "dblp": [
+    "279/4381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balazs-gerofi-dblpjcxbaacd",
+   "name": "Balazs Gerofi",
+   "aliases": [],
+   "dblp": [
+    "92/10023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bharath-ramesh-dblpcfixhbgh",
+   "name": "Bharath Ramesh",
+   "aliases": [],
+   "dblp": [
+    "258/7167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-niethammer-dblpjexbaggj",
+   "name": "Christoph Niethammer",
+   "aliases": [],
+   "dblp": [
+    "94/10669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:courtenay-t-vaughan-dblphjxhijb",
+   "name": "Courtenay T. Vaughan",
+   "aliases": [],
+   "dblp": [
+    "79/7891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-j-holmes-dblpbhjxhjfg",
+   "name": "Daniel J. Holmes",
+   "aliases": [],
+   "dblp": [
+    "179/7956"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-debonis-dblpbexfdhc",
+   "name": "David Debonis",
+   "aliases": [],
+   "dblp": [
+    "14/5372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:derek-schafer-dblpcejxfgid",
+   "name": "Derek Schafer",
+   "aliases": [],
+   "dblp": [
+    "249/5683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dhabaleswar-k-panda-dblppxdhabaleswarkpanda",
+   "name": "Dhabaleswar K. Panda",
+   "aliases": [],
+   "dblp": [
+    "p/DhabaleswarKPanda"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donald-a-kruse-dblpdgaxdbhj",
+   "name": "Donald A. Kruse",
+   "aliases": [],
+   "dblp": [
+    "360/3179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dylan-t-stark-dblpbfhxgdie",
+   "name": "Dylan T. Stark",
+   "aliases": [],
+   "dblp": [
+    "157/6384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edgar-a-leon-dblpeexgaah",
+   "name": "Edgar A. León",
+   "aliases": [],
+   "dblp": [
+    "44/6007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ehab-saleh-dblpdffxbaah",
+   "name": "Ehab Saleh",
+   "aliases": [],
+   "dblp": [
+    "355/1007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erwin-laure-dblpbfxecca",
+   "name": "Erwin Laure",
+   "aliases": [],
+   "dblp": [
+    "15/4220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerald-collom-dblpcdixjjja",
+   "name": "Gerald Collom",
+   "aliases": [],
+   "dblp": [
+    "238/9990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gil-bloch-dblpjjxcgaj",
+   "name": "Gil Bloch",
+   "aliases": [],
+   "dblp": [
+    "99/2609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hamed-sharifian-dblpdjaxbhbe",
+   "name": "Hamed Sharifian",
+   "aliases": [],
+   "dblp": [
+    "390/1714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hari-subramoni-dblpgfxbjfi",
+   "name": "Hari Subramoni",
+   "aliases": [],
+   "dblp": [
+    "65/1958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hui-zhou-dblpffxbidcybc",
+   "name": "Hui Zhou",
+   "aliases": [],
+   "dblp": [
+    "55/1832-12"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-karlin-dblpahxeaic",
+   "name": "Ian Karlin",
+   "aliases": [],
+   "dblp": [
+    "07/4082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ignacio-laguna-dblphixfdac",
+   "name": "Ignacio Laguna",
+   "aliases": [],
+   "dblp": [
+    "78/5302"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iker-martin-alvarez-dblpdadxiaje",
+   "name": "Iker Martín-Álvarez",
+   "aliases": [],
+   "dblp": [
+    "303/8094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivy-bo-peng-dblpbgfxaaid",
+   "name": "Ivy Bo Peng",
+   "aliases": [],
+   "dblp": [
+    "165/0083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-j-vegas-olmos-dblpcbxdcea",
+   "name": "J. J. Vegas Olmos",
+   "aliases": [],
+   "dblp": [
+    "21/3240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jackson-r-mayo-dblpjbxbaf",
+   "name": "Jackson R. Mayo",
+   "aliases": [],
+   "dblp": [
+    "91/105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jackson-wesley-dblpecbxcice",
+   "name": "Jackson Wesley",
+   "aliases": [],
+   "dblp": [
+    "421/2824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jahanzeb-maqbool-hashmi-dblpbjexbdje",
+   "name": "Jahanzeb Maqbool Hashmi",
+   "aliases": [],
+   "dblp": [
+    "194/1394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-buford-white-dblpecbxcgeb",
+   "name": "James Buford White",
+   "aliases": [],
+   "dblp": [
+    "421/2641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-ciesko-dblpbddxdhdf",
+   "name": "Jan Ciesko",
+   "aliases": [],
+   "dblp": [
+    "133/3735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-r-stewart-dblpdjfxbgah",
+   "name": "Jason R. Stewart",
+   "aliases": [],
+   "dblp": [
+    "395/1607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeff-r-hammond-dblpeaxbabaf",
+   "name": "Jeff R. Hammond",
+   "aliases": [],
+   "dblp": [
+    "40/10105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeronimo-sanchez-garcia-dblpdjfxdafb",
+   "name": "Jerónimo Sánchez García",
+   "aliases": [],
+   "dblp": [
+    "395/3051"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-biddiscombe-dblpgbxdedj",
+   "name": "John Biddiscombe",
+   "aliases": [],
+   "dblp": [
+    "61/3439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-lifflander-dblpgaxbahgb",
+   "name": "Jonathan Lifflander",
+   "aliases": [],
+   "dblp": [
+    "60/10761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josef-weidendorfer-dblpbaxbbfc",
+   "name": "Josef Weidendorfer",
+   "aliases": [],
+   "dblp": [
+    "10/1152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-ignacio-aliaga-dblpcjxfcbi",
+   "name": "José Ignacio Aliaga",
+   "aliases": [],
+   "dblp": [
+    "29/5218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathryn-mohror-dblpafxhhc",
+   "name": "Kathryn Mohror",
+   "aliases": [],
+   "dblp": [
+    "05/772"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaushik-kandadi-suresh-dblpcfixhebd",
+   "name": "Kaushik Kandadi Suresh",
+   "aliases": [],
+   "dblp": [
+    "258/7413"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keita-teranishi-dblpfjxjbd",
+   "name": "Keita Teranishi",
+   "aliases": [],
+   "dblp": [
+    "59/913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lisandro-dalcin-dblpagxegcg",
+   "name": "Lisandro Dalcín",
+   "aliases": [],
+   "dblp": [
+    "06/4626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manjunath-gorentla-venkata-dblpffxgahg",
+   "name": "Manjunath Gorentla Venkata",
+   "aliases": [],
+   "dblp": [
+    "55/6076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maribel-castillo-dblpcxmaribelcastillo",
+   "name": "Maribel Castillo",
+   "aliases": [],
+   "dblp": [
+    "c/MaribelCastillo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-bull-dblpgexdce",
+   "name": "Mark Bull",
+   "aliases": [],
+   "dblp": [
+    "64/324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masamichi-takagi-dblpajxcefa",
+   "name": "Masamichi Takagi",
+   "aliases": [],
+   "dblp": [
+    "09/2450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-whitlock-dblpbeexigad",
+   "name": "Matthew Whitlock",
+   "aliases": [],
+   "dblp": [
+    "144/8603"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:max-grossman-dblpchxhebb",
+   "name": "Max Grossman",
+   "aliases": [],
+   "dblp": [
+    "27/7411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikael-simberg-dblpchjxeeic",
+   "name": "Mikael Simberg",
+   "aliases": [],
+   "dblp": [
+    "279/4482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mike-sohner-dblpecbxciej",
+   "name": "Mike Söhner",
+   "aliases": [],
+   "dblp": [
+    "421/2849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-akbari-dblpahxhcbc",
+   "name": "Mohammad Akbari",
+   "aliases": [],
+   "dblp": [
+    "07/7212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammadreza-bayatpour-dblpbjbxdaii",
+   "name": "Mohammadreza Bayatpour",
+   "aliases": [],
+   "dblp": [
+    "191/3088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-hanford-dblpbfcxfifg",
+   "name": "Nathan Hanford",
+   "aliases": [],
+   "dblp": [
+    "152/5856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nawrin-sultana-dblpbhjxifie",
+   "name": "Nawrin Sultana",
+   "aliases": [],
+   "dblp": [
+    "179/8584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-sarkauskas-dblpcfixheda",
+   "name": "Nick Sarkauskas",
+   "aliases": [],
+   "dblp": [
+    "258/7430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-m-morales-dblpdicxeaga",
+   "name": "Nicolas M. Morales",
+   "aliases": [],
+   "dblp": [
+    "382/4060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicole-lemaster-slattengren-dblpbfbxebbe",
+   "name": "Nicole Lemaster Slattengren",
+   "aliases": [],
+   "dblp": [
+    "151/4114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-evans-dblpbgxbabbi",
+   "name": "Noah Evans",
+   "aliases": [],
+   "dblp": [
+    "16/10118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norio-yamaguchi-dblpegxedae",
+   "name": "Norio Yamaguchi",
+   "aliases": [],
+   "dblp": [
+    "46/4304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-stickney-dblpbcdxaijf",
+   "name": "Paul Stickney",
+   "aliases": [],
+   "dblp": [
+    "123/0895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:phil-miller-dblpcbxbabac",
+   "name": "Phil Miller",
+   "aliases": [],
+   "dblp": [
+    "21/10102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippe-p-pebay-dblpdjxdjdg",
+   "name": "Philippe P. Pébaÿ",
+   "aliases": [],
+   "dblp": [
+    "39/3936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippe-swartvagher-dblpchcxhcfa",
+   "name": "Philippe Swartvagher",
+   "aliases": [],
+   "dblp": [
+    "272/7250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:purushotham-v-bangalore-dblpdjxcaga",
+   "name": "Purushotham V. Bangalore",
+   "aliases": [],
+   "dblp": [
+    "39/2060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raffaele-solca-dblpbbhxdfee",
+   "name": "Raffaele Solcà",
+   "aliases": [],
+   "dblp": [
+    "117/3544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajeev-thakur-dblpbjxfdfb",
+   "name": "Rajeev Thakur",
+   "aliases": [],
+   "dblp": [
+    "19/5351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramesh-pankajakshan-dblpccjxhbbh",
+   "name": "Ramesh Pankajakshan",
+   "aliases": [],
+   "dblp": [
+    "229/7117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rami-nudelman-dblpdigxcbdd",
+   "name": "Rami Nudelman",
+   "aliases": [],
+   "dblp": [
+    "386/2133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-f-barrett-dblpddxehje",
+   "name": "Richard F. Barrett",
+   "aliases": [],
+   "dblp": [
+    "33/4794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rocco-meli-dblpchdxjdaj",
+   "name": "Rocco Meli",
+   "aliases": [],
+   "dblp": [
+    "273/9309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruipeng-li-dblpadxgjcf",
+   "name": "Ruipeng Li",
+   "aliases": [],
+   "dblp": [
+    "03/6925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salvatore-di-girolamo-dblpbgfxhdac",
+   "name": "Salvatore Di Girolamo",
+   "aliases": [],
+   "dblp": [
+    "165/7302"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-levy-dblpbdcxbhbd",
+   "name": "Scott Levy",
+   "aliases": [],
+   "dblp": [
+    "132/1713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seonmyeong-bak-dblpbegxefgg",
+   "name": "Seonmyeong Bak",
+   "aliases": [],
+   "dblp": [
+    "146/4566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-iserte-dblpbbixheid",
+   "name": "Sergio Iserte",
+   "aliases": [],
+   "dblp": [
+    "118/7483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shane-farmer-dblpbhfxgidj",
+   "name": "Shane Farmer",
+   "aliases": [],
+   "dblp": [
+    "175/6839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shannon-gayle-kinkead-dblpecbxcefc",
+   "name": "Shannon Gayle Kinkead",
+   "aliases": [],
+   "dblp": [
+    "421/2452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shintaro-iwasaki-dblpbifxaced",
+   "name": "Shintaro Iwasaki",
+   "aliases": [],
+   "dblp": [
+    "185/0243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sokol-kosta-dblpcbxjaag",
+   "name": "Sokol Kosta",
+   "aliases": [],
+   "dblp": [
+    "21/9006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sri-raj-paul-dblpbhdxejgg",
+   "name": "Sri Raj Paul",
+   "aliases": [],
+   "dblp": [
+    "173/4966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-markidis-dblpcfxcaga",
+   "name": "Stefano Markidis",
+   "aliases": [],
+   "dblp": [
+    "25/2060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-erbesdobler-dblpecbxchfa",
+   "name": "Thomas Erbesdobler",
+   "aliases": [],
+   "dblp": [
+    "421/2750"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-hoefler-dblpbgxdigj",
+   "name": "Torsten Hoefler",
+   "aliases": [],
+   "dblp": [
+    "16/3869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vishwanath-venkatesan-dblphbxiedb",
+   "name": "Vishwanath Venkatesan",
+   "aliases": [],
+   "dblp": [
+    "71/8431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-sarkar-dblpsxviveksarkar",
+   "name": "Vivek Sarkar",
+   "aliases": [],
+   "dblp": [
+    "s/VivekSarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wesley-bland-dblpcexeaff",
+   "name": "Wesley Bland",
+   "aliases": [],
+   "dblp": [
+    "24/4055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanfei-guo-dblpbbhxijfh",
+   "name": "Yanfei Guo",
+   "aliases": [],
+   "dblp": [
+    "117/8957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiltan-hassan-temucin-dblpdadxeegb",
+   "name": "Yiltan Hassan Temuçin",
+   "aliases": [],
+   "dblp": [
+    "303/4461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yutaka-ishikawa-dblpjhxgcbh",
+   "name": "Yutaka Ishikawa",
+   "aliases": [],
+   "dblp": [
+    "97/6217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "exampi2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "To INT_MAX... and beyond!: exploring large-count support in MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeff-r-hammond-dblpeaxbabaf",
+     "as_printed": "Jeff R. Hammond"
+    },
+    {
+     "id": "name:andreas-schafer-dblphixdideyg",
+     "as_printed": "Andreas Schäfer"
+    },
+    {
+     "id": "name:robert-latham-dblpejxcdif",
+     "as_printed": "Robert Latham"
+    }
+   ]
+  },
+  {
+   "id": "exampi2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Early experiences co-scheduling work and communication tasks for hybrid MPI+X applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dylan-t-stark-dblpbfhxgdie",
+     "as_printed": "Dylan T. Stark"
+    },
+    {
+     "id": "name:richard-f-barrett-dblpddxehje",
+     "as_printed": "Richard F. Barrett"
+    },
+    {
+     "id": "name:ryan-e-grant-dblpfbxgaag",
+     "as_printed": "Ryan E. Grant"
+    },
+    {
+     "id": "name:stephen-l-olivier-dblpcaxcgbj",
+     "as_printed": "Stephen L. Olivier"
+    },
+    {
+     "id": "name:kevin-t-pedretti-dblpjbxbcie",
+     "as_printed": "Kevin T. Pedretti"
+    },
+    {
+     "id": "name:courtenay-t-vaughan-dblphjxhijb",
+     "as_printed": "Courtenay T. Vaughan"
+    }
+   ]
+  },
+  {
+   "id": "exampi2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Simplifying the recovery model of user-level failure mitigation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wesley-bland-dblpcexeaff",
+     "as_printed": "Wesley Bland"
+    },
+    {
+     "id": "name:ken-raffenetti-dblpbfaxjjba",
+     "as_printed": "Kenneth Raffenetti"
+    },
+    {
+     "id": "name:pavan-balaji-dblphaxcejb",
+     "as_printed": "Pavan Balaji"
+    }
+   ]
+  },
+  {
+   "id": "exampi2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Practical resilient cases for FA-MPI, a transactional fault-tolerant MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amin-hassani-dblpbdexdbfe",
+     "as_printed": "Amin Hassani"
+    },
+    {
+     "id": "name:anthony-skjellum-dblpeaxgffi",
+     "as_printed": "Anthony Skjellum"
+    },
+    {
+     "id": "name:purushotham-v-bangalore-dblpdjxcaga",
+     "as_printed": "Purushotham V. Bangalore"
+    },
+    {
+     "id": "name:ron-brightwell-dblphixged",
+     "as_printed": "Ron Brightwell"
+    }
+   ]
+  },
+  {
+   "id": "exampi2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A data streaming model in MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ivy-bo-peng-dblpbgfxaaid",
+     "as_printed": "Ivy Bo Peng"
+    },
+    {
+     "id": "name:stefano-markidis-dblpcfxcaga",
+     "as_printed": "Stefano Markidis"
+    },
+    {
+     "id": "name:erwin-laure-dblpbfxecca",
+     "as_printed": "Erwin Laure"
+    },
+    {
+     "id": "name:daniel-j-holmes-dblpbhjxhjfg",
+     "as_printed": "Daniel J. Holmes"
+    },
+    {
+     "id": "name:mark-bull-dblpgexdce",
+     "as_printed": "Mark Bull"
+    }
+   ]
+  },
+  {
+   "id": "exampi2015:002",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Adaptive transport service selection for MPI with InfiniBand network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masamichi-takagi-dblpajxcefa",
+     "as_printed": "Masamichi Takagi"
+    },
+    {
+     "id": "name:norio-yamaguchi-dblpegxedae",
+     "as_printed": "Norio Yamaguchi"
+    },
+    {
+     "id": "name:balazs-gerofi-dblpjcxbaacd",
+     "as_printed": "Balazs Gerofi"
+    },
+    {
+     "id": "name:atsushi-hori-dblpibxhabh",
+     "as_printed": "Atsushi Hori"
+    },
+    {
+     "id": "name:yutaka-ishikawa-dblpjhxgcbh",
+     "as_printed": "Yutaka Ishikawa"
+    }
+   ]
+  },
+  {
+   "id": "exampi2015:003",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Overtime: a tool for analyzing performance variation due to network interference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryan-e-grant-dblpfbxgaag",
+     "as_printed": "Ryan E. Grant"
+    },
+    {
+     "id": "name:kevin-t-pedretti-dblpjbxbcie",
+     "as_printed": "Kevin T. Pedretti"
+    },
+    {
+     "id": "name:ann-c-gentile-dblpfjxdjjd",
+     "as_printed": "Ann C. Gentile"
+    }
+   ]
+  },
+  {
+   "id": "exampi2015:004",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Preparing for exascale: modeling MPI for many-core systems using fine-grain queues",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patrick-g-bridges-dblpjhxdghh",
+     "as_printed": "Patrick G. Bridges"
+    },
+    {
+     "id": "name:matthew-g-f-dosanjh-dblpbcbxbiii",
+     "as_printed": "Matthew G. F. Dosanjh"
+    },
+    {
+     "id": "name:ryan-e-grant-dblpfbxgaag",
+     "as_printed": "Ryan E. Grant"
+    },
+    {
+     "id": "name:anthony-skjellum-dblpeaxgffi",
+     "as_printed": "Anthony Skjellum"
+    },
+    {
+     "id": "name:shane-farmer-dblpbhfxgidj",
+     "as_printed": "Shane Farmer"
+    },
+    {
+     "id": "name:ron-brightwell-dblphixged",
+     "as_printed": "Ron Brightwell"
+    }
+   ]
+  },
+  {
+   "id": "exampi2020:000",
+   "edition": 5,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Challenges of GPU-aware Communication in MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathan-hanford-dblpbfcxfifg",
+     "as_printed": "Nathan Hanford"
+    },
+    {
+     "id": "name:ramesh-pankajakshan-dblpccjxhbbh",
+     "as_printed": "Ramesh Pankajakshan"
+    },
+    {
+     "id": "name:edgar-a-leon-dblpeexgaah",
+     "as_printed": "Edgar A. León"
+    },
+    {
+     "id": "name:ian-karlin-dblpahxeaic",
+     "as_printed": "Ian Karlin"
+    }
+   ]
+  },
+  {
+   "id": "exampi2020:001",
+   "edition": 5,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Scalable MPI Collectives using SHARP: Large Scale Performance Evaluation on the TACC Frontera System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bharath-ramesh-dblpcfixhbgh",
+     "as_printed": "Bharath Ramesh"
+    },
+    {
+     "id": "name:kaushik-kandadi-suresh-dblpcfixhebd",
+     "as_printed": "Kaushik Kandadi Suresh"
+    },
+    {
+     "id": "name:nick-sarkauskas-dblpcfixheda",
+     "as_printed": "Nick Sarkauskas"
+    },
+    {
+     "id": "name:mohammadreza-bayatpour-dblpbjbxdaii",
+     "as_printed": "Mohammadreza Bayatpour"
+    },
+    {
+     "id": "name:jahanzeb-maqbool-hashmi-dblpbjexbdje",
+     "as_printed": "Jahanzeb Maqbool Hashmi"
+    },
+    {
+     "id": "name:hari-subramoni-dblpgfxbjfi",
+     "as_printed": "Hari Subramoni"
+    },
+    {
+     "id": "name:dhabaleswar-k-panda-dblppxdhabaleswarkpanda",
+     "as_printed": "Dhabaleswar K. Panda"
+    }
+   ]
+  },
+  {
+   "id": "exampi2020:002",
+   "edition": 5,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Implementing Flexible Threading Support in Open MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:noah-evans-dblpbgxbabbi",
+     "as_printed": "Noah Evans"
+    },
+    {
+     "id": "name:jan-ciesko-dblpbddxdhdf",
+     "as_printed": "Jan Ciesko"
+    },
+    {
+     "id": "name:stephen-l-olivier-dblpcaxcgbj",
+     "as_printed": "Stephen L. Olivier"
+    },
+    {
+     "id": "name:howard-pritchard-dblpaexbabag",
+     "as_printed": "Howard Pritchard"
+    },
+    {
+     "id": "name:shintaro-iwasaki-dblpbifxaced",
+     "as_printed": "Shintaro Iwasaki"
+    },
+    {
+     "id": "name:ken-raffenetti-dblpbfaxjjba",
+     "as_printed": "Ken Raffenetti"
+    },
+    {
+     "id": "name:pavan-balaji-dblphaxcejb",
+     "as_printed": "Pavan Balaji"
+    }
+   ]
+  },
+  {
+   "id": "exampi2020:003",
+   "edition": 5,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Design and Implementation Techniques for an MPI-Oriented AMT Runtime",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonathan-lifflander-dblpgaxbahgb",
+     "as_printed": "Jonathan Lifflander"
+    },
+    {
+     "id": "name:phil-miller-dblpcbxbabac",
+     "as_printed": "Phil Miller"
+    },
+    {
+     "id": "name:nicole-lemaster-slattengren-dblpbfbxebbe",
+     "as_printed": "Nicole Lemaster Slattengren"
+    },
+    {
+     "id": "name:nicolas-m-morales-dblpdicxeaga",
+     "as_printed": "Nicolas M. Morales"
+    },
+    {
+     "id": "name:paul-stickney-dblpbcdxaijf",
+     "as_printed": "Paul Stickney"
+    },
+    {
+     "id": "name:philippe-p-pebay-dblpdjxdjdg",
+     "as_printed": "Philippe P. Pébaÿ"
+    }
+   ]
+  },
+  {
+   "id": "exampi2020:004",
+   "edition": 5,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Integrating Inter-Node Communication with a Resilient Asynchronous Many-Task Runtime System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sri-raj-paul-dblpbhdxejgg",
+     "as_printed": "Sri Raj Paul"
+    },
+    {
+     "id": "name:akihiro-hayashi-dblpbjxdffa",
+     "as_printed": "Akihiro Hayashi"
+    },
+    {
+     "id": "name:matthew-whitlock-dblpbeexigad",
+     "as_printed": "Matthew Whitlock"
+    },
+    {
+     "id": "name:seonmyeong-bak-dblpbegxefgg",
+     "as_printed": "Seonmyeong Bak"
+    },
+    {
+     "id": "name:keita-teranishi-dblpfjxjbd",
+     "as_printed": "Keita Teranishi"
+    },
+    {
+     "id": "name:jackson-r-mayo-dblpjbxbaf",
+     "as_printed": "Jackson R. Mayo"
+    },
+    {
+     "id": "name:max-grossman-dblpchxhebb",
+     "as_printed": "Max Grossman"
+    },
+    {
+     "id": "name:vivek-sarkar-dblpsxviveksarkar",
+     "as_printed": "Vivek Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "exampi2020:005",
+   "edition": 5,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Extending the MPI Stages Model of Fault Tolerance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:derek-schafer-dblpcejxfgid",
+     "as_printed": "Derek Schafer"
+    },
+    {
+     "id": "name:ignacio-laguna-dblphixfdac",
+     "as_printed": "Ignacio Laguna"
+    },
+    {
+     "id": "name:anthony-skjellum-dblpeaxgffi",
+     "as_printed": "Anthony Skjellum"
+    },
+    {
+     "id": "name:nawrin-sultana-dblpbhjxifie",
+     "as_printed": "Nawrin Sultana"
+    },
+    {
+     "id": "name:kathryn-mohror-dblpafxhhc",
+     "as_printed": "Kathryn Mohror"
+    }
+   ]
+  },
+  {
+   "id": "exampi2023:000",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Using Mixed-Radix Decomposition to Enumerate Computational Resources of Deeply Hierarchical Architectures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philippe-swartvagher-dblpchcxhcfa",
+     "as_printed": "Philippe Swartvagher"
+    },
+    {
+     "id": "name:sascha-hunold-dblphxsaschahunold",
+     "as_printed": "Sascha Hunold"
+    },
+    {
+     "id": "name:jesper-larsson-traff-dblptxjltraff",
+     "as_printed": "Jesper Larsson Träff"
+    },
+    {
+     "id": "name:ioannis-vardas-dblpchhxdcja",
+     "as_printed": "Ioannis Vardas"
+    }
+   ]
+  },
+  {
+   "id": "exampi2023:001",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Efficient data redistribution for malleable applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:iker-martin-alvarez-dblpdadxiaje",
+     "as_printed": "Iker Martín-Álvarez"
+    },
+    {
+     "id": "name:jose-ignacio-aliaga-dblpcjxfcbi",
+     "as_printed": "José Ignacio Aliaga"
+    },
+    {
+     "id": "name:maribel-castillo-dblpcxmaribelcastillo",
+     "as_printed": "Maribel Castillo"
+    },
+    {
+     "id": "name:sergio-iserte-dblpbbixheid",
+     "as_printed": "Sergio Iserte"
+    }
+   ]
+  },
+  {
+   "id": "exampi2023:002",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Optimizing Irregular Communication with Neighborhood Collectives and Locality-Aware Parallelism",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gerald-collom-dblpcdixjjja",
+     "as_printed": "Gerald Collom"
+    },
+    {
+     "id": "name:ruipeng-li-dblpadxgjcf",
+     "as_printed": "Ruipeng Li"
+    },
+    {
+     "id": "name:amanda-bienz-dblpbhdxfbdd",
+     "as_printed": "Amanda Bienz"
+    }
+   ]
+  },
+  {
+   "id": "exampi2023:003",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Embedding Rust within Open MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jake-tronge-dblpdbbxijae",
+     "as_printed": "Jake Tronge"
+    },
+    {
+     "id": "name:howard-pritchard-dblpaexbabag",
+     "as_printed": "Howard Pritchard"
+    }
+   ]
+  },
+  {
+   "id": "exampi2023:004",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "OpenSHMEM Queues: An abstraction for enhancing message rate, bandwidth utilization, and reducing tail latency in OpenSHMEM Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vishwanath-venkatesan-dblphbxiedb",
+     "as_printed": "Vishwanath Venkatesan"
+    },
+    {
+     "id": "name:manjunath-gorentla-venkata-dblpffxgahg",
+     "as_printed": "Manjunath Gorentla Venkata"
+    }
+   ]
+  },
+  {
+   "id": "exampi2023:005",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "A Statistical Analysis of HPC Network Tuning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:donald-a-kruse-dblpdgaxdbhj",
+     "as_printed": "Donald A. Kruse"
+    },
+    {
+     "id": "name:whit-schonbein-dblpbbhxbghb",
+     "as_printed": "Whit Schonbein"
+    },
+    {
+     "id": "name:matthew-g-f-dosanjh-dblpbcbxbiii",
+     "as_printed": "Matthew G. F. Dosanjh"
+    }
+   ]
+  },
+  {
+   "id": "exampi2024:000",
+   "edition": 9,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Modes, Persistence and Orthogonality: Blowing MPI Up",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jesper-larsson-traff-dblptxjltraff",
+     "as_printed": "Jesper Larsson Träff"
+    },
+    {
+     "id": "name:ioannis-vardas-dblpchhxdcja",
+     "as_printed": "Ioannis Vardas"
+    },
+    {
+     "id": "name:sascha-hunold-dblphxsaschahunold",
+     "as_printed": "Sascha Hunold"
+    }
+   ]
+  },
+  {
+   "id": "exampi2024:001",
+   "edition": 9,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Improving MPI Language Support Through Custom Datatype Serialization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jake-tronge-dblpdbbxijae",
+     "as_printed": "Jake Tronge"
+    },
+    {
+     "id": "name:joseph-schuchart-dblpcdxihha",
+     "as_printed": "Joseph Schuchart"
+    },
+    {
+     "id": "name:lisandro-dalcin-dblpagxegcg",
+     "as_printed": "Lisandro Dalcín"
+    },
+    {
+     "id": "name:howard-pritchard-dblpaexbabag",
+     "as_printed": "Howard Pritchard"
+    }
+   ]
+  },
+  {
+   "id": "exampi2024:002",
+   "edition": 9,
+   "year": 2024,
+   "kind": "paper",
+   "title": "MPI Progress For All",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hui-zhou-dblpffxbidcybc",
+     "as_printed": "Hui Zhou"
+    },
+    {
+     "id": "name:robert-latham-dblpejxcdif",
+     "as_printed": "Robert Latham"
+    },
+    {
+     "id": "name:ken-raffenetti-dblpbfaxjjba",
+     "as_printed": "Ken Raffenetti"
+    },
+    {
+     "id": "name:yanfei-guo-dblpbbhxijfh",
+     "as_printed": "Yanfei Guo"
+    },
+    {
+     "id": "name:rajeev-thakur-dblpbjxfdfb",
+     "as_printed": "Rajeev Thakur"
+    }
+   ]
+  },
+  {
+   "id": "exampi2024:003",
+   "edition": 9,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Design and Implementation of MPI-Native GPU-Initiated MPI Partitioned Communication",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yiltan-hassan-temucin-dblpdadxeegb",
+     "as_printed": "Yiltan Hassan Temuçin"
+    },
+    {
+     "id": "name:whit-schonbein-dblpbbhxbghb",
+     "as_printed": "Whit Schonbein"
+    },
+    {
+     "id": "name:scott-levy-dblpbdcxbhbd",
+     "as_printed": "Scott Levy"
+    },
+    {
+     "id": "name:amir-hossein-sojoodi-dblpcifxgcha",
+     "as_printed": "Amir Hossein Sojoodi"
+    },
+    {
+     "id": "name:ryan-e-grant-dblpfbxgaag",
+     "as_printed": "Ryan E. Grant"
+    },
+    {
+     "id": "name:ahmad-afsahi-dblpbbxbbbc",
+     "as_printed": "Ahmad Afsahi"
+    }
+   ]
+  },
+  {
+   "id": "exampi2024:004",
+   "edition": 9,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Beatnik: A Novel Global Communication Mini-Application",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jason-r-stewart-dblpdjfxbgah",
+     "as_printed": "Jason R. Stewart"
+    },
+    {
+     "id": "name:patrick-g-bridges-dblpjhxdghh",
+     "as_printed": "Patrick G. Bridges"
+    }
+   ]
+  },
+  {
+   "id": "exampi2024:005",
+   "edition": 9,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Offloaded MPI message matching: an optimistic approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeronimo-sanchez-garcia-dblpdjfxdafb",
+     "as_printed": "Jerónimo Sánchez García"
+    },
+    {
+     "id": "name:salvatore-di-girolamo-dblpbgfxhdac",
+     "as_printed": "Salvatore Di Girolamo"
+    },
+    {
+     "id": "name:sokol-kosta-dblpcbxjaag",
+     "as_printed": "Sokol Kosta"
+    },
+    {
+     "id": "name:j-j-vegas-olmos-dblpcbxdcea",
+     "as_printed": "J. J. Vegas Olmos"
+    },
+    {
+     "id": "name:rami-nudelman-dblpdigxcbdd",
+     "as_printed": "Rami Nudelman"
+    },
+    {
+     "id": "name:torsten-hoefler-dblpbgxdigj",
+     "as_printed": "Torsten Hoefler"
+    },
+    {
+     "id": "name:gil-bloch-dblpjjxcgaj",
+     "as_printed": "Gil Bloch"
+    }
+   ]
+  },
+  {
+   "id": "exampi2025:000",
+   "edition": 10,
+   "year": 2025,
+   "kind": "paper",
+   "title": "MPPI - Type safe C++ Datatypes for MPI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mike-sohner-dblpecbxciej",
+     "as_printed": "Mike Söhner"
+    },
+    {
+     "id": "name:christoph-niethammer-dblpjexbaggj",
+     "as_printed": "Christoph Niethammer"
+    }
+   ]
+  },
+  {
+   "id": "exampi2025:001",
+   "edition": 10,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Accelerating Intra-Node GPU Communication: A Performance Model for Multi-Path Transfers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amir-hossein-sojoodi-dblpcifxgcha",
+     "as_printed": "Amir Hossein Sojoodi"
+    },
+    {
+     "id": "name:mohammad-akbari-dblpahxhcbc",
+     "as_printed": "Mohammad Akbari"
+    },
+    {
+     "id": "name:hamed-sharifian-dblpdjaxbhbe",
+     "as_printed": "Hamed Sharifian"
+    },
+    {
+     "id": "name:ali-farazdaghi-dblpebexebcf",
+     "as_printed": "Ali Farazdaghi"
+    },
+    {
+     "id": "name:ryan-e-grant-dblpfbxgaag",
+     "as_printed": "Ryan E. Grant"
+    },
+    {
+     "id": "name:ahmad-afsahi-dblpbbxbbbc",
+     "as_printed": "Ahmad Afsahi"
+    }
+   ]
+  },
+  {
+   "id": "exampi2025:002",
+   "edition": 10,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Large-Message All-to-All Communication at Frontier Scale",
+   "session": "",
+   "people": [
+    {
+     "id": "name:james-buford-white-dblpecbxcgeb",
+     "as_printed": "James Buford White"
+    }
+   ]
+  },
+  {
+   "id": "exampi2025:003",
+   "edition": 10,
+   "year": 2025,
+   "kind": "paper",
+   "title": "MPI Collectives with Programmable Smart Switches",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-erbesdobler-dblpecbxchfa",
+     "as_printed": "Thomas Erbesdobler"
+    },
+    {
+     "id": "name:amir-raoofy-dblpbijxbccj",
+     "as_printed": "Amir Raoofy"
+    },
+    {
+     "id": "name:ehab-saleh-dblpdffxbaah",
+     "as_printed": "Ehab Saleh"
+    },
+    {
+     "id": "name:josef-weidendorfer-dblpbaxbbfc",
+     "as_printed": "Josef Weidendorfer"
+    }
+   ]
+  },
+  {
+   "id": "exampi2025:004",
+   "edition": 10,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Scaling All-to-All Operations Across Emerging Many-Core Supercomputers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shannon-gayle-kinkead-dblpecbxcefc",
+     "as_printed": "Shannon Gayle Kinkead"
+    },
+    {
+     "id": "name:jackson-wesley-dblpecbxcice",
+     "as_printed": "Jackson Wesley"
+    },
+    {
+     "id": "name:whit-schonbein-dblpbbhxbghb",
+     "as_printed": "Whit Schonbein"
+    },
+    {
+     "id": "name:david-debonis-dblpbexfdhc",
+     "as_printed": "David Debonis"
+    },
+    {
+     "id": "name:matthew-g-f-dosanjh-dblpbcbxbiii",
+     "as_printed": "Matthew G. F. Dosanjh"
+    },
+    {
+     "id": "name:amanda-bienz-dblpbhdxfbdd",
+     "as_printed": "Amanda Bienz"
+    }
+   ]
+  },
+  {
+   "id": "exampi2025:005",
+   "edition": 10,
+   "year": 2025,
+   "kind": "paper",
+   "title": "On the integration of lightweight tasks with MPI using the C++26 std: : execution 'Senders' API",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-biddiscombe-dblpgbxdedj",
+     "as_printed": "John Biddiscombe"
+    },
+    {
+     "id": "name:mikael-simberg-dblpchjxeeic",
+     "as_printed": "Mikael Simberg"
+    },
+    {
+     "id": "name:auriane-reverdell-dblpchjxedib",
+     "as_printed": "Auriane Reverdell"
+    },
+    {
+     "id": "name:raffaele-solca-dblpbbhxdfee",
+     "as_printed": "Raffaele Solcà"
+    },
+    {
+     "id": "name:alberto-invernizzi-dblpbgexeghc",
+     "as_printed": "Alberto Invernizzi"
+    },
+    {
+     "id": "name:rocco-meli-dblpchdxjdaj",
+     "as_printed": "Rocco Meli"
+    },
+    {
+     "id": "name:joseph-schuchart-dblpcdxihha",
+     "as_printed": "Joseph Schuchart"
+    }
+   ]
+  }
+ ]
+}
