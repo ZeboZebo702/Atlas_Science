@@ -1,0 +1,54 @@
+# Makes new atlas repositories, so the owner does not have to do it by hand for every conference or workshop.
+# Run it from the Actions tab (or by Claude): "new-atlas" -> Run workflow -> names, separated by spaces.
+# For every name it makes a PUBLIC repository of ZeboZebo702 with a main branch, a start page docs/index.html,
+# and switches GitHub Pages on (branch main, folder /docs). A repository that exists already is only checked
+# (Pages switched on when it is off). Nothing is ever deleted.
+# Needs the secret ATLAS_ADMIN_TOKEN: a fine-grained token of ZeboZebo702 with "All repositories" and the
+# permissions Administration, Contents and Pages (read and write).
+name: new-atlas
+
+on:
+  workflow_dispatch:
+    inputs:
+      repos:
+        description: "Repository names, separated by spaces (example: DRBSD_atlas HMEM_atlas)"
+        required: true
+
+permissions: {}
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Make the repositories and switch Pages on
+        env:
+          GH_TOKEN: ${{ secrets.ATLAS_ADMIN_TOKEN }}
+          REPOS: ${{ inputs.repos }}
+        run: |
+          set -u
+          owner=ZeboZebo702
+          [ -n "$GH_TOKEN" ] || { echo "The secret ATLAS_ADMIN_TOKEN is missing"; exit 1; }
+          page=$(printf '<!DOCTYPE html>\n<title>Authors atlas</title>\n<p>This atlas is being built.</p>\n' | base64 -w0)
+          failed=0
+          for r in $REPOS; do
+            if ! printf '%s' "$r" | grep -Eq '^[A-Za-z0-9._-]{1,90}$'; then echo "bad name: $r"; failed=1; continue; fi
+            if gh api "repos/$owner/$r" >/dev/null 2>&1; then
+              echo "$r: exists"
+            else
+              gh api user/repos -f name="$r" -F private=false -F auto_init=true \
+                -f description="Authors atlas: who wrote with whom" >/dev/null && echo "$r: made" || { echo "$r: NOT made"; failed=1; continue; }
+              sleep 3
+            fi
+            if ! gh api "repos/$owner/$r/contents/docs/index.html" >/dev/null 2>&1; then
+              gh api -X PUT "repos/$owner/$r/contents/docs/index.html" -f message="Start page of the atlas" \
+                -f content="$page" >/dev/null && echo "$r: start page"
+            fi
+            if gh api "repos/$owner/$r/pages" >/dev/null 2>&1; then
+              echo "$r: Pages on already"
+            else
+              gh api -X POST "repos/$owner/$r/pages" -f "source[branch]=main" -f "source[path]=/docs" >/dev/null \
+                && echo "$r: Pages on" || { echo "$r: Pages NOT on"; failed=1; }
+            fi
+            echo "https://zebozebo702.github.io/$r/"
+          done
+          exit $failed
