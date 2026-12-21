@@ -453,15 +453,15 @@ function atlasBoot(A, API) {
     return [s.slice(0, m), s.slice(m + 1)];
   };
   // Where and how the name of galaxy g is written at zoom sc: lines, font size (in map units), the
-  // y of the first line, its font, and whether it is shown at all. The name of a conference with many
-  // workshops inside it ("own": the radius of its own people) stands above its own people in the middle,
-  // not at its top edge, where its workshops are.
+  // y of the first line, its font (font(size) gives the same font at another size), and whether it is
+  // shown at all. Every name stands at the top of its galaxy, also the name of a conference with many
+  // workshops inside it (owner 2026-12-21: "SC at the top, like the other conferences").
   const galLabel = (g, sc) => {
     const ws = INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
     const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45));
-    const fs = px / sc, top = g.own ? 0.45 * g.own : g.r * 0.92;
-    return { lines, px, fs, ws, show: px >= 7, y: g.y - top + fs,
-             font: ws ? `500 ${fs * 1.05}px IBM Plex Sans Condensed, Arial Narrow, sans-serif` : `700 ${fs}px Instrument Sans, system-ui, sans-serif` };
+    const fs = px / sc, font = ws ? f => `500 ${f * 1.05}px IBM Plex Sans Condensed, Arial Narrow, sans-serif`
+      : f => `700 ${f}px Instrument Sans, system-ui, sans-serif`;
+    return { lines, px, fs, ws, show: px >= 7, y: g.y - g.r * 0.92 + fs, font };
   };
   // In the universe view a person who took part in several conferences is a circle in EVERY galaxy
   // where he or she has papers or talks: the circle at home (P[i]) and a copy in each other galaxy
@@ -993,6 +993,41 @@ function atlasBoot(A, API) {
         ctx.restore();
       }
     });
+    // How much of the colour the letters of a galaxy name keep (1 = solid, 0.6 = 40% see-through),
+    // and how big an old name in brackets is next to the name itself.
+    const NAME_FILL = 0.6, OLD_NAME = 0.78;
+    // A galaxy name: the outline (in the colour of the page) goes only AROUND the letters, the letters
+    // themselves are filled half see-through. It is drawn on a small canvas of its own, where the inside of
+    // the letters is cut out of the outline, and then put on the map.
+    const nameCv = document.createElement("canvas"), nameCtx = nameCv.getContext("2d");
+    function drawName(ctx, rows, cx, L, sc, col, alpha) {
+      const lw = (L.ws ? 4 : 5) / sc;
+      const t = ctx.getTransform(), k = Math.hypot(t.a, t.b);           // map units -> canvas pixels
+      const n = nameCtx;
+      const widths = rows.map(r => r.segs.map(([txt, f]) => { n.font = L.font(f); return n.measureText(txt).width; }));
+      const w = Math.max(...widths.map(ws => ws.reduce((u, v) => u + v, 0))) + 2 * lw;
+      const top = rows[0].y - L.fs * 1.15 - lw, h = rows[rows.length - 1].y - top + lw + L.fs * 0.3;
+      const W = Math.ceil(w * k) + 2, H = Math.ceil(h * k) + 2;
+      if (W > 4096 || H > 4096 || W < 2 || H < 2) return;
+      if (nameCv.width < W || nameCv.height < H) { nameCv.width = Math.max(W, nameCv.width); nameCv.height = Math.max(H, nameCv.height); }
+      n.setTransform(1, 0, 0, 1, 0, 0); n.clearRect(0, 0, W, H);
+      n.setTransform(k, 0, 0, k, -(cx - w / 2) * k + 1, -top * k + 1);
+      n.textAlign = "left"; n.textBaseline = "bottom"; n.lineJoin = "round";
+      const each = fn => rows.forEach((r, i) => {
+        let x = cx - widths[i].reduce((u, v) => u + v, 0) / 2;
+        r.segs.forEach(([txt, f], j) => { n.font = L.font(f); fn(txt, x, r.y); x += widths[i][j]; });
+      });
+      n.globalCompositeOperation = "source-over"; n.lineWidth = lw; n.strokeStyle = css("--surface");
+      each((txt, x, y) => n.strokeText(txt, x, y));
+      n.globalCompositeOperation = "destination-out"; n.fillStyle = "#000";
+      each((txt, x, y) => n.fillText(txt, x, y));
+      n.globalCompositeOperation = "source-over"; n.globalAlpha = NAME_FILL; n.fillStyle = col;
+      each((txt, x, y) => n.fillText(txt, x, y));
+      n.globalAlpha = 1;
+      ctx.save(); ctx.globalAlpha = alpha;
+      ctx.drawImage(nameCv, 0, 0, W, H, cx - w / 2 - 1 / k, top - 1 / k, W / k, H / k);
+      ctx.restore();
+    }
     net.on("afterDrawing", ctx => {
       const sc = net.getScale(), a = Math.max(0, Math.min(1, (0.9 - sc) / 0.5));
       if (!a) return;
@@ -1004,13 +1039,17 @@ function atlasBoot(A, API) {
         if (!L.show) return;
         const fs = L.fs;
         let ty = L.y;
-        ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
-        ctx.font = L.font;
-        ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface"); ctx.fillStyle = galColor(g.c);
-        L.lines.forEach((line, i) => {
+        // the letters of the name are see-through (NAME_FILL), so the stars behind show; the outline around
+        // them stays as it was. An old name in brackets, "VLSI-SoC (IFIP VLSI)", is a bit smaller: it is the past.
+        const parts = line => { const k = line.indexOf("("); return k < 0 ? [[line, fs]] : k === 0 ? [[line, fs * OLD_NAME]]
+          : [[line.slice(0, k), fs], [line.slice(k), fs * OLD_NAME]]; };
+        const rows = L.lines.map((line, i) => {
           if (i) ty += fs * (L.ws ? 1.05 : 1.0);
-          ctx.strokeText(line, g.x, ty); ctx.fillText(line, g.x, ty);
+          return { y: ty, segs: parts(line) };
         });
+        drawName(ctx, rows, g.x, L, sc, galColor(g.c), a);
+        ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
+        ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface");
         ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
         const sub = `${(GN.has(g.c) ? GN.get(g.c) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people`;
         if (L.px >= (L.ws ? 11 : 14)) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
