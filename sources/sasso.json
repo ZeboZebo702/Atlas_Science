@@ -1,0 +1,848 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sasso",
+  "short": "SaSSO",
+  "name": "International Workshop on Sustainable and Scalable Self-Organisation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/ICAC_atlas",
+  "site": "https://zebozebo702.github.io/ICAC_atlas/sasso/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "September 25-29, 2023",
+   "place": "Toronto, Canada",
+   "web": "https://2023.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 2,
+   "year": 2024,
+   "dates": "September 16-20, 2024",
+   "place": "Aarhus, Denmark",
+   "web": "https://2024.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 3,
+   "year": 2025,
+   "dates": "September 29 - October 3, 2025",
+   "place": "Tokyo, Japan",
+   "web": "https://2025.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 4,
+   "year": 2026,
+   "dates": "September 7-11, 2026",
+   "place": "Cesena, Italy",
+   "web": "https://2026.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:peter-r-lewis-dblpcexeeia",
+   "name": "Peter R. Lewis",
+   "aliases": [],
+   "dblp": [
+    "24/4480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aishwaryaprajna-dblpceexejjh",
+   "name": "Aishwaryaprajna",
+   "aliases": [],
+   "dblp": [
+    "244/4997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+   "name": "Jeremy Pitt",
+   "aliases": [],
+   "dblp": [
+    "p/JeremyVPitt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ada-diaconescu-dblphfxbegb",
+   "name": "Ada Diaconescu",
+   "aliases": [],
+   "dblp": [
+    "75/1461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:louisa-jane-di-felice-dblpcegxdcca",
+   "name": "Louisa Jane Di Felice",
+   "aliases": [],
+   "dblp": [
+    "246/3220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-scott-dblpjcxbbabaye",
+   "name": "Matthew Scott",
+   "aliases": [],
+   "dblp": [
+    "92/11010-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-lloyd-dblpdgfxchad",
+   "name": "Nathan Lloyd",
+   "aliases": [],
+   "dblp": [
+    "365/2703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-von-mammen-dblpegxbcge",
+   "name": "Sebastian von Mammen",
+   "aliases": [],
+   "dblp": [
+    "46/1264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stavros-anagnou-dblpdejxiedi",
+   "name": "Stavros Anagnou",
+   "aliases": [],
+   "dblp": [
+    "349/8438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-sarkadi-dblpcccxhidd",
+   "name": "Stefan Sarkadi",
+   "aliases": [],
+   "dblp": [
+    "222/7833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-buhl-dblpdhfxadci",
+   "name": "Tobias Buhl",
+   "aliases": [],
+   "dblp": [
+    "375/0328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhijit-chatterjee-dblpdbxjci",
+   "name": "Abhijit Chatterjee",
+   "aliases": [],
+   "dblp": [
+    "31/928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asimina-mertzani-dblpdccxhijh",
+   "name": "Asimina Mertzani",
+   "aliases": [],
+   "dblp": [
+    "322/7897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-salge-dblpdgxibje",
+   "name": "Christoph Salge",
+   "aliases": [],
+   "dblp": [
+    "36/8194"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-troubitsyna-dblpiexecgf",
+   "name": "Elena Troubitsyna",
+   "aliases": [],
+   "dblp": [
+    "84/4265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ella-bettison-dblpeafxbdba",
+   "name": "Ella Bettison",
+   "aliases": [],
+   "dblp": [
+    "405/1310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabien-gandon-dblpgxfabienlgandon",
+   "name": "Fabien Gandon",
+   "aliases": [],
+   "dblp": [
+    "g/FabienLGandon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huma-samin-dblpcecxheag",
+   "name": "Huma Samin",
+   "aliases": [],
+   "dblp": [
+    "242/7406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ionut-moraru-dblpceixggef",
+   "name": "Ionut Moraru",
+   "aliases": [],
+   "dblp": [
+    "248/6645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeanne-jolivet-dblpdjcxgfcc",
+   "name": "Jeanne Jolivet",
+   "aliases": [],
+   "dblp": [
+    "392/6522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-payne-dblpdicxhbaf",
+   "name": "John Payne",
+   "aliases": [],
+   "dblp": [
+    "382/7105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julien-raymond-dblpdjcxgfej",
+   "name": "Julien Raymond",
+   "aliases": [],
+   "dblp": [
+    "392/6549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lesley-drake-dblpefbxcebe",
+   "name": "Lesley Drake",
+   "aliases": [],
+   "dblp": [
+    "451/2414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:louise-manning-dblpdaixfdjc",
+   "name": "Louise Manning",
+   "aliases": [],
+   "dblp": [
+    "308/5392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niccolo-castronuovo-dblpbhgxiijd",
+   "name": "Niccolò Castronuovo",
+   "aliases": [],
+   "dblp": [
+    "176/8893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-baldini-dblpigxghij",
+   "name": "Paolo Baldini",
+   "aliases": [],
+   "dblp": [
+    "86/6789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-casadei-dblpbidxfbfj",
+   "name": "Roberto Casadei",
+   "aliases": [],
+   "dblp": [
+    "183/5159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samrat-singh-dblpefbxcdch",
+   "name": "Samrat Singh",
+   "aliases": [],
+   "dblp": [
+    "451/2327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:savannah-dysard-dblpefbxdaff",
+   "name": "Savannah Dysard",
+   "aliases": [],
+   "dblp": [
+    "451/3055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sofia-baxter-dblpefbxdcbg",
+   "name": "Sofia Baxter",
+   "aliases": [],
+   "dblp": [
+    "451/3216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zahra-atf-dblpdghxbhfi",
+   "name": "Zahra Atf",
+   "aliases": [],
+   "dblp": [
+    "367/1758"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kirstie-l-bellman-dblpifxgajf",
+   "name": "Kirstie L. Bellman",
+   "aliases": [],
+   "dblp": [
+    "85/6095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sasso2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Hierarchy Beyond Top-Down Control: The Architecture of Self-Organised Social Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:louisa-jane-di-felice-dblpcegxdcca",
+     "as_printed": "Louisa Jane Di Felice"
+    },
+    {
+     "id": "name:ada-diaconescu-dblphfxbegb",
+     "as_printed": "Ada Diaconescu"
+    }
+   ]
+  },
+  {
+   "id": "sasso2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Interoperable AI for Self-Organisation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-sarkadi-dblpcccxhidd",
+     "as_printed": "Stefan Sarkadi"
+    },
+    {
+     "id": "name:fabien-gandon-dblpgxfabienlgandon",
+     "as_printed": "Fabien Gandon"
+    }
+   ]
+  },
+  {
+   "id": "sasso2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Recovering the Sense of \"We\"",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stavros-anagnou-dblpdejxiedi",
+     "as_printed": "Stavros Anagnou"
+    }
+   ]
+  },
+  {
+   "id": "sasso2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Sustainable AI & Agricultural Technologies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-sarkadi-dblpcccxhidd",
+     "as_printed": "Stefan Sarkadi"
+    },
+    {
+     "id": "name:ionut-moraru-dblpceixggef",
+     "as_printed": "Ionut Moraru"
+    },
+    {
+     "id": "name:louise-manning-dblpdaixfdjc",
+     "as_printed": "Louise Manning"
+    }
+   ]
+  },
+  {
+   "id": "sasso2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Sustainable Self-Organisation of Socio- Techno- Ecological Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asimina-mertzani-dblpdccxhijh",
+     "as_printed": "Asimina Mertzani"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    }
+   ]
+  },
+  {
+   "id": "sasso2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "The Sustainable Foraging Problem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aishwaryaprajna-dblpceexejjh",
+     "as_printed": "Aishwaryaprajna"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "sasso2024:000",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Surrogate Models of Self-Organising Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tobias-buhl-dblpdhfxadci",
+     "as_printed": "Tobias Buhl"
+    },
+    {
+     "id": "name:sebastian-von-mammen-dblpegxbcge",
+     "as_printed": "Sebastian von Mammen"
+    }
+   ]
+  },
+  {
+   "id": "sasso2024:001",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Towards Self-Organisation in Multi-Task Scheduling for Multi-Satellite Missions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhijit-chatterjee-dblpdbxjci",
+     "as_printed": "Abhijit Chatterjee"
+    },
+    {
+     "id": "name:aishwaryaprajna-dblpceexejjh",
+     "as_printed": "Aishwaryaprajna"
+    }
+   ]
+  },
+  {
+   "id": "sasso2024:002",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Towards a Comparative Analysis of Policy-Making Distribution in Hierarchical Organisations - the Epidemic Management Case Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeanne-jolivet-dblpdjcxgfcc",
+     "as_printed": "Jeanne Jolivet"
+    },
+    {
+     "id": "name:julien-raymond-dblpdjcxgfej",
+     "as_printed": "Julien Raymond"
+    },
+    {
+     "id": "name:ada-diaconescu-dblphfxbegb",
+     "as_printed": "Ada Diaconescu"
+    },
+    {
+     "id": "name:louisa-jane-di-felice-dblpcegxdcca",
+     "as_printed": "Louisa Jane Di Felice"
+    }
+   ]
+  },
+  {
+   "id": "sasso2024:003",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "A Socio-Technical Perspective on Fostering Sustainable Community Development via Social Capital and Social Cohesion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathan-lloyd-dblpdgfxchad",
+     "as_printed": "Nathan Lloyd"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "sasso2024:004",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Online Learning of Temporal Dependencies for the Sustainable Foraging Problem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-payne-dblpdicxhbaf",
+     "as_printed": "John Payne"
+    },
+    {
+     "id": "name:aishwaryaprajna-dblpceexejjh",
+     "as_printed": "Aishwaryaprajna"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "sasso2024:005",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Meta-Level Scalability Issues in Analysing the Scalability of Self-Organisation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-scott-dblpjcxbbabaye",
+     "as_printed": "Matthew Scott"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    }
+   ]
+  },
+  {
+   "id": "sasso2025:000",
+   "edition": 3,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "On Scalability in Living and Computing Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kirstie-l-bellman-dblpifxgajf",
+     "as_printed": "Kirstie L. Bellman"
+    }
+   ]
+  },
+  {
+   "id": "sasso2025:001",
+   "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "The Institution Bootstrapping Problem and Some Counter-Intuitive Solutions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stavros-anagnou-dblpdejxiedi",
+     "as_printed": "Stavros Anagnou"
+    },
+    {
+     "id": "name:christoph-salge-dblpdgxibje",
+     "as_printed": "Christoph Salge"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "sasso2025:002",
+   "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Surrogate Modelling for Complexity Reduction in Self-Organising Multi-Agent Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tobias-buhl-dblpdhfxadci",
+     "as_printed": "Tobias Buhl"
+    },
+    {
+     "id": "name:sebastian-von-mammen-dblpegxbcge",
+     "as_printed": "Sebastian von Mammen"
+    }
+   ]
+  },
+  {
+   "id": "sasso2025:003",
+   "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Modelling Collaborative Resilient Behavior of Multi-Agent Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elena-troubitsyna-dblpiexecgf",
+     "as_printed": "Elena Troubitsyna"
+    }
+   ]
+  },
+  {
+   "id": "sasso2026:000",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Rule-Based Self-Governance for Green-Claim Control in AI Retail Recommendations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zahra-atf-dblpdghxbhfi",
+     "as_printed": "Zahra Atf"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "sasso2026:001",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Theory of Mind-inspired Reflective AI for Sustainable Small Language Model Orchestration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sofia-baxter-dblpefbxdcbg",
+     "as_printed": "Sofia Baxter"
+    },
+    {
+     "id": "name:huma-samin-dblpcecxheag",
+     "as_printed": "Huma Samin"
+    },
+    {
+     "id": "name:aishwaryaprajna-dblpceexejjh",
+     "as_printed": "Aishwaryaprajna"
+    }
+   ]
+  },
+  {
+   "id": "sasso2026:002",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Macro-to-micro behavioural mappings in distributed systems: a characterisation on event structures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roberto-casadei-dblpbidxfbfj",
+     "as_printed": "Roberto Casadei"
+    },
+    {
+     "id": "name:paolo-baldini-dblpigxghij",
+     "as_printed": "Paolo Baldini"
+    },
+    {
+     "id": "name:niccolo-castronuovo-dblpbhgxiijd",
+     "as_printed": "Niccolò Castronuovo"
+    }
+   ]
+  },
+  {
+   "id": "sasso2026:003",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "School-Meal Menu Planning: A Self-Organised, Sustainable and Scalable Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:savannah-dysard-dblpefbxdaff",
+     "as_printed": "Savannah Dysard"
+    },
+    {
+     "id": "name:samrat-singh-dblpefbxcdch",
+     "as_printed": "Samrat Singh"
+    },
+    {
+     "id": "name:lesley-drake-dblpefbxcebe",
+     "as_printed": "Lesley Drake"
+    },
+    {
+     "id": "name:matthew-scott-dblpjcxbbabaye",
+     "as_printed": "Matthew Scott"
+    },
+    {
+     "id": "name:ella-bettison-dblpeafxbdba",
+     "as_printed": "Ella Bettison"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    }
+   ]
+  },
+  {
+   "id": "sasso2026:004",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Self-Fulfilling Expectations: Evolutionary Game Theory with Endogenous Social Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathan-lloyd-dblpdgfxchad",
+     "as_printed": "Nathan Lloyd"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  }
+ ]
+}

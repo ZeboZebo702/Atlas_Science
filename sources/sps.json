@@ -1,0 +1,908 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sps",
+  "short": "SPS",
+  "name": "International Workshop on Self-Protecting Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/ICAC_atlas",
+  "site": "https://zebozebo702.github.io/ICAC_atlas/sps/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Umeå, Sweden",
+   "web": "https://dblp.org/db/conf/icac/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "August 17-21, 2020",
+   "place": "online (planned in Washington, DC, USA)",
+   "web": "https://2020.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 3,
+   "year": 2021,
+   "dates": "September 27 - October 1, 2021",
+   "place": "online (planned in Washington, DC, USA)",
+   "web": "https://2021.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  },
+  {
+   "n": 4,
+   "year": 2022,
+   "dates": "September 19-23, 2022",
+   "place": "online",
+   "web": "https://2022.acsos.org/",
+   "programme": true,
+   "host": "icac"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:emiliano-casalicchio-dblpbaxcedi",
+   "name": "Emiliano Casalicchio",
+   "aliases": [],
+   "dblp": [
+    "10/2438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-schafer-dblphexigee",
+   "name": "André Schäfer",
+   "aliases": [],
+   "dblp": [
+    "74/8644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rose-f-gamble-dblpcfxcbjd",
+   "name": "Rose F. Gamble",
+   "aliases": [],
+   "dblp": [
+    "25/2193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharmin-jahan-dblpcahxdefa",
+   "name": "Sharmin Jahan",
+   "aliases": [],
+   "dblp": [
+    "207/3450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-iannucci-dblpbgxidcg",
+   "name": "Stefano Iannucci",
+   "aliases": [],
+   "dblp": [
+    "16/8326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-s-heinze-dblpcjxbiab",
+   "name": "Thomas S. Heinze",
+   "aliases": [],
+   "dblp": [
+    "29/1801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfram-amme-dblpfaxchfh",
+   "name": "Wolfram Amme",
+   "aliases": [],
+   "dblp": [
+    "50/2757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-paulos-dblphhxjhbe",
+   "name": "Aaron Paulos",
+   "aliases": [],
+   "dblp": [
+    "77/9714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditya-ghose-dblpgxadityakghose",
+   "name": "Aditya Ghose",
+   "aliases": [],
+   "dblp": [
+    "g/AdityaKGhose"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-montemaggio-dblpcdjxcgfh",
+   "name": "Andrea Montemaggio",
+   "aliases": [],
+   "dblp": [
+    "239/2657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bao-quoc-vo-dblpcgxgg",
+   "name": "Bao Quoc Vo",
+   "aliases": [],
+   "dblp": [
+    "26/66"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:betty-h-c-cheng-dblpjdxceea",
+   "name": "Betty H. C. Cheng",
+   "aliases": [],
+   "dblp": [
+    "93/2440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cihan-tunc-dblpfixiiie",
+   "name": "Cihan Tunc",
+   "aliases": [],
+   "dblp": [
+    "58/8884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:don-pathirage-dblpbiaxbaif",
+   "name": "Don Pathirage",
+   "aliases": [],
+   "dblp": [
+    "180/1085"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongsoo-jang-dblpbdjxddgh",
+   "name": "Dongsoo Jang",
+   "aliases": [],
+   "dblp": [
+    "139/3367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriele-gualandi-dblpbiexhhfb",
+   "name": "Gabriele Gualandi",
+   "aliases": [],
+   "dblp": [
+    "184/7751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoa-khanh-dam-dblphfxebje",
+   "name": "Hoa Khanh Dam",
+   "aliases": [],
+   "dblp": [
+    "75/4194"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioana-banicescu-dblpbxioanabanicescu",
+   "name": "Ioana Banicescu",
+   "aliases": [],
+   "dblp": [
+    "b/IoanaBanicescu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-hamilton-dblpfcxfhai",
+   "name": "John Hamilton",
+   "aliases": [],
+   "dblp": [
+    "52/5708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-dieter-lange-dblpcgxbhcj",
+   "name": "Klaus-Dieter Lange",
+   "aliases": [],
+   "dblp": [
+    "26/1729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-beierlieb-dblpcfixicab",
+   "name": "Lukas Beierlieb",
+   "aliases": [],
+   "dblp": [
+    "258/8201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-ifflander-dblpbejxjcah",
+   "name": "Lukas Iffländer",
+   "aliases": [],
+   "dblp": [
+    "149/9207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-pasco-dblpcegxjfgi",
+   "name": "Matthew Pasco",
+   "aliases": [],
+   "dblp": [
+    "246/9568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-eonsuk-shin-dblpsxmichaeleonsukshin",
+   "name": "Michael Eonsuk Shin",
+   "aliases": [],
+   "dblp": [
+    "s/MichaelEonsukShin"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minyi-li-dblpiaxhbbgyb",
+   "name": "Minyi Li",
+   "aliases": [],
+   "dblp": [
+    "80/7116-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-fella-dblpcdixffdc",
+   "name": "Nicolas Fella",
+   "aliases": [],
+   "dblp": [
+    "238/5532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nils-scheidweiler-dblpdahxehjd",
+   "name": "Nils Scheidweiler",
+   "aliases": [],
+   "dblp": [
+    "307/4793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nishant-rawtani-dblpcdixffaa",
+   "name": "Nishant Rawtani",
+   "aliases": [],
+   "dblp": [
+    "238/5500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ovidiu-daniel-barba-dblpcegxjfci",
+   "name": "Ovidiu Daniel Barba",
+   "aliases": [],
+   "dblp": [
+    "246/9528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:partha-p-pal-dblppxparthapratimpal",
+   "name": "Partha P. Pal",
+   "aliases": [],
+   "dblp": [
+    "p/ParthaPratimPal"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrik-arlos-dblpehxgaja",
+   "name": "Patrik Arlos",
+   "aliases": [],
+   "dblp": [
+    "47/6090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-k-mckinley-dblpmxphilipkmckinley",
+   "name": "Philip K. McKinley",
+   "aliases": [],
+   "dblp": [
+    "m/PhilipKMcKinley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qinyuan-li-dblpbjjxfijf",
+   "name": "Qinyuan Li",
+   "aliases": [],
+   "dblp": [
+    "199/5895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rami-alboqmi-dblpddcxibgc",
+   "name": "Rami Alboqmi",
+   "aliases": [],
+   "dblp": [
+    "332/8162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-e-schantz-dblpejxgbh",
+   "name": "Richard E. Schantz",
+   "aliases": [],
+   "dblp": [
+    "49/617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryszard-kowalczyk-dblpbexcjfh",
+   "name": "Ryszard Kowalczyk",
+   "aliases": [],
+   "dblp": [
+    "14/2957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salim-hariri-dblpdixccic",
+   "name": "Salim Hariri",
+   "aliases": [],
+   "dblp": [
+    "38/2282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-kounev-dblpkxsamuelkounev",
+   "name": "Samuel Kounev",
+   "aliases": [],
+   "dblp": [
+    "k/SamuelKounev"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-pulawski-dblpcjexdbaa",
+   "name": "Simon Pulawski",
+   "aliases": [],
+   "dblp": [
+    "294/3100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanmay-bhowmik-dblpgixiiff",
+   "name": "Tanmay Bhowmik",
+   "aliases": [],
+   "dblp": [
+    "68/8855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valeria-cardellini-dblpcxvaleriacardellini",
+   "name": "Valeria Cardellini",
+   "aliases": [],
+   "dblp": [
+    "c/ValeriaCardellini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vida-ahmadi-dblpchhxacjj",
+   "name": "Vida Ahmadi",
+   "aliases": [],
+   "dblp": [
+    "277/0299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sps2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "MAPE-SAC: A Framework to Dynamically Manage Security Assurance Cases",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sharmin-jahan-dblpcahxdefa",
+     "as_printed": "Sharmin Jahan"
+    },
+    {
+     "id": "name:matthew-pasco-dblpcegxjfgi",
+     "as_printed": "Matthew Pasco"
+    },
+    {
+     "id": "name:rose-f-gamble-dblpcfxcbjd",
+     "as_printed": "Rose F. Gamble"
+    },
+    {
+     "id": "name:philip-k-mckinley-dblpmxphilipkmckinley",
+     "as_printed": "Philip K. McKinley"
+    },
+    {
+     "id": "name:betty-h-c-cheng-dblpjdxceea",
+     "as_printed": "Betty H. C. Cheng"
+    }
+   ]
+  },
+  {
+   "id": "sps2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Self-Protecting Control Application for IIoT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriele-gualandi-dblpbiexhhfb",
+     "as_printed": "Gabriele Gualandi"
+    },
+    {
+     "id": "name:emiliano-casalicchio-dblpbaxcedi",
+     "as_printed": "Emiliano Casalicchio"
+    }
+   ]
+  },
+  {
+   "id": "sps2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Performance Evaluation of Deep Reinforcement Learning for Model-Based Intrusion Response",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefano-iannucci-dblpbgxidcg",
+     "as_printed": "Stefano Iannucci"
+    },
+    {
+     "id": "name:ovidiu-daniel-barba-dblpcegxjfci",
+     "as_printed": "Ovidiu Daniel Barba"
+    },
+    {
+     "id": "name:valeria-cardellini-dblpcxvaleriacardellini",
+     "as_printed": "Valeria Cardellini"
+    },
+    {
+     "id": "name:ioana-banicescu-dblpbxioanabanicescu",
+     "as_printed": "Ioana Banicescu"
+    }
+   ]
+  },
+  {
+   "id": "sps2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Implementing Attack-aware Security Function Chain Reordering",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lukas-ifflander-dblpbejxjcah",
+     "as_printed": "Lukas Iffländer"
+    },
+    {
+     "id": "name:lukas-beierlieb-dblpcfixicab",
+     "as_printed": "Lukas Beierlieb"
+    },
+    {
+     "id": "name:nicolas-fella-dblpcdixffdc",
+     "as_printed": "Nicolas Fella"
+    },
+    {
+     "id": "name:samuel-kounev-dblpkxsamuelkounev",
+     "as_printed": "Samuel Kounev"
+    },
+    {
+     "id": "name:nishant-rawtani-dblpcdixffaa",
+     "as_printed": "Nishant Rawtani"
+    },
+    {
+     "id": "name:klaus-dieter-lange-dblpcgxbhcj",
+     "as_printed": "Klaus-Dieter Lange"
+    }
+   ]
+  },
+  {
+   "id": "sps2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Normalization of Severity Rating for Automated Context-aware Vulnerability Risk Management",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vida-ahmadi-dblpchhxacjj",
+     "as_printed": "Vida Ahmadi"
+    },
+    {
+     "id": "name:patrik-arlos-dblpehxgaja",
+     "as_printed": "Patrik Arlos"
+    },
+    {
+     "id": "name:emiliano-casalicchio-dblpbaxcedi",
+     "as_printed": "Emiliano Casalicchio"
+    }
+   ]
+  },
+  {
+   "id": "sps2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Detection of Similar Functions Through the Use of Dominator Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andre-schafer-dblphexigee",
+     "as_printed": "André Schäfer"
+    },
+    {
+     "id": "name:wolfram-amme-dblpfaxchfh",
+     "as_printed": "Wolfram Amme"
+    },
+    {
+     "id": "name:thomas-s-heinze-dblpcjxbiab",
+     "as_printed": "Thomas S. Heinze"
+    }
+   ]
+  },
+  {
+   "id": "sps2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Security Fault Tolerance for Access Control",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dongsoo-jang-dblpbdjxddgh",
+     "as_printed": "Dongsoo Jang"
+    },
+    {
+     "id": "name:michael-eonsuk-shin-dblpsxmichaeleonsukshin",
+     "as_printed": "Michael Eonsuk Shin"
+    },
+    {
+     "id": "name:don-pathirage-dblpbiaxbaif",
+     "as_printed": "Don Pathirage"
+    }
+   ]
+  },
+  {
+   "id": "sps2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Designing a Methodological Framework for the Empirical Evaluation of Self-Protecting Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-montemaggio-dblpcdjxcgfh",
+     "as_printed": "Andrea Montemaggio"
+    },
+    {
+     "id": "name:stefano-iannucci-dblpbgxidcg",
+     "as_printed": "Stefano Iannucci"
+    },
+    {
+     "id": "name:tanmay-bhowmik-dblpgixiiff",
+     "as_printed": "Tanmay Bhowmik"
+    },
+    {
+     "id": "name:john-hamilton-dblpfcxfhai",
+     "as_printed": "John Hamilton"
+    }
+   ]
+  },
+  {
+   "id": "sps2021:000",
+   "edition": 3,
+   "year": 2021,
+   "kind": "paper",
+   "title": "An anytime algorithm for dynamic multi-agent task allocation problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:qinyuan-li-dblpbjjxfijf",
+     "as_printed": "Qinyuan Li"
+    },
+    {
+     "id": "name:minyi-li-dblpiaxhbbgyb",
+     "as_printed": "Minyi Li"
+    },
+    {
+     "id": "name:bao-quoc-vo-dblpcgxgg",
+     "as_printed": "Bao Quoc Vo"
+    },
+    {
+     "id": "name:ryszard-kowalczyk-dblpbexcjfh",
+     "as_printed": "Ryszard Kowalczyk"
+    }
+   ]
+  },
+  {
+   "id": "sps2021:001",
+   "edition": 3,
+   "year": 2021,
+   "kind": "paper",
+   "title": "BDI-Dojo: developing robust BDI agents in evolving adversarial environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-pulawski-dblpcjexdbaa",
+     "as_printed": "Simon Pulawski"
+    },
+    {
+     "id": "name:hoa-khanh-dam-dblphfxebje",
+     "as_printed": "Hoa Khanh Dam"
+    },
+    {
+     "id": "name:aditya-ghose-dblpgxadityakghose",
+     "as_printed": "Aditya Ghose"
+    }
+   ]
+  },
+  {
+   "id": "sps2021:002",
+   "edition": 3,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Resiliency and Antifragility in Modern Software Systems- A Concept Paper",
+   "session": "",
+   "people": [
+    {
+     "id": "name:partha-p-pal-dblppxparthapratimpal",
+     "as_printed": "Partha P. Pal"
+    },
+    {
+     "id": "name:aaron-paulos-dblphhxjhbe",
+     "as_printed": "Aaron Paulos"
+    },
+    {
+     "id": "name:richard-e-schantz-dblpejxgbh",
+     "as_printed": "Richard E. Schantz"
+    }
+   ]
+  },
+  {
+   "id": "sps2021:003",
+   "edition": 3,
+   "year": 2021,
+   "kind": "paper",
+   "title": "U sing Clone Detection for Finding Signatures of Malware Families: A Case Study on FinSpy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nils-scheidweiler-dblpdahxehjd",
+     "as_printed": "Nils Scheidweiler"
+    },
+    {
+     "id": "name:andre-schafer-dblphexigee",
+     "as_printed": "André Schäfer"
+    },
+    {
+     "id": "name:wolfram-amme-dblpfaxchfh",
+     "as_printed": "Wolfram Amme"
+    },
+    {
+     "id": "name:thomas-s-heinze-dblpcjxbiab",
+     "as_printed": "Thomas S. Heinze"
+    }
+   ]
+  },
+  {
+   "id": "sps2022:000",
+   "edition": 4,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Self-protecting systems for smart-factories",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emiliano-casalicchio-dblpbaxcedi",
+     "as_printed": "Emiliano Casalicchio"
+    }
+   ]
+  },
+  {
+   "id": "sps2022:001",
+   "edition": 4,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Self-Protection for Unmanned Autonomous Vehicles (SP-UAV): Design Overview and Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cihan-tunc-dblpfixiiie",
+     "as_printed": "Cihan Tunc"
+    },
+    {
+     "id": "name:salim-hariri-dblpdixccic",
+     "as_printed": "Salim Hariri"
+    }
+   ]
+  },
+  {
+   "id": "sps2022:002",
+   "edition": 4,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Toward Enabling Self-Protection in the Service Mesh of the Microservice Architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rami-alboqmi-dblpddcxibgc",
+     "as_printed": "Rami Alboqmi"
+    },
+    {
+     "id": "name:sharmin-jahan-dblpcahxdefa",
+     "as_printed": "Sharmin Jahan"
+    },
+    {
+     "id": "name:rose-f-gamble-dblpcfxcbjd",
+     "as_printed": "Rose F. Gamble"
+    }
+   ]
+  }
+ ]
+}
