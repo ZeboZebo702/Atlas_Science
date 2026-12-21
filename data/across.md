@@ -3,7 +3,7 @@
 Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 `data/people.yaml` (`same` or `different`) and run the build again.
 
-27128 people took part in more than one of: IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL, ULSIWS, ISCAS, DSD, SEAA, DSD/SEAA WiP, SAC, VLSI-SoC (IFIP VLSI), SC (Supercomputing), HPDC, AI4Sys, AI-Science, Astro-HPC, BigSystem, CLADE, CLHS, DIDC (DADC), ECMLS, EMOSS, FlexScience (ScienceCloud), FRAME, GMW, HiPS, HPGP, HPPN, LSAP, MapReduce, MDQCS, MLCS, ORMaCloud, PERMAVOST, PFSW, P-RECS, QUASAR, SCREAM, SEATED, SEM4HPC, SOCP, 3DAPAS, UPGRADE-CN, VTDC, FTXS, ROSS, WORKS, PECS, REX-IO, SNTA, AI4DEV, AI4S (MLHPC), CANOPIE-HPC, CIOS, Co-HPC, COMHPC, Correctness, D-HPC, DLS, E2SC, EduHPC, EPSOUQ-HPC, ESHPS, ESPM2, ExaMPI, ExHetAI, Frontiers in Generative AI, HiPCNA-PG, HPCSYSPROS, HPCTESTS, HPGDMP, HPPSS, HPRCTA, HPTCDL, HUST, IA3, INDIS, ISAV, LLVM-HPC, MCHPC, Memory Technologies, ML with Graphs, NDM, P3HPC, PAW-ATM (PAW), PDSW (PDSW-DISCS), PEHC, PHOTONICS, PMBS, ProTools (ESPT, VPA), PyHPC, Quantum-HPC Software Frameworks, RSDHA, ScalAH (ScalA), SE-HPCCSE, SHDA, S-HPC, UltraVis, UrgentHPC, WACCPD, WHPCF, XLOOP, WOLFHPC, DRBSD, IPDRM, SuperCompCloud, RISC-V HPC, Interactive HPC (Interactive and Urgent HPC), HMEM, VHPC, SuperCheck.
+27181 people took part in more than one of: IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL, ULSIWS, ISCAS, DSD, SEAA, DSD/SEAA WiP, SAC, VLSI-SoC (IFIP VLSI), SC (Supercomputing), HPDC, AI4Sys, AI-Science, Astro-HPC, BigSystem, CLADE, CLHS, DIDC (DADC), ECMLS, EMOSS, FlexScience (ScienceCloud), FRAME, GMW, HiPS, HPGP, HPPN, LSAP, MapReduce, MDQCS, MLCS, ORMaCloud, PERMAVOST, PFSW, P-RECS, QUASAR, SCREAM, SEATED, SEM4HPC, SOCP, 3DAPAS, UPGRADE-CN, VTDC, FTXS, ROSS, WORKS, PECS, REX-IO, SNTA, AI4DEV, AI4S (MLHPC), CANOPIE-HPC, CIOS, Co-HPC, COMHPC, Correctness, D-HPC, DLS, E2SC, EduHPC, EPSOUQ-HPC, ESHPS, ESPM2, ExaMPI, ExHetAI, Frontiers in Generative AI, HiPCNA-PG, HPCSYSPROS, HPCTESTS, HPGDMP, HPPSS, HPRCTA, HPTCDL, HUST, IA3, INDIS, ISAV, LLVM-HPC, MCHPC, Memory Technologies, ML with Graphs, NDM, P3HPC, PAW-ATM (PAW), PDSW (PDSW-DISCS), PEHC, PHOTONICS, PMBS, ProTools (ESPT, VPA), PyHPC, Quantum-HPC Software Frameworks, RSDHA, ScalAH (ScalA), SE-HPCCSE, SHDA, S-HPC, UltraVis, UrgentHPC, WACCPD, WHPCF, XLOOP, WOLFHPC, DRBSD, IPDRM, SuperCompCloud, RISC-V HPC, Interactive HPC (Interactive and Urgent HPC), HMEM, VHPC, SuperCheck.
 
 | Person | Conferences | Papers | How they were joined |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sung Kyu Lim | IWLS 1, DATE 15, DAC 37, ICCAD 55, ASP-DAC 28, FPL 2, ISCAS 5, VLSI-SoC (IFIP VLSI) 2 | 143 | joined across conferences: dblp, same name |
 | M. N. S. Swamy | ISCAS 142, SAC 1 | 143 | joined across conferences: same name |
 | Yuan Xie | DATE 38, DAC 39, ICCAD 28, ASP-DAC 34, ISCAS 1, VLSI-SoC (IFIP VLSI) 2, SC (Supercomputing) 4 | 142 | joined across conferences: dblp |
-| Mahmut T. Kandemir | DATE 42, DAC 28, ICCAD 26, ASP-DAC 20, FPL 2, DSD 2, SAC 1, VLSI-SoC (IFIP VLSI) 2, SC (Supercomputing) 11, HPDC 5 | 138 | joined across conferences: dblp |
+| Mahmut T. Kandemir | DATE 42, DAC 28, ICCAD 26, ASP-DAC 20, FPL 2, DSD 2, SAC 1, VLSI-SoC (IFIP VLSI) 2, SC (Supercomputing) 11, HPDC 5, PDSW (PDSW-DISCS) 2 | 140 | joined across conferences: dblp |
 | Chung-Kuan Cheng | IWLS 4, ARITH 1, DATE 4, DAC 37, ICCAD 36, ASP-DAC 41, ISCAS 16 | 137 | joined across conferences: dblp, same name |
 | Xiaowei Li | DATE 37, DAC 34, ICCAD 17, ASP-DAC 35, FPL 4, ISCAS 8, SAC 1, SC (Supercomputing) 1 | 137 | joined across conferences: dblp |
 | Hai Li | DATE 33, DAC 27, ICCAD 30, ASP-DAC 26, FPL 3, ISCAS 18, DSD 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 134 | joined across conferences: dblp |
@@ -56,7 +56,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nikil D. Dutt | DATE 56, DAC 31, ICCAD 16, ASP-DAC 19, FPL 1, ISCAS 3, DSD 3, SAC 3, VLSI-SoC (IFIP VLSI) 3 | 127 | joined across conferences: dblp |
 | Tajana Rosing | DATE 58, DAC 31, ICCAD 16, ASP-DAC 19, ISCAS 1, DSD 2, VLSI-SoC (IFIP VLSI) 3, VHPC 1 | 127 | joined across conferences: dblp |
 | Lei He | IWLS 7, DATE 6, DAC 41, ICCAD 37, ASP-DAC 23, FPL 8, ISCAS 5 | 126 | joined across conferences: dblp, same name |
-| Jürgen Teich | DATE 68, DAC 19, ICCAD 8, ASP-DAC 7, FPL 32, ISCAS 4, DSD 7, SAC 1, VLSI-SoC (IFIP VLSI) 2, WOLFHPC 1 | 124 | joined across conferences: dblp |
+| Jürgen Teich | DATE 68, DAC 19, ICCAD 8, ASP-DAC 7, FPL 32, ISCAS 4, DSD 7, SAC 1, VLSI-SoC (IFIP VLSI) 2, WOLFHPC 2 | 125 | joined across conferences: dblp |
 | Dimitrios Soudris | DATE 41, DAC 9, ICCAD 2, ASP-DAC 2, FPL 25, ISCAS 33, DSD 3, VLSI-SoC (IFIP VLSI) 12, HPDC 1, VHPC 2 | 123 | joined across conferences: dblp |
 | Xiaobo Sharon Hu | DATE 50, DAC 22, ICCAD 33, ASP-DAC 15, FPL 1, ISCAS 9, SAC 2, HPDC 1 | 122 | joined across conferences: dblp |
 | Chi-Ying Tsui | DATE 8, DAC 12, ICCAD 6, ASP-DAC 26, FPL 1, ISCAS 60, VLSI-SoC (IFIP VLSI) 8 | 121 | joined across conferences: dblp |
@@ -214,13 +214,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Masanori Hashimoto | IWLS 2, DATE 10, DAC 4, ICCAD 12, ASP-DAC 34, FPL 4, ISCAS 5 | 68 | joined across conferences: dblp, same name |
 | Karem A. Sakallah | IWLS 16, DATE 9, DAC 18, ICCAD 16, ASP-DAC 5, FPL 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 68 | joined across conferences: dblp, same name |
 | Chuanjin Richard Shi | DATE 8, DAC 8, ICCAD 6, ASP-DAC 20, ISCAS 25, VLSI-SoC (IFIP VLSI) 1 | 68 | joined across conferences: dblp |
+| Martin Schulz | DATE 3, DAC 3, FPL 2, SC (Supercomputing) 41, HPDC 7, PERMAVOST 1, FTXS 1, E2SC 3, LLVM-HPC 2, PMBS 4, ProTools (ESPT, VPA) 3, Quantum-HPC Software Frameworks 1, ScalAH (ScalA) 2, SE-HPCCSE 1 | 67 | joined across conferences: dblp |
 | Rob A. Rutenbar | ARITH 1, DATE 6, DAC 35, ICCAD 24, ASP-DAC 1, FPL 6 | 67 | joined across conferences: dblp |
 | Sergio Bampi | DATE 10, DAC 3, ICCAD 3, FPL 5, ISCAS 31, DSD 1, VLSI-SoC (IFIP VLSI) 18 | 67 | joined across conferences: dblp |
 | Weiqiang Liu | ARITH 7, DATE 4, DAC 3, ICCAD 4, ASP-DAC 2, FPL 1, ISCAS 47 | 67 | joined across conferences: dblp, same name |
 | Piero Malcovati | DATE 1, ISCAS 66 | 67 | joined across conferences: dblp |
 | Ting-Chi Wang | IWLS 3, DATE 6, DAC 6, ICCAD 16, ASP-DAC 23, ISCAS 11, VLSI-SoC (IFIP VLSI) 2 | 67 | joined across conferences: dblp, same name |
 | Sani R. Nassif | IWLS 1, DATE 15, DAC 20, ICCAD 18, ASP-DAC 9, ISCAS 10, VLSI-SoC (IFIP VLSI) 2 | 66 | joined across conferences: dblp, same name |
-| Martin Schulz | DATE 3, DAC 3, FPL 2, SC (Supercomputing) 41, HPDC 7, PERMAVOST 1, FTXS 1, E2SC 3, LLVM-HPC 2, PMBS 3, ProTools (ESPT, VPA) 3, Quantum-HPC Software Frameworks 1, ScalAH (ScalA) 2, SE-HPCCSE 1 | 66 | joined across conferences: dblp |
 | Kurt Keutzer | IWLS 7, DATE 2, DAC 37, ICCAD 18, FPL 2, ISCAS 3, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1, WHPCF 1 | 66 | joined across conferences: initials, same name |
 | Bing Li | DATE 29, DAC 15, ICCAD 15, ASP-DAC 7, ISCAS 2 | 66 | joined across conferences: dblp |
 | Li Jiang | DATE 23, DAC 21, ICCAD 8, ASP-DAC 14, FPL 1, ISCAS 1 | 66 | joined across conferences: dblp |
@@ -249,6 +249,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Takafumi Aoki | ARITH 1, RM 1, DATE 1, DAC 1, ASP-DAC 1, FPL 1, ISMVL 44, ULSIWS 2, ISCAS 12 | 63 | joined across conferences: dblp, same name |
 | Yier Jin | DATE 18, DAC 19, ICCAD 13, ASP-DAC 11, ISCAS 3 | 63 | joined across conferences: dblp |
 | Chaitali Chakrabarti | DATE 3, DAC 16, ICCAD 5, ASP-DAC 4, FPL 1, ISCAS 33, SC (Supercomputing) 1 | 63 | joined across conferences: dblp |
+| Edwin Hsing-Mean Sha | DATE 9, DAC 14, ICCAD 3, ASP-DAC 19, FPL 1, ISCAS 11, SAC 3, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 63 | joined across conferences: dblp |
 | Hai Jin | DATE 5, DAC 25, ISCAS 1, SEAA 1, SAC 5, SC (Supercomputing) 14, HPDC 11, MapReduce 1 | 63 | joined across conferences: dblp |
 | Lee-Sup Kim | DATE 1, DAC 9, ICCAD 11, ISCAS 42 | 63 | joined across conferences: dblp |
 | Mary Jane Irwin | ARITH 4, RM 2, DATE 16, DAC 19, ICCAD 6, ASP-DAC 7, FPL 1, ISCAS 3, DSD 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 3 | 63 | joined across conferences: dblp, same name |
@@ -261,7 +262,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Amine Bermak | ASP-DAC 1, ISCAS 59, VLSI-SoC (IFIP VLSI) 3 | 62 | joined across conferences: dblp |
 | Arijit Raychowdhury | DATE 14, DAC 11, ICCAD 8, ASP-DAC 3, ISMVL 1, ISCAS 16, VLSI-SoC (IFIP VLSI) 9, SC (Supercomputing) 1 | 62 | joined across conferences: dblp |
 | José M. de la Rosa | DATE 1, ISCAS 57, VLSI-SoC (IFIP VLSI) 5 | 62 | joined across conferences: dblp |
-| Edwin Hsing-Mean Sha | DATE 9, DAC 14, ICCAD 3, ASP-DAC 19, FPL 1, ISCAS 11, SAC 3, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 62 | joined across conferences: dblp |
 | In-Cheol Park | DATE 1, DAC 9, ICCAD 4, ASP-DAC 13, ISCAS 35 | 62 | joined across conferences: dblp |
 | Jacob White | DATE 2, DAC 29, ICCAD 30, ISCAS 1 | 62 | joined across conferences: dblp |
 | Massimo Alioto | DATE 3, ISCAS 58, VLSI-SoC (IFIP VLSI) 1 | 62 | joined across conferences: dblp |
@@ -275,6 +275,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Oliver Bringmann | DATE 48, DAC 5, ICCAD 2, ASP-DAC 10, DSD 10, SEAA 2, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 1 | 59 | joined across conferences: dblp, same name |
 | Matteo Sonza Reorda | DATE 42, DAC 1, FPL 3, ISCAS 3, DSD 4, SAC 5, VLSI-SoC (IFIP VLSI) 16, SC (Supercomputing) 1, RISC-V HPC 1 | 59 | joined across conferences: dblp |
 | Jan M. Rabaey | DATE 14, DAC 21, ICCAD 10, ASP-DAC 5, FPL 2, ISCAS 15, DSD 2 | 59 | joined across conferences: dblp |
+| Robert B. Ross | SC (Supercomputing) 35, HPDC 6, ROSS 2, WORKS 2, Frontiers in Generative AI 1, ISAV 1, PDSW (PDSW-DISCS) 12, PMBS 6, ProTools (ESPT, VPA) 2, IPDRM 2 | 59 | joined across conferences: dblp |
 | Sheng Di | SC (Supercomputing) 36, HPDC 13, Frontiers in Generative AI 1, DRBSD 17 | 59 | joined across conferences: dblp |
 | Viktor K. Prasanna | DAC 1, FPL 43, SC (Supercomputing) 8, HPDC 2, CLADE 1, FlexScience (ScienceCloud) 1, MapReduce 1, ESPM2 1, IA3 2, ML with Graphs 1, PEHC 1 | 59 | joined across conferences: dblp |
 | Hidetoshi Onodera | IWLS 1, DAC 4, ICCAD 9, ASP-DAC 34, FPL 4, ISCAS 8, VLSI-SoC (IFIP VLSI) 1 | 59 | joined across conferences: dblp, same name |
@@ -298,7 +299,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shih-Chii Liu | ISCAS 56, SAC 1 | 57 | joined across conferences: dblp |
 | Takashi Sato | DATE 8, DAC 11, ICCAD 11, ASP-DAC 21, ISCAS 6 | 57 | joined across conferences: dblp |
 | Ian O'Connor | DATE 55, DAC 4, ICCAD 2, ASP-DAC 3, ISCAS 3, VLSI-SoC (IFIP VLSI) 29 | 56 | joined across conferences: dblp |
-| Robert B. Ross | SC (Supercomputing) 35, HPDC 6, ROSS 2, WORKS 2, Frontiers in Generative AI 1, ISAV 1, PDSW (PDSW-DISCS) 10, PMBS 5, ProTools (ESPT, VPA) 2, IPDRM 2 | 56 | joined across conferences: dblp |
 | Shyh-Jye Jou | DATE 2, ICCAD 3, ASP-DAC 4, ISCAS 47 | 56 | joined across conferences: dblp |
 | Sujit Dey | IWLS 1, DATE 3, DAC 30, ICCAD 16, ASP-DAC 5, VLSI-SoC (IFIP VLSI) 1 | 56 | joined across conferences: checked, dblp |
 | Lionel Torres | DATE 28, DAC 3, FPL 24, ISCAS 5, DSD 2, VLSI-SoC (IFIP VLSI) 14 | 55 | joined across conferences: dblp |
@@ -321,12 +321,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wolfgang Kunz | IWLS 5, DATE 16, DAC 11, ICCAD 13, ASP-DAC 4, FPL 1, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 4 | 53 | joined across conferences: dblp, same name |
 | Hung-Ming Chen | IWLS 1, DATE 17, DAC 5, ICCAD 12, ASP-DAC 17, ISCAS 3 | 53 | joined across conferences: dblp, same name |
 | Zhiyao Xie | DATE 3, DAC 19, ICCAD 17, ASP-DAC 15 | 53 | joined across conferences: dblp |
+| Alok N. Choudhary | DATE 11, DAC 4, ICCAD 2, ASP-DAC 2, FPL 2, SAC 1, SC (Supercomputing) 21, HPDC 5, AI-Science 1, ECMLS 1, PDSW (PDSW-DISCS) 3 | 53 | joined across conferences: dblp |
 | Prithviraj Banerjee | DATE 6, DAC 19, ICCAD 10, ASP-DAC 8, ISCAS 7, SC (Supercomputing) 3 | 53 | joined across conferences: dblp |
+| Ewa Deelman | SAC 1, SC (Supercomputing) 14, HPDC 7, CLADE 1, FlexScience (ScienceCloud) 2, P-RECS 2, WORKS 27, INDIS 3, NDM 1, PMBS 1 | 52 | joined across conferences: dblp |
 | Fernando Gehm Moraes | DATE 7, ASP-DAC 1, FPL 9, ISCAS 25, DSD 1, VLSI-SoC (IFIP VLSI) 12 | 52 | joined across conferences: dblp |
 | Naofumi Homma | RM 1, DATE 2, DAC 1, ICCAD 1, ASP-DAC 1, FPL 1, ISMVL 23, ULSIWS 10, ISCAS 14, DSD 1 | 52 | joined across conferences: dblp, same name |
 | Azadeh Davoodi | IWLS 10, DATE 10, DAC 10, ICCAD 10, ASP-DAC 11, ISCAS 2 | 52 | joined across conferences: dblp, same name |
 | Puneet Gupta | DATE 12, DAC 19, ICCAD 10, ASP-DAC 12 | 52 | joined across conferences: dblp |
-| Alok N. Choudhary | DATE 11, DAC 4, ICCAD 2, ASP-DAC 2, FPL 2, SAC 1, SC (Supercomputing) 21, HPDC 5, AI-Science 1, ECMLS 1, PDSW (PDSW-DISCS) 2 | 52 | joined across conferences: dblp |
 | Izzet Kale | DATE 1, ISCAS 51 | 52 | joined across conferences: dblp |
 | Jun Yu | DATE 5, DAC 19, ICCAD 15, ASP-DAC 4, FPL 5, ISCAS 4 | 52 | joined across conferences: dblp |
 | Li-C. Wang | DATE 9, DAC 19, ICCAD 9, ASP-DAC 14, ISCAS 1 | 52 | joined across conferences: dblp |
@@ -353,6 +354,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Valentina Ciriani | IWLS 5, IWSBP 10, DATE 10, DAC 3, ISMVL 1, DSD 15, DSD/SEAA WiP 2, VLSI-SoC (IFIP VLSI) 7 | 50 | joined across conferences: same name |
 | Ponnuswamy Sadayappan | DAC 3, SC (Supercomputing) 34, HPDC 7, ROSS 1, AI4S (MLHPC) 2, IA3 1, LLVM-HPC 1, WOLFHPC 2, DRBSD 1 | 50 | joined across conferences: dblp |
 | Ronald Tetzlaff | DATE 4, ISCAS 48 | 50 | joined across conferences: dblp |
+| Dan Feng | DATE 21, DAC 11, ICCAD 2, ASP-DAC 1, ISCAS 1, SC (Supercomputing) 8, HPDC 4, PDSW (PDSW-DISCS) 3 | 50 | joined across conferences: dblp |
 | Lech Józwiak | IWLS 2, IWSBP 3, RM 4, DATE 1, ISMVL 4, ISCAS 1, DSD 30, SEAA 5, VLSI-SoC (IFIP VLSI) 1 | 50 | joined across conferences: same name |
 | Willy M. C. Sansen | DATE 7, DAC 10, ICCAD 8, ISCAS 26 | 50 | joined across conferences: dblp |
 | Jing-Yang Jou | IWLS 3, DATE 2, DAC 3, ICCAD 7, ASP-DAC 22, ISCAS 12, VLSI-SoC (IFIP VLSI) 1 | 50 | joined across conferences: dblp, same name |
@@ -362,13 +364,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Timo D. Hämäläinen | DATE 5, FPL 2, ISCAS 23, DSD 20 | 50 | joined across conferences: dblp |
 | Vladimir Zolotov | IWLS 1, DATE 5, DAC 20, ICCAD 20, ASP-DAC 3, ISCAS 1 | 50 | joined across conferences: dblp, initials |
 | Andreas Herkersdorf | DATE 32, DAC 4, ASP-DAC 1, FPL 6, ISCAS 1, DSD 12, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 4 | 49 | joined across conferences: dblp, same name |
-| Ewa Deelman | SAC 1, SC (Supercomputing) 14, HPDC 7, CLADE 1, FlexScience (ScienceCloud) 2, P-RECS 2, WORKS 24, INDIS 3, NDM 1, PMBS 1 | 49 | joined across conferences: dblp |
 | Partha Pratim Pande | DATE 31, DAC 5, ICCAD 14, ISCAS 4, DSD 1 | 49 | joined across conferences: dblp |
 | Petr Fiser | IWLS 10, IWSBP 19, ICCAD 1, DSD 23, DSD/SEAA WiP 1 | 49 | joined across conferences: same name |
 | Luca P. Carloni | IWLS 2, DATE 15, DAC 17, ICCAD 8, ASP-DAC 4, FPL 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 4, SC (Supercomputing) 1 | 49 | joined across conferences: dblp, same name |
 | Zhiru Zhang | IWLS 2, DATE 4, DAC 21, ICCAD 18, ASP-DAC 5, SC (Supercomputing) 2 | 49 | joined across conferences: dblp, same name |
 | Martin Lukac | IWLS 1, IWSBP 5, RM 7, ISMVL 24, ULSIWS 12, DSD 2 | 49 | joined across conferences: same name |
-| Dan Feng | DATE 21, DAC 11, ICCAD 2, ASP-DAC 1, ISCAS 1, SC (Supercomputing) 8, HPDC 4, PDSW (PDSW-DISCS) 2 | 49 | joined across conferences: dblp |
 | Houman Homayoun | DATE 16, DAC 17, ICCAD 6, ASP-DAC 5, FPL 1, ISCAS 5 | 49 | joined across conferences: dblp |
 | Tsun-Ming Tseng | DATE 7, DAC 13, ICCAD 21, ASP-DAC 8, ISCAS 1 | 49 | joined across conferences: dblp |
 | Arjuna Madanayake | ARITH 2, ISCAS 47 | 49 | joined across conferences: dblp |
@@ -394,6 +394,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xueqing Li | DATE 11, DAC 13, ICCAD 7, ASP-DAC 6, ISCAS 10, VLSI-SoC (IFIP VLSI) 2 | 48 | joined across conferences: dblp |
 | Zhou Jin | DATE 13, DAC 14, ICCAD 13, ASP-DAC 5, ISCAS 1, SC (Supercomputing) 3 | 48 | joined across conferences: dblp |
 | Wei W. Xing | DATE 4, DAC 23, ICCAD 12, ASP-DAC 8, VLSI-SoC (IFIP VLSI) 1 | 48 | joined across conferences: dblp |
+| Manish Parashar | SC (Supercomputing) 19, HPDC 22, BigSystem 2, CLADE 4, DIDC (DADC) 2, FlexScience (ScienceCloud) 2, UPGRADE-CN 1, ROSS 1, WORKS 3, ESPM2 2, ISAV 1, NDM 1, PDSW (PDSW-DISCS) 1, UrgentHPC 1, WHPCF 1, Interactive HPC (Interactive and Urgent HPC) 1 | 47 | joined across conferences: dblp |
 | Hans-Joachim Wunderlich | DATE 32, DAC 9, ICCAD 6, ASP-DAC 2, FPL 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 47 | joined across conferences: dblp |
 | Ahmad-Reza Sadeghi | DATE 11, DAC 28, ICCAD 6, ASP-DAC 1, FPL 1, SAC 1, VLSI-SoC (IFIP VLSI) 1 | 47 | joined across conferences: dblp |
 | Soonhoi Ha | DATE 14, DAC 15, ICCAD 2, ASP-DAC 14, DSD 2, SC (Supercomputing) 1 | 47 | joined across conferences: dblp |
@@ -403,7 +404,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Santiago Celma | ISCAS 43, VLSI-SoC (IFIP VLSI) 4 | 47 | joined across conferences: dblp |
 | Zhonghai Lu | DATE 17, DAC 2, ICCAD 2, ASP-DAC 5, FPL 2, ISCAS 9, DSD 9, VLSI-SoC (IFIP VLSI) 1 | 47 | joined across conferences: dblp |
 | Dhabaleswar K. Panda | ARITH 1, SC (Supercomputing) 44, HPDC 7, AI4Sys 1, AI4S (MLHPC) 2, COMHPC 1, D-HPC 1, DLS 1, ExaMPI 1, LLVM-HPC 1, PAW-ATM (PAW) 2, PDSW (PDSW-DISCS) 2, IPDRM 6 | 46 | joined across conferences: dblp |
-| Manish Parashar | SC (Supercomputing) 19, HPDC 22, BigSystem 2, CLADE 4, DIDC (DADC) 2, FlexScience (ScienceCloud) 2, UPGRADE-CN 1, ROSS 1, WORKS 3, ESPM2 2, ISAV 1, NDM 1, UrgentHPC 1, WHPCF 1, Interactive HPC (Interactive and Urgent HPC) 1 | 46 | joined across conferences: dblp |
 | Luís Miguel Silveira | DATE 27, DAC 9, ICCAD 9, ASP-DAC 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 10 | 46 | joined across conferences: dblp |
 | Carl Sechen | IWLS 5, DATE 12, DAC 12, ICCAD 16, ISCAS 6 | 46 | joined across conferences: dblp, same name |
 | Laxmikant V. Kalé | SC (Supercomputing) 29, HPDC 5, FlexScience (ScienceCloud) 1, ROSS 3, CANOPIE-HPC 1, E2SC 1, ESPM2 5, ExaMPI 1, IA3 2, ProTools (ESPT, VPA) 1, WOLFHPC 1, IPDRM 1 | 46 | joined across conferences: dblp |
@@ -452,7 +452,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yngvar Berg | ISMVL 11, ISCAS 29, VLSI-SoC (IFIP VLSI) 4 | 44 | joined across conferences: dblp |
 | Davide Rossi | ARITH 2, DATE 23, DAC 3, ASP-DAC 2, ISCAS 10, DSD 4, DSD/SEAA WiP 1, SAC 9, VLSI-SoC (IFIP VLSI) 2 | 43 | joined across conferences: dblp, same name |
 | Douglas Thain | SC (Supercomputing) 5, HPDC 18, CLADE 1, DIDC (DADC) 1, ECMLS 2, FlexScience (ScienceCloud) 2, HiPS 1, LSAP 1, MDQCS 1, VTDC 2, WORKS 9, HPPSS 1, PDSW (PDSW-DISCS) 2, ProTools (ESPT, VPA) 1, XLOOP 1 | 43 | joined across conferences: dblp |
+| Michael E. Papka | SC (Supercomputing) 24, HPDC 9, CLADE 1, AI4S (MLHPC) 1, HUST 1, ISAV 6, PMBS 1, ProTools (ESPT, VPA) 2, UltraVis 2, XLOOP 1 | 43 | joined across conferences: dblp |
 | Qi Zhu | IWLS 1, DATE 8, DAC 13, ICCAD 15, ASP-DAC 7, ISCAS 1, DSD 1 | 43 | joined across conferences: dblp, same name |
+| Venkatram Vishwanath | SC (Supercomputing) 22, HPDC 2, AI4S (MLHPC) 2, COMHPC 1, DLS 1, E2SC 1, HPPSS 1, HUST 1, ISAV 3, ML with Graphs 1, NDM 1, PDSW (PDSW-DISCS) 2, PMBS 4, ProTools (ESPT, VPA) 1, UltraVis 1, WACCPD 1, XLOOP 1 | 43 | joined across conferences: dblp |
 | Jeyavijayan Rajendran | DATE 11, DAC 12, ICCAD 12, ASP-DAC 4, ISCAS 5, VLSI-SoC (IFIP VLSI) 1 | 43 | joined across conferences: dblp |
 | Wayne Wei-Ming Dai | DATE 1, DAC 11, ICCAD 17, ASP-DAC 10, FPL 1, ISCAS 5 | 43 | joined across conferences: dblp |
 | Andreas G. Veneris | DATE 16, DAC 3, ICCAD 6, ASP-DAC 15, ISCAS 4 | 43 | joined across conferences: dblp |
@@ -471,12 +473,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dirk Koch | DATE 2, FPL 51, ISCAS 2 | 42 | joined across conferences: dblp |
 | Marc Geilen | DATE 27, DAC 6, ASP-DAC 1, DSD 19 | 42 | joined across conferences: dblp |
 | Fadi J. Kurdahi | DATE 19, DAC 7, ICCAD 5, ASP-DAC 6, FPL 2, ISCAS 7, DSD 2, VLSI-SoC (IFIP VLSI) 3 | 42 | joined across conferences: dblp |
-| Michael E. Papka | SC (Supercomputing) 24, HPDC 9, CLADE 1, AI4S (MLHPC) 1, HUST 1, ISAV 6, PMBS 1, ProTools (ESPT, VPA) 2, UltraVis 1, XLOOP 1 | 42 | joined across conferences: dblp |
 | Christos A. Papachristou | IWLS 1, ARITH 2, DATE 18, DAC 16, ICCAD 4, FPL 1, ISCAS 4 | 42 | joined across conferences: dblp, same name |
 | Erich Barke | DATE 19, DAC 7, ICCAD 4, ASP-DAC 6, FPL 7, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 42 | joined across conferences: dblp |
 | Twan Basten | DATE 23, DAC 5, ISCAS 1, DSD 16, SAC 1 | 42 | joined across conferences: dblp |
 | Peter Zipf | ARITH 3, DATE 1, ASP-DAC 1, FPL 31, ISCAS 6, VLSI-SoC (IFIP VLSI) 3 | 42 | joined across conferences: dblp |
-| Venkatram Vishwanath | SC (Supercomputing) 22, HPDC 2, AI4S (MLHPC) 2, COMHPC 1, DLS 1, E2SC 1, HPPSS 1, HUST 1, ISAV 3, ML with Graphs 1, PDSW (PDSW-DISCS) 2, PMBS 4, ProTools (ESPT, VPA) 1, UltraVis 1, WACCPD 1, XLOOP 1 | 42 | joined across conferences: dblp |
 | Zili Shao | DATE 17, DAC 11, ICCAD 2, ASP-DAC 13, ISCAS 2 | 42 | joined across conferences: dblp |
 | Hao Geng | DATE 10, DAC 15, ICCAD 12, ASP-DAC 6 | 42 | joined across conferences: dblp |
 | Vassilis Paliouras | ARITH 8, DATE 1, ICCAD 1, FPL 1, ISCAS 28, DSD 1, SEAA 1, VLSI-SoC (IFIP VLSI) 2 | 42 | joined across conferences: dblp |
@@ -548,6 +548,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tommi Mikkonen | SEAA 26, SAC 13 | 39 | joined across conferences: dblp |
 | Todd Gamblin | SC (Supercomputing) 39, CANOPIE-HPC 1, HPCTESTS 1, HUST 2, P3HPC 1, ProTools (ESPT, VPA) 5, WACCPD 1, WOLFHPC 1 | 38 | joined across conferences: dblp |
 | Samuel Williams | ICCAD 1, SC (Supercomputing) 25, DLS 1, MCHPC 1, P3HPC 5, PAW-ATM (PAW) 1, PMBS 10, WACCPD 1, XLOOP 1 | 38 | joined across conferences: dblp |
+| Antonino Tumeo | DATE 9, DAC 4, ICCAD 9, ASP-DAC 7, FPL 3, SC (Supercomputing) 6, HiPCNA-PG 1, IA3 2, PDSW (PDSW-DISCS) 1, PMBS 1, IPDRM 2 | 38 | joined across conferences: dblp |
 | Andreas Gerstlauer | ARITH 1, DATE 18, DAC 6, ICCAD 4, ASP-DAC 12, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 38 | joined across conferences: dblp |
 | David Novo | IWLS 3, DATE 24, DAC 4, ICCAD 3, ASP-DAC 1, FPL 5, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 38 | joined across conferences: dblp, same name |
 | Jean-Michel Muller | ARITH 40, FPL 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 38 | joined across conferences: dblp |
@@ -558,6 +559,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David W. Matula | ARITH 36, DATE 1, ISMVL 2 | 38 | joined across conferences: dblp |
 | Priyank Kalla | IWLS 13, IWSBP 2, DATE 8, DAC 1, ICCAD 7, ASP-DAC 2, ISMVL 2, ULSIWS 1, VLSI-SoC (IFIP VLSI) 3 | 38 | joined across conferences: dblp, same name |
 | Wai-Kei Mak | DAC 4, ICCAD 13, ASP-DAC 19, FPL 2, ISCAS 1 | 38 | joined across conferences: dblp |
+| Xian-He Sun | DATE 1, DAC 1, ICCAD 1, SC (Supercomputing) 16, HPDC 7, REX-IO 2, MCHPC 2, PDSW (PDSW-DISCS) 8, ScalAH (ScalA) 1 | 38 | joined across conferences: dblp |
 | Yusuke Matsunaga | IWLS 19, RM 1, DATE 1, DAC 5, ICCAD 6, ASP-DAC 6, ISCAS 1 | 38 | joined across conferences: same name |
 | Jinn-Shyan Wang | DATE 2, DAC 2, ICCAD 1, ASP-DAC 8, ISCAS 24, VLSI-SoC (IFIP VLSI) 1 | 38 | joined across conferences: dblp |
 | Kunihiro Asada | IWLS 2, DATE 4, ASP-DAC 22, FPL 1, ISCAS 8, VLSI-SoC (IFIP VLSI) 1 | 38 | joined across conferences: dblp, same name |
@@ -573,7 +575,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yung-Chih Chen | DATE 17, DAC 5, ICCAD 4, ASP-DAC 11, ISCAS 1 | 38 | joined across conferences: dblp |
 | Zhuo Li | DATE 2, DAC 12, ICCAD 17, ASP-DAC 6, ISCAS 1 | 38 | joined across conferences: dblp |
 | Heinz Riener | IWLS 18, IWSBP 2, DATE 10, DAC 4, ICCAD 1, ASP-DAC 4, ISMVL 2, DSD 1, VLSI-SoC (IFIP VLSI) 3 | 37 | joined across conferences: same name |
-| Antonino Tumeo | DATE 9, DAC 4, ICCAD 9, ASP-DAC 7, FPL 3, SC (Supercomputing) 6, IA3 2, PDSW (PDSW-DISCS) 1, PMBS 1, IPDRM 2 | 37 | joined across conferences: dblp |
 | Geoffrey C. Fox | SC (Supercomputing) 17, HPDC 17, BigSystem 1, CLADE 1, ECMLS 2, MapReduce 1, AI4S (MLHPC) 2, PyHPC 1, XLOOP 1 | 37 | joined across conferences: dblp |
 | Leonidas Kosmidis | DATE 24, DAC 5, ICCAD 4, DSD 6, SAC 4 | 37 | joined across conferences: dblp |
 | Andrew A. Chien | DATE 1, SC (Supercomputing) 17, HPDC 16, CLADE 1, HiPS 1, FTXS 2, E2SC 1, PAW-ATM (PAW) 1, PMBS 2 | 37 | joined across conferences: dblp |
@@ -583,7 +584,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kartik Mohanram | IWLS 1, DATE 18, DAC 11, ICCAD 7, ASP-DAC 1, ISCAS 1 | 37 | joined across conferences: dblp, same name |
 | Alex Doboli | IWLS 2, DATE 19, DAC 5, ISCAS 10, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 37 | joined across conferences: dblp, same name |
 | Johann Knechtel | DATE 9, DAC 6, ICCAD 9, ASP-DAC 5, ISCAS 7, VLSI-SoC (IFIP VLSI) 2 | 37 | joined across conferences: dblp |
-| Xian-He Sun | DATE 1, DAC 1, ICCAD 1, SC (Supercomputing) 16, HPDC 7, REX-IO 2, MCHPC 2, PDSW (PDSW-DISCS) 7, ScalAH (ScalA) 1 | 37 | joined across conferences: dblp |
 | Ümit Y. Ogras | DATE 11, DAC 12, ICCAD 13, ASP-DAC 1, ISCAS 1 | 37 | joined across conferences: dblp |
 | Adnan Aziz | IWLS 15, DATE 2, DAC 10, ICCAD 7, ASP-DAC 2, VLSI-SoC (IFIP VLSI) 1 | 37 | joined across conferences: dblp, same name |
 | Baoyong Chi | ASP-DAC 4, ISCAS 33 | 37 | joined across conferences: dblp |
@@ -607,10 +607,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Carles Hernández | DATE 22, DAC 6, ICCAD 1, ASP-DAC 1, FPL 1, DSD 10, SAC 1 | 36 | joined across conferences: dblp |
 | Peter A. Dinda | DATE 2, SC (Supercomputing) 7, HPDC 28, VTDC 2, ROSS 2, ExaMPI 1 | 36 | joined across conferences: dblp |
 | Steven M. Nowick | IWLS 11, DATE 9, DAC 10, ICCAD 8, ASP-DAC 2, VLSI-SoC (IFIP VLSI) 1 | 36 | joined across conferences: dblp, same name |
+| Kesheng Wu | SC (Supercomputing) 10, HPDC 3, AI-Science 2, SNTA 17, INDIS 1, ISAV 1, NDM 1, PDSW (PDSW-DISCS) 2, WHPCF 3 | 36 | joined across conferences: dblp |
 | Steven J. E. Wilton | ICCAD 2, FPL 33, ISCAS 3, SC (Supercomputing) 1 | 36 | joined across conferences: dblp |
 | Caiwen Ding | DATE 5, DAC 11, ICCAD 12, ASP-DAC 4, ISCAS 2, SC (Supercomputing) 4 | 36 | joined across conferences: dblp |
 | Minkyu Je | DATE 2, ICCAD 1, ASP-DAC 2, ISCAS 33 | 36 | joined across conferences: dblp, same name |
 | Chia-Lin Yang | DATE 6, DAC 10, ICCAD 11, ASP-DAC 7, ISCAS 1, SAC 2 | 36 | joined across conferences: dblp |
+| Philip H. Carns | SC (Supercomputing) 10, HPDC 3, ROSS 1, WORKS 2, REX-IO 1, PDSW (PDSW-DISCS) 12, PMBS 4, ProTools (ESPT, VPA) 3, IPDRM 1 | 36 | joined across conferences: dblp |
 | Philip K. T. Mok | ASP-DAC 3, ISCAS 33, VLSI-SoC (IFIP VLSI) 1 | 36 | joined across conferences: dblp, initials |
 | Robert P. Dick | DATE 17, DAC 7, ICCAD 9, ASP-DAC 4 | 36 | joined across conferences: dblp |
 | Ruchir Puri | IWLS 2, DATE 3, DAC 18, ICCAD 10, ASP-DAC 2, ISCAS 2 | 36 | joined across conferences: dblp, same name |
@@ -636,7 +638,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marcel Walter | IWLS 14, DATE 10, DAC 5, ASP-DAC 5, ISCAS 2, DSD 3, SC (Supercomputing) 1 | 35 | joined across conferences: dblp, same name |
 | Iris Bahar | IWLS 12, DATE 7, DAC 8, ICCAD 10, FPL 2 | 35 | joined across conferences: dblp, same name |
 | José Monteiro | IWLS 3, DATE 8, DAC 5, ICCAD 5, ASP-DAC 1, ISCAS 5, DSD 1, VLSI-SoC (IFIP VLSI) 10, WACCPD 1 | 35 | joined across conferences: dblp, same name |
-| Kesheng Wu | SC (Supercomputing) 10, HPDC 3, AI-Science 2, SNTA 17, INDIS 1, ISAV 1, PDSW (PDSW-DISCS) 2, WHPCF 3 | 35 | joined across conferences: dblp |
 | Daniel Mueller-Gritschneder | DATE 22, DAC 7, ICCAD 2, ASP-DAC 4, ISCAS 1, DSD 2 | 35 | joined across conferences: dblp |
 | Michael Glaß | DATE 20, DAC 11, ICCAD 1, ASP-DAC 1, FPL 1, DSD 2, VLSI-SoC (IFIP VLSI) 1, ESPM2 1 | 35 | joined across conferences: dblp |
 | Mottaqiallah Taouil | DATE 24, DAC 1, ASP-DAC 2, ISCAS 1, DSD 5, VLSI-SoC (IFIP VLSI) 4 | 35 | joined across conferences: dblp |
@@ -676,7 +677,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mengying Zhao | DATE 10, DAC 16, ICCAD 3, ASP-DAC 2, SAC 2, VLSI-SoC (IFIP VLSI) 2 | 34 | joined across conferences: dblp |
 | Michael Orshansky | IWLS 1, DATE 6, DAC 12, ICCAD 15, SAC 1 | 34 | joined across conferences: dblp, same name |
 | Mohammad Hassan Najafi | IWLS 3, DATE 9, DAC 10, ICCAD 3, ASP-DAC 3, ISCAS 7 | 34 | joined across conferences: dblp, same name |
-| Philip H. Carns | SC (Supercomputing) 10, HPDC 3, ROSS 1, WORKS 2, REX-IO 1, PDSW (PDSW-DISCS) 11, PMBS 3, ProTools (ESPT, VPA) 3, IPDRM 1 | 34 | joined across conferences: dblp |
 | Zeljko Zilic | IWLS 1, RM 2, DATE 3, DAC 5, ICCAD 1, ASP-DAC 3, ISMVL 9, ULSIWS 3, ISCAS 7, DSD 1 | 34 | joined across conferences: same name |
 | Cong-Kha Pham | ASP-DAC 2, ISCAS 31, VLSI-SoC (IFIP VLSI) 1 | 34 | joined across conferences: dblp |
 | Michel S. Nakhla | DATE 2, DAC 5, ICCAD 9, ASP-DAC 1, ISCAS 17 | 34 | joined across conferences: dblp |
@@ -696,6 +696,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Feiyi Wang | SC (Supercomputing) 19, HPDC 2, WORKS 1, SNTA 1, AI4S (MLHPC) 2, ExHetAI 1, IA3 1, PDSW (PDSW-DISCS) 6, XLOOP 1, DRBSD 2 | 33 | joined across conferences: dblp |
 | Georg Sigl | DATE 17, DAC 2, ICCAD 6, ASP-DAC 3, DSD 6, VLSI-SoC (IFIP VLSI) 2 | 33 | joined across conferences: dblp |
 | Jean-Luc Danger | DATE 17, DAC 2, ASP-DAC 1, FPL 4, ISCAS 1, DSD 11 | 33 | joined across conferences: dblp |
+| Rajkumar Kettimuthu | SC (Supercomputing) 10, HPDC 8, AI-Science 3, DIDC (DADC) 1, SNTA 1, AI4S (MLHPC) 1, DLS 1, INDIS 6, NDM 1, PDSW (PDSW-DISCS) 1, PHOTONICS 1, XLOOP 2 | 33 | joined across conferences: dblp |
 | Shigeru Yamashita | DATE 7, DAC 3, ICCAD 4, ASP-DAC 13, ISMVL 5, ISCAS 2, DSD 2 | 33 | joined across conferences: dblp |
 | Andrea Marongiu | DATE 24, DAC 2, ISCAS 1, DSD 8 | 33 | joined across conferences: dblp |
 | Magdy S. Abadir | DATE 8, DAC 14, ICCAD 5, ASP-DAC 5, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 33 | joined across conferences: dblp |
@@ -727,7 +728,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dip Goswami | DATE 18, DAC 4, ASP-DAC 4, DSD 8, SAC 1 | 32 | joined across conferences: dblp |
 | Luca Daniel | DATE 9, DAC 11, ICCAD 12, ASP-DAC 2, ISCAS 1 | 32 | joined across conferences: dblp |
 | Rainer Dömer | DATE 12, DAC 2, ICCAD 1, ASP-DAC 19, DSD 1 | 32 | joined across conferences: dblp |
-| Rajkumar Kettimuthu | SC (Supercomputing) 10, HPDC 8, AI-Science 3, DIDC (DADC) 1, SNTA 1, AI4S (MLHPC) 1, DLS 1, INDIS 6, PDSW (PDSW-DISCS) 1, PHOTONICS 1, XLOOP 2 | 32 | joined across conferences: dblp |
 | Dhiraj K. Pradhan | IWLS 2, DATE 11, DAC 1, ICCAD 5, ASP-DAC 2, ISCAS 9, DSD 2, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 32 | joined across conferences: dblp, same name |
 | Lavanya Ramakrishnan | SC (Supercomputing) 7, HPDC 7, FlexScience (ScienceCloud) 4, VTDC 1, WORKS 10, AI4S (MLHPC) 1, INDIS 1, UrgentHPC 2, Interactive HPC (Interactive and Urgent HPC) 1 | 32 | joined across conferences: dblp |
 | Philippe Maurine | IWLS 4, DATE 10, DAC 1, FPL 1, ISCAS 3, DSD 5, SAC 1, VLSI-SoC (IFIP VLSI) 9 | 32 | joined across conferences: dblp, same name |
@@ -757,6 +757,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ignacio Laguna | SC (Supercomputing) 21, HPDC 5, FTXS 3, ROSS 1, Correctness 1, ExaMPI 1, HPCTESTS 2, LLVM-HPC 2, P3HPC 1, ScalAH (ScalA) 2, SE-HPCCSE 1 | 31 | joined across conferences: dblp |
 | Andrea Acquaviva | DATE 23, DAC 2, ISCAS 2, DSD 2, SAC 1, VLSI-SoC (IFIP VLSI) 2, PECS 1, RISC-V HPC 1 | 31 | joined across conferences: dblp |
 | Anup Das | DATE 14, DAC 3, ICCAD 6, ASP-DAC 2, FPL 4, ISCAS 3, DSD 2 | 31 | joined across conferences: dblp |
+| Alex Sim | SC (Supercomputing) 2, HPDC 3, AI-Science 2, DIDC (DADC) 1, SNTA 19, INDIS 2, NDM 3, XLOOP 1 | 31 | joined across conferences: dblp |
 | Henri Casanova | DAC 1, SC (Supercomputing) 9, HPDC 9, CLADE 1, LSAP 1, WORKS 4, EduHPC 5, PMBS 2 | 31 | joined across conferences: dblp |
 | Jae-Joon Kim | DATE 11, DAC 11, ICCAD 6, ASP-DAC 2, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 31 | joined across conferences: dblp |
 | Krzysztof Kuchcinski | DATE 5, DAC 1, ASP-DAC 1, FPL 1, ISCAS 1, DSD 19, SEAA 2, SAC 2 | 31 | joined across conferences: dblp |
@@ -797,6 +798,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nicola Nicolici | DATE 18, DAC 7, ICCAD 6, ASP-DAC 2, ISCAS 1 | 30 | joined across conferences: dblp |
 | Xiaoqing Wen | IWLS 2, DATE 13, DAC 3, ICCAD 6, ASP-DAC 2, ISCAS 6, VLSI-SoC (IFIP VLSI) 1 | 30 | joined across conferences: dblp, same name |
 | Gerald E. Sobelman | DAC 3, ICCAD 1, FPL 1, ISCAS 27 | 30 | joined across conferences: dblp, same name |
+| Maya B. Gokhale | DATE 4, FPL 6, ISCAS 1, DSD 2, SC (Supercomputing) 9, ROSS 2, HPRCTA 1, IA3 2, MCHPC 2, PDSW (PDSW-DISCS) 1, RSDHA 1, RISC-V HPC 1 | 30 | joined across conferences: dblp |
 | Shivam Bhasin | DATE 14, DAC 3, ICCAD 3, ASP-DAC 3, FPL 1, ISCAS 6, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 30 | joined across conferences: dblp |
 | Vivek De | DATE 4, DAC 14, ICCAD 6, ASP-DAC 2, ISCAS 5, FTXS 1 | 30 | joined across conferences: dblp |
 | Francesco Conti | ARITH 3, DATE 17, DAC 6, ISCAS 2, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 30 | joined across conferences: dblp |
@@ -837,11 +839,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lukas Burgholzer | DATE 8, DAC 8, ICCAD 1, ASP-DAC 7, ISMVL 2, ISCAS 1, SC (Supercomputing) 4, Quantum-HPC Software Frameworks 2 | 29 | joined across conferences: dblp |
 | Mark Po-Hung Lin | IWLS 1, DATE 6, DAC 11, ICCAD 9, ASP-DAC 5 | 29 | joined across conferences: dblp, same name |
 | Pascal Benoit | DATE 11, DAC 1, FPL 10, ISCAS 4, DSD 1, VLSI-SoC (IFIP VLSI) 5 | 29 | joined across conferences: dblp |
-| Alex Sim | SC (Supercomputing) 2, HPDC 3, AI-Science 2, DIDC (DADC) 1, SNTA 19, INDIS 2, NDM 1, XLOOP 1 | 29 | joined across conferences: dblp |
 | Gi-Joon Nam | IWLS 1, DATE 4, DAC 5, ICCAD 16, ASP-DAC 3, FPL 1, VLSI-SoC (IFIP VLSI) 1 | 29 | joined across conferences: dblp, same name |
 | Kai-Hui Chang | IWLS 15, DATE 4, DAC 3, ICCAD 3, ASP-DAC 6 | 29 | joined across conferences: dblp, same name |
 | Maciej Ogorzalek | ISCAS 29, VLSI-SoC (IFIP VLSI) 2 | 29 | joined across conferences: dblp |
-| Maya B. Gokhale | DATE 4, FPL 6, ISCAS 1, DSD 2, SC (Supercomputing) 9, ROSS 2, HPRCTA 1, IA3 2, MCHPC 2, RSDHA 1, RISC-V HPC 1 | 29 | joined across conferences: dblp |
 | Ang Li | DATE 2, DAC 4, ICCAD 3, ASP-DAC 2, FPL 2, DSD 2, SC (Supercomputing) 10, HPDC 2, FTXS 2, Correctness 1 | 29 | joined across conferences: dblp |
 | Hana Kubátová | IWSBP 3, FPL 1, DSD 26 | 29 | joined across conferences: same name |
 | Javier D. Bruguera | ARITH 11, FPL 1, ISCAS 2, DSD 13, SEAA 3 | 29 | joined across conferences: dblp |
@@ -877,6 +877,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Victor N. Kravets | IWLS 11, DATE 5, DAC 5, ICCAD 11, ASP-DAC 2 | 28 | joined across conferences: dblp, same name |
 | Dennis Gannon | ARITH 1, SC (Supercomputing) 16, HPDC 12, CLADE 1, FlexScience (ScienceCloud) 1, SOCP 1, WORKS 1 | 28 | joined across conferences: dblp |
 | Masanori Natsui | DATE 2, ASP-DAC 1, ISMVL 18, ULSIWS 7, ISCAS 5 | 28 | joined across conferences: dblp, same name |
+| Barbara M. Chapman | SC (Supercomputing) 8, HPDC 1, FTXS 1, AI4S (MLHPC) 1, Correctness 1, E2SC 1, ESPM2 1, IA3 2, LLVM-HPC 7, PAW-ATM (PAW) 3, PDSW (PDSW-DISCS) 1, PMBS 3, ScalAH (ScalA) 1, WACCPD 1 | 28 | joined across conferences: dblp |
 | Matei Ripeanu | SC (Supercomputing) 7, HPDC 14, DIDC (DADC) 1, FlexScience (ScienceCloud) 1, WORKS 1, IA3 5, PDSW (PDSW-DISCS) 2, SE-HPCCSE 1 | 28 | joined across conferences: dblp |
 | Todor P. Stefanov | DATE 11, DAC 4, ICCAD 1, ASP-DAC 1, FPL 5, DSD 9, SAC 1 | 28 | joined across conferences: dblp |
 | Christian Weis | DATE 18, DAC 2, ASP-DAC 3, ISCAS 4, DSD 1, VLSI-SoC (IFIP VLSI) 3 | 28 | joined across conferences: dblp |
@@ -885,6 +886,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Avi Ziv | ARITH 1, DATE 9, DAC 18, ICCAD 1, ASP-DAC 1 | 28 | joined across conferences: dblp |
 | Terrence S. T. Mak | DATE 10, ASP-DAC 2, FPL 7, ISCAS 5, VLSI-SoC (IFIP VLSI) 6 | 28 | joined across conferences: dblp |
 | Vasilis F. Pavlidis | DATE 10, ICCAD 5, ASP-DAC 1, FPL 1, ISCAS 9, DSD 1, VLSI-SoC (IFIP VLSI) 3 | 28 | joined across conferences: dblp |
+| Carlos Maltzahn | SC (Supercomputing) 7, HPDC 3, DIDC (DADC) 1, P-RECS 3, CANOPIE-HPC 1, PDSW (PDSW-DISCS) 14 | 28 | joined across conferences: dblp |
 | Elaheh Bozorgzadeh | DATE 6, DAC 6, ICCAD 8, ASP-DAC 5, FPL 2, DSD 2 | 28 | joined across conferences: dblp |
 | Elena Blokhina | DATE 1, ISCAS 28 | 28 | joined across conferences: dblp |
 | Joel H. Saltz | SAC 3, SC (Supercomputing) 18, HPDC 7, CLADE 1 | 28 | joined across conferences: dblp |
@@ -915,6 +917,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Weiwen Jiang | DATE 1, DAC 11, ICCAD 9, ASP-DAC 6, SC (Supercomputing) 1 | 28 | joined across conferences: dblp |
 | Xiang Xie | DATE 1, ISCAS 27 | 28 | joined across conferences: dblp |
 | Xuan Zhang | DATE 2, DAC 11, ICCAD 5, ASP-DAC 2, FPL 1, ISCAS 7 | 28 | joined across conferences: dblp |
+| William Gropp | SC (Supercomputing) 40, HPDC 7, PDSW (PDSW-DISCS) 3, PMBS 2, ProTools (ESPT, VPA) 1 | 27 | joined across conferences: dblp |
 | Paul Pop | DATE 32, DAC 2, ASP-DAC 4, DSD 6 | 27 | joined across conferences: dblp |
 | Michela Taufer | SC (Supercomputing) 14, HPDC 17, FlexScience (ScienceCloud) 1, P-RECS 2, WORKS 2, REX-IO 1, EduHPC 2, P3HPC 2, ProTools (ESPT, VPA) 1 | 27 | joined across conferences: dblp |
 | João M. P. Cardoso | DATE 7, FPL 24, ISCAS 1, DSD 2, SAC 6, VLSI-SoC (IFIP VLSI) 1 | 27 | joined across conferences: dblp |
@@ -963,6 +966,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiyuan Tang | DATE 6, DAC 5, ICCAD 7, ASP-DAC 4, ISCAS 5 | 27 | joined across conferences: dblp |
 | Yongfu Li | DATE 1, ICCAD 1, ISCAS 25 | 27 | joined across conferences: dblp |
 | Lukás Sekanina | IWLS 1, DATE 24, DAC 2, ICCAD 4, FPL 4, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 26 | joined across conferences: dblp, same name |
+| Rajeev Thakur | SC (Supercomputing) 24, HPDC 4, ROSS 1, AI4S (MLHPC) 2, ExaMPI 2, Frontiers in Generative AI 1, PDSW (PDSW-DISCS) 3, PMBS 1 | 26 | joined across conferences: dblp |
 | Gianpiero Cabodi | IWLS 3, DATE 23, DAC 6, ICCAD 3, ISCAS 2 | 26 | joined across conferences: dblp, same name |
 | Gabriela Nicolescu | DATE 27, DAC 1, ASP-DAC 4, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 26 | joined across conferences: dblp |
 | Rudy Lauwereins | DATE 17, DAC 3, ASP-DAC 3, FPL 9, DSD 2, SEAA 2 | 26 | joined across conferences: dblp |
@@ -970,7 +974,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alberto Bosio | DATE 20, DAC 1, ICCAD 1, ASP-DAC 2, DSD 1, VLSI-SoC (IFIP VLSI) 8 | 26 | joined across conferences: dblp |
 | Stefano Quer | IWLS 5, DATE 17, DAC 6, ICCAD 2, ISCAS 2 | 26 | joined across conferences: dblp, same name |
 | Zhufei Chu | IWLS 15, DATE 4, DAC 2, ICCAD 5, ASP-DAC 3, ISCAS 1, DSD 1 | 26 | joined across conferences: dblp, same name |
-| Barbara M. Chapman | SC (Supercomputing) 8, HPDC 1, FTXS 1, AI4S (MLHPC) 1, Correctness 1, E2SC 1, ESPM2 1, IA3 2, LLVM-HPC 7, PAW-ATM (PAW) 3, PMBS 3, WACCPD 1 | 26 | joined across conferences: dblp |
 | Edoardo Charbon | DATE 7, DAC 7, ICCAD 5, ASP-DAC 3, ISCAS 6, VLSI-SoC (IFIP VLSI) 2 | 26 | joined across conferences: dblp |
 | Yuanqing Cheng | DATE 4, DAC 3, ICCAD 6, ASP-DAC 7, ISCAS 6, VLSI-SoC (IFIP VLSI) 4 | 26 | joined across conferences: dblp |
 | Chung-Wei Lin | DATE 8, DAC 4, ICCAD 9, ASP-DAC 4, ISCAS 3, SEAA 1 | 26 | joined across conferences: dblp |
@@ -985,6 +988,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yosuke Iijima | ISMVL 17, ULSIWS 11 | 26 | joined across conferences: same name |
 | Chenghua Wang | ARITH 1, DATE 2, ICCAD 2, ASP-DAC 1, FPL 1, ISCAS 20 | 26 | joined across conferences: dblp, same name |
 | Gaetano Borriello | IWLS 4, DAC 14, ICCAD 7, FPL 1, ISCAS 1 | 26 | joined across conferences: initials, same name |
+| James P. Ahrens | SAC 1, SC (Supercomputing) 8, HPDC 3, AI4S (MLHPC) 1, CANOPIE-HPC 1, ISAV 5, PMBS 1, UltraVis 3, DRBSD 4 | 26 | joined across conferences: dblp |
 | Lei Ju | DATE 7, DAC 14, ICCAD 2, ASP-DAC 3, FPL 1 | 26 | joined across conferences: dblp |
 | Nader Bagherzadeh | ARITH 1, DATE 11, DAC 2, ASP-DAC 7, FPL 1, ISCAS 3, DSD 2 | 26 | joined across conferences: dblp |
 | Patrick C. McGeer | IWLS 12, DAC 9, ICCAD 5, ISCAS 1 | 26 | joined across conferences: dblp, initials |
@@ -1025,18 +1029,18 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaokang Yang | DATE 1, DAC 1, ISCAS 24 | 26 | joined across conferences: dblp |
 | Yuan Gao | DAC 1, ISCAS 23, VLSI-SoC (IFIP VLSI) 2 | 26 | joined across conferences: dblp |
 | Yuchun Ma | DAC 2, ICCAD 2, ASP-DAC 17, ISCAS 5 | 26 | joined across conferences: dblp |
-| William Gropp | SC (Supercomputing) 40, HPDC 7, PDSW (PDSW-DISCS) 2, PMBS 1, ProTools (ESPT, VPA) 1 | 25 | joined across conferences: dblp |
-| Rajeev Thakur | SC (Supercomputing) 24, HPDC 4, ROSS 1, AI4S (MLHPC) 2, ExaMPI 2, Frontiers in Generative AI 1, PDSW (PDSW-DISCS) 2, PMBS 1 | 25 | joined across conferences: dblp |
 | Cristiana Bolchini | DATE 21, DAC 1, ASP-DAC 1, FPL 1, ISCAS 7, DSD 3, SEAA 1, VLSI-SoC (IFIP VLSI) 1 | 25 | joined across conferences: dblp, same name |
 | Philippe Coussy | DATE 14, ICCAD 1, ASP-DAC 1, FPL 3, ISCAS 11, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 25 | joined across conferences: dblp |
 | Pierre G. Paulin | DATE 15, DAC 10, ICCAD 1, ASP-DAC 1, ISCAS 1, DSD 3, VLSI-SoC (IFIP VLSI) 2 | 25 | joined across conferences: dblp |
 | Tom J. Kazmierski | DATE 23, ISCAS 9, VLSI-SoC (IFIP VLSI) 1 | 25 | joined across conferences: dblp |
 | George Bosilca | SC (Supercomputing) 15, HPDC 3, FTXS 2, ROSS 1, AI4S (MLHPC) 2, ESPM2 1, PAW-ATM (PAW) 2, ProTools (ESPT, VPA) 1, ScalAH (ScalA) 4, WOLFHPC 1 | 25 | joined across conferences: dblp |
+| Simon McIntosh-Smith | DATE 1, SC (Supercomputing) 8, MCHPC 1, P3HPC 7, PMBS 10, PyHPC 1, S-HPC 1, WACCPD 1, WOLFHPC 1, RISC-V HPC 1 | 25 | joined across conferences: dblp |
 | Tim Güneysu | IWSBP 1, DATE 18, DAC 4, FPL 7, ISCAS 1, DSD 1 | 25 | joined across conferences: dblp, same name |
 | Daniele Jahier Pagliari | DATE 20, DAC 6, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 25 | joined across conferences: dblp |
 | Amit Kumar Singh | DATE 15, DAC 8, ASP-DAC 1, FPL 2, ISCAS 1, DSD 3 | 25 | joined across conferences: dblp |
 | Alberto García Ortiz | IWSBP 1, DATE 11, DAC 2, ICCAD 2, ASP-DAC 1, FPL 3, ISCAS 7, DSD 2 | 25 | joined across conferences: dblp, same name |
 | Eleonora Testa | IWLS 10, RM 1, DATE 8, DAC 6, ICCAD 1, ASP-DAC 2, ISMVL 1 | 25 | joined across conferences: same name |
+| Frank Hannig | DATE 9, DAC 2, ICCAD 2, ASP-DAC 1, FPL 7, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 1, WOLFHPC 2 | 25 | joined across conferences: dblp |
 | Frank Mueller | SAC 1, SC (Supercomputing) 17, HPDC 6, ROSS 1, PDSW (PDSW-DISCS) 1, ProTools (ESPT, VPA) 1, Quantum-HPC Software Frameworks 1, ScalAH (ScalA) 1 | 25 | joined across conferences: dblp |
 | José L. Núñez-Yáñez | DATE 3, FPL 18, ISCAS 2, DSD 4, VLSI-SoC (IFIP VLSI) 1, WACCPD 1 | 25 | joined across conferences: dblp |
 | Carl Kesselman | SC (Supercomputing) 9, HPDC 18, SCREAM 1 | 25 | joined across conferences: dblp |
@@ -1045,11 +1049,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nick Brown | FPL 2, SC (Supercomputing) 3, WORKS 1, IA3 1, LLVM-HPC 4, PyHPC 1, UrgentHPC 4, WACCPD 1, DRBSD 1, RISC-V HPC 7, Interactive HPC (Interactive and Urgent HPC) 3 | 25 | joined across conferences: dblp |
 | Alexander Saldanha | IWLS 8, DAC 9, ICCAD 10 | 25 | joined across conferences: dblp, initials |
 | Hiroto Yasuura | DATE 4, DAC 5, ICCAD 1, ASP-DAC 12, ISCAS 2, DSD 3 | 25 | joined across conferences: dblp, initials |
+| Justin M. Wozniak | SC (Supercomputing) 7, HPDC 4, FlexScience (ScienceCloud) 2, WORKS 5, AI4S (MLHPC) 2, ESPM2 1, HPTCDL 1, ISAV 1, PDSW (PDSW-DISCS) 3, PMBS 1 | 25 | joined across conferences: dblp |
 | Mahdi Nikdast | DATE 14, DAC 5, ICCAD 5, ASP-DAC 2, ISCAS 1 | 25 | joined across conferences: dblp |
 | Priyadarshini Panda | DATE 14, DAC 8, ICCAD 3, ASP-DAC 1, ISCAS 1 | 25 | joined across conferences: dblp, same name |
-| Carlos Maltzahn | SC (Supercomputing) 7, HPDC 3, DIDC (DADC) 1, P-RECS 3, CANOPIE-HPC 1, PDSW (PDSW-DISCS) 11 | 25 | joined across conferences: dblp |
 | David B. Thomas | ARITH 2, DATE 1, DAC 1, FPL 22 | 25 | joined across conferences: dblp |
-| James P. Ahrens | SAC 1, SC (Supercomputing) 8, HPDC 3, AI4S (MLHPC) 1, CANOPIE-HPC 1, ISAV 5, PMBS 1, UltraVis 2, DRBSD 4 | 25 | joined across conferences: dblp |
 | Maurizio Martina | DATE 9, DAC 4, ICCAD 1, ASP-DAC 1, FPL 3, ISCAS 5, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 25 | joined across conferences: dblp |
 | Mário P. Véstias | ARITH 1, ASP-DAC 1, FPL 16, ISCAS 1, DSD 7 | 25 | joined across conferences: dblp |
 | Robert Bogdan Staszewski | DATE 1, ICCAD 1, ISCAS 24 | 25 | joined across conferences: dblp, middle name |
@@ -1102,11 +1105,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marie-Minerve Louërat | DATE 17, ASP-DAC 2, ISCAS 13, VLSI-SoC (IFIP VLSI) 1 | 24 | joined across conferences: dblp |
 | Mark Zwolinski | DATE 18, DAC 1, ISCAS 12, VLSI-SoC (IFIP VLSI) 2 | 24 | joined across conferences: dblp |
 | Frank K. Gürkaynak | IWLS 1, ARITH 1, DATE 12, DAC 1, ICCAD 1, ISCAS 10, DSD 1, VLSI-SoC (IFIP VLSI) 4 | 24 | joined across conferences: dblp, same name |
-| Simon McIntosh-Smith | DATE 1, SC (Supercomputing) 8, MCHPC 1, P3HPC 7, PMBS 9, PyHPC 1, S-HPC 1, WACCPD 1, WOLFHPC 1, RISC-V HPC 1 | 24 | joined across conferences: dblp |
 | Marc Renaudin | IWLS 2, DATE 12, DAC 1, FPL 3, ISCAS 4, VLSI-SoC (IFIP VLSI) 8 | 24 | joined across conferences: dblp, same name |
 | Martin Schoeberl | DATE 9, DAC 2, ASP-DAC 1, FPL 6, ISCAS 1, DSD 5, SAC 5 | 24 | joined across conferences: dblp |
 | Paolo Prinetto | DATE 19, DAC 2, FPL 3, ISCAS 1, DSD 1, SAC 1, VLSI-SoC (IFIP VLSI) 2 | 24 | joined across conferences: dblp, same name |
-| Frank Hannig | DATE 9, DAC 2, ICCAD 2, ASP-DAC 1, FPL 7, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 1, WOLFHPC 1 | 24 | joined across conferences: dblp |
 | Norbert Podhorszki | SC (Supercomputing) 14, HPDC 3, CLADE 1, WORKS 2, REX-IO 1, AI4S (MLHPC) 1, ISAV 1, PMBS 1, DRBSD 3, IPDRM 1 | 24 | joined across conferences: dblp |
 | Xiaoyi Lu | SC (Supercomputing) 18, HPDC 7, PDSW (PDSW-DISCS) 1, DRBSD 1, IPDRM 1 | 24 | joined across conferences: dblp |
 | Miron Livny | SC (Supercomputing) 5, HPDC 20, DIDC (DADC) 1, WORKS 1 | 24 | joined across conferences: dblp |
@@ -1114,7 +1115,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Brian Tierney | SC (Supercomputing) 9, HPDC 9, DIDC (DADC) 1, INDIS 4, NDM 3 | 24 | joined across conferences: dblp |
 | George Karypis | DAC 3, ICCAD 2, SC (Supercomputing) 15, IA3 5, PDSW (PDSW-DISCS) 1 | 24 | joined across conferences: dblp |
 | Hartmut Kaiser | SC (Supercomputing) 5, FTXS 1, ROSS 1, AI4S (MLHPC) 1, DLS 1, ESPM2 7, P3HPC 1, PAW-ATM (PAW) 1, PyHPC 1, ScalAH (ScalA) 3, IPDRM 2, RISC-V HPC 2 | 24 | joined across conferences: dblp |
-| Justin M. Wozniak | SC (Supercomputing) 7, HPDC 4, FlexScience (ScienceCloud) 2, WORKS 5, AI4S (MLHPC) 2, ESPM2 1, HPTCDL 1, ISAV 1, PDSW (PDSW-DISCS) 2, PMBS 1 | 24 | joined across conferences: dblp |
 | Prabhat | SC (Supercomputing) 15, HPDC 3, DIDC (DADC) 1, AI4S (MLHPC) 1, DLS 1, PDSW (PDSW-DISCS) 3, PMBS 1, Interactive HPC (Interactive and Urgent HPC) 1 | 24 | joined across conferences: dblp |
 | Rongliang Fu | IWLS 1, DATE 5, DAC 7, ICCAD 9, ASP-DAC 3, ISCAS 1 | 24 | joined across conferences: dblp, same name |
 | Vittorio Zaccaria | DATE 15, DAC 2, ICCAD 1, ASP-DAC 1, FPL 1, ISCAS 2, DSD 2, SAC 1, VLSI-SoC (IFIP VLSI) 1 | 24 | joined across conferences: dblp |
@@ -1169,7 +1169,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin Kumm | ARITH 12, ASP-DAC 1, FPL 11, ISCAS 5 | 23 | joined across conferences: dblp |
 | Reiner W. Hartenstein | DATE 3, ASP-DAC 4, FPL 18, DSD 1, SAC 1, VLSI-SoC (IFIP VLSI) 1, HPRCTA 1 | 23 | joined across conferences: dblp, initials |
 | Alessandro Tempia Calvino | IWLS 13, DATE 3, DAC 4, ICCAD 1, ASP-DAC 6, VLSI-SoC (IFIP VLSI) 1 | 23 | joined across conferences: dblp, same name |
+| Garth A. Gibson | SC (Supercomputing) 14, HPDC 4, Astro-HPC 1, MapReduce 1, PDSW (PDSW-DISCS) 8 | 23 | joined across conferences: dblp |
 | Piet Wambacq | DATE 16, DAC 3, ISCAS 9 | 23 | joined across conferences: dblp |
+| Robert Latham | SC (Supercomputing) 14, ROSS 1, WORKS 1, ExaMPI 2, PDSW (PDSW-DISCS) 7, PMBS 1, ProTools (ESPT, VPA) 2 | 23 | joined across conferences: dblp |
 | Abbas Rahimi | DATE 21, DAC 4, ISCAS 2 | 23 | joined across conferences: dblp |
 | Gunar Schirner | DATE 11, DAC 3, ICCAD 2, ASP-DAC 7, VLSI-SoC (IFIP VLSI) 4 | 23 | joined across conferences: dblp |
 | Srinivasan Murali | DATE 12, DAC 5, ICCAD 2, ASP-DAC 5, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 23 | joined across conferences: dblp |
@@ -1207,6 +1209,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guangwen Yang | FPL 3, ISCAS 1, SC (Supercomputing) 18, HPDC 1 | 23 | joined across conferences: dblp |
 | Hailong Yao | DAC 12, ICCAD 5, ASP-DAC 4, ISCAS 2 | 23 | joined across conferences: dblp |
 | Hao Cai | DATE 6, DAC 3, ICCAD 1, ASP-DAC 4, ISCAS 9 | 23 | joined across conferences: dblp |
+| Heon Young Yeom | SAC 18, SC (Supercomputing) 1, CLADE 2, PDSW (PDSW-DISCS) 2 | 23 | joined across conferences: dblp |
 | Jing Ye | DATE 9, DAC 6, ICCAD 3, ASP-DAC 3, FPL 2 | 23 | joined across conferences: dblp |
 | Joachim Becker | FPL 1, ISCAS 22 | 23 | joined across conferences: dblp |
 | Jonathan Tapson | DATE 1, ISCAS 22 | 23 | joined across conferences: dblp |
@@ -1248,7 +1251,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marina Zapater | DATE 16, DAC 4, ASP-DAC 1, ISCAS 1, DSD 2, VLSI-SoC (IFIP VLSI) 6 | 22 | joined across conferences: dblp |
 | Giovanni Ansaloni | DATE 16, DAC 4, ICCAD 2, ASP-DAC 2, ISCAS 2, VLSI-SoC (IFIP VLSI) 2 | 22 | joined across conferences: dblp, same name |
 | Jonathan Rose | IWLS 1, DAC 9, ICCAD 5, FPL 9, ISMVL 1, ISCAS 2 | 22 | joined across conferences: checked, dblp |
-| Robert Latham | SC (Supercomputing) 14, ROSS 1, WORKS 1, ExaMPI 2, PDSW (PDSW-DISCS) 6, PMBS 1, ProTools (ESPT, VPA) 2 | 22 | joined across conferences: dblp |
 | Régis Leveugle | IWLS 3, DATE 9, DAC 2, DSD 4, VLSI-SoC (IFIP VLSI) 9 | 22 | joined across conferences: dblp, same name |
 | Flávio Rech Wagner | DATE 8, DAC 1, ASP-DAC 4, DSD 1, SAC 1, VLSI-SoC (IFIP VLSI) 10 | 22 | joined across conferences: dblp |
 | Laura Pozzi | DATE 19, DAC 4, FPL 1, ISCAS 1 | 22 | joined across conferences: dblp |
@@ -1277,6 +1279,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rasit Onur Topaloglu | DATE 5, DAC 3, ICCAD 10, ASP-DAC 5 | 22 | joined across conferences: dblp |
 | Shiyan Hu | DATE 2, DAC 8, ICCAD 13 | 22 | joined across conferences: dblp |
 | Thomas Kämpfe | DATE 7, DAC 7, ICCAD 6, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 22 | joined across conferences: dblp |
+| Tom Peterka | SC (Supercomputing) 12, WORKS 2, AI4S (MLHPC) 2, ISAV 3, PDSW (PDSW-DISCS) 1, UltraVis 3 | 22 | joined across conferences: dblp |
 | Zdenek Vasícek | IWLS 1, DATE 9, DAC 2, ICCAD 5, FPL 2, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 22 | joined across conferences: dblp, same name |
 | Alexander Viehl | DATE 8, DAC 2, ASP-DAC 6, DSD 4, SEAA 2 | 22 | joined across conferences: dblp |
 | Alper Demir | DATE 3, DAC 3, ICCAD 15, ISCAS 1 | 22 | joined across conferences: dblp |
@@ -1341,7 +1344,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lana Josipovic | IWLS 10, DATE 4, DAC 1, ICCAD 5, FPL 7 | 21 | joined across conferences: dblp, same name |
 | Martin Langhammer | ARITH 11, DATE 2, FPL 13, HPRCTA 1 | 21 | joined across conferences: dblp |
 | Miquel Moretó | DATE 12, DAC 3, FPL 4, DSD 3, SC (Supercomputing) 5 | 21 | joined across conferences: dblp |
-| Garth A. Gibson | SC (Supercomputing) 14, HPDC 4, Astro-HPC 1, MapReduce 1, PDSW (PDSW-DISCS) 6 | 21 | joined across conferences: dblp |
 | Mary W. Hall | DAC 2, SC (Supercomputing) 13, HPDC 3, EduHPC 1, IA3 2, P3HPC 2, PMBS 3 | 21 | joined across conferences: dblp |
 | Shahar Kvatinsky | DATE 10, DAC 1, ICCAD 2, ISCAS 9, VLSI-SoC (IFIP VLSI) 4 | 21 | joined across conferences: dblp |
 | Antonio Rubio | DATE 7, ISCAS 15, VLSI-SoC (IFIP VLSI) 3 | 21 | joined across conferences: dblp |
@@ -1376,6 +1378,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xun Jiao | DATE 10, DAC 4, ICCAD 4, ASP-DAC 2, ISCAS 1, DSD 1 | 21 | joined across conferences: dblp |
 | Yijun Cui | DATE 1, DAC 1, ICCAD 2, FPL 1, ISCAS 17 | 21 | joined across conferences: dblp, same name |
 | Yuichiro Shibata | ASP-DAC 2, FPL 20 | 21 | joined across conferences: dblp |
+| Andrew Lumsdaine | DATE 1, ICCAD 4, ISCAS 1, SC (Supercomputing) 5, HPDC 2, LSAP 1, ROSS 3, ExaMPI 1, IA3 3 | 21 | joined across conferences: dblp, initials |
 | Arindam Sanyal | DAC 2, ISCAS 19 | 21 | joined across conferences: dblp |
 | Behnam Khaleghi | DATE 9, DAC 6, ICCAD 1, ASP-DAC 2, FPL 3 | 21 | joined across conferences: dblp |
 | Bing Li | DATE 5, DAC 5, ICCAD 5, ASP-DAC 4, ISCAS 2 | 21 | joined across conferences: dblp |
@@ -1392,7 +1395,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Florian Enescu | IWLS 5, IWSBP 2, DATE 3, DAC 1, ICCAD 3, ASP-DAC 2, ISMVL 2, ULSIWS 1, VLSI-SoC (IFIP VLSI) 2 | 21 | joined across conferences: same name |
 | Franc Brglez | DATE 1, DAC 11, ICCAD 3, ISCAS 5, VLSI-SoC (IFIP VLSI) 1 | 21 | joined across conferences: dblp |
 | Hamid Mahmoodi | DATE 3, DAC 3, ICCAD 4, ASP-DAC 1, ISCAS 7, VLSI-SoC (IFIP VLSI) 3 | 21 | joined across conferences: dblp |
-| Heon Young Yeom | SAC 18, SC (Supercomputing) 1, CLADE 2 | 21 | joined across conferences: dblp |
 | Hoang M. Le | DATE 12, DAC 5, ICCAD 2, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 21 | joined across conferences: dblp |
 | Jeff Zhang | DATE 5, DAC 9, ICCAD 4, ASP-DAC 2, ISCAS 1 | 21 | joined across conferences: dblp |
 | Jianjun Zhou | ASP-DAC 1, ISCAS 20 | 21 | joined across conferences: dblp |
@@ -1402,6 +1404,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joycee Mekie | DATE 7, DAC 2, ASP-DAC 3, ISCAS 8, DSD 1 | 21 | joined across conferences: dblp |
 | Kang Zhao | DATE 5, DAC 5, ICCAD 4, ASP-DAC 4, ISCAS 3 | 21 | joined across conferences: dblp, same name |
 | Karam S. Chatha | DATE 5, DAC 6, ICCAD 5, ASP-DAC 4, FPL 1 | 21 | joined across conferences: dblp |
+| Kevin Harms | SC (Supercomputing) 4, HPDC 2, ROSS 1, HPCTESTS 1, PDSW (PDSW-DISCS) 8, PMBS 2, ProTools (ESPT, VPA) 2, IPDRM 1 | 21 | joined across conferences: dblp |
 | Levent Aksoy | IWLS 1, DATE 7, DAC 2, ICCAD 1, ASP-DAC 1, ISCAS 5, DSD 1, VLSI-SoC (IFIP VLSI) 3 | 21 | joined across conferences: dblp, same name |
 | M. B. Srinivas | IWLS 6, ARITH 1, RM 1, ASP-DAC 2, ISMVL 1, ISCAS 3, DSD 3, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 3 | 21 | joined across conferences: dblp, same name |
 | Masahide Abe | ISMVL 1, ISCAS 20 | 21 | joined across conferences: dblp |
@@ -1470,12 +1473,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mario Porrmann | DATE 6, FPL 6, ISCAS 5, DSD 2, SEAA 1, VLSI-SoC (IFIP VLSI) 1 | 20 | joined across conferences: dblp |
 | Minoru Watanabe | ASP-DAC 3, FPL 8, ISCAS 10 | 20 | joined across conferences: dblp |
 | Patrizio Dazzi | SAC 2, HPDC 1, FlexScience (ScienceCloud) 1, FRAME 15, ORMaCloud 1, VHPC 1 | 20 | joined across conferences: dblp |
+| Pradeep Dubey | ICCAD 1, FPL 1, SC (Supercomputing) 17, IA3 1, WHPCF 1 | 20 | joined across conferences: dblp, same name |
 | Prathima Agrawal | DAC 13, ICCAD 4, VLSI-SoC (IFIP VLSI) 1, HPDC 3 | 20 | joined across conferences: dblp |
-| Tom Peterka | SC (Supercomputing) 12, WORKS 2, AI4S (MLHPC) 2, ISAV 3, PDSW (PDSW-DISCS) 1, UltraVis 1 | 20 | joined across conferences: dblp |
 | Vassil S. Dimitrov | ARITH 11, ISCAS 10 | 20 | joined across conferences: dblp |
 | Zhiang Wang | IWLS 1, DAC 1, ICCAD 12, ASP-DAC 2, ISCAS 5 | 20 | joined across conferences: dblp, same name |
 | Andrew A. Kennings | IWLS 1, DATE 2, DAC 2, ICCAD 4, ASP-DAC 2, FPL 5, ISCAS 2, VLSI-SoC (IFIP VLSI) 2 | 20 | joined across conferences: dblp, initials |
-| Andrew Lumsdaine | DATE 1, ICCAD 4, ISCAS 1, SC (Supercomputing) 5, HPDC 2, LSAP 1, ROSS 3, ExaMPI 1, IA3 2 | 20 | joined across conferences: dblp, initials |
 | Brian Austin | ISCAS 1, SC (Supercomputing) 5, HPDC 1, FTXS 1, WORKS 1, E2SC 1, PMBS 10 | 20 | joined across conferences: dblp, initials |
 | Chauchin Su | DATE 2, ICCAD 3, ASP-DAC 5, ISCAS 10 | 20 | joined across conferences: dblp |
 | Chia-Wen Lin | ASP-DAC 1, ISCAS 19 | 20 | joined across conferences: dblp |
@@ -1499,7 +1501,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Lillis | IWLS 1, DAC 9, ICCAD 5, ASP-DAC 3, ISCAS 2 | 20 | joined across conferences: dblp, initials, same name |
 | Jong Hwan Ko | DATE 10, DAC 4, ICCAD 2, ASP-DAC 2, ISCAS 2 | 20 | joined across conferences: dblp |
 | Katherine Shu-Min Li | DATE 3, DAC 1, ASP-DAC 6, ISCAS 10 | 20 | joined across conferences: dblp |
-| Kevin Harms | SC (Supercomputing) 4, HPDC 2, ROSS 1, HPCTESTS 1, PDSW (PDSW-DISCS) 7, PMBS 2, ProTools (ESPT, VPA) 2, IPDRM 1 | 20 | joined across conferences: dblp |
 | Kwabena Boahen | DATE 1, ISCAS 19 | 20 | joined across conferences: dblp |
 | Leopoldo García Franquelo | FPL 1, ISCAS 19 | 20 | joined across conferences: dblp |
 | Linghao Song | DATE 5, DAC 6, ICCAD 3, ASP-DAC 4, SC (Supercomputing) 1, ExHetAI 1 | 20 | joined across conferences: dblp |
@@ -1579,7 +1580,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mingsong Chen | DATE 13, DAC 7 | 19 | joined across conferences: dblp |
 | Muhammad Hassan | IWLS 2, IWSBP 3, DATE 7, DAC 2, ICCAD 1, ASP-DAC 3, DSD 2 | 19 | joined across conferences: same name |
 | Pekka Abrahamsson | SEAA 19, SAC 1 | 19 | joined across conferences: dblp |
-| Pradeep Dubey | ICCAD 1, FPL 1, SC (Supercomputing) 17, IA3 1 | 19 | joined across conferences: dblp, same name |
 | Quan Chen | DATE 2, DAC 1, ICCAD 11, ASP-DAC 5, ISCAS 1 | 19 | joined across conferences: dblp |
 | Ronald G. Dreslinski | DATE 3, DAC 9, ICCAD 2, ISCAS 4, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 19 | joined across conferences: dblp |
 | Steffen Paul | DATE 10, ISCAS 10 | 19 | joined across conferences: dblp |
@@ -1691,6 +1691,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Fabrizio Petrini | SC (Supercomputing) 19, HPDC 1, IA3 1 | 18 | joined across conferences: dblp |
 | Fernanda Lima Kastensmidt | DATE 2, DAC 1, FPL 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 13 | 18 | joined across conferences: dblp, same name |
 | Lilian Bossuet | DATE 1, FPL 6, ISCAS 3, DSD 2, SAC 1, VLSI-SoC (IFIP VLSI) 8 | 18 | joined across conferences: dblp |
+| Naoya Maruyama | FPL 1, SC (Supercomputing) 13, HPDC 3, VTDC 1, IA3 1, ScalAH (ScalA) 1, WACCPD 1 | 18 | joined across conferences: dblp |
 | Paul Marchal | DATE 11, DAC 3, ICCAD 1, ASP-DAC 3, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 18 | joined across conferences: dblp |
 | Piotr Luszczek | SC (Supercomputing) 8, AI4S (MLHPC) 1, Correctness 1, PMBS 1, ScalAH (ScalA) 8, S-HPC 1, VHPC 1 | 18 | joined across conferences: dblp |
 | Ayesha Khalid | DATE 2, DAC 2, ICCAD 1, FPL 2, ISCAS 10, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 18 | joined across conferences: dblp, same name |
@@ -1842,14 +1843,15 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rafael Dueire Lins | SEAA 3, SAC 20 | 17 | joined across conferences: dblp |
 | Paolo Bernardi | IWLS 1, DATE 18, VLSI-SoC (IFIP VLSI) 3 | 17 | joined across conferences: dblp, same name |
 | Thomas Kropf | DATE 16, DAC 1, DSD 2, SEAA 1, SAC 1, VLSI-SoC (IFIP VLSI) 1 | 17 | joined across conferences: dblp |
+| Hank Childs | IWLS 1, SC (Supercomputing) 8, ISAV 9, PDSW (PDSW-DISCS) 1, ProTools (ESPT, VPA) 1, PyHPC 1 | 17 | joined across conferences: dblp, same name |
 | Nectarios Koziris | FPL 1, SAC 6, SC (Supercomputing) 3, HPDC 3, IPDRM 1, VHPC 7 | 17 | joined across conferences: dblp |
 | Sergio Saponara | DATE 12, ISCAS 1, DSD 8 | 17 | joined across conferences: dblp |
 | Sorin A. Huss | DATE 9, FPL 2, ISCAS 7, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 17 | joined across conferences: dblp |
 | Dong H. Ahn | SC (Supercomputing) 9, HPDC 3, ROSS 1, WORKS 3, CANOPIE-HPC 2, LLVM-HPC 1, SE-HPCCSE 1 | 17 | joined across conferences: dblp |
 | Jon B. Weissman | SC (Supercomputing) 2, HPDC 14, BigSystem 1, CLADE 2, DIDC (DADC) 1 | 17 | joined across conferences: dblp |
+| Kenjiro Taura | SC (Supercomputing) 6, HPDC 6, DIDC (DADC) 1, ROSS 2, WORKS 1, PMBS 1, ProTools (ESPT, VPA) 1, ScalAH (ScalA) 1, IPDRM 1 | 17 | joined across conferences: dblp |
 | Kevin T. Pedretti | SC (Supercomputing) 4, HPDC 2, ROSS 8, CANOPIE-HPC 1, E2SC 1, ExaMPI 2, RISC-V HPC 2 | 17 | joined across conferences: dblp |
 | Kunle Olukotun | DATE 1, DAC 6, ICCAD 4, FPL 5, SC (Supercomputing) 3, WOLFHPC 1 | 17 | joined across conferences: dblp |
-| Naoya Maruyama | FPL 1, SC (Supercomputing) 13, HPDC 3, VTDC 1, IA3 1, WACCPD 1 | 17 | joined across conferences: dblp |
 | Seth Copen Goldstein | IWLS 3, DAC 2, ICCAD 6, FPL 5, ISCAS 2, SC (Supercomputing) 2 | 17 | joined across conferences: dblp, same name |
 | Ajay Joshi | DATE 12, DAC 2, ICCAD 3, VLSI-SoC (IFIP VLSI) 2 | 17 | joined across conferences: dblp |
 | Aydin Aysu | DATE 7, DAC 3, ICCAD 4, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 2 | 17 | joined across conferences: dblp |
@@ -1986,6 +1988,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yu Hu | DATE 1, DAC 4, ICCAD 6, ASP-DAC 4, FPL 2 | 17 | joined across conferences: dblp |
 | Yu Zhang | DAC 11, SC (Supercomputing) 6 | 17 | joined across conferences: dblp |
 | Yuan Pu | DATE 4, DAC 7, ICCAD 6 | 17 | joined across conferences: dblp |
+| Yujuan Tan | DATE 4, DAC 7, ICCAD 1, ISCAS 1, SC (Supercomputing) 2, HPDC 1, PDSW (PDSW-DISCS) 1 | 17 | joined across conferences: dblp |
 | Yungang Bao | DATE 2, DAC 6, ICCAD 1, ASP-DAC 4, FPL 3, SC (Supercomputing) 1 | 17 | joined across conferences: dblp |
 | Zeyi Wang | DATE 1, ASP-DAC 16 | 17 | joined across conferences: dblp |
 | Zhiding Liang | DAC 6, ICCAD 8, ASP-DAC 1, ISCAS 2 | 17 | joined across conferences: dblp |
@@ -1999,13 +2002,14 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas B. Preußer | ARITH 2, DATE 2, FPL 16, DSD 1 | 16 | joined across conferences: dblp |
 | Yvain Thonnart | DATE 14, DAC 1, ASP-DAC 1, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 16 | joined across conferences: dblp |
 | Anthony Kougkas | SC (Supercomputing) 7, HPDC 4, REX-IO 4, PDSW (PDSW-DISCS) 5 | 16 | joined across conferences: dblp |
-| Hank Childs | IWLS 1, SC (Supercomputing) 8, ISAV 9, PDSW (PDSW-DISCS) 1, ProTools (ESPT, VPA) 1 | 16 | joined across conferences: dblp, same name |
 | Mitsuhisa Sato | SC (Supercomputing) 13, HPDC 1, ESPM2 2, PAW-ATM (PAW) 2, ScalAH (ScalA) 1, WACCPD 1 | 16 | joined across conferences: dblp |
 | Patrick Vuillod | IWLS 6, DATE 6, DAC 5, ICCAD 2, ASP-DAC 1 | 16 | joined across conferences: dblp, same name |
 | Peter M. Athanas | DATE 1, ICCAD 1, FPL 17, DSD 1 | 16 | joined across conferences: dblp |
 | André Ivanov | DATE 4, ICCAD 2, ASP-DAC 1, ISCAS 11, VLSI-SoC (IFIP VLSI) 1 | 16 | joined across conferences: dblp, same name |
 | David H. Bailey | ARITH 2, DAC 1, SC (Supercomputing) 15, Correctness 1 | 16 | joined across conferences: dblp |
+| Frédéric Suter | HPDC 1, PERMAVOST 1, WORKS 5, REX-IO 2, AI4S (MLHPC) 1, EduHPC 1, PMBS 5, DRBSD 1, IPDRM 1, Interactive HPC (Interactive and Urgent HPC) 1 | 16 | joined across conferences: dblp |
 | Georgios Keramidas | DATE 12, FPL 3, DSD 3, VLSI-SoC (IFIP VLSI) 1 | 16 | joined across conferences: dblp |
+| Hal Finkel | FPL 1, SC (Supercomputing) 8, IA3 1, LLVM-HPC 4, P3HPC 1, PMBS 1, SE-HPCCSE 1, UltraVis 1, DRBSD 1 | 16 | joined across conferences: dblp |
 | Peter M. Kogge | DAC 3, ISCAS 1, SEAA 1, SC (Supercomputing) 5, HPDC 1, FlexScience (ScienceCloud) 1, IA3 4, MCHPC 1, PMBS 1, ScalAH (ScalA) 1 | 16 | joined across conferences: dblp, initials |
 | Yu-Guang Chen | DATE 4, DAC 1, ICCAD 9, ASP-DAC 4, ISCAS 1 | 16 | joined across conferences: dblp |
 | Alan J. Hu | IWLS 1, DATE 1, DAC 11, ICCAD 3, ASP-DAC 2 | 16 | joined across conferences: dblp, same name |
@@ -2079,6 +2083,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiaqi Liu | DATE 3, DAC 5, ICCAD 1, ASP-DAC 3, ISCAS 3, SC (Supercomputing) 1 | 16 | joined across conferences: dblp |
 | Jinian Bian | DATE 1, DAC 1, ICCAD 2, ASP-DAC 8, FPL 2, ISCAS 2 | 16 | joined across conferences: dblp |
 | Jishen Zhao | DATE 1, DAC 8, ICCAD 5, ASP-DAC 1, SC (Supercomputing) 1 | 16 | joined across conferences: dblp |
+| John Bent | SC (Supercomputing) 5, HPDC 4, CLADE 1, DIDC (DADC) 1, FTXS 1, PDSW (PDSW-DISCS) 4 | 16 | joined across conferences: dblp |
 | John Sartori | IWLS 1, DATE 3, DAC 6, ICCAD 3, ASP-DAC 2, SC (Supercomputing) 1 | 16 | joined across conferences: dblp, same name |
 | Josef Strnadel | DATE 3, DSD 13 | 16 | joined across conferences: dblp |
 | K. Wayne Current | ISMVL 12, ISCAS 4 | 16 | joined across conferences: dblp |
@@ -2122,6 +2127,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Saransh Gupta | DATE 3, DAC 5, ICCAD 3, ASP-DAC 3, VLSI-SoC (IFIP VLSI) 2 | 16 | joined across conferences: dblp |
 | Sayak Ray | IWLS 6, DATE 3, DAC 4, ICCAD 1, ASP-DAC 2 | 16 | joined across conferences: dblp, same name |
 | Seong-Ook Jung | DATE 1, DAC 2, ISCAS 13 | 16 | joined across conferences: dblp |
+| Seung Woo Son | DATE 1, DAC 1, ICCAD 1, ASP-DAC 2, SC (Supercomputing) 6, HPDC 2, AI4Sys 1, PDSW (PDSW-DISCS) 1, DRBSD 1 | 16 | joined across conferences: dblp |
 | Seyed Ghassem Miremadi | DATE 5, DAC 1, ASP-DAC 1, FPL 2, ISCAS 3, DSD 4 | 16 | joined across conferences: dblp |
 | Sian Jin | SC (Supercomputing) 6, HPDC 4, FlexScience (ScienceCloud) 1, Frontiers in Generative AI 1, DRBSD 4 | 16 | joined across conferences: dblp |
 | Silvio Romero de Lemos Meira | SEAA 12, SAC 4 | 16 | joined across conferences: dblp |
@@ -2146,7 +2152,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yasuaki Inoue | ASP-DAC 1, ISCAS 15 | 16 | joined across conferences: dblp |
 | Yoshinori Takeuchi | DATE 2, ASP-DAC 9, ISCAS 2, DSD 1, SEAA 1, VLSI-SoC (IFIP VLSI) 1 | 16 | joined across conferences: dblp |
 | Youngjae Kim | SAC 3, SC (Supercomputing) 6, MCHPC 1, NDM 1, PDSW (PDSW-DISCS) 4, DRBSD 1 | 16 | joined across conferences: dblp |
-| Yujuan Tan | DATE 4, DAC 7, ICCAD 1, ISCAS 1, SC (Supercomputing) 2, HPDC 1 | 16 | joined across conferences: dblp |
 | Zaid Al-Ars | DATE 12, ICCAD 1, FPL 1, DSD 2 | 16 | joined across conferences: dblp |
 | Zheng Li | DATE 2, DAC 4, ASP-DAC 4, ISCAS 4, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 1 | 16 | joined across conferences: dblp, same name |
 | Grant Martin | DATE 20, DAC 2, ASP-DAC 3, ISCAS 1 | 15 | joined across conferences: dblp |
@@ -2165,10 +2170,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Amit Ranjan Trivedi | DATE 8, DAC 3, ICCAD 2, ISCAS 5 | 15 | joined across conferences: dblp |
 | Andreas Kaiser | DATE 4, ISCAS 14 | 15 | joined across conferences: dblp |
 | Anthony Skjellum | FPL 1, SAC 1, SC (Supercomputing) 3, HPDC 3, ExaMPI 6, ProTools (ESPT, VPA) 1, SuperCheck 3 | 15 | joined across conferences: dblp |
-| Frédéric Suter | HPDC 1, PERMAVOST 1, WORKS 5, REX-IO 2, AI4S (MLHPC) 1, EduHPC 1, PMBS 4, DRBSD 1, IPDRM 1, Interactive HPC (Interactive and Urgent HPC) 1 | 15 | joined across conferences: dblp |
-| Hal Finkel | FPL 1, SC (Supercomputing) 8, IA3 1, LLVM-HPC 4, P3HPC 1, PMBS 1, SE-HPCCSE 1, DRBSD 1 | 15 | joined across conferences: dblp |
 | Hatem Ltaief | SC (Supercomputing) 16, IA3 1, ProTools (ESPT, VPA) 1 | 15 | joined across conferences: dblp |
-| Kenjiro Taura | SC (Supercomputing) 6, HPDC 6, DIDC (DADC) 1, ROSS 2, PMBS 1, ProTools (ESPT, VPA) 1, IPDRM 1 | 15 | joined across conferences: dblp |
 | Paolo Maistri | DATE 9, DSD 6, VLSI-SoC (IFIP VLSI) 3 | 15 | joined across conferences: dblp |
 | Teresa Riesgo | DATE 3, FPL 8, ISCAS 5, DSD 2 | 15 | joined across conferences: dblp |
 | Bruno da Silva | DATE 3, ICCAD 1, FPL 11, ISCAS 2 | 15 | joined across conferences: dblp |
@@ -2185,6 +2187,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nima TaheriNejad | DATE 3, ICCAD 1, FPL 1, ISCAS 10, DSD 2 | 15 | joined across conferences: dblp |
 | Pedro Trancoso | DATE 5, FPL 3, DSD 8, SAC 1 | 15 | joined across conferences: dblp |
 | Tapasya Patki | SC (Supercomputing) 4, HPDC 4, WORKS 3, CANOPIE-HPC 2, E2SC 3, HUST 1 | 15 | joined across conferences: dblp |
+| André Brinkmann | DATE 2, FPL 1, SEAA 1, SC (Supercomputing) 8, PDSW (PDSW-DISCS) 2, VHPC 2 | 15 | joined across conferences: dblp |
 | Angelo Garofalo | ARITH 2, DATE 10, DAC 1, ISCAS 2, DSD 1 | 15 | joined across conferences: dblp |
 | Chao Fang | DATE 4, ICCAD 3, ASP-DAC 4, ISCAS 5 | 15 | joined across conferences: dblp |
 | Daijoon Hyun | DATE 2, ICCAD 1, ASP-DAC 5, ISCAS 7, VLSI-SoC (IFIP VLSI) 1 | 15 | joined across conferences: dblp |
@@ -2194,11 +2197,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hanyu Wang | IWLS 5, DATE 2, DAC 2, ICCAD 4, ISCAS 3 | 15 | joined across conferences: dblp, same name |
 | Jeong-A Lee | ARITH 3, DATE 1, FPL 1, DSD 11 | 15 | joined across conferences: dblp |
 | João Canas Ferreira | DATE 1, FPL 6, ISCAS 2, DSD 7 | 15 | joined across conferences: dblp |
+| Karan Vahi | SAC 1, SC (Supercomputing) 3, HPDC 2, P-RECS 1, WORKS 9 | 15 | joined across conferences: dblp |
 | Keerthikumara Devarajegowda | DATE 5, DAC 4, ICCAD 1, DSD 2, VLSI-SoC (IFIP VLSI) 4 | 15 | joined across conferences: dblp |
 | Leilei Jin | DATE 2, DAC 8, ICCAD 5, ASP-DAC 1 | 15 | joined across conferences: dblp |
 | Madhavan Swaminathan | DATE 2, DAC 6, ICCAD 2, ASP-DAC 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 15 | joined across conferences: dblp |
 | Mauro Conti | DATE 2, ISCAS 1, SAC 12, HPDC 1 | 15 | joined across conferences: dblp |
 | Min Li | IWLS 2, DATE 5, ASP-DAC 1, ISCAS 4, SC (Supercomputing) 2, HPDC 2 | 15 | joined across conferences: dblp, same name |
+| Mohammad Zubair | SAC 2, SC (Supercomputing) 3, IA3 4, MCHPC 1, ScalAH (ScalA) 2, WACCPD 1, WHPCF 3 | 15 | joined across conferences: dblp |
 | Paul Grünbacher | SEAA 14, SAC 2 | 15 | joined across conferences: dblp |
 | Radu Prodan | SEAA 2, SAC 2, SC (Supercomputing) 4, HPDC 3, WORKS 5 | 15 | joined across conferences: dblp |
 | Salim Hariri | SC (Supercomputing) 2, HPDC 10, CLADE 3, FlexScience (ScienceCloud) 1 | 15 | joined across conferences: dblp |
@@ -2317,7 +2322,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Satwik Patnaik | DATE 4, DAC 5, ICCAD 5, ASP-DAC 1 | 15 | joined across conferences: dblp |
 | Sayfe Kiaei | DATE 1, ISCAS 14 | 15 | joined across conferences: dblp |
 | Sean Safarpour | DATE 5, DAC 2, ICCAD 4, ASP-DAC 3, ISCAS 1 | 15 | joined across conferences: dblp |
-| Seung Woo Son | DATE 1, DAC 1, ICCAD 1, ASP-DAC 2, SC (Supercomputing) 6, HPDC 2, AI4Sys 1, DRBSD 1 | 15 | joined across conferences: dblp |
 | Shanq-Jang Ruan | IWLS 1, DATE 1, ICCAD 1, ASP-DAC 2, ISCAS 7, SAC 1, VLSI-SoC (IFIP VLSI) 2 | 15 | joined across conferences: dblp, same name |
 | Sheng Ma | DATE 3, DAC 5, ICCAD 1, ASP-DAC 2, ISCAS 3, DSD 1 | 15 | joined across conferences: dblp |
 | Shigang Li | DAC 1, SC (Supercomputing) 11, HPDC 3 | 15 | joined across conferences: dblp |
@@ -2342,6 +2346,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Valery Sklyarov | FPL 9, DSD 5, VLSI-SoC (IFIP VLSI) 1 | 15 | joined across conferences: dblp |
 | Vincenzo Rana | DATE 2, DAC 2, ICCAD 1, ASP-DAC 1, FPL 3, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 3 | 15 | joined across conferences: dblp |
 | Wei Wu | DATE 3, DAC 4, ASP-DAC 2, ISCAS 6 | 15 | joined across conferences: dblp |
+| Wei-keng Liao | SC (Supercomputing) 10, HPDC 1, AI-Science 1, PDSW (PDSW-DISCS) 3 | 15 | joined across conferences: dblp |
 | Weiguang Sheng | DATE 5, DAC 4, ICCAD 1, ASP-DAC 2, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 15 | joined across conferences: dblp, same name |
 | Weng-Geng Ho | DATE 1, ISCAS 14 | 15 | joined across conferences: dblp |
 | Wenyu Sun | DAC 2, ICCAD 2, ASP-DAC 7, ISCAS 4 | 15 | joined across conferences: dblp |
@@ -2395,14 +2400,15 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David E. Shaw | ARITH 3, DAC 3, SC (Supercomputing) 9, HPDC 1 | 14 | joined across conferences: dblp |
 | Edward A. Lee | DATE 3, DAC 9, ICCAD 1, ASP-DAC 1, ISCAS 1, SAC 1 | 14 | joined across conferences: dblp |
 | Gabriel H. Loh | DATE 3, DAC 3, ICCAD 2, ASP-DAC 1, ISCAS 1, SC (Supercomputing) 4, Co-HPC 1, MCHPC 1 | 14 | joined across conferences: dblp |
+| Gary Grider | SC (Supercomputing) 8, HPDC 1, EduHPC 1, PDSW (PDSW-DISCS) 5, DRBSD 1 | 14 | joined across conferences: dblp |
 | Ioannis Kouretas | ARITH 4, ISCAS 9, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 14 | joined across conferences: dblp |
+| Mahantesh Halappanavar | DATE 1, SC (Supercomputing) 9, WORKS 1, HiPCNA-PG 2, IA3 2, PMBS 1 | 14 | joined across conferences: dblp |
 | Mariam Kiran | SC (Supercomputing) 2, WORKS 1, SNTA 3, AI4S (MLHPC) 1, INDIS 8, XLOOP 1 | 14 | joined across conferences: dblp |
 | Massimo Coppola | DATE 5, HPDC 3, FRAME 8 | 14 | joined across conferences: dblp |
 | Rupak Majumdar | IWLS 5, DATE 3, DAC 3, ICCAD 4, ASP-DAC 1 | 14 | joined across conferences: dblp, same name |
 | Shuaiwen Leon Song | DATE 2, SC (Supercomputing) 9, HPDC 3, E2SC 1, MCHPC 1 | 14 | joined across conferences: dblp |
 | Alessandro Bogliolo | DATE 6, DAC 5, ICCAD 3, FPL 1 | 14 | joined across conferences: dblp |
 | Alireza Mahzoon | IWLS 3, RM 1, DATE 4, DAC 3, ICCAD 2, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 14 | joined across conferences: same name |
-| André Brinkmann | DATE 2, FPL 1, SEAA 1, SC (Supercomputing) 8, PDSW (PDSW-DISCS) 1, VHPC 2 | 14 | joined across conferences: dblp |
 | Felipe S. Marranghello | IWLS 7, DAC 3, ISMVL 1, ISCAS 3, DSD 1 | 14 | joined across conferences: dblp, initials |
 | Franco Zambonelli | SEAA 3, SAC 11, HPDC 1 | 14 | joined across conferences: dblp |
 | Gabrielle Allen | SC (Supercomputing) 5, HPDC 6, CLADE 2, WORKS 1, WOLFHPC 1 | 14 | joined across conferences: dblp |
@@ -2413,10 +2419,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jon Calhoun | SAC 1, SC (Supercomputing) 1, HPDC 2, FTXS 4, DRBSD 6, SuperCheck 1 | 14 | joined across conferences: dblp, initials |
 | Joseph S. Friedman | IWLS 1, DATE 3, DAC 1, ISCAS 8, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 14 | joined across conferences: dblp, same name |
 | João C. Vital | DATE 2, ISCAS 13 | 14 | joined across conferences: dblp |
-| Karan Vahi | SAC 1, SC (Supercomputing) 3, HPDC 2, P-RECS 1, WORKS 8 | 14 | joined across conferences: dblp |
 | Masaaki Kondo | DATE 4, DAC 1, ASP-DAC 6, FPL 2, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 14 | joined across conferences: dblp |
 | Matthias Sauer | IWLS 1, DATE 11, ICCAD 1, ASP-DAC 2 | 14 | joined across conferences: dblp, same name |
-| Mohammad Zubair | SAC 2, SC (Supercomputing) 3, IA3 4, MCHPC 1, ScalAH (ScalA) 2, WACCPD 1, WHPCF 2 | 14 | joined across conferences: dblp |
 | Oliver Diessel | FPL 12, ISCAS 3 | 14 | joined across conferences: dblp |
 | Paolo Meloni | DATE 8, ICCAD 1, ISCAS 1, DSD 3, VLSI-SoC (IFIP VLSI) 2 | 14 | joined across conferences: dblp |
 | Patrick H. Madden | DATE 1, DAC 3, ICCAD 3, ASP-DAC 6, ISCAS 2 | 14 | joined across conferences: dblp |
@@ -2451,6 +2455,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ching-Yi Huang | IWLS 1, DATE 5, ICCAD 5, ASP-DAC 2, ISCAS 1 | 14 | joined across conferences: dblp, same name |
 | Chirayu S. Amin | DAC 7, ICCAD 6, ISCAS 1 | 14 | joined across conferences: dblp |
 | Christof Paar | ARITH 1, DATE 2, ICCAD 1, ASP-DAC 2, FPL 6, ISCAS 1, DSD 1 | 14 | joined across conferences: dblp |
+| Christopher D. Carothers | SC (Supercomputing) 2, ROSS 2, IA3 1, PMBS 6, ScalAH (ScalA) 2, Interactive HPC (Interactive and Urgent HPC) 1 | 14 | joined across conferences: dblp |
 | Chun-Huat Heng | DAC 1, ASP-DAC 1, ISCAS 12 | 14 | joined across conferences: dblp |
 | Concepción Aldea | ISCAS 12, VLSI-SoC (IFIP VLSI) 2 | 14 | joined across conferences: dblp |
 | Dajiang Liu | DATE 4, DAC 4, ICCAD 3, ASP-DAC 1, ISCAS 2 | 14 | joined across conferences: dblp |
@@ -2493,7 +2498,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jingwen Leng | DAC 7, ICCAD 1, SC (Supercomputing) 5, HPDC 1 | 14 | joined across conferences: dblp |
 | Jingyi Yu | DATE 3, DAC 6, ICCAD 5 | 14 | joined across conferences: dblp |
 | Jingyu Pan | DATE 1, DAC 2, ICCAD 7, ASP-DAC 4 | 14 | joined across conferences: dblp |
-| John Bent | SC (Supercomputing) 5, HPDC 4, CLADE 1, DIDC (DADC) 1, FTXS 1, PDSW (PDSW-DISCS) 2 | 14 | joined across conferences: dblp |
 | Joo-Young Kim | DAC 7, ICCAD 3, ASP-DAC 1, FPL 1, ISCAS 2 | 14 | joined across conferences: dblp |
 | Joseph B. Manzano | DATE 1, DAC 2, ICCAD 6, ASP-DAC 2, SC (Supercomputing) 1, ESPM2 1, IPDRM 1 | 14 | joined across conferences: dblp |
 | José Carlos Príncipe | ISCAS 13, HPRCTA 1 | 14 | joined across conferences: dblp |
@@ -2506,6 +2510,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kanishka Lahiri | DATE 3, DAC 7, ICCAD 3, ASP-DAC 1 | 14 | joined across conferences: dblp |
 | Ke Chen | ARITH 2, DATE 2, DAC 1, ICCAD 2, ASP-DAC 1, ISCAS 6 | 14 | joined across conferences: dblp, same name |
 | Kun-Chih Chen | ASP-DAC 1, ISCAS 12, DSD/SEAA WiP 1 | 14 | joined across conferences: dblp, same name |
+| Laura Carrington | SC (Supercomputing) 5, Co-HPC 4, E2SC 2, PDSW (PDSW-DISCS) 3 | 14 | joined across conferences: dblp |
 | Lei Chen | IWLS 6, DATE 1, DAC 2, ICCAD 1, ISCAS 3, SC (Supercomputing) 1 | 14 | joined across conferences: dblp, same name |
 | Leonid Belostotski | ULSIWS 1, ISCAS 13 | 14 | joined across conferences: same name |
 | Liesbet Van der Perre | DATE 7, DAC 3, DSD 4 | 14 | joined across conferences: dblp |
@@ -2515,6 +2520,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mahmoud Al-Qutayri | ASP-DAC 1, ISCAS 11, VLSI-SoC (IFIP VLSI) 2 | 14 | joined across conferences: dblp |
 | Mariagiovanna Sami | DATE 5, DAC 1, ICCAD 1, ISCAS 1, DSD 4, SEAA 1, SAC 1 | 14 | joined across conferences: dblp |
 | Mark M. Gourary | DATE 4, ICCAD 3, ASP-DAC 4, ISCAS 3 | 14 | joined across conferences: dblp |
+| Marta Mattoso | SAC 4, SC (Supercomputing) 2, ECMLS 1, FlexScience (ScienceCloud) 1, WORKS 6 | 14 | joined across conferences: dblp |
 | Maryam Shojaei Baghini | ASP-DAC 2, ISCAS 12 | 14 | joined across conferences: dblp |
 | Masayuki Hiromoto | DATE 4, DAC 3, ICCAD 1, ASP-DAC 3, FPL 2, ISCAS 1 | 14 | joined across conferences: dblp |
 | Meghna Madhusudan | DATE 5, DAC 1, ICCAD 5, ASP-DAC 3 | 14 | joined across conferences: dblp |
@@ -2573,13 +2579,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tamás Waldhauser | RM 1, ISMVL 13 | 14 | joined across conferences: initials |
 | Tao Liu | DATE 1, DAC 5, ICCAD 3, ASP-DAC 5 | 14 | joined across conferences: dblp |
 | Tetsuya Iizuka | DATE 2, ASP-DAC 7, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 14 | joined across conferences: dblp |
+| Tevfik Kosar | SC (Supercomputing) 3, CLADE 3, DIDC (DADC) 2, FlexScience (ScienceCloud) 1, INDIS 1, NDM 3, PDSW (PDSW-DISCS) 1 | 14 | joined across conferences: dblp |
 | Tong Zhang | DATE 1, DAC 1, ISCAS 11, MCHPC 1 | 14 | joined across conferences: dblp |
 | Tullio Vardanega | DATE 2, DAC 2, DSD 3, SEAA 2, SAC 3, HPDC 1, WORKS 1 | 14 | joined across conferences: dblp |
 | Ulrich Rückert | DATE 2, FPL 3, ISCAS 5, DSD 1, SEAA 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 14 | joined across conferences: dblp |
 | Vishal Khandelwal | IWLS 4, DAC 3, ICCAD 7 | 14 | joined across conferences: dblp, same name |
 | Vladimir Rozic | DATE 4, DAC 3, FPL 4, ISCAS 3 | 14 | joined across conferences: dblp |
 | Wala Saadeh | DATE 1, ISCAS 12, VLSI-SoC (IFIP VLSI) 1 | 14 | joined across conferences: dblp |
-| Wei-keng Liao | SC (Supercomputing) 10, HPDC 1, AI-Science 1, PDSW (PDSW-DISCS) 2 | 14 | joined across conferences: dblp |
 | Wenchao Li | DATE 5, DAC 6, ICCAD 3 | 14 | joined across conferences: dblp |
 | Wenguang Chen | DATE 1, ICCAD 2, SC (Supercomputing) 10, HPDC 1 | 14 | joined across conferences: dblp |
 | Xiankui Xiong | DATE 2, DAC 2, ICCAD 2, ASP-DAC 1, ISCAS 7 | 14 | joined across conferences: dblp |
@@ -2630,7 +2636,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Juanjo Noguera | DATE 4, DAC 1, FPL 7, SEAA 1, VLSI-SoC (IFIP VLSI) 2 | 13 | joined across conferences: dblp |
 | Keshav Pingali | IWLS 2, ICCAD 2, ASP-DAC 1, SAC 1, SC (Supercomputing) 9 | 13 | joined across conferences: dblp, same name |
 | Liang Zhang | IWLS 1, DATE 1, DAC 3, ICCAD 6, ASP-DAC 1, ISCAS 3 | 13 | joined across conferences: dblp, same name |
-| Mahantesh Halappanavar | DATE 1, SC (Supercomputing) 9, WORKS 1, HiPCNA-PG 1, IA3 2, PMBS 1 | 13 | joined across conferences: dblp |
 | Manoj Sachdev | DATE 3, DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 7, VLSI-SoC (IFIP VLSI) 2 | 13 | joined across conferences: dblp |
 | Matthieu Dorier | SC (Supercomputing) 2, DIDC (DADC) 1, WORKS 4, REX-IO 1, ISAV 3, PDSW (PDSW-DISCS) 4 | 13 | joined across conferences: dblp |
 | Neil W. Bergmann | DATE 1, DAC 1, FPL 10, ISCAS 3 | 13 | joined across conferences: dblp, initials |
@@ -2704,7 +2709,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cheng Fu | ISMVL 6, ISCAS 7 | 13 | joined across conferences: dblp |
 | Chris Diorio | DATE 1, ISCAS 12 | 13 | joined across conferences: dblp |
 | Chris J. Myers | DAC 2, ICCAD 6, ASP-DAC 2, ISCAS 3 | 13 | joined across conferences: dblp |
-| Christopher D. Carothers | SC (Supercomputing) 2, ROSS 2, IA3 1, PMBS 5, ScalAH (ScalA) 2, Interactive HPC (Interactive and Urgent HPC) 1 | 13 | joined across conferences: dblp |
 | Christos Makris | ISCAS 5, SAC 8 | 13 | joined across conferences: initials |
 | Chung-Chih Hung | DATE 1, ISCAS 12 | 13 | joined across conferences: dblp |
 | Danghui Wang | DAC 7, ICCAD 3, ASP-DAC 3 | 13 | joined across conferences: dblp |
@@ -2742,7 +2746,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Houjun Tang | SC (Supercomputing) 4, HPDC 1, REX-IO 1, Frontiers in Generative AI 1, PDSW (PDSW-DISCS) 5, DRBSD 1 | 13 | joined across conferences: dblp |
 | Hui Wang | DATE 4, DAC 3, ISCAS 6 | 13 | joined across conferences: dblp |
 | Hung Chang Lin | ISMVL 6, ISCAS 7 | 13 | joined across conferences: dblp |
+| Ian J. Taylor | DIDC (DADC) 1, P-RECS 1, UPGRADE-CN 1, WORKS 10 | 13 | joined across conferences: dblp |
 | Ismail Kadayif | DATE 5, DAC 3, ASP-DAC 2, DSD 3 | 13 | joined across conferences: dblp |
+| István Z. Reguly | ISCAS 1, LLVM-HPC 1, MCHPC 1, P3HPC 2, PMBS 5, WHPCF 1, WOLFHPC 1, Interactive HPC (Interactive and Urgent HPC) 1 | 13 | joined across conferences: dblp |
 | Ivy Bo Peng | SC (Supercomputing) 2, HPDC 1, REX-IO 1, AI4S (MLHPC) 1, ExaMPI 1, HPCTESTS 1, MCHPC 3, Quantum-HPC Software Frameworks 1, RSDHA 1, RISC-V HPC 1 | 13 | joined across conferences: dblp |
 | Izzat Darwazeh | DAC 1, ASP-DAC 1, ISCAS 11 | 13 | joined across conferences: dblp |
 | Jakub Kurzak | SC (Supercomputing) 10, AI4S (MLHPC) 1, ProTools (ESPT, VPA) 1, ScalAH (ScalA) 1 | 13 | joined across conferences: dblp |
@@ -2779,7 +2785,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | M. Watheq El-Kharashi | DATE 5, ISCAS 6, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 13 | joined across conferences: dblp |
 | Mahesh A. Iyer | IWLS 1, DATE 1, DAC 2, ICCAD 1, ASP-DAC 3, FPL 4, HPDC 1 | 13 | joined across conferences: dblp, same name |
 | Marek Gorgon | FPL 9, DSD 4 | 13 | joined across conferences: dblp |
-| Marta Mattoso | SAC 4, SC (Supercomputing) 2, ECMLS 1, FlexScience (ScienceCloud) 1, WORKS 5 | 13 | joined across conferences: dblp |
 | Martin Höst | SEAA 11, SAC 2 | 13 | joined across conferences: dblp |
 | Martin Radetzki | DATE 7, ASP-DAC 1, FPL 1, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 13 | joined across conferences: dblp |
 | Martin Rapp | DATE 9, DAC 3, ICCAD 1 | 13 | joined across conferences: dblp |
@@ -2820,6 +2825,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Salim Chowdhury | DAC 4, ICCAD 3, ASP-DAC 1, ISCAS 5 | 13 | joined across conferences: dblp |
 | Sangjin Kim | DAC 1, ISCAS 12 | 13 | joined across conferences: dblp |
 | Sanjay Ranka | DAC 1, SC (Supercomputing) 10, HPDC 2 | 13 | joined across conferences: dblp |
+| Scott A. Brandt | SC (Supercomputing) 5, HPDC 2, DIDC (DADC) 1, PDSW (PDSW-DISCS) 5 | 13 | joined across conferences: dblp |
 | Shan Cao | DATE 1, ASP-DAC 1, ISCAS 11 | 13 | joined across conferences: dblp |
 | Shan Shen | DATE 2, DAC 4, ICCAD 3, ASP-DAC 4 | 13 | joined across conferences: dblp |
 | Shashi Kumar | DATE 1, DAC 2, FPL 1, ISCAS 2, DSD 7 | 13 | joined across conferences: dblp |
@@ -2877,6 +2883,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andrew S. Grimshaw | SC (Supercomputing) 2, HPDC 15, VTDC 1 | 12 | joined across conferences: dblp |
 | Christian Piguet | DATE 13, DAC 2, FPL 1, ISCAS 1, SEAA 1 | 12 | joined across conferences: dblp |
 | Jamil Kawa | IWLS 1, DATE 6, DAC 5, ICCAD 3, ASP-DAC 1, ISCAS 2 | 12 | joined across conferences: dblp, same name |
+| Brian Van Essen | ICCAD 1, FPL 2, SC (Supercomputing) 8, ROSS 1, AI4S (MLHPC) 4, PDSW (PDSW-DISCS) 1 | 12 | joined across conferences: dblp |
 | Christian Hochberger | IWLS 1, DATE 1, DAC 1, ICCAD 1, FPL 9, DSD 1, DSD/SEAA WiP 1, XLOOP 1 | 12 | joined across conferences: dblp, initials, same name |
 | David C. Rine | ISMVL 4, SAC 12 | 12 | joined across conferences: dblp |
 | Giulia Meuli | IWLS 8, DATE 4, DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 1 | 12 | joined across conferences: dblp, same name |
@@ -2914,7 +2921,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Debapriya Chatterjee | IWLS 4, DATE 5, DAC 3, ICCAD 2 | 12 | joined across conferences: dblp, same name |
 | Dejan S. Milojicic | DATE 1, ASP-DAC 1, SC (Supercomputing) 1, HPDC 1, ROSS 3, CANOPIE-HPC 1, ExHetAI 1, ISAV 2, MCHPC 1, ML with Graphs 1, PMBS 1 | 12 | joined across conferences: dblp |
 | Dorian C. Arnold | SC (Supercomputing) 10, FTXS 1, ROSS 1, NDM 1, PMBS 1 | 12 | joined across conferences: dblp |
-| Gary Grider | SC (Supercomputing) 8, HPDC 1, EduHPC 1, PDSW (PDSW-DISCS) 3, DRBSD 1 | 12 | joined across conferences: dblp |
 | Karthik Pattabiraman | DATE 2, SAC 2, SC (Supercomputing) 7, HPDC 1, MapReduce 1, FTXS 1 | 12 | joined across conferences: dblp |
 | Mihai Sanduleanu | DATE 1, DAC 1, ISCAS 8, VLSI-SoC (IFIP VLSI) 4 | 12 | joined across conferences: dblp |
 | Ming Zhao | SC (Supercomputing) 1, HPDC 9, CLADE 1, VTDC 2, PDSW (PDSW-DISCS) 1 | 12 | joined across conferences: dblp |
@@ -2929,15 +2935,18 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | An Zou | DATE 7, DAC 4, ICCAD 2 | 12 | joined across conferences: dblp |
 | Andisheh Sarabi | IWLS 3, IWSBP 1, RM 5, DAC 3, ISCAS 1 | 12 | joined across conferences: same name |
 | Angelos Bilas | DATE 2, FPL 2, DSD 2, SC (Supercomputing) 2, VTDC 1, CANOPIE-HPC 1, Interactive HPC (Interactive and Urgent HPC) 1, VHPC 2 | 12 | joined across conferences: dblp |
+| Ann L. Chervenak | SC (Supercomputing) 5, HPDC 2, WORKS 3, NDM 2, PDSW (PDSW-DISCS) 1 | 12 | joined across conferences: dblp |
 | Artur Jutman | IWSBP 2, DATE 3, ASP-DAC 1, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 2 | 12 | joined across conferences: dblp, initials |
 | Bernd Wurth | IWLS 6, DATE 1, DAC 4, ASP-DAC 1, FPL 1 | 12 | joined across conferences: dblp, initials |
 | Chen-Yong Cher | DATE 3, DAC 4, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 4 | 12 | joined across conferences: dblp |
+| Dan Gunter | SC (Supercomputing) 3, HPDC 6, FlexScience (ScienceCloud) 1, WORKS 3 | 12 | joined across conferences: dblp |
 | Eddie Hung | DATE 1, ICCAD 1, FPL 11 | 12 | joined across conferences: dblp |
 | Felix Reimann | DATE 5, DAC 6, ICCAD 1, FPL 1 | 12 | joined across conferences: dblp, same name |
 | Henry Hoffmann | DATE 1, DAC 4, FPL 1, ISCAS 1, SC (Supercomputing) 3, E2SC 1, PAW-ATM (PAW) 1, IPDRM 1 | 12 | joined across conferences: dblp |
 | Hiroki Matsutani | DATE 2, DAC 1, ASP-DAC 4, FPL 6 | 12 | joined across conferences: dblp |
 | Howie Huang | SAC 1, SC (Supercomputing) 9, HPDC 2, VTDC 1 | 12 | joined across conferences: dblp |
 | Hsien-Hsin S. Lee | DATE 3, DAC 2, ICCAD 2, ASP-DAC 3, FPL 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 12 | joined across conferences: dblp |
+| Ivan Rodero | SC (Supercomputing) 1, HPDC 3, DIDC (DADC) 1, FlexScience (ScienceCloud) 1, LSAP 1, WORKS 2, EduHPC 1, INDIS 1, PDSW (PDSW-DISCS) 1, UrgentHPC 1 | 12 | joined across conferences: dblp |
 | Jeong-Taek Kong | DATE 4, DAC 1, ICCAD 3, ASP-DAC 2, ISCAS 3 | 12 | joined across conferences: dblp |
 | Johannes Partzsch | DATE 3, ISCAS 10 | 12 | joined across conferences: dblp |
 | Magnus Själander | DATE 4, DAC 3, ICCAD 2, FPL 1, ISCAS 2, DSD 1 | 12 | joined across conferences: dblp |
@@ -2974,6 +2983,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Brandon Cook | SC (Supercomputing) 1, CANOPIE-HPC 1, HUST 1, P3HPC 2, PAW-ATM (PAW) 1, PMBS 5, WACCPD 1 | 12 | joined across conferences: dblp |
 | Brian J. Mulvaney | DATE 4, ICCAD 1, ASP-DAC 4, ISCAS 3 | 12 | joined across conferences: dblp |
 | Bryan Preas | DAC 9, ICCAD 3 | 12 | joined across conferences: dblp |
+| Carlo Bertolli | LLVM-HPC 6, PMBS 4, WACCPD 1, WOLFHPC 1 | 12 | joined across conferences: dblp |
+| Cees de Laat | DSD 1, SC (Supercomputing) 1, HPDC 1, WORKS 3, IA3 1, INDIS 4, PDSW (PDSW-DISCS) 1 | 12 | joined across conferences: dblp |
 | Chen Zhang | DAC 7, ICCAD 2, ASP-DAC 1, SC (Supercomputing) 2 | 12 | joined across conferences: dblp |
 | Chester Rebeiro | DATE 2, DAC 4, ICCAD 1, ASP-DAC 2, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 12 | joined across conferences: dblp |
 | Chi-Un Lei | DAC 1, ICCAD 1, ASP-DAC 2, ISCAS 8 | 12 | joined across conferences: dblp |
@@ -2989,6 +3000,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Davide Di Ruscio | DSD 1, SEAA 6, DSD/SEAA WiP 1, SAC 4 | 12 | joined across conferences: dblp, same name |
 | Dayane Reis | DATE 5, DAC 2, ICCAD 2, ASP-DAC 2, ISCAS 1 | 12 | joined across conferences: dblp |
 | Debapriya Basu Roy | DATE 2, DAC 2, ICCAD 1, ASP-DAC 1, FPL 2, DSD 3, VLSI-SoC (IFIP VLSI) 1 | 12 | joined across conferences: dblp |
+| Dietmar Fey | FPL 1, ISCAS 2, DSD 3, VLSI-SoC (IFIP VLSI) 1, E2SC 1, ESPM2 1, IA3 1, ScalAH (ScalA) 1, WOLFHPC 1 | 12 | joined across conferences: dblp |
 | Dietmar Pfahl | SEAA 9, DSD/SEAA WiP 3 | 12 | joined across conferences: same name |
 | Dongmei Li | ISCAS 11, VLSI-SoC (IFIP VLSI) 1 | 12 | joined across conferences: dblp |
 | Elena Zaitseva | RM 3, ISMVL 9 | 12 | joined across conferences: same name |
@@ -3018,10 +3030,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hui Zhang | ASP-DAC 1, ISCAS 11 | 12 | joined across conferences: dblp |
 | Hyunwoo Cho | IWLS 2, DAC 1, ICCAD 3, ISCAS 6 | 12 | joined across conferences: checked, dblp |
 | Hyunwoo Oh | DATE 6, DAC 3, ICCAD 3 | 12 | joined across conferences: dblp, same name |
-| Ian J. Taylor | DIDC (DADC) 1, P-RECS 1, UPGRADE-CN 1, WORKS 9 | 12 | joined across conferences: dblp |
 | Inna Partin-Vaisband | DATE 2, DAC 2, ICCAD 2, ISCAS 6 | 12 | joined across conferences: dblp, same name |
 | Iouliia Skliarova | DATE 1, FPL 7, DSD 4 | 12 | joined across conferences: dblp |
-| István Z. Reguly | ISCAS 1, LLVM-HPC 1, MCHPC 1, P3HPC 2, PMBS 4, WHPCF 1, WOLFHPC 1, Interactive HPC (Interactive and Urgent HPC) 1 | 12 | joined across conferences: dblp |
 | Jakub Lojda | DATE 1, DSD 10, DSD/SEAA WiP 1 | 12 | joined across conferences: dblp, same name |
 | Jason Lee | SC (Supercomputing) 5, HPDC 6, XLOOP 1 | 12 | joined across conferences: dblp |
 | Jeffrey S. Chase | SC (Supercomputing) 2, HPDC 8, VTDC 1, PDSW (PDSW-DISCS) 1 | 12 | joined across conferences: dblp |
@@ -3051,7 +3061,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kui Ren | DATE 1, DAC 11 | 12 | joined across conferences: dblp |
 | Lalith Maddegedara | SC (Supercomputing) 4, ScalAH (ScalA) 2, WACCPD 6 | 12 | joined across conferences: dblp |
 | Lang Feng | DATE 3, DAC 2, ICCAD 2, ASP-DAC 2, ISCAS 3 | 12 | joined across conferences: dblp |
-| Laura Carrington | SC (Supercomputing) 5, Co-HPC 4, E2SC 2, PDSW (PDSW-DISCS) 1 | 12 | joined across conferences: dblp |
 | Lawrence T. Clark | DAC 2, ICCAD 1, ISCAS 9 | 12 | joined across conferences: dblp |
 | Leilai Shao | DATE 4, DAC 3, ASP-DAC 3, ISCAS 2 | 12 | joined across conferences: dblp |
 | Li Chen | DAC 5, ISCAS 7 | 12 | joined across conferences: dblp |
@@ -3082,6 +3091,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mohammed E. Fouda | DATE 2, DAC 1, ISCAS 9 | 12 | joined across conferences: dblp |
 | Montek Singh | IWLS 3, DATE 3, ICCAD 6 | 12 | joined across conferences: dblp, same name |
 | Muneo Hori | SC (Supercomputing) 4, ScalAH (ScalA) 2, WACCPD 6 | 12 | joined across conferences: dblp |
+| Nadathur Satish | DATE 1, FPL 1, SC (Supercomputing) 8, IA3 1, WHPCF 1 | 12 | joined across conferences: dblp |
 | Nan Ding | SC (Supercomputing) 7, P3HPC 3, PMBS 2 | 12 | joined across conferences: dblp |
 | Neil Weste | DAC 4, ASP-DAC 2, ISCAS 6 | 12 | joined across conferences: dblp |
 | Nicola Mazzocca | DATE 3, FPL 2, ISCAS 1, DSD 2, SEAA 1, SAC 1, VLSI-SoC (IFIP VLSI) 2 | 12 | joined across conferences: dblp |
@@ -3129,6 +3139,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shunsuke Koshita | ISMVL 2, ISCAS 10 | 12 | joined across conferences: dblp |
 | Siamak Mohammadi | DATE 1, ASP-DAC 1, DSD 9, VLSI-SoC (IFIP VLSI) 1 | 12 | joined across conferences: dblp |
 | Sikun Li | DATE 1, ICCAD 1, ASP-DAC 8, DSD 2 | 12 | joined across conferences: dblp |
+| Simon J. Pennycook | SC (Supercomputing) 2, Correctness 1, P3HPC 4, PEHC 1, PMBS 3, WACCPD 1 | 12 | joined across conferences: dblp |
 | Simone Romano | SEAA 10, SAC 2 | 12 | joined across conferences: dblp |
 | Sivasankaran Rajamanickam | SC (Supercomputing) 7, IA3 1, LLVM-HPC 1, PMBS 1, WACCPD 2 | 12 | joined across conferences: dblp |
 | Size Zheng | DATE 2, DAC 7, ICCAD 2, HPDC 1 | 12 | joined across conferences: dblp |
@@ -3139,7 +3150,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tai-Chen Chen | DATE 1, DAC 2, ICCAD 2, ASP-DAC 6, ISCAS 1 | 12 | joined across conferences: dblp |
 | Tao Wang | DATE 1, DAC 1, ICCAD 3, ASP-DAC 1, ISCAS 6 | 12 | joined across conferences: dblp |
 | Teerachot Siriburanon | ASP-DAC 7, ISCAS 5 | 12 | joined across conferences: dblp |
-| Tevfik Kosar | SC (Supercomputing) 3, CLADE 3, DIDC (DADC) 2, FlexScience (ScienceCloud) 1, INDIS 1, NDM 2 | 12 | joined across conferences: dblp |
 | Theodore Antonakopoulos | FPL 3, ISCAS 3, DSD 4, SEAA 2 | 12 | joined across conferences: dblp |
 | Thomas R. Shiple | DAC 5, ICCAD 6, ISCAS 1 | 12 | joined across conferences: dblp, initials |
 | Tim Kogel | DATE 7, DAC 3, ICCAD 1, ASP-DAC 1 | 12 | joined across conferences: dblp |
@@ -3181,11 +3191,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joachim Gerlach | DATE 16, VLSI-SoC (IFIP VLSI) 1 | 11 | joined across conferences: dblp |
 | Michel Renovell | DATE 12, FPL 3, VLSI-SoC (IFIP VLSI) 2 | 11 | joined across conferences: dblp |
 | Rajiv Ramnath | SAC 16, SC (Supercomputing) 1 | 11 | joined across conferences: dblp |
-| Brian Van Essen | ICCAD 1, FPL 2, SC (Supercomputing) 8, ROSS 1, AI4S (MLHPC) 4 | 11 | joined across conferences: dblp |
 | Dragomir Milojevic | DATE 9, DAC 1, ICCAD 2, ASP-DAC 1, FPL 1, ISCAS 2 | 11 | joined across conferences: dblp |
 | Horst D. Simon | SC (Supercomputing) 14, HPDC 1, WHPCF 1 | 11 | joined across conferences: dblp |
+| Osamu Tatebe | SC (Supercomputing) 3, HPDC 4, FlexScience (ScienceCloud) 1, ROSS 1, REX-IO 6, PDSW (PDSW-DISCS) 1 | 11 | joined across conferences: dblp |
 | Wei Wang | IWLS 2, DATE 3, ISCAS 5, SAC 5, HPDC 1 | 11 | joined across conferences: dblp, same name |
 | Andrés Otero | DATE 7, FPL 6, DSD 2 | 11 | joined across conferences: dblp |
+| Cyrus Harrison | SC (Supercomputing) 6, ISAV 7, ProTools (ESPT, VPA) 1, PyHPC 1 | 11 | joined across conferences: dblp |
 | Dick H. J. Epema | SAC 2, SC (Supercomputing) 2, HPDC 11 | 11 | joined across conferences: dblp |
 | Ernesto Damiani | ISCAS 1, DSD 1, SAC 12, VLSI-SoC (IFIP VLSI) 1 | 11 | joined across conferences: dblp |
 | Jinoh Kim | HPDC 1, SNTA 14 | 11 | joined across conferences: dblp |
@@ -3229,7 +3240,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bruno Schmitt | IWLS 1, IWSBP 1, DATE 5, DAC 1, ASP-DAC 2, ISMVL 2 | 11 | joined across conferences: same name |
 | Christian Esposito | SEAA 1, SAC 11 | 11 | joined across conferences: dblp |
 | Chrysostomos Nicopoulos | DATE 9, ICCAD 1, ISCAS 2 | 11 | joined across conferences: dblp |
-| Dan Gunter | SC (Supercomputing) 3, HPDC 6, FlexScience (ScienceCloud) 1, WORKS 2 | 11 | joined across conferences: dblp |
 | Daniel E. Atkins | ARITH 7, DAC 3, ISMVL 1, SC (Supercomputing) 1 | 11 | joined across conferences: dblp |
 | Deuk Hyoun Heo | DATE 3, ICCAD 1, ISCAS 8 | 11 | joined across conferences: dblp |
 | Edmond Chow | SC (Supercomputing) 10, ScalAH (ScalA) 2 | 11 | joined across conferences: dblp |
@@ -3240,7 +3250,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hongfeng Yu | SC (Supercomputing) 9, ESPM2 1, ProTools (ESPT, VPA) 1, UltraVis 1 | 11 | joined across conferences: dblp |
 | Ing-Chao Lin | DATE 4, ICCAD 8 | 11 | joined across conferences: dblp |
 | Ishfaq Ahmad | ISCAS 5, SAC 1, SC (Supercomputing) 3, HPDC 3 | 11 | joined across conferences: dblp, same name |
-| Ivan Rodero | SC (Supercomputing) 1, HPDC 3, DIDC (DADC) 1, FlexScience (ScienceCloud) 1, LSAP 1, WORKS 2, EduHPC 1, INDIS 1, UrgentHPC 1 | 11 | joined across conferences: dblp |
 | Jacqueline Chen | SC (Supercomputing) 10, HPDC 1, ISAV 1 | 11 | joined across conferences: dblp |
 | Jiajun Huang | SC (Supercomputing) 7, HPDC 4, DRBSD 1 | 11 | joined across conferences: dblp |
 | Kazuo Sakiyama | DATE 4, DAC 1, ASP-DAC 2, FPL 2, ISCAS 2, DSD 1 | 11 | joined across conferences: dblp |
@@ -3317,12 +3326,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dan Zhao | DATE 1, DAC 2, ICCAD 1, ASP-DAC 1, ISCAS 6 | 11 | joined across conferences: dblp |
 | Daniel Bochen Tan | DATE 1, DAC 4, ICCAD 5, ASP-DAC 1 | 11 | joined across conferences: dblp |
 | Daniel Strüber | SEAA 6, SAC 5 | 11 | joined across conferences: dblp |
+| Daniel de Oliveira | SAC 2, SC (Supercomputing) 2, ECMLS 1, FlexScience (ScienceCloud) 1, WORKS 5 | 11 | joined across conferences: dblp |
 | David López Vilariño | FPL 1, ISCAS 10 | 11 | joined across conferences: dblp |
 | David S. Kung | IWLS 2, DAC 4, ICCAD 3, ASP-DAC 1, ISCAS 1 | 11 | joined across conferences: dblp, initials |
 | Debjit Pal | DATE 4, DAC 2, ICCAD 4, ASP-DAC 1 | 11 | joined across conferences: dblp |
 | Delong Shang | ARITH 1, DATE 2, FPL 1, ISCAS 7 | 11 | joined across conferences: dblp |
 | Desmond Kirkpatrick | IWLS 1, DAC 3, ICCAD 4, ASP-DAC 2, ISCAS 1 | 11 | joined across conferences: initials, same name |
-| Dietmar Fey | FPL 1, ISCAS 2, DSD 3, VLSI-SoC (IFIP VLSI) 1, E2SC 1, ESPM2 1, IA3 1, ScalAH (ScalA) 1 | 11 | joined across conferences: dblp |
+| Dhiraj D. Kalamkar | SC (Supercomputing) 10, WHPCF 1 | 11 | joined across conferences: dblp |
 | Dragan Jankovic | RM 1, ISMVL 7, ISCAS 1, DSD 2 | 11 | joined across conferences: dblp, same name |
 | Duo Ding | DAC 4, ICCAD 4, ASP-DAC 3 | 11 | joined across conferences: dblp |
 | Elvinia Riccobene | DATE 1, DAC 1, ICCAD 1, SEAA 2, SAC 6 | 11 | joined across conferences: dblp |
@@ -3339,6 +3349,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Frank Ellinger | ISCAS 9, VLSI-SoC (IFIP VLSI) 2 | 11 | joined across conferences: dblp |
 | Fuxing Huang | DAC 7, ICCAD 2, ASP-DAC 2 | 11 | joined across conferences: dblp |
 | Gang Wang | IWLS 3, DAC 1, ICCAD 3, ISCAS 4 | 11 | joined across conferences: same name |
+| Gaurang Mehta | SAC 1, SC (Supercomputing) 1, HPDC 3, CLADE 1, WORKS 5 | 11 | joined across conferences: dblp |
 | Gene Tsudik | DATE 4, DAC 4, ICCAD 3 | 11 | joined across conferences: dblp |
 | Georg Macher | DATE 3, DSD 5, SEAA 1, DSD/SEAA WiP 1, FRAME 1 | 11 | joined across conferences: dblp, same name |
 | Giacomo Valente | DAC 1, FPL 1, DSD 5, DSD/SEAA WiP 4 | 11 | joined across conferences: dblp, same name |
@@ -3357,6 +3368,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hoon Choi | DATE 1, DAC 4, ICCAD 1, ASP-DAC 3, ISCAS 2 | 11 | joined across conferences: dblp |
 | Hsiang-Pang Li | DAC 4, ICCAD 5, ASP-DAC 1, SAC 1 | 11 | joined across conferences: dblp |
 | Hua Fan | DAC 1, ISCAS 10 | 11 | joined across conferences: dblp |
+| Hyeonsang Eom | SAC 5, HPDC 2, SNTA 2, PDSW (PDSW-DISCS) 2 | 11 | joined across conferences: dblp |
 | Hyunchul Shin | DAC 4, ICCAD 1, ASP-DAC 3, ISCAS 3 | 11 | joined across conferences: dblp |
 | Hyunok Oh | DAC 4, ASP-DAC 3, SAC 4 | 11 | joined across conferences: dblp |
 | Héctor Pettenghi | ASP-DAC 2, ISCAS 7, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 11 | joined across conferences: dblp |
@@ -3434,9 +3446,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Moon Ho Lee | ARITH 1, ISCAS 10 | 11 | joined across conferences: dblp |
 | Muhammad Yasin | DATE 4, ICCAD 2, ASP-DAC 2, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 11 | joined across conferences: dblp |
 | Mustafa Altun | DATE 6, DAC 2, ISCAS 2, DSD 1 | 11 | joined across conferences: dblp |
-| Nadathur Satish | DATE 1, FPL 1, SC (Supercomputing) 8, IA3 1 | 11 | joined across conferences: dblp |
 | Narasinga Rao Miniskar | DATE 1, FPL 1, ISCAS 6, ML with Graphs 1, P3HPC 1, RSDHA 1 | 11 | joined across conferences: dblp |
 | Nathaniel Ross Pinckney | DATE 1, DAC 5, ICCAD 5 | 11 | joined across conferences: dblp |
+| Nicholas T. Karonis | SC (Supercomputing) 5, HPDC 4, CLADE 1, UltraVis 1 | 11 | joined across conferences: dblp |
 | Nikitas J. Dimopoulos | IWLS 1, ASP-DAC 1, ISCAS 8, E2SC 1 | 11 | joined across conferences: dblp, initials |
 | Nils Bosbach | DATE 5, DAC 3, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 2 | 11 | joined across conferences: dblp |
 | Ning Li | ASP-DAC 1, ISCAS 10 | 11 | joined across conferences: dblp |
@@ -3457,6 +3469,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rachmad Vidya Wicaksana Putra | DATE 3, DAC 6, ICCAD 2 | 11 | joined across conferences: dblp |
 | Rainer Waser | DATE 2, ISCAS 9 | 11 | joined across conferences: dblp |
 | Ravishankar K. Iyer | DAC 1, ICCAD 2, FPL 1, DSD 1, SC (Supercomputing) 2, DIDC (DADC) 1, FTXS 1, S-HPC 2 | 11 | joined across conferences: dblp |
+| Richard F. Barrett | ICCAD 1, SC (Supercomputing) 4, ROSS 1, Co-HPC 1, ExaMPI 1, IA3 1, PMBS 2 | 11 | joined across conferences: dblp |
 | Rick Rabiser | SEAA 10, SAC 1 | 11 | joined across conferences: dblp |
 | Rizwan Bashirullah | DAC 1, ISCAS 10 | 11 | joined across conferences: dblp |
 | Robert M. Patton | SC (Supercomputing) 5, AI4S (MLHPC) 5, RSDHA 1 | 11 | joined across conferences: dblp |
@@ -3470,7 +3483,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Satoshi Komatsu | IWLS 2, RM 1, DATE 1, ASP-DAC 4, ISCAS 3 | 11 | joined across conferences: same name |
 | Satyadev Ahlawat | DATE 2, ISCAS 7, VLSI-SoC (IFIP VLSI) 2 | 11 | joined across conferences: dblp |
 | Saurabh Bagchi | SAC 1, SC (Supercomputing) 4, HPDC 4, FTXS 1, ScalAH (ScalA) 1 | 11 | joined across conferences: dblp |
-| Scott A. Brandt | SC (Supercomputing) 5, HPDC 2, DIDC (DADC) 1, PDSW (PDSW-DISCS) 3 | 11 | joined across conferences: dblp |
 | Scott Atchley | SC (Supercomputing) 8, SNTA 1, NDM 1, PDSW (PDSW-DISCS) 1 | 11 | joined across conferences: dblp |
 | Scott B. Baden | ICCAD 1, SC (Supercomputing) 7, HPDC 1, PAW-ATM (PAW) 1, WOLFHPC 1 | 11 | joined across conferences: dblp |
 | Sebastià A. Bota | DATE 7, ISCAS 4 | 11 | joined across conferences: dblp |
@@ -3562,9 +3574,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | William Kramer | SC (Supercomputing) 13, HPDC 1, FTXS 1, HUST 1 | 10 | joined across conferences: dblp |
 | Behnaz Ranjbar | DATE 11, DAC 2, DSD 2 | 10 | joined across conferences: dblp |
 | Ilkay Altintas | SC (Supercomputing) 6, AI4Sys 1, FlexScience (ScienceCloud) 1, MDQCS 1, WORKS 6 | 10 | joined across conferences: dblp |
-| Osamu Tatebe | SC (Supercomputing) 3, HPDC 4, FlexScience (ScienceCloud) 1, ROSS 1, REX-IO 6 | 10 | joined across conferences: dblp |
 | Tarek A. El-Ghazawi | FPL 7, SC (Supercomputing) 5, HPRCTA 3 | 10 | joined across conferences: dblp |
-| Cyrus Harrison | SC (Supercomputing) 6, ISAV 7, ProTools (ESPT, VPA) 1 | 10 | joined across conferences: dblp |
 | Daniel Milroy | SC (Supercomputing) 4, HPDC 3, WORKS 2, CANOPIE-HPC 3, Correctness 2 | 10 | joined across conferences: dblp |
 | Francine Berman | SC (Supercomputing) 10, HPDC 4 | 10 | joined across conferences: dblp |
 | Romain Lemaire | DATE 8, ASP-DAC 1, ISCAS 1, DSD 4 | 10 | joined across conferences: dblp |
@@ -3583,13 +3593,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maria K. Michael | DATE 6, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 3 | 10 | joined across conferences: dblp |
 | Martin Swany | SC (Supercomputing) 6, HPDC 3, HiPS 1, NDM 1, IPDRM 1 | 10 | joined across conferences: dblp |
 | Matthew Larsen | SC (Supercomputing) 3, ISAV 8, ProTools (ESPT, VPA) 1 | 10 | joined across conferences: dblp |
+| Paola Grosso | DATE 2, SC (Supercomputing) 1, WORKS 2, INDIS 6, PDSW (PDSW-DISCS) 1 | 10 | joined across conferences: dblp |
 | Radu Calinescu | SEAA 7, DSD/SEAA WiP 2, SAC 3 | 10 | joined across conferences: dblp, same name |
 | Roberto Giorgi | DATE 3, ISCAS 1, DSD 6, SEAA 1, SAC 1 | 10 | joined across conferences: dblp |
 | Song Han | DAC 9, ICCAD 1, SAC 2 | 10 | joined across conferences: dblp, same name |
 | Aaron Hurst | IWLS 8, DAC 2, ICCAD 1 | 10 | joined across conferences: dblp, same name |
 | Alberto A. Del Barrio | ARITH 3, DATE 5, ASP-DAC 1, ISCAS 1, DSD 1 | 10 | joined across conferences: dblp |
 | Andrea Galimberti | DATE 1, DAC 1, ICCAD 3, ISCAS 1, DSD 5 | 10 | joined across conferences: dblp |
-| Ann L. Chervenak | SC (Supercomputing) 5, HPDC 2, WORKS 2, NDM 1, PDSW (PDSW-DISCS) 1 | 10 | joined across conferences: dblp |
 | Antonio Núñez | DATE 5, ISCAS 2, DSD 3, DSD/SEAA WiP 1 | 10 | joined across conferences: dblp, same name |
 | Atanas Rountev | SC (Supercomputing) 8, LLVM-HPC 1, WOLFHPC 2 | 10 | joined across conferences: dblp |
 | Bart Kienhuis | DATE 7, FPL 3, DSD 1 | 10 | joined across conferences: dblp |
@@ -3613,6 +3623,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jarek Nieplocha | SC (Supercomputing) 9, HPDC 2 | 10 | joined across conferences: dblp |
 | Jean-Pierre Talpin | DATE 7, DAC 1, SEAA 1, SAC 2 | 10 | joined across conferences: dblp |
 | Jeffrey Goeders | DATE 1, FPL 9, ISCAS 1 | 10 | joined across conferences: dblp |
+| John D. Leidel | DAC 1, FPL 1, SC (Supercomputing) 1, HPDC 1, IA3 2, LLVM-HPC 1, MCHPC 2, RISC-V HPC 2 | 10 | joined across conferences: dblp |
 | Jos T. J. van Eijndhoven | DATE 4, ICCAD 2, ASP-DAC 1, FPL 1, ISCAS 2, HPDC 1 | 10 | joined across conferences: dblp, initials |
 | José Pereira | SAC 10, CIOS 1 | 10 | joined across conferences: dblp |
 | Katherine E. Isaacs | SC (Supercomputing) 5, HPDC 1, PERMAVOST 1, ESPM2 1, ProTools (ESPT, VPA) 2, PyHPC 1 | 10 | joined across conferences: dblp |
@@ -3679,8 +3690,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Brian Cline | DATE 1, DAC 5, ICCAD 4 | 10 | joined across conferences: dblp |
 | Bruno Riccò | DATE 6, DAC 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 10 | joined across conferences: dblp |
 | Bálint Joó | SC (Supercomputing) 9, P3HPC 1 | 10 | joined across conferences: dblp |
-| Carlo Bertolli | LLVM-HPC 6, PMBS 3, WACCPD 1 | 10 | joined across conferences: dblp |
-| Cees de Laat | DSD 1, SC (Supercomputing) 1, HPDC 1, WORKS 2, IA3 1, INDIS 4 | 10 | joined across conferences: dblp |
 | Chak-Wa Pui | DATE 1, DAC 2, ICCAD 4, ASP-DAC 3 | 10 | joined across conferences: dblp |
 | Chang-Tzu Lin | DATE 1, ASP-DAC 5, ISCAS 4 | 10 | joined across conferences: dblp |
 | Chanhee Oh | DATE 1, DAC 4, ICCAD 5 | 10 | joined across conferences: dblp |
@@ -3695,11 +3704,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chun-Ming Huang | ASP-DAC 1, ISCAS 9 | 10 | joined across conferences: dblp |
 | Chunyuan Zhang | DATE 2, DAC 2, ICCAD 1, ASP-DAC 1, FPL 1, ISCAS 2, DSD 1 | 10 | joined across conferences: dblp |
 | Constantinos Efstathiou | ARITH 1, ISCAS 2, DSD 5, VLSI-SoC (IFIP VLSI) 2 | 10 | joined across conferences: dblp |
+| Courtenay T. Vaughan | SC (Supercomputing) 4, ROSS 1, ExaMPI 1, PMBS 4 | 10 | joined across conferences: dblp |
 | Cristinel Ababei | DATE 1, DAC 2, ICCAD 2, ASP-DAC 1, FPL 2, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 10 | joined across conferences: dblp |
 | Cyrille Chavet | DATE 2, ICCAD 1, FPL 1, ISCAS 5, DSD 1 | 10 | joined across conferences: dblp |
 | Cécile Belleudy | DSD 7, SAC 1, VLSI-SoC (IFIP VLSI) 2 | 10 | joined across conferences: dblp |
 | Daniel Massicotte | FPL 1, ISCAS 9 | 10 | joined across conferences: dblp |
-| Daniel de Oliveira | SAC 2, SC (Supercomputing) 2, ECMLS 1, FlexScience (ScienceCloud) 1, WORKS 4 | 10 | joined across conferences: dblp |
 | David Boland | DAC 1, ICCAD 1, ASP-DAC 1, FPL 5, ISCAS 2 | 10 | joined across conferences: dblp |
 | David F. Richards | SC (Supercomputing) 5, HPDC 1, ESPM2 1, P3HPC 1, PAW-ATM (PAW) 1, PMBS 1 | 10 | joined across conferences: dblp |
 | David G. Nairn | ISCAS 9, VLSI-SoC (IFIP VLSI) 1 | 10 | joined across conferences: dblp |
@@ -3735,10 +3744,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Franz Franchetti | DAC 2, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 3, HiPCNA-PG 1, RSDHA 1, ScalAH (ScalA) 1, RISC-V HPC 1 | 10 | joined across conferences: dblp |
 | François-Xavier Standaert | DATE 2, DAC 1, FPL 6, ISCAS 1 | 10 | joined across conferences: dblp |
 | Fung-Yuel Chang | DAC 1, ISCAS 9 | 10 | joined across conferences: dblp |
-| Gaurang Mehta | SAC 1, SC (Supercomputing) 1, HPDC 3, CLADE 1, WORKS 4 | 10 | joined across conferences: dblp |
 | George E. Karniadakis | SC (Supercomputing) 8, CLADE 1, DLS 1 | 10 | joined across conferences: dblp |
 | Gerardo Molina Salgado | ISCAS 8, VLSI-SoC (IFIP VLSI) 2 | 10 | joined across conferences: dblp |
 | Gershon Kedem | IWLS 2, DAC 5, ICCAD 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 10 | joined across conferences: same name |
+| Gideon Juve | SC (Supercomputing) 2, HPDC 1, FlexScience (ScienceCloud) 1, WORKS 6 | 10 | joined across conferences: dblp |
 | Gilles Sicard | DATE 2, DAC 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 3 | 10 | joined across conferences: dblp |
 | Giovanni Mariani | DATE 4, DAC 2, ASP-DAC 1, FPL 1, DSD 2 | 10 | joined across conferences: dblp |
 | Giuseppe Di Guglielmo | DATE 3, DAC 4, ICCAD 1, ASP-DAC 1, FPL 1 | 10 | joined across conferences: dblp, same name |
@@ -3805,6 +3814,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joseph B. Evans | ISCAS 6, HPDC 4 | 10 | joined across conferences: dblp |
 | José C. García | DATE 3, ISCAS 4, DSD 3 | 10 | joined across conferences: dblp |
 | Julian M. Kunkel | SC (Supercomputing) 1, PERMAVOST 1, REX-IO 2, PDSW (PDSW-DISCS) 3, SE-HPCCSE 1, WOLFHPC 1, DRBSD 1 | 10 | joined across conferences: dblp |
+| Jun He | DATE 2, ISCAS 4, HPDC 2, PDSW (PDSW-DISCS) 1, ScalAH (ScalA) 1 | 10 | joined across conferences: dblp |
 | Jun Liu | DATE 2, DAC 2, ICCAD 3, ASP-DAC 2, FPL 1 | 10 | joined across conferences: dblp, same name |
 | Jun Rim Choi | ISCAS 9, VLSI-SoC (IFIP VLSI) 1 | 10 | joined across conferences: dblp |
 | Junhyung Um | DATE 2, DAC 3, ICCAD 3, ASP-DAC 1, ISCAS 1 | 10 | joined across conferences: dblp |
@@ -3862,6 +3872,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michael Schaffner | ARITH 1, DATE 4, DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2, SC (Supercomputing) 1 | 10 | joined across conferences: dblp |
 | Michalis D. Galanis | DATE 1, FPL 2, ISCAS 7 | 10 | joined across conferences: dblp |
 | Miguel Garcia-Bosque | ISCAS 9, VLSI-SoC (IFIP VLSI) 1 | 10 | joined across conferences: dblp |
+| Mikhail Smelyanskiy | SC (Supercomputing) 9, WHPCF 1 | 10 | joined across conferences: dblp |
 | Ming Ling | DATE 6, DAC 2, ICCAD 2 | 10 | joined across conferences: dblp |
 | Ming Liu | DAC 2, ASP-DAC 1, ISCAS 7 | 10 | joined across conferences: dblp |
 | Mingjun Wang | DAC 3, ICCAD 5, ASP-DAC 2 | 10 | joined across conferences: dblp |
@@ -3875,10 +3886,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Márcio Eduardo Kreutz | DATE 2, ISCAS 4, VLSI-SoC (IFIP VLSI) 4 | 10 | joined across conferences: dblp |
 | Nadia Nedjah | ISCAS 1, DSD 9 | 10 | joined across conferences: dblp |
 | Naim Ben-Hamida | DATE 2, DAC 1, ISCAS 7 | 10 | joined across conferences: dblp |
-| Nicholas T. Karonis | SC (Supercomputing) 5, HPDC 4, CLADE 1 | 10 | joined across conferences: dblp |
 | Nikolaos Alachiotis | DATE 2, FPL 8 | 10 | joined across conferences: dblp |
 | Olivia Chen | DATE 3, DAC 3, ICCAD 3, ASP-DAC 1 | 10 | joined across conferences: dblp |
 | Ondrej Novák | DATE 1, ISCAS 1, DSD 8 | 10 | joined across conferences: dblp |
+| Oreste Villa | DATE 2, ISCAS 1, DSD 1, SAC 1, SC (Supercomputing) 1, HiPCNA-PG 1, IA3 2, PDSW (PDSW-DISCS) 1 | 10 | joined across conferences: dblp |
 | Pai-Yu Chen | DATE 2, ICCAD 3, ASP-DAC 1, ISCAS 4 | 10 | joined across conferences: dblp |
 | Paolo Faraboschi | DATE 1, ICCAD 1, ASP-DAC 1, DSD 1, SEAA 1, HPDC 1, AI4S (MLHPC) 1, PDSW (PDSW-DISCS) 1, PEHC 1, XLOOP 1 | 10 | joined across conferences: dblp |
 | Paul D. Hovland | DAC 1, ISCAS 1, SAC 1, SC (Supercomputing) 2, Correctness 1, PMBS 3, DRBSD 1 | 10 | joined across conferences: dblp |
@@ -3930,14 +3941,16 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shuhan Zhang | DATE 2, DAC 4, ASP-DAC 1, ISCAS 3 | 10 | joined across conferences: dblp |
 | Shuo Yin | DATE 2, DAC 4, ICCAD 1, ASP-DAC 3 | 10 | joined across conferences: dblp |
 | Sicheng Li | DATE 4, DAC 2, ICCAD 2, ASP-DAC 1, ISCAS 1 | 10 | joined across conferences: dblp |
-| Simon J. Pennycook | SC (Supercomputing) 2, Correctness 1, P3HPC 4, PEHC 1, PMBS 1, WACCPD 1 | 10 | joined across conferences: dblp |
+| Simon D. Hammond | SC (Supercomputing) 4, Co-HPC 1, MCHPC 1, PMBS 3, RISC-V HPC 1 | 10 | joined across conferences: dblp |
 | Simon Rokicki | DATE 7, DAC 1, ICCAD 1, FPL 1 | 10 | joined across conferences: dblp |
 | Song Wu | SC (Supercomputing) 3, HPDC 6, MapReduce 1 | 10 | joined across conferences: dblp |
 | Soroush Abbaspour | DATE 2, DAC 3, ICCAD 2, ASP-DAC 3 | 10 | joined across conferences: dblp |
 | Souvik Kundu | DATE 2, DAC 1, ICCAD 2, ASP-DAC 1, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 10 | joined across conferences: dblp |
 | Stanislav Stankovic | IWSBP 3, RM 2, ISMVL 5 | 10 | joined across conferences: initials, same name |
+| Stephen A. Jarvis | AI4S (MLHPC) 1, LLVM-HPC 2, PDSW (PDSW-DISCS) 2, PMBS 4, WACCPD 1 | 10 | joined across conferences: dblp |
 | Stephen Jang | IWLS 7, DATE 1, ICCAD 2 | 10 | joined across conferences: dblp, same name |
 | Steven Hofmeyr | DAC 1, SC (Supercomputing) 5, HPDC 2, PAW-ATM (PAW) 2 | 10 | joined across conferences: dblp |
+| Sudhakar Yalamanchili | DATE 1, DAC 1, ICCAD 2, ISCAS 1, SC (Supercomputing) 1, HPDC 1, E2SC 1, LLVM-HPC 1, PMBS 1 | 10 | joined across conferences: dblp, initials |
 | Sumit K. Mandal | DATE 3, DAC 1, ICCAD 4, ASP-DAC 1, ISCAS 1 | 10 | joined across conferences: dblp |
 | Sungju Ryu | DATE 3, DAC 4, ICCAD 3 | 10 | joined across conferences: dblp |
 | Takao Marukame | ISMVL 1, ISCAS 9 | 10 | joined across conferences: dblp |
@@ -3945,6 +3958,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tao Luo | DATE 1, DAC 1, ICCAD 3, ASP-DAC 1, FPL 2, SC (Supercomputing) 2 | 10 | joined across conferences: dblp |
 | Theodore W. Manikas | IWLS 2, RM 1, ISMVL 7 | 10 | joined across conferences: initials, same name |
 | Thomas Burger | DATE 2, ISCAS 7, DSD 1 | 10 | joined across conferences: dblp |
+| Thomas D. Uram | SC (Supercomputing) 1, WORKS 1, AI4S (MLHPC) 1, DLS 1, HPPSS 1, UltraVis 1, XLOOP 4 | 10 | joined across conferences: dblp |
 | Thomas H. Lee | DAC 1, ICCAD 3, ISCAS 6 | 10 | joined across conferences: dblp |
 | Thomas Olsson | DAC 1, ISCAS 7, SEAA 2 | 10 | joined across conferences: dblp |
 | Thomas R. Gross | ARITH 1, SC (Supercomputing) 4, HPDC 5 | 10 | joined across conferences: dblp |
@@ -4082,7 +4096,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Isabelle Puaut | DATE 8, DSD 1, SAC 1 | 9 | joined across conferences: dblp |
 | Jean Christophe Madre | IWLS 2, DAC 6, ICCAD 2 | 9 | joined across conferences: dblp, initials |
 | Jim Tørresen | FPL 9, SAC 1 | 9 | joined across conferences: dblp |
-| John D. Leidel | DAC 1, FPL 1, SC (Supercomputing) 1, HPDC 1, IA3 1, LLVM-HPC 1, MCHPC 2, RISC-V HPC 2 | 9 | joined across conferences: dblp |
 | John P. Hayes | IWLS 9, DATE 1 | 9 | joined across conferences: same name |
 | Joseph Nahas | DATE 6, DAC 1, ICCAD 3 | 9 | joined across conferences: dblp |
 | João Bispo | DATE 2, FPL 5, DSD 1, SAC 2 | 9 | joined across conferences: dblp |
@@ -4162,6 +4175,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Behzad Salami | DATE 3, FPL 5, DSD 1 | 9 | joined across conferences: dblp |
 | Ben Kaczer | DATE 3, ISCAS 3, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: dblp |
 | Bentian Jiang | DAC 4, ICCAD 3, ASP-DAC 2 | 9 | joined across conferences: dblp |
+| Berk Geveci | SC (Supercomputing) 1, ISAV 4, UltraVis 4 | 9 | joined across conferences: dblp |
 | Bernard N. Sheehan | DATE 3, DAC 4, ICCAD 2 | 9 | joined across conferences: dblp |
 | Bernd Hamann | SAC 1, SC (Supercomputing) 7, ProTools (ESPT, VPA) 1 | 9 | joined across conferences: dblp |
 | Bertan Bakkaloglu | DATE 1, DAC 1, ISCAS 7 | 9 | joined across conferences: dblp |
@@ -4220,6 +4234,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dong Wu | DATE 2, ASP-DAC 1, ISCAS 5, DSD 1 | 9 | joined across conferences: dblp |
 | Dongkun Shin | DATE 4, DAC 1, ASP-DAC 2, SAC 2 | 9 | joined across conferences: dblp |
 | Donglin Yang | DAC 1, SC (Supercomputing) 6, HPDC 2 | 9 | joined across conferences: dblp |
+| Douglas Doerfler | SC (Supercomputing) 1, P3HPC 1, PMBS 7 | 9 | joined across conferences: dblp |
 | Dragos Truscan | DATE 3, FPL 1, DSD 1, SEAA 3, SAC 1 | 9 | joined across conferences: dblp |
 | Dusan Petranovic | DAC 2, ICCAD 6, ASP-DAC 1 | 9 | joined across conferences: dblp |
 | E. Douglas Jensen | DATE 3, SAC 6 | 9 | joined across conferences: dblp |
@@ -4258,7 +4273,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gerhard Tröster | DATE 3, FPL 1, ISCAS 5 | 9 | joined across conferences: dblp |
 | Ghada Dessouky | DAC 5, ICCAD 3, FPL 1 | 9 | joined across conferences: dblp |
 | Giacomo Pedretti | ICCAD 1, ISCAS 7, ML with Graphs 1 | 9 | joined across conferences: dblp |
-| Gideon Juve | SC (Supercomputing) 2, HPDC 1, FlexScience (ScienceCloud) 1, WORKS 5 | 9 | joined across conferences: dblp |
 | Gouri Sankar Kar | DATE 5, DAC 1, ASP-DAC 1, ISCAS 2 | 9 | joined across conferences: dblp |
 | Grace Zgheib | IWLS 1, FPL 7, HPDC 1 | 9 | joined across conferences: dblp, same name |
 | Graham R. Hellestrand | ASP-DAC 2, ISCAS 6, DSD 1 | 9 | joined across conferences: dblp |
@@ -4284,7 +4298,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hua-Yu Chang | DAC 5, ICCAD 3, ISCAS 1 | 9 | joined across conferences: dblp |
 | Huafeng Yu | DATE 1, DAC 3, ICCAD 3, SAC 2 | 9 | joined across conferences: dblp |
 | Hubert Kaeslin | DATE 1, DAC 2, ISCAS 5, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: dblp |
-| Hyeonsang Eom | SAC 5, HPDC 2, SNTA 2 | 9 | joined across conferences: dblp |
 | Hyung Gyu Lee | DATE 1, DAC 4, ASP-DAC 2, VLSI-SoC (IFIP VLSI) 2 | 9 | joined across conferences: dblp |
 | Indranil Chakraborty | DATE 3, DAC 4, ICCAD 2 | 9 | joined across conferences: dblp |
 | Ioannis G. Tollis | ICCAD 1, ISCAS 7, SAC 1 | 9 | joined across conferences: dblp, same name |
@@ -4295,6 +4308,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jae-Seok Yang | DAC 2, ICCAD 4, ASP-DAC 3 | 9 | joined across conferences: dblp |
 | Jae-Yoon Sim | DATE 1, DAC 1, ICCAD 2, ASP-DAC 4, ISCAS 1 | 9 | joined across conferences: dblp |
 | Janki Bhimani | DATE 1, DAC 2, ICCAD 1, SAC 1, HPDC 3, SEM4HPC 1 | 9 | joined across conferences: dblp |
+| Jason Leigh | SC (Supercomputing) 4, HPDC 3, INDIS 1, UltraVis 1 | 9 | joined across conferences: dblp |
 | Javier Hormigo | ARITH 5, FPL 2, DSD 2 | 9 | joined across conferences: dblp |
 | Jean-Luc Dekeyser | FPL 2, DSD 6, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: dblp |
 | Jesus Pulido | SC (Supercomputing) 4, HPDC 2, ISAV 2, DRBSD 1 | 9 | joined across conferences: dblp |
@@ -4320,6 +4334,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinhao Li | DATE 2, DAC 1, ICCAD 2, ASP-DAC 4 | 9 | joined across conferences: dblp |
 | Jinmei Lai | DAC 1, ASP-DAC 4, FPL 3, ISCAS 1 | 9 | joined across conferences: dblp |
 | Jinyang Liu | SC (Supercomputing) 4, HPDC 4, DRBSD 1 | 9 | joined across conferences: dblp |
+| John A. Chandy | ICCAD 1, FPL 2, ISMVL 1, ISCAS 1, SC (Supercomputing) 1, DIDC (DADC) 1, PFSW 1, PDSW (PDSW-DISCS) 1 | 9 | joined across conferences: dblp |
 | John Kim | DATE 1, DAC 3, SC (Supercomputing) 5 | 9 | joined across conferences: dblp |
 | Joonyoung Kim | IWLS 3, DATE 1, DAC 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: same name |
 | Jorge Fernández-Berni | DATE 1, ISCAS 8 | 9 | joined across conferences: dblp |
@@ -4329,7 +4344,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Juan Núñez | ISMVL 1, ISCAS 5, DSD 3 | 9 | joined across conferences: dblp |
 | Juan Pedro Dominguez-Morales | FPL 1, ISCAS 8 | 9 | joined across conferences: dblp |
 | Jue Wang | DATE 1, DAC 1, ISCAS 6, SAC 1 | 9 | joined across conferences: dblp |
-| Jun He | DATE 2, ISCAS 4, HPDC 2, ScalAH (ScalA) 1 | 9 | joined across conferences: dblp |
 | Jun Wang | DAC 3, ICCAD 2, HPDC 2, PDSW (PDSW-DISCS) 2 | 9 | joined across conferences: dblp |
 | Jungrae Kim | ARITH 1, DATE 2, DAC 3, SC (Supercomputing) 3 | 9 | joined across conferences: dblp |
 | Junhuan Yang | DAC 5, ICCAD 3, ASP-DAC 1 | 9 | joined across conferences: dblp |
@@ -4395,6 +4409,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Masamichi Takagi | FPL 2, SC (Supercomputing) 2, HPDC 2, ROSS 2, ExaMPI 1 | 9 | joined across conferences: dblp |
 | Masato Motomura | ASP-DAC 3, FPL 3, ISCAS 3 | 9 | joined across conferences: dblp |
 | Masayuki Shimoda | FPL 5, ISMVL 1, ULSIWS 1, ISCAS 2 | 9 | joined across conferences: dblp, same name |
+| Massimo Bernaschi | DSD 2, SC (Supercomputing) 4, IA3 3 | 9 | joined across conferences: dblp |
 | Matei Istoan | ARITH 7, DATE 1, FPL 1 | 9 | joined across conferences: dblp |
 | Matheus A. Cavalcante | DATE 4, DAC 3, ICCAD 1, ISCAS 1 | 9 | joined across conferences: dblp |
 | Matteo Mordacchini | SAC 2, FlexScience (ScienceCloud) 1, FRAME 6 | 9 | joined across conferences: dblp |
@@ -4431,7 +4446,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Naohisa Ohta | FPL 4, ISCAS 5 | 9 | joined across conferences: initials |
 | Neil Burgess | ARITH 8, FPL 1 | 9 | joined across conferences: dblp |
 | Nicholas C. Rumin | DAC 2, ICCAD 2, ISCAS 5 | 9 | joined across conferences: dblp |
-| Ning Song | IWLS 1, RM 2, DAC 1, ISMVL 2, ISCAS 2, DSD 1 | 9 | joined across conferences: dblp, initials, same name |
 | Nobuaki Kobayashi | ASP-DAC 6, ISCAS 3 | 9 | joined across conferences: dblp |
 | Nobutaka Kuroki | ASP-DAC 3, ISCAS 5, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: dblp |
 | Noureddine Boudriga | SAC 8, UPGRADE-CN 1 | 9 | joined across conferences: dblp |
@@ -4439,7 +4453,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Olin L. Hartin | ICCAD 1, ISCAS 8 | 9 | joined across conferences: dblp |
 | Olivier Bichler | DATE 3, ASP-DAC 1, ISCAS 5 | 9 | joined across conferences: dblp |
 | Omar P. Vilela Neto | ISCAS 7, DSD 2 | 9 | joined across conferences: dblp |
-| Oreste Villa | DATE 2, ISCAS 1, DSD 1, SAC 1, SC (Supercomputing) 1, IA3 2, PDSW (PDSW-DISCS) 1 | 9 | joined across conferences: dblp |
 | Ourania Spantidi | DATE 4, DAC 1, ICCAD 1, ISCAS 3 | 9 | joined across conferences: dblp |
 | Pak K. Chan | ARITH 2, DAC 4, ICCAD 2, ISCAS 1 | 9 | joined across conferences: dblp |
 | Paulo F. Pires | SEAA 1, SAC 8 | 9 | joined across conferences: dblp |
@@ -4450,6 +4463,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Petr Dobrovolný | DATE 5, DAC 3, ISCAS 1 | 9 | joined across conferences: dblp, initials |
 | Philippe Collet | SEAA 2, SAC 7 | 9 | joined across conferences: dblp |
 | Piero Vicini | DSD 8, WACCPD 1 | 9 | joined across conferences: dblp |
+| Pietro Cicotti | SC (Supercomputing) 3, HPDC 1, Co-HPC 2, E2SC 1, PDSW (PDSW-DISCS) 2 | 9 | joined across conferences: dblp |
 | Pramod Subramanyan | DATE 6, DAC 1, ICCAD 1, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: dblp |
 | Prem R. Menon | DAC 3, ICCAD 4, ISCAS 2 | 9 | joined across conferences: dblp, initials |
 | Pushan Tang | ICCAD 1, ASP-DAC 5, ISCAS 3 | 9 | joined across conferences: dblp |
@@ -4466,7 +4480,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Renato J. Cintra | ARITH 1, ISCAS 8 | 9 | joined across conferences: dblp |
 | Renato P. Ribas | DATE 1, ICCAD 2, ISCAS 5, DSD 1 | 9 | joined across conferences: dblp |
 | Reuben Wilcock | DATE 4, ISCAS 5 | 9 | joined across conferences: dblp |
-| Richard F. Barrett | ICCAD 1, SC (Supercomputing) 4, ROSS 1, Co-HPC 1, ExaMPI 1, IA3 1 | 9 | joined across conferences: dblp |
 | Richard I. Hartley | DAC 2, ICCAD 1, ISCAS 6 | 9 | joined across conferences: dblp, initials |
 | Robert A. van de Geijn | ARITH 1, SC (Supercomputing) 6, SE-HPCCSE 1, WOLFHPC 1 | 9 | joined across conferences: dblp |
 | Robert C. Armstrong | DAC 1, ICCAD 1, HPDC 5, FTXS 2 | 9 | joined across conferences: dblp |
@@ -4510,7 +4523,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stylianos Mamagkakis | DATE 5, DAC 1, ASP-DAC 1, ISCAS 1, DSD 1 | 9 | joined across conferences: dblp |
 | Subhash Saini | SC (Supercomputing) 7, FlexScience (ScienceCloud) 1, PMBS 1 | 9 | joined across conferences: dblp |
 | Subodh M. Reddy | IWLS 2, DATE 2, DAC 1, ICCAD 1, ISCAS 3 | 9 | joined across conferences: same name |
-| Sudhakar Yalamanchili | DATE 1, DAC 1, ICCAD 2, ISCAS 1, SC (Supercomputing) 1, HPDC 1, E2SC 1, LLVM-HPC 1 | 9 | joined across conferences: dblp, initials |
 | Sukanta Bhattacharjee | DATE 4, ICCAD 2, ASP-DAC 2, ISCAS 1 | 9 | joined across conferences: dblp |
 | Sung Woo Chung | DATE 4, DAC 2, ICCAD 1, DSD 1, SAC 1 | 9 | joined across conferences: dblp |
 | Suwan Kim | DATE 1, DAC 2, ICCAD 5, ASP-DAC 1 | 9 | joined across conferences: dblp |
@@ -4523,7 +4535,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Teresa H. Meng | DAC 4, ICCAD 2, ISCAS 3 | 9 | joined across conferences: dblp |
 | Terry Tao Ye | DATE 2, DAC 3, ICCAD 1, ASP-DAC 1, ISCAS 2 | 9 | joined across conferences: dblp |
 | Tetsuo Endoh | DATE 1, ASP-DAC 2, ISCAS 6 | 9 | joined across conferences: dblp |
-| Thomas D. Uram | SC (Supercomputing) 1, WORKS 1, AI4S (MLHPC) 1, DLS 1, HPPSS 1, XLOOP 4 | 9 | joined across conferences: dblp |
 | Thomas E. Potok | SAC 1, SC (Supercomputing) 3, HPDC 1, AI4S (MLHPC) 3, RSDHA 1 | 9 | joined across conferences: dblp |
 | Thomas Ebi | DATE 2, ICCAD 5, ASP-DAC 1, FPL 1 | 9 | joined across conferences: dblp |
 | Tianchen Wang | DATE 2, ICCAD 5, ASP-DAC 1, SAC 1 | 9 | joined across conferences: dblp |
@@ -4601,6 +4612,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yiyang Chen | DATE 1, DAC 2, ISCAS 6 | 9 | joined across conferences: dblp |
 | Yogesh Simmhan | SC (Supercomputing) 1, HPDC 1, CLADE 2, FlexScience (ScienceCloud) 2, MapReduce 1, WORKS 2 | 9 | joined across conferences: dblp |
 | Yong Hoon Lee | DAC 1, ISCAS 8 | 9 | joined across conferences: dblp |
+| Yonghong Yan | AI4S (MLHPC) 1, Correctness 1, EduHPC 1, IA3 1, MCHPC 2, ProTools (ESPT, VPA) 1, ScalAH (ScalA) 1, WACCPD 1 | 9 | joined across conferences: dblp |
 | Yoshiaki Tadokoro | ASP-DAC 2, ISCAS 7 | 9 | joined across conferences: dblp |
 | Yoshinari Fukui | ISCAS 8, SC (Supercomputing) 1 | 9 | joined across conferences: initials |
 | Youjip Won | SAC 8, HPDC 1 | 9 | joined across conferences: dblp |
@@ -4644,6 +4656,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marcello Coppola | DATE 11, ICCAD 1, DSD 3 | 8 | joined across conferences: dblp |
 | Aurelien Bouteiller | SC (Supercomputing) 10, FTXS 2, AI4S (MLHPC) 1, WOLFHPC 1 | 8 | joined across conferences: dblp |
 | Chris Rowen | DATE 5, DAC 8, ASP-DAC 1 | 8 | joined across conferences: dblp |
+| Michael A. Heroux | ICCAD 1, SC (Supercomputing) 10, HPDC 1, FTXS 1, PMBS 1 | 8 | joined across conferences: dblp |
 | Sarah Neuwirth | SC (Supercomputing) 3, HPDC 2, REX-IO 7, INDIS 1, PDSW (PDSW-DISCS) 1 | 8 | joined across conferences: dblp |
 | Arvind Ramanathan | DATE 1, SC (Supercomputing) 6, AI4S (MLHPC) 2, DLS 1, Frontiers in Generative AI 1, XLOOP 2 | 8 | joined across conferences: dblp |
 | Deborah Bard | SC (Supercomputing) 6, WORKS 2, UrgentHPC 1, XLOOP 1, SuperCompCloud 1, Interactive HPC (Interactive and Urgent HPC) 1, SuperCheck 1 | 8 | joined across conferences: dblp |
@@ -4681,7 +4694,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | N. S. Nagaraj | DAC 7, ASP-DAC 1, ISCAS 2 | 8 | joined across conferences: dblp |
 | Nobuyuki Yoshikawa | IWLS 1, DATE 4, DAC 1, ICCAD 3, ASP-DAC 1 | 8 | joined across conferences: dblp, same name |
 | Oscar R. Hernandez | SC (Supercomputing) 3, PERMAVOST 1, Correctness 1, IA3 1, P3HPC 1, ProTools (ESPT, VPA) 1, ScalAH (ScalA) 1, WACCPD 1 | 8 | joined across conferences: dblp |
-| Paola Grosso | DATE 2, SC (Supercomputing) 1, WORKS 1, INDIS 6 | 8 | joined across conferences: dblp |
 | Pete Sedcole | FPL 9, ISCAS 1 | 8 | joined across conferences: dblp |
 | Robert L. Grossman | SC (Supercomputing) 8, HPDC 1, FlexScience (ScienceCloud) 1 | 8 | joined across conferences: dblp |
 | Robert W. Dutton | DATE 2, DAC 4, ICCAD 3, ISCAS 1 | 8 | joined across conferences: dblp |
@@ -4709,18 +4721,21 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Francesca Palumbo | DATE 3, FPL 1, ISCAS 2, DSD 2, SAC 1 | 8 | joined across conferences: dblp, same name |
 | George Jie Yuan | ISCAS 7, VLSI-SoC (IFIP VLSI) 2 | 8 | joined across conferences: dblp |
 | Gianluca Martino | IWLS 1, IWSBP 1, DATE 1, DSD 4, VLSI-SoC (IFIP VLSI) 2 | 8 | joined across conferences: same name |
+| Gihan R. Mudalige | SC (Supercomputing) 1, LLVM-HPC 2, MCHPC 1, PMBS 4, WOLFHPC 1 | 8 | joined across conferences: dblp, initials |
 | Ivan Beretta | DATE 2, DAC 2, FPL 3, ISCAS 1, DSD 1 | 8 | joined across conferences: dblp |
 | James C. Phillips | SC (Supercomputing) 8, HPTCDL 1 | 8 | joined across conferences: dblp |
 | Jim M. Brandt | SC (Supercomputing) 5, HPDC 1, AI4Sys 1, ISAV 1, PMBS 1 | 8 | joined across conferences: dblp |
 | John L. Gustafson | DATE 3, DAC 1, SC (Supercomputing) 4, HPDC 1 | 8 | joined across conferences: dblp |
 | Kai Lu | DATE 1, SC (Supercomputing) 7, HPDC 1 | 8 | joined across conferences: dblp |
 | Kamil Iskra | SC (Supercomputing) 3, HPDC 2, LSAP 1, ISAV 1, MCHPC 1, SHDA 1 | 8 | joined across conferences: dblp |
+| Katrin Heitmann | SC (Supercomputing) 7, ISAV 1, UltraVis 1 | 8 | joined across conferences: dblp |
 | Kees van Berkel | DATE 7, FPL 1, DSD 1 | 8 | joined across conferences: dblp |
 | Lilia Zaourar | DATE 1, DAC 1, DSD 3, SEAA 1, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 1, PMBS 1 | 8 | joined across conferences: dblp, same name |
 | Lingda Li | ASP-DAC 1, SC (Supercomputing) 6, AI4S (MLHPC) 1, LLVM-HPC 1 | 8 | joined across conferences: dblp |
 | Marlon E. Pierce | SC (Supercomputing) 3, HPDC 2, CLADE 1, SCREAM 2, HUST 1 | 8 | joined across conferences: dblp |
 | Max M. Shulaker | DATE 4, DAC 3, ICCAD 1, ISCAS 1 | 8 | joined across conferences: dblp |
 | Michael Gerndt | DATE 1, DAC 1, SAC 1, SC (Supercomputing) 1, HPDC 1, SEM4HPC 3, SuperCheck 1 | 8 | joined across conferences: dblp |
+| Michelle Mills Strout | SC (Supercomputing) 7, IA3 1, WACCPD 1 | 8 | joined across conferences: dblp |
 | Milos Drutarovský | FPL 8, ISCAS 1 | 8 | joined across conferences: dblp |
 | Mirko Loghi | DATE 7, VLSI-SoC (IFIP VLSI) 2 | 8 | joined across conferences: dblp |
 | Nagu R. Dhanwada | DATE 1, DAC 1, ICCAD 3, ASP-DAC 2, ISCAS 2 | 8 | joined across conferences: dblp |
@@ -4782,6 +4797,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | André Merzky | SC (Supercomputing) 1, HPDC 2, WORKS 3, XLOOP 1, IPDRM 1 | 8 | joined across conferences: dblp |
 | André Sülflow | DATE 1, DAC 1, ISMVL 2, ISCAS 1, DSD 3 | 8 | joined across conferences: dblp |
 | Aravind Sukumaran-Rajam | SC (Supercomputing) 5, HPDC 1, AI4S (MLHPC) 1, IA3 1 | 8 | joined across conferences: dblp |
+| Arie Shoshani | SC (Supercomputing) 5, CLADE 2, NDM 1 | 8 | joined across conferences: dblp |
 | Arighna Deb | DATE 3, ICCAD 1, ASP-DAC 1, ISMVL 2, DSD 1 | 8 | joined across conferences: dblp |
 | Arindam Mallik | DATE 1, DAC 2, ISCAS 4, SC (Supercomputing) 1 | 8 | joined across conferences: dblp |
 | Arnaud Legrand | DATE 1, SC (Supercomputing) 1, HPDC 1, LSAP 2, EduHPC 1, PMBS 1, ProTools (ESPT, VPA) 1 | 8 | joined across conferences: dblp |
@@ -4798,7 +4814,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Babak Behzad | SC (Supercomputing) 3, HPDC 2, PDSW (PDSW-DISCS) 2, PMBS 1 | 8 | joined across conferences: dblp |
 | Baohua Wang | DATE 3, ASP-DAC 2, ISCAS 3 | 8 | joined across conferences: dblp |
 | Baolin Li | DATE 1, SC (Supercomputing) 6, HPDC 1 | 8 | joined across conferences: dblp |
-| Berk Geveci | SC (Supercomputing) 1, ISAV 4, UltraVis 3 | 8 | joined across conferences: dblp |
 | Bernard Plessier | IWLS 2, DAC 1, ICCAD 5 | 8 | joined across conferences: dblp, initials |
 | Bertrand Le Gal | DATE 1, ISCAS 3, DSD 3, SAC 1 | 8 | joined across conferences: dblp |
 | Bharath Srinivas Prabakaran | DATE 3, DAC 4, ICCAD 1 | 8 | joined across conferences: dblp |
@@ -4854,7 +4869,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Claus Klammer | SEAA 7, SAC 1 | 8 | joined across conferences: dblp |
 | Cody Hao Yu | DAC 6, ICCAD 2 | 8 | joined across conferences: dblp |
 | Constantine D. Polychronopoulos | ISCAS 1, SC (Supercomputing) 7 | 8 | joined across conferences: dblp |
-| Courtenay T. Vaughan | SC (Supercomputing) 4, ROSS 1, ExaMPI 1, PMBS 2 | 8 | joined across conferences: dblp |
 | Cristian Turetta | DATE 7, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
 | Cristiano Lazzari | DATE 1, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 4 | 8 | joined across conferences: dblp |
 | Côme Rozon | DATE 1, ICCAD 1, ISMVL 2, ISCAS 4 | 8 | joined across conferences: dblp |
@@ -4886,6 +4900,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Douglas Densmore | DATE 4, DAC 1, ICCAD 1, ISCAS 2 | 8 | joined across conferences: dblp |
 | Dunshan Yu | ASP-DAC 1, ISCAS 7 | 8 | joined across conferences: dblp |
 | Dwight D. Hill | DAC 7, FPL 1 | 8 | joined across conferences: dblp |
+| Eduardo S. Ogasawara | SAC 2, SC (Supercomputing) 2, ECMLS 1, FlexScience (ScienceCloud) 1, WORKS 2 | 8 | joined across conferences: dblp |
 | Edward A. Stott | DAC 1, FPL 7 | 8 | joined across conferences: dblp |
 | Eleonora Franchi Scarselli | ISCAS 7, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
 | Elias Kougianos | IWLS 2, DATE 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 3 | 8 | joined across conferences: dblp, same name |
@@ -4989,7 +5004,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jan Kastil | DSD 7, DSD/SEAA WiP 1 | 8 | joined across conferences: same name |
 | Jarkko Niittylahti | DATE 1, FPL 2, ISCAS 5 | 8 | joined across conferences: dblp |
 | Jason D. Bakos | FPL 5, ISCAS 2, HPRCTA 1 | 8 | joined across conferences: dblp |
-| Jason Leigh | SC (Supercomputing) 4, HPDC 3, INDIS 1 | 8 | joined across conferences: dblp |
 | Jason M. Fung | DATE 1, DAC 4, ICCAD 2, ASP-DAC 1 | 8 | joined across conferences: dblp |
 | Jau-Yien Lee | DAC 2, ICCAD 1, ISCAS 5 | 8 | joined across conferences: dblp |
 | Javid Jaffari | DATE 3, DAC 1, ICCAD 2, ISCAS 2 | 8 | joined across conferences: dblp |
@@ -5002,6 +5016,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jeff R. Hammond | SC (Supercomputing) 3, ExaMPI 1, PAW-ATM (PAW) 1, PMBS 2, WOLFHPC 1 | 8 | joined across conferences: dblp |
 | Jens Hagemeyer | DATE 5, FPL 1, DSD 2 | 8 | joined across conferences: dblp |
 | Jeremiah J. Wilke | SC (Supercomputing) 1, FTXS 1, COMHPC 1, E2SC 1, ESPM2 2, HUST 1, INDIS 1 | 8 | joined across conferences: dblp |
+| Jeremy S. Meredith | SC (Supercomputing) 3, HPDC 1, Co-HPC 1, PMBS 2, UltraVis 1 | 8 | joined across conferences: dblp |
 | Jerzy J. Dabrowski | DATE 2, ISCAS 6 | 8 | joined across conferences: dblp |
 | Jesper Larsson Träff | DATE 1, SC (Supercomputing) 4, PERMAVOST 1, ExaMPI 2 | 8 | joined across conferences: dblp |
 | Jesus Carretero | SAC 2, FlexScience (ScienceCloud) 1, WORKS 3, PDSW (PDSW-DISCS) 2 | 8 | joined across conferences: dblp |
@@ -5026,7 +5041,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiuren Zhou | DAC 1, ISCAS 7 | 8 | joined across conferences: dblp |
 | JoAnn M. Paul | DATE 3, DAC 4, ASP-DAC 1 | 8 | joined across conferences: dblp |
 | Johann Großschädl | DATE 3, DAC 1, ISCAS 2, DSD 2 | 8 | joined across conferences: dblp |
-| John A. Chandy | ICCAD 1, FPL 2, ISMVL 1, ISCAS 1, SC (Supercomputing) 1, DIDC (DADC) 1, PFSW 1 | 8 | joined across conferences: dblp |
 | John Backes | IWLS 5, DATE 1, ICCAD 2 | 8 | joined across conferences: dblp, initials |
 | John F. McDonald | DAC 3, FPL 4, ISCAS 1 | 8 | joined across conferences: dblp |
 | John T. Stonick | DAC 1, ISCAS 7 | 8 | joined across conferences: dblp |
@@ -5111,7 +5125,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Masanori Hariyama | ASP-DAC 3, ISMVL 1, ISCAS 3, SAC 1 | 8 | joined across conferences: dblp |
 | Masashi Imai | IWLS 1, DATE 1, ASP-DAC 1, ISMVL 1, ISCAS 4 | 8 | joined across conferences: dblp, same name |
 | Massimiliano Fatica | SC (Supercomputing) 5, PMBS 2, WHPCF 1 | 8 | joined across conferences: dblp |
-| Massimo Bernaschi | DSD 2, SC (Supercomputing) 4, IA3 2 | 8 | joined across conferences: dblp |
 | Matina Maria Trompouki | DATE 5, DAC 1, ICCAD 1, DSD 1 | 8 | joined across conferences: dblp |
 | Matteo Risso | DATE 6, DAC 1, ISCAS 1 | 8 | joined across conferences: dblp |
 | Md Tanvir Arafin | DATE 1, DAC 1, ICCAD 1, ASP-DAC 4, ISCAS 1 | 8 | joined across conferences: dblp |
@@ -5147,6 +5160,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nikolaos Papandreou | FPL 1, ISCAS 6, DSD 1 | 8 | joined across conferences: dblp |
 | Nilanjan Banerjee | DATE 5, DAC 1, ICCAD 1, ISCAS 1 | 8 | joined across conferences: dblp |
 | Nils Przigoda | DATE 1, DAC 1, ASP-DAC 1, ISMVL 3, DSD 2 | 8 | joined across conferences: dblp |
+| Ning Song | RM 2, DAC 1, ISMVL 2, ISCAS 2, DSD 1 | 8 | joined across conferences: dblp, same name |
 | Nishant Patil | DATE 3, DAC 4, ICCAD 1 | 8 | joined across conferences: dblp |
 | Norman Chang | DATE 1, DAC 1, ICCAD 2, ASP-DAC 4 | 8 | joined across conferences: dblp |
 | Omar Hammami | DATE 2, ASP-DAC 1, ISCAS 2, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
@@ -5172,7 +5186,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Philipp Ebner | DATE 2, ICCAD 2, ASP-DAC 2, DSD 2 | 8 | joined across conferences: dblp |
 | Philippe Basset | DAC 1, ISCAS 7 | 8 | joined across conferences: dblp |
 | Pierangelo Terreni | DATE 1, DAC 1, ISMVL 1, ISCAS 4, DSD 1 | 8 | joined across conferences: dblp |
-| Pietro Cicotti | SC (Supercomputing) 3, HPDC 1, Co-HPC 2, E2SC 1, PDSW (PDSW-DISCS) 1 | 8 | joined across conferences: dblp |
 | Pin-Yu Chen | DATE 1, DAC 4, ICCAD 2, ISCAS 1 | 8 | joined across conferences: dblp |
 | Ping Gao | DATE 1, ICCAD 2, ASP-DAC 4, ISCAS 1 | 8 | joined across conferences: dblp |
 | Ping-Hung Yuh | DAC 3, ICCAD 3, ASP-DAC 2 | 8 | joined across conferences: dblp |
@@ -5217,6 +5230,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Saburo Muroga | IWLS 1, DAC 3, ICCAD 2, ASP-DAC 1, ISCAS 1 | 8 | joined across conferences: initials, same name |
 | Sadaf Khan | DATE 1, DAC 3, ICCAD 3, ASP-DAC 1 | 8 | joined across conferences: dblp |
 | Sai Qian Zhang | DATE 2, ICCAD 1, ASP-DAC 1, ISCAS 3, SC (Supercomputing) 1 | 8 | joined across conferences: dblp, same name |
+| Salman Habib | SC (Supercomputing) 6, ISAV 1, UltraVis 1 | 8 | joined across conferences: dblp |
 | Samuel Spetalnick | DATE 1, DAC 2, ASP-DAC 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
 | Samuel Xavier de Souza | VLSI-SoC (IFIP VLSI) 5, PERMAVOST 1, ESHPS 1, ProTools (ESPT, VPA) 1 | 8 | joined across conferences: dblp |
 | Sanchit Misra | DATE 1, ICCAD 1, SAC 1, SC (Supercomputing) 4, ECMLS 1 | 8 | joined across conferences: dblp |
@@ -5242,7 +5256,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shubham Jain | DATE 4, DAC 3, ISCAS 1 | 8 | joined across conferences: dblp |
 | Shuji Tsukiyama | DATE 1, DAC 2, ASP-DAC 4, ISCAS 1 | 8 | joined across conferences: dblp |
 | Silviu-Ioan Filip | ARITH 6, DATE 2 | 8 | joined across conferences: dblp |
-| Simon D. Hammond | SC (Supercomputing) 4, Co-HPC 1, MCHPC 1, PMBS 1, RISC-V HPC 1 | 8 | joined across conferences: dblp |
 | Simon Pickartz | DSD 1, ROSS 1, IPDRM 1, VHPC 5 | 8 | joined across conferences: dblp |
 | Simone Benatti | DATE 2, DAC 1, ISCAS 5 | 8 | joined across conferences: dblp |
 | Siva Kumar Sastry Hari | DATE 2, DAC 1, SC (Supercomputing) 3, FTXS 2 | 8 | joined across conferences: dblp |
@@ -5312,11 +5325,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wenqin Huangfu | DATE 1, DAC 4, ICCAD 2, ASP-DAC 1 | 8 | joined across conferences: dblp |
 | Wenye Liu | DATE 1, DAC 1, ISCAS 6 | 8 | joined across conferences: dblp |
 | Wil M. P. van der Aalst | SEAA 1, SAC 7 | 8 | joined across conferences: dblp |
+| Wilfried N. Gansterer | SC (Supercomputing) 2, FTXS 3, ScalAH (ScalA) 3 | 8 | joined across conferences: dblp |
 | William Swartz | DATE 2, DAC 3, ICCAD 2, ISCAS 1 | 8 | joined across conferences: dblp |
 | Wilsin Gosti | IWLS 4, ICCAD 3, ISCAS 1 | 8 | joined across conferences: same name |
 | Wing Ning Li | DAC 2, ISCAS 1, SAC 5 | 8 | joined across conferences: dblp |
 | Wolfgang Pribyl | DATE 1, ISCAS 6, DSD 1 | 8 | joined across conferences: dblp |
 | Won Namgoong | ICCAD 1, ISCAS 7 | 8 | joined across conferences: dblp |
+| Woong Shin | SC (Supercomputing) 4, WORKS 2, PDSW (PDSW-DISCS) 1, PMBS 1 | 8 | joined across conferences: dblp |
 | Xavier Blanc | SEAA 1, SAC 7 | 8 | joined across conferences: dblp |
 | Xi Chen | DATE 4, DAC 3, SC (Supercomputing) 1 | 8 | joined across conferences: dblp, same name |
 | Xi Chen | DAC 2, ASP-DAC 2, ISCAS 3, SAC 1 | 8 | joined across conferences: dblp |
@@ -5357,11 +5372,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yiping Fan | DAC 3, ICCAD 3, ASP-DAC 2 | 8 | joined across conferences: dblp |
 | Yiting Liu | DAC 2, ICCAD 5, ASP-DAC 1 | 8 | joined across conferences: dblp |
 | Yizheng Ye | ASP-DAC 1, ISCAS 7 | 8 | joined across conferences: dblp |
+| Yolanda Gil | HPDC 1, WORKS 6, EduHPC 1 | 8 | joined across conferences: dblp |
 | Yong Wang | ISCAS 7, SC (Supercomputing) 1 | 8 | joined across conferences: dblp |
 | Yongan Zhang | DAC 2, ICCAD 5, FPL 1 | 8 | joined across conferences: dblp |
 | Yongbin Zhou | DATE 3, DAC 2, ISCAS 3 | 8 | joined across conferences: dblp |
 | Yonggan Fu | DAC 5, ICCAD 3 | 8 | joined across conferences: dblp |
-| Yonghong Yan | AI4S (MLHPC) 1, Correctness 1, EduHPC 1, IA3 1, MCHPC 2, ProTools (ESPT, VPA) 1, WACCPD 1 | 8 | joined across conferences: dblp |
 | Yoshihito Amemiya | ASP-DAC 1, ISMVL 1, ISCAS 6 | 8 | joined across conferences: dblp |
 | Youngmin Yi | DATE 1, DAC 5, ASP-DAC 1, HPDC 1 | 8 | joined across conferences: dblp |
 | Yousra Alkabani | DAC 3, ICCAD 2, ISCAS 1, DSD 2 | 8 | joined across conferences: dblp |
@@ -5409,7 +5424,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bernd Mohr | SC (Supercomputing) 9, ProTools (ESPT, VPA) 4 | 7 | joined across conferences: dblp |
 | Daniel Ziener | DATE 6, FPL 7 | 7 | joined across conferences: dblp |
 | Johannes de Fine Licht | ICCAD 1, SC (Supercomputing) 11, HPDC 1 | 7 | joined across conferences: dblp |
-| Michael A. Heroux | ICCAD 1, SC (Supercomputing) 10, HPDC 1, FTXS 1 | 7 | joined across conferences: dblp |
 | Wolfgang Eberle | DATE 11, DAC 1, ISCAS 1 | 7 | joined across conferences: dblp |
 | Aleksandar Ilic | DSD 1, SAC 1, SC (Supercomputing) 5, HPDC 1, PECS 1, PMBS 1, ProTools (ESPT, VPA) 1, RISC-V HPC 1 | 7 | joined across conferences: dblp |
 | Jeffrey Young | FPL 1, SC (Supercomputing) 7, IA3 1, PMBS 1, WACCPD 1, IPDRM 1 | 7 | joined across conferences: dblp |
@@ -5462,6 +5476,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Asif Ali Khan | DATE 5, DAC 3 | 7 | joined across conferences: dblp |
 | Awais Khan | SC (Supercomputing) 2, REX-IO 1, SNTA 1, MCHPC 1, PDSW (PDSW-DISCS) 3 | 7 | joined across conferences: dblp, same name |
 | Ben Keller | DATE 2, DAC 3, ICCAD 3 | 7 | joined across conferences: dblp |
+| Bertram Ludäscher | SC (Supercomputing) 1, P-RECS 1, WORKS 6 | 7 | joined across conferences: dblp |
 | Bhanu Kapoor | IWLS 3, DATE 2, DAC 1, ISCAS 2 | 7 | joined across conferences: initials, same name |
 | Bryan Donyanavard | DATE 7, DAC 1 | 7 | joined across conferences: dblp |
 | Carlos Eduardo Pereira | DATE 5, ASP-DAC 1, SAC 2 | 7 | joined across conferences: dblp |
@@ -5481,7 +5496,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Elena Moscu Panainte | DATE 3, FPL 5 | 7 | joined across conferences: dblp |
 | Emile H. L. Aarts | DATE 1, DAC 2, ICCAD 4, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Erich Strohmaier | SC (Supercomputing) 7, LLVM-HPC 1 | 7 | joined across conferences: dblp |
-| Gihan R. Mudalige | SC (Supercomputing) 1, LLVM-HPC 2, MCHPC 1, PMBS 3, WOLFHPC 1 | 7 | joined across conferences: dblp, initials |
 | Giulio Gambardella | DATE 3, FPL 4, DSD 1 | 7 | joined across conferences: dblp |
 | Guillaume Revy | ARITH 7, FPL 1 | 7 | joined across conferences: dblp |
 | Hao Wang | DAC 1, ICCAD 3, SC (Supercomputing) 2, HPDC 2 | 7 | joined across conferences: dblp |
@@ -5493,7 +5507,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jeff Larkin | SC (Supercomputing) 6, WACCPD 2 | 7 | joined across conferences: dblp |
 | John Feo | DATE 2, SC (Supercomputing) 3, IA3 2, PDSW (PDSW-DISCS) 1 | 7 | joined across conferences: dblp |
 | Kai Wang | ASP-DAC 2, ISCAS 4, SC (Supercomputing) 2 | 7 | joined across conferences: dblp |
-| Katrin Heitmann | SC (Supercomputing) 7, ISAV 1 | 7 | joined across conferences: dblp |
 | Kaushik De | IWLS 2, DAC 1, ICCAD 2, ISCAS 1, SC (Supercomputing) 1, HPDC 1 | 7 | joined across conferences: initials, same name |
 | Keith D. Underwood | FPL 1, SC (Supercomputing) 7 | 7 | joined across conferences: dblp |
 | Kenneth C. Smith | ISMVL 4, ULSIWS 1, ISCAS 3 | 7 | joined across conferences: dblp, same name |
@@ -5506,7 +5519,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matteo Turilli | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, WORKS 4, DLS 1, IPDRM 1 | 7 | joined across conferences: dblp |
 | Matthew P. LeGendre | SC (Supercomputing) 6, HUST 1, ProTools (ESPT, VPA) 1 | 7 | joined across conferences: dblp |
 | Michael Pronath | DATE 5, DAC 1, ICCAD 2 | 7 | joined across conferences: dblp |
-| Michelle Mills Strout | SC (Supercomputing) 7, WACCPD 1 | 7 | joined across conferences: dblp |
 | Min Si | SC (Supercomputing) 5, HPDC 2, ExaMPI 1 | 7 | joined across conferences: dblp |
 | Mohamed A. Abd El Ghany | FPL 2, ISCAS 4, DSD 2 | 7 | joined across conferences: dblp |
 | Mohammad Mehdi Sharifi | DATE 6, ICCAD 2 | 7 | joined across conferences: dblp |
@@ -5586,6 +5598,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Amlan Ganguly | DATE 2, ISCAS 3, DSD 2 | 7 | joined across conferences: dblp |
 | Amro Eldebiky | DATE 4, ICCAD 2, ASP-DAC 1 | 7 | joined across conferences: dblp |
 | Anand Sivasubramaniam | DATE 1, DAC 2, ASP-DAC 1, SC (Supercomputing) 2, HPDC 1 | 7 | joined across conferences: dblp |
+| Ananta Tiwari | SC (Supercomputing) 2, Co-HPC 1, E2SC 1, PDSW (PDSW-DISCS) 2, PMBS 1 | 7 | joined across conferences: dblp |
 | Anastassios Nanos | DATE 1, HPDC 1, VHPC 5 | 7 | joined across conferences: dblp |
 | Andrea C. Arpaci-Dusseau | SC (Supercomputing) 2, HPDC 3, DIDC (DADC) 1, PDSW (PDSW-DISCS) 1 | 7 | joined across conferences: dblp |
 | Andrej Trost | FPL 4, DSD 3 | 7 | joined across conferences: dblp |
@@ -5602,7 +5615,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Antônio Francisco do Prado | SEAA 1, SAC 6 | 7 | joined across conferences: dblp |
 | Arda Yurdakul | FPL 1, ISCAS 1, DSD 5 | 7 | joined across conferences: dblp |
 | Argyris Kokkinis | DATE 3, ICCAD 2, FPL 1, VHPC 1 | 7 | joined across conferences: dblp |
-| Arie Shoshani | SC (Supercomputing) 5, CLADE 2 | 7 | joined across conferences: dblp |
 | Arjan J. van Genderen | DAC 3, ICCAD 2, ISCAS 2 | 7 | joined across conferences: dblp, initials |
 | Arkadiy Morgenshtein | DATE 2, DAC 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Armin Alaghi | DATE 4, DAC 1, ICCAD 2 | 7 | joined across conferences: dblp |
@@ -5650,6 +5662,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chaofei Yang | DATE 1, DAC 1, ICCAD 2, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Chaoshu Yang | DATE 4, DAC 3 | 7 | joined across conferences: dblp |
 | Charles D. Cranor | SC (Supercomputing) 5, PDSW (PDSW-DISCS) 2 | 7 | joined across conferences: dblp |
+| Chase Q. Wu | SAC 1, WORKS 4, INDIS 2 | 7 | joined across conferences: dblp |
 | Chen Liu | DATE 2, DAC 2, ISCAS 3 | 7 | joined across conferences: dblp |
 | Chen Pan | DATE 4, DAC 1, ASP-DAC 2 | 7 | joined across conferences: dblp |
 | Chen Wang | IWLS 2, DATE 1, ICCAD 3, REX-IO 1 | 7 | joined across conferences: dblp, same name |
@@ -5691,6 +5704,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dan Chen | DATE 1, DAC 5, SC (Supercomputing) 1 | 7 | joined across conferences: dblp |
 | Daniel Schall | SEAA 2, SAC 5 | 7 | joined across conferences: dblp |
 | Daniele Cattaneo | DATE 1, DAC 1, DSD 4, SAC 1 | 7 | joined across conferences: dblp |
+| David Beckingsale | SC (Supercomputing) 2, P3HPC 2, PMBS 1, WACCPD 2 | 7 | joined across conferences: dblp |
 | David D. Ling | DAC 5, ICCAD 2 | 7 | joined across conferences: dblp |
 | David Isaac Wolinsky | SC (Supercomputing) 1, HPDC 4, VTDC 2 | 7 | joined across conferences: dblp |
 | David Knapp | DAC 5, ICCAD 2 | 7 | joined across conferences: dblp |
@@ -5716,8 +5730,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Donghyun Kim | DAC 1, ISCAS 6 | 7 | joined across conferences: dblp |
 | Dongning Ma | DATE 2, DAC 2, ASP-DAC 1, ISCAS 1, DSD 1 | 7 | joined across conferences: dblp |
 | Donkyu Baek | DATE 3, ICCAD 1, ASP-DAC 2, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
-| Douglas Doerfler | SC (Supercomputing) 1, P3HPC 1, PMBS 5 | 7 | joined across conferences: dblp |
 | Dragan Maksimovic | ISMVL 1, ISCAS 6 | 7 | joined across conferences: dblp |
+| Dries Kimpe | SC (Supercomputing) 2, HPDC 2, ROSS 1, PDSW (PDSW-DISCS) 2 | 7 | joined across conferences: dblp |
 | E. Lee | DATE 1, ISCAS 6 | 7 | joined across conferences: same name |
 | Ebadollah Taheri | DATE 3, DAC 1, ICCAD 1, DSD 1, ISAV 1 | 7 | joined across conferences: dblp |
 | Eckhard Hennig | DATE 3, ISCAS 4 | 7 | joined across conferences: dblp |
@@ -5726,7 +5740,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eduard Paul Enoiu | DATE 1, DSD 1, SEAA 2, SAC 3 | 7 | joined across conferences: dblp |
 | Eduardo Juárez | DATE 1, ISCAS 1, DSD 5 | 7 | joined across conferences: dblp |
 | Eduardo Pérez | DATE 1, ISCAS 3, DSD 1, VLSI-SoC (IFIP VLSI) 1, RISC-V HPC 1 | 7 | joined across conferences: dblp |
-| Eduardo S. Ogasawara | SAC 2, SC (Supercomputing) 2, ECMLS 1, FlexScience (ScienceCloud) 1, WORKS 1 | 7 | joined across conferences: dblp |
 | Elisa Marenzi | DATE 1, DSD 6 | 7 | joined across conferences: dblp |
 | Elizabeth J. Brauer | ISCAS 6, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Elvira-Maria Arvanitou | SEAA 5, SAC 2 | 7 | joined across conferences: dblp |
@@ -5761,6 +5774,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Franz-Josef Pfreundt | SC (Supercomputing) 1, HPDC 1, AI4S (MLHPC) 5 | 7 | joined across conferences: dblp |
 | François Fouquet | SEAA 1, SAC 6 | 7 | joined across conferences: dblp |
 | François R. Boyer | IWLS 1, DATE 1, ISCAS 5 | 7 | joined across conferences: dblp, same name |
+| Frédéric Desprez | SAC 2, CLADE 1, WORKS 2, PECS 1, PMBS 1 | 7 | joined across conferences: dblp |
 | Gabriel Caffarena | ARITH 1, FPL 3, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 7 | joined across conferences: dblp |
 | Ganesh Venkataraman | DATE 1, ICCAD 4, ASP-DAC 2 | 7 | joined across conferences: dblp |
 | Gang Chen | DAC 1, ICCAD 2, ISCAS 3, SAC 1 | 7 | joined across conferences: dblp |
@@ -5861,13 +5875,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jean-François Méhaut | DATE 2, SAC 3, SC (Supercomputing) 1, IA3 1 | 7 | joined across conferences: dblp |
 | Jean-Pierre Seifert | DATE 3, ASP-DAC 2, DSD 2 | 7 | joined across conferences: dblp |
 | Jean-Yves Mignolet | DATE 4, DAC 1, FPL 2 | 7 | joined across conferences: dblp |
+| Jeanine E. Cook | Co-HPC 1, E2SC 1, PMBS 5 | 7 | joined across conferences: dblp |
 | Jeffrey G. Gray | SAC 6, WOLFHPC 1 | 7 | joined across conferences: dblp |
 | Jelena Trajkovic | DATE 3, ISCAS 1, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Jeng-Liang Tsai | DATE 1, ICCAD 3, ASP-DAC 2, ISCAS 1 | 7 | joined across conferences: dblp |
 | Jens Vygen | DATE 2, DAC 2, ICCAD 3 | 7 | joined across conferences: dblp |
 | Jeremy Casas | DATE 1, DAC 4, ICCAD 1, SC (Supercomputing) 1 | 7 | joined across conferences: dblp |
 | Jeremy Constantin | DATE 3, DAC 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
-| Jeremy S. Meredith | SC (Supercomputing) 3, HPDC 1, Co-HPC 1, PMBS 2 | 7 | joined across conferences: dblp |
 | Jiaji He | DAC 2, ICCAD 1, ASP-DAC 4 | 7 | joined across conferences: dblp |
 | Jiali Li | DAC 1, ISCAS 4, AI4S (MLHPC) 2 | 7 | joined across conferences: dblp |
 | Jiangnan Li | DATE 1, DAC 2, ICCAD 1, ASP-DAC 1, FPL 1, ISCAS 1 | 7 | joined across conferences: dblp |
@@ -5922,6 +5936,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Juzheng Liu | DAC 1, ICCAD 3, ASP-DAC 2, ISCAS 1 | 7 | joined across conferences: dblp |
 | Kai Cong | DATE 2, DAC 2, ICCAD 2, ASP-DAC 1 | 7 | joined across conferences: dblp |
 | Kai He | ICCAD 1, ISCAS 6 | 7 | joined across conferences: dblp |
+| Kai Ren | SC (Supercomputing) 2, HPDC 1, MapReduce 1, PDSW (PDSW-DISCS) 3 | 7 | joined across conferences: dblp |
 | Kai Yang | DATE 1, ASP-DAC 3, ISCAS 3 | 7 | joined across conferences: dblp |
 | Kai-Shun Hu | DAC 1, ICCAD 5, ASP-DAC 1 | 7 | joined across conferences: dblp |
 | Kamal Chaudhary | IWLS 1, DATE 1, DAC 2, ICCAD 2, FPL 1 | 7 | joined across conferences: dblp, initials |
@@ -5955,9 +5970,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Konstantinos Balaskas | DATE 3, DAC 1, ICCAD 2, ISCAS 1 | 7 | joined across conferences: dblp |
 | Konstantinos Georgopoulos | DATE 2, FPL 3, DSD 2 | 7 | joined across conferences: dblp |
 | Korkut Kaan Tokgoz | ASP-DAC 4, ISCAS 3 | 7 | joined across conferences: dblp |
+| Krishna M. Kavi | ICCAD 1, SAC 5, PMBS 1 | 7 | joined across conferences: dblp |
 | Krzysztof Kozminski | IWLS 1, DAC 4, ISCAS 2 | 7 | joined across conferences: initials, same name |
 | Krzysztof Podlaski | IWSBP 3, RM 1, ISMVL 3 | 7 | joined across conferences: same name |
 | Kshitij Bhardwaj | DATE 4, DAC 3 | 7 | joined across conferences: dblp |
+| Kshitij Mehta | WORKS 2, ML with Graphs 2, PDSW (PDSW-DISCS) 1, PMBS 1, DRBSD 1 | 7 | joined across conferences: dblp |
 | Kuang-Chien (KC) Chen | IWLS 6, DATE 1 | 7 | joined across conferences: same name |
 | Kui Dai | IWLS 2, ARITH 1, DAC 1, SAC 2, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp, same name |
 | Kun Lu | DATE 5, ASP-DAC 1, DSD 1 | 7 | joined across conferences: dblp |
@@ -6059,6 +6076,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Meng-Lin Yu | DAC 4, ICCAD 1, ISCAS 2 | 7 | joined across conferences: dblp |
 | Miao Li | DATE 2, ASP-DAC 1, ISCAS 4 | 7 | joined across conferences: dblp |
 | Micah Thornton | IWSBP 1, RM 2, ISMVL 4 | 7 | joined across conferences: initials, same name |
+| Michael B. Giles | ISCAS 1, HPDC 1, MCHPC 1, PMBS 2, WHPCF 1, WOLFHPC 1 | 7 | joined across conferences: dblp |
 | Michael B. Henry | DATE 2, DAC 1, ASP-DAC 1, ISCAS 2, DSD 1 | 7 | joined across conferences: dblp |
 | Michael D. Moffitt | DAC 3, ICCAD 2, ASP-DAC 2 | 7 | joined across conferences: dblp |
 | Michael J. Brim | SC (Supercomputing) 1, ROSS 2, WORKS 1, INDIS 1, PDSW (PDSW-DISCS) 1, Interactive HPC (Interactive and Urgent HPC) 1 | 7 | joined across conferences: dblp |
@@ -6080,6 +6098,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mingyu Gao | DATE 1, DAC 1, ICCAD 2, ASP-DAC 1, SC (Supercomputing) 2 | 7 | joined across conferences: dblp |
 | Mingyu Woo | DATE 2, DAC 1, ICCAD 4 | 7 | joined across conferences: dblp |
 | Minwoo Kang | DATE 3, DAC 1, ICCAD 1, ASP-DAC 1, SAC 1 | 7 | joined across conferences: dblp |
+| Misbah Mubarak | SC (Supercomputing) 2, PMBS 5 | 7 | joined across conferences: dblp |
 | Mitaro Namiki | DATE 1, ASP-DAC 3, FPL 2, ROSS 1 | 7 | joined across conferences: dblp |
 | Mitra Purandare | DATE 1, DAC 4, FPL 2 | 7 | joined across conferences: dblp |
 | Mitsuru Shiozaki | ISCAS 5, DSD 2 | 7 | joined across conferences: dblp |
@@ -6223,7 +6242,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ryusuke Egawa | DSD 1, SC (Supercomputing) 4, EduHPC 1, PMBS 1 | 7 | joined across conferences: dblp |
 | Sabbir Ahmed | DATE 3, DAC 1, ICCAD 2, SAC 1 | 7 | joined across conferences: dblp |
 | Saeid Gorgin | ARITH 4, DAC 2, SC (Supercomputing) 1 | 7 | joined across conferences: dblp |
-| Salman Habib | SC (Supercomputing) 6, ISAV 1 | 7 | joined across conferences: dblp |
 | Samer Al-Kiswany | HPDC 5, PDSW (PDSW-DISCS) 2 | 7 | joined across conferences: dblp |
 | Samuel F. Antão | DSD 1, SC (Supercomputing) 1, LLVM-HPC 3, PMBS 2 | 7 | joined across conferences: dblp |
 | Samuel P. Midkiff | ICCAD 1, SC (Supercomputing) 6 | 7 | joined across conferences: dblp |
@@ -6297,7 +6315,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stefano Corda | DATE 2, DAC 1, DSD 3, HUST 1 | 7 | joined across conferences: dblp |
 | Stefanus Mantik | DAC 4, ICCAD 2, ASP-DAC 1 | 7 | joined across conferences: dblp |
 | Stephan Henker | DATE 2, DAC 2, ISCAS 3 | 7 | joined across conferences: dblp |
-| Stephen A. Jarvis | AI4S (MLHPC) 1, LLVM-HPC 2, PDSW (PDSW-DISCS) 2, PMBS 1, WACCPD 1 | 7 | joined across conferences: dblp |
 | Steven C. Bass | DAC 2, ISCAS 5 | 7 | joined across conferences: dblp |
 | Steven G. Parker | ICCAD 1, SC (Supercomputing) 2, HPDC 4 | 7 | joined across conferences: dblp |
 | Steven R. Young | SC (Supercomputing) 1, AI4S (MLHPC) 5, RSDHA 1 | 7 | joined across conferences: dblp |
@@ -6387,10 +6404,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wenrui Gong | IWLS 3, DATE 1, DAC 1, ICCAD 2 | 7 | joined across conferences: dblp, same name |
 | Wenting Hou | DAC 2, ASP-DAC 3, ISCAS 2 | 7 | joined across conferences: dblp |
 | Wenyao Xu | IWLS 1, DAC 3, ASP-DAC 2, FPL 1 | 7 | joined across conferences: dblp, same name |
-| Wilfried N. Gansterer | SC (Supercomputing) 2, FTXS 3, ScalAH (ScalA) 2 | 7 | joined across conferences: dblp |
 | Wing-Kai Chow | DATE 1, DAC 3, ICCAD 2, ASP-DAC 1 | 7 | joined across conferences: dblp |
 | Won Woo Ro | DAC 4, ICCAD 1, ASP-DAC 1, SC (Supercomputing) 1 | 7 | joined across conferences: dblp |
-| Woong Shin | SC (Supercomputing) 4, WORKS 2, PMBS 1 | 7 | joined across conferences: dblp |
 | Wuqian Tang | DATE 3, DAC 3, ICCAD 1 | 7 | joined across conferences: dblp, same name |
 | Xianbin Li | DATE 2, ICCAD 2, ASP-DAC 1, ISCAS 2 | 7 | joined across conferences: dblp |
 | Xiang Zhang | DATE 1, DAC 2, ICCAD 2, ISCAS 2 | 7 | joined across conferences: dblp |
@@ -6439,12 +6454,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yihui Ren | DAC 1, AI4S (MLHPC) 1, PMBS 2, DRBSD 2, IPDRM 1 | 7 | joined across conferences: dblp |
 | Yinghua Li | IWLS 4, ICCAD 1, ISMVL 1, ISCAS 1 | 7 | joined across conferences: same name |
 | Yixuan Wang | DATE 1, DAC 3, ICCAD 2, ASP-DAC 1 | 7 | joined across conferences: dblp |
-| Yolanda Gil | HPDC 1, WORKS 5, EduHPC 1 | 7 | joined across conferences: dblp |
 | Yong Zhan | DATE 1, ICCAD 2, ASP-DAC 4 | 7 | joined across conferences: dblp |
 | Yongchan Ban | DAC 4, ICCAD 3 | 7 | joined across conferences: dblp |
 | Yongtae Kim | DAC 1, ICCAD 3, SAC 3 | 7 | joined across conferences: dblp |
 | Yongwei Wu | DAC 3, SC (Supercomputing) 1, HPDC 3 | 7 | joined across conferences: dblp |
 | Yoontae Jung | ICCAD 1, ISCAS 6 | 7 | joined across conferences: same name |
+| Yoshihiro Oyama | SAC 4, VTDC 1, ROSS 1, PDSW (PDSW-DISCS) 1 | 7 | joined across conferences: dblp |
 | You Zhou | DATE 3, DAC 2, SC (Supercomputing) 2 | 7 | joined across conferences: dblp |
 | Young-Joon Lee | DATE 2, DAC 2, ICCAD 3 | 7 | joined across conferences: dblp |
 | Youngchang Choi | DATE 3, DAC 2, ASP-DAC 1, ISCAS 1 | 7 | joined across conferences: dblp |
@@ -6528,6 +6543,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alexandru Costan | SC (Supercomputing) 2, HPDC 2, FlexScience (ScienceCloud) 2, GMW 1, MapReduce 1, WORKS 1 | 6 | joined across conferences: dblp |
 | Chen Chen | DAC 1, ICCAD 1, SC (Supercomputing) 6, HPDC 1 | 6 | joined across conferences: dblp |
 | Danilo Pau | DATE 3, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
+| Duncan Roweth | DATE 1, SC (Supercomputing) 7, PMBS 1 | 6 | joined across conferences: dblp |
 | Enno Lübbers | DATE 2, FPL 7 | 6 | joined across conferences: dblp |
 | George Michelogiannakis | ICCAD 1, ISCAS 1, SC (Supercomputing) 7 | 6 | joined across conferences: dblp |
 | Gerhard Fohler | DATE 4, DSD 1, SAC 4 | 6 | joined across conferences: dblp |
@@ -6585,7 +6601,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bei Wang | ICCAD 1, FPL 2, ISCAS 4 | 6 | joined across conferences: same name |
 | Benno Stabernack | FPL 5, DSD 2 | 6 | joined across conferences: dblp |
 | Bernhard Vogginger | DATE 1, ISCAS 6 | 6 | joined across conferences: dblp |
-| Bertram Ludäscher | SC (Supercomputing) 1, P-RECS 1, WORKS 5 | 6 | joined across conferences: dblp |
 | Bin Zhou | ASP-DAC 1, ISCAS 5, SC (Supercomputing) 1 | 6 | joined across conferences: dblp, same name |
 | Bingfeng Mei | DATE 2, FPL 5 | 6 | joined across conferences: dblp |
 | Brian Towles | DAC 2, SC (Supercomputing) 5 | 6 | joined across conferences: dblp |
@@ -6612,6 +6627,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ivona Brandic | FlexScience (ScienceCloud) 1, VTDC 1, WORKS 3, PECS 1, VHPC 1 | 6 | joined across conferences: dblp |
 | J. P. Grossman | DAC 1, SC (Supercomputing) 6 | 6 | joined across conferences: dblp |
 | Jan Haase | DATE 4, FPL 1, ISCAS 2 | 6 | joined across conferences: dblp |
+| Jason Sewall | SC (Supercomputing) 2, P3HPC 3, WACCPD 1, WHPCF 1 | 6 | joined across conferences: dblp |
 | Joaquin Chung | SC (Supercomputing) 1, HPDC 1, INDIS 4, PHOTONICS 1 | 6 | joined across conferences: dblp |
 | John Bresnahan | SC (Supercomputing) 2, HPDC 4, FlexScience (ScienceCloud) 1 | 6 | joined across conferences: dblp |
 | John Harrison | ARITH 5, ISCAS 1, SC (Supercomputing) 1 | 6 | joined across conferences: dblp, initials |
@@ -6654,6 +6670,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Simon Toni Hofmann | IWLS 1, DATE 4, DAC 2 | 6 | joined across conferences: dblp, same name |
 | Stefan Frehse | IWSBP 1, DATE 2, ASP-DAC 1, ISMVL 1, DSD 2 | 6 | joined across conferences: dblp, same name |
 | Stephen C. Simms | SC (Supercomputing) 2, HPDC 1, CLADE 2, DIDC (DADC) 1, SOCP 1 | 6 | joined across conferences: dblp |
+| Steven A. Wright | SC (Supercomputing) 1, FTXS 1, LLVM-HPC 1, PDSW (PDSW-DISCS) 1, PMBS 3 | 6 | joined across conferences: same name |
 | T. M. Mak | DATE 2, DAC 2, ICCAD 2, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Tanu Malik | SC (Supercomputing) 3, CLADE 1, P-RECS 3 | 6 | joined across conferences: dblp |
 | Thomas S. Brettin | SC (Supercomputing) 3, WORKS 1, AI4S (MLHPC) 1, ESPM2 1, Frontiers in Generative AI 1 | 6 | joined across conferences: dblp, same name |
@@ -6681,6 +6698,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Adam Belloum | SEAA 1, ECMLS 1, WORKS 4 | 6 | joined across conferences: dblp |
 | Adam Donlin | DATE 2, FPL 3, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Adam Kaplan | IWLS 1, DATE 1, DAC 2, ICCAD 1, SAC 1 | 6 | joined across conferences: checked, dblp |
+| Adrian Pope | SC (Supercomputing) 4, P3HPC 1, UltraVis 1 | 6 | joined across conferences: dblp |
 | Adrian Stoica | FPL 3, ISMVL 2, SAC 1 | 6 | joined across conferences: dblp |
 | Adrián Núñez-Aldana | DATE 2, DAC 1, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Adão Antônio de Souza Jr. | DATE 2, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
@@ -6798,7 +6816,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chao Yang | DAC 2, FPL 2, SC (Supercomputing) 2 | 6 | joined across conferences: dblp |
 | Charles A. Zukowski | ICCAD 1, ISCAS 5 | 6 | joined across conferences: dblp |
 | Charles Augustine | DATE 1, DAC 2, ASP-DAC 1, ISCAS 2 | 6 | joined across conferences: dblp |
-| Chase Q. Wu | SAC 1, WORKS 3, INDIS 2 | 6 | joined across conferences: dblp |
 | Che Chang | DAC 4, ASP-DAC 2 | 6 | joined across conferences: dblp |
 | Che-Wei Tsao | DAC 3, ASP-DAC 1, SAC 2 | 6 | joined across conferences: dblp |
 | Chen Tang | DATE 1, ICCAD 1, ASP-DAC 2, ISCAS 1, HPDC 1 | 6 | joined across conferences: dblp, same name |
@@ -6857,7 +6874,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daniel T. Grissom | DAC 2, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 3 | 6 | joined across conferences: dblp |
 | Daniel Thiele | DATE 3, DAC 3 | 6 | joined across conferences: dblp |
 | Daniele Palossi | DATE 5, ISCAS 1 | 6 | joined across conferences: dblp |
-| David Beckingsale | SC (Supercomputing) 2, P3HPC 2, WACCPD 2 | 6 | joined across conferences: dblp |
 | David Declercq | ISCAS 5, DSD 1 | 6 | joined across conferences: dblp |
 | David Gregg | ARITH 1, FPL 2, ISMVL 1, SAC 2 | 6 | joined across conferences: dblp |
 | David H. Albonesi | FPL 1, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 6 | joined across conferences: dblp |
@@ -6901,7 +6917,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dooseok Yoon | ICCAD 4, ASP-DAC 2 | 6 | joined across conferences: dblp |
 | Dorit M. Hammerling | HPDC 1, Correctness 1, DRBSD 4 | 6 | joined across conferences: dblp |
 | Douglas C. Schmidt | DAC 4, SAC 1, HPDC 1 | 6 | joined across conferences: dblp |
-| Dries Kimpe | SC (Supercomputing) 2, HPDC 2, ROSS 1, PDSW (PDSW-DISCS) 1 | 6 | joined across conferences: dblp |
 | Duo Li | DATE 1, ICCAD 1, ASP-DAC 4 | 6 | joined across conferences: dblp |
 | Durga Prasad Sahoo | DATE 2, ASP-DAC 1, DSD 3 | 6 | joined across conferences: dblp |
 | Ebrahim M. Songhori | DATE 1, DAC 5 | 6 | joined across conferences: dblp |
@@ -6956,7 +6971,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Franklin Bien | ASP-DAC 1, ISCAS 5 | 6 | joined across conferences: dblp |
 | François Verdier | DATE 2, FPL 1, DSD 2, DSD/SEAA WiP 1 | 6 | joined across conferences: dblp, same name |
 | Fredrik Jonsson | DATE 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
-| Frédéric Desprez | SAC 2, CLADE 1, WORKS 2, PECS 1 | 6 | joined across conferences: dblp |
 | Frédéric Vivien | SC (Supercomputing) 2, HPDC 1, FTXS 3 | 6 | joined across conferences: dblp |
 | Fu-Ching Yang | DAC 2, ICCAD 1, ASP-DAC 2, ISCAS 1 | 6 | joined across conferences: dblp |
 | Fuping Li | DATE 1, DAC 2, ICCAD 2, ASP-DAC 1 | 6 | joined across conferences: dblp |
@@ -7036,6 +7050,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Himanshu Kaul | ARITH 1, DATE 1, DAC 2, ISCAS 2 | 6 | joined across conferences: dblp |
 | Hirokatsu Shirahama | ISMVL 5, ISCAS 1 | 6 | joined across conferences: dblp |
 | Hiroshi Nakada | ASP-DAC 1, FPL 4, ISCAS 1 | 6 | joined across conferences: dblp |
+| Hoang Bui | SC (Supercomputing) 2, DIDC (DADC) 2, MDQCS 1, PDSW (PDSW-DISCS) 1 | 6 | joined across conferences: dblp |
 | Holger Eisenreich | DATE 1, DAC 2, ISCAS 3 | 6 | joined across conferences: dblp |
 | Hong Diep Nguyen | ARITH 3, FPL 2, SC (Supercomputing) 1 | 6 | joined across conferences: dblp |
 | Hong Li | DATE 1, ICCAD 2, ASP-DAC 1, ISCAS 2 | 6 | joined across conferences: dblp |
@@ -7107,7 +7122,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jean Vuillemin | ARITH 4, FPL 2 | 6 | joined across conferences: dblp |
 | Jean-Marc Delosme | ARITH 1, DATE 1, DAC 1, ICCAD 1, ISCAS 1, DSD 1 | 6 | joined across conferences: dblp, initials |
 | Jean-Pierre Deschamps | FPL 4, ISMVL 2 | 6 | joined across conferences: dblp |
-| Jeanine E. Cook | Co-HPC 1, E2SC 1, PMBS 4 | 6 | joined across conferences: dblp |
 | Jeckson Dellagostin Souza | DATE 4, DAC 1, ISCAS 1 | 6 | joined across conferences: dblp |
 | Jeffrey T. Linderoth | DATE 2, DAC 2, ICCAD 1, HPDC 1 | 6 | joined across conferences: dblp |
 | Jeremy R. Levitt | DAC 4, ICCAD 1, ASP-DAC 1 | 6 | joined across conferences: dblp |
@@ -7210,7 +7224,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junyi Yang | DATE 1, DAC 2, ASP-DAC 1, ISCAS 2 | 6 | joined across conferences: dblp |
 | Jyothi Velamala | DATE 1, DAC 3, ICCAD 2 | 6 | joined across conferences: dblp |
 | Jyuo-Min Shyu | DAC 1, ICCAD 3, ISCAS 2 | 6 | joined across conferences: dblp |
-| Kai Ren | SC (Supercomputing) 2, HPDC 1, MapReduce 1, PDSW (PDSW-DISCS) 2 | 6 | joined across conferences: dblp |
 | Kalle Tammemäe | DATE 1, FPL 5 | 6 | joined across conferences: dblp |
 | Kang Eun Jeon | DATE 3, ICCAD 2, ASP-DAC 1 | 6 | joined across conferences: dblp |
 | Karl Czajkowski | HPDC 5, SCREAM 1 | 6 | joined across conferences: dblp |
@@ -7240,9 +7253,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kleanthis Papachatzopoulos | ARITH 2, ISCAS 4 | 6 | joined across conferences: dblp |
 | Konstantin Holl | SEAA 5, SAC 1 | 6 | joined across conferences: dblp |
 | Konstantinos Stavrakakis | DATE 4, ICCAD 1, VHPC 1 | 6 | joined across conferences: dblp |
-| Krishna M. Kavi | ICCAD 1, SAC 5 | 6 | joined across conferences: dblp |
 | Krishna P. Belkhale | DAC 2, ICCAD 4 | 6 | joined across conferences: dblp |
-| Kshitij Mehta | WORKS 2, ML with Graphs 2, PMBS 1, DRBSD 1 | 6 | joined across conferences: dblp |
 | Kuan-Chieh Hsu | DAC 1, ISCAS 1, SC (Supercomputing) 1, PMBS 1, DRBSD 1, IPDRM 1 | 6 | joined across conferences: dblp |
 | Kuan-Yu Chen | ASP-DAC 2, ISCAS 4 | 6 | joined across conferences: dblp |
 | Kun-Bin Lee | ASP-DAC 1, ISCAS 5 | 6 | joined across conferences: dblp |
@@ -7352,11 +7363,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mei Yang | DATE 1, DAC 1, ASP-DAC 2, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Mengyuan Li | DATE 1, DAC 1, ICCAD 3, ASP-DAC 1 | 6 | joined across conferences: dblp |
 | Miaoqing Huang | FPL 5, HPRCTA 1 | 6 | joined across conferences: dblp |
-| Michael B. Giles | ISCAS 1, HPDC 1, MCHPC 1, PMBS 1, WHPCF 1, WOLFHPC 1 | 6 | joined across conferences: dblp |
 | Michael D. Ciletti | DAC 4, ICCAD 1, ISCAS 1 | 6 | joined across conferences: dblp |
 | Michael F. P. O'Boyle | DATE 1, DAC 2, ASP-DAC 1, SC (Supercomputing) 2 | 6 | joined across conferences: dblp |
 | Michael Gschwind | DATE 1, FPL 4, ISCAS 1 | 6 | joined across conferences: dblp, initials |
 | Michael H. Perrott | DAC 2, ISCAS 4 | 6 | joined across conferences: dblp |
+| Michael Laurenzano | SC (Supercomputing) 2, Co-HPC 1, E2SC 1, PDSW (PDSW-DISCS) 2 | 6 | joined across conferences: dblp |
 | Michael Neumann | SEAA 4, SAC 2 | 6 | joined across conferences: dblp |
 | Michael Pfeiffer | ISCAS 5, SAC 1 | 6 | joined across conferences: dblp |
 | Michael Velten | DATE 4, DAC 1, ASP-DAC 1 | 6 | joined across conferences: dblp |
@@ -7382,7 +7393,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mingze Gao | IWLS 1, DAC 1, ICCAD 1, ASP-DAC 2, ISCAS 1 | 6 | joined across conferences: dblp, same name |
 | Minwook Ahn | DATE 2, ICCAD 1, ASP-DAC 2, DSD 1 | 6 | joined across conferences: dblp |
 | Mircea Negrean | DATE 5, DAC 1 | 6 | joined across conferences: dblp |
-| Misbah Mubarak | SC (Supercomputing) 2, PMBS 4 | 6 | joined across conferences: dblp |
 | Misun Min | SC (Supercomputing) 4, ROSS 1, ISAV 1 | 6 | joined across conferences: dblp |
 | Mohamed A. Nadeem | RM 1, DATE 3, ISMVL 1, DSD 1 | 6 | joined across conferences: dblp, same name |
 | Mohamed Benazouz | DAC 2, DSD 2, VLSI-SoC (IFIP VLSI) 1, PMBS 1 | 6 | joined across conferences: dblp |
@@ -7425,6 +7435,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nisar Ahmed | DATE 1, DAC 2, ICCAD 1, ISCAS 2 | 6 | joined across conferences: dblp |
 | Nithin George | ICCAD 1, FPL 5 | 6 | joined across conferences: dblp |
 | Noah Evans | ROSS 4, Correctness 1, ExaMPI 1 | 6 | joined across conferences: dblp |
+| Noah Watkins | SC (Supercomputing) 3, DIDC (DADC) 1, PDSW (PDSW-DISCS) 2 | 6 | joined across conferences: dblp |
 | Nobu Matsumoto | DATE 2, DAC 3, ASP-DAC 1 | 6 | joined across conferences: dblp |
 | Nohbyung Park | DAC 4, ICCAD 2 | 6 | joined across conferences: dblp |
 | Nuno Neves | DATE 1, FPL 1, ISCAS 2, RISC-V HPC 2 | 6 | joined across conferences: dblp |
@@ -7437,6 +7448,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Oswaldo Cadenas | FPL 3, DSD 3 | 6 | joined across conferences: dblp |
 | Padmini Gopalakrishnan | DATE 1, DAC 3, ICCAD 2 | 6 | joined across conferences: dblp |
 | Pankaj Chauhan | IWLS 1, DATE 2, DAC 2, ICCAD 1 | 6 | joined across conferences: dblp, same name |
+| Paolo Bientinesi | SAC 1, SC (Supercomputing) 1, PMBS 2, ProTools (ESPT, VPA) 1, PyHPC 1 | 6 | joined across conferences: dblp |
 | Paolo Cremonesi | SEAA 2, SAC 3, SOCP 1 | 6 | joined across conferences: dblp |
 | Paolo Fiorini | DATE 2, DSD 3, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Paolo Lugli | DATE 1, ISCAS 5 | 6 | joined across conferences: dblp |
@@ -7699,6 +7711,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tiansheng Zhang | DATE 4, VLSI-SoC (IFIP VLSI) 2 | 6 | joined across conferences: dblp |
 | Tianyi Li | DATE 2, DAC 1, ICCAD 3 | 6 | joined across conferences: dblp |
 | Tilman Wolf | DAC 3, ISCAS 1, SAC 2 | 6 | joined across conferences: dblp, initials |
+| Tim Süß | SC (Supercomputing) 3, PDSW (PDSW-DISCS) 1, VHPC 2 | 6 | joined across conferences: dblp |
 | Timo Hönig | SAC 1, HPDC 1, ROSS 4 | 6 | joined across conferences: dblp |
 | Timothy Tsai | DAC 1, SC (Supercomputing) 3, FTXS 2 | 6 | joined across conferences: dblp |
 | Ting Lei | DATE 2, DAC 2, ASP-DAC 1, ISCAS 1 | 6 | joined across conferences: dblp |
@@ -7712,6 +7725,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tomohiro Kudoh | ASP-DAC 1, ISCAS 1, SC (Supercomputing) 3, HPDC 1 | 6 | joined across conferences: dblp |
 | Tomoo Inoue | DATE 1, ICCAD 2, ASP-DAC 3 | 6 | joined across conferences: dblp |
 | Tomoyuki Araki | ISMVL 3, ULSIWS 3 | 6 | joined across conferences: same name |
+| Tong Jin | SC (Supercomputing) 3, DIDC (DADC) 1, ESPM2 1, PDSW (PDSW-DISCS) 1 | 6 | joined across conferences: dblp |
 | Tong Xie | DATE 1, DAC 4, ICCAD 1 | 6 | joined across conferences: dblp |
 | Toni Cortes | DATE 1, SAC 1, SC (Supercomputing) 2, HPDC 1, PDSW (PDSW-DISCS) 1 | 6 | joined across conferences: dblp |
 | Toru Chiba | DAC 3, ASP-DAC 1, ISCAS 2 | 6 | joined across conferences: dblp |
@@ -7868,7 +7882,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yonggang Wen | ISCAS 3, SAC 1, SC (Supercomputing) 2 | 6 | joined across conferences: dblp |
 | Yoonhee Kim | SAC 1, HPDC 2, CLADE 2, FlexScience (ScienceCloud) 1 | 6 | joined across conferences: dblp |
 | Yoonmyung Lee | DATE 3, DAC 1, ISCAS 2 | 6 | joined across conferences: dblp |
-| Yoshihiro Oyama | SAC 4, VTDC 1, ROSS 1 | 6 | joined across conferences: dblp |
 | YouZhe Fan | FPL 1, ISCAS 5 | 6 | joined across conferences: dblp |
 | Young H. Cho | DAC 1, FPL 5 | 6 | joined across conferences: dblp |
 | Youngbin Kim | DATE 2, DAC 2, ICCAD 2 | 6 | joined across conferences: dblp |
@@ -7928,6 +7941,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zheng Wu | DATE 1, DAC 2, ASP-DAC 1, ISCAS 2 | 6 | joined across conferences: dblp |
 | Zheng Zhan | DAC 3, ICCAD 3 | 6 | joined across conferences: dblp |
 | Zheng Zhou | DATE 1, DAC 2, ISCAS 3 | 6 | joined across conferences: dblp |
+| Zhenyu Huang | ISCAS 1, HiPCNA-PG 4, WOLFHPC 1 | 6 | joined across conferences: dblp |
 | Zhi Wang | ISMVL 1, ISCAS 5 | 6 | joined across conferences: dblp |
 | Zhibing Sha | DATE 5, DAC 1 | 6 | joined across conferences: dblp |
 | Zhican Wang | DAC 5, ASP-DAC 1 | 6 | joined across conferences: dblp |
@@ -7952,6 +7966,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tim Mattson | DAC 1, SC (Supercomputing) 19, AI4Sys 1, AI4DEV 1 | 5 | joined across conferences: dblp, same name |
 | Anshu Dubey | SC (Supercomputing) 14, FTXS 1, EduHPC 1, ProTools (ESPT, VPA) 1, WOLFHPC 1 | 5 | joined across conferences: dblp |
 | Adrian Jackson | SC (Supercomputing) 9, REX-IO 4, PDSW (PDSW-DISCS) 2, HMEM 1 | 5 | joined across conferences: dblp |
+| Rio Yokota | SC (Supercomputing) 14, ScalAH (ScalA) 1 | 5 | joined across conferences: dblp |
 | Gregory Becker | SC (Supercomputing) 11, CANOPIE-HPC 1, HPCTESTS 1, HUST 1 | 5 | joined across conferences: dblp |
 | Gary Smith | DATE 8, DAC 4, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Kentaro Sano | FPL 6, SC (Supercomputing) 4, HPRCTA 1, PMBS 1, DRBSD 1 | 5 | joined across conferences: dblp |
@@ -7979,7 +7994,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bert Wesarg | SC (Supercomputing) 3, LLVM-HPC 1, ProTools (ESPT, VPA) 4 | 5 | joined across conferences: dblp |
 | Charlene Yang | SC (Supercomputing) 4, DLS 1, PMBS 2, WACCPD 1 | 5 | joined across conferences: dblp |
 | Christopher K. Lennard | DATE 7, DAC 1 | 5 | joined across conferences: dblp |
-| Duncan Roweth | DATE 1, SC (Supercomputing) 7 | 5 | joined across conferences: dblp |
 | Hermann Kopetz | DATE 7, SEAA 1 | 5 | joined across conferences: dblp |
 | Robert Schwencker | DATE 7, DAC 1 | 5 | joined across conferences: dblp |
 | Ron Wilson | DATE 4, DAC 4 | 5 | joined across conferences: dblp |
@@ -8012,6 +8026,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sezer Gören | ARITH 2, DATE 1, VLSI-SoC (IFIP VLSI) 4 | 5 | joined across conferences: dblp |
 | Sourav Chakraborty | SC (Supercomputing) 5, IPDRM 2 | 5 | joined across conferences: dblp |
 | Swaroop Pophale | SC (Supercomputing) 2, HPDC 1, COMHPC 1, ExHetAI 1, P3HPC 1, WACCPD 1 | 5 | joined across conferences: dblp |
+| Ulrike Meier Yang | SC (Supercomputing) 4, PMBS 3 | 5 | joined across conferences: dblp |
 | Victoria Stodden | SC (Supercomputing) 1, HPDC 1, P-RECS 5 | 5 | joined across conferences: dblp |
 | Advait Madhavan | DAC 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1 | 5 | joined across conferences: dblp |
 | Alastair M. Smith | FPL 5, ISCAS 1 | 5 | joined across conferences: dblp |
@@ -8055,11 +8070,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eric Van Hensbergen | SC (Supercomputing) 3, FlexScience (ScienceCloud) 1, ROSS 2 | 5 | joined across conferences: dblp |
 | Erkay Savas | DATE 3, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Fabio Kon | SEAA 1, SAC 3, SC (Supercomputing) 1, HPDC 1 | 5 | joined across conferences: dblp |
+| Fan Zhang | SC (Supercomputing) 4, DIDC (DADC) 1, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Frank Reichenbach | DATE 2, DSD 4 | 5 | joined across conferences: dblp |
 | Gabriele Mencagli | DSD 1, SAC 1, HPDC 1, FRAME 2, ORMaCloud 1 | 5 | joined across conferences: dblp |
 | Gary K. Fedder | DAC 3, ICCAD 2, ISCAS 1 | 5 | joined across conferences: dblp, initials |
 | Guido Bertoni | DATE 4, ISCAS 1, DSD 1 | 5 | joined across conferences: dblp |
 | Guido Groeseneken | DATE 3, ISCAS 1, DSD 2 | 5 | joined across conferences: dblp |
+| Harald Köstler | SC (Supercomputing) 4, WOLFHPC 2 | 5 | joined across conferences: dblp |
 | Heinz Koeppl | ISCAS 5, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Henri-Pierre Charles | DATE 3, SAC 1, VLSI-SoC (IFIP VLSI) 2 | 5 | joined across conferences: dblp |
 | Hung-Wei Tseng | DAC 3, SAC 1, SC (Supercomputing) 2 | 5 | joined across conferences: dblp, same name |
@@ -8067,7 +8084,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ishwar Parulkar | DATE 2, DAC 4 | 5 | joined across conferences: dblp |
 | Ismail Bustany | DAC 1, ICCAD 5 | 5 | joined across conferences: dblp |
 | Iyad Ouaiss | DATE 2, DAC 1, FPL 3 | 5 | joined across conferences: dblp |
-| Jason D. Sewall | SC (Supercomputing) 2, P3HPC 3, WACCPD 1 | 5 | joined across conferences: dblp |
 | Jayanand Asok Kumar | DATE 2, DAC 2, ASP-DAC 1, ISCAS 1 | 5 | joined across conferences: dblp, same name |
 | Jean Paul Calvez | DATE 4, DSD 1, SEAA 1 | 5 | joined across conferences: dblp |
 | Jeffrey McDaniel | DATE 2, ICCAD 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 2 | 5 | joined across conferences: dblp |
@@ -8115,7 +8131,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shusuke Yoshimoto | DATE 1, ASP-DAC 3, ISCAS 2 | 5 | joined across conferences: dblp |
 | Simon Knowles | ARITH 3, ISCAS 2, SC (Supercomputing) 1 | 5 | joined across conferences: dblp, initials |
 | Stefan Abi-Karam | ARITH 1, DATE 2, ICCAD 1, ASP-DAC 1, FPL 1 | 5 | joined across conferences: dblp, same name |
-| Steven A. Wright | SC (Supercomputing) 1, FTXS 1, LLVM-HPC 1, PDSW (PDSW-DISCS) 1, PMBS 2 | 5 | joined across conferences: same name |
 | Sujit Rokka Chhetri | DATE 3, ICCAD 2, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Surendra Hemaram | DATE 2, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 5 | joined across conferences: dblp |
 | Suresh Marru | SC (Supercomputing) 3, SCREAM 2, HUST 1 | 5 | joined across conferences: dblp |
@@ -8146,6 +8161,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abhijit Davare | DATE 1, DAC 3, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Abhijitt Dhavlle | DATE 2, DAC 1, ISCAS 2 | 5 | joined across conferences: dblp |
 | Abhinav Agarwal | DATE 1, ICCAD 1, FPL 2, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
+| Abhisek Pan | DATE 1, DAC 1, SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Abhishek Basak | DAC 3, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Abhishek Ranjan | DATE 3, DAC 1, ICCAD 1 | 5 | joined across conferences: dblp |
 | Abinash Mohanty | DATE 1, ASP-DAC 1, FPL 1, ISCAS 2 | 5 | joined across conferences: dblp |
@@ -8153,7 +8169,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Adeboye Stephen Oyeniran | ISCAS 1, DSD 3, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Adewale Adetomi | FPL 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Aditya Japa | DAC 1, ISCAS 4 | 5 | joined across conferences: dblp |
-| Adrian Pope | SC (Supercomputing) 4, P3HPC 1 | 5 | joined across conferences: dblp |
 | Adrien Lebre | HPDC 1, VTDC 1, VHPC 3 | 5 | joined across conferences: dblp |
 | Ahmad Afsahi | SC (Supercomputing) 1, ESPM2 1, ExaMPI 2, IPDRM 1 | 5 | joined across conferences: dblp |
 | Ahmad Maroof Karimi | SC (Supercomputing) 2, HPDC 2, WORKS 1 | 5 | joined across conferences: dblp |
@@ -8214,7 +8229,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Anand Ramalingam | DATE 1, DAC 1, ICCAD 1, ASP-DAC 2 | 5 | joined across conferences: dblp |
 | Ananda Samajdar | DATE 1, DAC 3, FPL 1 | 5 | joined across conferences: dblp |
 | Anant Agarwal | DAC 3, ISCAS 2 | 5 | joined across conferences: dblp |
-| Ananta Tiwari | SC (Supercomputing) 2, Co-HPC 1, E2SC 1, PMBS 1 | 5 | joined across conferences: dblp |
 | Andrea Baroni | DATE 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1, RISC-V HPC 1 | 5 | joined across conferences: dblp |
 | Andrea Bonfanti | DATE 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Andrea Clematis | ISCAS 1, SEAA 1, SAC 2, SC (Supercomputing) 1 | 5 | joined across conferences: dblp, initials |
@@ -8224,7 +8238,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Weichslgartner | DATE 2, DAC 1, DSD 2 | 5 | joined across conferences: dblp |
 | Andreas Wortmann | DATE 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Andrew C. Singer | DATE 1, ISCAS 4 | 5 | joined across conferences: dblp |
+| Andrew E. Johnson | SC (Supercomputing) 1, HPDC 3, UltraVis 1 | 5 | joined across conferences: dblp |
 | Andrew R. Conn | DAC 1, ICCAD 4 | 5 | joined across conferences: dblp |
+| Andrew Rau-Chaplin | SAC 2, FlexScience (ScienceCloud) 1, WHPCF 2 | 5 | joined across conferences: dblp |
 | Andrew Wolfe | DAC 1, ICCAD 2, SEAA 2 | 5 | joined across conferences: dblp |
 | Andrija Neskovic | DATE 2, ICCAD 2, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | André B. J. Kokkeler | DATE 1, ISCAS 2, DSD 2 | 5 | joined across conferences: dblp |
@@ -8406,6 +8422,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christoph Krauß | DATE 1, SAC 4 | 5 | joined across conferences: dblp |
 | Christopher Batten | DAC 3, ISCAS 2 | 5 | joined across conferences: dblp |
 | Christopher Bengel | DATE 1, ISCAS 4 | 5 | joined across conferences: dblp |
+| Christopher D. Krieger | DATE 1, IA3 3, MCHPC 1 | 5 | joined across conferences: dblp |
 | Christopher J. Hughes | DAC 1, ICCAD 1, SC (Supercomputing) 3 | 5 | joined across conferences: dblp |
 | Christopher R. Morrison | IWLS 3, ICCAD 2 | 5 | joined across conferences: initials |
 | Christos Kozanitis | DATE 2, FPL 1, DSD 1, VHPC 1 | 5 | joined across conferences: dblp |
@@ -8550,6 +8567,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Erwin A. de Kock | DATE 3, DAC 2 | 5 | joined across conferences: dblp |
 | Eshan Singh | DATE 2, DAC 1, ICCAD 2 | 5 | joined across conferences: dblp |
 | Eslam Yahya | FPL 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
+| Esma Yildirim | DIDC (DADC) 2, MCHPC 1, NDM 1, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Ethiopia Nigussie | ISCAS 3, DSD 2 | 5 | joined across conferences: dblp |
 | Eugeny Shestakov | IWSBP 4, RM 1 | 5 | joined across conferences: same name |
 | Eva Dokládalová | FPL 2, ISCAS 3 | 5 | joined across conferences: dblp |
@@ -8749,7 +8767,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hirotaka Ogawa | SC (Supercomputing) 4, VTDC 1 | 5 | joined across conferences: dblp |
 | Hitoshi Kitazawa | DAC 2, ICCAD 1, ISCAS 2 | 5 | joined across conferences: dblp |
 | Hitoshi Murai | SC (Supercomputing) 1, Correctness 1, PAW-ATM (PAW) 2, WACCPD 1 | 5 | joined across conferences: dblp |
-| Hoang Bui | SC (Supercomputing) 2, DIDC (DADC) 2, MDQCS 1 | 5 | joined across conferences: dblp |
 | Holger Brunst | SC (Supercomputing) 1, HPDC 1, ProTools (ESPT, VPA) 3 | 5 | joined across conferences: dblp |
 | Holger Fröning | FPL 2, E2SC 1, PMBS 2 | 5 | joined across conferences: dblp |
 | Holger Lange | DATE 1, FPL 4 | 5 | joined across conferences: dblp |
@@ -8966,6 +8983,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junzhan Liu | DATE 1, DAC 1, ICCAD 1, ISCAS 2 | 5 | joined across conferences: dblp, same name |
 | Junzhuo Zhou | DATE 1, DAC 2, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Justin L. Tripp | FPL 4, SC (Supercomputing) 1 | 5 | joined across conferences: dblp |
+| Justin Luitjens | ARITH 1, SC (Supercomputing) 1, IA3 2, PMBS 1 | 5 | joined across conferences: dblp |
 | Juyeon Kim | DAC 1, ICCAD 2, ASP-DAC 1, HPDC 1 | 5 | joined across conferences: dblp |
 | Jyotirmoy V. Deshmukh | DATE 1, DAC 1, ICCAD 2, SAC 1 | 5 | joined across conferences: dblp |
 | Jérémie Detrey | ARITH 2, FPL 2, DSD 1 | 5 | joined across conferences: dblp |
@@ -9011,6 +9029,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kejia Shi | DAC 2, ICCAD 2, FPL 1 | 5 | joined across conferences: dblp |
 | Ken Choi | DATE 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Kenneth A. Hawick | SC (Supercomputing) 2, HPDC 3 | 5 | joined across conferences: dblp |
+| Kenneth Hoste | CANOPIE-HPC 1, HUST 2, PyHPC 1, RISC-V HPC 1 | 5 | joined across conferences: dblp |
+| Kenneth Moreland | SC (Supercomputing) 1, ISAV 1, UltraVis 3 | 5 | joined across conferences: dblp |
 | Kenny C. Gross | DATE 2, DAC 1, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Kenro Aihara | ISCAS 4, SAC 1 | 5 | joined across conferences: initials |
 | Keqin Li | DAC 3, SAC 1, SC (Supercomputing) 1 | 5 | joined across conferences: dblp, same name |
@@ -9148,6 +9168,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mark D. Aagaard | DAC 4, ICCAD 1 | 5 | joined across conferences: dblp |
 | Mark Grondona | HPDC 3, WORKS 2 | 5 | joined across conferences: dblp |
 | Mark Hoemmen | SC (Supercomputing) 2, HPDC 1, P3HPC 1, ScalAH (ScalA) 1 | 5 | joined across conferences: dblp |
+| Mark S. Shephard | SC (Supercomputing) 2, ScalAH (ScalA) 2, WOLFHPC 1 | 5 | joined across conferences: dblp |
 | Markus Borg | ISCAS 1, SEAA 4 | 5 | joined across conferences: initials |
 | Martin Ohmacht | DAC 1, ISCAS 2, SC (Supercomputing) 2 | 5 | joined across conferences: dblp, initials |
 | Martin Omaña | DATE 4, DSD 1 | 5 | joined across conferences: dblp |
@@ -9160,6 +9181,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Masoud Zabihi | DATE 2, DAC 2, ICCAD 1 | 5 | joined across conferences: dblp |
 | Massood Tabib-Azar | DAC 1, ICCAD 1, ASP-DAC 1, FPL 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Matthew Fojtik | DAC 2, ICCAD 1, ASP-DAC 1, ISCAS 1 | 5 | joined across conferences: dblp |
+| Matthew L. Curry | SC (Supercomputing) 3, PDSW (PDSW-DISCS) 2 | 5 | joined across conferences: dblp |
 | Matthew Poremba | DATE 1, DAC 1, ICCAD 1, ASP-DAC 2 | 5 | joined across conferences: dblp |
 | Matthew Smith | SEAA 2, HPDC 2, VTDC 1 | 5 | joined across conferences: dblp |
 | Matthias Alles | DATE 4, FPL 1 | 5 | joined across conferences: dblp |
@@ -9169,6 +9191,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maurice Meijer | DATE 2, ISCAS 3 | 5 | joined across conferences: dblp |
 | Maurice Peemen | DATE 2, DSD 3 | 5 | joined across conferences: dblp |
 | Maurizio Drocco | DATE 1, SC (Supercomputing) 1, HPDC 1, CANOPIE-HPC 2 | 5 | joined across conferences: dblp |
+| Mauro Bisson | SC (Supercomputing) 4, IA3 1 | 5 | joined across conferences: dblp |
 | Maximilian Knespel | HPDC 1, WORKS 1, ProTools (ESPT, VPA) 3 | 5 | joined across conferences: dblp |
 | Md. Imtiaz Rashid | DATE 1, ASP-DAC 2, ISCAS 2 | 5 | joined across conferences: dblp |
 | Md. Rafiqul Islam | ISMVL 2, ISCAS 1, DSD 2 | 5 | joined across conferences: dblp |
@@ -9309,7 +9332,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nishath K. Verghese | ICCAD 3, ISCAS 2 | 5 | joined across conferences: dblp |
 | Nishil Talati | DATE 2, ICCAD 1, ISCAS 1, HPDC 1 | 5 | joined across conferences: dblp |
 | Nizar Dahir | DATE 1, FPL 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 5 | joined across conferences: dblp |
-| Noah Watkins | SC (Supercomputing) 3, DIDC (DADC) 1, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Noah Wolfe | SC (Supercomputing) 2, IA3 1, P3HPC 1, PMBS 1 | 5 | joined across conferences: dblp |
 | Nobuyuki Tanaka | FPL 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Nojan Sheybani | DAC 1, ICCAD 4 | 5 | joined across conferences: dblp |
@@ -9338,13 +9360,14 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Panayiotis Alefragis | DATE 1, DSD 2, SEAA 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Panu Hämäläinen | DATE 1, ISCAS 2, DSD 2 | 5 | joined across conferences: dblp |
 | Paolo Azzoni | DATE 4, DSD 1 | 5 | joined across conferences: dblp |
-| Paolo Bientinesi | SAC 1, SC (Supercomputing) 1, PMBS 1, ProTools (ESPT, VPA) 1, PyHPC 1 | 5 | joined across conferences: dblp |
 | Paolo Gubian | ISCAS 2, SAC 2, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Paolo Roberto Grassi | DAC 1, ISCAS 1, DSD 3 | 5 | joined across conferences: dblp |
 | Parag K. Lala | IWLS 1, ISMVL 1, ISCAS 3 | 5 | joined across conferences: dblp, initials |
 | Parimal Pal Chaudhuri | ICCAD 1, ASP-DAC 4 | 5 | joined across conferences: dblp |
 | Parth Malani | DATE 1, DAC 1, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Patrick Garda | ISCAS 3, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp, initials |
+| Paul A. Navrátil | SC (Supercomputing) 2, ISAV 1, PyHPC 1, UltraVis 1 | 5 | joined across conferences: dblp |
+| Paul H. J. Kelly | DAC 1, FPL 2, PMBS 1, WOLFHPC 1 | 5 | joined across conferences: dblp |
 | Paul Le Guernic | DATE 4, SAC 1 | 5 | joined across conferences: dblp |
 | Paul M. Rosinger | DATE 4, ISCAS 1 | 5 | joined across conferences: dblp |
 | Paul Merolla | ISCAS 3, SC (Supercomputing) 2 | 5 | joined across conferences: dblp |
@@ -9458,6 +9481,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ricardo Massa Ferreira Lima | SEAA 1, SAC 4 | 5 | joined across conferences: dblp |
 | Riccardo Balin | AI4S (MLHPC) 1, HPPSS 1, ISAV 2, ML with Graphs 1 | 5 | joined across conferences: dblp |
 | Richard J. Enbody | DAC 3, SC (Supercomputing) 2 | 5 | joined across conferences: dblp |
+| Richard Membarth | DATE 1, ICCAD 1, VLSI-SoC (IFIP VLSI) 1, WOLFHPC 2 | 5 | joined across conferences: dblp |
 | Richard Raimi | IWLS 2, DAC 3 | 5 | joined across conferences: initials |
 | Rita Francese | SEAA 4, SAC 1 | 5 | joined across conferences: dblp |
 | Robert B. France | DATE 1, SAC 4 | 5 | joined across conferences: dblp |
@@ -9735,7 +9759,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tim Fischer | ARITH 1, DATE 2, DAC 2 | 5 | joined across conferences: dblp |
 | Tim Fritzmann | DATE 2, ICCAD 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Tim Jammer | HPDC 1, Correctness 3, ExaMPI 1 | 5 | joined across conferences: dblp |
-| Tim Süß | SC (Supercomputing) 3, VHPC 2 | 5 | joined across conferences: dblp |
 | Timo Schönwald | DATE 2, DSD 3 | 5 | joined across conferences: dblp |
 | Timothy G. Armstrong | SC (Supercomputing) 2, HPDC 1, WORKS 1, HPTCDL 1 | 5 | joined across conferences: dblp |
 | Timothy Martin | DAC 1, FPL 3, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
@@ -9756,7 +9779,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tomofumi Yuki | DATE 1, ICCAD 1, FPL 2, DSD 1 | 5 | joined across conferences: dblp |
 | Tomohiro Ueno | ASP-DAC 2, ISCAS 1, PMBS 1, DRBSD 1 | 5 | joined across conferences: dblp, initials |
 | Tomonori Fukushima | ASP-DAC 1, FPL 4 | 5 | joined across conferences: dblp |
-| Tong Jin | SC (Supercomputing) 3, DIDC (DADC) 1, ESPM2 1 | 5 | joined across conferences: dblp |
 | Tonmoy Dhar | DATE 2, ICCAD 2, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Torsten W. Kuhlen | SAC 1, SC (Supercomputing) 2, ProTools (ESPT, VPA) 2 | 5 | joined across conferences: dblp |
 | Toru Koizumi | ARITH 1, DATE 2, FPL 1, ISCAS 1 | 5 | joined across conferences: dblp |
@@ -9784,8 +9806,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vasilis Sakellariou | ARITH 2, ISCAS 3 | 5 | joined across conferences: dblp |
 | Vasudev Gohil | DATE 2, DAC 2, ICCAD 1 | 5 | joined across conferences: dblp |
 | Veit Kleeberger | DATE 1, DAC 3, ASP-DAC 1 | 5 | joined across conferences: dblp |
+| Victor A. Mateevitsi | EduHPC 1, ISAV 2, P3HPC 1, UltraVis 1 | 5 | joined across conferences: dblp |
 | Victor Delaluz | DATE 1, DAC 2, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Victor Khomenko | DATE 4, ASP-DAC 1 | 5 | joined across conferences: dblp |
+| Vijay S. Pai | DATE 1, DAC 1, SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Viktor Teren | IWLS 2, DSD 3 | 5 | joined across conferences: same name |
 | Vincenzo De Florio | SEAA 4, SAC 1 | 5 | joined across conferences: dblp |
 | Vincenzo Stornelli | ISCAS 4, DSD 1 | 5 | joined across conferences: dblp |
@@ -10000,6 +10024,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Young-Il Kim | DAC 2, ICCAD 1, ASP-DAC 2 | 5 | joined across conferences: dblp |
 | Youngsok Kim | DATE 1, DAC 4 | 5 | joined across conferences: dblp |
 | Youssef Saab | DATE 1, DAC 2, ICCAD 2 | 5 | joined across conferences: dblp |
+| Yousu Chen | ASP-DAC 1, HiPCNA-PG 3, WOLFHPC 1 | 5 | joined across conferences: dblp |
 | Yu Lee | DATE 1, DAC 1, ISCAS 3 | 5 | joined across conferences: dblp |
 | Yu Li | DATE 1, DAC 2, ASP-DAC 1, ISCAS 1 | 5 | joined across conferences: dblp |
 | Yu Liu | DAC 2, ICCAD 1, ASP-DAC 1, ISCAS 1 | 5 | joined across conferences: dblp |
@@ -10080,6 +10105,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhijian Li | DAC 1, ISMVL 3, ISCAS 1 | 5 | joined across conferences: dblp |
 | Zhijian Lu | DATE 1, DAC 1, ICCAD 1, ISCAS 2 | 5 | joined across conferences: dblp |
 | Zhikuang Cai | DAC 1, ISCAS 4 | 5 | joined across conferences: dblp |
+| Zhiming Zhao | WORKS 4, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Zhiyuan Yan | DATE 2, ICCAD 2, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Zhongdong Qi | DAC 1, ASP-DAC 2, ISCAS 2 | 5 | joined across conferences: dblp |
 | Zhonghai Wu | DATE 1, DAC 4 | 5 | joined across conferences: dblp |
@@ -10120,6 +10146,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Axel Legay | DATE 3, SAC 4 | 4 | joined across conferences: dblp |
 | Christian Trott | SC (Supercomputing) 3, ROSS 1, P3HPC 3 | 4 | joined across conferences: dblp |
 | H. Fatih Ugurdag | ARITH 2, VLSI-SoC (IFIP VLSI) 5 | 4 | joined across conferences: dblp |
+| Kirk E. Jordan | SC (Supercomputing) 4, HPDC 1, PMBS 2 | 4 | joined across conferences: dblp |
 | Laurence Pierre | DATE 5, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Patrick Hopf | DATE 4, SC (Supercomputing) 3 | 4 | joined across conferences: dblp |
 | Philippe Manet | DATE 6, FPL 1 | 4 | joined across conferences: dblp |
@@ -10165,7 +10192,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sergio Iserte | SC (Supercomputing) 3, EduHPC 1, ExaMPI 1, LLVM-HPC 1 | 4 | joined across conferences: dblp |
 | Shaodi Wang | DATE 3, DAC 1, ASP-DAC 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Tushar M. Athawale | SC (Supercomputing) 5, EPSOUQ-HPC 1 | 4 | joined across conferences: dblp |
-| Ulrike Meier Yang | SC (Supercomputing) 4, PMBS 2 | 4 | joined across conferences: dblp |
 | Vladik Kreinovich | DAC 1, ISMVL 1, SAC 4 | 4 | joined across conferences: dblp |
 | Xin-Chuan Wu | DATE 1, ICCAD 1, SC (Supercomputing) 3, DRBSD 1 | 4 | joined across conferences: dblp, same name |
 | Yaman Umuroglu | DATE 1, FPL 5 | 4 | joined across conferences: dblp |
@@ -10177,6 +10203,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alina Lazar | SNTA 4, EduHPC 1 | 4 | joined across conferences: dblp |
 | Amitabh Das | DATE 1, ICCAD 2, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp |
 | Andrea Fasoli | DATE 1, ISCAS 4 | 4 | joined across conferences: dblp |
+| Andreas Dilger | SC (Supercomputing) 4, PDSW (PDSW-DISCS) 1 | 4 | joined across conferences: dblp |
 | Antoine Bertout | DATE 4, SAC 1 | 4 | joined across conferences: dblp |
 | Arun Jagatheesan | SAC 1, SC (Supercomputing) 2, HPDC 2 | 4 | joined across conferences: dblp |
 | Asif Khan | DATE 3, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
@@ -10199,7 +10226,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Erik Brunvand | DAC 1, ICCAD 1, FPL 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
 | Evgenia Smirni | SC (Supercomputing) 3, HPDC 2 | 4 | joined across conferences: dblp |
 | Fabian Wolf | DATE 4, DAC 1 | 4 | joined across conferences: dblp |
-| Fan Zhang | SC (Supercomputing) 4, DIDC (DADC) 1 | 4 | joined across conferences: dblp |
 | Florence Maraninchi | DATE 4, SEAA 1 | 4 | joined across conferences: dblp |
 | Florina M. Ciorba | SC (Supercomputing) 3, ISAV 1, S-HPC 1 | 4 | joined across conferences: dblp |
 | Fook-Luen Heng | DAC 2, ICCAD 2, ASP-DAC 1 | 4 | joined across conferences: dblp |
@@ -10211,7 +10237,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hailiang Hu | ICCAD 4, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Hans P. Zima | SC (Supercomputing) 3, HPDC 2 | 4 | joined across conferences: dblp |
 | Hans-Joachim Bungartz | SC (Supercomputing) 2, ScalAH (ScalA) 1, WHPCF 1, WOLFHPC 1 | 4 | joined across conferences: dblp |
-| Harald Köstler | SC (Supercomputing) 4, WOLFHPC 1 | 4 | joined across conferences: dblp |
 | Heiko Kalte | FPL 4, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Henry Chang | DAC 2, ICCAD 2, SAC 1 | 4 | joined across conferences: dblp |
 | Imed Moussa | DATE 3, DAC 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
@@ -10228,6 +10253,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John D. McCalpin | SC (Supercomputing) 3, Co-HPC 1, HPCTESTS 1 | 4 | joined across conferences: dblp |
 | John E. Stone | SC (Supercomputing) 2, HPTCDL 1, UltraVis 1, UrgentHPC 1 | 4 | joined across conferences: dblp |
 | Julie Grollier | DATE 2, ISCAS 3 | 4 | joined across conferences: dblp |
+| Jun Yi | ISCAS 3, SC (Supercomputing) 1, NDM 1 | 4 | joined across conferences: dblp |
 | Kumudha Narasimhan | SC (Supercomputing) 2, P3HPC 2, RISC-V HPC 1 | 4 | joined across conferences: dblp |
 | Kunal Rao | HPDC 2, AI4Sys 3 | 4 | joined across conferences: dblp |
 | Kurt Stockinger | SC (Supercomputing) 3, HPDC 1, SNTA 1 | 4 | joined across conferences: dblp |
@@ -10251,6 +10277,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Panagiota Nikolaou | DATE 4, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Paolo Amato | DATE 2, ISCAS 2, DSD 1 | 4 | joined across conferences: dblp |
 | Paolo Romano | SAC 2, HPDC 1, PECS 1, HMEM 1 | 4 | joined across conferences: dblp, same name |
+| Paul T. Lin | SC (Supercomputing) 3, PMBS 2 | 4 | joined across conferences: dblp |
 | Petri Liuha | DATE 2, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Philippe Bonnot | DATE 4, FPL 1 | 4 | joined across conferences: dblp |
 | Philippe Langlois | ARITH 2, SAC 3 | 4 | joined across conferences: dblp |
@@ -10281,6 +10308,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Solomon Michael Serunjogi | ISCAS 2, VLSI-SoC (IFIP VLSI) 3 | 4 | joined across conferences: dblp |
 | Souradip Sarkar | DATE 1, FPL 1, ISCAS 1, DSD 2 | 4 | joined across conferences: dblp, same name |
 | Stefano Centomo | DATE 3, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
+| Stuart Bailey | SC (Supercomputing) 3, HPDC 1, NDM 1 | 4 | joined across conferences: dblp |
 | Ted Vucurevich | DATE 1, DAC 4 | 4 | joined across conferences: dblp |
 | Terece L. Turton | SC (Supercomputing) 2, AI4S (MLHPC) 1, DRBSD 2 | 4 | joined across conferences: dblp |
 | Thaleia Dimitra Doudali | DATE 1, HPDC 2, AI4Sys 1, ROSS 1 | 4 | joined across conferences: dblp |
@@ -10308,6 +10336,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | A. Alper Goksoy | DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | A. E. A. Almaini | RM 2, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp, same name |
 | Aamer Jaleel | DAC 2, ICCAD 1, ROSS 1 | 4 | joined across conferences: dblp |
+| Aaron Torres | SC (Supercomputing) 1, HPDC 1, PDSW (PDSW-DISCS) 2 | 4 | joined across conferences: dblp |
 | Aaron Welch | PERMAVOST 1, ROSS 1, IA3 1, INDIS 1 | 4 | joined across conferences: dblp |
 | Aatreyi Bal | DATE 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Abdallah Tabbara | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
@@ -10326,7 +10355,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abel Gómez | DSD 1, SAC 3 | 4 | joined across conferences: dblp |
 | Abhijit Das | ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
 | Abhijit K. Deb | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
-| Abhisek Pan | DATE 1, DAC 1, SC (Supercomputing) 2 | 4 | joined across conferences: dblp |
 | Abhishek Kulkarni | SC (Supercomputing) 1, HPDC 1, ROSS 1, PMBS 1 | 4 | joined across conferences: dblp |
 | Abhishek Kumar Jain | DATE 2, FPL 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Abhranil Maiti | DATE 1, FPL 3 | 4 | joined across conferences: dblp |
@@ -10334,6 +10362,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abusaleh M. Jabir | DATE 1, ICCAD 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Achilleas Tzenetopoulos | DATE 1, HPDC 1, VHPC 2 | 4 | joined across conferences: dblp |
 | Adam Caulfield | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
+| Adam Crume | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 2 | 4 | joined across conferences: dblp |
 | Adam Kostrzewa | DATE 1, ASP-DAC 2, DSD 1 | 4 | joined across conferences: dblp |
 | Aditya Dhakal | ROSS 1, ExHetAI 1, ISAV 1, ML with Graphs 1 | 4 | joined across conferences: dblp |
 | Adrian Tang | DAC 1, ISCAS 3 | 4 | joined across conferences: dblp |
@@ -10455,17 +10484,17 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Kurth | DATE 1, DAC 2, SC (Supercomputing) 1 | 4 | joined across conferences: dblp |
 | Andreas Oberweis | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
 | Andreas Schallenberg | DATE 1, FPL 3 | 4 | joined across conferences: dblp |
+| Andreas Schäfer | ExaMPI 1, IA3 1, ScalAH (ScalA) 1, WOLFHPC 1 | 4 | joined across conferences: dblp |
 | Andrei Hagiescu | DAC 2, SC (Supercomputing) 2 | 4 | joined across conferences: dblp |
 | Andrej Skraba | DSD 2, DSD/SEAA WiP 2 | 4 | joined across conferences: same name |
 | Andres J. Torres | ICCAD 1, ASP-DAC 3 | 4 | joined across conferences: dblp |
 | Andres Meza | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
+| Andrew C. Mallinson | LLVM-HPC 1, PMBS 2, WACCPD 1 | 4 | joined across conferences: dblp |
 | Andrew Ding | DATE 1, ICCAD 2, ISCAS 1 | 4 | joined across conferences: dblp |
-| Andrew E. Johnson | SC (Supercomputing) 1, HPDC 3 | 4 | joined across conferences: dblp |
 | Andrew Kay | ASP-DAC 2, FPL 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Andrew Marshall | DATE 1, ASP-DAC 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Andrew Myers | SC (Supercomputing) 3, ISAV 1 | 4 | joined across conferences: dblp |
 | Andrew R. Siegel | SC (Supercomputing) 2, Co-HPC 1, PMBS 1 | 4 | joined across conferences: dblp |
-| Andrew Rau-Chaplin | SAC 2, FlexScience (ScienceCloud) 1, WHPCF 1 | 4 | joined across conferences: dblp |
 | Andrew W. Moore | FPL 3, HPPN 1 | 4 | joined across conferences: dblp |
 | Andrzej Buller | IWLS 1, IWSBP 1, RM 1, DSD 1 | 4 | joined across conferences: initials, same name |
 | Andrzej Kos | ISCAS 1, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
@@ -10587,6 +10616,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Biruk B. Seyoum | DATE 1, ICCAD 1, SAC 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp, initials |
 | Biruk Mammo | DATE 1, ICCAD 2, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Bishnu Prasad Das | DAC 1, ISCAS 2, DSD 1 | 4 | joined across conferences: dblp |
+| Blesson Varghese | DIDC (DADC) 1, FlexScience (ScienceCloud) 1, WHPCF 2 | 4 | joined across conferences: dblp |
 | Bo Jiang | DATE 1, SC (Supercomputing) 3 | 4 | joined across conferences: same name |
 | Bo Yang | ICCAD 1, ASP-DAC 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Bo Zhang | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
@@ -10721,7 +10751,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christoph Sandner | DATE 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Christoph Schorn | DATE 3, ICCAD 1 | 4 | joined across conferences: dblp |
 | Christophe Cérin | SAC 1, HPDC 1, FRAME 1, SuperCompCloud 1 | 4 | joined across conferences: dblp |
-| Christopher D. Krieger | DATE 1, IA3 2, MCHPC 1 | 4 | joined across conferences: dblp |
 | Christopher Michael | ICCAD 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Christopher R. Johnson | SC (Supercomputing) 2, HPDC 2 | 4 | joined across conferences: dblp |
 | Christopher Torng | DAC 3, ICCAD 1 | 4 | joined across conferences: same name |
@@ -11088,6 +11117,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | George G. Coghill | FPL 2, ISCAS 2 | 4 | joined across conferences: initials |
 | George Koutroumpezis | ASP-DAC 1, FPL 3 | 4 | joined across conferences: dblp |
 | George Ungureanu | DATE 3, DSD 1 | 4 | joined across conferences: dblp |
+| George Zagaris | SC (Supercomputing) 3, UltraVis 1 | 4 | joined across conferences: dblp |
 | Georgia Giannopoulou | DATE 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Georgios Kyriazidis | DATE 1, DAC 1, ICCAD 2 | 4 | joined across conferences: dblp |
 | Georgiy Krylov | RM 1, ISMVL 1, DSD 2 | 4 | joined across conferences: dblp, same name |
@@ -11474,6 +11504,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiyuan Liu | DAC 1, FPL 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Joachim Haase | DATE 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Joachim N. Burghartz | DATE 1, ISCAS 3 | 4 | joined across conferences: dblp |
+| Joe B. Buck | SC (Supercomputing) 2, DIDC (DADC) 1, PDSW (PDSW-DISCS) 1 | 4 | joined across conferences: dblp |
 | Joe G. Xi | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
 | Joey Huchette | SC (Supercomputing) 2, HPDC 1, HPTCDL 1 | 4 | joined across conferences: dblp |
 | Johan Plomp | DATE 1, DSD 2, SEAA 1 | 4 | joined across conferences: dblp |
@@ -11497,11 +11528,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Violos | SAC 1, FRAME 3 | 4 | joined across conferences: dblp |
 | Johnnie Chan | DATE 2, ISCAS 1, SC (Supercomputing) 1 | 4 | joined across conferences: dblp |
 | Jonah Van Assche | DATE 3, ISCAS 1 | 4 | joined across conferences: dblp |
+| Jonas Dias | SC (Supercomputing) 2, WORKS 2 | 4 | joined across conferences: dblp |
 | Jonas Diemer | DATE 2, DAC 1, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Jonas Gava | ISCAS 1, VLSI-SoC (IFIP VLSI) 3 | 4 | joined across conferences: dblp |
 | Jonas Meier | DATE 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Jonathan Appavoo | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, ROSS 2 | 4 | joined across conferences: dblp |
 | Jonathan Geisler | SC (Supercomputing) 1, HPDC 3 | 4 | joined across conferences: dblp |
+| Jonathan Mark Bull | SC (Supercomputing) 1, IA3 1, WHPCF 2 | 4 | joined across conferences: dblp |
 | Jong Kim | ISCAS 2, SAC 1, SC (Supercomputing) 1 | 4 | joined across conferences: dblp |
 | Jong-Chan Kim | DATE 2, SAC 2 | 4 | joined across conferences: dblp |
 | Jongbeom Kim | DATE 1, ISMVL 2, ISCAS 1 | 4 | joined across conferences: dblp |
@@ -11530,6 +11563,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joshua A. Levine | SC (Supercomputing) 2, EduHPC 1, ProTools (ESPT, VPA) 1 | 4 | joined across conferences: dblp |
 | Joshua Dennis Booth | SC (Supercomputing) 3, FTXS 1 | 4 | joined across conferences: middle name |
 | Joshua Hursey | HPDC 1, CANOPIE-HPC 2, EduHPC 1 | 4 | joined across conferences: dblp |
+| Joshua Peraza | Co-HPC 1, E2SC 1, PDSW (PDSW-DISCS) 2 | 4 | joined across conferences: dblp |
 | Joshua Romero | SC (Supercomputing) 1, DLS 1, PMBS 2 | 4 | joined across conferences: dblp |
 | Joshua Suetterlein | DATE 1, SC (Supercomputing) 1, ESPM2 1, IPDRM 1 | 4 | joined across conferences: dblp |
 | José A. Gil | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
@@ -11581,6 +11615,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junhua Huang | DATE 1, ICCAD 2, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Junji Kitamichi | ASP-DAC 2, FPL 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Junjie Li | HPCTESTS 1, HUST 1, ProTools (ESPT, VPA) 1, SuperCompCloud 1 | 4 | joined across conferences: dblp |
+| Junmin Gu | SC (Supercomputing) 1, ISAV 1, NDM 2 | 4 | joined across conferences: dblp |
 | Junming Jiao | DAC 2, ICCAD 2 | 4 | joined across conferences: same name |
 | Junmou Zhang | ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Junwen Luo | FPL 1, ISCAS 3 | 4 | joined across conferences: dblp |
@@ -11590,7 +11625,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junyu Peng | DAC 1, ASP-DAC 3 | 4 | joined across conferences: dblp |
 | Jurij Silc | DSD 2, SEAA 2 | 4 | joined across conferences: dblp |
 | Justin E. Harlow III | DATE 1, DAC 1, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
-| Justin Luitjens | ARITH 1, SC (Supercomputing) 1, IA3 2 | 4 | joined across conferences: dblp |
 | Jyh-Herng Chow | ISCAS 3, SC (Supercomputing) 1 | 4 | joined across conferences: initials |
 | Jörg Bormann | DATE 1, DAC 2, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Jörgen Hansson | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
@@ -11629,6 +11663,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Karthik Gururaj | DATE 1, DAC 1, ICCAD 2 | 4 | joined across conferences: dblp |
 | Karthik Krishnamoorthy | ICCAD 1, ASP-DAC 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Karthik Rajagopal | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
+| Kary A. C. S. Ocaña | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, WORKS 2 | 4 | joined across conferences: dblp |
 | Kasper Bonne Rasmussen | DATE 2, DAC 1, FPL 1 | 4 | joined across conferences: dblp |
 | Katayoun Neshatpour | DATE 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Katerina Slaninová | DATE 3, DSD 1 | 4 | joined across conferences: dblp |
@@ -11659,7 +11694,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ken Ueno | ASP-DAC 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Kengo Nakata | ASP-DAC 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Kenji Yoshida | DAC 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
-| Kenneth Hoste | CANOPIE-HPC 1, HUST 2, RISC-V HPC 1 | 4 | joined across conferences: dblp |
 | Kenneth O'Neal | DAC 1, ICCAD 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
 | Kevin E. Murray | DATE 1, ASP-DAC 1, FPL 2 | 4 | joined across conferences: dblp |
 | Kevin Stock | SC (Supercomputing) 2, WOLFHPC 2 | 4 | joined across conferences: dblp |
@@ -11726,6 +11760,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Laura E. Grit | SC (Supercomputing) 1, HPDC 2, VTDC 1 | 4 | joined across conferences: dblp |
 | Laurence Tianruo Yang | DATE 1, DAC 1, ICCAD 1, DSD 1 | 4 | joined across conferences: dblp |
 | LeRoy Winemberg | DATE 2, DAC 1, ISCAS 1 | 4 | joined across conferences: dblp |
+| Lee Ward | SC (Supercomputing) 1, HPDC 1, PDSW (PDSW-DISCS) 2 | 4 | joined across conferences: dblp |
 | Lei Cai | DATE 2, DAC 1, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Lei Liao | DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Lei Sun | ISCAS 2, SAC 1, HPDC 1 | 4 | joined across conferences: dblp |
@@ -11892,7 +11927,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mark Hempstead | ICCAD 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Mark Milward | DATE 1, ASP-DAC 1, FPL 2 | 4 | joined across conferences: dblp |
 | Mark Muir | DATE 1, FPL 3 | 4 | joined across conferences: dblp |
-| Mark S. Shephard | SC (Supercomputing) 2, ScalAH (ScalA) 2 | 4 | joined across conferences: dblp |
 | Mark Silberstein | SC (Supercomputing) 1, HPDC 2, ROSS 1 | 4 | joined across conferences: dblp |
 | Markus Damm | DATE 2, FPL 1, DSD 1 | 4 | joined across conferences: dblp |
 | Markus Meissner | DATE 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
@@ -11938,7 +11972,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matt Nowak | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
 | Matthew A. Ezell | SC (Supercomputing) 3, HPCTESTS 1 | 4 | joined across conferences: dblp |
 | Matthew Cotter | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
-| Matthew L. Curry | SC (Supercomputing) 3, PDSW (PDSW-DISCS) 1 | 4 | joined across conferences: dblp |
 | Matthew L. Henderson | UrgentHPC 1, XLOOP 1, Interactive HPC (Interactive and Urgent HPC) 2 | 4 | joined across conferences: dblp |
 | Matthew W. Moskewicz | IWLS 1, DAC 1, ICCAD 2 | 4 | joined across conferences: dblp, initials |
 | Matthias Althoff | DATE 1, ICCAD 1, ASP-DAC 2 | 4 | joined across conferences: dblp |
@@ -11991,7 +12024,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michael J. Anderson | FPL 2, SC (Supercomputing) 2 | 4 | joined across conferences: dblp |
 | Michael J. Liebelt | ARITH 2, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp |
 | Michael Kruse | LLVM-HPC 2, PMBS 2 | 4 | joined across conferences: dblp |
-| Michael Laurenzano | SC (Supercomputing) 2, Co-HPC 1, E2SC 1 | 4 | joined across conferences: dblp |
 | Michael Mark | DATE 1, DAC 1, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp |
 | Michael Meißner | FPL 1, ISCAS 2, SEAA 1 | 4 | joined across conferences: dblp |
 | Michael Mercier | DSD 1, SAC 1, HPDC 1, VHPC 1 | 4 | joined across conferences: dblp |
@@ -12011,6 +12043,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michele Borgatti | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
 | Michele De Marchi | DATE 1, DAC 2, ICCAD 1 | 4 | joined across conferences: dblp |
 | Michele Scandale | DAC 2, ICCAD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
+| Michelle M. Zhu | WORKS 2, INDIS 2 | 4 | joined across conferences: dblp |
 | Miguel A. Vega-Rodríguez | IWLS 2, FPL 1, DSD 1 | 4 | joined across conferences: dblp, same name |
 | Miguel Garcia | ISCAS 1, UPGRADE-CN 3 | 4 | joined across conferences: dblp |
 | Mikael Carmona | DATE 1, DSD 2, DSD/SEAA WiP 1 | 4 | joined across conferences: dblp, same name |
@@ -12237,7 +12270,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Patrick Scaglia | IWLS 2, ICCAD 2 | 4 | joined across conferences: initials |
 | Patrick Schmid | DATE 2, DSD 1, HPDC 1 | 4 | joined across conferences: dblp |
 | Patrick Sittel | ASP-DAC 1, FPL 3 | 4 | joined across conferences: dblp |
-| Paul A. Navrátil | SC (Supercomputing) 2, ISAV 1, UltraVis 1 | 4 | joined across conferences: dblp |
 | Paul D. Coddington | SC (Supercomputing) 1, HPDC 1, SOCP 1, VTDC 1 | 4 | joined across conferences: dblp |
 | Paul De Meulenaere | DSD 1, SEAA 3 | 4 | joined across conferences: dblp |
 | Paul Delestrac | DATE 1, ASP-DAC 1, DSD 2 | 4 | joined across conferences: dblp |
@@ -12370,6 +12402,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ralf König | DATE 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Ralf Ludewig | FPL 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Ralf Wimmer | IWLS 2, DATE 2 | 4 | joined across conferences: same name |
+| Ralph Koning | WORKS 2, INDIS 2 | 4 | joined across conferences: dblp |
 | Ramachandruni Venkata Kamala | IWLS 1, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp, initials |
 | Ramana Rao Kompella | DAC 2, SC (Supercomputing) 1, HPDC 1 | 4 | joined across conferences: dblp |
 | Ramazan Yeniceri | ISCAS 3, DSD 1 | 4 | joined across conferences: dblp |
@@ -12413,7 +12446,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Richard Hagelauer | DATE 1, FPL 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Richard J. Lipton | DAC 3, ISCAS 1 | 4 | joined across conferences: initials |
 | Richard L. Rudell | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
-| Richard Membarth | DATE 1, ICCAD 1, VLSI-SoC (IFIP VLSI) 1, WOLFHPC 1 | 4 | joined across conferences: dblp |
 | Richard Taylor | DATE 1, DAC 1, ISCAS 1, SCREAM 1 | 4 | joined across conferences: dblp, initials |
 | Rihui Sun | DAC 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Rik Pintelon | DATE 3, ISCAS 1 | 4 | joined across conferences: initials |
@@ -12640,6 +12672,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shunxiang Lan | DATE 1, DAC 1, ASP-DAC 2 | 4 | joined across conferences: dblp |
 | Shunyang Bi | DATE 1, DAC 1, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Shunzhuo Wang | DATE 2, DAC 2 | 4 | joined across conferences: dblp |
+| Shuo Li | DATE 1, SEM4HPC 1, WHPCF 2 | 4 | joined across conferences: dblp |
 | Shuo Li | ISCAS 1, DSD 3 | 4 | joined across conferences: dblp |
 | Shuo Sheng | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
 | Shuo Wang | DAC 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
@@ -12763,6 +12796,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Susmit Jha | DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Suyoung Bang | DATE 1, ASP-DAC 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Swann Perarnau | HPDC 1, ISAV 1, MCHPC 1, PMBS 1 | 4 | joined across conferences: dblp |
+| Swapnil Patil | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 2 | 4 | joined across conferences: dblp |
 | Swarup Mohalik | DATE 2, DAC 1, SAC 1 | 4 | joined across conferences: dblp |
 | Syed A. Aftab | ICCAD 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Sylvain Girbal | DATE 1, DAC 1, DSD 2 | 4 | joined across conferences: dblp |
@@ -12923,12 +12957,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vasilios Kalenteridis | ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
 | Venkata Chaitanya Krishna Chekuri | DATE 1, DAC 1, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Verena Ingrid Martinez Outschoorn | AI4S (MLHPC) 1, PMBS 1, DRBSD 1, IPDRM 1 | 4 | joined across conferences: dblp |
-| Victor A. Mateevitsi | EduHPC 1, ISAV 2, P3HPC 1 | 4 | joined across conferences: dblp |
 | Victor Javier Kartsch | DATE 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Vidyasagar Nookala | DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Vignesh Manjunath | DSD 1, DSD/SEAA WiP 1, SAC 2 | 4 | joined across conferences: dblp, same name |
 | Vignesh T. Ravi | SC (Supercomputing) 2, HPDC 2 | 4 | joined across conferences: dblp |
-| Vijay S. Pai | DATE 1, DAC 1, SC (Supercomputing) 2 | 4 | joined across conferences: dblp |
 | Vijayalakshmi Srinivasan | DATE 1, DAC 3 | 4 | joined across conferences: dblp |
 | Vikram Chandrasekhar | ASP-DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Vikramkumar Pudi | ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
@@ -12987,6 +13019,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Weijen Chen | DATE 1, DAC 1, ICCAD 1, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Weijie Fang | DATE 2, DAC 1, ICCAD 1 | 4 | joined across conferences: dblp, same name |
 | Weitong Chuang | ICCAD 3, ISCAS 1 | 4 | joined across conferences: dblp |
+| Weiwei Chen | DAC 2, WORKS 2 | 4 | joined across conferences: dblp |
 | Weiwei Jiang | IWLS 1, DATE 1, DAC 1, ASP-DAC 1 | 4 | joined across conferences: dblp, same name |
 | Weixia Xu | DATE 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Weixing Ji | DATE 3, DSD 1 | 4 | joined across conferences: dblp |
@@ -13365,6 +13398,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhi-Hong Mao | DAC 2, ASP-DAC 2 | 4 | joined across conferences: dblp |
 | Zhi-Hua Zhou | DATE 2, DAC 2 | 4 | joined across conferences: dblp |
 | Zhibo Wang | ASP-DAC 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
+| Zhichao Yan | DATE 2, DAC 1, PDSW (PDSW-DISCS) 1 | 4 | joined across conferences: dblp |
 | Zhicheng Fu | DATE 1, DAC 1, ICCAD 1, SAC 1 | 4 | joined across conferences: dblp |
 | Zhicheng Wang | DAC 3, ISCAS 1 | 4 | joined across conferences: same name |
 | Zhicheng Xu | DATE 1, DAC 2, ICCAD 1 | 4 | joined across conferences: dblp |
@@ -13444,7 +13478,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Filippo Spiga | SC (Supercomputing) 5, PMBS 1 | 3 | joined across conferences: dblp |
 | Heng Ma | SC (Supercomputing) 4, AI4S (MLHPC) 1, DLS 1 | 3 | joined across conferences: dblp |
 | Johannes P. Blaschke | SC (Supercomputing) 4, UrgentHPC 1, WACCPD 1 | 3 | joined across conferences: dblp |
-| Kirk E. Jordan | SC (Supercomputing) 4, HPDC 1, PMBS 1 | 3 | joined across conferences: dblp |
 | Liliana Cucu-Grosjean | DATE 5, DSD 1 | 3 | joined across conferences: dblp |
 | Thomas Applencourt | SC (Supercomputing) 3, LLVM-HPC 1, PMBS 1, ProTools (ESPT, VPA) 1 | 3 | joined across conferences: dblp |
 | Yehuda Naveh | DATE 5, ICCAD 1 | 3 | joined across conferences: dblp |
@@ -13573,7 +13606,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | José Cano | DATE 2, FPL 2 | 3 | joined across conferences: dblp |
 | Julio C. López | SC (Supercomputing) 3, HPDC 1 | 3 | joined across conferences: dblp |
 | Julio Ibarra | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, INDIS 2 | 3 | joined across conferences: dblp |
-| Jun Yi | ISCAS 3, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Jörn W. Janneck | DATE 1, ISCAS 3 | 3 | joined across conferences: initials |
 | Jürgen Schlöffel | DATE 2, DAC 1, ISMVL 1 | 3 | joined across conferences: dblp |
 | Kaan Olgu | DSD 1, SC (Supercomputing) 1, HPCTESTS 1, WACCPD 1 | 3 | joined across conferences: dblp |
@@ -13608,7 +13640,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Patricia Derler | DATE 1, DAC 3 | 3 | joined across conferences: dblp |
 | Patrizia Cavalloro | DATE 1, DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Paul R. Woodward | SC (Supercomputing) 1, HPDC 2, Co-HPC 1 | 3 | joined across conferences: dblp |
-| Paul T. Lin | SC (Supercomputing) 3, PMBS 1 | 3 | joined across conferences: dblp |
 | Peng Sun | DATE 2, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Phil Andrews | SC (Supercomputing) 3, CLADE 1 | 3 | joined across conferences: dblp |
 | Ralph Wittig | ICCAD 1, FPL 1, HPRCTA 2 | 3 | joined across conferences: dblp, same name |
@@ -13628,7 +13659,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Siddharth Singh | ASP-DAC 1, SC (Supercomputing) 3 | 3 | joined across conferences: dblp |
 | Siegfried M. Rump | ARITH 3, SAC 1 | 3 | joined across conferences: initials |
 | Sri Kanajan | DATE 3, DAC 1 | 3 | joined across conferences: dblp |
-| Stuart Bailey | SC (Supercomputing) 3, HPDC 1 | 3 | joined across conferences: dblp |
 | Suranga Handagala | ASP-DAC 1, FPL 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Tadashi Watanabe | DAC 1, SC (Supercomputing) 3 | 3 | joined across conferences: dblp |
 | Thomas H. Jordan | SC (Supercomputing) 3, WORKS 1 | 3 | joined across conferences: dblp |
@@ -13688,7 +13718,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abraham Addisie | IWLS 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp, same name |
 | Achim Graupner | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Adam B. Kinsman | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
-| Adam Crume | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Adam Jacobs | FPL 2, HPRCTA 1 | 3 | joined across conferences: dblp |
 | Adam Kunen | ISAV 1, P3HPC 1, WACCPD 1 | 3 | joined across conferences: dblp |
 | Adam Luczak | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
@@ -13894,14 +13923,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Sailer | DATE 2, FPL 1 | 3 | joined across conferences: dblp |
 | Andreas Savvides | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Andreas Schranzhofer | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
-| Andreas Schäfer | ExaMPI 1, IA3 1, ScalAH (ScalA) 1 | 3 | joined across conferences: dblp |
 | Andreas Stathopoulos | SC (Supercomputing) 1, HPDC 2 | 3 | joined across conferences: dblp |
 | Andreas Zinn | DATE 1, DAC 1, DSD 1 | 3 | joined across conferences: dblp |
 | Andreea Anghel | DATE 1, ISCAS 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Andreia Melo | FPL 2, DSD 1 | 3 | joined across conferences: dblp |
 | Andres Torres | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Andrew Becker | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
-| Andrew C. Mallinson | LLVM-HPC 1, PMBS 1, WACCPD 1 | 3 | joined across conferences: dblp |
 | Andrew Canis | DATE 2, FPL 1 | 3 | joined across conferences: dblp |
 | Andrew Ferraiuolo | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Andrew Hanushevsky | SAC 1, HPDC 2 | 3 | joined across conferences: dblp |
@@ -14094,7 +14121,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Biyan Zhou | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Björn Eversmann | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Björn Lisper | ISCAS 1, DSD 1, SEAA 1 | 3 | joined across conferences: dblp, initials |
-| Blesson Varghese | DIDC (DADC) 1, FlexScience (ScienceCloud) 1, WHPCF 1 | 3 | joined across conferences: dblp |
 | Bo Chen | ICCAD 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp, same name |
 | Bo Ding | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Bo Jiang | ISCAS 1, HPDC 1, DRBSD 1 | 3 | joined across conferences: dblp |
@@ -14166,6 +14192,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | C.S. Chang | DAC 1, ISCAS 2 | 3 | joined across conferences: same name |
 | Calebe Conceição | ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
 | Calin Ciordas | DATE 1, ISCAS 1, DSD 1 | 3 | joined across conferences: dblp |
+| Cameron W. Smith | ScalAH (ScalA) 2, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Camille Diou | DATE 1, FPL 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Camille Jalier | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Carl Albing | SC (Supercomputing) 1, PMBS 1, WACCPD 1 | 3 | joined across conferences: dblp |
@@ -14345,6 +14372,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christopher L. Barrett | SAC 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Christopher Neal Hinds | ARITH 2, SAC 1 | 3 | joined across conferences: dblp |
 | Christopher Ostler | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
+| Christos Kartsaklis | DAC 1, PMBS 1, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Christos P. Lamprakos | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Christos V. Verikoukis | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
 | Chu-Sing Yang | SEAA 1, SAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
@@ -14587,6 +14615,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dong Li | ISCAS 1, HMEM 2 | 3 | joined across conferences: dblp |
 | Dong Nguyen | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Dong Xu | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| Dong-In Kang | DAC 1, HPDC 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Donghyun Kim | ASP-DAC 1, ISCAS 1, SAC 1 | 3 | joined across conferences: dblp |
 | Donghyun Lee | DATE 2, ICCAD 1 | 3 | joined across conferences: same name |
 | Dongjae Lee | ICCAD 1, SAC 2 | 3 | joined across conferences: dblp |
@@ -14627,6 +14656,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eddy Z. Zhang | DATE 1, SC (Supercomputing) 1, HPDC 1 | 3 | joined across conferences: dblp |
 | Edgar Auer | DAC 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp, initials |
 | Edgar Charry | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: initials |
+| Edgar Gabriel | HPDC 2, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Edison Tsai | ISMVL 1, ULSIWS 2 | 3 | joined across conferences: same name |
 | Edith Kussener | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Edson I. Moreno | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -14662,6 +14692,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Emilien Fournier | DATE 1, FPL 1, DSD 1 | 3 | joined across conferences: dblp |
 | Emilio G. Cota | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Endalk Y. Gebru | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
+| Endre László | ISCAS 1, PMBS 1, WHPCF 1 | 3 | joined across conferences: dblp |
 | Enhyeok Jang | DAC 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Enrico Magli | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
 | Enrico Martini | DATE 1, DAC 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp, same name |
@@ -14671,6 +14702,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Erhan Yildiz | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Eric A. Wernert | SAC 1, SC (Supercomputing) 1, SCREAM 1 | 3 | joined across conferences: dblp |
 | Eric Anger | E2SC 2, LLVM-HPC 1 | 3 | joined across conferences: dblp |
+| Eric Barton | SC (Supercomputing) 1, DIDC (DADC) 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Eric Mansfield | SC (Supercomputing) 1, Quantum-HPC Software Frameworks 2 | 3 | joined across conferences: dblp |
 | Eric Matthews | DATE 1, FPL 2 | 3 | joined across conferences: dblp |
 | Eric Naviasky | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -14689,7 +14721,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Erwan Libessart | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Erwan Piriou | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Esa Petri | DATE 1, DSD 2 | 3 | joined across conferences: dblp |
-| Esma Yildirim | DIDC (DADC) 2, MCHPC 1 | 3 | joined across conferences: dblp |
 | Esra Sahin | DATE 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Etem Deniz | DATE 2, DSD 1 | 3 | joined across conferences: dblp |
 | Ethan Chen | FPL 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -14875,6 +14906,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gerard V. Kopcsay | DATE 1, ASP-DAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Gerd Heber | SAC 1, SC (Supercomputing) 1, XLOOP 1 | 3 | joined across conferences: dblp |
 | Gereon Weiss | SEAA 1, SAC 2 | 3 | joined across conferences: dblp |
+| Gerhard Niederbrucker | SC (Supercomputing) 1, ScalAH (ScalA) 2 | 3 | joined across conferences: dblp |
 | Gerhard Schrom | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Gerhard Schuster | ISCAS 2, SEAA 1 | 3 | joined across conferences: initials |
 | Gerlando Sciangula | DATE 2, DSD 1 | 3 | joined across conferences: dblp |
@@ -14987,6 +15019,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Han Wang | DATE 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Han Wang | ASP-DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Han Zhou | ICCAD 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
+| Hana Straková | SC (Supercomputing) 1, ScalAH (ScalA) 2 | 3 | joined across conferences: dblp |
 | Handong Cho | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Hang Chen | ICCAD 1, ISCAS 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Hang Yang | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
@@ -15217,6 +15250,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | I. Demirkiran | DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | IIT Kharagpur | DATE 2, ISCAS 1 | 3 | joined across conferences: initials |
 | Iakovos Stamoulis | DATE 1, FPL 2 | 3 | joined across conferences: dblp |
+| Ian Harvey | ISCAS 1, WORKS 2 | 3 | joined across conferences: initials |
 | Ian Kelley | HPDC 1, DIDC (DADC) 1, FlexScience (ScienceCloud) 1 | 3 | joined across conferences: dblp |
 | Ian Oliver | DATE 2, SEAA 1 | 3 | joined across conferences: dblp |
 | Ian P. Jalowiecki | SEAA 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: initials |
@@ -15263,6 +15297,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ivo Háleček | IWLS 1, IWSBP 1, DSD 1 | 3 | joined across conferences: same name |
 | Izzet Yildirim | SC (Supercomputing) 1, REX-IO 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | J. A. G. Nijhuis | ARITH 1, ISCAS 1, SEAA 1 | 3 | joined across conferences: dblp, same name |
+| J. A. Herdman | PMBS 2, WACCPD 1 | 3 | joined across conferences: dblp |
 | J. A. Ulrich Hachmann | DATE 1, ISCAS 1, DSD 1 | 3 | joined across conferences: dblp |
 | J. Allen | IWLS 1, ISCAS 2 | 3 | joined across conferences: same name |
 | J. Christopher Anderson | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -15289,6 +15324,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jacqueline Signorini | SAC 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Jae-Kook Lee | SAC 1, PDSW (PDSW-DISCS) 2 | 3 | joined across conferences: dblp |
 | Jaedon Lee | ISCAS 1, SAC 2 | 3 | joined across conferences: dblp |
+| Jaegyoon Hahm | HPDC 1, SNTA 1, NDM 1 | 3 | joined across conferences: dblp |
 | Jaeha Kung | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Jaehoon Ahn | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Jaehoon Jeong | DAC 1, ISMVL 1, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -15390,6 +15426,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jean-Yves Brunel | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Jeff Burleson | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Jeff Candy | ISCAS 1, SC (Supercomputing) 2 | 3 | joined across conferences: initials |
+| Jeff Daily | SC (Supercomputing) 1, HiPCNA-PG 1, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Jeff Huang | SC (Supercomputing) 1, Correctness 2 | 3 | joined across conferences: dblp |
 | Jeff LaCoss | ISCAS 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Jeff Rijmenants | DAC 1, ISCAS 2 | 3 | joined across conferences: initials |
@@ -15415,6 +15452,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jeremy Thornock | SC (Supercomputing) 2, ESPM2 1 | 3 | joined across conferences: dblp |
 | Jeroen P. G. van Dijk | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Jeroen Rutten | IWLS 2, DATE 1 | 3 | joined across conferences: initials |
+| Jeroen van der Ham | SC (Supercomputing) 1, WORKS 2 | 3 | joined across conferences: dblp |
 | Jerry C. Yan | SC (Supercomputing) 2, HPDC 1 | 3 | joined across conferences: dblp |
 | Jerry Hayes | DAC 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Jesmin Jahan Tithi | SC (Supercomputing) 2, IA3 1 | 3 | joined across conferences: dblp |
@@ -15560,7 +15598,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joan Vila i Carbó | DSD 1, SEAA 2 | 3 | joined across conferences: dblp |
 | Jocelyn Sérot | FPL 1, DSD 1, SAC 1 | 3 | joined across conferences: dblp |
 | Jochen Mades | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
-| Joe B. Buck | SC (Supercomputing) 2, DIDC (DADC) 1 | 3 | joined across conferences: dblp |
 | Joe Futrelle | SC (Supercomputing) 2, HPDC 1 | 3 | joined across conferences: dblp |
 | Joe Rodriguez-Tellez | ISCAS 2, SAC 1 | 3 | joined across conferences: dblp |
 | Joel Coburn | DATE 1, DAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
@@ -15597,6 +15634,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John MacDonald | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | John O'Leary | DAC 2, FPL 1 | 3 | joined across conferences: dblp |
 | John P. Robinson | ISMVL 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| John Paul Walters | DSD 1, ESPM2 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | John R. Farserotu | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | John R. Johnson | SC (Supercomputing) 2, HPDC 1 | 3 | joined across conferences: dblp |
 | John Taylor | ISCAS 2, SAC 1 | 3 | joined across conferences: dblp |
@@ -15606,13 +15644,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Y. Lee | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
 | Jon Stockwood | DAC 1, FPL 2 | 3 | joined across conferences: dblp |
 | Jonas Bertels | ARITH 2, FPL 1 | 3 | joined across conferences: dblp |
-| Jonas Dias | SC (Supercomputing) 2, WORKS 1 | 3 | joined across conferences: dblp |
 | Jonas Knopman | ISCAS 1, SEAA 2 | 3 | joined across conferences: initials |
 | Jonas Posner | PECS 1, PAW-ATM (PAW) 2 | 3 | joined across conferences: dblp |
 | Jonas Winklmann | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Jonathan Cruz | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Jonathan Ku | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
-| Jonathan Mark Bull | SC (Supercomputing) 1, IA3 1, WHPCF 1 | 3 | joined across conferences: dblp |
 | Jonathan Miquel | DATE 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Jonathan W. Greene | DATE 1, DAC 1, FPL 1 | 3 | joined across conferences: dblp |
 | Jonathan Weinberg | SC (Supercomputing) 1, HPDC 2 | 3 | joined across conferences: dblp |
@@ -15724,7 +15760,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junichi Miyakoshi | ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Junjie Gu | ISCAS 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Junki Park | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
-| Junmin Gu | SC (Supercomputing) 1, ISAV 1, NDM 1 | 3 | joined across conferences: dblp |
 | Junpeng Wang | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Junsheng Chen | DATE 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Junsong Wang | ICCAD 2, FPL 1 | 3 | joined across conferences: dblp |
@@ -15803,7 +15838,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Karthik Murthy | SC (Supercomputing) 1, HPDC 1, IA3 1 | 3 | joined across conferences: dblp |
 | Karthik Sankaranarayanan | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Karthik Shankar | DAC 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
-| Kary A. C. S. Ocaña | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, WORKS 1 | 3 | joined across conferences: dblp |
 | Katalin Popovici | DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Katherine Morrow | DATE 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Kathleen E. Hamilton | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
@@ -15853,7 +15887,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kenneth C. Rovers | ARITH 1, DSD 2 | 3 | joined across conferences: dblp |
 | Kenneth D. Boese | DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Kenneth Fazel | RM 1, DATE 2 | 3 | joined across conferences: initials |
-| Kenneth Moreland | SC (Supercomputing) 1, ISAV 1, UltraVis 1 | 3 | joined across conferences: dblp |
 | Kenneth S. McElvain | DAC 1, SC (Supercomputing) 2 | 3 | joined across conferences: dblp |
 | Kenneth Schmitz | IWSBP 2, ASP-DAC 1 | 3 | joined across conferences: same name |
 | Kenneth W. Fiduk | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
@@ -15885,6 +15918,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kevin Pouget | DSD 1, SAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Kevin Tien | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Kevin Vinsen | SEAA 2, Astro-HPC 1 | 3 | joined across conferences: dblp |
+| Kevin Wadleigh | SC (Supercomputing) 2, IA3 1 | 3 | joined across conferences: dblp |
 | Kexing Zhou | DAC 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Keyi Zhang | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Khaled M. Elleithy | ARITH 1, ISCAS 2 | 3 | joined across conferences: initials |
@@ -15989,7 +16023,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Leandros Tassiulas | SAC 2, INDIS 1 | 3 | joined across conferences: dblp |
 | Lee D. McFearin | ARITH 2, DATE 1 | 3 | joined across conferences: dblp |
 | Lee W. Casperson | IWLS 1, IWSBP 1, ISCAS 1 | 3 | joined across conferences: initials, same name |
-| Lee Ward | SC (Supercomputing) 1, HPDC 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Lehao Tan | DATE 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Lei Dai | ICCAD 1, ASP-DAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Lei Deng | DATE 2, ICCAD 1 | 3 | joined across conferences: dblp |
@@ -16017,6 +16050,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Li Zhang | SC (Supercomputing) 1, HPDC 2 | 3 | joined across conferences: dblp |
 | Li-Ren Huang | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Li-Ren Liu | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
+| Li-Ta Lo | SC (Supercomputing) 2, UltraVis 1 | 3 | joined across conferences: dblp |
 | Lianfeng Yu | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Liang Chen | DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Liang Huang | DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
@@ -16218,6 +16252,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mark H. Nodine | IWLS 1, ISMVL 2 | 3 | joined across conferences: initials |
 | Mark Hamilton | FPL 2, DSD 1 | 3 | joined across conferences: dblp |
 | Mark R. Day | SC (Supercomputing) 1, XLOOP 1, SuperCompCloud 1 | 3 | joined across conferences: dblp |
+| Mark Rice | HiPCNA-PG 2, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Mark Roberts | DAC 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Markus Bühler | DATE 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Markus Fritscher | DATE 1, DSD 1, RISC-V HPC 1 | 3 | joined across conferences: dblp |
@@ -16396,7 +16431,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michel Schanen | SC (Supercomputing) 2, WACCPD 1 | 3 | joined across conferences: dblp |
 | Michele Lombardi | DATE 2, DSD 1 | 3 | joined across conferences: dblp |
 | Michele Taliercio | DATE 1, ISCAS 2 | 3 | joined across conferences: initials |
-| Michelle M. Zhu | WORKS 1, INDIS 2 | 3 | joined across conferences: dblp |
 | Michiel Van Beirendonck | ARITH 1, FPL 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Michio Tokunaga | DAC 1, ISCAS 2 | 3 | joined across conferences: initials |
 | Mickaël Raulet | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
@@ -16534,6 +16568,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nan Yang | DAC 1, ISCAS 1, SEAA 1 | 3 | joined across conferences: dblp |
 | Nandakishore Santhi | SC (Supercomputing) 1, PMBS 1, RISC-V HPC 1 | 3 | joined across conferences: dblp |
 | Nanmiao Wu | DLS 1, ESPM2 1, PyHPC 1 | 3 | joined across conferences: dblp |
+| Naohisa Sakamoto | SC (Supercomputing) 1, ISAV 1, UltraVis 1 | 3 | joined across conferences: dblp |
 | Naomi Sagan | ICCAD 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Naoto Soga | ISMVL 2, ULSIWS 1 | 3 | joined across conferences: same name |
 | Naoyoshi Toshine | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: initials |
@@ -16704,7 +16739,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pattara Leelaprute | SEAA 2, SAC 1 | 3 | joined across conferences: dblp |
 | Pau Vilimelis Aceituno | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Paul Davidsson | SEAA 1, SAC 2 | 3 | joined across conferences: dblp |
-| Paul H. J. Kelly | DAC 1, FPL 2 | 3 | joined across conferences: dblp |
 | Paul Jiménez | DATE 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Paul K. Rodman | DAC 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Paul Kollaritsch | DAC 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -16908,7 +16942,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rakesh Malik | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
 | Rakibul Hassan | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Ralf Salomon | FPL 1, ISCAS 2 | 3 | joined across conferences: dblp |
-| Ralph Koning | WORKS 1, INDIS 2 | 3 | joined across conferences: dblp |
 | Ralph Marlett | DAC 2, ISCAS 1 | 3 | joined across conferences: initials |
 | Ramakrishna Soma | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Ramakrishna Velagapudi | IWLS 1, DATE 1, ISCAS 1 | 3 | joined across conferences: dblp, initials |
@@ -16974,6 +17007,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Robert Khasanov | DATE 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Robert L. DeLeon | SC (Supercomputing) 1, HUST 1, PMBS 1 | 3 | joined across conferences: dblp |
 | Robert M. Radway | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
+| Robert Maynard | ISAV 1, UltraVis 2 | 3 | joined across conferences: dblp |
 | Robert N. Mayo | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Robert Olson | SC (Supercomputing) 1, HPDC 1, CLADE 1 | 3 | joined across conferences: dblp |
 | Robert P. Kurshan | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
@@ -17040,6 +17074,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ruilin Chu | ISCAS 2, WORKS 1 | 3 | joined across conferences: initials |
 | Ruimin Huang | ISCAS 1, DSD 2 | 3 | joined across conferences: dblp |
 | Ruiqi Chen | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| Ruisheng Diao | AI4S (MLHPC) 1, HiPCNA-PG 1, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Ruizhe Zhao | ICCAD 1, FPL 2 | 3 | joined across conferences: dblp |
 | Runde Zhou | ASP-DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Runnan Xu | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
@@ -17171,6 +17206,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Seid Hadi Rasouli | ICCAD 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Seiji Umatani | SAC 2, IA3 1 | 3 | joined across conferences: dblp |
 | Seiji Wada | RM 1, ISCAS 2 | 3 | joined across conferences: initials |
+| Selim Ciraci | SAC 2, HiPCNA-PG 1 | 3 | joined across conferences: dblp |
 | Sen Li | FPL 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Sen Liu | IWLS 1, ISCAS 2 | 3 | joined across conferences: same name |
 | Sen Wang | ISCAS 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
@@ -17187,6 +17223,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Serge Durand | ISCAS 2, SEAA 1 | 3 | joined across conferences: dblp |
 | Sergei Ostanin | IWSBP 2, DSD 1 | 3 | joined across conferences: initials |
 | Sergej Deutsch | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
+| Sergey Maidanov | SAC 1, AI4S (MLHPC) 1, WHPCF 1 | 3 | joined across conferences: dblp |
 | Sergey Mileiko | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Sergey Ostroumov | DSD 2, SEAA 1 | 3 | joined across conferences: dblp |
 | Sergio Fialho | ISCAS 2, SAC 1 | 3 | joined across conferences: initials |
@@ -17270,6 +17307,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shin'ichiro Takizawa | SC (Supercomputing) 2, HUST 1 | 3 | joined across conferences: dblp |
 | Shin-Haeng Kang | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Shing-Wu Tung | ASP-DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| Shinichi Yamagiwa | FPL 2, ScalAH (ScalA) 1 | 3 | joined across conferences: dblp |
 | Shinichi Yoshioka | DAC 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Shinji Tokumasu | DAC 1, ISMVL 2 | 3 | joined across conferences: dblp |
 | Shinpei Kato | DATE 1, HPDC 1, ROSS 1 | 3 | joined across conferences: dblp |
@@ -17301,6 +17339,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shuai Zheng | DATE 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Shuang Liu | ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
 | Shuang Wang | DATE 1, DAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
+| Shuangshuang Jin | HiPCNA-PG 2, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Shubham Negi | DAC 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Shubhendra Pal Singhal | SC (Supercomputing) 1, PERMAVOST 1, ProTools (ESPT, VPA) 1 | 3 | joined across conferences: dblp |
 | Shuguang Han | ASP-DAC 1, ISCAS 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
@@ -17313,7 +17352,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shun-Wen Cheng | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Shunsuke Sasaki | IWLS 1, DATE 2 | 3 | joined across conferences: same name |
 | Shunya Murakami | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
-| Shuo Li | DATE 1, SEM4HPC 1, WHPCF 1 | 3 | joined across conferences: dblp |
 | Shuo Liu | DATE 1, ICCAD 1, SAC 1 | 3 | joined across conferences: dblp, same name |
 | Shuo-Ren Lin | IWLS 2, ICCAD 1 | 3 | joined across conferences: same name |
 | Shuyang Li | ASP-DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -17410,6 +17448,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stephen J. Fink | DAC 1, ASP-DAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Stephen M. Guzik | SC (Supercomputing) 1, PAW-ATM (PAW) 1, WACCPD 1 | 3 | joined across conferences: dblp |
 | Stephen Nichols | SC (Supercomputing) 2, AI4S (MLHPC) 1 | 3 | joined across conferences: dblp |
+| Stephen P. Crago | DAC 1, DSD 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Stephen S. Bullock | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Steve Bigalke | ICCAD 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
 | Steve C. L. Yuen | ASP-DAC 1, FPL 1, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -17483,7 +17522,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Svetoslav Markov | ARITH 2, SAC 1 | 3 | joined across conferences: dblp |
 | Swagato Chakraborty | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Swantje Plambeck | ASP-DAC 1, DSD 1, SEAA 1 | 3 | joined across conferences: dblp |
-| Swapnil Patil | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Syed Mohsin Abbas | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Syed Muhammad Abubakar | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Syed Zakir Hussain | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -17777,6 +17815,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vyacheslav Marakhovsky | IWLS 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: initials, same name |
 | Vyacheslav N. Yarmolik | DATE 2, FPL 1 | 3 | joined across conferences: dblp |
 | Vytautas Stuikys | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
+| W. P. Gaudin | PMBS 2, WACCPD 1 | 3 | joined across conferences: dblp |
 | Wachirawit Ponghiran | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Wael Abd-Almageed | VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1, HPDC 1 | 3 | joined across conferences: dblp |
 | Wagner dos Santos Marques | ISCAS 2, SAC 1 | 3 | joined across conferences: dblp |
@@ -17822,7 +17861,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Weijie Wang | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Weiping Zhang | SC (Supercomputing) 1, CIOS 1, EPSOUQ-HPC 1 | 3 | joined across conferences: dblp |
 | Weiqi Zhang | DATE 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
-| Weiwei Chen | DAC 2, WORKS 1 | 3 | joined across conferences: dblp |
 | Weiwen Chen | DATE 2, SAC 1 | 3 | joined across conferences: dblp |
 | Wen Wen | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
 | Wen Yueh | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
@@ -18209,7 +18247,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Youngmoon Lee | DATE 1, DAC 1, SAC 1 | 3 | joined across conferences: dblp |
 | Younhee Choi | ARITH 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Youshu Ji | DAC 1, ICCAD 2 | 3 | joined across conferences: same name |
-| Yousu Chen | ASP-DAC 1, HiPCNA-PG 1, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Youwen Wang | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Youxiang Chen | DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Yu Bai | DATE 2, DSD 1 | 3 | joined across conferences: dblp |
@@ -18396,7 +18433,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhenkun Lin | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp, same name |
 | Zhenlin Wang | DAC 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Zhenxin Sun | DATE 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
-| Zhenyu Huang | ISCAS 1, HiPCNA-PG 1, WOLFHPC 1 | 3 | joined across conferences: dblp |
 | Zhenyu Xu | DATE 1, FPL 2 | 3 | joined across conferences: dblp |
 | Zhenyu Yang | DAC 1, ISCAS 1, HPDC 1 | 3 | joined across conferences: dblp |
 | Zhi Li | DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -18408,7 +18444,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhibai Huang | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Zhibin Wang | DAC 1, HPDC 2 | 3 | joined across conferences: dblp |
 | Zhichao Chen | DAC 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp |
-| Zhichao Yan | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Zhicong Xie | DAC 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Zhigang Li | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Zhihang Yuan | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
@@ -18451,6 +18486,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zihan Xu | DATE 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Zijian Jiang | ICCAD 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp, same name |
 | Zili Kou | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
+| Ziliang Zong | SAC 2, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Zimu Guo | DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Zina Ben-Miled | SAC 1, SC (Supercomputing) 1, CLADE 1 | 3 | joined across conferences: dblp |
 | Zining Wang | ICCAD 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -18561,6 +18597,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stijn Heldens | SC (Supercomputing) 3, IA3 1 | 2 | joined across conferences: dblp |
 | Sungjae Lee | ISCAS 1, SC (Supercomputing) 2, AI4Sys 1 | 2 | joined across conferences: dblp, same name |
 | Thomas Heurung | DATE 2, ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Tom Conte | ICCAD 1, SC (Supercomputing) 1, HPDC 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Tommy Minyard | SC (Supercomputing) 3, HPDC 1 | 2 | joined across conferences: dblp |
 | Vanessa Sochat | SC (Supercomputing) 2, WORKS 1, CANOPIE-HPC 1 | 2 | joined across conferences: dblp |
 | Vikram Sharma Mailthody | DAC 1, FPL 1, SC (Supercomputing) 2 | 2 | joined across conferences: dblp |
@@ -18647,6 +18684,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jairo Panetta | SAC 1, SC (Supercomputing) 1, P3HPC 1 | 2 | joined across conferences: dblp |
 | James Lin | ISCAS 1, SC (Supercomputing) 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Jana Thayer | SC (Supercomputing) 1, XLOOP 2 | 2 | joined across conferences: dblp |
+| Jason Zurawski | SC (Supercomputing) 2, WORKS 1 | 2 | joined across conferences: dblp |
 | Jeremy Fischer | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, SCREAM 1 | 2 | joined across conferences: dblp |
 | Jerry Zhao | DAC 2, MapReduce 1 | 2 | joined across conferences: same name |
 | Jian Pei | SAC 2, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
@@ -18804,7 +18842,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Aalap Tripathy | AI4S (MLHPC) 1, XLOOP 1 | 2 | joined across conferences: dblp |
 | Aaron Smith | DATE 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Aaron Striegel | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
-| Aaron Torres | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Aashish Chaudhary | PyHPC 1, UltraVis 1 | 2 | joined across conferences: dblp |
 | Aayush Prakash | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Abbas Dandache | FPL 1, ISCAS 1 | 2 | joined across conferences: initials |
@@ -18823,6 +18860,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abhishek Dwaraki | AI4S (MLHPC) 1, RSDHA 1 | 2 | joined across conferences: dblp |
 | Abhishek Kumar Mishra | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Abhishek Sharma | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Abid Muslim Malik | E2SC 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Abraham Chan | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Abraham Peedikayil Kuruvila | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Achim D. Brucker | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -18833,6 +18871,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Adam Cron | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Adam Golda | DSD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Adam Jundt | Co-HPC 1, E2SC 1 | 2 | joined across conferences: dblp |
+| Adam Manzanares | SAC 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Adam Osseiran | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Adam Shea | IWLS 1, ICCAD 1 | 2 | joined across conferences: same name |
 | Adam Taylor | DSD 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -18990,6 +19029,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alexander Garcia | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Alexander Grinshpun | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Alexander Herrigel | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
+| Alexander J. Flueck | ISCAS 1, HiPCNA-PG 1 | 2 | joined across conferences: initials |
 | Alexander Jesser | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Alexander Kroh | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Alexander Ploier | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -19419,6 +19459,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Barbara Cantalupo | DSD 1, WORKS 1 | 2 | joined across conferences: dblp |
 | Barend van Liempd | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
 | Barry Chen | SC (Supercomputing) 1, AI4S (MLHPC) 1 | 2 | joined across conferences: dblp |
+| Barry Lee | FPL 1, HiPCNA-PG 1 | 2 | joined across conferences: dblp |
 | Barry Lyu | DAC 1, ICCAD 1 | 2 | joined across conferences: same name |
 | Barry Shackleford | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Bart De Moor | ISCAS 1, SAC 1 | 2 | joined across conferences: initials |
@@ -19705,6 +19746,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cecilio C. Tamarit | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Cedric Walravens | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Cemil Cem Gürsoy | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
+| Cengiz Karakoyunlu | PFSW 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Cesar Ortega-Sanchez | DSD 1, SEAA 1 | 2 | joined across conferences: dblp |
 | Cesare Bartolini | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Cesare Ferri | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
@@ -19954,6 +19996,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christopher Lukas Kverne | ICCAD 1, SAC 1 | 2 | joined across conferences: dblp |
 | Christopher Lupo | EduHPC 1, PyHPC 1 | 2 | joined across conferences: dblp |
 | Christopher M. Maynard | HPCTESTS 1, WACCPD 1 | 2 | joined across conferences: dblp |
+| Christopher M. Sewell | SC (Supercomputing) 1, UltraVis 1 | 2 | joined across conferences: dblp |
 | Christopher Scaffidi | DSD 1, SEAA 1 | 2 | joined across conferences: dblp |
 | Christopher Stein | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Christopher W. Fletcher | ICCAD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -19964,7 +20007,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christos Doulkeridis | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
 | Christos Drosos | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Christos Faloutsos | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
-| Christos Kartsaklis | DAC 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Christos Kloukinas | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Christos Kotselidis | DATE 1, FPL 1 | 2 | joined across conferences: dblp |
 | Christos Koulamas | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -20119,6 +20161,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daniel Gil | FPL 1, SEAA 1 | 2 | joined across conferences: dblp |
 | Daniel Holanda Noronha | ICCAD 1, FPL 1 | 2 | joined across conferences: dblp |
 | Daniel Honbo | DATE 1, ECMLS 1 | 2 | joined across conferences: dblp |
+| Daniel Ibanez | P3HPC 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Daniel L. Dotson | AI4S (MLHPC) 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Daniel Lima Ferrão | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Daniel Litaize | SEAA 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
@@ -20172,10 +20215,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David Domyancic | SC (Supercomputing) 1, ROSS 1 | 2 | joined across conferences: dblp |
 | David Doose | DSD 1, SAC 1 | 2 | joined across conferences: dblp |
 | David E. Hudak | SAC 1, Interactive HPC (Interactive and Urgent HPC) 1 | 2 | joined across conferences: dblp |
+| David E. Smith | WORKS 1, NDM 1 | 2 | joined across conferences: dblp |
 | David Erickson | ISCAS 1, SC (Supercomputing) 1 | 2 | joined across conferences: initials |
 | David Espes | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | David Garlan | SAC 1, HPDC 1 | 2 | joined across conferences: dblp |
 | David George | DAC 1, DSD 1 | 2 | joined across conferences: dblp |
+| David Goodell | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | David Guerrero-Pantoja | EduHPC 1, EPSOUQ-HPC 1 | 2 | joined across conferences: dblp |
 | David Halasz | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | David Hart | SC (Supercomputing) 1, CLADE 1 | 2 | joined across conferences: dblp |
@@ -20183,6 +20228,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David Iezzi | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | David J. Frank | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | David J. Geiger | IWLS 1, DAC 1 | 2 | joined across conferences: same name |
+| David J. Haglin | HiPCNA-PG 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | David J. Kolson | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | David J. Kuck | ARITH 1, DAC 1 | 2 | joined across conferences: dblp |
 | David J. Palframan | IWLS 1, DATE 1 | 2 | joined across conferences: initials |
@@ -20220,6 +20266,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David Y. Y. Yun | ARITH 1, DAC 1 | 2 | joined across conferences: dblp |
 | Davide Bellizia | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Davide Guermandi | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
+| Davide Rossetti | ISCAS 1, IA3 1 | 2 | joined across conferences: dblp |
 | Davy Million | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Dawei Gao | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Dawei Li | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -20347,13 +20394,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dong Song | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Dong Yin | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Dong-Hyun Seo | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
-| Dong-In Kang | DAC 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Dong-Soo Lee | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Dong-Young Chang | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Dongdong Tang | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Dongfang Li | DAC 1, FPL 1 | 2 | joined across conferences: dblp |
 | Dongge Qin | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Dongho Kim | ISCAS 1, SAC 1 | 2 | joined across conferences: dblp |
+| Dongin Shin | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Donglin Li | DATE 1, ISMVL 1 | 2 | joined across conferences: dblp |
 | Dongmin Park | ISCAS 1, SAC 1 | 2 | joined across conferences: dblp |
 | Dongrong Zhang | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
@@ -20417,6 +20464,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ehsan K. Ardestani | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Ehsan Ullah | IWLS 1, ICCAD 1 | 2 | joined across conferences: same name |
 | Ekachai Leelarasmee | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
+| Ekaterina Gonina | MapReduce 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Elahe Arani | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Elaine Cheong | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
 | Elena Teica | IWLS 1, DATE 1 | 2 | joined across conferences: same name |
@@ -20469,7 +20517,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | En Shao | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | En-Cheng Liu | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | En-Yu Yang | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
-| Endre László | ISCAS 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Endri Bezati | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Engin Kayraklioglu | SC (Supercomputing) 1, WACCPD 1 | 2 | joined across conferences: dblp |
 | Enis Mustafa | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -20483,7 +20530,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Enrique Soto | FPL 1, DSD 1 | 2 | joined across conferences: dblp |
 | Enyuan Tian | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Erdem Serkan Erdogan | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
-| Eric Barton | SC (Supercomputing) 1, DIDC (DADC) 1 | 2 | joined across conferences: dblp |
+| Eric C. Olson | SC (Supercomputing) 1, UltraVis 1 | 2 | joined across conferences: dblp |
 | Eric Cariou | DSD 1, SEAA 1 | 2 | joined across conferences: dblp |
 | Eric F. Wright | SC (Supercomputing) 1, WACCPD 1 | 2 | joined across conferences: initials |
 | Eric Franz | SAC 1, Interactive HPC (Interactive and Urgent HPC) 1 | 2 | joined across conferences: dblp |
@@ -20821,7 +20868,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gerd vom Bögel | FPL 1, DSD 1 | 2 | joined across conferences: dblp |
 | Gerda Janssens | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
 | Gerhard Grießnig | DATE 1, SEAA 1 | 2 | joined across conferences: dblp |
-| Gerhard Niederbrucker | SC (Supercomputing) 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Gerhard Wagner | FPL 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Germano Nicollini | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Germán Moltó Martínez | DAC 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -21029,7 +21075,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hana Chockler | DAC 1, SAC 1 | 2 | joined across conferences: dblp |
 | Hana Kim | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Hana Rudová | SAC 1, HPDC 1 | 2 | joined across conferences: dblp |
-| Hana Straková | SC (Supercomputing) 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Hanan Lutfiyya | SAC 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Hanbin Dong | DAC 1, ICCAD 1 | 2 | joined across conferences: same name |
 | Hanchen Yang | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -21175,6 +21220,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Henk Neefs | FPL 1, DSD 1 | 2 | joined across conferences: dblp |
 | Henning S. Mortveit | FPL 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Henri Boudinov | ISMVL 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
+| Henri Calandra | PDSW (PDSW-DISCS) 1, WACCPD 1 | 2 | joined across conferences: dblp |
 | Henri Vincenti | SC (Supercomputing) 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Henrik Hierl | SC (Supercomputing) 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Henrik Hulgaard | RM 1, ICCAD 1 | 2 | joined across conferences: same name |
@@ -21394,7 +21440,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | I.H. Sudborough | ISCAS 1, SAC 1 | 2 | joined across conferences: same name |
 | Iacopo Del Corona | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Ian Andrew Grout | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
-| Ian Harvey | ISCAS 1, WORKS 1 | 2 | joined across conferences: initials |
 | Ian Henriksen | SC (Supercomputing) 1, ROSS 1 | 2 | joined across conferences: dblp |
 | Iasson Vassiliou | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Ibai Irigoyen Ceberio | DATE 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
@@ -21492,7 +21537,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Iwona Sakrejda | HPDC 1, FlexScience (ScienceCloud) 1 | 2 | joined across conferences: dblp |
 | Izhar Zaidi | FPL 1, DSD 1 | 2 | joined across conferences: dblp |
 | Izzat El Hajj | ASP-DAC 1, PEHC 1 | 2 | joined across conferences: dblp |
-| J. A. Herdman | PMBS 1, WACCPD 1 | 2 | joined across conferences: dblp |
 | J. Ben Rosen | DAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | J. C. Jeong | ICCAD 1, ISCAS 1 | 2 | joined across conferences: same name |
 | J. D. Martín | ICCAD 1, ISCAS 1 | 2 | joined across conferences: same name |
@@ -21542,7 +21586,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jae-Ho Lee | ASP-DAC 1, SAC 1 | 2 | joined across conferences: dblp |
 | Jae-Won Jang | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jaechun No | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
-| Jaegyoon Hahm | HPDC 1, SNTA 1 | 2 | joined across conferences: dblp |
 | Jaeho Jeon | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jaehong Park | DATE 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Jaehoon Jung | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
@@ -21602,6 +21645,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jan-Philipp Steghöfer | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Janardhan H. Satyanarayana | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Jang-Ho Cho | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
+| JangYoung Kim | NDM 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Janghaeng Lee | SAC 1, HPPSS 1 | 2 | joined across conferences: dblp |
 | Jani Boutellier | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Janice H. Nickel | ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -21655,7 +21699,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jedidiah McClurg | DAC 1, RSDHA 1 | 2 | joined across conferences: dblp |
 | Jedrzej Kufel | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Jeferson F. Chaves | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
-| Jeff Daily | SC (Supercomputing) 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Jeff Johnson | ARITH 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Jeff Kramer | SAC 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Jeff LeFevre | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
@@ -21689,13 +21732,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jeongnim Kim | SC (Supercomputing) 1, P3HPC 1 | 2 | joined across conferences: dblp |
 | Jeongyeol Lee | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Jeoungahn Park | SC (Supercomputing) 1, DRBSD 1 | 2 | joined across conferences: dblp |
+| Jeremiah Willcock | SC (Supercomputing) 1, IA3 1 | 2 | joined across conferences: dblp |
 | Jeremy Appleyard | ISCAS 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Jeremy C. Smith | ECMLS 1, Interactive HPC (Interactive and Urgent HPC) 1 | 2 | joined across conferences: dblp |
 | Jeremy G. Siek | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Jeremy R. Johnson | ARITH 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Jeremy S. Archuleta | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Jeroen Van den Keybus | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
-| Jeroen van der Ham | SC (Supercomputing) 1, WORKS 1 | 2 | joined across conferences: dblp |
 | Jerry Bai | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jerry Bautista | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jerónimo Mora Pascual | DSD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -21887,6 +21930,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jingyu Liu | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Jingyu Xu | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Jingyuan Li | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Jingyuan Wang | SC (Supercomputing) 1, UltraVis 1 | 2 | joined across conferences: dblp |
 | Jinhee Kim | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jinho Lee | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Jinhua Cui | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -21980,7 +22024,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Messerly | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | John O'Donnell | ISCAS 1, SAC 1 | 2 | joined across conferences: initials |
 | John P. Stevenson | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
-| John Paul Walters | DSD 1, ESPM2 1 | 2 | joined across conferences: dblp |
 | John Richard Thome | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | John Schumann | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | John T. Daly | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
@@ -22055,7 +22098,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joshua Landwehr | ESPM2 1, IPDRM 1 | 2 | joined across conferences: dblp |
 | Joshua Mack | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Joshua Marxen | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
-| Joshua Peraza | Co-HPC 1, E2SC 1 | 2 | joined across conferences: dblp |
 | Joshué Pérez | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
 | Josse Van Delm | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | José Baiocchi | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -22125,6 +22167,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jun Duan | DATE 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Jun Lan | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Jun Liu | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
+| Jun Murakami | ROSS 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
+| Jun Nakashima | ROSS 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Jun Sakiyama | ISMVL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Jun Sato | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Jun Wang | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -22243,6 +22287,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Karan Patel | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Kareem Ragab | ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Karel Masarík | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
+| Karel van der Veldt | Astro-HPC 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Karim Djemame | SEAA 1, VHPC 1 | 2 | joined across conferences: dblp |
 | Karim Eldefrawy | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Karim Khordoc | ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -22296,6 +22341,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kazunori Matsuyama | FPL 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Kazutaka Morita | SC (Supercomputing) 1, PEHC 1 | 2 | joined across conferences: dblp |
 | Kazuto Kubota | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
+| Kazuya Matsumoto | PMBS 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Kazuyuki Tanimura | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Kazuyuki Yasuda | ISCAS 1, AI4S (MLHPC) 1 | 2 | joined across conferences: initials |
 | Ke Bai | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -22572,6 +22618,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lawrence A. Arledge Jr. | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Lawrence C. Paulson | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
 | Lawrence F. Arnstein | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
+| Lawrence Mitchell | ECMLS 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Le Ha Hoang | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Le Yan | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | LeAnn M. Lindsey | IA3 1, P3HPC 1 | 2 | joined across conferences: dblp |
@@ -22815,6 +22862,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maher Salloum | FTXS 1, ISAV 1 | 2 | joined across conferences: dblp |
 | Mahesh B. Patil | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Mahesh Mamidipaka | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
+| Mahesh Rajan | SC (Supercomputing) 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Mahesh Raveendranatha Panicker | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Mahmoud Elbayoumi | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Mahmoud Rasras | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -23124,6 +23172,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maximilian Reuter | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Maximilian Wagner | HPDC 1, ROSS 1 | 2 | joined across conferences: dblp |
 | Maximillian Panoff | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
+| Mayank Daga | SC (Supercomputing) 1, IA3 1 | 2 | joined across conferences: dblp |
 | Mayank Gupta | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
 | Maël Gay | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Md Abdullah Shahneous Bari | FTXS 1, PMBS 1 | 2 | joined across conferences: dblp |
@@ -23489,7 +23538,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nanlin Guo | ICCAD 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Nannan He | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Naohiro Kageyama | IWLS 1, DAC 1 | 2 | joined across conferences: same name |
-| Naohisa Sakamoto | SC (Supercomputing) 1, ISAV 1 | 2 | joined across conferences: dblp |
+| Naohito Nakasato | FPL 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Naoki Hattori | DAC 1, PHOTONICS 1 | 2 | joined across conferences: dblp |
 | Naotaka Maeda | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Naoto Fukumoto | HPDC 1, AI4S (MLHPC) 1 | 2 | joined across conferences: dblp |
@@ -23630,6 +23679,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nobuhiro Hamada | ICCAD 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Nobuhiro Ide | ARITH 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Nobukazu Takai | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
+| Nobukazu Yoshioka | SAC 1, NDM 1 | 2 | joined across conferences: dblp |
 | Nobuki Kajihara | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Nobuo Funabiki | ASP-DAC 1, DSD 1 | 2 | joined across conferences: dblp |
 | Nobuyuki Ikumi | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
@@ -23668,6 +23718,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Oleksiy Mazhelis | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Olga Kogiou | SC (Supercomputing) 1, REX-IO 1 | 2 | joined across conferences: dblp |
 | Oliver Arnold | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
+| Oliver Baltzer | SAC 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Oliver Brand | ISCAS 1, SEAA 1 | 2 | joined across conferences: dblp |
 | Oliver Evans | SC (Supercomputing) 1, Interactive HPC (Interactive and Urgent HPC) 1 | 2 | joined across conferences: dblp |
 | Oliver Hummel | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -23797,6 +23848,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Paul Berube | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Paul Carpenter | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Paul Chen | ICCAD 1, FPL 1 | 2 | joined across conferences: same name |
+| Paul D. Sutton | VLSI-SoC (IFIP VLSI) 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Paul Groth | HPDC 1, WORKS 1 | 2 | joined across conferences: dblp |
 | Paul K. Coffman | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Paul K. Wright | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -24288,11 +24340,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Robert Kappel | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Robert Kofler | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Robert Lajos Bücs | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
+| Robert Lucas | FPL 1, WORKS 1 | 2 | joined across conferences: dblp |
 | Robert M. Hyatt | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Robert M. Panoff | SC (Supercomputing) 1, EduHPC 1 | 2 | joined across conferences: dblp |
 | Robert Madge | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Robert Manson-Sawko | SC (Supercomputing) 1, CANOPIE-HPC 1 | 2 | joined across conferences: dblp |
-| Robert Maynard | ISAV 1, UltraVis 1 | 2 | joined across conferences: dblp |
 | Robert Moench | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Robert Mullins | ASP-DAC 1, FPL 1 | 2 | joined across conferences: dblp |
 | Robert Munafo | FPL 1, LLVM-HPC 1 | 2 | joined across conferences: dblp |
@@ -24359,6 +24411,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rosa H. M. Chan | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Roselyne Tchoua | SAC 1, AI4S (MLHPC) 1 | 2 | joined across conferences: dblp |
 | Rosemary A. Renaut | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
+| Roy L. Campbell | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Roy Williams | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Rozaliya Amirova | DSD 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
 | Ruben M. Cabezón | SC (Supercomputing) 1, ISAV 1 | 2 | joined across conferences: dblp |
@@ -24388,7 +24441,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ruijie Gao | DAC 1, ICCAD 1 | 2 | joined across conferences: same name |
 | Ruilin Zhang | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Ruining He | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
-| Ruisheng Diao | AI4S (MLHPC) 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Ruiyang Ma | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Ruizhou Ding | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Rumia Masburah | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -24626,6 +24678,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sehyeon Kim | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: same name |
 | Seiji Adachi | ISCAS 1, SAC 1 | 2 | joined across conferences: dblp |
 | Seiji Samukawa | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Seiji Yunoki | SC (Supercomputing) 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Sejin Lim | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Sejong Oh | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Selim Kirbiyik | FPL 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -24657,7 +24710,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Serge Scotti | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Sergej Breiter | SC (Supercomputing) 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Sergej Meschkov | DATE 1, FPL 1 | 2 | joined across conferences: dblp |
-| Sergey Maidanov | SAC 1, AI4S (MLHPC) 1 | 2 | joined across conferences: dblp |
 | Sergey Masyagin | DSD 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
 | Sergey Yakoushkin | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Sergi Girona | SC (Supercomputing) 1, SuperCompCloud 1 | 2 | joined across conferences: dblp |
@@ -24824,7 +24876,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shuang Liu | DAC 1, SAC 1 | 2 | joined across conferences: dblp |
 | Shuang Song | DATE 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Shuangnan Liu | DAC 1, FPL 1 | 2 | joined across conferences: dblp |
-| Shuangshuang Jin | HiPCNA-PG 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Shuangxing Zhao | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Shubbhi Taneja | ISCAS 1, EduHPC 1 | 2 | joined across conferences: initials |
 | Shubham Gupta | DAC 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -24836,6 +24887,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shuji Suzuki | SC (Supercomputing) 1, DLS 1 | 2 | joined across conferences: dblp |
 | Shujia Zhou | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1 | 2 | joined across conferences: dblp |
 | Shujun Deng | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
+| Shun Ishiguro | ROSS 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Shun Ishiyama | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Shun Kawabe | DAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Shun Li | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -25024,7 +25076,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stephen King | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Stephen Marshall | FPL 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Stephen Meier | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
-| Stephen P. Crago | DAC 1, DSD 1 | 2 | joined across conferences: dblp |
 | Stephen P. G. Chappell | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Stephen Pateras | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Stephen S. Yau | ARITH 1, SAC 1 | 2 | joined across conferences: dblp |
@@ -25424,6 +25475,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tomas Potuzak | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Tomasz Bech | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Tomi Korhonen | ISCAS 1, DSD 1 | 2 | joined across conferences: initials |
+| Tomislav Janjusic | SC (Supercomputing) 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Tommaso DeMarco | DATE 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Tommaso Polonelli | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Tommi Mäkeläinen | DAC 1, FPL 1 | 2 | joined across conferences: dblp |
@@ -25645,7 +25697,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | W. Cyrus Proctor | SC (Supercomputing) 1, PyHPC 1 | 2 | joined across conferences: dblp |
 | W. De Rammelaere | DAC 1, ISCAS 1 | 2 | joined across conferences: same name |
 | W. K. Chou | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
-| W. P. Gaudin | PMBS 1, WACCPD 1 | 2 | joined across conferences: dblp |
 | W. Scott Lee | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Wael Dghais | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Wai-Ching Douglas Lam | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
@@ -26812,7 +26863,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Gruber | SEAA 1, SC (Supercomputing) 2 | 1 | joined across conferences: dblp |
 | Tim Carlson | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 1 | joined across conferences: dblp |
 | Todor Stefanov | DATE 2, ISCAS 1 | 1 | joined across conferences: dblp |
-| Tom Conte | ICCAD 1, SC (Supercomputing) 1, HPDC 1 | 1 | joined across conferences: dblp |
 | Veljko M. Milutinovic | FPL 2, SAC 1 | 1 | joined across conferences: dblp |
 | Vincenzo Petrolo | DATE 2, DAC 1 | 1 | joined across conferences: dblp |
 | Volodymyr V. Kindratenko | SC (Supercomputing) 2, Frontiers in Generative AI 1 | 1 | joined across conferences: dblp |
@@ -26834,6 +26884,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alexander Graening | DATE 1, DAC 1 | 1 | joined across conferences: dblp |
 | Amedeo Perazzo | SC (Supercomputing) 1, XLOOP 1 | 1 | joined across conferences: dblp |
 | Amir Shehata | SC (Supercomputing) 1, Quantum-HPC Software Frameworks 1 | 1 | joined across conferences: dblp |
+| Anand Daga | SC (Supercomputing) 1, NDM 1 | 1 | joined across conferences: dblp |
 | Andrea Cavallaro | ISCAS 1, SAC 1 | 1 | joined across conferences: dblp |
 | Andrea Delgado | ICCAD 1, SC (Supercomputing) 1 | 1 | joined across conferences: same name |
 | Andreas Olofsson | DAC 1, SC (Supercomputing) 1 | 1 | joined across conferences: dblp |
@@ -27051,6 +27102,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ruzica Jevtic | DATE 1, ISCAS 1 | 1 | joined across conferences: dblp |
 | Salem Derisavi | FPL 1, SC (Supercomputing) 1 | 1 | joined across conferences: same name |
 | Sami Yehia | IWLS 1, DAC 1 | 1 | joined across conferences: same name |
+| Sandhya Narayan | SC (Supercomputing) 1, NDM 1 | 1 | joined across conferences: dblp |
 | Sang Hyuk Son | DATE 1, SAC 1 | 1 | joined across conferences: dblp |
 | Sarah A. Harris | FPL 1, SC (Supercomputing) 1 | 1 | joined across conferences: dblp |
 | Sarah Rodenbeck | SC (Supercomputing) 1, HUST 1 | 1 | joined across conferences: dblp |
@@ -27108,6 +27160,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yuriy V. Pershin | DATE 1, ISCAS 1 | 1 | joined across conferences: initials |
 | Zachary S. Tschirhart | SC (Supercomputing) 1, WACCPD 1 | 1 | joined across conferences: initials |
 | Zhang Li | DATE 1, ISCAS 1 | 1 | joined across conferences: dblp |
+| Zhiqi Tao | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 1 | joined across conferences: dblp |
 | Zicheng He | ASP-DAC 1, FPL 1 | 1 | joined across conferences: same name |
 | Anne Matsuura | DATE 4, SC (Supercomputing) 1 | 0 | joined across conferences: dblp |
 | Cathal McCabe | DATE 1, FPL 4 | 0 | joined across conferences: same name |
