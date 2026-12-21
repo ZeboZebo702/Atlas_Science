@@ -1,0 +1,6767 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "vhpc",
+  "short": "VHPC",
+  "name": "Workshop on Virtualization in High-Performance Cloud Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/VHPC_atlas",
+  "site": "https://zebozebo702.github.io/VHPC_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2006,
+   "dates": "August 2006",
+   "place": "Dresden, Germany",
+   "web": "",
+   "programme": false,
+   "host": "europar"
+  },
+  {
+   "n": 2,
+   "year": 2007,
+   "dates": "August 2007",
+   "place": "Rennes, France",
+   "web": "https://doi.org/10.1007/978-3-540-78474-6",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 3,
+   "year": 2008,
+   "dates": "August 2008",
+   "place": "Las Palmas de Gran Canaria, Spain",
+   "web": "https://doi.org/10.1007/978-3-642-00955-6",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 4,
+   "year": 2009,
+   "dates": "August 2009",
+   "place": "Delft, Netherlands",
+   "web": "https://doi.org/10.1007/978-3-642-14122-5",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 5,
+   "year": 2010,
+   "dates": "August 2010",
+   "place": "Ischia, Italy",
+   "web": "https://doi.org/10.1007/978-3-642-21878-1",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 6,
+   "year": 2011,
+   "dates": "August 2011",
+   "place": "Bordeaux, France",
+   "web": "https://doi.org/10.1007/978-3-642-29740-3",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 7,
+   "year": 2012,
+   "dates": "August 2012",
+   "place": "Rhodes, Greece",
+   "web": "https://doi.org/10.1007/978-3-642-36949-0",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 8,
+   "year": 2013,
+   "dates": "November 2013",
+   "place": "Denver, Colorado, USA",
+   "web": "https://doi.org/10.1145/2535800",
+   "programme": true,
+   "host": "sc"
+  },
+  {
+   "n": 9,
+   "year": 2014,
+   "dates": "August 2014",
+   "place": "Porto, Portugal",
+   "web": "https://doi.org/10.1007/978-3-319-14313-2",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 10,
+   "year": 2015,
+   "dates": "August 2015",
+   "place": "Vienna, Austria",
+   "web": "https://doi.org/10.1007/978-3-319-27308-2",
+   "programme": true,
+   "host": "europar"
+  },
+  {
+   "n": 11,
+   "year": 2016,
+   "dates": "June 2016",
+   "place": "Frankfurt, Germany",
+   "web": "https://doi.org/10.1007/978-3-319-46079-6",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 12,
+   "year": 2017,
+   "dates": "June 2017",
+   "place": "Frankfurt, Germany",
+   "web": "https://doi.org/10.1007/978-3-319-67630-2",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 13,
+   "year": 2018,
+   "dates": "June 2018",
+   "place": "Frankfurt, Germany",
+   "web": "https://doi.org/10.1007/978-3-030-02465-9",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 14,
+   "year": 2019,
+   "dates": "June 2019",
+   "place": "Frankfurt, Germany",
+   "web": "https://doi.org/10.1007/978-3-030-34356-9",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 15,
+   "year": 2020,
+   "dates": "June 2020",
+   "place": "online (ISC 2020, Frankfurt, Germany)",
+   "web": "https://doi.org/10.1007/978-3-030-59851-8",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 16,
+   "year": 2021,
+   "dates": "June 2021",
+   "place": "online (ISC 2021, Frankfurt, Germany)",
+   "web": "https://doi.org/10.1007/978-3-030-90539-2",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 17,
+   "year": 2022,
+   "dates": "May 2022",
+   "place": "Hamburg, Germany",
+   "web": "https://doi.org/10.1007/978-3-031-23220-6",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 18,
+   "year": 2023,
+   "dates": "May 2023",
+   "place": "Hamburg, Germany",
+   "web": "https://doi.org/10.1007/978-3-031-40843-4",
+   "programme": true,
+   "host": "isc"
+  },
+  {
+   "n": 19,
+   "year": 2024,
+   "dates": "August 2024",
+   "place": "Madrid, Spain",
+   "web": "https://doi.org/10.1007/978-3-031-90200-0",
+   "programme": true,
+   "host": "europar"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:nectarios-koziris-dblpcexegch",
+   "name": "Nectarios Koziris",
+   "aliases": [],
+   "dblp": [
+    "24/4627"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tommaso-cucinotta-dblpjjxbcce",
+   "name": "Tommaso Cucinotta",
+   "aliases": [],
+   "dblp": [
+    "99/1224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anastassios-nanos-dblpjixbjeb",
+   "name": "Anastassios Nanos",
+   "aliases": [],
+   "dblp": [
+    "98/1941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-pickartz-dblpbcbxdjji",
+   "name": "Simon Pickartz",
+   "aliases": [],
+   "dblp": [
+    "121/3998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-lankes-dblpfhxebgd",
+   "name": "Stefan Lankes",
+   "aliases": [],
+   "dblp": [
+    "57/4163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-abeni-dblpcbxdbha",
+   "name": "Luca Abeni",
+   "aliases": [],
+   "dblp": [
+    "21/3170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-canonico-dblpiexgfhc",
+   "name": "Roberto Canonico",
+   "aliases": [],
+   "dblp": [
+    "84/6572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrien-lebre-dblpcfxgeic",
+   "name": "Adrien Lebre",
+   "aliases": [],
+   "dblp": [
+    "25/6482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimosthenis-masouros-dblpcadxfgcf",
+   "name": "Dimosthenis Masouros",
+   "aliases": [],
+   "dblp": [
+    "203/5625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gianluigi-zanetti-dblpcaxgjde",
+   "name": "Gianluigi Zanetti",
+   "aliases": [],
+   "dblp": [
+    "20/6934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-lettieri-dblpchxeccc",
+   "name": "Giuseppe Lettieri",
+   "aliases": [],
+   "dblp": [
+    "27/4222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:massimo-gaggero-dblpgaxgfgg",
+   "name": "Massimo Gaggero",
+   "aliases": [],
+   "dblp": [
+    "60/6566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-anedda-dblpjaxeiid",
+   "name": "Paolo Anedda",
+   "aliases": [],
+   "dblp": [
+    "90/4883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abdulrahman-azab-dblpcexhffi",
+   "name": "Abdulrahman Azab",
+   "aliases": [],
+   "dblp": [
+    "24/7558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:achilleas-tzenetopoulos-dblpchgxgdai",
+   "name": "Achilleas Tzenetopoulos",
+   "aliases": [],
+   "dblp": [
+    "276/6308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-brinkmann-dblpiexcfae",
+   "name": "André Brinkmann",
+   "aliases": [],
+   "dblp": [
+    "84/2504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angelos-bilas-dblpjgxefhi",
+   "name": "Angelos Bilas",
+   "aliases": [],
+   "dblp": [
+    "96/4578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonello-monti-dblpdhxbcdf",
+   "name": "Antonello Monti",
+   "aliases": [],
+   "dblp": [
+    "37/1235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antony-chazapis-dblpdaxdggh",
+   "name": "Antony Chazapis",
+   "aliases": [],
+   "dblp": [
+    "30/3667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-hudzia-dblpcjxbaej",
+   "name": "Benoit Hudzia",
+   "aliases": [],
+   "dblp": [
+    "29/1049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christine-morin-dblpdcxdchj",
+   "name": "Christine Morin",
+   "aliases": [],
+   "dblp": [
+    "32/3279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-reich-dblpfixge",
+   "name": "Christoph Reich",
+   "aliases": [],
+   "dblp": [
+    "58/64"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-yu-yuan-dblpchgxgddd",
+   "name": "David Yu Yuan",
+   "aliases": [],
+   "dblp": [
+    "276/6333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitrios-soudris-dblpsxdimitriossoudris",
+   "name": "Dimitrios Soudris",
+   "aliases": [],
+   "dblp": [
+    "s/DimitriosSoudris"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduardo-grosclaude-dblpaexfaca",
+   "name": "Eduardo Grosclaude",
+   "aliases": [],
+   "dblp": [
+    "04/5020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-elmroth-dblpdgxcgja",
+   "name": "Erik Elmroth",
+   "aliases": [],
+   "dblp": [
+    "36/2690"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-checconi-dblpdaxgjjc",
+   "name": "Fabio Checconi",
+   "aliases": [],
+   "dblp": [
+    "30/6992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:flavien-quesnel-dblpbcxjdhi",
+   "name": "Flavien Quesnel",
+   "aliases": [],
+   "dblp": [
+    "12/9378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geoffroy-vallee-dblpacxgbie",
+   "name": "Geoffroy Vallée",
+   "aliases": [],
+   "dblp": [
+    "02/6184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgio-ventre-dblpaexbeia",
+   "name": "Giorgio Ventre",
+   "aliases": [],
+   "dblp": [
+    "04/1480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:holger-gantikow-dblpbcfxeebe",
+   "name": "Holger Gantikow",
+   "aliases": [],
+   "dblp": [
+    "125/4414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hwanju-kim-dblpeixdgfj",
+   "name": "Hwanju Kim",
+   "aliases": [],
+   "dblp": [
+    "48/3659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johan-tordsson-dblpadxcfec",
+   "name": "Johan Tordsson",
+   "aliases": [],
+   "dblp": [
+    "03/2542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-rouzaud-cornabas-dblphfxiahh",
+   "name": "Jonathan Rouzaud-Cornabas",
+   "aliases": [],
+   "dblp": [
+    "75/8077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joonwon-lee-dblpcjxdhcd",
+   "name": "Joonwon Lee",
+   "aliases": [],
+   "dblp": [
+    "29/3723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lars-nagel-dblpidxdgbg",
+   "name": "Lars Nagel",
+   "aliases": [],
+   "dblp": [
+    "83/3616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-leonardi-dblpddhxagid",
+   "name": "Luigi Leonardi",
+   "aliases": [],
+   "dblp": [
+    "337/0683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-a-garrido-dblpcahxccfd",
+   "name": "Luis A. Garrido",
+   "aliases": [],
+   "dblp": [
+    "207/2253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcel-kunze-dblpdbxfcdg",
+   "name": "Marcel Kunze",
+   "aliases": [],
+   "dblp": [
+    "31/5236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-leandro-bertogna-dblpcaxfgag",
+   "name": "Mario Leandro Bertogna",
+   "aliases": [],
+   "dblp": [
+    "20/5606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pasquale-di-gennaro-dblpiixebjj",
+   "name": "Pasquale Di Gennaro",
+   "aliases": [],
+   "dblp": [
+    "88/4199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-m-carpenter-dblpfbxhbic",
+   "name": "Paul M. Carpenter",
+   "aliases": [],
+   "dblp": [
+    "51/7182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramy-gad-dblpbfaxgdje",
+   "name": "Ramy Gad",
+   "aliases": [],
+   "dblp": [
+    "150/6394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-bifulco-dblpibxicdj",
+   "name": "Roberto Bifulco",
+   "aliases": [],
+   "dblp": [
+    "81/8239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sotirios-xydis-dblpbjxbdch",
+   "name": "Sotirios Xydis",
+   "aliases": [],
+   "dblp": [
+    "19/1327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefanos-gerangelos-dblpfdxbbcfe",
+   "name": "Stefanos Gerangelos",
+   "aliases": [],
+   "dblp": [
+    "53/11254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-l-scott-dblpifxfffc",
+   "name": "Stephen L. Scott",
+   "aliases": [],
+   "dblp": [
+    "85/5552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stratos-psomadakis-dblpbbxbbbef",
+   "name": "Stratos Psomadakis",
+   "aliases": [],
+   "dblp": [
+    "11/11145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-suss-dblpjixgdjg",
+   "name": "Tim Süß",
+   "aliases": [],
+   "dblp": [
+    "98/6396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vittorio-manetti-dblpijxfcbc",
+   "name": "Vittorio Manetti",
+   "aliases": [],
+   "dblp": [
+    "89/5212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:youngjin-kwon-dblpjexicdj",
+   "name": "Youngjin Kwon",
+   "aliases": [],
+   "dblp": [
+    "94/8239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-zhang-dblpfaxghb",
+   "name": "Yu Zhang",
+   "aliases": [],
+   "dblp": [
+    "50/671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aggelos-ferikoglou-dblpcigxgjcf",
+   "name": "Aggelos Ferikoglou",
+   "aliases": [],
+   "dblp": [
+    "286/6925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aidan-shribman-dblpbcfxigff",
+   "name": "Aidan Shribman",
+   "aliases": [],
+   "dblp": [
+    "125/8655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aimilios-tsalapatis-dblpcdexdjjd",
+   "name": "Aimilios Tsalapatis",
+   "aliases": [],
+   "dblp": [
+    "234/3993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-wood-dblpgjxebeb",
+   "name": "Alan Wood",
+   "aliases": [],
+   "dblp": [
+    "69/4141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-madonna-dblpbjjxcceh",
+   "name": "Alberto Madonna",
+   "aliases": [],
+   "dblp": [
+    "199/2247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-a-moskovsky-dblpjjxgeeb",
+   "name": "Alexander A. Moskovsky",
+   "aliases": [],
+   "dblp": [
+    "99/6441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-weggerle-dblpefxjije",
+   "name": "Alexander Weggerle",
+   "aliases": [],
+   "dblp": [
+    "45/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anand-ranganathan-dblphdxgdcd",
+   "name": "Anand Ranganathan",
+   "aliases": [],
+   "dblp": [
+    "73/6323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anand-tikotekar-dblpcaxehf",
+   "name": "Anand Tikotekar",
+   "aliases": [],
+   "dblp": [
+    "20/475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-stockmayer-dblpbjdxccjc",
+   "name": "Andreas Stockmayer",
+   "aliases": [],
+   "dblp": [
+    "193/2292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-unterkircher-dblpghxcfcj",
+   "name": "Andreas Unterkircher",
+   "aliases": [],
+   "dblp": [
+    "67/2529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-younge-dblpcdaxdicg",
+   "name": "Andrew Younge",
+   "aliases": [],
+   "dblp": [
+    "230/3826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonino-artale-dblpcgcxagbf",
+   "name": "Antonino Artale",
+   "aliases": [],
+   "dblp": [
+    "262/0615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-cuomo-dblpjexjije",
+   "name": "Antonio Cuomo",
+   "aliases": [],
+   "dblp": [
+    "94/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-j-pena-dblpjbxicdj",
+   "name": "Antonio J. Peña",
+   "aliases": [],
+   "dblp": [
+    "91/8239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aphrodite-tzomaka-dblpdagxehdc",
+   "name": "Aphrodite Tzomaka",
+   "aliases": [],
+   "dblp": [
+    "306/4732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:argyris-kokkinis-dblpdagxehha",
+   "name": "Argyris Kokkinis",
+   "aliases": [],
+   "dblp": [
+    "306/4770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armando-de-giusti-dblpehxeefj",
+   "name": "Armando De Giusti",
+   "aliases": [],
+   "dblp": [
+    "47/4459"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:artem-y-pervin-dblpafxfbcc",
+   "name": "Artem Y. Pervin",
+   "aliases": [],
+   "dblp": [
+    "05/5122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:artur-baruchi-dblphixjije",
+   "name": "Artur Baruchi",
+   "aliases": [],
+   "dblp": [
+    "78/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balazs-pinczel-dblpbfaxhief",
+   "name": "Balázs Pinczel",
+   "aliases": [],
+   "dblp": [
+    "150/7845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bob-melander-dblpbjxcjeb",
+   "name": "Bob Melander",
+   "aliases": [],
+   "dblp": [
+    "19/2941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-a-coghlan-dblpidxfeei",
+   "name": "Brian A. Coghlan",
+   "aliases": [],
+   "dblp": [
+    "83/5448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruce-j-walker-dblphgxifa",
+   "name": "Bruce J. Walker",
+   "aliases": [],
+   "dblp": [
+    "76/850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlo-vitucci-dblpcabxchhc",
+   "name": "Carlo Vitucci",
+   "aliases": [],
+   "dblp": [
+    "201/2772"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlos-fernandez-dblpcfxbbga",
+   "name": "Carlos Fernández",
+   "aliases": [],
+   "dblp": [
+    "25/1160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changdae-kim-dblpcgxjhjgyb",
+   "name": "Changdae Kim",
+   "aliases": [],
+   "dblp": [
+    "26/9796-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-sadler-dblpejxgffa",
+   "name": "Chris Sadler",
+   "aliases": [],
+   "dblp": [
+    "49/6550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-baun-dblpaixhafj",
+   "name": "Christian Baun",
+   "aliases": [],
+   "dblp": [
+    "08/7059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-engelmann-dblphbxefbe",
+   "name": "Christian Engelmann",
+   "aliases": [],
+   "dblp": [
+    "71/4514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-himpel-dblpgcxjije",
+   "name": "Christian Himpel",
+   "aliases": [],
+   "dblp": [
+    "62/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-perez-dblpddhxaicj",
+   "name": "Christian Perez",
+   "aliases": [],
+   "dblp": [
+    "337/0829"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-pinto-dblphjxidga",
+   "name": "Christian Pinto",
+   "aliases": [],
+   "dblp": [
+    "79/8360"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-toinard-dblpifxbdej",
+   "name": "Christian Toinard",
+   "aliases": [],
+   "dblp": [
+    "85/1349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christophe-lillo-dblpdffxcjdb",
+   "name": "Christophe Lillo",
+   "aliases": [],
+   "dblp": [
+    "355/2931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christos-kozanitis-dblpjixihe",
+   "name": "Christos Kozanitis",
+   "aliases": [],
+   "dblp": [
+    "98/874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christos-papakostopoulos-dblpdagxegda",
+   "name": "Christos Papakostopoulos",
+   "aliases": [],
+   "dblp": [
+    "306/4630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristian-ruiz-dblpbegxgegb",
+   "name": "Cristian Ruiz",
+   "aliases": [],
+   "dblp": [
+    "146/6461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cesar-a-f-de-rose-dblpjfxfbjj",
+   "name": "César A. F. De Rose",
+   "aliases": [],
+   "dblp": [
+    "95/5199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-espling-dblpbcbxfghe",
+   "name": "Daniel Espling",
+   "aliases": [],
+   "dblp": [
+    "121/5674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-tapiador-dblpfjxfjbc",
+   "name": "Daniel Tapiador",
+   "aliases": [],
+   "dblp": [
+    "59/5912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-terpstra-dblpgaxbdej",
+   "name": "Daniel Terpstra",
+   "aliases": [],
+   "dblp": [
+    "60/1349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dario-faggioli-dblpgbxhabd",
+   "name": "Dario Faggioli",
+   "aliases": [],
+   "dblp": [
+    "61/7013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-riddoch-dblpfcxbedd",
+   "name": "David Riddoch",
+   "aliases": [],
+   "dblp": [
+    "52/1433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-bottalico-dblpeixbaedg",
+   "name": "Davide Bottalico",
+   "aliases": [],
+   "dblp": [
+    "48/10436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dean-m-tullsen-dblptxdeanmtullsen",
+   "name": "Dean M. Tullsen",
+   "aliases": [],
+   "dblp": [
+    "t/DeanMTullsen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dennis-hoppe-dblpeixbaeea",
+   "name": "Dennis Hoppe",
+   "aliases": [],
+   "dblp": [
+    "48/10440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dhaval-giani-dblpicxjije",
+   "name": "Dhaval Giani",
+   "aliases": [],
+   "dblp": [
+    "82/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitar-shiyachki-dblpjgxdfce",
+   "name": "Dimitar Shiyachki",
+   "aliases": [],
+   "dblp": [
+    "96/3524"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitrios-danopoulos-dblpcchxigga",
+   "name": "Dimitrios Danopoulos",
+   "aliases": [],
+   "dblp": [
+    "227/8660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-aragiorgis-dblpiixbbbee",
+   "name": "Dimitris Aragiorgis",
+   "aliases": [],
+   "dblp": [
+    "88/11144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:django-armstrong-dblphbxhfic",
+   "name": "Django Armstrong",
+   "aliases": [],
+   "dblp": [
+    "71/7582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:e-lefebvre-dblpahxebja",
+   "name": "E. Lefebvre",
+   "aliases": [],
+   "dblp": [
+    "07/4190"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edson-t-midorikawa-dblpdbxcgac",
+   "name": "Edson T. Midorikawa",
+   "aliases": [],
+   "dblp": [
+    "31/2602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduardo-huedo-dblpbfxebac",
+   "name": "Eduardo Huedo",
+   "aliases": [],
+   "dblp": [
+    "15/4102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elisavet-kozyri-dblpghxbbbee",
+   "name": "Elisavet Kozyri",
+   "aliases": [],
+   "dblp": [
+    "67/11144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emilio-luque-dblpjcxejec",
+   "name": "Emilio Luque",
+   "aliases": [],
+   "dblp": [
+    "92/4942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuel-jeanvoine-dblphjxdjga",
+   "name": "Emmanuel Jeanvoine",
+   "aliases": [],
+   "dblp": [
+    "79/3960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrico-de-maio-dblpbhdxagdb",
+   "name": "Enrico De Maio",
+   "aliases": [],
+   "dblp": [
+    "173/0631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrique-s-quintana-orti-dblpchxhig",
+   "name": "Enrique S. Quintana-Ortí",
+   "aliases": [],
+   "dblp": [
+    "27/786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-madelaine-dblpbdxhje",
+   "name": "Eric Madelaine",
+   "aliases": [],
+   "dblp": [
+    "13/794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-meek-dblpgfxbbbee",
+   "name": "Eric Meek",
+   "aliases": [],
+   "dblp": [
+    "65/11144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-pascolo-dblpbfbxidba",
+   "name": "Eric Pascolo",
+   "aliases": [],
+   "dblp": [
+    "151/8310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:esteban-freire-dblpiixicdj",
+   "name": "Esteban Freire",
+   "aliases": [],
+   "dblp": [
+    "88/8239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:euiseong-seo-dblpfjxehfd",
+   "name": "Euiseong Seo",
+   "aliases": [],
+   "dblp": [
+    "59/4753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evangelos-apostolakis-dblpdagxeihd",
+   "name": "Evangelos Apostolakis",
+   "aliases": [],
+   "dblp": [
+    "306/4873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabien-hermenier-dblpjaxefjb",
+   "name": "Fabien Hermenier",
+   "aliases": [],
+   "dblp": [
+    "90/4591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-silla-dblphfxdbhi",
+   "name": "Federico Silla",
+   "aliases": [],
+   "dblp": [
+    "75/3178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felipe-a-cruz-dblphbxgffi",
+   "name": "Felipe A. Cruz",
+   "aliases": [],
+   "dblp": [
+    "71/6558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felipe-franciosi-dblpdixffhh",
+   "name": "Felipe Franciosi",
+   "aliases": [],
+   "dblp": [
+    "38/5577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felipe-g-grazziotin-dblpdacxbabc",
+   "name": "Felipe G. Grazziotin",
+   "aliases": [],
+   "dblp": [
+    "302/1012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filippo-storniolo-dblpdffxcaji",
+   "name": "Filippo Storniolo",
+   "aliases": [],
+   "dblp": [
+    "355/2098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:folker-schamel-dblpbfhxhhja",
+   "name": "Folker Schamel",
+   "aliases": [],
+   "dblp": [
+    "157/7790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fotis-nikolaidis-dblpccexbfbc",
+   "name": "Fotis Nikolaidis",
+   "aliases": [],
+   "dblp": [
+    "224/1512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francisco-d-igual-dblpiixfab",
+   "name": "Francisco D. Igual",
+   "aliases": [],
+   "dblp": [
+    "88/501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francisco-lopez-luro-dblphgxfgej",
+   "name": "Francisco López Luro",
+   "aliases": [],
+   "dblp": [
+    "76/5649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-diakhate-dblpfdxbfdf",
+   "name": "François Diakhaté",
+   "aliases": [],
+   "dblp": [
+    "53/1535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fredrik-svensson-dblpcaxiji",
+   "name": "Fredrik Svensson",
+   "aliases": [],
+   "dblp": [
+    "20/898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriele-ara-dblpcfexhhhh",
+   "name": "Gabriele Ara",
+   "aliases": [],
+   "dblp": [
+    "254/7777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaurav-dhiman-dblpjbxfhdcyb",
+   "name": "Gaurav Dhiman",
+   "aliases": [],
+   "dblp": [
+    "91/5732-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-zervas-dblpigxeiag",
+   "name": "George Zervas",
+   "aliases": [],
+   "dblp": [
+    "86/4806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-i-goumas-dblphexdceg",
+   "name": "Georgios I. Goumas",
+   "aliases": [],
+   "dblp": [
+    "74/3246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giacomo-pellicci-dblpddhxagga",
+   "name": "Giacomo Pellicci",
+   "aliases": [],
+   "dblp": [
+    "337/0660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giovanni-battista-barone-dblpabxgjih",
+   "name": "Giovanni Battista Barone",
+   "aliases": [],
+   "dblp": [
+    "01/6987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppa-muscianisi-dblpcfexhhej",
+   "name": "Giuseppa Muscianisi",
+   "aliases": [],
+   "dblp": [
+    "254/7749"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-fiameni-dblpjgxbaaac",
+   "name": "Giuseppe Fiameni",
+   "aliases": [],
+   "dblp": [
+    "96/10002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:greg-law-dblpeaxbjhf",
+   "name": "Greg Law",
+   "aliases": [],
+   "dblp": [
+    "40/1975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guido-barzini-dblpgexcge",
+   "name": "Guido Barzini",
+   "aliases": [],
+   "dblp": [
+    "64/264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harald-gustafsson-dblpaaxdfbi",
+   "name": "Harald Gustafsson",
+   "aliases": [],
+   "dblp": [
+    "00/3518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hareesh-puthalath-dblpiexjije",
+   "name": "Hareesh Puthalath",
+   "aliases": [],
+   "dblp": [
+    "84/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hari-sivaraman-dblpiexjc",
+   "name": "Hari Sivaraman",
+   "aliases": [],
+   "dblp": [
+    "84/92"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heeseung-jo-dblpaixfbbd",
+   "name": "Heeseung Jo",
+   "aliases": [],
+   "dblp": [
+    "08/5113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:herve-jourdren-dblpccxggji",
+   "name": "Hervé Jourdren",
+   "aliases": [],
+   "dblp": [
+    "22/6698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hideki-okita-dblpajxjijf",
+   "name": "Hideki Okita",
+   "aliases": [],
+   "dblp": [
+    "09/9895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hitoshi-ueno-dblpijxcgfi",
+   "name": "Hitoshi Ueno",
+   "aliases": [],
+   "dblp": [
+    "89/2658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-ong-dblpcaxeiae",
+   "name": "Hong Ong",
+   "aliases": [],
+   "dblp": [
+    "20/4804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:havard-k-f-bjerke-dblpggxffgh",
+   "name": "Håvard K. F. Bjerke",
+   "aliases": [],
+   "dblp": [
+    "66/5567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ignacio-blanquer-dblpafxjbi",
+   "name": "Ignacio Blanquer",
+   "aliases": [],
+   "dblp": [
+    "05/918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ignacio-martin-llorente-dblpmximartinllorente",
+   "name": "Ignacio Martín Llorente",
+   "aliases": [],
+   "dblp": [
+    "m/IMartinLlorente"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-oroutzoglou-dblpcggxcejf",
+   "name": "Ioannis Oroutzoglou",
+   "aliases": [],
+   "dblp": [
+    "266/2495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irfan-habib-dblpbaxdgje",
+   "name": "Irfan Habib",
+   "aliases": [],
+   "dblp": [
+    "10/3694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isabelle-m-demeure-dblpdxisabellemdemeure",
+   "name": "Isabelle M. Demeure",
+   "aliases": [],
+   "dblp": [
+    "d/IsabelleMDemeure"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivona-brandic-dblphbxcbdg",
+   "name": "Ivona Brandic",
+   "aliases": [],
+   "dblp": [
+    "71/2136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-damian-segrelles-quilis-dblpbccxedaf",
+   "name": "J. Damian Segrelles Quilis",
+   "aliases": [],
+   "dblp": [
+    "122/4305"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jack-j-dongarra-dblpdxjackdongarra",
+   "name": "Jack J. Dongarra",
+   "aliases": [],
+   "dblp": [
+    "d/JackDongarra"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-bower-dblpbghxabce",
+   "name": "Jacob Bower",
+   "aliases": [],
+   "dblp": [
+    "167/0124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaehyuk-huh-dblpidxfcea",
+   "name": "Jaehyuk Huh",
+   "aliases": [],
+   "dblp": [
+    "83/5240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaeung-han-dblpfaxjije",
+   "name": "Jaeung Han",
+   "aliases": [],
+   "dblp": [
+    "50/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-erik-mangs-dblphixchh",
+   "name": "Jan-Erik Mångs",
+   "aliases": [],
+   "dblp": [
+    "78/277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jarle-bjorgeengen-dblpbefxbjeb",
+   "name": "Jarle Bjørgeengen",
+   "aliases": [],
+   "dblp": [
+    "145/1941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-fontan-dblpajxfj",
+   "name": "Javier Fontán",
+   "aliases": [],
+   "dblp": [
+    "09/59"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-lopez-cacheiro-dblpiaxhjhd",
+   "name": "Javier López Cacheiro",
+   "aliases": [],
+   "dblp": [
+    "80/7973"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jay-f-lofstead-dblpdexgicd",
+   "name": "Jay F. Lofstead",
+   "aliases": [],
+   "dblp": [
+    "34/6823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-paulo-orengo-dblpejxbfdg",
+   "name": "Jean Paulo Orengo",
+   "aliases": [],
+   "dblp": [
+    "49/1536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-s-vetter-dblpbdxfcia",
+   "name": "Jeffrey S. Vetter",
+   "aliases": [],
+   "dblp": [
+    "13/5280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jens-breitbart-dblpdjxhedg",
+   "name": "Jens Breitbart",
+   "aliases": [],
+   "dblp": [
+    "39/7436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeongseob-ahn-dblpacxjbbi",
+   "name": "Jeongseob Ahn",
+   "aliases": [],
+   "dblp": [
+    "02/9118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerry-jiang-dblpbifxecfh",
+   "name": "Jerry Jiang",
+   "aliases": [],
+   "dblp": [
+    "185/4257"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-lin-li-dblpbfxbdb",
+   "name": "Jian-Lin Li",
+   "aliases": [],
+   "dblp": [
+    "15/131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johan-kolhi-dblpcaxjijf",
+   "name": "Johan Kölhi",
+   "aliases": [],
+   "dblp": [
+    "20/9895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-goodacre-dblpbixehac",
+   "name": "John Goodacre",
+   "aliases": [],
+   "dblp": [
+    "18/4702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-walsh-dblpgcxdhecyb",
+   "name": "John Walsh",
+   "aliases": [],
+   "dblp": [
+    "62/3742-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-baude-dblpcahxcccj",
+   "name": "Jonas Baude",
+   "aliases": [],
+   "dblp": [
+    "207/2229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonatan-baumgartner-dblpdffxciie",
+   "name": "Jonatan Baumgartner",
+   "aliases": [],
+   "dblp": [
+    "355/2884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-dukes-dblpcdxghid",
+   "name": "Jonathan Dukes",
+   "aliases": [],
+   "dblp": [
+    "23/6783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-klimt-dblpcbixbccg",
+   "name": "Jonathan Klimt",
+   "aliases": [],
+   "dblp": [
+    "218/1226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josh-simons-dblpgdxeiab",
+   "name": "Josh Simons",
+   "aliases": [],
+   "dblp": [
+    "63/4801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-baker-dblpcdaxdija",
+   "name": "Joshua Baker",
+   "aliases": [],
+   "dblp": [
+    "230/3890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-duato-dblphgxchgg",
+   "name": "José Duato",
+   "aliases": [],
+   "dblp": [
+    "76/2766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeremy-briffaut-dblpicxejea",
+   "name": "Jérémy Briffaut",
+   "aliases": [],
+   "dblp": [
+    "82/4940"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerome-gallard-dblpdexeccg",
+   "name": "Jérôme Gallard",
+   "aliases": [],
+   "dblp": [
+    "34/4226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karim-djemame-dblpdbxfih",
+   "name": "Karim Djemame",
+   "aliases": [],
+   "dblp": [
+    "31/587"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-ake-persson-dblpbhxjijf",
+   "name": "Karl-Åke Persson",
+   "aliases": [],
+   "dblp": [
+    "17/9895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuhiko-mizuno-dblpjixjije",
+   "name": "Kazuhiko Mizuno",
+   "aliases": [],
+   "dblp": [
+    "98/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kean-mariotti-dblpbjjxcdbh",
+   "name": "Kean Mariotti",
+   "aliases": [],
+   "dblp": [
+    "199/2317"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keitaro-uehara-dblpiixfffb",
+   "name": "Keitaro Uehara",
+   "aliases": [],
+   "dblp": [
+    "88/5551"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ken-naono-dblpjaxbejh",
+   "name": "Ken Naono",
+   "aliases": [],
+   "dblp": [
+    "90/1497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kerstin-hofer-dblpdagxeiea",
+   "name": "Kerstin Hofer",
+   "aliases": [],
+   "dblp": [
+    "306/4840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kieran-mansley-dblpfcxdiig",
+   "name": "Kieran Mansley",
+   "aliases": [],
+   "dblp": [
+    "52/3886"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-papazafeiropoulos-dblpcadxaief",
+   "name": "Konstantinos Papazafeiropoulos",
+   "aliases": [],
+   "dblp": [
+    "203/0845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-stavrakakis-dblpdagxeghh",
+   "name": "Konstantinos Stavrakakis",
+   "aliases": [],
+   "dblp": [
+    "306/4677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kostas-siozios-dblpsxksiozios",
+   "name": "Kostas Siozios",
+   "aliases": [],
+   "dblp": [
+    "s/KSiozios"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kostis-nikas-dblpchgxgdbb",
+   "name": "Kostis Nikas",
+   "aliases": [],
+   "dblp": [
+    "276/6311"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lan-vu-dblpbbhxicbe",
+   "name": "Lan Vu",
+   "aliases": [],
+   "dblp": [
+    "117/8214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-zhong-dblphaxdeiiyi",
+   "name": "Li Zhong",
+   "aliases": [],
+   "dblp": [
+    "70/3488-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liuyi-eric-zhang-dblpbbhxafgg",
+   "name": "Liuyi Eric Zhang",
+   "aliases": [],
+   "dblp": [
+    "117/0566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lizhe-wang-dblpwxlizhewang",
+   "name": "Lizhe Wang",
+   "aliases": [],
+   "dblp": [
+    "w/LizheWang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-pireddu-dblpgfxghbd",
+   "name": "Luca Pireddu",
+   "aliases": [],
+   "dblp": [
+    "65/6713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucas-benedicic-dblpbbhxegga",
+   "name": "Lucas Benedicic",
+   "aliases": [],
+   "dblp": [
+    "117/4660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucas-nussbaum-dblpbaxehdg",
+   "name": "Lucas Nussbaum",
+   "aliases": [],
+   "dblp": [
+    "10/4736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-pannocchi-dblpcacxhgjg",
+   "name": "Luigi Pannocchi",
+   "aliases": [],
+   "dblp": [
+    "202/7696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-rizzo-dblpchxdcjh",
+   "name": "Luigi Rizzo",
+   "aliases": [],
+   "dblp": [
+    "27/3297"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luisa-carracciuolo-dblphcxeade",
+   "name": "Luisa Carracciuolo",
+   "aliases": [],
+   "dblp": [
+    "72/4034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-razik-dblpbhhxabjb",
+   "name": "Lukas Razik",
+   "aliases": [],
+   "dblp": [
+    "177/0191"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manolis-katsaragakis-dblpcebxajba",
+   "name": "Manolis Katsaragakis",
+   "aliases": [],
+   "dblp": [
+    "241/0910"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manolis-marazakis-dblpjaxdhae",
+   "name": "Manolis Marazakis",
+   "aliases": [],
+   "dblp": [
+    "90/3704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-rodriguez-dblpifxeghj",
+   "name": "Manuel Rodríguez",
+   "aliases": [],
+   "dblp": [
+    "85/4679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-stein-dblpifxicdj",
+   "name": "Manuel Stein",
+   "aliases": [],
+   "dblp": [
+    "85/8239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-perache-dblpjgxgiab",
+   "name": "Marc Pérache",
+   "aliases": [],
+   "dblp": [
+    "96/6801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcelo-r-naiouf-dblpejxeehj",
+   "name": "Marcelo R. Naiouf",
+   "aliases": [],
+   "dblp": [
+    "49/4479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcin-pospieszny-dblpeaxbajfd",
+   "name": "Marcin Pospieszny",
+   "aliases": [],
+   "dblp": [
+    "40/10953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-enrico-piras-dblpcbaxjdff",
+   "name": "Marco Enrico Piras",
+   "aliases": [],
+   "dblp": [
+    "210/9355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-haberle-dblpcdjxfbff",
+   "name": "Marco Häberle",
+   "aliases": [],
+   "dblp": [
+    "239/5155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-moro-dblpijxjgcg",
+   "name": "Marco Moro",
+   "aliases": [],
+   "dblp": [
+    "89/9626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marek-kasztelnik-dblpdhxdbhb",
+   "name": "Marek Kasztelnik",
+   "aliases": [],
+   "dblp": [
+    "37/3171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marian-bubak-dblpiixdgd",
+   "name": "Marian Bubak",
+   "aliases": [],
+   "dblp": [
+    "88/363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martial-michel-dblpfdxgche",
+   "name": "Martial Michel",
+   "aliases": [],
+   "dblp": [
+    "53/6274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-j-kollingbaum-dblpeaxgadc",
+   "name": "Martin J. Kollingbaum",
+   "aliases": [],
+   "dblp": [
+    "40/6032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-knahl-dblpeaxcedc",
+   "name": "Martin Knahl",
+   "aliases": [],
+   "dblp": [
+    "40/2432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masahiro-yoshizawa-dblpgexjije",
+   "name": "Masahiro Yoshizawa",
+   "aliases": [],
+   "dblp": [
+    "64/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:massimiliano-rak-dblpjaxgeii",
+   "name": "Massimiliano Rak",
+   "aliases": [],
+   "dblp": [
+    "90/6488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-werner-dblpafxjjgyb",
+   "name": "Matthias Werner",
+   "aliases": [],
+   "dblp": [
+    "05/996-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mauro-storch-dblpfhxciga",
+   "name": "Mauro Storch",
+   "aliases": [],
+   "dblp": [
+    "57/2860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-menth-dblpiaxcjie",
+   "name": "Michael Menth",
+   "aliases": [],
+   "dblp": [
+    "80/2984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-mercier-dblpbfhxdifg",
+   "name": "Michael Mercier",
+   "aliases": [],
+   "dblp": [
+    "157/3856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michalis-rozis-dblpcahxccga",
+   "name": "Michalis Rozis",
+   "aliases": [],
+   "dblp": [
+    "207/2260"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mladen-a-vouk-dblpvxmladenavouk",
+   "name": "Mladen A. Vouk",
+   "aliases": [],
+   "dblp": [
+    "v/MladenAVouk"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:murali-krishna-srinivasan-dblpddhxahhf",
+   "name": "Murali Krishna Srinivasan",
+   "aliases": [],
+   "dblp": [
+    "337/0775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-l-clarke-dblphhxbjih",
+   "name": "Nathan L. Clarke",
+   "aliases": [],
+   "dblp": [
+    "77/1987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naweiluo-zhou-dblpbifxhfdb",
+   "name": "Naweiluo Zhou",
+   "aliases": [],
+   "dblp": [
+    "185/7531"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neil-turton-dblpjgxhjc",
+   "name": "Neil Turton",
+   "aliases": [],
+   "dblp": [
+    "96/792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nesime-tatbul-dblptxnesimetatbul",
+   "name": "Nesime Tatbul",
+   "aliases": [],
+   "dblp": [
+    "t/NesimeTatbul"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicholas-burnett-dblpcfexhiag",
+   "name": "Nicholas Burnett",
+   "aliases": [],
+   "dblp": [
+    "254/7806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikela-papadopoulou-dblpbhaxcbjd",
+   "name": "Nikela Papadopoulou",
+   "aliases": [],
+   "dblp": [
+    "170/2193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikhil-bhatia-dblphcxbjje",
+   "name": "Nikhil Bhatia",
+   "aliases": [],
+   "dblp": [
+    "72/1994"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niklas-eiling-dblpbihxahjc",
+   "name": "Niklas Eiling",
+   "aliases": [],
+   "dblp": [
+    "187/0792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikos-nikoleris-dblpbcxbaddc",
+   "name": "Nikos Nikoleris",
+   "aliases": [],
+   "dblp": [
+    "12/10332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikos-parlavantzas-dblphdxfebc",
+   "name": "Nikos Parlavantzas",
+   "aliases": [],
+   "dblp": [
+    "73/5412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-pernet-dblpagxdbbj",
+   "name": "Olivier Pernet",
+   "aliases": [],
+   "dblp": [
+    "06/3119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:orestis-lagkas-nikolos-dblpcfdxbcgd",
+   "name": "Orestis Lagkas Nikolos",
+   "aliases": [],
+   "dblp": [
+    "253/1263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panos-k-koutsovasilis-dblpbhjxhjeh",
+   "name": "Panos K. Koutsovasilis",
+   "aliases": [],
+   "dblp": [
+    "179/7947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pascal-gallard-dblpcjxcgb",
+   "name": "Pascal Gallard",
+   "aliases": [],
+   "dblp": [
+    "29/261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pasquale-di-rienzo-dblpbhdxagge",
+   "name": "Pasquale Di Rienzo",
+   "aliases": [],
+   "dblp": [
+    "173/0664"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-dreher-dblpahxjaej",
+   "name": "Patrick Dreher",
+   "aliases": [],
+   "dblp": [
+    "07/9049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrizio-dazzi-dblpdxpatriziodazzi",
+   "name": "Patrizio Dazzi",
+   "aliases": [],
+   "dblp": [
+    "d/PatrizioDazzi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavlos-kranas-dblpbbhxiaid",
+   "name": "Pavlos Kranas",
+   "aliases": [],
+   "dblp": [
+    "117/8083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-velho-dblpafxcgcd",
+   "name": "Pedro Velho",
+   "aliases": [],
+   "dblp": [
+    "05/2623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-schulthess-dblpsxpeterschulthess",
+   "name": "Peter Schulthess",
+   "aliases": [],
+   "dblp": [
+    "s/PeterSchulthess"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-toft-dblpdfxgfbi",
+   "name": "Peter Toft",
+   "aliases": [],
+   "dblp": [
+    "35/6518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-troger-dblpggxefid",
+   "name": "Peter Tröger",
+   "aliases": [],
+   "dblp": [
+    "66/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petter-svard-dblpcgxiddb",
+   "name": "Petter Svärd",
+   "aliases": [],
+   "dblp": [
+    "26/8331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-jacquot-dblpddhxagde",
+   "name": "Pierre Jacquot",
+   "aliases": [],
+   "dblp": [
+    "337/0634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-olivier-dblpjhxjiai",
+   "name": "Pierre Olivier",
+   "aliases": [],
+   "dblp": [
+    "97/9808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:piotr-luszczek-dblpjaxebhf",
+   "name": "Piotr Luszczek",
+   "aliases": [],
+   "dblp": [
+    "90/4175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-matray-dblpgaxfife",
+   "name": "Péter Mátray",
+   "aliases": [],
+   "dblp": [
+    "60/5854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radostin-stoyanov-dblpcdexeaac",
+   "name": "Radostin Stoyanov",
+   "aliases": [],
+   "dblp": [
+    "234/4002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafael-mayo-dblpchcxfigj",
+   "name": "Rafael Mayo",
+   "aliases": [],
+   "dblp": [
+    "272/5869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raid-zuhair-ayoub-dblpjbxhffa",
+   "name": "Raid Zuhair Ayoub",
+   "aliases": [],
+   "dblp": [
+    "91/7550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajiv-nishtala-dblpbdhxcjgh",
+   "name": "Rajiv Nishtala",
+   "aliases": [],
+   "dblp": [
+    "137/2967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-namyst-dblphfxeeed",
+   "name": "Raymond Namyst",
+   "aliases": [],
+   "dblp": [
+    "75/4443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:remo-andreoli-dblpcjdxgcdc",
+   "name": "Remo Andreoli",
+   "aliases": [],
+   "dblp": [
+    "293/6232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:romeo-kienzler-dblpfaxidfe",
+   "name": "Romeo Kienzler",
+   "aliases": [],
+   "dblp": [
+    "50/8354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruben-s-montero-dblpjgxgaga",
+   "name": "Rubén S. Montero",
+   "aliases": [],
+   "dblp": [
+    "96/6060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:remy-bruggmann-dblphaxbbbee",
+   "name": "Rémy Bruggmann",
+   "aliases": [],
+   "dblp": [
+    "70/11144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-kortas-dblpaixbege",
+   "name": "Samuel Kortas",
+   "aliases": [],
+   "dblp": [
+    "08/1464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sangwook-kim-dblpebxfcii",
+   "name": "Sangwook Kim",
+   "aliases": [],
+   "dblp": [
+    "41/5288"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satomi-hasegawa-dblpgaxddfd",
+   "name": "Satomi Hasegawa",
+   "aliases": [],
+   "dblp": [
+    "60/3353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergei-gorlatch-dblpiexfccd",
+   "name": "Sergei Gorlatch",
+   "aliases": [],
+   "dblp": [
+    "84/5223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-diaz-dblpddxcefi",
+   "name": "Sergio Díaz",
+   "aliases": [],
+   "dblp": [
+    "33/2458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-lopez-huguet-dblpcdjxijfh",
+   "name": "Sergio López-Huguet",
+   "aliases": [],
+   "dblp": [
+    "239/8957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seungryoul-maeng-dblpmxseungryoulmaeng",
+   "name": "Seungryoul Maeng",
+   "aliases": [],
+   "dblp": [
+    "m/SeungRyoulMaeng"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sezar-jarrous-holtrup-dblpdagxehgg",
+   "name": "Sezar Jarrous-Holtrup",
+   "aliases": [],
+   "dblp": [
+    "306/4766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shih-wei-li-dblpbiexidca",
+   "name": "Shih-Wei Li",
+   "aliases": [],
+   "dblp": [
+    "184/8320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shirley-moore-dblpcbxeggb",
+   "name": "Shirley Moore",
+   "aliases": [],
+   "dblp": [
+    "21/4661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silvia-fichera-dblpbhaxeaid",
+   "name": "Silvia Fichera",
+   "aliases": [],
+   "dblp": [
+    "170/4083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-pietro-romano-dblpacxefah",
+   "name": "Simon Pietro Romano",
+   "aliases": [],
+   "dblp": [
+    "02/4507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-leo-dblpefxhiag",
+   "name": "Simone Leo",
+   "aliases": [],
+   "dblp": [
+    "45/7806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-manca-dblpgdxfida",
+   "name": "Simone Manca",
+   "aliases": [],
+   "dblp": [
+    "63/5830"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sophia-karagiorgou-dblpidxhfgj",
+   "name": "Sophia Karagiorgou",
+   "aliases": [],
+   "dblp": [
+    "83/7569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sourav-lahiri-dblpdddxifef",
+   "name": "Sourav Lahiri",
+   "aliases": [],
+   "dblp": [
+    "333/8545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srikumar-venugopal-dblpaaxedje",
+   "name": "Srikumar Venugopal",
+   "aliases": [],
+   "dblp": [
+    "00/4394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-hellkvist-dblpeixjije",
+   "name": "Stefan Hellkvist",
+   "aliases": [],
+   "dblp": [
+    "48/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefania-costache-dblpcxstefaniacostacheyc",
+   "name": "Stefania Costache",
+   "aliases": [],
+   "dblp": [
+    "c/StefaniaCostache-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steffen-walter-dblpaaxibffyd",
+   "name": "Steffen Walter",
+   "aliases": [],
+   "dblp": [
+    "00/8155-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-hinselmann-dblpchgxgdci",
+   "name": "Stephan Hinselmann",
+   "aliases": [],
+   "dblp": [
+    "276/6328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-krempel-dblpefxbdhd",
+   "name": "Stephan Krempel",
+   "aliases": [],
+   "dblp": [
+    "45/1373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-childs-dblpebxjhe",
+   "name": "Stephen Childs",
+   "aliases": [],
+   "dblp": [
+    "41/974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-pope-dblpaixgjaj",
+   "name": "Steven Pope",
+   "aliases": [],
+   "dblp": [
+    "08/6909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sverre-jarp-dblpiexjja",
+   "name": "Sverre Jarp",
+   "aliases": [],
+   "dblp": [
+    "84/990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-rumley-dblphbxbijb",
+   "name": "Sébastien Rumley",
+   "aliases": [],
+   "dblp": [
+    "71/1891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tajana-simunic-rosing-dblpsxtajanasimunic",
+   "name": "Tajana Simunic Rosing",
+   "aliases": [],
+   "dblp": [
+    "s/TajanaSimunic"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takahiro-hamanishi-dblpbeixgifa",
+   "name": "Takahiro Hamanishi",
+   "aliases": [],
+   "dblp": [
+    "148/6850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thilo-schmitt-dblpfexjije",
+   "name": "Thilo Schmitt",
+   "aliases": [],
+   "dblp": [
+    "54/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-j-naughton-dblpaexbdee",
+   "name": "Thomas J. Naughton",
+   "aliases": [],
+   "dblp": [
+    "04/1344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiago-ferreto-dblphixdaae",
+   "name": "Tiago Ferreto",
+   "aliases": [],
+   "dblp": [
+    "78/3004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-lindquist-dblpddhxagch",
+   "name": "Tobias Lindquist",
+   "aliases": [],
+   "dblp": [
+    "337/0627"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomohide-hasegawa-dblpadxicea",
+   "name": "Tomohide Hasegawa",
+   "aliases": [],
+   "dblp": [
+    "03/8240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tony-wildish-dblpcaxjjch",
+   "name": "Tony Wildish",
+   "aliases": [],
+   "dblp": [
+    "20/9927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tony-yi-dblpeahxehdd",
+   "name": "Tony Yi",
+   "aliases": [],
+   "dblp": [
+    "407/4733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshiaki-tarui-dblpijxehcc",
+   "name": "Toshiaki Tarui",
+   "aliases": [],
+   "dblp": [
+    "89/4722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uday-kurkure-dblpeexedca",
+   "name": "Uday Kurkure",
+   "aliases": [],
+   "dblp": [
+    "44/4320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:umberto-villano-dblpfhxdceh",
+   "name": "Umberto Villano",
+   "aliases": [],
+   "dblp": [
+    "57/3247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valentina-casola-dblpdaxfijd",
+   "name": "Valentina Casola",
+   "aliases": [],
+   "dblp": [
+    "30/5893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valerio-besozzi-dblpdeaxebic",
+   "name": "Valerio Besozzi",
+   "aliases": [],
+   "dblp": [
+    "340/4182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vamsi-alla-dblpdidxecaf",
+   "name": "Vamsi Alla",
+   "aliases": [],
+   "dblp": [
+    "383/4205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vangelis-koukis-dblpgexfbih",
+   "name": "Vangelis Koukis",
+   "aliases": [],
+   "dblp": [
+    "64/5187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vania-boccia-dblpfexggff",
+   "name": "Vania Boccia",
+   "aliases": [],
+   "dblp": [
+    "54/6655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasileios-kontorinis-dblpgbxhieg",
+   "name": "Vasileios Kontorinis",
+   "aliases": [],
+   "dblp": [
+    "61/7846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-souza-dblpaexbibh",
+   "name": "Victor Souza",
+   "aliases": [],
+   "dblp": [
+    "04/1817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vignesh-chander-dblpeahxehbh",
+   "name": "Vignesh Chander",
+   "aliases": [],
+   "dblp": [
+    "407/4717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-kherbache-dblpbffxejhh",
+   "name": "Vincent Kherbache",
+   "aliases": [],
+   "dblp": [
+    "155/4977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-m-weaver-dblphixdfb",
+   "name": "Vincent M. Weaver",
+   "aliases": [],
+   "dblp": [
+    "78/351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-de-maio-dblpbghxhjbc",
+   "name": "Vincenzo De Maio",
+   "aliases": [],
+   "dblp": [
+    "167/7912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-maffione-dblpbdjxbgje",
+   "name": "Vincenzo Maffione",
+   "aliases": [],
+   "dblp": [
+    "139/1694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xavier-grehant-dblphbxfjfb",
+   "name": "Xavier Grehant",
+   "aliases": [],
+   "dblp": [
+    "71/5951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannis-sfakianakis-dblpbfcxdjei",
+   "name": "Yannis Sfakianakis",
+   "aliases": [],
+   "dblp": [
+    "152/3948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiannis-georgiou-dblpajxdagyc",
+   "name": "Yiannis Georgiou",
+   "aliases": [],
+   "dblp": [
+    "09/306-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiannis-gkoufas-dblpegxbaahb",
+   "name": "Yiannis Gkoufas",
+   "aliases": [],
+   "dblp": [
+    "46/10071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yining-zhao-dblpbdxjijf",
+   "name": "Yining Zhao",
+   "aliases": [],
+   "dblp": [
+    "13/9895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:young-ri-choi-dblpaexgged",
+   "name": "Young-ri Choi",
+   "aliases": [],
+   "dblp": [
+    "04/6643"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yusuke-tanimura-dblpbcxfhhj",
+   "name": "Yusuke Tanimura",
+   "aliases": [],
+   "dblp": [
+    "12/5779"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alvaro-simon-dblpbcexbijf",
+   "name": "Álvaro Simón",
+   "aliases": [],
+   "dblp": [
+    "124/1895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "vhpc2007:000",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Virtualization Techniques in Network Emulation Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roberto-canonico-dblpiexgfhc",
+     "as_printed": "Roberto Canonico"
+    },
+    {
+     "id": "name:pasquale-di-gennaro-dblpiixebjj",
+     "as_printed": "Pasquale Di Gennaro"
+    },
+    {
+     "id": "name:vittorio-manetti-dblpijxfcbc",
+     "as_printed": "Vittorio Manetti"
+    },
+    {
+     "id": "name:giorgio-ventre-dblpaexbeia",
+     "as_printed": "Giorgio Ventre"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:001",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "SOA Based Control Plane for Virtual Clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paolo-anedda-dblpjaxeiid",
+     "as_printed": "Paolo Anedda"
+    },
+    {
+     "id": "name:simone-manca-dblpgdxfida",
+     "as_printed": "Simone Manca"
+    },
+    {
+     "id": "name:massimo-gaggero-dblpgaxgfgg",
+     "as_printed": "Massimo Gaggero"
+    },
+    {
+     "id": "name:gianluigi-zanetti-dblpcaxgjde",
+     "as_printed": "Gianluigi Zanetti"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:002",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Grid Virtual Laboratory Architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eduardo-grosclaude-dblpaexfaca",
+     "as_printed": "Eduardo Grosclaude"
+    },
+    {
+     "id": "name:francisco-lopez-luro-dblphgxfgej",
+     "as_printed": "Francisco López Luro"
+    },
+    {
+     "id": "name:mario-leandro-bertogna-dblpcaxfgag",
+     "as_printed": "Mario Leandro Bertogna"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:003",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Information Service of Virtual Machine Pool for Grid Computing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marcel-kunze-dblpdbxfcdg",
+     "as_printed": "Marcel Kunze"
+    },
+    {
+     "id": "name:lizhe-wang-dblpwxlizhewang",
+     "as_printed": "Lizhe Wang"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:004",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Virtual Cluster Management with Xen",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nikhil-bhatia-dblphcxbjje",
+     "as_printed": "Nikhil Bhatia"
+    },
+    {
+     "id": "name:jeffrey-s-vetter-dblpbdxfcia",
+     "as_printed": "Jeffrey S. Vetter"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:005",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Deploying and Managing Xen Sites with XSM",
+   "session": "",
+   "people": [
+    {
+     "id": "name:felipe-franciosi-dblpdixffhh",
+     "as_printed": "Felipe Franciosi"
+    },
+    {
+     "id": "name:jean-paulo-orengo-dblpejxbfdg",
+     "as_printed": "Jean Paulo Orengo"
+    },
+    {
+     "id": "name:mauro-storch-dblpfhxciga",
+     "as_printed": "Mauro Storch"
+    },
+    {
+     "id": "name:felipe-g-grazziotin-dblpdacxbabc",
+     "as_printed": "Felipe G. Grazziotin"
+    },
+    {
+     "id": "name:tiago-ferreto-dblphixdaae",
+     "as_printed": "Tiago Ferreto"
+    },
+    {
+     "id": "name:cesar-a-f-de-rose-dblpjfxfbjj",
+     "as_printed": "César A. F. De Rose"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:006",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Xen Management with SmartFrog",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xavier-grehant-dblphbxfjfb",
+     "as_printed": "Xavier Grehant"
+    },
+    {
+     "id": "name:olivier-pernet-dblpagxdbbj",
+     "as_printed": "Olivier Pernet"
+    },
+    {
+     "id": "name:sverre-jarp-dblpiexjja",
+     "as_printed": "Sverre Jarp"
+    },
+    {
+     "id": "name:isabelle-m-demeure-dblpdxisabellemdemeure",
+     "as_printed": "Isabelle M. Demeure"
+    },
+    {
+     "id": "name:peter-toft-dblpdfxgfbi",
+     "as_printed": "Peter Toft"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:007",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Integrating Xen with the Quattor Fabric Management System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-childs-dblpebxjhe",
+     "as_printed": "Stephen Childs"
+    },
+    {
+     "id": "name:brian-a-coghlan-dblpidxfeei",
+     "as_printed": "Brian A. Coghlan"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2007:008",
+   "edition": 2,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Getting 10 Gb/s from Xen: Safe and Fast Device Access from Unprivileged Domains",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kieran-mansley-dblpfcxdiig",
+     "as_printed": "Kieran Mansley"
+    },
+    {
+     "id": "name:greg-law-dblpeaxbjhf",
+     "as_printed": "Greg Law"
+    },
+    {
+     "id": "name:david-riddoch-dblpfcxbedd",
+     "as_printed": "David Riddoch"
+    },
+    {
+     "id": "name:guido-barzini-dblpgexcge",
+     "as_printed": "Guido Barzini"
+    },
+    {
+     "id": "name:neil-turton-dblpjgxhjc",
+     "as_printed": "Neil Turton"
+    },
+    {
+     "id": "name:steven-pope-dblpaixgjaj",
+     "as_printed": "Steven Pope"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:000",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Tools and Techniques for Managing Virtual Machine Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:havard-k-f-bjerke-dblpggxffgh",
+     "as_printed": "Håvard K. F. Bjerke"
+    },
+    {
+     "id": "name:dimitar-shiyachki-dblpjgxdfce",
+     "as_printed": "Dimitar Shiyachki"
+    },
+    {
+     "id": "name:andreas-unterkircher-dblpghxcfcj",
+     "as_printed": "Andreas Unterkircher"
+    },
+    {
+     "id": "name:irfan-habib-dblpbaxdgje",
+     "as_printed": "Irfan Habib"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:001",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Dynamic on Demand Virtual Clusters in Grid",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mario-leandro-bertogna-dblpcaxfgag",
+     "as_printed": "Mario Leandro Bertogna"
+    },
+    {
+     "id": "name:eduardo-grosclaude-dblpaexfaca",
+     "as_printed": "Eduardo Grosclaude"
+    },
+    {
+     "id": "name:marcelo-r-naiouf-dblpejxeehj",
+     "as_printed": "Marcelo R. Naiouf"
+    },
+    {
+     "id": "name:armando-de-giusti-dblpehxeefj",
+     "as_printed": "Armando De Giusti"
+    },
+    {
+     "id": "name:emilio-luque-dblpjcxejec",
+     "as_printed": "Emilio Luque"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:002",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Dynamic Provisioning of Virtual Clusters for Grid Computing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manuel-rodriguez-dblpifxeghj",
+     "as_printed": "Manuel Rodríguez"
+    },
+    {
+     "id": "name:daniel-tapiador-dblpfjxfjbc",
+     "as_printed": "Daniel Tapiador"
+    },
+    {
+     "id": "name:javier-fontan-dblpajxfj",
+     "as_printed": "Javier Fontán"
+    },
+    {
+     "id": "name:eduardo-huedo-dblpbfxebac",
+     "as_printed": "Eduardo Huedo"
+    },
+    {
+     "id": "name:ruben-s-montero-dblpjgxgaga",
+     "as_printed": "Rubén S. Montero"
+    },
+    {
+     "id": "name:ignacio-martin-llorente-dblpmximartinllorente",
+     "as_printed": "Ignacio Martín Llorente"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:003",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Dynamic Resources Management of Virtual Appliances on a Computational Cluster",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-a-moskovsky-dblpjjxgeeb",
+     "as_printed": "Alexander A. Moskovsky"
+    },
+    {
+     "id": "name:artem-y-pervin-dblpafxfbcc",
+     "as_printed": "Artem Y. Pervin"
+    },
+    {
+     "id": "name:bruce-j-walker-dblphgxifa",
+     "as_printed": "Bruce J. Walker"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:004",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Complementarity between Virtualization and Single System Image Technologies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jerome-gallard-dblpdexeccg",
+     "as_printed": "Jérôme Gallard"
+    },
+    {
+     "id": "name:geoffroy-vallee-dblpacxgbie",
+     "as_printed": "Geoffroy Vallée"
+    },
+    {
+     "id": "name:adrien-lebre-dblpcfxgeic",
+     "as_printed": "Adrien Lebre"
+    },
+    {
+     "id": "name:christine-morin-dblpdcxdchj",
+     "as_printed": "Christine Morin"
+    },
+    {
+     "id": "name:pascal-gallard-dblpcjxcgb",
+     "as_printed": "Pascal Gallard"
+    },
+    {
+     "id": "name:stephen-l-scott-dblpifxfffc",
+     "as_printed": "Stephen L. Scott"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:005",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Efficient Shared Memory Message Passing for Inter-VM Communications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:francois-diakhate-dblpfdxbfdf",
+     "as_printed": "François Diakhaté"
+    },
+    {
+     "id": "name:marc-perache-dblpjgxgiab",
+     "as_printed": "Marc Pérache"
+    },
+    {
+     "id": "name:raymond-namyst-dblphfxeeed",
+     "as_printed": "Raymond Namyst"
+    },
+    {
+     "id": "name:herve-jourdren-dblpccxggji",
+     "as_printed": "Hervé Jourdren"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2008:006",
+   "edition": 3,
+   "year": 2008,
+   "kind": "paper",
+   "title": "An Analysis of HPC Benchmarks in Virtual Machine Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anand-tikotekar-dblpcaxehf",
+     "as_printed": "Anand Tikotekar"
+    },
+    {
+     "id": "name:geoffroy-vallee-dblpacxgbie",
+     "as_printed": "Geoffroy Vallée"
+    },
+    {
+     "id": "name:thomas-j-naughton-dblpaexbdee",
+     "as_printed": "Thomas J. Naughton"
+    },
+    {
+     "id": "name:hong-ong-dblpcaxeiae",
+     "as_printed": "Hong Ong"
+    },
+    {
+     "id": "name:christian-engelmann-dblphbxefbe",
+     "as_printed": "Christian Engelmann"
+    },
+    {
+     "id": "name:stephen-l-scott-dblpifxfffc",
+     "as_printed": "Stephen L. Scott"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:000",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "SSD-HDD-Hybrid Virtual Disk in Consolidated Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heeseung-jo-dblpaixfbbd",
+     "as_printed": "Heeseung Jo"
+    },
+    {
+     "id": "name:youngjin-kwon-dblpjexicdj",
+     "as_printed": "Youngjin Kwon"
+    },
+    {
+     "id": "name:hwanju-kim-dblpeixdgfj",
+     "as_printed": "Hwanju Kim"
+    },
+    {
+     "id": "name:euiseong-seo-dblpfjxehfd",
+     "as_printed": "Euiseong Seo"
+    },
+    {
+     "id": "name:joonwon-lee-dblpcjxdhcd",
+     "as_printed": "Joonwon Lee"
+    },
+    {
+     "id": "name:seungryoul-maeng-dblpmxseungryoulmaeng",
+     "as_printed": "Seungryoul Maeng"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:001",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "An Efficient Implementation of GPU Virtualization in High Performance Clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jose-duato-dblphgxchgg",
+     "as_printed": "José Duato"
+    },
+    {
+     "id": "name:francisco-d-igual-dblpiixfab",
+     "as_printed": "Francisco D. Igual"
+    },
+    {
+     "id": "name:rafael-mayo-dblpchcxfigj",
+     "as_printed": "Rafael Mayo"
+    },
+    {
+     "id": "name:antonio-j-pena-dblpjbxicdj",
+     "as_printed": "Antonio J. Peña"
+    },
+    {
+     "id": "name:enrique-s-quintana-orti-dblpchxhig",
+     "as_printed": "Enrique S. Quintana-Ortí"
+    },
+    {
+     "id": "name:federico-silla-dblphfxdbhi",
+     "as_printed": "Federico Silla"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:002",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "MyriXen: Message Passing in Xen Virtual Machines over Myrinet and Ethernet",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anastassios-nanos-dblpjixbjeb",
+     "as_printed": "Anastassios Nanos"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:003",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Virtage: Server Virtualization with Hardware Transparency",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hitoshi-ueno-dblpijxcgfi",
+     "as_printed": "Hitoshi Ueno"
+    },
+    {
+     "id": "name:satomi-hasegawa-dblpgaxddfd",
+     "as_printed": "Satomi Hasegawa"
+    },
+    {
+     "id": "name:tomohide-hasegawa-dblpadxicea",
+     "as_printed": "Tomohide Hasegawa"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:004",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Scalable Repositories for Virtual Clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paolo-anedda-dblpjaxeiid",
+     "as_printed": "Paolo Anedda"
+    },
+    {
+     "id": "name:simone-leo-dblpefxhiag",
+     "as_printed": "Simone Leo"
+    },
+    {
+     "id": "name:massimo-gaggero-dblpgaxgfgg",
+     "as_printed": "Massimo Gaggero"
+    },
+    {
+     "id": "name:gianluigi-zanetti-dblpcaxgjde",
+     "as_printed": "Gianluigi Zanetti"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:005",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Dynamic Virtual Cluster Reconfiguration for Efficient IaaS Provisioning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vittorio-manetti-dblpijxfcbc",
+     "as_printed": "Vittorio Manetti"
+    },
+    {
+     "id": "name:pasquale-di-gennaro-dblpiixebjj",
+     "as_printed": "Pasquale Di Gennaro"
+    },
+    {
+     "id": "name:roberto-bifulco-dblpibxicdj",
+     "as_printed": "Roberto Bifulco"
+    },
+    {
+     "id": "name:roberto-canonico-dblpiexgfhc",
+     "as_printed": "Roberto Canonico"
+    },
+    {
+     "id": "name:giorgio-ventre-dblpaexbeia",
+     "as_printed": "Giorgio Ventre"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:006",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Performance Measurement of a Private Cloud in the OpenCirrusTM Testbed",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-baun-dblpaixhafj",
+     "as_printed": "Christian Baun"
+    },
+    {
+     "id": "name:marcel-kunze-dblpdbxfcdg",
+     "as_printed": "Marcel Kunze"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:007",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Providing Grid Services Based on Virtualization and Cloud Technologies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:javier-lopez-cacheiro-dblpiaxhjhd",
+     "as_printed": "Javier López Cacheiro"
+    },
+    {
+     "id": "name:carlos-fernandez-dblpcfxbbga",
+     "as_printed": "Carlos Fernández"
+    },
+    {
+     "id": "name:esteban-freire-dblpiixicdj",
+     "as_printed": "Esteban Freire"
+    },
+    {
+     "id": "name:sergio-diaz-dblpddxcefi",
+     "as_printed": "Sergio Díaz"
+    },
+    {
+     "id": "name:alvaro-simon-dblpbcexbijf",
+     "as_printed": "Álvaro Simón"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2009:008",
+   "edition": 4,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Real-Time Issues in Live Migration of Virtual Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fabio-checconi-dblpdaxgjjc",
+     "as_printed": "Fabio Checconi"
+    },
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    },
+    {
+     "id": "name:manuel-stein-dblpifxicdj",
+     "as_printed": "Manuel Stein"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:000",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "The Effect of Multi-core on HPC Applications in Virtualized Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jaeung-han-dblpfaxjije",
+     "as_printed": "Jaeung Han"
+    },
+    {
+     "id": "name:jeongseob-ahn-dblpacxjbbi",
+     "as_printed": "Jeongseob Ahn"
+    },
+    {
+     "id": "name:changdae-kim-dblpcgxjhjgyb",
+     "as_printed": "Changdae Kim"
+    },
+    {
+     "id": "name:youngjin-kwon-dblpjexicdj",
+     "as_printed": "Youngjin Kwon"
+    },
+    {
+     "id": "name:young-ri-choi-dblpaexgged",
+     "as_printed": "Young-ri Choi"
+    },
+    {
+     "id": "name:jaehyuk-huh-dblpidxfcea",
+     "as_printed": "Jaehyuk Huh"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:001",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Proposal of Virtual Network Configuration Acquisition Function for Data Center Operations and Management System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hideki-okita-dblpajxjijf",
+     "as_printed": "Hideki Okita"
+    },
+    {
+     "id": "name:masahiro-yoshizawa-dblpgexjije",
+     "as_printed": "Masahiro Yoshizawa"
+    },
+    {
+     "id": "name:keitaro-uehara-dblpiixfffb",
+     "as_printed": "Keitaro Uehara"
+    },
+    {
+     "id": "name:kazuhiko-mizuno-dblpjixjije",
+     "as_printed": "Kazuhiko Mizuno"
+    },
+    {
+     "id": "name:toshiaki-tarui-dblpijxehcc",
+     "as_printed": "Toshiaki Tarui"
+    },
+    {
+     "id": "name:ken-naono-dblpjaxbejh",
+     "as_printed": "Ken Naono"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:002",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Security and Performance Trade-off in PerfCloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:valentina-casola-dblpdaxfijd",
+     "as_printed": "Valentina Casola"
+    },
+    {
+     "id": "name:antonio-cuomo-dblpjexjije",
+     "as_printed": "Antonio Cuomo"
+    },
+    {
+     "id": "name:massimiliano-rak-dblpjaxgeii",
+     "as_printed": "Massimiliano Rak"
+    },
+    {
+     "id": "name:umberto-villano-dblpfhxdceh",
+     "as_printed": "Umberto Villano"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:003",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "A Distributed and Collaborative Dynamic Load Balancer for Virtual Machine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonathan-rouzaud-cornabas-dblphfxiahh",
+     "as_printed": "Jonathan Rouzaud-Cornabas"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:004",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Towards GPGPU Assisted Computing in Virtualized Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thilo-schmitt-dblpfexjije",
+     "as_printed": "Thilo Schmitt"
+    },
+    {
+     "id": "name:alexander-weggerle-dblpefxjije",
+     "as_printed": "Alexander Weggerle"
+    },
+    {
+     "id": "name:christian-himpel-dblpgcxjije",
+     "as_printed": "Christian Himpel"
+    },
+    {
+     "id": "name:peter-schulthess-dblpsxpeterschulthess",
+     "as_printed": "Peter Schulthess"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:005",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Providing Performance Guarantees to Virtual Machines Using Real-Time Scheduling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    },
+    {
+     "id": "name:dhaval-giani-dblpicxjije",
+     "as_printed": "Dhaval Giani"
+    },
+    {
+     "id": "name:dario-faggioli-dblpgbxhabd",
+     "as_printed": "Dario Faggioli"
+    },
+    {
+     "id": "name:fabio-checconi-dblpdaxgjjc",
+     "as_printed": "Fabio Checconi"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:006",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Exploring I/O Virtualization Data Paths for MPI Applications in a Cluster of VMs: A Networking Perspective",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anastassios-nanos-dblpjixbjeb",
+     "as_printed": "Anastassios Nanos"
+    },
+    {
+     "id": "name:georgios-i-goumas-dblphexdceg",
+     "as_printed": "Georgios I. Goumas"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:007",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Building an Operator CDN the Virtual Way",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hareesh-puthalath-dblpiexjije",
+     "as_printed": "Hareesh Puthalath"
+    },
+    {
+     "id": "name:karl-ake-persson-dblpbhxjijf",
+     "as_printed": "Karl-Åke Persson"
+    },
+    {
+     "id": "name:bob-melander-dblpbjxcjeb",
+     "as_printed": "Bob Melander"
+    },
+    {
+     "id": "name:johan-kolhi-dblpcaxjijf",
+     "as_printed": "Johan Kölhi"
+    },
+    {
+     "id": "name:victor-souza-dblpaexbibh",
+     "as_printed": "Victor Souza"
+    },
+    {
+     "id": "name:stefan-hellkvist-dblpeixjije",
+     "as_printed": "Stefan Hellkvist"
+    },
+    {
+     "id": "name:jan-erik-mangs-dblphixchh",
+     "as_printed": "Jan-Erik Mångs"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:008",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "A Survey Analysis of Memory Elasticity Techniques",
+   "session": "",
+   "people": [
+    {
+     "id": "name:artur-baruchi-dblphixjije",
+     "as_printed": "Artur Baruchi"
+    },
+    {
+     "id": "name:edson-t-midorikawa-dblpdbxcgac",
+     "as_printed": "Edson T. Midorikawa"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2010:009",
+   "edition": 5,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Vista s: Towards Behavioural Cloud Control",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alan-wood-dblpgjxebeb",
+     "as_printed": "Alan Wood"
+    },
+    {
+     "id": "name:yining-zhao-dblpbdxjijf",
+     "as_printed": "Yining Zhao"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:000",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Group-Based Memory Deduplication for Virtualized Clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sangwook-kim-dblpebxfcii",
+     "as_printed": "Sangwook Kim"
+    },
+    {
+     "id": "name:hwanju-kim-dblpeixdgfj",
+     "as_printed": "Hwanju Kim"
+    },
+    {
+     "id": "name:joonwon-lee-dblpcjxdhcd",
+     "as_printed": "Joonwon Lee"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:001",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A Smart HPC Interconnect for Clusters of Virtual Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anastassios-nanos-dblpjixbjeb",
+     "as_printed": "Anastassios Nanos"
+    },
+    {
+     "id": "name:nikos-nikoleris-dblpbcxbaddc",
+     "as_printed": "Nikos Nikoleris"
+    },
+    {
+     "id": "name:stratos-psomadakis-dblpbbxbbbef",
+     "as_printed": "Stratos Psomadakis"
+    },
+    {
+     "id": "name:elisavet-kozyri-dblpghxbbbee",
+     "as_printed": "Elisavet Kozyri"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:002",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Coexisting Scheduling Policies Boosting I/O Virtual Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dimitris-aragiorgis-dblpiixbbbee",
+     "as_printed": "Dimitris Aragiorgis"
+    },
+    {
+     "id": "name:anastassios-nanos-dblpjixbjeb",
+     "as_printed": "Anastassios Nanos"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:003",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "PIGA-Virt: An Advanced Distributed MAC Protection of Virtual Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeremy-briffaut-dblpicxejea",
+     "as_printed": "Jérémy Briffaut"
+    },
+    {
+     "id": "name:e-lefebvre-dblpahxebja",
+     "as_printed": "E. Lefebvre"
+    },
+    {
+     "id": "name:jonathan-rouzaud-cornabas-dblphfxiahh",
+     "as_printed": "Jonathan Rouzaud-Cornabas"
+    },
+    {
+     "id": "name:christian-toinard-dblpifxbdej",
+     "as_printed": "Christian Toinard"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:004",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "An Economic Approach for Application QoS Management in Clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefania-costache-dblpcxstefaniacostacheyc",
+     "as_printed": "Stefania Costache"
+    },
+    {
+     "id": "name:nikos-parlavantzas-dblphdxfebc",
+     "as_printed": "Nikos Parlavantzas"
+    },
+    {
+     "id": "name:christine-morin-dblpdcxdchj",
+     "as_printed": "Christine Morin"
+    },
+    {
+     "id": "name:samuel-kortas-dblpaixbege",
+     "as_printed": "Samuel Kortas"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:005",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Evaluation of the HPC Challenge Benchmarks in Virtualized Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:piotr-luszczek-dblpjaxebhf",
+     "as_printed": "Piotr Luszczek"
+    },
+    {
+     "id": "name:eric-meek-dblpgfxbbbee",
+     "as_printed": "Eric Meek"
+    },
+    {
+     "id": "name:shirley-moore-dblpcbxeggb",
+     "as_printed": "Shirley Moore"
+    },
+    {
+     "id": "name:daniel-terpstra-dblpgaxbdej",
+     "as_printed": "Daniel Terpstra"
+    },
+    {
+     "id": "name:vincent-m-weaver-dblphixdfb",
+     "as_printed": "Vincent M. Weaver"
+    },
+    {
+     "id": "name:jack-j-dongarra-dblpdxjackdongarra",
+     "as_printed": "Jack J. Dongarra"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:006",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "DISCOVERY, Beyond the Clouds - DIStributed and COoperative Framework to Manage Virtual EnviRonments autonomicallY: A Prospective Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrien-lebre-dblpcfxgeic",
+     "as_printed": "Adrien Lebre"
+    },
+    {
+     "id": "name:paolo-anedda-dblpjaxeiid",
+     "as_printed": "Paolo Anedda"
+    },
+    {
+     "id": "name:massimo-gaggero-dblpgaxgfgg",
+     "as_printed": "Massimo Gaggero"
+    },
+    {
+     "id": "name:flavien-quesnel-dblpbcxjdhi",
+     "as_printed": "Flavien Quesnel"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:007",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Cooperative Dynamic Scheduling of Virtual Machines in Distributed Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:flavien-quesnel-dblpbcxjdhi",
+     "as_printed": "Flavien Quesnel"
+    },
+    {
+     "id": "name:adrien-lebre-dblpcfxgeic",
+     "as_printed": "Adrien Lebre"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2011:008",
+   "edition": 6,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Large-Scale DNA Sequence Analysis in the Cloud: A Stream-Based Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:romeo-kienzler-dblpfaxidfe",
+     "as_printed": "Romeo Kienzler"
+    },
+    {
+     "id": "name:remy-bruggmann-dblphaxbbbee",
+     "as_printed": "Rémy Bruggmann"
+    },
+    {
+     "id": "name:anand-ranganathan-dblphdxgdcd",
+     "as_printed": "Anand Ranganathan"
+    },
+    {
+     "id": "name:nesime-tatbul-dblptxnesimetatbul",
+     "as_printed": "Nesime Tatbul"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2012:000",
+   "edition": 7,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Pre-Copy and Post-Copy VM Live Migration for Memory Intensive Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aidan-shribman-dblpbcfxigff",
+     "as_printed": "Aidan Shribman"
+    },
+    {
+     "id": "name:benoit-hudzia-dblpcjxbaej",
+     "as_printed": "Benoit Hudzia"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2012:001",
+   "edition": 7,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Xen2MX: Towards High-Performance Communication in the Cloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anastassios-nanos-dblpjixbjeb",
+     "as_printed": "Anastassios Nanos"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2012:002",
+   "edition": 7,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Themis: Energy Efficient Management of Workloads in Virtualized Data Centers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gaurav-dhiman-dblpjbxfhdcyb",
+     "as_printed": "Gaurav Dhiman"
+    },
+    {
+     "id": "name:vasileios-kontorinis-dblpgbxhieg",
+     "as_printed": "Vasileios Kontorinis"
+    },
+    {
+     "id": "name:raid-zuhair-ayoub-dblpjbxhffa",
+     "as_printed": "Raid Zuhair Ayoub"
+    },
+    {
+     "id": "name:liuyi-eric-zhang-dblpbbhxafgg",
+     "as_printed": "Liuyi Eric Zhang"
+    },
+    {
+     "id": "name:chris-sadler-dblpejxgffa",
+     "as_printed": "Chris Sadler"
+    },
+    {
+     "id": "name:dean-m-tullsen-dblptxdeanmtullsen",
+     "as_printed": "Dean M. Tullsen"
+    },
+    {
+     "id": "name:tajana-simunic-rosing-dblpsxtajanasimunic",
+     "as_printed": "Tajana Simunic Rosing"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2012:003",
+   "edition": 7,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Runtime Virtual Machine Recontextualization for Clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:django-armstrong-dblphbxhfic",
+     "as_printed": "Django Armstrong"
+    },
+    {
+     "id": "name:daniel-espling-dblpbcbxfghe",
+     "as_printed": "Daniel Espling"
+    },
+    {
+     "id": "name:johan-tordsson-dblpadxcfec",
+     "as_printed": "Johan Tordsson"
+    },
+    {
+     "id": "name:karim-djemame-dblpdbxfih",
+     "as_printed": "Karim Djemame"
+    },
+    {
+     "id": "name:erik-elmroth-dblpdgxcgja",
+     "as_printed": "Erik Elmroth"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2012:004",
+   "edition": 7,
+   "year": 2012,
+   "kind": "paper",
+   "title": "GaaS: Customized Grids in the Clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:giovanni-battista-barone-dblpabxgjih",
+     "as_printed": "Giovanni Battista Barone"
+    },
+    {
+     "id": "name:roberto-bifulco-dblpibxicdj",
+     "as_printed": "Roberto Bifulco"
+    },
+    {
+     "id": "name:vania-boccia-dblpfexggff",
+     "as_printed": "Vania Boccia"
+    },
+    {
+     "id": "name:davide-bottalico-dblpeixbaedg",
+     "as_printed": "Davide Bottalico"
+    },
+    {
+     "id": "name:roberto-canonico-dblpiexgfhc",
+     "as_printed": "Roberto Canonico"
+    },
+    {
+     "id": "name:luisa-carracciuolo-dblphcxeade",
+     "as_printed": "Luisa Carracciuolo"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2013:000",
+   "edition": 8,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Maximizing performance with cloud-virtualized dataflow engine co-processors (abstract only)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacob-bower-dblpbghxabce",
+     "as_printed": "Jacob Bower"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2013:001",
+   "edition": 8,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Integration of high-performance computing into a VCL cloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patrick-dreher-dblpahxjaej",
+     "as_printed": "Patrick Dreher"
+    },
+    {
+     "id": "name:mladen-a-vouk-dblpvxmladenavouk",
+     "as_printed": "Mladen A. Vouk"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2013:002",
+   "edition": 8,
+   "year": 2013,
+   "kind": "paper",
+   "title": "The evolution of the ARM architecture towards big data and the data-centre (abstract only)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-goodacre-dblpbixehac",
+     "as_printed": "John Goodacre"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2013:003",
+   "edition": 8,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Flexible storage for HPC clouds with Archipelago and Ceph (abstract only)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vangelis-koukis-dblpgexfbih",
+     "as_printed": "Vangelis Koukis"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2013:004",
+   "edition": 8,
+   "year": 2013,
+   "kind": "paper",
+   "title": "The benefits and challenges of vHPC and cloud computing (abstract only)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:josh-simons-dblpgdxeiab",
+     "as_printed": "Josh Simons"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2014:000",
+   "edition": 9,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Migration Techniques in HPC Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-pickartz-dblpbcbxdjji",
+     "as_printed": "Simon Pickartz"
+    },
+    {
+     "id": "name:ramy-gad-dblpbfaxgdje",
+     "as_printed": "Ramy Gad"
+    },
+    {
+     "id": "name:stefan-lankes-dblpfhxebgd",
+     "as_printed": "Stefan Lankes"
+    },
+    {
+     "id": "name:lars-nagel-dblpidxdgbg",
+     "as_printed": "Lars Nagel"
+    },
+    {
+     "id": "name:tim-suss-dblpjixgdjg",
+     "as_printed": "Tim Süß"
+    },
+    {
+     "id": "name:andre-brinkmann-dblpiexcfae",
+     "as_printed": "André Brinkmann"
+    },
+    {
+     "id": "name:stephan-krempel-dblpefxbdhd",
+     "as_printed": "Stephan Krempel"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2014:001",
+   "edition": 9,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Planning Live-Migrations to Prepare Servers for Maintenance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-kherbache-dblpbffxejhh",
+     "as_printed": "Vincent Kherbache"
+    },
+    {
+     "id": "name:eric-madelaine-dblpbdxhje",
+     "as_printed": "Eric Madelaine"
+    },
+    {
+     "id": "name:fabien-hermenier-dblpjaxefjb",
+     "as_printed": "Fabien Hermenier"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2014:002",
+   "edition": 9,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Virtual Cluster Deployment with Dynamically Detachable Remote Shared Storage",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yusuke-tanimura-dblpbcxfhhj",
+     "as_printed": "Yusuke Tanimura"
+    },
+    {
+     "id": "name:takahiro-hamanishi-dblpbeixgifa",
+     "as_printed": "Takahiro Hamanishi"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2014:003",
+   "edition": 9,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Hecatonchire: Towards Multi-host Virtual Machines by Server Disaggregation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:petter-svard-dblpcgxiddb",
+     "as_printed": "Petter Svärd"
+    },
+    {
+     "id": "name:benoit-hudzia-dblpcjxbaej",
+     "as_printed": "Benoit Hudzia"
+    },
+    {
+     "id": "name:johan-tordsson-dblpadxcfec",
+     "as_printed": "Johan Tordsson"
+    },
+    {
+     "id": "name:erik-elmroth-dblpdgxcgja",
+     "as_printed": "Erik Elmroth"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2015:000",
+   "edition": 10,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Simplified TDP with Large Tables",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-zhang-dblpfaxghb",
+     "as_printed": "Yu Zhang"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2015:001",
+   "edition": 10,
+   "year": 2015,
+   "kind": "paper",
+   "title": "GPGPU Virtualisation with Multi-API Support Using Containers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-walsh-dblpgcxdhecyb",
+     "as_printed": "John Walsh"
+    },
+    {
+     "id": "name:jonathan-dukes-dblpcdxghid",
+     "as_printed": "Jonathan Dukes"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2015:002",
+   "edition": 10,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Performance Evaluation of Containers for HPC",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cristian-ruiz-dblpbegxgegb",
+     "as_printed": "Cristian Ruiz"
+    },
+    {
+     "id": "name:emmanuel-jeanvoine-dblphjxdjga",
+     "as_printed": "Emmanuel Jeanvoine"
+    },
+    {
+     "id": "name:lucas-nussbaum-dblpbaxehdg",
+     "as_printed": "Lucas Nussbaum"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2015:003",
+   "edition": 10,
+   "year": 2015,
+   "kind": "paper",
+   "title": "The Virtual Puppet Master: Adaptive Streaming on Top of an SDN-Enabled Virtual Infrastructure",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roberto-canonico-dblpiexgfhc",
+     "as_printed": "Roberto Canonico"
+    },
+    {
+     "id": "name:enrico-de-maio-dblpbhdxagdb",
+     "as_printed": "Enrico De Maio"
+    },
+    {
+     "id": "name:pasquale-di-rienzo-dblpbhdxagge",
+     "as_printed": "Pasquale Di Rienzo"
+    },
+    {
+     "id": "name:simon-pietro-romano-dblpacxefah",
+     "as_printed": "Simon Pietro Romano"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2016:000",
+   "edition": 11,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Accelerating Application Migration in HPC",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ramy-gad-dblpbfaxgdje",
+     "as_printed": "Ramy Gad"
+    },
+    {
+     "id": "name:simon-pickartz-dblpbcbxdjji",
+     "as_printed": "Simon Pickartz"
+    },
+    {
+     "id": "name:tim-suss-dblpjixgdjg",
+     "as_printed": "Tim Süß"
+    },
+    {
+     "id": "name:lars-nagel-dblpidxdgbg",
+     "as_printed": "Lars Nagel"
+    },
+    {
+     "id": "name:stefan-lankes-dblpfhxebgd",
+     "as_printed": "Stefan Lankes"
+    },
+    {
+     "id": "name:andre-brinkmann-dblpiexcfae",
+     "as_printed": "André Brinkmann"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2016:001",
+   "edition": 11,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Migrating LinuX Containers Using CRIU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-pickartz-dblpbcbxdjji",
+     "as_printed": "Simon Pickartz"
+    },
+    {
+     "id": "name:niklas-eiling-dblpbihxahjc",
+     "as_printed": "Niklas Eiling"
+    },
+    {
+     "id": "name:stefan-lankes-dblpfhxebgd",
+     "as_printed": "Stefan Lankes"
+    },
+    {
+     "id": "name:lukas-razik-dblpbhhxabjb",
+     "as_printed": "Lukas Razik"
+    },
+    {
+     "id": "name:antonello-monti-dblpdhxbcdf",
+     "as_printed": "Antonello Monti"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2016:002",
+   "edition": 11,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Providing Security in Container-Based HPC Runtime Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:holger-gantikow-dblpbcfxeebe",
+     "as_printed": "Holger Gantikow"
+    },
+    {
+     "id": "name:christoph-reich-dblpfixge",
+     "as_printed": "Christoph Reich"
+    },
+    {
+     "id": "name:martin-knahl-dblpeaxcedc",
+     "as_printed": "Martin Knahl"
+    },
+    {
+     "id": "name:nathan-l-clarke-dblphhxbjih",
+     "as_printed": "Nathan L. Clarke"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2017:000",
+   "edition": 12,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Survey of Fast Packet I/O Technologies for Network Function Virtualization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:giuseppe-lettieri-dblpchxeccc",
+     "as_printed": "Giuseppe Lettieri"
+    },
+    {
+     "id": "name:vincenzo-maffione-dblpbdjxbgje",
+     "as_printed": "Vincenzo Maffione"
+    },
+    {
+     "id": "name:luigi-rizzo-dblpchxdcjh",
+     "as_printed": "Luigi Rizzo"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2017:001",
+   "edition": 12,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Machine Learning Using Virtualized GPUs in Cloud Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:uday-kurkure-dblpeexedca",
+     "as_printed": "Uday Kurkure"
+    },
+    {
+     "id": "name:hari-sivaraman-dblpiexjc",
+     "as_printed": "Hari Sivaraman"
+    },
+    {
+     "id": "name:lan-vu-dblpbbhxicbe",
+     "as_printed": "Lan Vu"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2017:002",
+   "edition": 12,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Locality-Aware Communication Layer for Virtualized Clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-pickartz-dblpbcbxdjji",
+     "as_printed": "Simon Pickartz"
+    },
+    {
+     "id": "name:jonas-baude-dblpcahxcccj",
+     "as_printed": "Jonas Baude"
+    },
+    {
+     "id": "name:stefan-lankes-dblpfhxebgd",
+     "as_printed": "Stefan Lankes"
+    },
+    {
+     "id": "name:antonello-monti-dblpdhxbcdf",
+     "as_printed": "Antonello Monti"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2017:003",
+   "edition": 12,
+   "year": 2017,
+   "kind": "paper",
+   "title": "YASMIN: Efficient Intra-node Communication Using Generic Sockets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michalis-rozis-dblpcahxccga",
+     "as_printed": "Michalis Rozis"
+    },
+    {
+     "id": "name:stefanos-gerangelos-dblpfdxbbcfe",
+     "as_printed": "Stefanos Gerangelos"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2017:004",
+   "edition": 12,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Dynamic Paging Method Switching - An Implementation for KVM",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-zhang-dblpfaxghb",
+     "as_printed": "Yu Zhang"
+    },
+    {
+     "id": "name:peter-troger-dblpggxefid",
+     "as_printed": "Peter Tröger"
+    },
+    {
+     "id": "name:matthias-werner-dblpafxjjgyb",
+     "as_printed": "Matthias Werner"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2017:005",
+   "edition": 12,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Aggregating and Managing Memory Across Computing Nodes in Cloud Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luis-a-garrido-dblpcahxccfd",
+     "as_printed": "Luis A. Garrido"
+    },
+    {
+     "id": "name:paul-m-carpenter-dblpfbxhbic",
+     "as_printed": "Paul M. Carpenter"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2018:000",
+   "edition": 13,
+   "year": 2018,
+   "kind": "paper",
+   "title": "utmem: Towards Memory Elasticity in Cloud Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aimilios-tsalapatis-dblpcdexdjjd",
+     "as_printed": "Aimilios Tsalapatis"
+    },
+    {
+     "id": "name:stefanos-gerangelos-dblpfdxbbcfe",
+     "as_printed": "Stefanos Gerangelos"
+    },
+    {
+     "id": "name:stratos-psomadakis-dblpbbxbbbef",
+     "as_printed": "Stratos Psomadakis"
+    },
+    {
+     "id": "name:konstantinos-papazafeiropoulos-dblpcadxaief",
+     "as_printed": "Konstantinos Papazafeiropoulos"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2018:001",
+   "edition": 13,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Efficient Live Migration of Linux Containers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:radostin-stoyanov-dblpcdexeaac",
+     "as_printed": "Radostin Stoyanov"
+    },
+    {
+     "id": "name:martin-j-kollingbaum-dblpeaxgadc",
+     "as_printed": "Martin J. Kollingbaum"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:000",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "On the Use of Kernel Bypass Mechanisms for High-Performance Inter-container Communications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriele-ara-dblpcfexhhhh",
+     "as_printed": "Gabriele Ara"
+    },
+    {
+     "id": "name:luca-abeni-dblpcbxdbha",
+     "as_printed": "Luca Abeni"
+    },
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    },
+    {
+     "id": "name:carlo-vitucci-dblpcabxchhc",
+     "as_printed": "Carlo Vitucci"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:001",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Continuous-Action Reinforcement Learning for Memory Allocation in Virtualized Servers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luis-a-garrido-dblpcahxccfd",
+     "as_printed": "Luis A. Garrido"
+    },
+    {
+     "id": "name:rajiv-nishtala-dblpbdhxcjgh",
+     "as_printed": "Rajiv Nishtala"
+    },
+    {
+     "id": "name:paul-m-carpenter-dblpfbxhbic",
+     "as_printed": "Paul M. Carpenter"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:002",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Container Orchestration on HPC Clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-enrico-piras-dblpcbaxjdff",
+     "as_printed": "Marco Enrico Piras"
+    },
+    {
+     "id": "name:luca-pireddu-dblpgfxghbd",
+     "as_printed": "Luca Pireddu"
+    },
+    {
+     "id": "name:marco-moro-dblpijxjgcg",
+     "as_printed": "Marco Moro"
+    },
+    {
+     "id": "name:gianluigi-zanetti-dblpcaxgjde",
+     "as_printed": "Gianluigi Zanetti"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:003",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Data Pallets: Containerizing Storage for Reproducibility and Traceability",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jay-f-lofstead-dblpdexgicd",
+     "as_printed": "Jay F. Lofstead"
+    },
+    {
+     "id": "name:joshua-baker-dblpcdaxdija",
+     "as_printed": "Joshua Baker"
+    },
+    {
+     "id": "name:andrew-younge-dblpcdaxdicg",
+     "as_printed": "Andrew Younge"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:004",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Sarus: Highly Scalable Docker Containers for HPC Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lucas-benedicic-dblpbbhxegga",
+     "as_printed": "Lucas Benedicic"
+    },
+    {
+     "id": "name:felipe-a-cruz-dblphbxgffi",
+     "as_printed": "Felipe A. Cruz"
+    },
+    {
+     "id": "name:alberto-madonna-dblpbjjxcceh",
+     "as_printed": "Alberto Madonna"
+    },
+    {
+     "id": "name:kean-mariotti-dblpbjjxcdbh",
+     "as_printed": "Kean Mariotti"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:005",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Singularity GPU Containers Execution on HPC Cluster",
+   "session": "",
+   "people": [
+    {
+     "id": "name:giuseppa-muscianisi-dblpcfexhhej",
+     "as_printed": "Giuseppa Muscianisi"
+    },
+    {
+     "id": "name:giuseppe-fiameni-dblpjgxbaaac",
+     "as_printed": "Giuseppe Fiameni"
+    },
+    {
+     "id": "name:abdulrahman-azab-dblpcexhffi",
+     "as_printed": "Abdulrahman Azab"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:006",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Multitenant Container Platform with OKD, Harbor Registry and ELK",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jarle-bjorgeengen-dblpbefxbjeb",
+     "as_printed": "Jarle Bjørgeengen"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2019:007",
+   "edition": 14,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Enabling GPU-Enhanced Computer Vision and Machine Learning Research Using Containers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martial-michel-dblpfdxgche",
+     "as_printed": "Martial Michel"
+    },
+    {
+     "id": "name:nicholas-burnett-dblpcfexhiag",
+     "as_printed": "Nicholas Burnett"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:000",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Service Function Chaining Based on Segment Routing Using P4 and SR-IOV (P4-SFC)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andreas-stockmayer-dblpbjdxccjc",
+     "as_printed": "Andreas Stockmayer"
+    },
+    {
+     "id": "name:stephan-hinselmann-dblpchgxgdci",
+     "as_printed": "Stephan Hinselmann"
+    },
+    {
+     "id": "name:marco-haberle-dblpcdjxfbff",
+     "as_printed": "Marco Häberle"
+    },
+    {
+     "id": "name:michael-menth-dblpiaxcjie",
+     "as_printed": "Michael Menth"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:001",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Seamlessly Managing HPC Workloads Through Kubernetes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sergio-lopez-huguet-dblpcdjxijfh",
+     "as_printed": "Sergio López-Huguet"
+    },
+    {
+     "id": "name:j-damian-segrelles-quilis-dblpbccxedaf",
+     "as_printed": "J. Damian Segrelles Quilis"
+    },
+    {
+     "id": "name:marek-kasztelnik-dblpdhxdbhb",
+     "as_printed": "Marek Kasztelnik"
+    },
+    {
+     "id": "name:marian-bubak-dblpiixdgd",
+     "as_printed": "Marian Bubak"
+    },
+    {
+     "id": "name:ignacio-blanquer-dblpafxjbi",
+     "as_printed": "Ignacio Blanquer"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:002",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Interference-Aware Orchestration in Kubernetes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:achilleas-tzenetopoulos-dblpchgxgdai",
+     "as_printed": "Achilleas Tzenetopoulos"
+    },
+    {
+     "id": "name:dimosthenis-masouros-dblpcadxfgcf",
+     "as_printed": "Dimosthenis Masouros"
+    },
+    {
+     "id": "name:sotirios-xydis-dblpbjxbdch",
+     "as_printed": "Sotirios Xydis"
+    },
+    {
+     "id": "name:dimitrios-soudris-dblpsxdimitriossoudris",
+     "as_printed": "Dimitrios Soudris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:003",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "RustyHermit: A Scalable, Rust-Based Virtual Execution Environment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-lankes-dblpfhxebgd",
+     "as_printed": "Stefan Lankes"
+    },
+    {
+     "id": "name:jonathan-klimt-dblpcbixbccg",
+     "as_printed": "Jonathan Klimt"
+    },
+    {
+     "id": "name:jens-breitbart-dblpdjxhedg",
+     "as_printed": "Jens Breitbart"
+    },
+    {
+     "id": "name:simon-pickartz-dblpbcbxdjji",
+     "as_printed": "Simon Pickartz"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:004",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Rootless Containers with Podman for HPC",
+   "session": "",
+   "people": [
+    {
+     "id": "name:holger-gantikow-dblpbcfxeebe",
+     "as_printed": "Holger Gantikow"
+    },
+    {
+     "id": "name:steffen-walter-dblpaaxibffyd",
+     "as_printed": "Steffen Walter"
+    },
+    {
+     "id": "name:christoph-reich-dblpfixge",
+     "as_printed": "Christoph Reich"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:005",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Bioinformatics Application with Kubeflow for Batch Processing in Clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-yu-yuan-dblpchgxgddd",
+     "as_printed": "David Yu Yuan"
+    },
+    {
+     "id": "name:tony-wildish-dblpcaxjjch",
+     "as_printed": "Tony Wildish"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2020:006",
+   "edition": 15,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Converging HPC, Big Data and Cloud Technologies for Precision Agriculture Data Analytics on Supercomputers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yiannis-georgiou-dblpajxdagyc",
+     "as_printed": "Yiannis Georgiou"
+    },
+    {
+     "id": "name:naweiluo-zhou-dblpbifxhfdb",
+     "as_printed": "Naweiluo Zhou"
+    },
+    {
+     "id": "name:li-zhong-dblphaxdeiiyi",
+     "as_printed": "Li Zhong"
+    },
+    {
+     "id": "name:dennis-hoppe-dblpeixbaeea",
+     "as_printed": "Dennis Hoppe"
+    },
+    {
+     "id": "name:marcin-pospieszny-dblpeaxbajfd",
+     "as_printed": "Marcin Pospieszny"
+    },
+    {
+     "id": "name:nikela-papadopoulou-dblpbhaxcbjd",
+     "as_printed": "Nikela Papadopoulou"
+    },
+    {
+     "id": "name:kostis-nikas-dblpchgxgdbb",
+     "as_printed": "Kostis Nikas"
+    },
+    {
+     "id": "name:orestis-lagkas-nikolos-dblpcfdxbcgd",
+     "as_printed": "Orestis Lagkas Nikolos"
+    },
+    {
+     "id": "name:pavlos-kranas-dblpbbhxiaid",
+     "as_printed": "Pavlos Kranas"
+    },
+    {
+     "id": "name:sophia-karagiorgou-dblpidxhfgj",
+     "as_printed": "Sophia Karagiorgou"
+    },
+    {
+     "id": "name:eric-pascolo-dblpbfbxidba",
+     "as_printed": "Eric Pascolo"
+    },
+    {
+     "id": "name:michael-mercier-dblpbfhxdifg",
+     "as_printed": "Michael Mercier"
+    },
+    {
+     "id": "name:pedro-velho-dblpafxcgcd",
+     "as_printed": "Pedro Velho"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2021:000",
+   "edition": 16,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Scalable Cloud Deployment Architecture for High-Performance Real-Time Online Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sezar-jarrous-holtrup-dblpdagxehgg",
+     "as_printed": "Sezar Jarrous-Holtrup"
+    },
+    {
+     "id": "name:folker-schamel-dblpbfhxhhja",
+     "as_printed": "Folker Schamel"
+    },
+    {
+     "id": "name:kerstin-hofer-dblpdagxeiea",
+     "as_printed": "Kerstin Hofer"
+    },
+    {
+     "id": "name:sergei-gorlatch-dblpiexfccd",
+     "as_printed": "Sergei Gorlatch"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2021:001",
+   "edition": 16,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Leveraging HW Approximation for Exploiting Performance-Energy Trade-offs Within the Edge-Cloud Computing Continuum",
+   "session": "",
+   "people": [
+    {
+     "id": "name:argyris-kokkinis-dblpdagxehha",
+     "as_printed": "Argyris Kokkinis"
+    },
+    {
+     "id": "name:aggelos-ferikoglou-dblpcigxgjcf",
+     "as_printed": "Aggelos Ferikoglou"
+    },
+    {
+     "id": "name:dimitrios-danopoulos-dblpcchxigga",
+     "as_printed": "Dimitrios Danopoulos"
+    },
+    {
+     "id": "name:dimosthenis-masouros-dblpcadxfgcf",
+     "as_printed": "Dimosthenis Masouros"
+    },
+    {
+     "id": "name:kostas-siozios-dblpsxksiozios",
+     "as_printed": "Kostas Siozios"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2021:002",
+   "edition": 16,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Datashim and Its Applications in Bioinformatics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yiannis-gkoufas-dblpegxbaahb",
+     "as_printed": "Yiannis Gkoufas"
+    },
+    {
+     "id": "name:david-yu-yuan-dblpchgxgddd",
+     "as_printed": "David Yu Yuan"
+    },
+    {
+     "id": "name:christian-pinto-dblphjxidga",
+     "as_printed": "Christian Pinto"
+    },
+    {
+     "id": "name:panos-k-koutsovasilis-dblpbhjxhjeh",
+     "as_printed": "Panos K. Koutsovasilis"
+    },
+    {
+     "id": "name:srikumar-venugopal-dblpaaxedje",
+     "as_printed": "Srikumar Venugopal"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2021:003",
+   "edition": 16,
+   "year": 2021,
+   "kind": "paper",
+   "title": "FaaS and Curious: Performance Implications of Serverless Functions on Edge Computing Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:achilleas-tzenetopoulos-dblpchgxgdai",
+     "as_printed": "Achilleas Tzenetopoulos"
+    },
+    {
+     "id": "name:evangelos-apostolakis-dblpdagxeihd",
+     "as_printed": "Evangelos Apostolakis"
+    },
+    {
+     "id": "name:aphrodite-tzomaka-dblpdagxehdc",
+     "as_printed": "Aphrodite Tzomaka"
+    },
+    {
+     "id": "name:christos-papakostopoulos-dblpdagxegda",
+     "as_printed": "Christos Papakostopoulos"
+    },
+    {
+     "id": "name:konstantinos-stavrakakis-dblpdagxeghh",
+     "as_printed": "Konstantinos Stavrakakis"
+    },
+    {
+     "id": "name:manolis-katsaragakis-dblpcebxajba",
+     "as_printed": "Manolis Katsaragakis"
+    },
+    {
+     "id": "name:ioannis-oroutzoglou-dblpcggxcejf",
+     "as_printed": "Ioannis Oroutzoglou"
+    },
+    {
+     "id": "name:dimosthenis-masouros-dblpcadxfgcf",
+     "as_printed": "Dimosthenis Masouros"
+    },
+    {
+     "id": "name:sotirios-xydis-dblpbjxbdch",
+     "as_printed": "Sotirios Xydis"
+    },
+    {
+     "id": "name:dimitrios-soudris-dblpsxdimitriossoudris",
+     "as_printed": "Dimitrios Soudris"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2021:004",
+   "edition": 16,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentiated Performance in NoSQL Database Access for Hybrid Cloud-HPC Workloads",
+   "session": "",
+   "people": [
+    {
+     "id": "name:remo-andreoli-dblpcjdxgcdc",
+     "as_printed": "Remo Andreoli"
+    },
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2022:000",
+   "edition": 17,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Virtual Clusters: Isolated, Containerized HPC Environments in Kubernetes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:george-zervas-dblpigxeiag",
+     "as_printed": "George Zervas"
+    },
+    {
+     "id": "name:antony-chazapis-dblpdaxdggh",
+     "as_printed": "Antony Chazapis"
+    },
+    {
+     "id": "name:yannis-sfakianakis-dblpbfcxdjei",
+     "as_printed": "Yannis Sfakianakis"
+    },
+    {
+     "id": "name:christos-kozanitis-dblpjixihe",
+     "as_printed": "Christos Kozanitis"
+    },
+    {
+     "id": "name:angelos-bilas-dblpjgxefhi",
+     "as_printed": "Angelos Bilas"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2022:001",
+   "edition": 17,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Analyzing Unikernel Support for HPC: Experimental Study of OpenMP",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pierre-jacquot-dblpddhxagde",
+     "as_printed": "Pierre Jacquot"
+    },
+    {
+     "id": "name:pierre-olivier-dblpjhxjiai",
+     "as_printed": "Pierre Olivier"
+    },
+    {
+     "id": "name:christian-perez-dblpddhxaicj",
+     "as_printed": "Christian Perez"
+    },
+    {
+     "id": "name:abdulrahman-azab-dblpcexhffi",
+     "as_printed": "Abdulrahman Azab"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2022:002",
+   "edition": 17,
+   "year": 2022,
+   "kind": "paper",
+   "title": "On the Use of Linux Real-Time Features for RAN Packet Processing in Cloud Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luca-abeni-dblpcbxdbha",
+     "as_printed": "Luca Abeni"
+    },
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    },
+    {
+     "id": "name:balazs-pinczel-dblpbfaxhief",
+     "as_printed": "Balázs Pinczel"
+    },
+    {
+     "id": "name:peter-matray-dblpgaxfife",
+     "as_printed": "Péter Mátray"
+    },
+    {
+     "id": "name:murali-krishna-srinivasan-dblpddhxahhf",
+     "as_printed": "Murali Krishna Srinivasan"
+    },
+    {
+     "id": "name:tobias-lindquist-dblpddhxagch",
+     "as_printed": "Tobias Lindquist"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2022:003",
+   "edition": 17,
+   "year": 2022,
+   "kind": "paper",
+   "title": "eBPF-based Extensible Paravirtualization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luigi-leonardi-dblpddhxagid",
+     "as_printed": "Luigi Leonardi"
+    },
+    {
+     "id": "name:giuseppe-lettieri-dblpchxeccc",
+     "as_printed": "Giuseppe Lettieri"
+    },
+    {
+     "id": "name:giacomo-pellicci-dblpddhxagga",
+     "as_printed": "Giacomo Pellicci"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2023:000",
+   "edition": 18,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Improving Live Migration Efficiency in QEMU: A Paravirtualized Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:filippo-storniolo-dblpdffxcaji",
+     "as_printed": "Filippo Storniolo"
+    },
+    {
+     "id": "name:luigi-leonardi-dblpddhxagid",
+     "as_printed": "Luigi Leonardi"
+    },
+    {
+     "id": "name:giuseppe-lettieri-dblpchxeccc",
+     "as_printed": "Giuseppe Lettieri"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2023:001",
+   "edition": 18,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Performance Losses with Virtualization: Comparing Bare Metal to VMs and Containers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonatan-baumgartner-dblpdffxciie",
+     "as_printed": "Jonatan Baumgartner"
+    },
+    {
+     "id": "name:christophe-lillo-dblpdffxcjdb",
+     "as_printed": "Christophe Lillo"
+    },
+    {
+     "id": "name:sebastien-rumley-dblphbxbijb",
+     "as_printed": "Sébastien Rumley"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2023:002",
+   "edition": 18,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Real-Time Unikernels: A First Look",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luca-abeni-dblpcbxdbha",
+     "as_printed": "Luca Abeni"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2023:003",
+   "edition": 18,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincenzo-de-maio-dblpbghxhjbc",
+     "as_printed": "Vincenzo De Maio"
+    },
+    {
+     "id": "name:ivona-brandic-dblphbxcbdg",
+     "as_printed": "Ivona Brandic"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2023:004",
+   "edition": 18,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Event-Driven Chaos Testing for Containerized Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fotis-nikolaidis-dblpccexbfbc",
+     "as_printed": "Fotis Nikolaidis"
+    },
+    {
+     "id": "name:antony-chazapis-dblpdaxdggh",
+     "as_printed": "Antony Chazapis"
+    },
+    {
+     "id": "name:manolis-marazakis-dblpjaxdhae",
+     "as_printed": "Manolis Marazakis"
+    },
+    {
+     "id": "name:angelos-bilas-dblpjgxefhi",
+     "as_printed": "Angelos Bilas"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2024:000",
+   "edition": 19,
+   "year": 2024,
+   "kind": "paper",
+   "title": "An Investigation of the Linux Virtual Networking Latencies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luca-abeni-dblpcbxdbha",
+     "as_printed": "Luca Abeni"
+    },
+    {
+     "id": "name:harald-gustafsson-dblpaaxdfbi",
+     "as_printed": "Harald Gustafsson"
+    },
+    {
+     "id": "name:fredrik-svensson-dblpcaxiji",
+     "as_printed": "Fredrik Svensson"
+    },
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2024:001",
+   "edition": 19,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Performance Implications of SEV Virtual Machine Live Migration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jian-lin-li-dblpbfxbdb",
+     "as_printed": "Jian-Lin Li"
+    },
+    {
+     "id": "name:shih-wei-li-dblpbiexidca",
+     "as_printed": "Shih-Wei Li"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2024:002",
+   "edition": 19,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Boosting Serverless Computing: A Survey on Architecture Designs and Accelerator Support for Serverless Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:valerio-besozzi-dblpdeaxebic",
+     "as_printed": "Valerio Besozzi"
+    },
+    {
+     "id": "name:patrizio-dazzi-dblpdxpatriziodazzi",
+     "as_printed": "Patrizio Dazzi"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2024:003",
+   "edition": 19,
+   "year": 2024,
+   "kind": "paper",
+   "title": "LLMs for Virtualized Networking Infrastructures: An Industrial Report",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luigi-pannocchi-dblpcacxhgjg",
+     "as_printed": "Luigi Pannocchi"
+    },
+    {
+     "id": "name:sourav-lahiri-dblpdddxifef",
+     "as_printed": "Sourav Lahiri"
+    },
+    {
+     "id": "name:silvia-fichera-dblpbhaxeaid",
+     "as_printed": "Silvia Fichera"
+    },
+    {
+     "id": "name:antonino-artale-dblpcgcxagbf",
+     "as_printed": "Antonino Artale"
+    },
+    {
+     "id": "name:tommaso-cucinotta-dblpjjxbcce",
+     "as_printed": "Tommaso Cucinotta"
+    }
+   ]
+  },
+  {
+   "id": "vhpc2024:004",
+   "edition": 19,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Towards Using Partitioned GPU Virtual Functions for Mixture of Experts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vignesh-chander-dblpeahxehbh",
+     "as_printed": "Vignesh Chander"
+    },
+    {
+     "id": "name:tony-yi-dblpeahxehdd",
+     "as_printed": "Tony Yi"
+    },
+    {
+     "id": "name:jerry-jiang-dblpbifxecfh",
+     "as_printed": "Jerry Jiang"
+    },
+    {
+     "id": "name:vamsi-alla-dblpdidxecaf",
+     "as_printed": "Vamsi Alla"
+    }
+   ]
+  }
+ ]
+}
