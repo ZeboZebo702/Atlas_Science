@@ -1,0 +1,223 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ai4dev",
+  "short": "AI4DEV",
+  "name": "AI Assisted Software Development for HPC",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/SC_atlas",
+  "site": "https://zebozebo702.github.io/SC_atlas/ai4dev/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "November 12-17, 2023",
+   "place": "Denver, Colorado, USA",
+   "web": "https://dblp.org/db/conf/sc/sc2023w.html",
+   "programme": true,
+   "host": "sc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alvin-hoang-dblpdgaxcjbh",
+   "name": "Alvin Hoang",
+   "aliases": [],
+   "dblp": [
+    "360/2917"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-chen-dblpdgxdj",
+   "name": "Brian Chen",
+   "aliases": [],
+   "dblp": [
+    "36/39"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-wong-dblpdaxejfeyb",
+   "name": "Daniel Wong",
+   "aliases": [],
+   "dblp": [
+    "30/4954-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gal-oren-dblpbidxahdf",
+   "name": "Gal Oren",
+   "aliases": [],
+   "dblp": [
+    "183/0735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nadav-schneider-dblpdcgxghba",
+   "name": "Nadav Schneider",
+   "aliases": [],
+   "dblp": [
+    "326/6710"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nafis-mustakin-dblpcbcxagib",
+   "name": "Nafis Mustakin",
+   "aliases": [],
+   "dblp": [
+    "212/0681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niranjan-hasabnis-dblpbbfxeihb",
+   "name": "Niranjan Hasabnis",
+   "aliases": [],
+   "dblp": [
+    "115/4871"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sakib-fuad-dblpdgaxdegh",
+   "name": "Sakib Fuad",
+   "aliases": [],
+   "dblp": [
+    "360/3467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tal-kadosh-dblpdehxihad",
+   "name": "Tal Kadosh",
+   "aliases": [],
+   "dblp": [
+    "347/8703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-g-mattson-dblpfgxhje",
+   "name": "Timothy G. Mattson",
+   "aliases": [],
+   "dblp": [
+    "56/794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuval-pinter-dblpbfdxfdie",
+   "name": "Yuval Pinter",
+   "aliases": [],
+   "dblp": [
+    "153/5384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ai4dev2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "MPI-RICAL: Data-Driven MPI Distributed Parallelism Assistance with Transformers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nadav-schneider-dblpdcgxghba",
+     "as_printed": "Nadav Schneider"
+    },
+    {
+     "id": "name:tal-kadosh-dblpdehxihad",
+     "as_printed": "Tal Kadosh"
+    },
+    {
+     "id": "name:niranjan-hasabnis-dblpbbfxeihb",
+     "as_printed": "Niranjan Hasabnis"
+    },
+    {
+     "id": "name:timothy-g-mattson-dblpfgxhje",
+     "as_printed": "Timothy G. Mattson"
+    },
+    {
+     "id": "name:yuval-pinter-dblpbfdxfdie",
+     "as_printed": "Yuval Pinter"
+    },
+    {
+     "id": "name:gal-oren-dblpbidxahdf",
+     "as_printed": "Gal Oren"
+    }
+   ]
+  },
+  {
+   "id": "ai4dev2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "VSCuda: LLM based CUDA extension for Visual Studio Code",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brian-chen-dblpdgxdj",
+     "as_printed": "Brian Chen"
+    },
+    {
+     "id": "name:nafis-mustakin-dblpcbcxagib",
+     "as_printed": "Nafis Mustakin"
+    },
+    {
+     "id": "name:alvin-hoang-dblpdgaxcjbh",
+     "as_printed": "Alvin Hoang"
+    },
+    {
+     "id": "name:sakib-fuad-dblpdgaxdegh",
+     "as_printed": "Sakib Fuad"
+    },
+    {
+     "id": "name:daniel-wong-dblpdaxejfeyb",
+     "as_printed": "Daniel Wong"
+    }
+   ]
+  }
+ ]
+}
