@@ -196,11 +196,13 @@ def topic_of(title, topics):
 
 
 class Host(tuple):
-    """(host galaxy, share) of a workshop galaxy, as a pair, with one more field: `also` = a second host
-    galaxy when the workshop belongs to two conferences held together (None otherwise)."""
-    def __new__(cls, h, share, also=None):
+    """(host galaxy, share) of a workshop galaxy, as a pair, with two more fields: `also` = a second host
+    galaxy when the workshop belongs to two conferences held together (None otherwise); `others` = the
+    other conferences of the map it was held with in other years, {galaxy: share} (see galaxy_hosts)."""
+    def __new__(cls, h, share, also=None, others=None):
         t = super().__new__(cls, (h, share))
         t.also = also
+        t.others = dict(others or {})
         return t
 
 
@@ -215,7 +217,11 @@ def galaxy_hosts(confs, ids):
     An event shared by TWO conferences held together names both (`host: dsd seaa`): the two host
     galaxies touch each other, and the event's galaxy lies where they touch, half in each (the second
     host is `also` of the pair, see Host and touch_pairs). Example: the joint Work in Progress session
-    of DSD and SEAA lies half in the DSD galaxy and half in the SEAA galaxy."""
+    of DSD and SEAA lies half in the DSD galaxy and half in the SEAA galaxy.
+    A workshop held with several conferences of the map in different years lies in the one it was held
+    with most often (on a tie: the one it was held with last) and sticks out towards the others
+    (`others`, see nest_galaxies). Example: WORKS met with HPDC in 2006-07 and with SC from 2008 on:
+    it lies in SC (17 of 19 times) and sticks out towards HPDC."""
     index = {cid: i for i, cid in enumerate(ids)}
     out = {}
     for c, ex in enumerate(confs):
@@ -223,11 +229,16 @@ def galaxy_hosts(confs, ids):
         names = [str(e.get("host") or "").split() for e in eds]
         by = collections.Counter(index[h] for hs in names for h in hs[:1] if h in index and index[h] != c)
         if eds and by:
-            h, n = min(by.items(), key=lambda x: (-x[1], x[0]))
+            last = {}
+            for e, hs in zip(eds, names):
+                if hs and hs[0] in index:
+                    last[index[hs[0]]] = max(last.get(index[hs[0]], 0), int(e.get("year") or 0))
+            h, n = min(by.items(), key=lambda x: (-x[1], -last.get(x[0], 0), x[0]))
             two = collections.Counter(index[hs[1]] for hs in names
                                       if len(hs) > 1 and hs[0] in index and index[hs[0]] == h and hs[1] in index)
             also = min(two.items(), key=lambda x: (-x[1], x[0]))[0] if two else None
-            out[c] = Host(h, n / len(eds), also)
+            others = {o: k / len(eds) for o, k in sorted(by.items()) if o != h}
+            out[c] = Host(h, n / len(eds), also, others)
     return out
 
 
@@ -269,11 +280,16 @@ def nest_galaxies(placed, hosts, ties, ids=None):
         g = placed[h]
         taken = [(spots[v][0], spots[v][1], placed[v]["r"]) for v in ws if v in spots]
         kept = lambda w: ids is not None and "reserve:" + ids[w] in spots      # noqa: E731
-        for w in sorted(late, key=lambda w: (not kept(w), -hosts[w][1], w)):
+        # a workshop with a kept circle here that now lies in another host (held there more often, see
+        # galaxy_hosts) still has its part of this host: it is worked out as before but left empty, so the
+        # workshops of this host keep their places (example: WORKS, now in SC, keeps its room in HPDC)
+        gone = {w for w in hosts if h in getattr(hosts[w], "others", {}) and w in placed and kept(w)}
+        part = lambda w: hosts[w][1] if w in late else hosts[w].others[h]      # noqa: E731
+        for w in sorted(late | gone, key=lambda w: (not kept(w), -part(w), w)):
             sx, sy = spots.get("reserve:" + ids[w], (g["x"], g["y"] - 1)) if kept(w) else (g["x"], g["y"] - 1)
             a0, rw = math.atan2(sy - g["y"], sx - g["x"]), placed[w]["r"]
             turns = 121 if kept(w) else 361      # without a kept circle: anywhere round the host, from the top
-            d = nest_offset(g["r"], rw, hosts[w][1])
+            d = nest_offset(g["r"], rw, part(w))
             xy = None
             # (and when no turn up to 60 degrees helps, a little further out, 50 at a time)
             for out_by in range(0, int(2 * rw) + 50, 50):
@@ -287,7 +303,8 @@ def nest_galaxies(placed, hosts, ties, ids=None):
                     break
             x, y = xy or (g["x"] + d * math.cos(a0), g["y"] + d * math.sin(a0))
             taken.append((x, y, rw))
-            out[w] = (round(x, 1), round(y, 1))
+            if w in late:
+                out[w] = (round(x, 1), round(y, 1))
     # events of two conferences first: their side (towards the second host) is fixed
     for w, (h, share) in sorted(hosts.items(), key=lambda x: (not two(x[0]), x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
         if h not in placed or w not in placed or (h in many and not two(w)):
@@ -315,7 +332,13 @@ def nest_galaxies(placed, hosts, ties, ids=None):
             vx, vy = 0.0, -1.0
         a0 = math.atan2(vy, vx)
         sibs = [(out[v], placed[v]["r"]) for v in out if hosts[v][0] == h and not two(v)]
-        if sibs:     # spread the workshops of one host evenly around it: two of them on opposite sides
+        # held with other conferences of the map in other years: it sticks out towards the one it was
+        # held with most often of them (example: WORKS, in SC, towards HPDC)
+        far = [o for o, _ in sorted(getattr(hosts[w], "others", {}).items(), key=lambda x: (-x[1], x[0]))
+               if o in placed and o not in hosts]
+        if far:
+            a0 = math.atan2(placed[far[0]]["y"] - g["y"], placed[far[0]]["x"] - g["x"])
+        elif sibs:   # spread the workshops of one host evenly around it: two of them on opposite sides
             n = sum(1 for v in hosts if hosts[v][0] == h and v in placed and not two(v))
             (fx, fy), _ = sibs[0]
             a0 = math.atan2(fy - g["y"], fx - g["x"]) + 2 * math.pi * len(sibs) / n
