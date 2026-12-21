@@ -256,14 +256,18 @@ def nest_offset(rh, rw, share):
     return max(0.0, rh + rw - 2 * share * rw) if rw <= rh else rh * (1 - share)
 
 
-def nest_galaxies(placed, hosts, ties, ids=None):
+def nest_galaxies(placed, hosts, ties, ids=None, stay=None):
     """Put every hosted workshop galaxy into (or partly into) its host galaxy. The workshop sticks out
     towards the other galaxies it shares most people with (or straight up, with none). Two workshops
     inside one host are spread evenly around it (two of them on opposite sides): the one least inside
     takes its place first (where it sticks out matters most), the others follow at equal angles, each
     turning a little (5 degrees at a time, both ways) if it would still touch another.
-    `placed`: galaxy -> {"x", "y", "r"} (hosts placed already). Returns {workshop: (x, y)}."""
+    `placed`: galaxy -> {"x", "y", "r"} (hosts placed already). `stay`: workshop -> (x, y), the places of the
+    last build of the workshops that stick out of a crowded host without a kept circle: they stay there, and a
+    workshop that comes later turns round them (example: ROSS and FTXS in SC, when DRBSD and VHPC came).
+    Returns {workshop: (x, y)}."""
     out = {}
+    stay = stay or {}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
     two = lambda v: getattr(hosts[v], "also", None) is not None      # noqa: E731
     # a crowded host (more than CROWD workshops inside it): pack them, see pack_workshops
@@ -284,20 +288,51 @@ def nest_galaxies(placed, hosts, ties, ids=None):
         if spots is None:            # (the host was not grown for them: put them in anyway, overlapping)
             spots = pack_workshops(placed[h], ws, placed, -math.pi / 2, -10 ** 9) or {}
         out.update({w: xy for w, xy in spots.items() if w not in keep})
-        out.update({w: spots["reserve:" + ids[w]] for w in circle if "reserve:" + ids[w] in spots})
+        # a workshop bigger than its kept circle (example: HMEM, 324 in a circle of 250) that would cover a
+        # neighbour moves a little: turning (half a degree at a time, both ways) and then inwards (25 at a time)
+        g = placed[h]
+        busy = [(spots[v][0], spots[v][1], placed[v]["r"]) for v in ws if v in spots]
+        for w in sorted(circle, key=lambda w: (-placed[w]["r"], w)):
+            if "reserve:" + ids[w] not in spots:
+                continue
+            cx, cy = spots["reserve:" + ids[w]]
+            rw = placed[w]["r"]
+            near = busy + [(spots[k][0], spots[k][1], keep[k]["r"]) for k in keep
+                           if k != "reserve:" + ids[w] and k in spots and k[8:] not in {ids[v] for v in circle}]
+            a0, d0 = math.atan2(cy - g["y"], cx - g["x"]), math.hypot(cx - g["x"], cy - g["y"])
+            xy = None
+            for j in range(0, int(d0 // 25) + 1):
+                for k in range(121):
+                    a = a0 + math.radians(0.5 * ((k + 1) // 2) * (1 if k % 2 else -1))
+                    x, y = g["x"] + (d0 - 25 * j) * math.cos(a), g["y"] + (d0 - 25 * j) * math.sin(a)
+                    if math.hypot(x - g["x"], y - g["y"]) + rw <= g["r"] and \
+                            all(math.hypot(x - ox, y - oy) >= rw + orr + 20 for ox, oy, orr in near):
+                        xy = (round(x, 1), round(y, 1))
+                        break
+                if xy:
+                    break
+            out[w] = xy or (cx, cy)
+            spots["reserve:" + ids[w]] = out[w]
+            busy.append((out[w][0], out[w][1], rw))
         # a workshop held there only some years takes the direction of its kept circle and lies inside
         # the host by its share of the editions, sticking out of the edge (like RM out of ISMVL)
         # (turning a little, 1 degree at a time both ways, where it would touch another workshop: those with a
         # kept circle first, the most inside first; and when no turn helps, a little further out)
         g = placed[h]
-        taken = [(spots[v][0], spots[v][1], placed[v]["r"]) for v in ws if v in spots]
         kept = lambda w: ids is not None and "reserve:" + ids[w] in spots      # noqa: E731
+        # (those packed in a kept circle are there too: see `circle` above)
+        taken = [(spots[v][0], spots[v][1], placed[v]["r"]) for v in ws if v in spots]
+        taken += [(spots["reserve:" + ids[v]][0], spots["reserve:" + ids[v]][1], placed[v]["r"])
+                  for v in sorted(circle) if kept(v)]
         # a workshop with a kept circle here that now lies in another host (held there more often, see
         # galaxy_hosts) still has its part of this host: it is worked out as before but left empty, so the
         # workshops of this host keep their places (example: WORKS, now in SC, keeps its room in HPDC)
         gone = {w for w in hosts if h in getattr(hosts[w], "others", {}) and w in placed and kept(w)}
         part = lambda w: hosts[w][1] if w in late else hosts[w].others[h]      # noqa: E731
-        for w in sorted(late | gone, key=lambda w: (not kept(w), -part(w), w)):
+        # those that stuck out here in the last build without a kept circle go first and stay where they were
+        # (turning a little only where they would cover another workshop)
+        fixed = {w for w in late if w in stay and not kept(w)}
+        for w in sorted(late | gone, key=lambda w: (w not in fixed, not kept(w), -part(w), w)):
             sx, sy = spots.get("reserve:" + ids[w], (g["x"], g["y"] - 1)) if kept(w) else (g["x"], g["y"] - 1)
             # without a kept circle, a workshop also held with other conferences of the map faces the one it
             # was held with most often of them (example: ROSS, in SC, towards HPDC)
@@ -306,10 +341,12 @@ def nest_galaxies(placed, hosts, ties, ids=None):
             facing = w in late and not kept(w) and bool(far)
             if facing:
                 sx, sy = placed[far[0]]["x"], placed[far[0]]["y"]
+            if w in fixed:
+                sx, sy = stay[w]
             a0, rw = math.atan2(sy - g["y"], sx - g["x"]), placed[w]["r"]
             # without a kept circle or another host to face: anywhere round the host, from the top
-            turns = 121 if kept(w) or facing else 361
-            d = nest_offset(g["r"], rw, part(w))
+            turns = 121 if kept(w) or facing or w in fixed else 361
+            d = math.hypot(sx - g["x"], sy - g["y"]) if w in fixed else nest_offset(g["r"], rw, part(w))
             xy = None
             # (and when no turn up to 60 degrees helps, a little further out, 50 at a time)
             for out_by in range(0, int(2 * rw) + 50, 50):
@@ -649,7 +686,14 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             placed[c]["own"] = round(own[c], 1)
     for w in hosts:
         placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
-    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], ids).items():
+    # a workshop sticking out of a crowded host keeps its place of the last build (moved with its host),
+    # when it was in the same host and has the same size (see nest_galaxies)
+    stay = {}
+    for w in late:
+        o, h = old_gal.get(w), hosts[w][0]
+        if o and h in old_gal and "in" in o and move(o["in"]) == h and abs(o["r"] - size[w]) < 0.05:
+            stay[w] = (round(o["x"] + placed[h]["x"] - old_gal[h]["x"], 1), round(o["y"] + placed[h]["y"] - old_gal[h]["y"], 1))
+    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], ids, stay).items():
         placed[w]["x"], placed[w]["y"] = x, y
     # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
     shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])
