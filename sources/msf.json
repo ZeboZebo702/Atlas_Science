@@ -1,0 +1,880 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "msf",
+  "short": "MSF",
+  "name": "Workshop on Multi-Sensor Fusion for Dynamic Scene Understanding",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/msf/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "June 23-28, 2014",
+   "place": "Columbus, OH, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W19",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "June 7-12, 2015",
+   "place": "Boston, MA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W14",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jianqiang-ren-dblpdcxibca",
+   "name": "Jianqiang Ren",
+   "aliases": [],
+   "dblp": [
+    "32/8120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyungnam-kim-dblpdbxbah",
+   "name": "Kyungnam Kim",
+   "aliases": [],
+   "dblp": [
+    "31/107"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ying-yang-dblpcexhghb",
+   "name": "Michael Ying Yang",
+   "aliases": [],
+   "dblp": [
+    "24/7671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaojin-gong-dblphdxedcj",
+   "name": "Xiaojin Gong",
+   "aliases": [],
+   "dblp": [
+    "73/4329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuri-owechko-dblpgdxchjc",
+   "name": "Yuri Owechko",
+   "aliases": [],
+   "dblp": [
+    "63/2792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-n-rajagopalan-dblphdxdehd",
+   "name": "A. N. Rajagopalan",
+   "aliases": [],
+   "dblp": [
+    "73/3473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baisheng-lai-dblpbfixfhja",
+   "name": "Baisheng Lai",
+   "aliases": [],
+   "dblp": [
+    "158/5790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjorn-e-ottersten-dblpefxcjad",
+   "name": "Björn E. Ottersten",
+   "aliases": [],
+   "dblp": [
+    "45/2903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bodo-rosenhahn-dblpajxcjhd",
+   "name": "Bodo Rosenhahn",
+   "aliases": [],
+   "dblp": [
+    "09/2973"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brittany-morago-dblpbfixfhgf",
+   "name": "Brittany Morago",
+   "aliases": [],
+   "dblp": [
+    "158/5765"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruno-mirbach-dblpbfxdidj",
+   "name": "Bruno Mirbach",
+   "aliases": [],
+   "dblp": [
+    "15/3839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-v-jawahar-dblpjxcvjawahar",
+   "name": "C. V. Jawahar",
+   "aliases": [],
+   "dblp": [
+    "j/CVJawahar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaohua-yan-dblpbfixfhec",
+   "name": "Chaohua Yan",
+   "aliases": [],
+   "dblp": [
+    "158/5742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:devin-k-grady-dblpbgxbaajb",
+   "name": "Devin K. Grady",
+   "aliases": [],
+   "dblp": [
+    "16/10091"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:djamila-aouada-dblpcaxhihc",
+   "name": "Djamila Aouada",
+   "aliases": [],
+   "dblp": [
+    "20/7872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gady-agam-dblpaxgadyagam",
+   "name": "Gady Agam",
+   "aliases": [],
+   "dblp": [
+    "a/GadyAgam"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giang-bui-dblpbfixfiad",
+   "name": "Giang Bui",
+   "aliases": [],
+   "dblp": [
+    "158/5803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hai-wen-chen-dblpbdaxbfjh",
+   "name": "Hai-Wen Chen",
+   "aliases": [],
+   "dblp": [
+    "130/1597"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hui-qian-dblpggxfcjd",
+   "name": "Hui Qian",
+   "aliases": [],
+   "dblp": [
+    "66/5293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiejun-xu-dblpdjxhfee",
+   "name": "Jiejun Xu",
+   "aliases": [],
+   "dblp": [
+    "39/7544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kassem-al-ismaeil-dblpbbjxbfea",
+   "name": "Kassem Al Ismaeil",
+   "aliases": [],
+   "dblp": [
+    "119/1540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kumar-vishal-dblpbfbxadfg",
+   "name": "Kumar Vishal",
+   "aliases": [],
+   "dblp": [
+    "151/0356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-yu-dblpaexbhibyd",
+   "name": "Lu Yu",
+   "aliases": [],
+   "dblp": [
+    "04/1781-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lydia-e-kavraki-dblpkxlydiaekavraki",
+   "name": "Lydia E. Kavraki",
+   "aliases": [],
+   "dblp": [
+    "k/LydiaEKavraki"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-hasegawa-johnson-dblphaxdbig",
+   "name": "Mark Hasegawa-Johnson",
+   "aliases": [],
+   "dblp": [
+    "70/3186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-moll-dblpedxebfe",
+   "name": "Mark Moll",
+   "aliases": [],
+   "dblp": [
+    "43/4154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nasser-m-nasrabadi-dblpefxeiie",
+   "name": "Nasser M. Nasrabadi",
+   "aliases": [],
+   "dblp": [
+    "45/4884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:po-sen-huang-dblpcfxjihe",
+   "name": "Po-Sen Huang",
+   "aliases": [],
+   "dblp": [
+    "25/9874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pratyush-sahay-dblpbcgxaijj",
+   "name": "Pratyush Sahay",
+   "aliases": [],
+   "dblp": [
+    "126/0899"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-j-radke-dblpcbxdfg",
+   "name": "Richard J. Radke",
+   "aliases": [],
+   "dblp": [
+    "21/356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srikrishna-karanam-dblpbgbxgbba",
+   "name": "Srikrishna Karanam",
+   "aliases": [],
+   "dblp": [
+    "161/6110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:t-nathan-mundhenk-dblpiaxejfc",
+   "name": "T. Nathan Mundhenk",
+   "aliases": [],
+   "dblp": [
+    "80/4952"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-s-huang-dblphxthomasshuang",
+   "name": "Thomas S. Huang",
+   "aliases": [],
+   "dblp": [
+    "h/ThomasSHuang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-solignac-dblpbbjxbgdi",
+   "name": "Thomas Solignac",
+   "aliases": [],
+   "dblp": [
+    "119/1638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:visesh-chari-dblpcxvisehchari",
+   "name": "Visesh Chari",
+   "aliases": [],
+   "dblp": [
+    "c/VisehChari"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenhui-zhou-dblpfixcgjeyb",
+   "name": "Wenhui Zhou",
+   "aliases": [],
+   "dblp": [
+    "58/2694-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-zhang-dblpihxbccc",
+   "name": "Xi Zhang",
+   "aliases": [],
+   "dblp": [
+    "87/1222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-chen-dblpcexbfbi",
+   "name": "Xin Chen",
+   "aliases": [],
+   "dblp": [
+    "24/1518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuanzi-yong-dblpbfixfheh",
+   "name": "Xuanzi Yong",
+   "aliases": [],
+   "dblp": [
+    "158/5747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-li-dblpdhxebjayfg",
+   "name": "Yang Li",
+   "aliases": [],
+   "dblp": [
+    "37/4190-56"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ye-duan-dblpdfxbidc",
+   "name": "Ye Duan",
+   "aliases": [],
+   "dblp": [
+    "35/1832"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhangyang-wang-dblpbbjxeacg",
+   "name": "Zhangyang Wang",
+   "aliases": [],
+   "dblp": [
+    "119/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaowen-wang-dblpeexgahg",
+   "name": "Zhaowen Wang",
+   "aliases": [],
+   "dblp": [
+    "44/6076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiqi-zhang-dblpiexigfc",
+   "name": "Zhiqi Zhang",
+   "aliases": [],
+   "dblp": [
+    "84/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "msf2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Integrating LIDAR Range Scans and Photographs with Temporal Changes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brittany-morago-dblpbfixfhgf",
+     "as_printed": "Brittany Morago"
+    },
+    {
+     "id": "name:giang-bui-dblpbfixfiad",
+     "as_printed": "Giang Bui"
+    },
+    {
+     "id": "name:ye-duan-dblpdfxbidc",
+     "as_printed": "Ye Duan"
+    }
+   ]
+  },
+  {
+   "id": "msf2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Guided Depth Upsampling via a Cosparse Analysis Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaojin-gong-dblphdxedcj",
+     "as_printed": "Xiaojin Gong"
+    },
+    {
+     "id": "name:jianqiang-ren-dblpdcxibca",
+     "as_printed": "Jianqiang Ren"
+    },
+    {
+     "id": "name:baisheng-lai-dblpbfixfhja",
+     "as_printed": "Baisheng Lai"
+    },
+    {
+     "id": "name:chaohua-yan-dblpbfixfhec",
+     "as_printed": "Chaohua Yan"
+    },
+    {
+     "id": "name:hui-qian-dblpggxfcjd",
+     "as_printed": "Hui Qian"
+    }
+   ]
+  },
+  {
+   "id": "msf2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Alignment of 3D Building Models with Satellite Images Using Extended Chamfer Matching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xi-zhang-dblpihxbccc",
+     "as_printed": "Xi Zhang"
+    },
+    {
+     "id": "name:gady-agam-dblpaxgadyagam",
+     "as_printed": "Gady Agam"
+    },
+    {
+     "id": "name:xin-chen-dblpcexbfbi",
+     "as_printed": "Xin Chen"
+    }
+   ]
+  },
+  {
+   "id": "msf2014:003",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Active Planning, Sensing, and Recognition Using a Resource-Constrained Discriminant POMDP",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhaowen-wang-dblpeexgahg",
+     "as_printed": "Zhaowen Wang"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang"
+    },
+    {
+     "id": "name:mark-moll-dblpedxebfe",
+     "as_printed": "Mark Moll"
+    },
+    {
+     "id": "name:po-sen-huang-dblpcfxjihe",
+     "as_printed": "Po-Sen Huang"
+    },
+    {
+     "id": "name:devin-k-grady-dblpbgxbaajb",
+     "as_printed": "Devin K. Grady"
+    },
+    {
+     "id": "name:nasser-m-nasrabadi-dblpefxeiie",
+     "as_printed": "Nasser M. Nasrabadi"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang"
+    },
+    {
+     "id": "name:lydia-e-kavraki-dblpkxlydiaekavraki",
+     "as_printed": "Lydia E. Kavraki"
+    },
+    {
+     "id": "name:mark-hasegawa-johnson-dblphaxdbig",
+     "as_printed": "Mark Hasegawa-Johnson"
+    }
+   ]
+  },
+  {
+   "id": "msf2014:004",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Frame Rate Fusion and Upsampling of EO/LIDAR Data for Multiple Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:t-nathan-mundhenk-dblpiaxejfc",
+     "as_printed": "T. Nathan Mundhenk"
+    },
+    {
+     "id": "name:kyungnam-kim-dblpdbxbah",
+     "as_printed": "Kyungnam Kim"
+    },
+    {
+     "id": "name:yuri-owechko-dblpgdxchjc",
+     "as_printed": "Yuri Owechko"
+    }
+   ]
+  },
+  {
+   "id": "msf2014:005",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Feature Regression for Multimodal Image Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-ying-yang-dblpcexhghb",
+     "as_printed": "Michael Ying Yang"
+    },
+    {
+     "id": "name:xuanzi-yong-dblpbfixfheh",
+     "as_printed": "Xuanzi Yong"
+    },
+    {
+     "id": "name:bodo-rosenhahn-dblpajxcjhd",
+     "as_printed": "Bodo Rosenhahn"
+    }
+   ]
+  },
+  {
+   "id": "msf2014:006",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "2D/3D Sensor Exploitation and Fusion for Enhanced Object Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiejun-xu-dblpdjxhfee",
+     "as_printed": "Jiejun Xu"
+    },
+    {
+     "id": "name:kyungnam-kim-dblpdbxbah",
+     "as_printed": "Kyungnam Kim"
+    },
+    {
+     "id": "name:zhiqi-zhang-dblpiexigfc",
+     "as_printed": "Zhiqi Zhang"
+    },
+    {
+     "id": "name:hai-wen-chen-dblpbdaxbfjh",
+     "as_printed": "Hai-Wen Chen"
+    },
+    {
+     "id": "name:yuri-owechko-dblpgdxchjc",
+     "as_printed": "Yuri Owechko"
+    }
+   ]
+  },
+  {
+   "id": "msf2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Geometric inpainting of 3D structures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pratyush-sahay-dblpbcgxaijj",
+     "as_printed": "Pratyush Sahay"
+    },
+    {
+     "id": "name:a-n-rajagopalan-dblphdxdehd",
+     "as_printed": "A. N. Rajagopalan"
+    }
+   ]
+  },
+  {
+   "id": "msf2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Real-time non-rigid multi-frame depth video super-resolution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kassem-al-ismaeil-dblpbbjxbfea",
+     "as_printed": "Kassem Al Ismaeil"
+    },
+    {
+     "id": "name:djamila-aouada-dblpcaxhihc",
+     "as_printed": "Djamila Aouada"
+    },
+    {
+     "id": "name:thomas-solignac-dblpbbjxbgdi",
+     "as_printed": "Thomas Solignac"
+    },
+    {
+     "id": "name:bruno-mirbach-dblpbfxdidj",
+     "as_printed": "Bruno Mirbach"
+    },
+    {
+     "id": "name:bjorn-e-ottersten-dblpefxcjad",
+     "as_printed": "Björn E. Ottersten"
+    }
+   ]
+  },
+  {
+   "id": "msf2015:002",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Accurate localization by fusing images and GPS signals",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kumar-vishal-dblpbfbxadfg",
+     "as_printed": "Kumar Vishal"
+    },
+    {
+     "id": "name:c-v-jawahar-dblpjxcvjawahar",
+     "as_printed": "C. V. Jawahar"
+    },
+    {
+     "id": "name:visesh-chari-dblpcxvisehchari",
+     "as_printed": "Visesh Chari"
+    }
+   ]
+  },
+  {
+   "id": "msf2015:003",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Exploiting global priors for RGB-D saliency detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jianqiang-ren-dblpdcxibca",
+     "as_printed": "Jianqiang Ren"
+    },
+    {
+     "id": "name:xiaojin-gong-dblphdxedcj",
+     "as_printed": "Xiaojin Gong"
+    },
+    {
+     "id": "name:lu-yu-dblpaexbhibyd",
+     "as_printed": "Lu Yu"
+    },
+    {
+     "id": "name:wenhui-zhou-dblpfixcgjeyb",
+     "as_printed": "Wenhui Zhou"
+    },
+    {
+     "id": "name:michael-ying-yang-dblpcexhghb",
+     "as_printed": "Michael Ying Yang"
+    }
+   ]
+  },
+  {
+   "id": "msf2015:004",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Sparse re-id: Block sparsity for person re-identification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:srikrishna-karanam-dblpbgbxgbba",
+     "as_printed": "Srikrishna Karanam"
+    },
+    {
+     "id": "name:yang-li-dblpdhxebjayfg",
+     "as_printed": "Yang Li"
+    },
+    {
+     "id": "name:richard-j-radke-dblpcbxdfg",
+     "as_printed": "Richard J. Radke"
+    }
+   ]
+  }
+ ]
+}

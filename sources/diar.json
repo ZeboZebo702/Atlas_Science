@@ -1,0 +1,779 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "diar",
+  "short": "DIAR",
+  "name": "IEEE Workshop on Document Image Analysis and Retrieval",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/diar/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2003,
+   "dates": "June 16-22, 2003",
+   "place": "Madison, WI, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:chew-lim-tan-dblptxchewlimtan",
+   "name": "Chew Lim Tan",
+   "aliases": [],
+   "dblp": [
+    "t/ChewLimTan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-lu-dblphexgejdyb",
+   "name": "Yue Lu",
+   "aliases": [],
+   "dblp": [
+    "74/6493-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-nayani-dblpbhixffaj",
+   "name": "Abhishek Nayani",
+   "aliases": [],
+   "dblp": [
+    "178/5509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alceu-de-souza-britto-jr-dblpjixfbab",
+   "name": "Alceu de Souza Britto Jr.",
+   "aliases": [],
+   "dblp": [
+    "98/5101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-v-jawahar-dblpjxcvjawahar",
+   "name": "C. V. Jawahar",
+   "aliases": [],
+   "dblp": [
+    "j/CVJawahar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ching-y-suen-dblpsxchingysuen",
+   "name": "Ching Y. Suen",
+   "aliases": [],
+   "dblp": [
+    "s/ChingYSuen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-m-strohmaier-dblpjbxbcbj",
+   "name": "Christian M. Strohmaier",
+   "aliases": [],
+   "dblp": [
+    "91/1219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-ringlstetter-dblpdgxbdee",
+   "name": "Christoph Ringlstetter",
+   "aliases": [],
+   "dblp": [
+    "36/1344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-menoti-dblpbaxcide",
+   "name": "David Menoti",
+   "aliases": [],
+   "dblp": [
+    "10/2834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-s-doermann-dblpiixgjcb",
+   "name": "David S. Doermann",
+   "aliases": [],
+   "dblp": [
+    "88/6921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dibio-leandro-borges-dblpghxfbic",
+   "name": "Díbio Leandro Borges",
+   "aliases": [],
+   "dblp": [
+    "67/5182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-nagy-dblpacxdccg",
+   "name": "George Nagy",
+   "aliases": [],
+   "dblp": [
+    "02/3226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerhard-o-michler-dblpgcxfjdb",
+   "name": "Gerhard O. Michler",
+   "aliases": [],
+   "dblp": [
+    "62/5931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerhard-schneider-dblpfhxecec",
+   "name": "Gerhard Schneider",
+   "aliases": [],
+   "dblp": [
+    "57/4242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiping-li-dblpagxfehbyb",
+   "name": "Huiping Li",
+   "aliases": [],
+   "dblp": [
+    "06/5471-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jamie-l-rothfeder-dblpejxecai",
+   "name": "Jamie L. Rothfeder",
+   "aliases": [],
+   "dblp": [
+    "49/4208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-yun-nie-dblpnxjianyunnie",
+   "name": "Jian Yun Nie",
+   "aliases": [],
+   "dblp": [
+    "n/JianYunNie"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-sun-dblpsxjunsune",
+   "name": "Jun Sun",
+   "aliases": [],
+   "dblp": [
+    "s/JunSun4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-dennis-dblpbhixffbc",
+   "name": "K. Dennis",
+   "aliases": [],
+   "dblp": [
+    "178/5512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-u-schulz-dblpsxkuschulz",
+   "name": "Klaus U. Schulz",
+   "aliases": [],
+   "dblp": [
+    "s/KUSchulz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-zhang-dblpijxfjjcyf",
+   "name": "Li Zhang",
+   "aliases": [],
+   "dblp": [
+    "89/5992-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-n-s-s-k-pavan-kumar-dblpcdxeidd",
+   "name": "M. N. S. S. K. Pavan Kumar",
+   "aliases": [],
+   "dblp": [
+    "23/4833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-suzuki-dblpahxbggd",
+   "name": "M. Suzuki",
+   "aliases": [],
+   "dblp": [
+    "07/1663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-cheriet-dblpgjxedbh",
+   "name": "Mohamed Cheriet",
+   "aliases": [],
+   "dblp": [
+    "69/4317"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+   "name": "P. J. Narayanan",
+   "aliases": [],
+   "dblp": [
+    "n/PJNarayanan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-s-ravi-kiran-dblpcdxbdfb",
+   "name": "S. S. Ravi Kiran",
+   "aliases": [],
+   "dblp": [
+    "23/1351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satoshi-naoi-dblpebxbhih",
+   "name": "Satoshi Naoi",
+   "aliases": [],
+   "dblp": [
+    "41/1787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaolei-feng-dblpegxbbff",
+   "name": "Shaolei Feng",
+   "aliases": [],
+   "dblp": [
+    "46/1155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharad-c-seth-dblpbfxddhc",
+   "name": "Sharad C. Seth",
+   "aliases": [],
+   "dblp": [
+    "15/3372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shashank-k-mehta-dblpjgxebfj",
+   "name": "Shashank K. Mehta",
+   "aliases": [],
+   "dblp": [
+    "96/4159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siegfried-fuchs-dblpgjxfige",
+   "name": "Siegfried Fuchs",
+   "aliases": [],
+   "dblp": [
+    "69/5864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stoyan-mihov-dblpghxgeei",
+   "name": "Stoyan Mihov",
+   "aliases": [],
+   "dblp": [
+    "67/6448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toni-m-rath-dblpbcxdchd",
+   "name": "Toni M. Rath",
+   "aliases": [],
+   "dblp": [
+    "12/3273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:worku-alemu-dblpbhixfejj",
+   "name": "Worku Alemu",
+   "aliases": [],
+   "dblp": [
+    "178/5499"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yefeng-zheng-dblpeexgfba",
+   "name": "Yefeng Zheng",
+   "aliases": [],
+   "dblp": [
+    "44/6510"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:youssef-fataicha-dblpihxcjdh",
+   "name": "Youssef Fataicha",
+   "aliases": [],
+   "dblp": [
+    "87/2937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-lin-dblphexcfhh",
+   "name": "Yu Lin",
+   "aliases": [],
+   "dblp": [
+    "74/2577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yukata-katsuyama-dblpbhixffab",
+   "name": "Yukata Katsuyama",
+   "aliases": [],
+   "dblp": [
+    "178/5501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhe-wang-dblphfxdbfi",
+   "name": "Zhe Wang",
+   "aliases": [],
+   "dblp": [
+    "75/3158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "diar2003:000",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Indirect Symbolic Correlation Approach to Unsegmented Text Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:george-nagy-dblpacxdccg",
+     "as_printed": "George Nagy"
+    },
+    {
+     "id": "name:sharad-c-seth-dblpbfxddhc",
+     "as_printed": "Sharad C. Seth"
+    },
+    {
+     "id": "name:shashank-k-mehta-dblpjgxebfj",
+     "as_printed": "Shashank K. Mehta"
+    },
+    {
+     "id": "name:yu-lin-dblphexcfhh",
+     "as_printed": "Yu Lin"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:001",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Background Line Detection with A Stochastic Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yefeng-zheng-dblpeexgfba",
+     "as_printed": "Yefeng Zheng"
+    },
+    {
+     "id": "name:huiping-li-dblpagxfehbyb",
+     "as_printed": "Huiping Li"
+    },
+    {
+     "id": "name:david-s-doermann-dblpiixgjcb",
+     "as_printed": "David S. Doermann"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:002",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Text Processing Method for E-learning Videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jun-sun-dblpsxjunsune",
+     "as_printed": "Jun Sun"
+    },
+    {
+     "id": "name:yukata-katsuyama-dblpbhixffab",
+     "as_printed": "Yukata Katsuyama"
+    },
+    {
+     "id": "name:satoshi-naoi-dblpebxbhih",
+     "as_printed": "Satoshi Naoi"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:003",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Information Retrieval Based on OCR Errors in Scanned Documents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:youssef-fataicha-dblpihxcjdh",
+     "as_printed": "Youssef Fataicha"
+    },
+    {
+     "id": "name:mohamed-cheriet-dblpgjxedbh",
+     "as_printed": "Mohamed Cheriet"
+    },
+    {
+     "id": "name:jian-yun-nie-dblpnxjianyunnie",
+     "as_printed": "Jian Yun Nie"
+    },
+    {
+     "id": "name:ching-y-suen-dblpsxchingysuen",
+     "as_printed": "Ching Y. Suen"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:004",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Automatic reference linking in distributed digital libraries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:k-dennis-dblpbhixffbc",
+     "as_printed": "K. Dennis"
+    },
+    {
+     "id": "name:gerhard-o-michler-dblpgcxfjdb",
+     "as_printed": "Gerhard O. Michler"
+    },
+    {
+     "id": "name:gerhard-schneider-dblpfhxecec",
+     "as_printed": "Gerhard Schneider"
+    },
+    {
+     "id": "name:m-suzuki-dblpahxbggd",
+     "as_printed": "M. Suzuki"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:005",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "A Web-based System for Retrieving Document Images from Digital Library",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-zhang-dblpijxfjjcyf",
+     "as_printed": "Li Zhang"
+    },
+    {
+     "id": "name:yue-lu-dblphexgejdyb",
+     "as_printed": "Yue Lu"
+    },
+    {
+     "id": "name:chew-lim-tan-dblptxchewlimtan",
+     "as_printed": "Chew Lim Tan"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:006",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Handwritten Amharic Bank Check Recognition Using Hidden Markov Random Field",
+   "session": "",
+   "people": [
+    {
+     "id": "name:worku-alemu-dblpbhixfejj",
+     "as_printed": "Worku Alemu"
+    },
+    {
+     "id": "name:siegfried-fuchs-dblpgjxfige",
+     "as_printed": "Siegfried Fuchs"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:007",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Salient Features and Hypothesis Testing: evaluating a novel approach for segmentation and address block location",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-menoti-dblpbaxcide",
+     "as_printed": "David Menoti"
+    },
+    {
+     "id": "name:dibio-leandro-borges-dblpghxfbic",
+     "as_printed": "Díbio Leandro Borges"
+    },
+    {
+     "id": "name:alceu-de-souza-britto-jr-dblpjixfbab",
+     "as_printed": "Alceu de Souza Britto Jr."
+    }
+   ]
+  },
+  {
+   "id": "diar2003:008",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Using Corner Feature Correspondences to Rank Word Images by Similarity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jamie-l-rothfeder-dblpejxecai",
+     "as_printed": "Jamie L. Rothfeder"
+    },
+    {
+     "id": "name:shaolei-feng-dblpegxbbff",
+     "as_printed": "Shaolei Feng"
+    },
+    {
+     "id": "name:toni-m-rath-dblpbcxdchd",
+     "as_printed": "Toni M. Rath"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:009",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Word Extraction Using Area Voronoi Diagram",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhe-wang-dblphfxdbfi",
+     "as_printed": "Zhe Wang"
+    },
+    {
+     "id": "name:yue-lu-dblphexgejdyb",
+     "as_printed": "Yue Lu"
+    },
+    {
+     "id": "name:chew-lim-tan-dblptxchewlimtan",
+     "as_printed": "Chew Lim Tan"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:010",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "A visual and interactive tool for optimizing lexical postcorrection of OCR results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-m-strohmaier-dblpjbxbcbj",
+     "as_printed": "Christian M. Strohmaier"
+    },
+    {
+     "id": "name:christoph-ringlstetter-dblpdgxbdee",
+     "as_printed": "Christoph Ringlstetter"
+    },
+    {
+     "id": "name:klaus-u-schulz-dblpsxkuschulz",
+     "as_printed": "Klaus U. Schulz"
+    },
+    {
+     "id": "name:stoyan-mihov-dblpghxgeei",
+     "as_printed": "Stoyan Mihov"
+    }
+   ]
+  },
+  {
+   "id": "diar2003:011",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Tools for Developing OCRs for Indian Scripts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:m-n-s-s-k-pavan-kumar-dblpcdxeidd",
+     "as_printed": "M. N. S. S. K. Pavan Kumar"
+    },
+    {
+     "id": "name:s-s-ravi-kiran-dblpcdxbdfb",
+     "as_printed": "S. S. Ravi Kiran"
+    },
+    {
+     "id": "name:abhishek-nayani-dblpbhixffaj",
+     "as_printed": "Abhishek Nayani"
+    },
+    {
+     "id": "name:c-v-jawahar-dblpjxcvjawahar",
+     "as_printed": "C. V. Jawahar"
+    },
+    {
+     "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+     "as_printed": "P. J. Narayanan"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,793 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ddcv",
+  "short": "DD-CV",
+  "name": "Workshop on Dataset Distillation for Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/ddcv/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 16-22, 2024",
+   "place": "Seattle, WA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2024_workshops/DDCV",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ahmad-sajedi-dblpcjaxhgbc",
+   "name": "Ahmad Sajedi",
+   "aliases": [],
+   "dblp": [
+    "290/7612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-h-sung-dblphjxbcac",
+   "name": "Andrew H. Sung",
+   "aliases": [],
+   "dblp": [
+    "79/1202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-zhao-dblpjexeibaybf",
+   "name": "Bo Zhao",
+   "aliases": [],
+   "dblp": [
+    "94/4810-15"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:derui-zhu-dblpcadxjdca",
+   "name": "Derui Zhu",
+   "aliases": [],
+   "dblp": [
+    "203/9320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guang-li-dblpbexdhgeyi",
+   "name": "Guang Li",
+   "aliases": [],
+   "dblp": [
+    "14/3764-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hojun-lee-dblpaexfcdjyc",
+   "name": "Hojun Lee",
+   "aliases": [],
+   "dblp": [
+    "04/5239-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaeyoung-yoo-dblpbfgxjdjd",
+   "name": "Jaeyoung Yoo",
+   "aliases": [],
+   "dblp": [
+    "156/9393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jani-boutellier-dblphixgcba",
+   "name": "Jani Boutellier",
+   "aliases": [],
+   "dblp": [
+    "78/6210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiahui-geng-dblpccixfgcf",
+   "name": "Jiahui Geng",
+   "aliases": [],
+   "dblp": [
+    "228/5625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianyang-gu-dblpcebxhddc",
+   "name": "Jianyang Gu",
+   "aliases": [],
+   "dblp": [
+    "241/7332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiman-kim-dblpeixhbgd",
+   "name": "Jiman Kim",
+   "aliases": [],
+   "dblp": [
+    "48/7163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junhoo-lee-dblpdggxfdic",
+   "name": "Junhoo Lee",
+   "aliases": [],
+   "dblp": [
+    "366/5382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-wang-dblphixcaccydg",
+   "name": "Kai Wang",
+   "aliases": [],
+   "dblp": [
+    "78/2022-36"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keisuke-maeda-dblpbdexdabf",
+   "name": "Keisuke Maeda",
+   "aliases": [],
+   "dblp": [
+    "134/3015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-mets-dblpcdxbbfdb",
+   "name": "Kevin Mets",
+   "aliases": [],
+   "dblp": [
+    "23/11531"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-n-plataniotis-dblppxkonstantinosnplataniotis",
+   "name": "Konstantinos N. Plataniotis",
+   "aliases": [],
+   "dblp": [
+    "p/KonstantinosNPlataniotis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:longzhen-li-dblpbbjxicci",
+   "name": "Longzhen Li",
+   "aliases": [],
+   "dblp": [
+    "119/8228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucy-z-liu-dblpdfixeiff",
+   "name": "Lucy Z. Liu",
+   "aliases": [],
+   "dblp": [
+    "358/4855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-hauswirth-dblphxmanfredhauswirth",
+   "name": "Manfred Hauswirth",
+   "aliases": [],
+   "dblp": [
+    "h/ManfredHauswirth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masud-an-nur-islam-fahim-dblpcadxdjci",
+   "name": "Masud An-Nur Islam Fahim",
+   "aliases": [],
+   "dblp": [
+    "203/3928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:md-shohel-rana-dblpccfxdhae",
+   "name": "Md. Shohel Rana",
+   "aliases": [],
+   "dblp": [
+    "225/3704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miki-haseyama-dblpcjxfjie",
+   "name": "Miki Haseyama",
+   "aliases": [],
+   "dblp": [
+    "29/5984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-nur-nobi-dblpdbgxacfj",
+   "name": "Mohammad Nur Nobi",
+   "aliases": [],
+   "dblp": [
+    "316/0259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muyang-he-dblpbjcxgbib",
+   "name": "Muyang He",
+   "aliases": [],
+   "dblp": [
+    "192/6181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nojun-kwak-dblpejxciag",
+   "name": "Nojun Kwak",
+   "aliases": [],
+   "dblp": [
+    "49/2806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qi-xuan-dblpdhxiiiiyb",
+   "name": "Qi Xuan",
+   "aliases": [],
+   "dblp": [
+    "37/8888-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raghavendra-singh-dblphhxfbha",
+   "name": "Raghavendra Singh",
+   "aliases": [],
+   "dblp": [
+    "77/5170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ren-togo-dblpbihxaagj",
+   "name": "Ren Togo",
+   "aliases": [],
+   "dblp": [
+    "187/0069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saeed-vahidian-dblpbgfxadid",
+   "name": "Saeed Vahidian",
+   "aliases": [],
+   "dblp": [
+    "165/0383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samir-khaki-dblpdaexddja",
+   "name": "Samir Khaki",
+   "aliases": [],
+   "dblp": [
+    "304/3390"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuo-yang-dblphixbbac",
+   "name": "Shuo Yang",
+   "aliases": [],
+   "dblp": [
+    "78/1102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sonja-schimmler-dblpjexgcc",
+   "name": "Sonja Schimmler",
+   "aliases": [],
+   "dblp": [
+    "94/622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suyoung-kim-dblpgfxcacd",
+   "name": "Suyoung Kim",
+   "aliases": [],
+   "dblp": [
+    "65/2023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takahiro-ogawa-dblpefxgfci",
+   "name": "Takahiro Ogawa",
+   "aliases": [],
+   "dblp": [
+    "45/6528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiejun-huang-dblphxtiejunhuang",
+   "name": "Tiejun Huang",
+   "aliases": [],
+   "dblp": [
+    "h/TiejunHuang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-de-schepper-dblpbjdxedha",
+   "name": "Tom De Schepper",
+   "aliases": [],
+   "dblp": [
+    "193/4370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-wei-dblpcexebafyfi",
+   "name": "Wei Wei",
+   "aliases": [],
+   "dblp": [
+    "24/4105-58"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuguang-chen-dblphbxbchh",
+   "name": "Xuguang Chen",
+   "aliases": [],
+   "dblp": [
+    "71/1277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-lu-dblpcgxfggcyeb",
+   "name": "Yao Lu",
+   "aliases": [],
+   "dblp": [
+    "26/5662-41"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuri-a-lawryshyn-dblpbcfxjbea",
+   "name": "Yuri A. Lawryshyn",
+   "aliases": [],
+   "dblp": [
+    "125/9140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zongxiong-chen-dblpcfgxgdde",
+   "name": "Zongxiong Chen",
+   "aliases": [],
+   "dblp": [
+    "256/6334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ddcv2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Exploring the Impact of Dataset Bias on Dataset Distillation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yao-lu-dblpcgxfggcyeb",
+     "as_printed": "Yao Lu"
+    },
+    {
+     "id": "name:jianyang-gu-dblpcebxhddc",
+     "as_printed": "Jianyang Gu"
+    },
+    {
+     "id": "name:xuguang-chen-dblphbxbchh",
+     "as_printed": "Xuguang Chen"
+    },
+    {
+     "id": "name:saeed-vahidian-dblpbgfxadid",
+     "as_printed": "Saeed Vahidian"
+    },
+    {
+     "id": "name:qi-xuan-dblpdhxiiiiyb",
+     "as_printed": "Qi Xuan"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Generative Dataset Distillation: Balancing Global Structure and Local Details",
+   "session": "",
+   "people": [
+    {
+     "id": "name:longzhen-li-dblpbbjxicci",
+     "as_printed": "Longzhen Li"
+    },
+    {
+     "id": "name:guang-li-dblpbexdhgeyi",
+     "as_printed": "Guang Li"
+    },
+    {
+     "id": "name:ren-togo-dblpbihxaagj",
+     "as_printed": "Ren Togo"
+    },
+    {
+     "id": "name:keisuke-maeda-dblpbdexdabf",
+     "as_printed": "Keisuke Maeda"
+    },
+    {
+     "id": "name:takahiro-ogawa-dblpefxgfci",
+     "as_printed": "Takahiro Ogawa"
+    },
+    {
+     "id": "name:miki-haseyama-dblpcjxfjie",
+     "as_printed": "Miki Haseyama"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "AugData Distillation for Monocular 3D Human Pose Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiman-kim-dblpeixhbgd",
+     "as_printed": "Jiman Kim"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Coreset Selection for Object Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hojun-lee-dblpaexfcdjyc",
+     "as_printed": "Hojun Lee"
+    },
+    {
+     "id": "name:suyoung-kim-dblpgfxcacd",
+     "as_printed": "Suyoung Kim"
+    },
+    {
+     "id": "name:junhoo-lee-dblpdggxfdic",
+     "as_printed": "Junhoo Lee"
+    },
+    {
+     "id": "name:jaeyoung-yoo-dblpbfgxjdjd",
+     "as_printed": "Jaeyoung Yoo"
+    },
+    {
+     "id": "name:nojun-kwak-dblpejxciag",
+     "as_printed": "Nojun Kwak"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "ATOM: Attention Mixer for Efficient Dataset Distillation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samir-khaki-dblpdaexddja",
+     "as_printed": "Samir Khaki"
+    },
+    {
+     "id": "name:ahmad-sajedi-dblpcjaxhgbc",
+     "as_printed": "Ahmad Sajedi"
+    },
+    {
+     "id": "name:kai-wang-dblphixcaccydg",
+     "as_printed": "Kai Wang"
+    },
+    {
+     "id": "name:lucy-z-liu-dblpdfixeiff",
+     "as_printed": "Lucy Z. Liu"
+    },
+    {
+     "id": "name:yuri-a-lawryshyn-dblpbcfxjbea",
+     "as_printed": "Yuri A. Lawryshyn"
+    },
+    {
+     "id": "name:konstantinos-n-plataniotis-dblppxkonstantinosnplataniotis",
+     "as_printed": "Konstantinos N. Plataniotis"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Dataset condensation with latent quantile matching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-wei-dblpcexebafyfi",
+     "as_printed": "Wei Wei"
+    },
+    {
+     "id": "name:tom-de-schepper-dblpbjdxedha",
+     "as_printed": "Tom De Schepper"
+    },
+    {
+     "id": "name:kevin-mets-dblpcdxbbfdb",
+     "as_printed": "Kevin Mets"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Large-scale Dataset Pruning with Dynamic Uncertainty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:muyang-he-dblpbjcxgbib",
+     "as_printed": "Muyang He"
+    },
+    {
+     "id": "name:shuo-yang-dblphixbbac",
+     "as_printed": "Shuo Yang"
+    },
+    {
+     "id": "name:tiejun-huang-dblphxtiejunhuang",
+     "as_printed": "Tiejun Huang"
+    },
+    {
+     "id": "name:bo-zhao-dblpjexeibaybf",
+     "as_printed": "Bo Zhao"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "DeepDistAL: Deepfake Dataset Distillation using Active Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:md-shohel-rana-dblpccfxdhae",
+     "as_printed": "Md. Shohel Rana"
+    },
+    {
+     "id": "name:mohammad-nur-nobi-dblpdbgxacfj",
+     "as_printed": "Mohammad Nur Nobi"
+    },
+    {
+     "id": "name:andrew-h-sung-dblphjxbcac",
+     "as_printed": "Andrew H. Sung"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "DynaDistill: Leveraging Real-Time Feedback for Effective Dataset Distillation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zongxiong-chen-dblpcfgxgdde",
+     "as_printed": "Zongxiong Chen"
+    },
+    {
+     "id": "name:derui-zhu-dblpcadxjdca",
+     "as_printed": "Derui Zhu"
+    },
+    {
+     "id": "name:jiahui-geng-dblpccixfgcf",
+     "as_printed": "Jiahui Geng"
+    },
+    {
+     "id": "name:sonja-schimmler-dblpjexgcc",
+     "as_printed": "Sonja Schimmler"
+    },
+    {
+     "id": "name:manfred-hauswirth-dblphxmanfredhauswirth",
+     "as_printed": "Manfred Hauswirth"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Leveraging Perceptual Scores for Dataset Pruning in Computer Vision Tasks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raghavendra-singh-dblphhxfbha",
+     "as_printed": "Raghavendra Singh"
+    }
+   ]
+  },
+  {
+   "id": "ddcv2024:010",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "CheckMATE: Efficient Video Summarization by Checking Mutually Averaged Temporal Encapsulation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masud-an-nur-islam-fahim-dblpcadxdjci",
+     "as_printed": "Masud An-Nur Islam Fahim"
+    },
+    {
+     "id": "name:jani-boutellier-dblphixgcba",
+     "as_printed": "Jani Boutellier"
+    }
+   ]
+  }
+ ]
+}

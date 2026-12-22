@@ -1,0 +1,545 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "pcp",
+  "short": "Point Cloud Processing",
+  "name": "IEEE Workshop on Point Cloud Processing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/pcp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "June 16-21, 2012",
+   "place": "Providence, RI, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ioannis-stamos-dblpedxbjaf",
+   "name": "Ioannis Stamos",
+   "aliases": [],
+   "dblp": [
+    "43/1905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suya-you-dblpjixdefb",
+   "name": "Suya You",
+   "aliases": [],
+   "dblp": [
+    "98/3451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:agis-mesolongitis-dblpbbhxicih",
+   "name": "Agis Mesolongitis",
+   "aliases": [],
+   "dblp": [
+    "117/8287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brad-davis-dblpgjxcbch",
+   "name": "Brad Davis",
+   "aliases": [],
+   "dblp": [
+    "69/2127"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:clement-creusot-dblpfbxjjeb",
+   "name": "Clement Creusot",
+   "aliases": [],
+   "dblp": [
+    "51/9941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-doria-dblpbbhxibfd",
+   "name": "David Doria",
+   "aliases": [],
+   "dblp": [
+    "117/8153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-p-ferrie-dblpfhxehab",
+   "name": "Frank P. Ferrie",
+   "aliases": [],
+   "dblp": [
+    "57/4701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jane-macfarlane-dblphgxbhii",
+   "name": "Jane MacFarlane",
+   "aliases": [],
+   "dblp": [
+    "76/1788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiaping-zhao-dblpdaxbbced",
+   "name": "Jiaping Zhao",
+   "aliases": [],
+   "dblp": [
+    "30/11243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jim-austin-dblpaxjimaustin",
+   "name": "Jim Austin",
+   "aliases": [],
+   "dblp": [
+    "a/JimAustin"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jing-huang-dblpbexeideyca",
+   "name": "Jing Huang",
+   "aliases": [],
+   "dblp": [
+    "14/4834-20"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-lam-dblpcgxbejg",
+   "name": "Joseph Lam",
+   "aliases": [],
+   "dblp": [
+    "26/1496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julie-digne-dblpbbxigji",
+   "name": "Julie Digne",
+   "aliases": [],
+   "dblp": [
+    "11/8698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-guan-dblpidxjdh",
+   "name": "Li Guan",
+   "aliases": [],
+   "dblp": [
+    "83/937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-a-greenspan-dblpgxmichaelagreenspan",
+   "name": "Michael A. Greenspan",
+   "aliases": [],
+   "dblp": [
+    "g/MichaelAGreenspan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-gschwandtner-dblpbbxgchb",
+   "name": "Michael Gschwandtner",
+   "aliases": [],
+   "dblp": [
+    "11/6271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-e-pears-dblppxnickepears",
+   "name": "Nick E. Pears",
+   "aliases": [],
+   "dblp": [
+    "p/NickEPears"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pat-marion-dblpbbhxicic",
+   "name": "Pat Marion",
+   "aliases": [],
+   "dblp": [
+    "117/8282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-h-tu-dblpjhxcebg",
+   "name": "Peter H. Tu",
+   "aliases": [],
+   "dblp": [
+    "97/2416"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-j-radke-dblpcbxdfg",
+   "name": "Richard J. Radke",
+   "aliases": [],
+   "dblp": [
+    "21/356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roland-kwitt-dblpgaxebea",
+   "name": "Roland Kwitt",
+   "aliases": [],
+   "dblp": [
+    "60/4140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruisheng-wang-dblpecxfcbb",
+   "name": "Ruisheng Wang",
+   "aliases": [],
+   "dblp": [
+    "42/5211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sam-friedman-dblpeixjjeb",
+   "name": "Sam Friedman",
+   "aliases": [],
+   "dblp": [
+    "48/9941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ser-nam-lim-dblpaexggdd",
+   "name": "Ser-Nam Lim",
+   "aliases": [],
+   "dblp": [
+    "04/6633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ting-yu-dblpyxtingyuyd",
+   "name": "Ting Yu",
+   "aliases": [],
+   "dblp": [
+    "y/TingYu-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "pcp2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Online facade reconstruction from dominant frequencies in structured point clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sam-friedman-dblpeixjjeb",
+     "as_printed": "Sam Friedman"
+    },
+    {
+     "id": "name:ioannis-stamos-dblpedxbjaf",
+     "as_printed": "Ioannis Stamos"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Road network extraction from airborne LiDAR data using scene context",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiaping-zhao-dblpdaxbbced",
+     "as_printed": "Jiaping Zhao"
+    },
+    {
+     "id": "name:suya-you-dblpjixdefb",
+     "as_printed": "Suya You"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Detection of windows in point clouds of urban scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:agis-mesolongitis-dblpbbhxicih",
+     "as_printed": "Agis Mesolongitis"
+    },
+    {
+     "id": "name:ioannis-stamos-dblpedxbjaf",
+     "as_printed": "Ioannis Stamos"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Shape matching of repeatable interest segments in 3D point clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joseph-lam-dblpcgxbejg",
+     "as_printed": "Joseph Lam"
+    },
+    {
+     "id": "name:michael-a-greenspan-dblpgxmichaelagreenspan",
+     "as_printed": "Michael A. Greenspan"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Automatic registration of mobile LiDAR and spherical panoramas",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ruisheng-wang-dblpecxfcbb",
+     "as_printed": "Ruisheng Wang"
+    },
+    {
+     "id": "name:frank-p-ferrie-dblpfhxehab",
+     "as_printed": "Frank P. Ferrie"
+    },
+    {
+     "id": "name:jane-macfarlane-dblphgxbhii",
+     "as_printed": "Jane MacFarlane"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Point cloud matching based on 3D self-similarity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jing-huang-dblpbexeideyca",
+     "as_printed": "Jing Huang"
+    },
+    {
+     "id": "name:suya-you-dblpjixdefb",
+     "as_printed": "Suya You"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Simultaneous image segmentation and 3D plane fitting for RGB-D sensors - An iterative framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-guan-dblpidxjdh",
+     "as_printed": "Li Guan"
+    },
+    {
+     "id": "name:ting-yu-dblpyxtingyuyd",
+     "as_printed": "Ting Yu"
+    },
+    {
+     "id": "name:peter-h-tu-dblpjhxcebg",
+     "as_printed": "Peter H. Tu"
+    },
+    {
+     "id": "name:ser-nam-lim-dblpaexggdd",
+     "as_printed": "Ser-Nam Lim"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:007",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "3D landmark model discovery from a registered set of organic shapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:clement-creusot-dblpfbxjjeb",
+     "as_printed": "Clement Creusot"
+    },
+    {
+     "id": "name:nick-e-pears-dblppxnickepears",
+     "as_printed": "Nick E. Pears"
+    },
+    {
+     "id": "name:jim-austin-dblpaxjimaustin",
+     "as_printed": "Jim Austin"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:008",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Filling large holes in LiDAR data by inpainting depth gradients",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-doria-dblpbbhxibfd",
+     "as_printed": "David Doria"
+    },
+    {
+     "id": "name:richard-j-radke-dblpcbxdfg",
+     "as_printed": "Richard J. Radke"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:009",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Similarity based filtering of point clouds",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julie-digne-dblpbbxigji",
+     "as_printed": "Julie Digne"
+    }
+   ]
+  },
+  {
+   "id": "pcp2012:010",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "PCL and ParaView - Connecting the dots",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pat-marion-dblpbbhxicic",
+     "as_printed": "Pat Marion"
+    },
+    {
+     "id": "name:roland-kwitt-dblpgaxebea",
+     "as_printed": "Roland Kwitt"
+    },
+    {
+     "id": "name:brad-davis-dblpgjxcbch",
+     "as_printed": "Brad Davis"
+    },
+    {
+     "id": "name:michael-gschwandtner-dblpbbxgchb",
+     "as_printed": "Michael Gschwandtner"
+    }
+   ]
+  }
+ ]
+}

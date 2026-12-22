@@ -1,0 +1,731 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dfad",
+  "short": "DFAD",
+  "name": "Workshop and Challenge on DeepFake Analysis and Detection",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/dfad/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 16-22, 2024",
+   "place": "Seattle, WA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2024_workshops/DFAD",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:gian-luca-marcialis-dblpchxdich",
+   "name": "Gian Luca Marcialis",
+   "aliases": [],
+   "dblp": [
+    "27/3827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giulia-orru-dblpcbhxcdfe",
+   "name": "Giulia Orrù",
+   "aliases": [],
+   "dblp": [
+    "217/2354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-maurizio-la-cava-dblpcfhxdedc",
+   "name": "Simone Maurizio La Cava",
+   "aliases": [],
+   "dblp": [
+    "257/3432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aashish-chandra-k-dblpdigxjdcj",
+   "name": "Aashish Chandra K",
+   "aliases": [],
+   "dblp": [
+    "386/9329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aashutosh-a-v-dblpdigxjegd",
+   "name": "Aashutosh A V",
+   "aliases": [],
+   "dblp": [
+    "386/9463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhijit-das-dblphdxbihbyb",
+   "name": "Abhijit Das",
+   "aliases": [],
+   "dblp": [
+    "73/1871-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akshay-agarwal-dblpbfcxdghcyb",
+   "name": "Akshay Agarwal",
+   "aliases": [],
+   "dblp": [
+    "152/3672-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-del-bimbo-dblpbxalbertodelbimbo",
+   "name": "Alberto Del Bimbo",
+   "aliases": [],
+   "dblp": [
+    "b/AlbertoDelBimbo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alvaro-lopez-pellcier-dblpdiaxfjig",
+   "name": "Alvaro Lopez Pellcier",
+   "aliases": [],
+   "dblp": [
+    "380/5986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-ciamarra-dblpdcaxeheg",
+   "name": "Andrea Ciamarra",
+   "aliases": [],
+   "dblp": [
+    "320/4746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-panzino-dblpcjhxghac",
+   "name": "Andrea Panzino",
+   "aliases": [],
+   "dblp": [
+    "297/6702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anxhelo-diko-dblpcjdxdfge",
+   "name": "Anxhelo Diko",
+   "aliases": [],
+   "dblp": [
+    "293/3564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carsten-maple-dblpafxccgd",
+   "name": "Carsten Maple",
+   "aliases": [],
+   "dblp": [
+    "05/2263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-fontana-dblpifxjdg",
+   "name": "Federico Fontana",
+   "aliases": [],
+   "dblp": [
+    "85/936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giovanni-puglisi-dblpcdxfibd",
+   "name": "Giovanni Puglisi",
+   "aliases": [],
+   "dblp": [
+    "23/5813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-epiphaniou-dblpggxhjej",
+   "name": "Gregory Epiphaniou",
+   "aliases": [],
+   "dblp": [
+    "66/7949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-michel-morel-dblpbexdhff",
+   "name": "Jean-Michel Morel",
+   "aliases": [],
+   "dblp": [
+    "14/3755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-cinque-dblpgexebhg",
+   "name": "Luigi Cinque",
+   "aliases": [],
+   "dblp": [
+    "64/4176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-raoul-marini-dblpcahxaaia",
+   "name": "Marco Raoul Marini",
+   "aliases": [],
+   "dblp": [
+    "207/0080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marina-gardella-dblpcjgxcdje",
+   "name": "Marina Gardella",
+   "aliases": [],
+   "dblp": [
+    "296/2394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-steinebach-dblpsxmartinsteinebach",
+   "name": "Martin Steinebach",
+   "aliases": [],
+   "dblp": [
+    "s/MartinSteinebach"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-colom-dblpbfixjfae",
+   "name": "Miguel Colom",
+   "aliases": [],
+   "dblp": [
+    "158/9504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nalini-k-ratha-dblpfdxfbhb",
+   "name": "Nalini K. Ratha",
+   "aliases": [],
+   "dblp": [
+    "53/5171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:plamen-angelov-dblpbgxgcci",
+   "name": "Plamen Angelov",
+   "aliases": [],
+   "dblp": [
+    "16/6228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quentin-bammey-dblpcccxfheh",
+   "name": "Quentin Bammey",
+   "aliases": [],
+   "dblp": [
+    "222/5747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafael-grompone-von-gioi-dblpjdxfdea",
+   "name": "Rafael Grompone von Gioi",
+   "aliases": [],
+   "dblp": [
+    "93/5340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raphael-antonius-frick-dblpchbxeiif",
+   "name": "Raphael Antonius Frick",
+   "aliases": [],
+   "dblp": [
+    "271/4885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-caldelli-dblpfcxfaei",
+   "name": "Roberto Caldelli",
+   "aliases": [],
+   "dblp": [
+    "52/5048"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-casula-dblpegxhaah",
+   "name": "Roberto Casula",
+   "aliases": [],
+   "dblp": [
+    "46/7007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-leyva-dblpbgbxfdej",
+   "name": "Roberto Leyva",
+   "aliases": [],
+   "dblp": [
+    "161/5349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:romeo-lanzino-dblpdcjxhjbf",
+   "name": "Romeo Lanzino",
+   "aliases": [],
+   "dblp": [
+    "329/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-concas-dblpcjhxghid",
+   "name": "Sara Concas",
+   "aliases": [],
+   "dblp": [
+    "297/6783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srijan-das-dblpbhdxaagc",
+   "name": "Srijan Das",
+   "aliases": [],
+   "dblp": [
+    "173/0062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tina-nikoukhah-dblpcccxfhdh",
+   "name": "Tina Nikoukhah",
+   "aliases": [],
+   "dblp": [
+    "222/5737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-sanchez-dblpjgxcfhe",
+   "name": "Victor Sanchez",
+   "aliases": [],
+   "dblp": [
+    "96/2574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanhao-li-dblpccbxigij",
+   "name": "Yanhao Li",
+   "aliases": [],
+   "dblp": [
+    "221/8689"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-li-dblpfjxihbyeh",
+   "name": "Yi Li",
+   "aliases": [],
+   "dblp": [
+    "59/871-47"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dfad2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Faster Than Lies: Real-time Deepfake Detection using Binary Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:romeo-lanzino-dblpdcjxhjbf",
+     "as_printed": "Romeo Lanzino"
+    },
+    {
+     "id": "name:federico-fontana-dblpifxjdg",
+     "as_printed": "Federico Fontana"
+    },
+    {
+     "id": "name:anxhelo-diko-dblpcjdxdfge",
+     "as_printed": "Anxhelo Diko"
+    },
+    {
+     "id": "name:marco-raoul-marini-dblpcahxaaia",
+     "as_printed": "Marco Raoul Marini"
+    },
+    {
+     "id": "name:luigi-cinque-dblpgexebhg",
+     "as_printed": "Luigi Cinque"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Latent Flow Diffusion for Deepfake Video Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aashish-chandra-k-dblpdigxjdcj",
+     "as_printed": "Aashish Chandra K"
+    },
+    {
+     "id": "name:aashutosh-a-v-dblpdigxjegd",
+     "as_printed": "Aashutosh A V"
+    },
+    {
+     "id": "name:srijan-das-dblpbhdxaagc",
+     "as_printed": "Srijan Das"
+    },
+    {
+     "id": "name:abhijit-das-dblphdxbihbyb",
+     "as_printed": "Abhijit Das"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Deepfake Catcher: Can a Simple Fusion be Effective and Outperform Complex DNNs?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:akshay-agarwal-dblpbfcxdghcyb",
+     "as_printed": "Akshay Agarwal"
+    },
+    {
+     "id": "name:nalini-k-ratha-dblpfdxfbhb",
+     "as_printed": "Nalini K. Ratha"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "DiffSeg: Towards Detecting Diffusion-Based Inpainting Attacks Using Multi-Feature Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raphael-antonius-frick-dblpchbxeiif",
+     "as_printed": "Raphael Antonius Frick"
+    },
+    {
+     "id": "name:martin-steinebach-dblpsxmartinsteinebach",
+     "as_printed": "Martin Steinebach"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "PUDD: Towards Robust Multi-modal Prototype-based Deepfake Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alvaro-lopez-pellcier-dblpdiaxfjig",
+     "as_printed": "Alvaro Lopez Pellcier"
+    },
+    {
+     "id": "name:yi-li-dblpfjxihbyeh",
+     "as_printed": "Yi Li"
+    },
+    {
+     "id": "name:plamen-angelov-dblpbgxgcci",
+     "as_printed": "Plamen Angelov"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Demographic Bias Effects on Face Image Synthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roberto-leyva-dblpbgbxfdej",
+     "as_printed": "Roberto Leyva"
+    },
+    {
+     "id": "name:victor-sanchez-dblpjgxcfhe",
+     "as_printed": "Victor Sanchez"
+    },
+    {
+     "id": "name:gregory-epiphaniou-dblpggxhjej",
+     "as_printed": "Gregory Epiphaniou"
+    },
+    {
+     "id": "name:carsten-maple-dblpafxccgd",
+     "as_printed": "Carsten Maple"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Evaluating the Integration of Morph Attack Detection in Automated Face Recognition Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-panzino-dblpcjhxghac",
+     "as_printed": "Andrea Panzino"
+    },
+    {
+     "id": "name:simone-maurizio-la-cava-dblpcfhxdedc",
+     "as_printed": "Simone Maurizio La Cava"
+    },
+    {
+     "id": "name:giulia-orru-dblpcbhxcdfe",
+     "as_printed": "Giulia Orrù"
+    },
+    {
+     "id": "name:gian-luca-marcialis-dblpchxdich",
+     "as_printed": "Gian Luca Marcialis"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Temporal surface frame anomalies for deepfake video detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-ciamarra-dblpdcaxeheg",
+     "as_printed": "Andrea Ciamarra"
+    },
+    {
+     "id": "name:roberto-caldelli-dblpfcxfaei",
+     "as_printed": "Roberto Caldelli"
+    },
+    {
+     "id": "name:alberto-del-bimbo-dblpbxalbertodelbimbo",
+     "as_printed": "Alberto Del Bimbo"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Quality-based Artifact Modeling for Facial Deepfake Detection in Videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sara-concas-dblpcjhxghid",
+     "as_printed": "Sara Concas"
+    },
+    {
+     "id": "name:simone-maurizio-la-cava-dblpcfhxdedc",
+     "as_printed": "Simone Maurizio La Cava"
+    },
+    {
+     "id": "name:roberto-casula-dblpegxhaah",
+     "as_printed": "Roberto Casula"
+    },
+    {
+     "id": "name:giulia-orru-dblpcbhxcdfe",
+     "as_printed": "Giulia Orrù"
+    },
+    {
+     "id": "name:giovanni-puglisi-dblpcdxfibd",
+     "as_printed": "Giovanni Puglisi"
+    },
+    {
+     "id": "name:gian-luca-marcialis-dblpchxdich",
+     "as_printed": "Gian Luca Marcialis"
+    }
+   ]
+  },
+  {
+   "id": "dfad2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "MaskSim: Detection of synthetic images by masked spectrum similarity analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yanhao-li-dblpccbxigij",
+     "as_printed": "Yanhao Li"
+    },
+    {
+     "id": "name:quentin-bammey-dblpcccxfheh",
+     "as_printed": "Quentin Bammey"
+    },
+    {
+     "id": "name:marina-gardella-dblpcjgxcdje",
+     "as_printed": "Marina Gardella"
+    },
+    {
+     "id": "name:tina-nikoukhah-dblpcccxfhdh",
+     "as_printed": "Tina Nikoukhah"
+    },
+    {
+     "id": "name:jean-michel-morel-dblpbexdhff",
+     "as_printed": "Jean-Michel Morel"
+    },
+    {
+     "id": "name:miguel-colom-dblpbfixjfae",
+     "as_printed": "Miguel Colom"
+    },
+    {
+     "id": "name:rafael-grompone-von-gioi-dblpjdxfdea",
+     "as_printed": "Rafael Grompone von Gioi"
+    }
+   ]
+  }
+ ]
+}

@@ -27,13 +27,17 @@ Run:  python3 tools/build_combined.py            (keeps old positions; a new con
       python3 tools/build_combined.py --layout   (new positions for everyone, the whole universe; needs networkx)
 """
 import collections
+import concurrent.futures
 import csv
 import hashlib
 import json
 import math
+import os
 import pathlib
 import re
 import sys
+
+import numpy as np
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
 from build_atlas import OTHER_WORK, Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
@@ -52,8 +56,9 @@ def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
     Returns the positions and, for each galaxy, its centre and radius."""
     pos, size = {}, {}
     local = {}
+    mine, links = by_galaxy(people, edges, home, range(nconf))
     for c in range(nconf):
-        lc = one_galaxy(people, edges, home, c)
+        lc = one_galaxy(mine[c], links[c])
         if lc:
             local[c], size[c] = lc
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in local and hs[0] in local}
@@ -132,12 +137,24 @@ def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
     return pos, galaxies, links
 
 
-def one_galaxy(people, edges, home, c):
-    """Lay out one galaxy on its own: positions around (0, 0) and the radius, or None when it is empty."""
-    mine = {p: people[p] for p in people if home[p] == c}   # a dict keeps the order: same result every build
+def by_galaxy(people, edges, home, galaxies):
+    """The people and the co-author links of every galaxy of `galaxies`, sorted out in one pass over the data
+    (looking through all links again for each of 300 new workshops took 12 minutes on 2026-12-22)."""
+    mine = {c: {} for c in galaxies}
+    for p in people:                                        # a dict keeps the order: same result every build
+        if home[p] in mine:
+            mine[home[p]][p] = people[p]
+    links = {c: collections.Counter() for c in galaxies}
+    for (a, b), w in sorted((k, w) for k, w in edges.items() if home.get(k[0]) in mine and home[k[0]] == home.get(k[1])):
+        links[home[a]][a, b] = w
+    return mine, links
+
+
+def one_galaxy(mine, e):
+    """Lay out one galaxy on its own (its people and links, see by_galaxy): positions around (0, 0) and the
+    radius, or None when it is empty."""
     if not mine:
         return None
-    e = collections.Counter({k: w for k, w in sorted(edges.items()) if k[0] in mine and k[1] in mine})
     lp = layout(mine, e, {}, True)
     xs, ys = [v[0] for v in lp.values()], [v[1] for v in lp.values()]
     cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
@@ -607,7 +624,8 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
                 q = g["r"] * wide * math.sqrt(1 - u * u) * 1.12
                 discs.append((g["x"] + u * g["r"] * math.cos(t), g["y"] + u * g["r"] * math.sin(t), q + BETWEEN))
             discs += [(*seated[w], placed[w]["r"] + BETWEEN) for w in sorted(seated) if hosts[w][0] == h and hosts[w][1] < PART]
-        bodies[f"petals {k}"] = {"discs": discs, "turns": True, "hold": 4e-5 * sum(weight(h) for h in group)}
+        bodies[f"petals {k}"] = {"discs": discs, "turns": True, "hold": 4e-5 * sum(weight(h) for h in group),
+                                  "new": not settle and group in fresh}
         member[f"petals {k}"] = sorted(group)
     for c in sorted(c for c in placed if c not in hosts and not any(c in g for g in groups)):
         two = next((sorted(p) for p in pairs if c in p), [c])
@@ -654,6 +672,10 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     old_home = {p: move(c) for p, c in saved["home"].items()}
     old_gal = {move(g["c"]): g for g in saved["galaxies"] if move(g["c"]) is not None}
     count = collections.Counter(home.values())
+    # a small workshop where nobody is at home (everybody has more papers in other conferences) is a galaxy too:
+    # it holds only copies. Example: the workshop "3D from a Single Image" (2015, one paper of five people)
+    for c in sorted(members or ()):
+        count.setdefault(c, 0)
     moved = [p for p in people if old_home.get(p) != home[p] or p not in saved["pos"]]
     moved_in = collections.Counter(home[p] for p in moved)
     redo = sorted(c for c in count if c not in old_gal or moved_in[c] > REDO_SHARE * count[c])
@@ -662,10 +684,12 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
               for c in count if c in old_gal and c not in redo}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
     local = {}
+    mine, links = by_galaxy(people, edges, home, redo)
     for c in redo:
-        local[c] = one_galaxy(people, edges, home, c)
-        if local[c] and members:
-            local[c] = (local[c][0], max(local[c][1], 30 + MIN_STEP * math.sqrt(members.get(c, 0))))
+        local[c] = one_galaxy(mine[c], links[c])
+        if members:
+            at0, r0 = local[c] or ({}, 0)
+            local[c] = (at0, max(r0, 30 + MIN_STEP * math.sqrt(members.get(c, 0))))
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
     common, many = common_workshops(hosts), crowded(hosts)
@@ -737,7 +761,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     for p in sorted(home):
         if home[p] not in core:
             lives[home[p]].append(p)
-    for c in sorted(lives):
+    for c in sorted(c for c in count if c not in core):         # (one with copies only has nobody in `lives`)
         spot = local[c][0] if c in redo else pos
         found = collections.defaultdict(list)
         for p in lives[c]:
@@ -952,13 +976,21 @@ def clear_workshops(pos, copies, home, galaxies):
     for cps in copies.values():
         for cp in cps:
             guests[cp[0]].append(cp)
-    for rnd, g in [(rnd, g) for rnd in range(8) for g in galaxies]:
-        if "in" not in g:
-            continue
+    # the circles of a host in one table (its people, then the copies), so that those near a workshop are found at once
+    at = {hc: np.array([out[p] for p in lives[hc]] + [cp[1:3] for cp in guests[hc]], dtype=float).reshape(-1, 2)
+          for hc in sorted({hc for g in nested for hc in hosts_in(g)})}
+    quiet = 0                               # workshops in a row that had nothing to move
+    for rnd, g in [(rnd, g) for rnd in range(8) for g in nested]:
+        if quiet > 2 * len(nested):         # a whole round without a move: the next ones would be the same
+            break
+        quiet += 1
         wx, wy = g["x"], g["y"]
         hs = dict.fromkeys(hosts_in(g))     # a workshop lying in several conferences clears all of them
         inner = g["r"] + 15
         outer = inner + max(0.6 * g["r"], 200)
+        # only the workshops near this one can be in the way (CVPR has 312 of them: 12 minutes became seconds)
+        others = {hc: [(o["x"], o["y"], o["r"] + 15) for o in nested if hc in hosts_in(o)
+                       and math.hypot(o["x"] - wx, o["y"] - wy) < o["r"] + 15 + outer + 1] for hc in hs}
 
         def move(x, y, hc, rnd=rnd):
             dx, dy = x - wx, y - wy
@@ -978,7 +1010,7 @@ def clear_workshops(pos, copies, home, galaxies):
                 x1, y1 = wx + nd * math.cos(a), wy + nd * math.sin(a)
                 if not holds(hg, x1 + 15 * (x1 - hg["x"]) / hg["r"], y1 + 15 * (y1 - hg["y"]) / hg["r"]):
                     continue
-                if any(math.hypot(x1 - o["x"], y1 - o["y"]) < o["r"] + 15 for o in nested if hc in hosts_in(o)):
+                if any(math.hypot(x1 - ox, y1 - oy) < o_r for ox, oy, o_r in others[hc]):
                     continue
                 best = (x1, y1)
                 break
@@ -986,14 +1018,18 @@ def clear_workshops(pos, copies, home, galaxies):
                 best = (wx + dx / d * nd, wy + dy / d * nd)
             return [round(best[0], 1), round(best[1], 1)]
         for hc in hs:
-            for p in lives[hc]:
-                m = move(*out[p], hc)
+            here = np.hypot(at[hc][:, 0] - wx, at[hc][:, 1] - wy) < (outer if rnd == 0 else inner) + 1
+            for i in np.flatnonzero(here).tolist():
+                n = i - len(lives[hc])
+                p, cp = (lives[hc][i], None) if n < 0 else (None, guests[hc][n])
+                m = move(*(out[p] if cp is None else cp[1:3]), hc)
                 if m:
-                    out[p] = m
-            for cp in guests[hc]:
-                m = move(cp[1], cp[2], hc)
-                if m:
-                    cp[1], cp[2] = m
+                    quiet = 0
+                    at[hc][i] = m
+                    if cp is None:
+                        out[p] = m
+                    else:
+                        cp[1], cp[2] = m
     return out
 
 
@@ -1137,14 +1173,15 @@ def write_split(docs, atlas):
     pack_of = [0] * len(P)
     for n, i in enumerate(order):
         pack_of[i] = n // PACK
-    files, info = {}, []
+    files = {}
+    pool = concurrent.futures.ThreadPoolExecutor(os.cpu_count())    # packing 500 pictures is the slowest step
     gal = {g["c"]: g for g in atlas.get("galaxies") or []}
     for c, conf in enumerate(confs):
         ks = [k for k, q in enumerate(PP) if q["c"] == c]
         part = piece(c, ks, P, PP, cs_of, totals, talk, pack_of)
         who = [i for i, _q in part["people"]]
         ed = {(a, b): w for a, b, w in part["edges"]}
-        body = "window.ATLAS_PART(" + js(part) + ");\n"
+        body = "window.ATLAS_PART(" + js(tables(part)) + ");\n"
         name = conf["id"]
         (parts_dir / f"{name}.js").write_text(body, encoding="utf-8")
         h = hashlib.md5(body.encode("utf-8")).hexdigest()[:10]
@@ -1152,8 +1189,13 @@ def write_split(docs, atlas):
                  "papers": sum(1 for k in ks if PP[k]["k"] == "paper"), "works": sum(1 for k in ks if not talk(PP[k]))}
         g = gal.get(c)
         if g:
-            entry["far"] = far_picture(parts_dir / f"{name}.webp", g, c, P, PP, ks, ed, Image, ImageDraw)
+            entry["far"] = pool.submit(save_picture, parts_dir / f"{name}.webp",
+                                       far_picture(g, c, P, PP, ks, ed, Image, ImageDraw))
         files[c] = entry
+    for entry in files.values():
+        if "far" in entry:
+            entry["far"] = entry["far"].result()
+    pool.shutdown()
     # people packs: to show one person, the page needs this person's papers and co-authors, not whole
     # conferences. A pack holds PACK people who are near each other on the map (co-authors mostly are),
     # all their papers and everybody on them.
@@ -1166,7 +1208,7 @@ def write_split(docs, atlas):
     packs = []
     for b, mem in enumerate(members):
         kset = {k for i in mem for k in P[i]["p"]}
-        body = "window.ATLAS_PART(" + js(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem))) + ");\n"
+        body = "window.ATLAS_PART(" + js(tables(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem)))) + ");\n"
         (pack_dir / f"{b}.js").write_text(body, encoding="utf-8")
         packs.append(f"parts/people/{b}.js?v={hashlib.md5(body.encode('utf-8')).hexdigest()[:10]}")
     # every name, for the search box (and for an address that names a person): number = place in this list
@@ -1225,7 +1267,46 @@ def piece(c, ks, P, PP, cs_of, totals, talk, pack_of, slim=None):
             "edges": [[a, b, w] for (a, b), w in sorted(ed.items())]}
 
 
-def far_picture(path, g, c, P, PP, ks, ed, Image, ImageDraw):
+def tables(part):
+    """A part as it is written: every field name once (pf, kf), then only the values, which saves about 30% of the
+    whole site. The page (ATLAS_PART) puts the same part together again. What it can work out is left out: the
+    papers of a person (p, from the papers of the part) and his or her conferences (cs = home + copies)."""
+    on = collections.defaultdict(list)
+    for k, q in part["papers"]:
+        for a in dict.fromkeys(q["a"] + [r[0] for r in q.get("r", [])]):
+            on[a].append(k)
+
+    def short(i, q):
+        q = dict(q)
+        if q["p"] == on[i]:
+            del q["p"]
+        if "h" in q and q["cs"] == sorted({q["h"]} | {c[0] for c in q.get("cp", [])}):
+            del q["cs"]
+        if not q["al"]:
+            del q["al"]
+        if q["id"].startswith("name:"):
+            q["id"] = q["id"][5:]
+        else:
+            q["id"] = ":" + q["id"]
+        return q
+
+    def table(rows):
+        count = collections.Counter(f for _, q in rows for f in q)
+        fields = sorted(count, key=lambda f: (-count[f], f))
+        out = []
+        for i, q in rows:
+            assert None not in q.values(), q        # null means: this field is not there
+            v = [q.get(f) for f in fields]
+            while v and v[-1] is None:
+                v.pop()
+            out.append([i] + v)
+        return fields, out
+    pf, people = table([[i, short(i, q)] for i, q in part["people"]])
+    kf, papers = table(part["papers"])
+    return {**part, "pf": pf, "people": people, "kf": kf, "papers": papers}
+
+
+def far_picture(g, c, P, PP, ks, ed, Image, ImageDraw):
     """The far picture of one galaxy, like the page draws it: faint lines of joint papers, dots of people."""
     R = g["r"] * 1.05
     S = int(round(max(256, min(1024, R / 3))))
@@ -1251,7 +1332,11 @@ def far_picture(path, g, c, P, PP, ks, ed, Image, ImageDraw):
         r = dot * (1.8 if n > 20 else 1.3 if n > 5 else 1)
         x, y = X(where[i][0]), Y(where[i][1])
         d.ellipse([x - r, y - r, x + r, y + r], fill=255)
-    Image.merge("LA", (Image.new("L", (S, S), 255), im)).save(path, "WEBP", quality=60, method=6)
+    return Image.merge("LA", (Image.new("L", (S, S), 255), im))
+
+
+def save_picture(path, im):
+    im.save(path, "WEBP", quality=60, method=6)
     body = path.read_bytes()
     return {"src": f"parts/{path.name}?v={hashlib.md5(body).hexdigest()[:10]}", "bytes": len(body)}
 

@@ -1,0 +1,886 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "gesture",
+  "short": "Gesture Recognition",
+  "name": "IEEE Workshop on Gesture Recognition (with the ChaLearn gesture challenge 2012)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/gesture/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "June 20-25, 2011",
+   "place": "Colorado Springs, CO, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2012,
+   "dates": "June 16-21, 2012",
+   "place": "Providence, RI, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+   "name": "Ahmed Nabil Belbachir",
+   "aliases": [],
+   "dblp": [
+    "95/6575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-meyer-dblpdhxbhee",
+   "name": "Alexandre Meyer",
+   "aliases": [],
+   "dblp": [
+    "37/1744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aneta-nowakowska-dblpacxbahic",
+   "name": "Aneta Nowakowska",
+   "aliases": [],
+   "dblp": [
+    "02/10782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayush-parashar-dblpgexdbee",
+   "name": "Ayush Parashar",
+   "aliases": [],
+   "dblp": [
+    "64/3144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-l-loeding-dblpjjxjge",
+   "name": "Barbara L. Loeding",
+   "aliases": [],
+   "dblp": [
+    "99/964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-hamner-dblpdbxjace",
+   "name": "Ben Hamner",
+   "aliases": [],
+   "dblp": [
+    "31/9024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-kohn-dblphbxigeb",
+   "name": "Bernhard Kohn",
+   "aliases": [],
+   "dblp": [
+    "71/8641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cem-keskin-dblpjexhdig",
+   "name": "Cem Keskin",
+   "aliases": [],
+   "dblp": [
+    "94/7386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-plahl-dblpbbxjcdc",
+   "name": "Christian Plahl",
+   "aliases": [],
+   "dblp": [
+    "11/9232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-vogler-dblpfhxcibi",
+   "name": "Christian Vogler",
+   "aliases": [],
+   "dblp": [
+    "57/2818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:di-wu-dblpfcxdciyj",
+   "name": "Di Wu",
+   "aliases": [],
+   "dblp": [
+    "52/328-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-n-metaxas-dblpmxdnmetaxas",
+   "name": "Dimitris N. Metaxas",
+   "aliases": [],
+   "dblp": [
+    "m/DNMetaxas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fan-zhu-dblpjgxceefyb",
+   "name": "Fan Zhu",
+   "aliases": [],
+   "dblp": [
+    "96/2445-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:furkan-kirac-dblpcgxbafg",
+   "name": "Furkan Kiraç",
+   "aliases": [],
+   "dblp": [
+    "26/1056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hermann-ney-dblpnxhermannney",
+   "name": "Hermann Ney",
+   "aliases": [],
+   "dblp": [
+    "n/HermannNey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hubert-konik-dblpfjxcfci",
+   "name": "Hubert Konik",
+   "aliases": [],
+   "dblp": [
+    "59/2528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hugo-jair-escalante-dblpigxcgjd",
+   "name": "Hugo Jair Escalante",
+   "aliases": [],
+   "dblp": [
+    "86/2693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ifeoma-nwogu-dblpjixdicc",
+   "name": "Ifeoma Nwogu",
+   "aliases": [],
+   "dblp": [
+    "98/3822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isabelle-guyon-dblpdbxgbhg",
+   "name": "Isabelle Guyon",
+   "aliases": [],
+   "dblp": [
+    "31/6176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-marc-odobez-dblpjixbcai",
+   "name": "Jean-Marc Odobez",
+   "aliases": [],
+   "dblp": [
+    "98/1208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-alberto-funes-mora-dblpbbhxibhg",
+   "name": "Kenneth Alberto Funes Mora",
+   "aliases": [],
+   "dblp": [
+    "117/8176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lale-akarun-dblpbcxfhie",
+   "name": "Lale Akarun",
+   "aliases": [],
+   "dblp": [
+    "12/5784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ling-shao-dblphfxbcib",
+   "name": "Ling Shao",
+   "aliases": [],
+   "dblp": [
+    "75/1281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-wang-dblpejxdiaa",
+   "name": "Lu Wang",
+   "aliases": [],
+   "dblp": [
+    "49/3800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manavender-r-malgireddy-dblpfaxigbg",
+   "name": "Manavender R. Malgireddy",
+   "aliases": [],
+   "dblp": [
+    "50/8616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pat-jangyodsuk-dblpebxbbcje",
+   "name": "Pat Jangyodsuk",
+   "aliases": [],
+   "dblp": [
+    "41/11294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petros-maragos-dblpccxeaad",
+   "name": "Petros Maragos",
+   "aliases": [],
+   "dblp": [
+    "22/4003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qingshan-liu-dblpjfxbceh",
+   "name": "Qingshan Liu",
+   "aliases": [],
+   "dblp": [
+    "95/1247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rakesh-kumar-dblpjixedhbyb",
+   "name": "Rakesh Kumar",
+   "aliases": [],
+   "dblp": [
+    "98/4371-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rizwan-ahmed-khan-dblpccxbagjh",
+   "name": "Rizwan Ahmed Khan",
+   "aliases": [],
+   "dblp": [
+    "22/10697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruiduo-yang-dblpjcxbhhd",
+   "name": "Ruiduo Yang",
+   "aliases": [],
+   "dblp": [
+    "92/1773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-villamil-dblpbbhxibff",
+   "name": "Ryan Villamil",
+   "aliases": [],
+   "dblp": [
+    "117/8155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saida-bouakaz-dblpcdxeecb",
+   "name": "Saïda Bouakaz",
+   "aliases": [],
+   "dblp": [
+    "23/4421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shizhi-chen-dblpfbxjgag",
+   "name": "Shizhi Chen",
+   "aliases": [],
+   "dblp": [
+    "51/9606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stavros-theodorakis-dblpgdxiaff",
+   "name": "Stavros Theodorakis",
+   "aliases": [],
+   "dblp": [
+    "63/8055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudeep-sarkar-dblphcxdeha",
+   "name": "Sudeep Sarkar",
+   "aliases": [],
+   "dblp": [
+    "72/3470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sunita-nayak-dblpfhxccij",
+   "name": "Sunita Nayak",
+   "aliases": [],
+   "dblp": [
+    "57/2289"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:supun-samarasekera-dblpcgxeebd",
+   "name": "Supun Samarasekera",
+   "aliases": [],
+   "dblp": [
+    "26/4413"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vassilis-athitsos-dblpbaxcbc",
+   "name": "Vassilis Athitsos",
+   "aliases": [],
+   "dblp": [
+    "10/212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vassilis-pitsikalis-dblpdbxhafb",
+   "name": "Vassilis Pitsikalis",
+   "aliases": [],
+   "dblp": [
+    "31/7051"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:venu-govindaraju-dblpgxvenugovindaraju",
+   "name": "Venu Govindaraju",
+   "aliases": [],
+   "dblp": [
+    "g/VenuGovindaraju"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannick-l-gweth-dblpbbhxibgd",
+   "name": "Yannick L. Gweth",
+   "aliases": [],
+   "dblp": [
+    "117/8163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yingli-tian-dblpfexicfa",
+   "name": "Yingli Tian",
+   "aliases": [],
+   "dblp": [
+    "54/8250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yui-man-lui-dblphfxhj",
+   "name": "Yui Man Lui",
+   "aliases": [],
+   "dblp": [
+    "75/79"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunus-emre-kara-dblphgxiagj",
+   "name": "Yunus Emre Kara",
+   "aliases": [],
+   "dblp": [
+    "76/8069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "gesture2011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Advances in phonetics-based sub-unit modeling for transcription alignment and sign language recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vassilis-pitsikalis-dblpdbxhafb",
+     "as_printed": "Vassilis Pitsikalis"
+    },
+    {
+     "id": "name:stavros-theodorakis-dblpgdxiaff",
+     "as_printed": "Stavros Theodorakis"
+    },
+    {
+     "id": "name:christian-vogler-dblpfhxcibi",
+     "as_printed": "Christian Vogler"
+    },
+    {
+     "id": "name:petros-maragos-dblpccxeaad",
+     "as_printed": "Petros Maragos"
+    }
+   ]
+  },
+  {
+   "id": "gesture2011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Recognizing expressions from face and body gesture by temporal normalized motion and appearance features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shizhi-chen-dblpfbxjgag",
+     "as_printed": "Shizhi Chen"
+    },
+    {
+     "id": "name:yingli-tian-dblpfexicfa",
+     "as_printed": "Yingli Tian"
+    },
+    {
+     "id": "name:qingshan-liu-dblpjfxbceh",
+     "as_printed": "Qingshan Liu"
+    },
+    {
+     "id": "name:dimitris-n-metaxas-dblpmxdnmetaxas",
+     "as_printed": "Dimitris N. Metaxas"
+    }
+   ]
+  },
+  {
+   "id": "gesture2011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Segmentation-robust representations, matching, and modeling for sign language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sudeep-sarkar-dblphcxdeha",
+     "as_printed": "Sudeep Sarkar"
+    },
+    {
+     "id": "name:barbara-l-loeding-dblpjjxjge",
+     "as_printed": "Barbara L. Loeding"
+    },
+    {
+     "id": "name:ruiduo-yang-dblpjcxbhhd",
+     "as_printed": "Ruiduo Yang"
+    },
+    {
+     "id": "name:sunita-nayak-dblpfhxccij",
+     "as_printed": "Sunita Nayak"
+    },
+    {
+     "id": "name:ayush-parashar-dblpgexdbee",
+     "as_printed": "Ayush Parashar"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:000",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "ChaLearn gesture challenge: Design and first results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:isabelle-guyon-dblpdbxgbhg",
+     "as_printed": "Isabelle Guyon"
+    },
+    {
+     "id": "name:vassilis-athitsos-dblpbaxcbc",
+     "as_printed": "Vassilis Athitsos"
+    },
+    {
+     "id": "name:pat-jangyodsuk-dblpebxbbcje",
+     "as_printed": "Pat Jangyodsuk"
+    },
+    {
+     "id": "name:ben-hamner-dblpdbxjace",
+     "as_printed": "Ben Hamner"
+    },
+    {
+     "id": "name:hugo-jair-escalante-dblpigxcgjd",
+     "as_printed": "Hugo Jair Escalante"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:001",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "One shot learning gesture recognition from RGBD images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:di-wu-dblpfcxdciyj",
+     "as_printed": "Di Wu"
+    },
+    {
+     "id": "name:fan-zhu-dblpjgxceefyb",
+     "as_printed": "Fan Zhu"
+    },
+    {
+     "id": "name:ling-shao-dblphfxbcib",
+     "as_printed": "Ling Shao"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:002",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "A least squares regression framework on manifolds and its application to gesture recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yui-man-lui-dblphfxhj",
+     "as_printed": "Yui Man Lui"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:003",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Magic Mirror: A virtual handbag shopping system",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lu-wang-dblpejxdiaa",
+     "as_printed": "Lu Wang"
+    },
+    {
+     "id": "name:ryan-villamil-dblpbbhxibff",
+     "as_printed": "Ryan Villamil"
+    },
+    {
+     "id": "name:supun-samarasekera-dblpcgxeebd",
+     "as_printed": "Supun Samarasekera"
+    },
+    {
+     "id": "name:rakesh-kumar-dblpjixedhbyb",
+     "as_printed": "Rakesh Kumar"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:004",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Gaze estimation from multimodal Kinect data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenneth-alberto-funes-mora-dblpbbhxibhg",
+     "as_printed": "Kenneth Alberto Funes Mora"
+    },
+    {
+     "id": "name:jean-marc-odobez-dblpjixbcai",
+     "as_printed": "Jean-Marc Odobez"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:005",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Randomized decision forests for static and dynamic hand shape classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cem-keskin-dblpjexhdig",
+     "as_printed": "Cem Keskin"
+    },
+    {
+     "id": "name:furkan-kirac-dblpcgxbafg",
+     "as_printed": "Furkan Kiraç"
+    },
+    {
+     "id": "name:yunus-emre-kara-dblphgxiagj",
+     "as_printed": "Yunus Emre Kara"
+    },
+    {
+     "id": "name:lale-akarun-dblpbcxfhie",
+     "as_printed": "Lale Akarun"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:006",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Real-time gesture recognition using bio inspired 3D vision sensor",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernhard-kohn-dblphbxigeb",
+     "as_printed": "Bernhard Kohn"
+    },
+    {
+     "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+     "as_printed": "Ahmed Nabil Belbachir"
+    },
+    {
+     "id": "name:aneta-nowakowska-dblpacxbahic",
+     "as_printed": "Aneta Nowakowska"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:007",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "A temporal Bayesian model for classifying, detecting and localizing activities in video sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manavender-r-malgireddy-dblpfaxigbg",
+     "as_printed": "Manavender R. Malgireddy"
+    },
+    {
+     "id": "name:ifeoma-nwogu-dblpjixdicc",
+     "as_printed": "Ifeoma Nwogu"
+    },
+    {
+     "id": "name:venu-govindaraju-dblpgxvenugovindaraju",
+     "as_printed": "Venu Govindaraju"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:008",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Exploring human visual system: Study to aid the development of automatic facial expression recognition framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rizwan-ahmed-khan-dblpccxbagjh",
+     "as_printed": "Rizwan Ahmed Khan"
+    },
+    {
+     "id": "name:alexandre-meyer-dblpdhxbhee",
+     "as_printed": "Alexandre Meyer"
+    },
+    {
+     "id": "name:hubert-konik-dblpfjxcfci",
+     "as_printed": "Hubert Konik"
+    },
+    {
+     "id": "name:saida-bouakaz-dblpcdxeecb",
+     "as_printed": "Saïda Bouakaz"
+    }
+   ]
+  },
+  {
+   "id": "gesture2012:009",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Enhanced continuous sign language recognition using PCA and neural network features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yannick-l-gweth-dblpbbhxibgd",
+     "as_printed": "Yannick L. Gweth"
+    },
+    {
+     "id": "name:christian-plahl-dblpbbxjcdc",
+     "as_printed": "Christian Plahl"
+    },
+    {
+     "id": "name:hermann-ney-dblpnxhermannney",
+     "as_printed": "Hermann Ney"
+    }
+   ]
+  }
+ ]
+}

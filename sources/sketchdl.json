@@ -1,0 +1,608 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sketchdl",
+  "short": "SketchDL",
+  "name": "Workshop on Sketch-Oriented Deep Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/sketchdl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "June 19-25, 2021",
+   "place": "online",
+   "web": "https://openaccess.thecvf.com/CVPR2021_workshops/SketchDL",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "June 18-24, 2022",
+   "place": "New Orleans, LA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2022_workshops/SketchDL",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jose-m-saavedra-dblphbxieie",
+   "name": "José M. Saavedra",
+   "aliases": [],
+   "dblp": [
+    "71/8484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adriana-kovashka-dblpfbxigfc",
+   "name": "Adriana Kovashka",
+   "aliases": [],
+   "dblp": [
+    "51/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anibal-fuentes-dblpcjaxjdgg",
+   "name": "Anibal Fuentes",
+   "aliases": [],
+   "dblp": [
+    "290/9366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengkai-ren-dblpdchxdhii",
+   "name": "Chengkai Ren",
+   "aliases": [],
+   "dblp": [
+    "327/3788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaoang-wang-dblpbhgxhfcd",
+   "name": "Gaoang Wang",
+   "aliases": [],
+   "dblp": [
+    "176/7523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hang-chu-dblpgexbaeeg",
+   "name": "Hang Chu",
+   "aliases": [],
+   "dblp": [
+    "64/10446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haoran-tang-dblpbjaxhhad",
+   "name": "Haoran Tang",
+   "aliases": [],
+   "dblp": [
+    "190/7703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongwei-wang-dblpbdxfgebyb",
+   "name": "Hongwei Wang",
+   "aliases": [],
+   "dblp": [
+    "13/5641-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaan-aru-dblpbghxdgid",
+   "name": "Jaan Aru",
+   "aliases": [],
+   "dblp": [
+    "167/3683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-morales-dblpgfxdajh",
+   "name": "Javier Morales",
+   "aliases": [],
+   "dblp": [
+    "65/3097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-zhang-dblpahxdbeyid",
+   "name": "Jian Zhang",
+   "aliases": [],
+   "dblp": [
+    "07/314-83"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-g-lambourne-dblpchgxabdc",
+   "name": "Joseph G. Lambourne",
+   "aliases": [],
+   "dblp": [
+    "276/0132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kadi-tulver-dblpdchxddfj",
+   "name": "Kadi Tulver",
+   "aliases": [],
+   "dblp": [
+    "327/3359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaihong-yan-dblpdchxddai",
+   "name": "Kaihong Yan",
+   "aliases": [],
+   "dblp": [
+    "327/3308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-d-d-willis-dblpicxbcb",
+   "name": "Karl D. D. Willis",
+   "aliases": [],
+   "dblp": [
+    "82/121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kemal-tugrul-yesilbek-dblpbghxggib",
+   "name": "Kemal Tugrul Yesilbek",
+   "aliases": [],
+   "dblp": [
+    "167/6681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:narges-honarvar-nazari-dblpcicxggga",
+   "name": "Narges Honarvar Nazari",
+   "aliases": [],
+   "dblp": [
+    "282/6660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nils-murrugarra-llerena-dblpbgaxeeha",
+   "name": "Nils Murrugarra-Llerena",
+   "aliases": [],
+   "dblp": [
+    "160/4470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-torres-dblpciaxfhig",
+   "name": "Pablo Torres",
+   "aliases": [],
+   "dblp": [
+    "280/5786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pradeep-kumar-jayaraman-dblpbfdxccji",
+   "name": "Pradeep Kumar Jayaraman",
+   "aliases": [],
+   "dblp": [
+    "153/2298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pradyumna-reddy-dblpbeixigjj",
+   "name": "Pradyumna Reddy",
+   "aliases": [],
+   "dblp": [
+    "148/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sheng-cheng-dblpdcxcccf",
+   "name": "Sheng Cheng",
+   "aliases": [],
+   "dblp": [
+    "32/2225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:t-metin-sezgin-dblpjdxjfjc",
+   "name": "T. Metin Sezgin",
+   "aliases": [],
+   "dblp": [
+    "93/9592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taavi-luik-dblpdchxdbga",
+   "name": "Taavi Luik",
+   "aliases": [],
+   "dblp": [
+    "327/3160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tarun-khajuria-dblpbhaxejcg",
+   "name": "Tarun Khajuria",
+   "aliases": [],
+   "dblp": [
+    "170/4926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yewen-pu-dblpfdxbadcc",
+   "name": "Yewen Pu",
+   "aliases": [],
+   "dblp": [
+    "53/10322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yezhou-yang-dblphixheff",
+   "name": "Yezhou Yang",
+   "aliases": [],
+   "dblp": [
+    "78/7455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-ren-dblphfxgfgi",
+   "name": "Yi Ren",
+   "aliases": [],
+   "dblp": [
+    "75/6568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-zhang-dblpbdxghgj",
+   "name": "Ying Zhang",
+   "aliases": [],
+   "dblp": [
+    "13/6769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sketchdl2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Engineering Sketch Generation for Computer-Aided Design",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karl-d-d-willis-dblpicxbcb",
+     "as_printed": "Karl D. D. Willis"
+    },
+    {
+     "id": "name:pradeep-kumar-jayaraman-dblpbfdxccji",
+     "as_printed": "Pradeep Kumar Jayaraman"
+    },
+    {
+     "id": "name:joseph-g-lambourne-dblpchgxabdc",
+     "as_printed": "Joseph G. Lambourne"
+    },
+    {
+     "id": "name:hang-chu-dblpgexbaeeg",
+     "as_printed": "Hang Chu"
+    },
+    {
+     "id": "name:yewen-pu-dblpfdxbadcc",
+     "as_printed": "Yewen Pu"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Compact and Effective Representations for Sketch-Based Image Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pablo-torres-dblpciaxfhig",
+     "as_printed": "Pablo Torres"
+    },
+    {
+     "id": "name:jose-m-saavedra-dblphbxieie",
+     "as_printed": "José M. Saavedra"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Im2Vec: Synthesizing Vector Graphics Without Vector Supervision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pradyumna-reddy-dblpbeixigjj",
+     "as_printed": "Pradyumna Reddy"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Sketch-QNet: A Quadruplet ConvNet for Color Sketch-Based Image Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anibal-fuentes-dblpcjaxjdgg",
+     "as_printed": "Anibal Fuentes"
+    },
+    {
+     "id": "name:jose-m-saavedra-dblphbxieie",
+     "as_printed": "José M. Saavedra"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "On Training Sketch Recognizers for New Domains",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kemal-tugrul-yesilbek-dblpbghxggib",
+     "as_printed": "Kemal Tugrul Yesilbek"
+    },
+    {
+     "id": "name:t-metin-sezgin-dblpjdxjfjc",
+     "as_printed": "T. Metin Sezgin"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "The Role of Shape for Domain Generalization on Sparsely-Textured Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:narges-honarvar-nazari-dblpcicxggga",
+     "as_printed": "Narges Honarvar Nazari"
+    },
+    {
+     "id": "name:adriana-kovashka-dblpfbxigfc",
+     "as_printed": "Adriana Kovashka"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "SSR-GNNs: Stroke-based Sketch Representation with Graph Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sheng-cheng-dblpdcxcccf",
+     "as_printed": "Sheng Cheng"
+    },
+    {
+     "id": "name:yi-ren-dblphfxgfgi",
+     "as_printed": "Yi Ren"
+    },
+    {
+     "id": "name:yezhou-yang-dblphixheff",
+     "as_printed": "Yezhou Yang"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Constellations: A novel dataset for studying iterative inference in humans and AI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tarun-khajuria-dblpbhaxejcg",
+     "as_printed": "Tarun Khajuria"
+    },
+    {
+     "id": "name:kadi-tulver-dblpdchxddfj",
+     "as_printed": "Kadi Tulver"
+    },
+    {
+     "id": "name:taavi-luik-dblpdchxdbga",
+     "as_printed": "Taavi Luik"
+    },
+    {
+     "id": "name:jaan-aru-dblpbghxdgid",
+     "as_printed": "Jaan Aru"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Leveraging Unlabeled Data for Sketch-based Understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:javier-morales-dblpgfxdajh",
+     "as_printed": "Javier Morales"
+    },
+    {
+     "id": "name:nils-murrugarra-llerena-dblpbgaxeeha",
+     "as_printed": "Nils Murrugarra-Llerena"
+    },
+    {
+     "id": "name:jose-m-saavedra-dblphbxieie",
+     "as_printed": "José M. Saavedra"
+    }
+   ]
+  },
+  {
+   "id": "sketchdl2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Signature Detection, Restoration, and Verification: A Novel Chinese Document Signature Forgery Detection Benchmark",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kaihong-yan-dblpdchxddai",
+     "as_printed": "Kaihong Yan"
+    },
+    {
+     "id": "name:ying-zhang-dblpbdxghgj",
+     "as_printed": "Ying Zhang"
+    },
+    {
+     "id": "name:haoran-tang-dblpbjaxhhad",
+     "as_printed": "Haoran Tang"
+    },
+    {
+     "id": "name:chengkai-ren-dblpdchxdhii",
+     "as_printed": "Chengkai Ren"
+    },
+    {
+     "id": "name:jian-zhang-dblpahxdbeyid",
+     "as_printed": "Jian Zhang"
+    },
+    {
+     "id": "name:gaoang-wang-dblpbhgxhfcd",
+     "as_printed": "Gaoang Wang"
+    },
+    {
+     "id": "name:hongwei-wang-dblpbdxfgebyb",
+     "as_printed": "Hongwei Wang"
+    }
+   ]
+  }
+ ]
+}

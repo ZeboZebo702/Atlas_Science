@@ -1,0 +1,1463 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "frgc",
+  "short": "FRGC",
+  "name": "IEEE Workshop on Face Recognition Grand Challenge Experiments",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/frgc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2005,
+   "dates": "June 20-26, 2005",
+   "place": "San Diego, CA, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:richard-c-tompkins-dblpgaxfbdf",
+   "name": "Richard C. Tompkins",
+   "aliases": [
+    "Richard Cortland Tompkins"
+   ],
+   "dblp": [
+    "60/5135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vijayan-k-asari-dblphbxdfbi",
+   "name": "Vijayan K. Asari",
+   "aliases": [],
+   "dblp": [
+    "71/3518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-w-bowyer-dblpbxkevinwbowyer",
+   "name": "Kevin W. Bowyer",
+   "aliases": [],
+   "dblp": [
+    "b/KevinWBowyer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-w-koch-dblpecxfjbg",
+   "name": "Mark W. Koch",
+   "aliases": [],
+   "dblp": [
+    "42/5916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-j-flynn-dblpefxcddi",
+   "name": "Patrick J. Flynn",
+   "aliases": [],
+   "dblp": [
+    "45/2338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trina-d-russ-dblpbhcxhibj",
+   "name": "Trina D. Russ",
+   "aliases": [],
+   "dblp": [
+    "172/7819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleix-m-martinez-dblpmxaleixmmartinez",
+   "name": "Aleix M. Martinez",
+   "aliases": [],
+   "dblp": [
+    "m/AleixMMartinez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexei-tsaregorodtsev-dblpbhcxhiaj",
+   "name": "Alexei Tsaregorodtsev",
+   "aliases": [],
+   "dblp": [
+    "172/7809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankur-patel-dblpefxdijg",
+   "name": "Ankur Patel",
+   "aliases": [],
+   "dblp": [
+    "45/3896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashwath-harthattu-dblpeexccaa",
+   "name": "Ashwath Harthattu",
+   "aliases": [],
+   "dblp": [
+    "44/2200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashwin-thangali-dblpcdxccbf",
+   "name": "Ashwin Thangali",
+   "aliases": [],
+   "dblp": [
+    "23/2215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:b-v-k-vijaya-kumar-dblphexbhjj",
+   "name": "B. V. K. Vijaya Kumar",
+   "aliases": [],
+   "dblp": [
+    "74/1799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bastien-pesenti-dblpeixfgdc",
+   "name": "Bastien Pesenti",
+   "aliases": [],
+   "dblp": [
+    "48/5632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charles-q-little-dblpefxdij",
+   "name": "Charles Q. Little",
+   "aliases": [],
+   "dblp": [
+    "45/389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengjun-liu-dblpicxdeib",
+   "name": "Chengjun Liu",
+   "aliases": [],
+   "dblp": [
+    "82/3481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christine-podilchuk-dblpefxfchc",
+   "name": "Christine Podilchuk",
+   "aliases": [],
+   "dblp": [
+    "45/5272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-von-der-malsburg-dblpvxvdmalsburg",
+   "name": "Christoph von der Malsburg",
+   "aliases": [],
+   "dblp": [
+    "v/vdMalsburg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chunyan-xie-dblphgxceaf",
+   "name": "Chunyan Xie",
+   "aliases": [],
+   "dblp": [
+    "76/2405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-guigonis-dblpbhcxhife",
+   "name": "David Guigonis",
+   "aliases": [],
+   "dblp": [
+    "172/7854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-masip-dblpaixejbj",
+   "name": "David Masip",
+   "aliases": [],
+   "dblp": [
+    "08/4919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-west-dblphfxgiej",
+   "name": "David West",
+   "aliases": [],
+   "dblp": [
+    "75/6849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gang-pan-dblpigxebidyb",
+   "name": "Gang Pan",
+   "aliases": [],
+   "dblp": [
+    "86/4183-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaurav-aggarwal-dblpbexfcbi",
+   "name": "Gaurav Aggarwal",
+   "aliases": [],
+   "dblp": [
+    "14/5218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-toderici-dblpghxfce",
+   "name": "George Toderici",
+   "aliases": [],
+   "dblp": [
+    "67/524"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-passalis-dblpefxfjai",
+   "name": "Georgios Passalis",
+   "aliases": [],
+   "dblp": [
+    "45/5908"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-g-medioni-dblpacxdabg",
+   "name": "Gérard G. Medioni",
+   "aliases": [],
+   "dblp": [
+    "02/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haibing-ren-dblpbgxgedf",
+   "name": "Haibing Ren",
+   "aliases": [],
+   "dblp": [
+    "16/6435"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haitao-wang-dblphbxdigd",
+   "name": "Haitao Wang",
+   "aliases": [],
+   "dblp": [
+    "71/3863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hazim-kemal-ekenel-dblpcgxbdjg",
+   "name": "Hazim Kemal Ekenel",
+   "aliases": [],
+   "dblp": [
+    "26/1396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:igor-maslov-dblpbhcxhiea",
+   "name": "Igor Maslov",
+   "aliases": [],
+   "dblp": [
+    "172/7840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+   "name": "Ioannis A. Kakadiaris",
+   "aliases": [],
+   "dblp": [
+    "29/1088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-l-wayman-dblpjixbejg",
+   "name": "James L. Wayman",
+   "aliases": [],
+   "dblp": [
+    "98/1496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiali-zhao-dblpefxdigh",
+   "name": "Jiali Zhao",
+   "aliases": [],
+   "dblp": [
+    "45/3867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordi-vitria-dblpebxhf",
+   "name": "Jordi Vitrià",
+   "aliases": [],
+   "dblp": [
+    "41/75"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junwen-wu-dblpbixcbaf",
+   "name": "Junwen Wu",
+   "aliases": [],
+   "dblp": [
+    "18/2105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-e-gates-dblpefxfab",
+   "name": "Kevin E. Gates",
+   "aliases": [],
+   "dblp": [
+    "45/501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyong-i-chang-dblpafxbceh",
+   "name": "Kyong I. Chang",
+   "aliases": [],
+   "dblp": [
+    "05/1247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-tao-dblphgxgdjc",
+   "name": "Li Tao",
+   "aliases": [],
+   "dblp": [
+    "76/6392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marios-savvides-dblpbdxdhjd",
+   "name": "Marios Savvides",
+   "aliases": [],
+   "dblp": [
+    "13/3793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-b-green-dblpbhcxhicb",
+   "name": "Matthew B. Green",
+   "aliases": [],
+   "dblp": [
+    "172/7821"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:melissa-l-koudelka-dblpabxgfff",
+   "name": "Melissa L. Koudelka",
+   "aliases": [],
+   "dblp": [
+    "01/6555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-brauckmann-dblpbcxcdi",
+   "name": "Michael Brauckmann",
+   "aliases": [],
+   "dblp": [
+    "12/238"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-husken-dblpdexbddh",
+   "name": "Michael Hüsken",
+   "aliases": [],
+   "dblp": [
+    "34/1337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ming-jung-seow-dblpjaxffjd",
+   "name": "Ming-Jung Seow",
+   "aliases": [],
+   "dblp": [
+    "90/5593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammed-n-murtuza-dblpaaxfaa",
+   "name": "Mohammed N. Murtuza",
+   "aliases": [],
+   "dblp": [
+    "00/500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+   "name": "Mohan M. Trivedi",
+   "aliases": [],
+   "dblp": [
+    "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onur-c-hamsici-dblpfbxbcdd",
+   "name": "Onur C. Hamsici",
+   "aliases": [],
+   "dblp": [
+    "51/1233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peichung-shih-dblpicxeafc",
+   "name": "Peichung Shih",
+   "aliases": [],
+   "dblp": [
+    "82/4052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peng-wang-dblpjfxeeecyf",
+   "name": "Peng Wang",
+   "aliases": [],
+   "dblp": [
+    "95/4442-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pranab-k-mohanty-dblpbhcxhigi",
+   "name": "Pranab K. Mohanty",
+   "aliases": [],
+   "dblp": [
+    "172/7868"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:praveen-sankaran-dblpddxgjgf",
+   "name": "Praveen Sankaran",
+   "aliases": [],
+   "dblp": [
+    "33/6965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiang-ji-dblpecxdfig",
+   "name": "Qiang Ji",
+   "aliases": [],
+   "dblp": [
+    "42/3586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quan-yuan-dblpcjxfhic",
+   "name": "Quan Yuan",
+   "aliases": [],
+   "dblp": [
+    "29/5782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+   "name": "Rainer Stiefelhagen",
+   "aliases": [],
+   "dblp": [
+    "31/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rama-chellappa-dblpcxramachellappa",
+   "name": "Rama Chellappa",
+   "aliases": [],
+   "dblp": [
+    "c/RamaChellappa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rangachar-kasturi-dblpkxrangacharkasturi",
+   "name": "Rangachar Kasturi",
+   "aliases": [],
+   "dblp": [
+    "k/RangacharKasturi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-j-mammone-dblpecxefdb",
+   "name": "Richard J. Mammone",
+   "aliases": [],
+   "dblp": [
+    "42/4531"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-samsung-dblpbhcxhich",
+   "name": "S. Samsung",
+   "aliases": [],
+   "dblp": [
+    "172/7827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saket-anand-dblpbbxeheh",
+   "name": "Saket Anand",
+   "aliases": [],
+   "dblp": [
+    "11/4747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satyanadh-gundimada-dblpfjxbahh",
+   "name": "Satyanadh Gundimada",
+   "aliases": [],
+   "dblp": [
+    "59/1077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seok-cheol-kee-dblpgbxebhj",
+   "name": "Seok-Cheol Kee",
+   "aliases": [],
+   "dblp": [
+    "61/4179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shi-han-dblpcdxddjf",
+   "name": "Shi Han",
+   "aliases": [],
+   "dblp": [
+    "23/3395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soma-biswas-dblpicxcggf",
+   "name": "Soma Biswas",
+   "aliases": [],
+   "dblp": [
+    "82/2665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stan-sclaroff-dblpsxstansclaroff",
+   "name": "Stan Sclaroff",
+   "aliases": [],
+   "dblp": [
+    "s/StanSclaroff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-gehlen-dblpcgxebgg",
+   "name": "Stefan Gehlen",
+   "aliases": [],
+   "dblp": [
+    "26/4166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudeep-sarkar-dblphcxdeha",
+   "name": "Sudeep Sarkar",
+   "aliases": [],
+   "dblp": [
+    "72/3470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theoharis-theoharis-dblpdaxgai",
+   "name": "Theoharis Theoharis",
+   "aliases": [],
+   "dblp": [
+    "30/608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-maurer-dblpidxghdh",
+   "name": "Thomas Maurer",
+   "aliases": [],
+   "dblp": [
+    "83/6737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaomei-liu-dblpgaxfj",
+   "name": "Xiaomei Liu",
+   "aliases": [],
+   "dblp": [
+    "60/59"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yueming-wang-dblpabxdjgcyb",
+   "name": "Yueming Wang",
+   "aliases": [],
+   "dblp": [
+    "01/3962-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaohui-wu-dblpfexgcfcyb",
+   "name": "Zhaohui Wu",
+   "aliases": [],
+   "dblp": [
+    "54/6252-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:agata-lapedriza-dblpiaxciih",
+   "name": "Àgata Lapedriza",
+   "aliases": [],
+   "dblp": [
+    "80/2887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "frgc2005:000",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Are External Face Features Useful for Automatic Face Classification?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:agata-lapedriza-dblpiaxciih",
+     "as_printed": "Àgata Lapedriza"
+    },
+    {
+     "id": "name:david-masip-dblpaixejbj",
+     "as_printed": "David Masip"
+    },
+    {
+     "id": "name:jordi-vitria-dblpebxhf",
+     "as_printed": "Jordi Vitrià"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:001",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Face Identification by a Cascade of Rejection Classifiers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:quan-yuan-dblpcjxfhic",
+     "as_printed": "Quan Yuan"
+    },
+    {
+     "id": "name:ashwin-thangali-dblpcdxccbf",
+     "as_printed": "Ashwin Thangali"
+    },
+    {
+     "id": "name:stan-sclaroff-dblpsxstansclaroff",
+     "as_printed": "Stan Sclaroff"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:002",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Redundant Class-Dependence Feature Analysis Based on Correlation Filters Using FRGC2.0 Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chunyan-xie-dblphgxceaf",
+     "as_printed": "Chunyan Xie"
+    },
+    {
+     "id": "name:marios-savvides-dblpbdxdhjd",
+     "as_printed": "Marios Savvides"
+    },
+    {
+     "id": "name:b-v-k-vijaya-kumar-dblphexbhjj",
+     "as_printed": "B. V. K. Vijaya Kumar"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:003",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Performance of Geometrix ActiveID^TM 3D Face Recognition Engine on the FRGC Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-maurer-dblpidxghdh",
+     "as_printed": "Thomas Maurer"
+    },
+    {
+     "id": "name:david-guigonis-dblpbhcxhife",
+     "as_printed": "David Guigonis"
+    },
+    {
+     "id": "name:igor-maslov-dblpbhcxhiea",
+     "as_printed": "Igor Maslov"
+    },
+    {
+     "id": "name:bastien-pesenti-dblpeixfgdc",
+     "as_printed": "Bastien Pesenti"
+    },
+    {
+     "id": "name:alexei-tsaregorodtsev-dblpbhcxhiaj",
+     "as_printed": "Alexei Tsaregorodtsev"
+    },
+    {
+     "id": "name:david-west-dblphfxgiej",
+     "as_printed": "David West"
+    },
+    {
+     "id": "name:gerard-g-medioni-dblpacxdabg",
+     "as_printed": "Gérard G. Medioni"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:004",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A GENERIC FACE REPRESENTATION APPROACH FOR LOCAL APPEARANCE BASED FACE VERIFICATION",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hazim-kemal-ekenel-dblpcgxbdjg",
+     "as_printed": "Hazim Kemal Ekenel"
+    },
+    {
+     "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+     "as_printed": "Rainer Stiefelhagen"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:005",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Evolving Effective Color Features for Improving FRGC Baseline Performance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peichung-shih-dblpicxeafc",
+     "as_printed": "Peichung Shih"
+    },
+    {
+     "id": "name:chengjun-liu-dblpicxdeib",
+     "as_printed": "Chengjun Liu"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:006",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Adaptive Rigid Multi-region Selection for Handling Expression Variation in 3D Face Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kyong-i-chang-dblpafxbceh",
+     "as_printed": "Kyong I. Chang"
+    },
+    {
+     "id": "name:kevin-w-bowyer-dblpbxkevinwbowyer",
+     "as_printed": "Kevin W. Bowyer"
+    },
+    {
+     "id": "name:patrick-j-flynn-dblpefxcddi",
+     "as_printed": "Patrick J. Flynn"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:007",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Experimental Evaluation of Iris Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaomei-liu-dblpgaxfj",
+     "as_printed": "Xiaomei Liu"
+    },
+    {
+     "id": "name:kevin-w-bowyer-dblpbxkevinwbowyer",
+     "as_printed": "Kevin W. Bowyer"
+    },
+    {
+     "id": "name:patrick-j-flynn-dblpefxcddi",
+     "as_printed": "Patrick J. Flynn"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:008",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "An Illuminance-Reflectance Model for Nonlinear Enhancement of Color Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-tao-dblphgxgdjc",
+     "as_printed": "Li Tao"
+    },
+    {
+     "id": "name:richard-c-tompkins-dblpgaxfbdf",
+     "as_printed": "Richard C. Tompkins"
+    },
+    {
+     "id": "name:vijayan-k-asari-dblphbxdfbi",
+     "as_printed": "Vijayan K. Asari"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:009",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A New Nonlinear Dimensionality Reduction Technique for Pose and Lighting Invariant Face Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ming-jung-seow-dblpjaxffjd",
+     "as_printed": "Ming-Jung Seow"
+    },
+    {
+     "id": "name:richard-c-tompkins-dblpgaxfbdf",
+     "as_printed": "Richard Cortland Tompkins"
+    },
+    {
+     "id": "name:vijayan-k-asari-dblphbxdfbi",
+     "as_printed": "Vijayan K. Asari"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:010",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Pose Angle Determination by Face, Eyes and Nose Localization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:praveen-sankaran-dblpddxgjgf",
+     "as_printed": "Praveen Sankaran"
+    },
+    {
+     "id": "name:satyanadh-gundimada-dblpfjxbahh",
+     "as_printed": "Satyanadh Gundimada"
+    },
+    {
+     "id": "name:richard-c-tompkins-dblpgaxfbdf",
+     "as_printed": "Richard C. Tompkins"
+    },
+    {
+     "id": "name:vijayan-k-asari-dblphbxdfbi",
+     "as_printed": "Vijayan K. Asari"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:011",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Evaluation of the Modelling of Local Areas and Errors of Localization in FRGC' 05",
+   "session": "",
+   "people": [
+    {
+     "id": "name:onur-c-hamsici-dblpfbxbcdd",
+     "as_printed": "Onur C. Hamsici"
+    },
+    {
+     "id": "name:aleix-m-martinez-dblpmxaleixmmartinez",
+     "as_printed": "Aleix M. Martinez"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:012",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Fast and Accurate Face Recognition Using Support Vector Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-e-gates-dblpefxfab",
+     "as_printed": "Kevin E. Gates"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:013",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Automatic Eye Detection and Its Validation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peng-wang-dblpjfxeeecyf",
+     "as_printed": "Peng Wang"
+    },
+    {
+     "id": "name:matthew-b-green-dblpbhcxhicb",
+     "as_printed": "Matthew B. Green"
+    },
+    {
+     "id": "name:qiang-ji-dblpecxdfig",
+     "as_printed": "Qiang Ji"
+    },
+    {
+     "id": "name:james-l-wayman-dblpjixbejg",
+     "as_printed": "James L. Wayman"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:014",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A New Face Recognition Algorithm using Bijective Mappings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christine-podilchuk-dblpefxfchc",
+     "as_printed": "Christine Podilchuk"
+    },
+    {
+     "id": "name:ankur-patel-dblpefxdijg",
+     "as_printed": "Ankur Patel"
+    },
+    {
+     "id": "name:ashwath-harthattu-dblpeexccaa",
+     "as_printed": "Ashwath Harthattu"
+    },
+    {
+     "id": "name:saket-anand-dblpbbxeheh",
+     "as_printed": "Saket Anand"
+    },
+    {
+     "id": "name:richard-j-mammone-dblpecxefdb",
+     "as_printed": "Richard J. Mammone"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:015",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Integral Normalized Gradient Image A Novel Illumination Insensitive Representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:s-samsung-dblpbhcxhich",
+     "as_printed": "S. Samsung"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:016",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "LBP Discriminant Analysis for Face Verification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiali-zhao-dblpefxdigh",
+     "as_printed": "Jiali Zhao"
+    },
+    {
+     "id": "name:haitao-wang-dblphbxdigd",
+     "as_printed": "Haitao Wang"
+    },
+    {
+     "id": "name:haibing-ren-dblpbgxgedf",
+     "as_printed": "Haibing Ren"
+    },
+    {
+     "id": "name:seok-cheol-kee-dblpgbxebhj",
+     "as_printed": "Seok-Cheol Kee"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:017",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A Prescreener for 3D Face Recognition Using Radial Symmetry and the Hausdorff Fraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:melissa-l-koudelka-dblpabxgfff",
+     "as_printed": "Melissa L. Koudelka"
+    },
+    {
+     "id": "name:mark-w-koch-dblpecxfjbg",
+     "as_printed": "Mark W. Koch"
+    },
+    {
+     "id": "name:trina-d-russ-dblpbhcxhibj",
+     "as_printed": "Trina D. Russ"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:018",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A 2D Range Hausdorff Approach for 3D Face Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:trina-d-russ-dblpbhcxhibj",
+     "as_printed": "Trina D. Russ"
+    },
+    {
+     "id": "name:mark-w-koch-dblpecxfjbg",
+     "as_printed": "Mark W. Koch"
+    },
+    {
+     "id": "name:charles-q-little-dblpefxdij",
+     "as_printed": "Charles Q. Little"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:019",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A Binary Tree for Probability Learning in Eye Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:junwen-wu-dblpbixcbaf",
+     "as_printed": "Junwen Wu"
+    },
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:020",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Evaluation of 3D Face Recognition in the presence of facial expressions: an Annotated Deformable Model approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:georgios-passalis-dblpefxfjai",
+     "as_printed": "Georgios Passalis"
+    },
+    {
+     "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+     "as_printed": "Ioannis A. Kakadiaris"
+    },
+    {
+     "id": "name:theoharis-theoharis-dblpdaxgai",
+     "as_printed": "Theoharis Theoharis"
+    },
+    {
+     "id": "name:george-toderici-dblpghxfce",
+     "as_printed": "George Toderici"
+    },
+    {
+     "id": "name:mohammed-n-murtuza-dblpaaxfaa",
+     "as_printed": "Mohammed N. Murtuza"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:021",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "UMD Experiments with FRGC Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gaurav-aggarwal-dblpbexfcbi",
+     "as_printed": "Gaurav Aggarwal"
+    },
+    {
+     "id": "name:soma-biswas-dblpicxcggf",
+     "as_printed": "Soma Biswas"
+    },
+    {
+     "id": "name:rama-chellappa-dblpcxramachellappa",
+     "as_printed": "Rama Chellappa"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:022",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Designing A.ne Transformations based Face Recognition Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pranab-k-mohanty-dblpbhcxhigi",
+     "as_printed": "Pranab K. Mohanty"
+    },
+    {
+     "id": "name:sudeep-sarkar-dblphcxdeha",
+     "as_printed": "Sudeep Sarkar"
+    },
+    {
+     "id": "name:rangachar-kasturi-dblpkxrangacharkasturi",
+     "as_printed": "Rangachar Kasturi"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:023",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Strategies and Benefits of Fusion of 2D and 3D Face Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-husken-dblpdexbddh",
+     "as_printed": "Michael Hüsken"
+    },
+    {
+     "id": "name:michael-brauckmann-dblpbcxcdi",
+     "as_printed": "Michael Brauckmann"
+    },
+    {
+     "id": "name:stefan-gehlen-dblpcgxebgg",
+     "as_printed": "Stefan Gehlen"
+    },
+    {
+     "id": "name:christoph-von-der-malsburg-dblpvxvdmalsburg",
+     "as_printed": "Christoph von der Malsburg"
+    }
+   ]
+  },
+  {
+   "id": "frgc2005:024",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "3D Face Recognition using Mapped Depth Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gang-pan-dblpigxebidyb",
+     "as_printed": "Gang Pan"
+    },
+    {
+     "id": "name:shi-han-dblpcdxddjf",
+     "as_printed": "Shi Han"
+    },
+    {
+     "id": "name:zhaohui-wu-dblpfexgcfcyb",
+     "as_printed": "Zhaohui Wu"
+    },
+    {
+     "id": "name:yueming-wang-dblpabxdjgcyb",
+     "as_printed": "Yueming Wang"
+    }
+   ]
+  }
+ ]
+}

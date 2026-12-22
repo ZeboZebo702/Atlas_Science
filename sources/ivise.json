@@ -1,0 +1,909 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ivise",
+  "short": "IViSE",
+  "name": "International Workshop on Interactive Video Search and Exploration",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/ivise/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "June 11-15, 2025",
+   "place": "Nashville, TN, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2025_workshops/IViSE",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:bjorn-or-jonsson-dblpjxbjorntorjonssonb",
+   "name": "Björn Þór Jónsson",
+   "aliases": [],
+   "dblp": [
+    "j/BjornTorJonsson1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoang-m-le-dblpbaxbgdeyb",
+   "name": "Hoang M. Le",
+   "aliases": [],
+   "dblp": [
+    "10/1634-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huu-loc-tran-dblpdhcxjcag",
+   "name": "Huu-Loc Tran",
+   "aliases": [],
+   "dblp": [
+    "372/9206"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huu-phong-phan-nguyen-dblpdihxgiae",
+   "name": "Huu-Phong Phan-Nguyen",
+   "aliases": [],
+   "dblp": [
+    "387/6804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-schoeffmann-dblpdixfffh",
+   "name": "Klaus Schoeffmann",
+   "aliases": [],
+   "dblp": [
+    "38/5557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quan-nguyen-dblpfixddag",
+   "name": "Quan Nguyen",
+   "aliases": [],
+   "dblp": [
+    "58/3306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quang-vinh-dinh-dblpdfexefeb",
+   "name": "Quang-Vinh Dinh",
+   "aliases": [],
+   "dblp": [
+    "354/4541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stevan-rudinac-dblpjcxhgcj",
+   "name": "Stevan Rudinac",
+   "aliases": [],
+   "dblp": [
+    "92/7629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tien-huy-nguyen-dblpcibxghcc",
+   "name": "Tien-Huy Nguyen",
+   "aliases": [],
+   "dblp": [
+    "281/6722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tinh-anh-nguyen-nhu-dblpeafxcjei",
+   "name": "Tinh-Anh Nguyen-Nhu",
+   "aliases": [],
+   "dblp": [
+    "405/2948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-goulas-dblpdaaxhgih",
+   "name": "Andreas Goulas",
+   "aliases": [],
+   "dblp": [
+    "300/7687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anh-dao-dblpdhfxbjgb",
+   "name": "Anh Dao",
+   "aliases": [],
+   "dblp": [
+    "375/1961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonios-leventakis-dblpdhcxjebh",
+   "name": "Antonios Leventakis",
+   "aliases": [],
+   "dblp": [
+    "372/9417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bao-tran-gia-dblpdgcxfage",
+   "name": "Bao Tran Gia",
+   "aliases": [],
+   "dblp": [
+    "362/5064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cathal-gurrin-dblpeaxfaga",
+   "name": "Cathal Gurrin",
+   "aliases": [],
+   "dblp": [
+    "40/5060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-liang-dblpbaxdahc",
+   "name": "Chao Liang",
+   "aliases": [],
+   "dblp": [
+    "10/3072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:damianos-galanopoulos-dblpecxbbeec",
+   "name": "Damianos Galanopoulos",
+   "aliases": [],
+   "dblp": [
+    "42/11442"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:duc-tuan-luu-dblpcebxbigd",
+   "name": "Duc-Tuan Luu",
+   "aliases": [],
+   "dblp": [
+    "241/1863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:duy-dinh-le-dblpeixegid",
+   "name": "Duy-Dinh Le",
+   "aliases": [],
+   "dblp": [
+    "48/4683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fangyun-duan-dblpebbxeibc",
+   "name": "Fangyun Duan",
+   "aliases": [],
+   "dblp": [
+    "411/4812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-awad-dblpdbxbfga",
+   "name": "George Awad",
+   "aliases": [],
+   "dblp": [
+    "31/1560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanlin-ge-dblpebbxeihd",
+   "name": "Hanlin Ge",
+   "aliases": [],
+   "dblp": [
+    "411/4873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heng-liu-dblpfjxdcga",
+   "name": "Heng Liu",
+   "aliases": [],
+   "dblp": [
+    "59/3260"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoang-long-nguyen-huu-dblpdhcxjdcf",
+   "name": "Hoang-Long Nguyen-Huu",
+   "aliases": [],
+   "dblp": [
+    "372/9325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huy-duc-do-dblpeafxecgh",
+   "name": "Huy-Duc Do",
+   "aliases": [],
+   "dblp": [
+    "405/4267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huy-thach-pham-dblpeafxcjdj",
+   "name": "Huy-Thach Pham",
+   "aliases": [],
+   "dblp": [
+    "405/2939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-patras-dblpbixbffg",
+   "name": "Ioannis Patras",
+   "aliases": [],
+   "dblp": [
+    "18/1556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jakub-lokoc-dblpaaxbgej",
+   "name": "Jakub Lokoc",
+   "aliases": [],
+   "dblp": [
+    "00/1649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khanh-an-c-quan-dblpcdcxbgaf",
+   "name": "Khanh-An C. Quan",
+   "aliases": [],
+   "dblp": [
+    "232/1605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khiem-le-dblpbdexabjeyb",
+   "name": "Khiem Le",
+   "aliases": [],
+   "dblp": [
+    "134/0194-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-rossetto-dblpbfgxbgcd",
+   "name": "Luca Rossetto",
+   "aliases": [],
+   "dblp": [
+    "156/1623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-leopold-dblpdjfxbgjh",
+   "name": "Mario Leopold",
+   "aliases": [],
+   "dblp": [
+    "395/1697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minh-nhat-nguyen-dblpdbaxbccg",
+   "name": "Minh-Nhat Nguyen",
+   "aliases": [],
+   "dblp": [
+    "310/1226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nguyen-khang-le-dblpcecxefhe",
+   "name": "Nguyen-Khang Le",
+   "aliases": [],
+   "dblp": [
+    "242/4574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nhat-minh-nguyen-dich-dblpeafxcjdb",
+   "name": "Nhat-Minh Nguyen-Dich",
+   "aliases": [],
+   "dblp": [
+    "405/2931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omar-shahbaz-khan-dblpcdjxgaag",
+   "name": "Omar Shahbaz Khan",
+   "aliases": [],
+   "dblp": [
+    "239/6006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qui-ngoc-nguyen-dblpdhgxaeef",
+   "name": "Qui Ngoc Nguyen",
+   "aliases": [],
+   "dblp": [
+    "376/0445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shin-ichi-satoh-dblpfaxcja",
+   "name": "Shin'ichi Satoh",
+   "aliases": [],
+   "dblp": [
+    "50/290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siru-jiang-dblpebbxeigh",
+   "name": "Siru Jiang",
+   "aliases": [],
+   "dblp": [
+    "411/4867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thanh-duc-ngo-dblpgfxdfgf",
+   "name": "Thanh Duc Ngo",
+   "aliases": [],
+   "dblp": [
+    "65/3565"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tien-do-dblpbcgxccfg",
+   "name": "Tien Do",
+   "aliases": [],
+   "dblp": [
+    "126/2256"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tien-dung-mai-dblpbghxbagh",
+   "name": "Tien-Dung Mai",
+   "aliases": [],
+   "dblp": [
+    "167/1067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ujjwal-sharma-dblpcfbxdgfbyb",
+   "name": "Ujjwal Sharma",
+   "aliases": [],
+   "dblp": [
+    "251/3651-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasileios-mezaris-dblpiaxgcbg",
+   "name": "Vasileios Mezaris",
+   "aliases": [],
+   "dblp": [
+    "80/6216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:werner-bailer-dblpfixdheg",
+   "name": "Werner Bailer",
+   "aliases": [],
+   "dblp": [
+    "58/3746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiusong-wang-dblpebbxejbh",
+   "name": "Xiusong Wang",
+   "aliases": [],
+   "dblp": [
+    "411/4917"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yongzhe-lyu-dblpebbxeidg",
+   "name": "Yongzhe Lyu",
+   "aliases": [],
+   "dblp": [
+    "411/4836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ivise2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Overview of the 1st International Workshop on Interactive Video Search and Exploration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luca-rossetto-dblpbfgxbgcd",
+     "as_printed": "Luca Rossetto"
+    },
+    {
+     "id": "name:george-awad-dblpdbxbfga",
+     "as_printed": "George Awad"
+    },
+    {
+     "id": "name:werner-bailer-dblpfixdheg",
+     "as_printed": "Werner Bailer"
+    },
+    {
+     "id": "name:cathal-gurrin-dblpeaxfaga",
+     "as_printed": "Cathal Gurrin"
+    },
+    {
+     "id": "name:bjorn-or-jonsson-dblpjxbjorntorjonssonb",
+     "as_printed": "Björn Þór Jónsson"
+    },
+    {
+     "id": "name:jakub-lokoc-dblpaaxbgej",
+     "as_printed": "Jakub Lokoc"
+    },
+    {
+     "id": "name:stevan-rudinac-dblpjcxhgcj",
+     "as_printed": "Stevan Rudinac"
+    },
+    {
+     "id": "name:klaus-schoeffmann-dblpdixfffh",
+     "as_printed": "Klaus Schoeffmann"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "CadenceRAG: Context-Aware and Dependency-Enhanced Retrieval Augmented Generation for Holistic Video Understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heng-liu-dblpfjxdcga",
+     "as_printed": "Heng Liu"
+    },
+    {
+     "id": "name:siru-jiang-dblpebbxeigh",
+     "as_printed": "Siru Jiang"
+    },
+    {
+     "id": "name:fangyun-duan-dblpebbxeibc",
+     "as_printed": "Fangyun Duan"
+    },
+    {
+     "id": "name:yongzhe-lyu-dblpebbxeidg",
+     "as_printed": "Yongzhe Lyu"
+    },
+    {
+     "id": "name:xiusong-wang-dblpebbxejbh",
+     "as_printed": "Xiusong Wang"
+    },
+    {
+     "id": "name:hanlin-ge-dblpebbxeihd",
+     "as_printed": "Hanlin Ge"
+    },
+    {
+     "id": "name:chao-liang-dblpbaxdahc",
+     "as_printed": "Chao Liang"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "VRAG: Retrieval-Augmented Video Question Answering for Long-Form Videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bao-tran-gia-dblpdgcxfage",
+     "as_printed": "Bao Tran Gia"
+    },
+    {
+     "id": "name:khiem-le-dblpbdexabjeyb",
+     "as_printed": "Khiem Le"
+    },
+    {
+     "id": "name:tien-do-dblpbcgxccfg",
+     "as_printed": "Tien Do"
+    },
+    {
+     "id": "name:tien-dung-mai-dblpbghxbagh",
+     "as_printed": "Tien-Dung Mai"
+    },
+    {
+     "id": "name:thanh-duc-ngo-dblpgfxdfgf",
+     "as_printed": "Thanh Duc Ngo"
+    },
+    {
+     "id": "name:duy-dinh-le-dblpeixegid",
+     "as_printed": "Duy-Dinh Le"
+    },
+    {
+     "id": "name:shin-ichi-satoh-dblpfaxcja",
+     "as_printed": "Shin'ichi Satoh"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Toward Automation in Text-based Video Retrieval with LLM Assistance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:khanh-an-c-quan-dblpcdcxbgaf",
+     "as_printed": "Khanh-An C. Quan"
+    },
+    {
+     "id": "name:qui-ngoc-nguyen-dblpdhgxaeef",
+     "as_printed": "Qui Ngoc Nguyen"
+    },
+    {
+     "id": "name:duc-tuan-luu-dblpcebxbigd",
+     "as_printed": "Duc-Tuan Luu"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "A Lightweight Moment Retrieval System with Global Re-Ranking and Robust Adaptive Bidirectional Temporal Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tinh-anh-nguyen-nhu-dblpeafxcjei",
+     "as_printed": "Tinh-Anh Nguyen-Nhu"
+    },
+    {
+     "id": "name:huu-loc-tran-dblpdhcxjcag",
+     "as_printed": "Huu-Loc Tran"
+    },
+    {
+     "id": "name:nguyen-khang-le-dblpcecxefhe",
+     "as_printed": "Nguyen-Khang Le"
+    },
+    {
+     "id": "name:minh-nhat-nguyen-dblpdbaxbccg",
+     "as_printed": "Minh-Nhat Nguyen"
+    },
+    {
+     "id": "name:tien-huy-nguyen-dblpcibxghcc",
+     "as_printed": "Tien-Huy Nguyen"
+    },
+    {
+     "id": "name:hoang-long-nguyen-huu-dblpdhcxjdcf",
+     "as_printed": "Hoang-Long Nguyen-Huu"
+    },
+    {
+     "id": "name:huu-phong-phan-nguyen-dblpdihxgiae",
+     "as_printed": "Huu-Phong Phan-Nguyen"
+    },
+    {
+     "id": "name:huy-thach-pham-dblpeafxcjdj",
+     "as_printed": "Huy-Thach Pham"
+    },
+    {
+     "id": "name:quan-nguyen-dblpfixddag",
+     "as_printed": "Quan Nguyen"
+    },
+    {
+     "id": "name:hoang-m-le-dblpbaxbgdeyb",
+     "as_printed": "Hoang M. Le"
+    },
+    {
+     "id": "name:quang-vinh-dinh-dblpdfexefeb",
+     "as_printed": "Quang-Vinh Dinh"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Towards Efficient and Robust Moment Retrieval System: A Unified Framework for Multi-Granularity Models and Temporal Reranking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huu-loc-tran-dblpdhcxjcag",
+     "as_printed": "Huu-Loc Tran"
+    },
+    {
+     "id": "name:tinh-anh-nguyen-nhu-dblpeafxcjei",
+     "as_printed": "Tinh-Anh Nguyen-Nhu"
+    },
+    {
+     "id": "name:huu-phong-phan-nguyen-dblpdihxgiae",
+     "as_printed": "Huu-Phong Phan-Nguyen"
+    },
+    {
+     "id": "name:tien-huy-nguyen-dblpcibxghcc",
+     "as_printed": "Tien-Huy Nguyen"
+    },
+    {
+     "id": "name:nhat-minh-nguyen-dich-dblpeafxcjdb",
+     "as_printed": "Nhat-Minh Nguyen-Dich"
+    },
+    {
+     "id": "name:anh-dao-dblpdhfxbjgb",
+     "as_printed": "Anh Dao"
+    },
+    {
+     "id": "name:huy-duc-do-dblpeafxecgh",
+     "as_printed": "Huy-Duc Do"
+    },
+    {
+     "id": "name:quan-nguyen-dblpfixddag",
+     "as_printed": "Quan Nguyen"
+    },
+    {
+     "id": "name:hoang-m-le-dblpbaxbgdeyb",
+     "as_printed": "Hoang M. Le"
+    },
+    {
+     "id": "name:quang-vinh-dinh-dblpdfexefeb",
+     "as_printed": "Quang-Vinh Dinh"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "An LLM Framework for Long-form Video Retrieval and Audio-Visual Question Answering Using Qwen2/2.5",
+   "session": "",
+   "people": [
+    {
+     "id": "name:damianos-galanopoulos-dblpecxbbeec",
+     "as_printed": "Damianos Galanopoulos"
+    },
+    {
+     "id": "name:andreas-goulas-dblpdaaxhgih",
+     "as_printed": "Andreas Goulas"
+    },
+    {
+     "id": "name:antonios-leventakis-dblpdhcxjebh",
+     "as_printed": "Antonios Leventakis"
+    },
+    {
+     "id": "name:ioannis-patras-dblpbixbffg",
+     "as_printed": "Ioannis Patras"
+    },
+    {
+     "id": "name:vasileios-mezaris-dblpiaxgcbg",
+     "as_printed": "Vasileios Mezaris"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Can Relevance Feedback, Conversational Search and Foundation Models Work Together for Interactive Video Search and Exploration?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ujjwal-sharma-dblpcfbxdgfbyb",
+     "as_printed": "Ujjwal Sharma"
+    },
+    {
+     "id": "name:omar-shahbaz-khan-dblpcdjxgaag",
+     "as_printed": "Omar Shahbaz Khan"
+    },
+    {
+     "id": "name:stevan-rudinac-dblpjcxhgcj",
+     "as_printed": "Stevan Rudinac"
+    },
+    {
+     "id": "name:bjorn-or-jonsson-dblpjxbjorntorjonssonb",
+     "as_printed": "Björn Þór Jónsson"
+    }
+   ]
+  },
+  {
+   "id": "ivise2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "paper",
+   "title": "AI-based Video Content Understanding for Automatic and Interactive Multimedia Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:klaus-schoeffmann-dblpdixfffh",
+     "as_printed": "Klaus Schoeffmann"
+    },
+    {
+     "id": "name:mario-leopold-dblpdjfxbgjh",
+     "as_printed": "Mario Leopold"
+    }
+   ]
+  }
+ ]
+}

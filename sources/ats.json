@@ -1,0 +1,982 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ats",
+  "short": "Automatic Traffic Surveillance",
+  "name": "Workshop on Automatic Traffic Surveillance (Traffic Surveillance Workshop and Challenge 2017)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/ats/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "June 27-30, 2016",
+   "place": "Las Vegas, NV, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W25",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2017,
+   "dates": "July 21-26, 2017",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W9",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:thomas-b-moeslund-dblpbcxghib",
+   "name": "Thomas B. Moeslund",
+   "aliases": [],
+   "dblp": [
+    "12/6781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-mogelmose-dblpbccxdead",
+   "name": "Andreas Møgelmose",
+   "aliases": [],
+   "dblp": [
+    "122/3403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-herout-dblpcfxegj",
+   "name": "Adam Herout",
+   "aliases": [],
+   "dblp": [
+    "25/469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrien-lessard-dblpbjbxjeaf",
+   "name": "Adrien Lessard",
+   "aliases": [],
+   "dblp": [
+    "191/9405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bir-bhanu-dblpbxbirbhanu",
+   "name": "Bir Bhanu",
+   "aliases": [],
+   "dblp": [
+    "b/BirBhanu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominik-zapletal-dblpbjbxjdhd",
+   "name": "Dominik Zapletal",
+   "aliases": [],
+   "dblp": [
+    "191/9373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduardo-r-corral-soto-dblpehxbbbib",
+   "name": "Eduardo R. Corral-Soto",
+   "aliases": [],
+   "dblp": [
+    "47/11181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:faezeh-tafazzoli-dblpggxigdi",
+   "name": "Faezeh Tafazzoli",
+   "aliases": [],
+   "dblp": [
+    "66/8638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-pala-dblpbdcxccha",
+   "name": "Federico Pala",
+   "aliases": [],
+   "dblp": [
+    "132/2270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filiz-bunyak-dblpagxdbhc",
+   "name": "Filiz Bunyak",
+   "aliases": [],
+   "dblp": [
+    "06/3172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-belisle-dblpabxbeai",
+   "name": "François Bélisle",
+   "aliases": [],
+   "dblp": [
+    "01/1408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-alexandre-bilodeau-dblpjaxcafe",
+   "name": "Guillaume-Alexandre Bilodeau",
+   "aliases": [],
+   "dblp": [
+    "90/2054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guna-seetharaman-dblpdixfajj",
+   "name": "Guna Seetharaman",
+   "aliases": [],
+   "dblp": [
+    "38/5099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hadi-aliakbarpour-dblpcjxibce",
+   "name": "Hadi Aliakbarpour",
+   "aliases": [],
+   "dblp": [
+    "29/8124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heechul-jung-dblpjexbacac",
+   "name": "Heechul Jung",
+   "aliases": [],
+   "dblp": [
+    "94/10202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hichem-frigui-dblpghxdgjb",
+   "name": "Hichem Frigui",
+   "aliases": [],
+   "dblp": [
+    "67/3691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-v-dueholm-dblpbigxbhac",
+   "name": "Jacob V. Dueholm",
+   "aliases": [],
+   "dblp": [
+    "186/1702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-h-elder-dblpcbxcjhh",
+   "name": "James H. Elder",
+   "aliases": [],
+   "dblp": [
+    "21/2977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerome-lutin-dblpcafxdjfa",
+   "name": "Jerome Lutin",
+   "aliases": [],
+   "dblp": [
+    "205/3950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerry-spears-dblpcafxdjgf",
+   "name": "Jerry Spears",
+   "aliases": [],
+   "dblp": [
+    "205/3965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jihun-jung-dblpdaxccbd",
+   "name": "Jihun Jung",
+   "aliases": [],
+   "dblp": [
+    "30/2213"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jin-hee-lee-dblpbaxjbjg",
+   "name": "Jin-Hee Lee",
+   "aliases": [],
+   "dblp": [
+    "10/9196"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jong-taek-lee-dblpdixhhci",
+   "name": "Jong Taek Lee",
+   "aliases": [],
+   "dblp": [
+    "38/7728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kalle-astrom-dblpefxcajh",
+   "name": "Kalle Åström",
+   "aliases": [],
+   "dblp": [
+    "45/2097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kamal-nasrollahi-dblpacxeigb",
+   "name": "Kamal Nasrollahi",
+   "aliases": [],
+   "dblp": [
+    "02/4861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kannappan-palaniappan-dblpcbxhaa",
+   "name": "Kannappan Palaniappan",
+   "aliases": [],
+   "dblp": [
+    "21/700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keishin-nishiyama-dblpcafxdjah",
+   "name": "Keishin Nishiyama",
+   "aliases": [],
+   "dblp": [
+    "205/3907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kil-taek-lim-dblpchxbgdc",
+   "name": "Kil-Taek Lim",
+   "aliases": [],
+   "dblp": [
+    "27/1632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahdieh-poostchi-dblpihxfgcc",
+   "name": "Mahdieh Poostchi",
+   "aliases": [],
+   "dblp": [
+    "87/5622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-ahrnbom-dblpbjbxjeae",
+   "name": "Martin Ahrnbom",
+   "aliases": [],
+   "dblp": [
+    "191/9404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikael-g-nilsson-dblpbhaxjaeb",
+   "name": "Mikael G. Nilsson",
+   "aliases": [],
+   "dblp": [
+    "170/9041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miklas-s-kristoffersen-dblpbigxbiaa",
+   "name": "Miklas S. Kristoffersen",
+   "aliases": [],
+   "dblp": [
+    "186/1800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-kook-choi-dblpbcjxdghf",
+   "name": "Min-Kook Choi",
+   "aliases": [],
+   "dblp": [
+    "129/3675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+   "name": "Mohan M. Trivedi",
+   "aliases": [],
+   "dblp": [
+    "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:morten-b-jensen-dblpbfexjagf",
+   "name": "Morten B. Jensen",
+   "aliases": [],
+   "dblp": [
+    "154/9065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-saunier-dblpijxceeb",
+   "name": "Nicolas Saunier",
+   "aliases": [],
+   "dblp": [
+    "89/2441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pyong-kun-kim-dblpcafxdjhc",
+   "name": "Pyong-Kun Kim",
+   "aliases": [],
+   "dblp": [
+    "205/3972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajkumar-theagarajan-dblpbjcxehhe",
+   "name": "Rajkumar Theagarajan",
+   "aliases": [],
+   "dblp": [
+    "192/4774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raphael-viguier-dblpbhdxhbfa",
+   "name": "Raphael Viguier",
+   "aliases": [],
+   "dblp": [
+    "173/7150"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravi-kumar-satzoda-dblpbdxbjbi",
+   "name": "Ravi Kumar Satzoda",
+   "aliases": [],
+   "dblp": [
+    "13/1918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruimin-ke-dblpbiixahid",
+   "name": "Ruimin Ke",
+   "aliases": [],
+   "dblp": [
+    "188/0783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songzhi-su-dblpdgxhibf",
+   "name": "Songzhi Su",
+   "aliases": [],
+   "dblp": [
+    "36/7815"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soon-kwon-dblpabxgbde",
+   "name": "Soon Kwon",
+   "aliases": [],
+   "dblp": [
+    "01/6134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tao-wang-dblpbcxfidiyeh",
+   "name": "Tao Wang",
+   "aliases": [],
+   "dblp": [
+    "12/5838-47"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:woo-young-jung-dblphhxicg",
+   "name": "Woo Young Jung",
+   "aliases": [],
+   "dblp": [
+    "77/826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuming-he-dblpadxecda",
+   "name": "Xuming He",
+   "aliases": [],
+   "dblp": [
+    "03/4230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yin-guan-dblpcafxdijh",
+   "name": "Yin Guan",
+   "aliases": [],
+   "dblp": [
+    "205/3897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yinhai-wang-dblpbfxjbeh",
+   "name": "Yinhai Wang",
+   "aliases": [],
+   "dblp": [
+    "15/9147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunsu-chung-dblpedxfhje",
+   "name": "Yunsu Chung",
+   "aliases": [],
+   "dblp": [
+    "43/5794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ats2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Vehicle Re-identification for Automatic Video Traffic Surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dominik-zapletal-dblpbjbxjdhd",
+     "as_printed": "Dominik Zapletal"
+    },
+    {
+     "id": "name:adam-herout-dblpcfxegj",
+     "as_printed": "Adam Herout"
+    }
+   ]
+  },
+  {
+   "id": "ats2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Semantic Depth Map Fusion for Moving Vehicle Detection in Aerial Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mahdieh-poostchi-dblpihxfgcc",
+     "as_printed": "Mahdieh Poostchi"
+    },
+    {
+     "id": "name:hadi-aliakbarpour-dblpcjxibce",
+     "as_printed": "Hadi Aliakbarpour"
+    },
+    {
+     "id": "name:raphael-viguier-dblpbhdxhbfa",
+     "as_printed": "Raphael Viguier"
+    },
+    {
+     "id": "name:filiz-bunyak-dblpagxdbhc",
+     "as_printed": "Filiz Bunyak"
+    },
+    {
+     "id": "name:kannappan-palaniappan-dblpcbxhaa",
+     "as_printed": "Kannappan Palaniappan"
+    },
+    {
+     "id": "name:guna-seetharaman-dblpdixfajj",
+     "as_printed": "Guna Seetharaman"
+    }
+   ]
+  },
+  {
+   "id": "ats2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Towards Semantic Understanding of Surrounding Vehicular Maneuvers: A Panoramic Vision-Based Framework for Real-World Highway Studies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:miklas-s-kristoffersen-dblpbigxbiaa",
+     "as_printed": "Miklas S. Kristoffersen"
+    },
+    {
+     "id": "name:jacob-v-dueholm-dblpbigxbhac",
+     "as_printed": "Jacob V. Dueholm"
+    },
+    {
+     "id": "name:ravi-kumar-satzoda-dblpbdxbjbi",
+     "as_printed": "Ravi Kumar Satzoda"
+    },
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    },
+    {
+     "id": "name:andreas-mogelmose-dblpbccxdead",
+     "as_printed": "Andreas Møgelmose"
+    },
+    {
+     "id": "name:thomas-b-moeslund-dblpbcxghib",
+     "as_printed": "Thomas B. Moeslund"
+    }
+   ]
+  },
+  {
+   "id": "ats2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The Counting App, or How to Count Vehicles in 500 Hours of Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrien-lessard-dblpbjbxjeaf",
+     "as_printed": "Adrien Lessard"
+    },
+    {
+     "id": "name:francois-belisle-dblpabxbeai",
+     "as_printed": "François Bélisle"
+    },
+    {
+     "id": "name:guillaume-alexandre-bilodeau-dblpjaxcafe",
+     "as_printed": "Guillaume-Alexandre Bilodeau"
+    },
+    {
+     "id": "name:nicolas-saunier-dblpijxceeb",
+     "as_printed": "Nicolas Saunier"
+    }
+   ]
+  },
+  {
+   "id": "ats2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Analyzing Wheels of Vehicles in Motion Using Laser Scanning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andreas-mogelmose-dblpbccxdead",
+     "as_printed": "Andreas Møgelmose"
+    },
+    {
+     "id": "name:thomas-b-moeslund-dblpbcxghib",
+     "as_printed": "Thomas B. Moeslund"
+    }
+   ]
+  },
+  {
+   "id": "ats2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Fast Classification of Empty and Occupied Parking Spaces Using Integral Channel Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-ahrnbom-dblpbjbxjeae",
+     "as_printed": "Martin Ahrnbom"
+    },
+    {
+     "id": "name:kalle-astrom-dblpefxcajh",
+     "as_printed": "Kalle Åström"
+    },
+    {
+     "id": "name:mikael-g-nilsson-dblpbhaxjaeb",
+     "as_printed": "Mikael G. Nilsson"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:000",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Large and Diverse Dataset for Improved Vehicle Make and Model Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:faezeh-tafazzoli-dblpggxigdi",
+     "as_printed": "Faezeh Tafazzoli"
+    },
+    {
+     "id": "name:hichem-frigui-dblpghxdgjb",
+     "as_printed": "Hichem Frigui"
+    },
+    {
+     "id": "name:keishin-nishiyama-dblpcafxdjah",
+     "as_printed": "Keishin Nishiyama"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:001",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Evaluating State-of-the-Art Object Detector on Challenging Traffic Light Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:morten-b-jensen-dblpbfexjagf",
+     "as_printed": "Morten B. Jensen"
+    },
+    {
+     "id": "name:kamal-nasrollahi-dblpacxeigb",
+     "as_printed": "Kamal Nasrollahi"
+    },
+    {
+     "id": "name:thomas-b-moeslund-dblpbcxghib",
+     "as_printed": "Thomas B. Moeslund"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:002",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Slot Cars: 3D Modelling for Improved Visual Traffic Analytics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eduardo-r-corral-soto-dblpehxbbbib",
+     "as_printed": "Eduardo R. Corral-Soto"
+    },
+    {
+     "id": "name:james-h-elder-dblpcbxcjhh",
+     "as_printed": "James H. Elder"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:003",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Cost-Effective Framework for Automated Vehicle-Pedestrian Near-Miss Detection Through Onboard Monocular Vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ruimin-ke-dblpbiixahid",
+     "as_printed": "Ruimin Ke"
+    },
+    {
+     "id": "name:jerome-lutin-dblpcafxdjfa",
+     "as_printed": "Jerome Lutin"
+    },
+    {
+     "id": "name:jerry-spears-dblpcafxdjgf",
+     "as_printed": "Jerry Spears"
+    },
+    {
+     "id": "name:yinhai-wang-dblpbfxjbeh",
+     "as_printed": "Yinhai Wang"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:004",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "EDeN: Ensemble of Deep Networks for Vehicle Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rajkumar-theagarajan-dblpbjcxehhe",
+     "as_printed": "Rajkumar Theagarajan"
+    },
+    {
+     "id": "name:federico-pala-dblpbdcxccha",
+     "as_printed": "Federico Pala"
+    },
+    {
+     "id": "name:bir-bhanu-dblpbxbirbhanu",
+     "as_printed": "Bir Bhanu"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:005",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Vehicle Type Classification Using Bagging and Convolutional Neural Network on Multi View Surveillance Image",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pyong-kun-kim-dblpcafxdjhc",
+     "as_printed": "Pyong-Kun Kim"
+    },
+    {
+     "id": "name:kil-taek-lim-dblpchxbgdc",
+     "as_printed": "Kil-Taek Lim"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:006",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Deep Learning-Based Vehicle Classification Using an Ensemble of Local Expert and Global Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jong-taek-lee-dblpdixhhci",
+     "as_printed": "Jong Taek Lee"
+    },
+    {
+     "id": "name:yunsu-chung-dblpedxfhje",
+     "as_printed": "Yunsu Chung"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:007",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Efficient Scene Layout Aware Object Detection for Traffic Surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tao-wang-dblpbcxfidiyeh",
+     "as_printed": "Tao Wang"
+    },
+    {
+     "id": "name:xuming-he-dblpadxecda",
+     "as_printed": "Xuming He"
+    },
+    {
+     "id": "name:songzhi-su-dblpdgxhibf",
+     "as_printed": "Songzhi Su"
+    },
+    {
+     "id": "name:yin-guan-dblpcafxdijh",
+     "as_printed": "Yin Guan"
+    }
+   ]
+  },
+  {
+   "id": "ats2017:008",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "ResNet-Based Vehicle Classification and Localization in Traffic Surveillance Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heechul-jung-dblpjexbacac",
+     "as_printed": "Heechul Jung"
+    },
+    {
+     "id": "name:min-kook-choi-dblpbcjxdghf",
+     "as_printed": "Min-Kook Choi"
+    },
+    {
+     "id": "name:jihun-jung-dblpdaxccbd",
+     "as_printed": "Jihun Jung"
+    },
+    {
+     "id": "name:jin-hee-lee-dblpbaxjbjg",
+     "as_printed": "Jin-Hee Lee"
+    },
+    {
+     "id": "name:soon-kwon-dblpabxgbde",
+     "as_printed": "Soon Kwon"
+    },
+    {
+     "id": "name:woo-young-jung-dblphhxicg",
+     "as_printed": "Woo Young Jung"
+    }
+   ]
+  }
+ ]
+}

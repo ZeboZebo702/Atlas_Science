@@ -1,0 +1,963 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "medreasoner",
+  "short": "Med-Reasoner",
+  "name": "Workshop on Medical Reasoning with Vision Language Foundation Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/medreasoner/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "June 3-7, 2026",
+   "place": "Denver, CO, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2026_workshops/Med-Reasoner",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:adit-rushil-potta",
+   "name": "Adit Rushil Potta",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:afra-nawar-dblpcgdxbhjd",
+   "name": "Afra Nawar",
+   "aliases": [],
+   "dblp": [
+    "263/1793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmet-rasim-emirdagi-dblpdcixejjb",
+   "name": "Ahmet Rasim Emirdagi",
+   "aliases": [],
+   "dblp": [
+    "328/4991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alperen-demirci",
+   "name": "Alperen Demirci",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aykut-erdem-dblpaexbidc",
+   "name": "Aykut Erdem",
+   "aliases": [],
+   "dblp": [
+    "04/1832"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:basim-azam-dblpcicxhbfh",
+   "name": "Basim Azam",
+   "aliases": [],
+   "dblp": [
+    "282/7157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:basit-ali-dblpbcaxefef",
+   "name": "Basit Ali",
+   "aliases": [],
+   "dblp": [
+    "120/4545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:binesh-sadanandan-dblpeahxjcec",
+   "name": "Binesh Sadanandan",
+   "aliases": [],
+   "dblp": [
+    "407/9242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bora-dere",
+   "name": "Bora Dere",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:burak-can-biner-dblpdhhxebbg",
+   "name": "Burak Can Biner",
+   "aliases": [],
+   "dblp": [
+    "377/4116"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cem-o-yaldiz-dblpdbaxbfhj",
+   "name": "Cem O. Yaldiz",
+   "aliases": [],
+   "dblp": [
+    "310/1579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:duy-ho",
+   "name": "Duy Ho",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eli-waxman-dblpdjcxedcc",
+   "name": "Eli Waxman",
+   "aliases": [],
+   "dblp": [
+    "392/4322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erkut-erdem-dblphjxgfgj",
+   "name": "Erkut Erdem",
+   "aliases": [],
+   "dblp": [
+    "79/6569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etrit-haxholli-dblpdeixjfge",
+   "name": "Etrit Haxholli",
+   "aliases": [],
+   "dblp": [
+    "348/9564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ezel-bayraktar",
+   "name": "Ezel Bayraktar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fangjun-kuang-dblpbeaxbhbf",
+   "name": "Fangjun Kuang",
+   "aliases": [],
+   "dblp": [
+    "140/1715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gorkay-aydemir-dblpdcdxhfhh",
+   "name": "Gorkay Aydemir",
+   "aliases": [],
+   "dblp": [
+    "323/7577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huanyang-tong-dblpedhxgfig",
+   "name": "Huanyang Tong",
+   "aliases": [],
+   "dblp": [
+    "437/6586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiling-chen-dblpicxcfhj",
+   "name": "Huiling Chen",
+   "aliases": [],
+   "dblp": [
+    "82/2579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ignazio-gallo-dblpjbxfgai",
+   "name": "Ignazio Gallo",
+   "aliases": [],
+   "dblp": [
+    "91/5608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayanie-bogahawatte-dblpdjexhdih",
+   "name": "Jayanie Bogahawatte",
+   "aliases": [],
+   "dblp": [
+    "394/7387"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jenq-neng-hwang-dblphixedib",
+   "name": "Jenq-Neng Hwang",
+   "aliases": [],
+   "dblp": [
+    "78/4381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-liu-dblphdxefggyef",
+   "name": "Kai Liu",
+   "aliases": [],
+   "dblp": [
+    "73/4566-45"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-desai-dblpbhhxhifj",
+   "name": "Kevin Desai",
+   "aliases": [],
+   "dblp": [
+    "177/7859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishnasai-atmakuri",
+   "name": "Krishnasai Atmakuri",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-sgroi",
+   "name": "Leonardo Sgroi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mattia-gatti-dblpdcjxhebd",
+   "name": "Mattia Gatti",
+   "aliases": [],
+   "dblp": [
+    "329/7413"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehmood-nawaz-dblpbiexfeha",
+   "name": "Mehmood Nawaz",
+   "aliases": [],
+   "dblp": [
+    "184/5470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:misra-yavuz-dblpddexedgj",
+   "name": "Misra Yavuz",
+   "aliases": [],
+   "dblp": [
+    "334/4369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-asim",
+   "name": "Muhammad Asim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mustafa-akin-yilmaz-dblpcfexicad",
+   "name": "Mustafa Akin Yilmaz",
+   "aliases": [],
+   "dblp": [
+    "254/8203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nasrin-rahimi-dblpdgbxaahg",
+   "name": "Nasrin Rahimi",
+   "aliases": [],
+   "dblp": [
+    "361/0076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nidhi-goyal-dblpceixiieh",
+   "name": "Nidhi Goyal",
+   "aliases": [],
+   "dblp": [
+    "248/8847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ofm-riaz-rahman-aranya-dblpecjxchih",
+   "name": "OFM Riaz Rahman Aranya",
+   "aliases": [],
+   "dblp": [
+    "429/2787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onur-selim-kilic-dblpdcjxfjjh",
+   "name": "Onur Selim Kilic",
+   "aliases": [],
+   "dblp": [
+    "329/5997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ogul-can-dblpbijxciib",
+   "name": "Oğul Can",
+   "aliases": [],
+   "dblp": [
+    "189/2881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rizwan-qureshi-dblpbjfxehjj",
+   "name": "Rizwan Qureshi",
+   "aliases": [],
+   "dblp": [
+    "195/4799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sachith-seneviratne-dblpbhexbihc",
+   "name": "Sachith Seneviratne",
+   "aliases": [],
+   "dblp": [
+    "174/1872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sai-amrit-patnaik-dblpdfixceeg",
+   "name": "Sai Amrit Patnaik",
+   "aliases": [],
+   "dblp": [
+    "358/2446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saman-halgamuge-dblpddxjgc",
+   "name": "Saman Halgamuge",
+   "aliases": [],
+   "dblp": [
+    "33/962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shang-hong-lai-dblpchxghj",
+   "name": "Shang-Hong Lai",
+   "aliases": [],
+   "dblp": [
+    "27/679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sheheryar-khan-dblpbjgxdgcg",
+   "name": "Sheheryar Khan",
+   "aliases": [],
+   "dblp": [
+    "196/3626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shih-chih-lin-dblpdjdxbjeb",
+   "name": "Shih-Chih Lin",
+   "aliases": [],
+   "dblp": [
+    "393/1941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silvia-corchs-dblpjixbfdg",
+   "name": "Silvia Corchs",
+   "aliases": [],
+   "dblp": [
+    "98/1536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sreevaatsav-bavana-dblpdgaxbfai",
+   "name": "Sreevaatsav Bavana",
+   "aliases": [],
+   "dblp": [
+    "360/1508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suleyman-aslan-dblpcdgxedbc",
+   "name": "Suleyman Aslan",
+   "aliases": [],
+   "dblp": [
+    "236/4312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:udiptaman-das-dblpdjhxibcc",
+   "name": "Udiptaman Das",
+   "aliases": [],
+   "dblp": [
+    "397/8122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vahid-behzadan-dblpbhcxchbf",
+   "name": "Vahid Behzadan",
+   "aliases": [],
+   "dblp": [
+    "172/2715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yeti-z-gurbuz-dblpbfixbdae",
+   "name": "Yeti Z. Gurbuz",
+   "aliases": [],
+   "dblp": [
+    "158/1304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yugyung-lee-dblpbexbfij",
+   "name": "Yugyung Lee",
+   "aliases": [],
+   "dblp": [
+    "14/1589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunus-bilge-kurt-dblpdbgxcieb",
+   "name": "Yunus Bilge Kurt",
+   "aliases": [],
+   "dblp": [
+    "316/2841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "medreasoner2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "MOSAIC: Multimodal OA Staging with Adaptive Interpretable Clinical Constraints for Evidence-Grounded Knee MRI Grading",
+   "session": "",
+   "people": [
+    {
+     "id": "name:basit-ali-dblpbcaxefef",
+     "as_printed": "Basit Ali"
+    },
+    {
+     "id": "name:sheheryar-khan-dblpbjgxdgcg",
+     "as_printed": "Sheheryar Khan"
+    },
+    {
+     "id": "name:rizwan-qureshi-dblpbjfxehjj",
+     "as_printed": "Rizwan Qureshi"
+    },
+    {
+     "id": "name:muhammad-asim",
+     "as_printed": "Muhammad Asim"
+    },
+    {
+     "id": "name:mehmood-nawaz-dblpbiexfeha",
+     "as_printed": "Mehmood Nawaz"
+    },
+    {
+     "id": "name:basim-azam-dblpcicxhbfh",
+     "as_printed": "Basim Azam"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ofm-riaz-rahman-aranya-dblpecjxchih",
+     "as_printed": "OFM Riaz Rahman Aranya"
+    },
+    {
+     "id": "name:kevin-desai-dblpbhhxhifj",
+     "as_printed": "Kevin Desai"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:002",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "GIV-CXR: Densely Grounded, Visually Interpretable Chest X-ray Question Answering Dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sreevaatsav-bavana-dblpdgaxbfai",
+     "as_printed": "Sreevaatsav Bavana"
+    },
+    {
+     "id": "name:adit-rushil-potta",
+     "as_printed": "Adit Rushil Potta"
+    },
+    {
+     "id": "name:sai-amrit-patnaik-dblpdfixceeg",
+     "as_printed": "Sai Amrit Patnaik"
+    },
+    {
+     "id": "name:nidhi-goyal-dblpceixiieh",
+     "as_printed": "Nidhi Goyal"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:003",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jayanie-bogahawatte-dblpdjexhdih",
+     "as_printed": "Jayanie Bogahawatte"
+    },
+    {
+     "id": "name:sachith-seneviratne-dblpbhexbihc",
+     "as_printed": "Sachith Seneviratne"
+    },
+    {
+     "id": "name:saman-halgamuge-dblpddxjgc",
+     "as_printed": "Saman Halgamuge"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:004",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "From Perception to Reasoning: Image-Grounded Knowledge Graphs for Topology-Aware Medical Analysis in Abdominal CT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:udiptaman-das-dblpdjhxibcc",
+     "as_printed": "Udiptaman Das"
+    },
+    {
+     "id": "name:krishnasai-atmakuri",
+     "as_printed": "Krishnasai Atmakuri"
+    },
+    {
+     "id": "name:duy-ho",
+     "as_printed": "Duy Ho"
+    },
+    {
+     "id": "name:yugyung-lee-dblpbexbfij",
+     "as_printed": "Yugyung Lee"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:005",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "When the Right Answer Is Missing: Probing Hallucination in Medical Reasoning Models via NOTA Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alperen-demirci",
+     "as_printed": "Alperen Demirci"
+    },
+    {
+     "id": "name:ezel-bayraktar",
+     "as_printed": "Ezel Bayraktar"
+    },
+    {
+     "id": "name:bora-dere",
+     "as_printed": "Bora Dere"
+    },
+    {
+     "id": "name:erkut-erdem-dblphjxgfgj",
+     "as_printed": "Erkut Erdem"
+    },
+    {
+     "id": "name:aykut-erdem-dblpaexbidc",
+     "as_printed": "Aykut Erdem"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:006",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Leveraging Image Editing Foundation Models for Data-Efficient Ct Metal Artifact Reduction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ahmet-rasim-emirdagi-dblpdcixejjb",
+     "as_printed": "Ahmet Rasim Emirdagi"
+    },
+    {
+     "id": "name:suleyman-aslan-dblpcdgxedbc",
+     "as_printed": "Suleyman Aslan"
+    },
+    {
+     "id": "name:misra-yavuz-dblpddexedgj",
+     "as_printed": "Misra Yavuz"
+    },
+    {
+     "id": "name:gorkay-aydemir-dblpdcdxhfhh",
+     "as_printed": "Gorkay Aydemir"
+    },
+    {
+     "id": "name:yunus-bilge-kurt-dblpdbgxcieb",
+     "as_printed": "Yunus Bilge Kurt"
+    },
+    {
+     "id": "name:nasrin-rahimi-dblpdgbxaahg",
+     "as_printed": "Nasrin Rahimi"
+    },
+    {
+     "id": "name:burak-can-biner-dblpdhhxebbg",
+     "as_printed": "Burak Can Biner"
+    },
+    {
+     "id": "name:mustafa-akin-yilmaz-dblpcfexicad",
+     "as_printed": "Mustafa Akin Yilmaz"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:007",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Pre-Training and Fine-Tuning Effects on Out-of-Distribution Detection in Dermatology with Vision Foundation Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ignazio-gallo-dblpjbxfgai",
+     "as_printed": "Ignazio Gallo"
+    },
+    {
+     "id": "name:leonardo-sgroi",
+     "as_printed": "Leonardo Sgroi"
+    },
+    {
+     "id": "name:mattia-gatti-dblpdcjxhebd",
+     "as_printed": "Mattia Gatti"
+    },
+    {
+     "id": "name:silvia-corchs-dblpjixbfdg",
+     "as_printed": "Silvia Corchs"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:008",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Guideline2Graph: Profile-Aware Multimodal Parsing for Executable Clinical Decision Graphs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:onur-selim-kilic-dblpdcjxfjjh",
+     "as_printed": "Onur Selim Kilic"
+    },
+    {
+     "id": "name:yeti-z-gurbuz-dblpbfixbdae",
+     "as_printed": "Yeti Z. Gurbuz"
+    },
+    {
+     "id": "name:cem-o-yaldiz-dblpdbaxbfhj",
+     "as_printed": "Cem O. Yaldiz"
+    },
+    {
+     "id": "name:afra-nawar-dblpcgdxbhjd",
+     "as_printed": "Afra Nawar"
+    },
+    {
+     "id": "name:etrit-haxholli-dblpdeixjfge",
+     "as_printed": "Etrit Haxholli"
+    },
+    {
+     "id": "name:ogul-can-dblpbijxciib",
+     "as_printed": "Oğul Can"
+    },
+    {
+     "id": "name:eli-waxman-dblpdjcxedcc",
+     "as_printed": "Eli Waxman"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:009",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "BSMAD:Bridging Semantic and Structural Manifolds for Robust Cross-Modality Medical Anomaly Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shih-chih-lin-dblpdjdxbjeb",
+     "as_printed": "Shih-Chih Lin"
+    },
+    {
+     "id": "name:jenq-neng-hwang-dblphixedib",
+     "as_printed": "Jenq-Neng Hwang"
+    },
+    {
+     "id": "name:shang-hong-lai-dblpchxghj",
+     "as_printed": "Shang-Hong Lai"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:010",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Consistent but Dangerous: Per-Sample Safety Classification Reveals False Reliability in Medical Vision-Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:binesh-sadanandan-dblpeahxjcec",
+     "as_printed": "Binesh Sadanandan"
+    },
+    {
+     "id": "name:vahid-behzadan-dblpbhcxchbf",
+     "as_printed": "Vahid Behzadan"
+    }
+   ]
+  },
+  {
+   "id": "medreasoner2026:011",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "BiomedAP: A Vision-Informed Dual-Anchor Framework with Gated Cross-Modal Fusion for Robust Medical Vision-Language Adaptation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huanyang-tong-dblpedhxgfig",
+     "as_printed": "Huanyang Tong"
+    },
+    {
+     "id": "name:kai-liu-dblphdxefggyef",
+     "as_printed": "Kai Liu"
+    },
+    {
+     "id": "name:fangjun-kuang-dblpbeaxbhbf",
+     "as_printed": "Fangjun Kuang"
+    },
+    {
+     "id": "name:huiling-chen-dblpicxcfhj",
+     "as_printed": "Huiling Chen"
+    }
+   ]
+  }
+ ]
+}

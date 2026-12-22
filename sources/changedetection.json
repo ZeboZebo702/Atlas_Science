@@ -1,0 +1,792 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "changedetection",
+  "short": "CDW",
+  "name": "IEEE Change Detection Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/changedetection/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "June 16-21, 2012",
+   "place": "Providence, RI, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2014,
+   "dates": "June 23-28, 2014",
+   "place": "Columbus, OH, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W12",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:fatih-murat-porikli-dblppxfatihmuratporikli",
+   "name": "Fatih Murat Porikli",
+   "aliases": [
+    "Fatih Porikli"
+   ],
+   "dblp": [
+    "p/FatihMuratPorikli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janusz-konrad-dblpbhxcdib",
+   "name": "Janusz Konrad",
+   "aliases": [],
+   "dblp": [
+    "17/2381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-marc-jodoin-dblpbgxgbij",
+   "name": "Pierre-Marc Jodoin",
+   "aliases": [],
+   "dblp": [
+    "16/6189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prakash-ishwar-dblpgbxfgdh",
+   "name": "Prakash Ishwar",
+   "aliases": [],
+   "dblp": [
+    "61/5637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-schick-dblpjcxhchb",
+   "name": "Alexander Schick",
+   "aliases": [],
+   "dblp": [
+    "92/7271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alfredo-petrosino-dblpcaxdbef",
+   "name": "Alfredo Petrosino",
+   "aliases": [],
+   "dblp": [
+    "20/3145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashutosh-morde-dblpbjxbdha",
+   "name": "Ashutosh Morde",
+   "aliases": [],
+   "dblp": [
+    "19/1370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atsushi-shimada-dblpjgxdhjj",
+   "name": "Atsushi Shimada",
+   "aliases": [],
+   "dblp": [
+    "96/3799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bin-wang-dblpbdxbiji",
+   "name": "Bin Wang",
+   "aliases": [],
+   "dblp": [
+    "13/1898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claude-c-chibelushi-dblpadxeffc",
+   "name": "Claude C. Chibelushi",
+   "aliases": [],
+   "dblp": [
+    "03/4552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filiz-bunyak-dblpagxdbhc",
+   "name": "Filiz Bunyak",
+   "aliases": [],
+   "dblp": [
+    "06/3172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerhard-rigoll-dblphixcidf",
+   "name": "Gerhard Rigoll",
+   "aliases": [],
+   "dblp": [
+    "78/2835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-alexandre-bilodeau-dblpjaxcafe",
+   "name": "Guillaume-Alexandre Bilodeau",
+   "aliases": [],
+   "dblp": [
+    "90/2054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guna-seetharaman-dblpdixfajj",
+   "name": "Guna Seetharaman",
+   "aliases": [],
+   "dblp": [
+    "38/5099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hajime-nagahara-dblphixfied",
+   "name": "Hajime Nagahara",
+   "aliases": [],
+   "dblp": [
+    "78/5843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kannappan-palaniappan-dblpcbxhaa",
+   "name": "Kannappan Palaniappan",
+   "aliases": [],
+   "dblp": [
+    "21/700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucia-maddalena-dblpbhxgfj",
+   "name": "Lucia Maddalena",
+   "aliases": [],
+   "dblp": [
+    "17/659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mansour-moniri-dblpcdxicb",
+   "name": "Mansour Moniri",
+   "aliases": [],
+   "dblp": [
+    "23/821"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-van-droogenbroeck-dblpidxehda",
+   "name": "Marc Van Droogenbroeck",
+   "aliases": [],
+   "dblp": [
+    "83/4730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-bauml-dblpfaxigjd",
+   "name": "Martin Bäuml",
+   "aliases": [],
+   "dblp": [
+    "50/8693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-hofmann-dblphxmartinhofmannbb",
+   "name": "Martin Hofmann",
+   "aliases": [],
+   "dblp": [
+    "h/MartinHofmann11"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:massimo-de-gregorio-dblphcxcddc",
+   "name": "Massimo De Gregorio",
+   "aliases": [],
+   "dblp": [
+    "72/2332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maurizio-giordano-dblphgxgceg",
+   "name": "Maurizio Giordano",
+   "aliases": [],
+   "dblp": [
+    "76/6246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-h-sedky-dblpgexhgci",
+   "name": "Mohamed H. Sedky",
+   "aliases": [],
+   "dblp": [
+    "64/7628"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nil-goyette-dblpbbhxicgi",
+   "name": "Nil Goyette",
+   "aliases": [],
+   "dblp": [
+    "117/8268"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:o-paquot-dblpbbhxibjc",
+   "name": "O. Paquot",
+   "aliases": [],
+   "dblp": [
+    "117/8192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philipp-tiefenbacher-dblpbbhxicge",
+   "name": "Philipp Tiefenbacher",
+   "aliases": [],
+   "dblp": [
+    "117/8264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-luc-st-charles-dblpbehxchfc",
+   "name": "Pierre-Luc St-Charles",
+   "aliases": [],
+   "dblp": [
+    "147/2752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:piotr-dudek-dblpicxddfj",
+   "name": "Piotr Dudek",
+   "aliases": [],
+   "dblp": [
+    "82/3359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+   "name": "Rainer Stiefelhagen",
+   "aliases": [],
+   "dblp": [
+    "31/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rin-ichiro-taniguchi-dblpbexbdad",
+   "name": "Rin-Ichiro Taniguchi",
+   "aliases": [],
+   "dblp": [
+    "14/1303"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-bergevin-dblpihxbada",
+   "name": "Robert Bergevin",
+   "aliases": [],
+   "dblp": [
+    "87/1030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-wang-dblpagxccjd",
+   "name": "Rui Wang",
+   "aliases": [],
+   "dblp": [
+    "06/2293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sadiye-guler-dblpiaxfbad",
+   "name": "Sadiye Guler",
+   "aliases": [],
+   "dblp": [
+    "80/5103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-ma-dblpfcxhaae",
+   "name": "Xiang Ma",
+   "aliases": [],
+   "dblp": [
+    "52/7004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannick-benezeth-dblpcdxedh",
+   "name": "Yannick Benezeth",
+   "aliases": [],
+   "dblp": [
+    "23/437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-wang-dblpbhxccbycf",
+   "name": "Yi Wang",
+   "aliases": [],
+   "dblp": [
+    "17/221-25"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yosuke-nonaka-dblpbbhxibii",
+   "name": "Yosuke Nonaka",
+   "aliases": [],
+   "dblp": [
+    "117/8188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "changedetection2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Changedetection.net: A new change detection benchmark dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nil-goyette-dblpbbhxicgi",
+     "as_printed": "Nil Goyette"
+    },
+    {
+     "id": "name:pierre-marc-jodoin-dblpbgxgbij",
+     "as_printed": "Pierre-Marc Jodoin"
+    },
+    {
+     "id": "name:fatih-murat-porikli-dblppxfatihmuratporikli",
+     "as_printed": "Fatih Porikli"
+    },
+    {
+     "id": "name:janusz-konrad-dblpbhxcdib",
+     "as_printed": "Janusz Konrad"
+    },
+    {
+     "id": "name:prakash-ishwar-dblpgbxfgdh",
+     "as_printed": "Prakash Ishwar"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Evaluation report of integrated background modeling based on spatio-temporal features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yosuke-nonaka-dblpbbhxibii",
+     "as_printed": "Yosuke Nonaka"
+    },
+    {
+     "id": "name:atsushi-shimada-dblpjgxdhjj",
+     "as_printed": "Atsushi Shimada"
+    },
+    {
+     "id": "name:hajime-nagahara-dblphixfied",
+     "as_printed": "Hajime Nagahara"
+    },
+    {
+     "id": "name:rin-ichiro-taniguchi-dblpbexbdad",
+     "as_printed": "Rin-Ichiro Taniguchi"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Learning a background model for change detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ashutosh-morde-dblpbjxbdha",
+     "as_printed": "Ashutosh Morde"
+    },
+    {
+     "id": "name:xiang-ma-dblpfcxhaae",
+     "as_printed": "Xiang Ma"
+    },
+    {
+     "id": "name:sadiye-guler-dblpiaxfbad",
+     "as_printed": "Sadiye Guler"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "The SOBS algorithm: What are the limits?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lucia-maddalena-dblpbhxgfj",
+     "as_printed": "Lucia Maddalena"
+    },
+    {
+     "id": "name:alfredo-petrosino-dblpcaxdbef",
+     "as_printed": "Alfredo Petrosino"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Improving foreground segmentations with probabilistic superpixel Markov random fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-schick-dblpjcxhchb",
+     "as_printed": "Alexander Schick"
+    },
+    {
+     "id": "name:martin-bauml-dblpfaxigjd",
+     "as_printed": "Martin Bäuml"
+    },
+    {
+     "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+     "as_printed": "Rainer Stiefelhagen"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Background subtraction: Experiments and improvements for ViBe",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marc-van-droogenbroeck-dblpidxehda",
+     "as_printed": "Marc Van Droogenbroeck"
+    },
+    {
+     "id": "name:o-paquot-dblpbbhxibjc",
+     "as_printed": "O. Paquot"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Background segmentation with feedback: The Pixel-Based Adaptive Segmenter",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-hofmann-dblphxmartinhofmannbb",
+     "as_printed": "Martin Hofmann"
+    },
+    {
+     "id": "name:philipp-tiefenbacher-dblpbbhxicge",
+     "as_printed": "Philipp Tiefenbacher"
+    },
+    {
+     "id": "name:gerhard-rigoll-dblphixcidf",
+     "as_printed": "Gerhard Rigoll"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2014:000",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "CDnet 2014: An Expanded Change Detection Benchmark Dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yi-wang-dblpbhxccbycf",
+     "as_printed": "Yi Wang"
+    },
+    {
+     "id": "name:pierre-marc-jodoin-dblpbgxgbij",
+     "as_printed": "Pierre-Marc Jodoin"
+    },
+    {
+     "id": "name:fatih-murat-porikli-dblppxfatihmuratporikli",
+     "as_printed": "Fatih Murat Porikli"
+    },
+    {
+     "id": "name:janusz-konrad-dblpbhxcdib",
+     "as_printed": "Janusz Konrad"
+    },
+    {
+     "id": "name:yannick-benezeth-dblpcdxedh",
+     "as_printed": "Yannick Benezeth"
+    },
+    {
+     "id": "name:prakash-ishwar-dblpgbxfgdh",
+     "as_printed": "Prakash Ishwar"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2014:001",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Fast Self-Tuning Background Subtraction Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bin-wang-dblpbdxbiji",
+     "as_printed": "Bin Wang"
+    },
+    {
+     "id": "name:piotr-dudek-dblpicxddfj",
+     "as_printed": "Piotr Dudek"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2014:002",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Spectral-360: A Physics-Based Technique for Change Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohamed-h-sedky-dblpgexhgci",
+     "as_printed": "Mohamed H. Sedky"
+    },
+    {
+     "id": "name:mansour-moniri-dblpcdxicb",
+     "as_printed": "Mansour Moniri"
+    },
+    {
+     "id": "name:claude-c-chibelushi-dblpadxeffc",
+     "as_printed": "Claude C. Chibelushi"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2014:003",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Change Detection with Weightless Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:massimo-de-gregorio-dblphcxcddc",
+     "as_printed": "Massimo De Gregorio"
+    },
+    {
+     "id": "name:maurizio-giordano-dblphgxgceg",
+     "as_printed": "Maurizio Giordano"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2014:004",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Flexible Background Subtraction with Self-Balanced Local Sensitivity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pierre-luc-st-charles-dblpbehxchfc",
+     "as_printed": "Pierre-Luc St-Charles"
+    },
+    {
+     "id": "name:guillaume-alexandre-bilodeau-dblpjaxcafe",
+     "as_printed": "Guillaume-Alexandre Bilodeau"
+    },
+    {
+     "id": "name:robert-bergevin-dblpihxbada",
+     "as_printed": "Robert Bergevin"
+    }
+   ]
+  },
+  {
+   "id": "changedetection2014:005",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Static and Moving Object Detection Using Flux Tensor with Split Gaussian Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rui-wang-dblpagxccjd",
+     "as_printed": "Rui Wang"
+    },
+    {
+     "id": "name:filiz-bunyak-dblpagxdbhc",
+     "as_printed": "Filiz Bunyak"
+    },
+    {
+     "id": "name:guna-seetharaman-dblpdixfajj",
+     "as_printed": "Guna Seetharaman"
+    },
+    {
+     "id": "name:kannappan-palaniappan-dblpcbxhaa",
+     "as_printed": "Kannappan Palaniappan"
+    }
+   ]
+  }
+ ]
+}

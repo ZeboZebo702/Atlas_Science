@@ -1,0 +1,1432 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cbar",
+  "short": "CBAR",
+  "name": "Workshop on Context-Based Affect Recognition (with Affective Face In-the-Wild 2016; Deep Affective Learning and Context Modeling 2017)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/cbar/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "June 27-30, 2016",
+   "place": "Las Vegas, NV, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W28",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2017,
+   "dates": "July 21-26, 2017",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W41",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ognjen-rudovic-dblpfdxcb",
+   "name": "Ognjen Rudovic",
+   "aliases": [],
+   "dblp": [
+    "53/21"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guoying-zhao-dblpdfxibe",
+   "name": "Guoying Zhao",
+   "aliases": [],
+   "dblp": [
+    "35/814"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-h-mahoor-dblpdgxdafb",
+   "name": "Mohammad H. Mahoor",
+   "aliases": [],
+   "dblp": [
+    "36/3051"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:behzad-hassani-dblpbiaxfehd",
+   "name": "Behzad Hassani",
+   "aliases": [],
+   "dblp": [
+    "180/5473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maja-pantic-dblppxmajapantic",
+   "name": "Maja Pantic",
+   "aliases": [],
+   "dblp": [
+    "p/MajaPantic"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vladimir-pavlovic-dblpjixcfag",
+   "name": "Vladimir Pavlovic",
+   "aliases": [],
+   "dblp": [
+    "98/2506"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adria-recasens-dblpbddxhgaf",
+   "name": "Adrià Recasens",
+   "aliases": [],
+   "dblp": [
+    "133/7605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-ali-salah-dblphfxeiei",
+   "name": "Albert Ali Salah",
+   "aliases": [],
+   "dblp": [
+    "75/4848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-mollahosseini-dblpccxbbcgj",
+   "name": "Ali Mollahosseini",
+   "aliases": [],
+   "dblp": [
+    "22/11269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-tamrakar-dblpiexddc",
+   "name": "Amir Tamrakar",
+   "aliases": [],
+   "dblp": [
+    "84/332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-bulling-dblpghxbfed",
+   "name": "Andreas Bulling",
+   "aliases": [],
+   "dblp": [
+    "67/1543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:athanasios-papaioannou-dblpajxggaa",
+   "name": "Athanasios Papaioannou",
+   "aliases": [],
+   "dblp": [
+    "09/6600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baoyao-yang-dblpbjbxbagb",
+   "name": "Baoyao Yang",
+   "aliases": [],
+   "dblp": [
+    "191/1061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-kyeong-kim-dblpbcaxijfb",
+   "name": "Bo-Kyeong Kim",
+   "aliases": [],
+   "dblp": [
+    "120/8951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christina-tsangouri-dblpbidxggcd",
+   "name": "Christina Tsangouri",
+   "aliases": [],
+   "dblp": [
+    "183/6623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-lopez-martinez-dblpbjixigdd",
+   "name": "Daniel Lopez Martinez",
+   "aliases": [],
+   "dblp": [
+    "198/8633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-chan-dblpdixchib",
+   "name": "David Chan",
+   "aliases": [],
+   "dblp": [
+    "38/2781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deb-roy-dblpbgxbfcj",
+   "name": "Deb Roy",
+   "aliases": [],
+   "dblp": [
+    "16/1529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-n-metaxas-dblpmxdnmetaxas",
+   "name": "Dimitris N. Metaxas",
+   "aliases": [],
+   "dblp": [
+    "m/DNMetaxas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farnaz-abtahi-dblpbaxbajca",
+   "name": "Farnaz Abtahi",
+   "aliases": [],
+   "dblp": [
+    "10/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fei-su-dblpgaxdaag",
+   "name": "Fei Su",
+   "aliases": [],
+   "dblp": [
+    "60/3006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geon-min-kim-dblpbcaxijhh",
+   "name": "Geon-min Kim",
+   "aliases": [],
+   "dblp": [
+    "120/8977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hai-xuan-pham-dblpbffxdbdi",
+   "name": "Hai Xuan Pham",
+   "aliases": [],
+   "dblp": [
+    "155/3138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hatice-gunes-dblpdixbhed",
+   "name": "Hatice Gunes",
+   "aliases": [],
+   "dblp": [
+    "38/1743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hojjat-abdollahi-dblpbiaxfhje",
+   "name": "Hojjat Abdollahi",
+   "aliases": [],
+   "dblp": [
+    "180/5794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-patras-dblpbixbffg",
+   "name": "Ioannis Patras",
+   "aliases": [],
+   "dblp": [
+    "18/1556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irene-kotsia-dblpjdxbcbh",
+   "name": "Irene Kotsia",
+   "aliases": [],
+   "dblp": [
+    "93/1217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+   "name": "Jeffrey F. Cohn",
+   "aliases": [],
+   "dblp": [
+    "54/1171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jihyeon-roh-dblpbhaxeead",
+   "name": "Jihyeon Roh",
+   "aliases": [],
+   "dblp": [
+    "170/4403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jing-zhou-dblpabxcdfg",
+   "name": "Jing Zhou",
+   "aliases": [],
+   "dblp": [
+    "01/2356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-m-alvarez-dblpfjxghad",
+   "name": "José M. Álvarez",
+   "aliases": [],
+   "dblp": [
+    "59/6703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junzhou-huang-dblpccxbbha",
+   "name": "Junzhou Huang",
+   "aliases": [],
+   "dblp": [
+    "22/1170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-li-dblpbdxhaahyi",
+   "name": "Lei Li",
+   "aliases": [],
+   "dblp": [
+    "13/7007-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-peter-deisenroth-dblphgxfaed",
+   "name": "Marc Peter Deisenroth",
+   "aliases": [],
+   "dblp": [
+    "76/5043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-fritz-dblpahxfhab",
+   "name": "Mario Fritz",
+   "aliases": [],
+   "dblp": [
+    "07/5701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:max-ehrlich-dblpbhhxijji",
+   "name": "Max Ehrlich",
+   "aliases": [],
+   "dblp": [
+    "177/8998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michelle-j-salvador-dblpbgexieca",
+   "name": "Michelle J. Salvador",
+   "aliases": [],
+   "dblp": [
+    "164/8420"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihalis-a-nicolaou-dblpdcxigbf",
+   "name": "Mihalis A. Nicolaou",
+   "aliases": [],
+   "dblp": [
+    "32/8615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:misha-sra-dblpbbjxefef",
+   "name": "Misha Sra",
+   "aliases": [],
+   "dblp": [
+    "119/4545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-r-amer-dblpihxbahhb",
+   "name": "Mohamed R. Amer",
+   "aliases": [],
+   "dblp": [
+    "87/10771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pattie-maes-dblpmxpattiemaes",
+   "name": "Pattie Maes",
+   "aliases": [],
+   "dblp": [
+    "m/PattieMaes"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peyten-sanger-dblpbjbxjdid",
+   "name": "Peyten Sanger",
+   "aliases": [],
+   "dblp": [
+    "191/9383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pong-c-yuen-dblpyxpongchiyuen",
+   "name": "Pong C. Yuen",
+   "aliases": [],
+   "dblp": [
+    "y/PongChiYuen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prashanth-vijayaraghavan-dblpbiaxbffi",
+   "name": "Prashanth Vijayaraghavan",
+   "aliases": [],
+   "dblp": [
+    "180/1558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-walecki-dblpbgfxibfe",
+   "name": "Robert Walecki",
+   "aliases": [],
+   "dblp": [
+    "165/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronak-kosti-dblpcafxdjie",
+   "name": "Ronak Kosti",
+   "aliases": [],
+   "dblp": [
+    "205/3984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rosalind-w-picard-dblppxrwpicard",
+   "name": "Rosalind W. Picard",
+   "aliases": [],
+   "dblp": [
+    "p/RWPicard"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saad-m-khan-dblpagxbagi",
+   "name": "Saad M. Khan",
+   "aliases": [],
+   "dblp": [
+    "06/1068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sadaf-afshar-dblpbhaxeehf",
+   "name": "Sadaf Afshar",
+   "aliases": [],
+   "dblp": [
+    "170/4475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-cheung-dblpcafxdjii",
+   "name": "Samuel Cheung",
+   "aliases": [],
+   "dblp": [
+    "205/3988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seyed-mohammad-mavadati-dblpbfxiied",
+   "name": "Seyed Mohammad Mavadati",
+   "aliases": [],
+   "dblp": [
+    "15/8843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siqi-liu-dblpgaxjdgayd",
+   "name": "Siqi Liu",
+   "aliases": [],
+   "dblp": [
+    "60/9360-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soo-young-lee-dblpdjxgdhi",
+   "name": "Soo-Young Lee",
+   "aliases": [],
+   "dblp": [
+    "39/6378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefanos-eleftheriadis-dblpbdfxfbhi",
+   "name": "Stefanos Eleftheriadis",
+   "aliases": [],
+   "dblp": [
+    "135/5178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+   "name": "Stefanos Zafeiriou",
+   "aliases": [],
+   "dblp": [
+    "25/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suh-yeon-dong-dblpbbixejdf",
+   "name": "Suh-Yeon Dong",
+   "aliases": [],
+   "dblp": [
+    "118/4935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:svati-dhamija-dblpcafxdjfh",
+   "name": "Svati Dhamija",
+   "aliases": [],
+   "dblp": [
+    "205/3957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terrance-e-boult-dblpaixgefi",
+   "name": "Terrance E. Boult",
+   "aliases": [],
+   "dblp": [
+    "08/6458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-j-shields-dblpbhhxijec",
+   "name": "Timothy J. Shields",
+   "aliases": [],
+   "dblp": [
+    "177/8942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-li-dblpgexgacfyhh",
+   "name": "Wei Li",
+   "aliases": [],
+   "dblp": [
+    "64/6025-77"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenxuan-mou-dblpbgexibif",
+   "name": "Wenxuan Mou",
+   "aliases": [],
+   "dblp": [
+    "164/8185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-peng-dblpbejxhhgcyf",
+   "name": "Xi Peng",
+   "aliases": [],
+   "dblp": [
+    "149/7762-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xianlin-peng-dblpbibxacfe",
+   "name": "Xianlin Peng",
+   "aliases": [],
+   "dblp": [
+    "181/0254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaopeng-hong-dblpagxfjc",
+   "name": "Xiaopeng Hong",
+   "aliases": [],
+   "dblp": [
+    "06/592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoyi-feng-dblpaexdehd",
+   "name": "Xiaoyi Feng",
+   "aliases": [],
+   "dblp": [
+    "04/3473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xucong-zhang-dblpbbjxieif",
+   "name": "Xucong Zhang",
+   "aliases": [],
+   "dblp": [
+    "119/8485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuchi-huang-dblpjjxciaa",
+   "name": "Yuchi Huang",
+   "aliases": [],
+   "dblp": [
+    "99/2800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yusuke-sugano-dblpihxcdid",
+   "name": "Yusuke Sugano",
+   "aliases": [],
+   "dblp": [
+    "87/2383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaoqiang-xia-dblpbccxcgbe",
+   "name": "Zhaoqiang Xia",
+   "aliases": [],
+   "dblp": [
+    "122/2614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+   "name": "Zhigang Zhu",
+   "aliases": [],
+   "dblp": [
+    "13/3771-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:agata-lapedriza-dblpiaxciih",
+   "name": "Àgata Lapedriza",
+   "aliases": [],
+   "dblp": [
+    "80/2887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cbar2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Extended DISFA Dataset: Investigating Posed and Spontaneous Facial Expressions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seyed-mohammad-mavadati-dblpbfxiied",
+     "as_printed": "Seyed Mohammad Mavadati"
+    },
+    {
+     "id": "name:peyten-sanger-dblpbjbxjdid",
+     "as_printed": "Peyten Sanger"
+    },
+    {
+     "id": "name:mohammad-h-mahoor-dblpdgxdafb",
+     "as_printed": "Mohammad H. Mahoor"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Framework for Joint Estimation and Guided Annotation of Facial Action Unit Intensity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-walecki-dblpbgfxibfe",
+     "as_printed": "Robert Walecki"
+    },
+    {
+     "id": "name:ognjen-rudovic-dblpfdxcb",
+     "as_printed": "Ognjen Rudovic"
+    },
+    {
+     "id": "name:maja-pantic-dblppxmajapantic",
+     "as_printed": "Maja Pantic"
+    },
+    {
+     "id": "name:vladimir-pavlovic-dblpjixcfag",
+     "as_printed": "Vladimir Pavlovic"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Gaussian Process Domain Experts for Model Adaptation in Facial Behavior Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefanos-eleftheriadis-dblpbdfxfbhi",
+     "as_printed": "Stefanos Eleftheriadis"
+    },
+    {
+     "id": "name:ognjen-rudovic-dblpfdxcb",
+     "as_printed": "Ognjen Rudovic"
+    },
+    {
+     "id": "name:marc-peter-deisenroth-dblphgxfaed",
+     "as_printed": "Marc Peter Deisenroth"
+    },
+    {
+     "id": "name:maja-pantic-dblppxmajapantic",
+     "as_printed": "Maja Pantic"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automatic Recognition of Emotions and Membership in Group Videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wenxuan-mou-dblpbgexibif",
+     "as_printed": "Wenxuan Mou"
+    },
+    {
+     "id": "name:hatice-gunes-dblpdixbhed",
+     "as_printed": "Hatice Gunes"
+    },
+    {
+     "id": "name:ioannis-patras-dblpbixbffg",
+     "as_printed": "Ioannis Patras"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Facial Affect \"In-the-Wild\": A Survey and a New Database",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou"
+    },
+    {
+     "id": "name:athanasios-papaioannou-dblpajxggaa",
+     "as_printed": "Athanasios Papaioannou"
+    },
+    {
+     "id": "name:irene-kotsia-dblpjdxbcbh",
+     "as_printed": "Irene Kotsia"
+    },
+    {
+     "id": "name:mihalis-a-nicolaou-dblpdcxigbf",
+     "as_printed": "Mihalis A. Nicolaou"
+    },
+    {
+     "id": "name:guoying-zhao-dblpdfxibe",
+     "as_printed": "Guoying Zhao"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Fusing Aligned and Non-aligned Face Information for Automatic Affect Recognition in the Wild: A Deep Learning Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bo-kyeong-kim-dblpbcaxijfb",
+     "as_printed": "Bo-Kyeong Kim"
+    },
+    {
+     "id": "name:suh-yeon-dong-dblpbbixejdf",
+     "as_printed": "Suh-Yeon Dong"
+    },
+    {
+     "id": "name:jihyeon-roh-dblpbhaxeead",
+     "as_printed": "Jihyeon Roh"
+    },
+    {
+     "id": "name:geon-min-kim-dblpbcaxijhh",
+     "as_printed": "Geon-min Kim"
+    },
+    {
+     "id": "name:soo-young-lee-dblpdjxgdhi",
+     "as_printed": "Soo-Young Lee"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Facial Expression Recognition from World Wild Web",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ali-mollahosseini-dblpccxbbcgj",
+     "as_printed": "Ali Mollahosseini"
+    },
+    {
+     "id": "name:behzad-hassani-dblpbiaxfehd",
+     "as_printed": "Behzad Hassani"
+    },
+    {
+     "id": "name:michelle-j-salvador-dblpbgexieca",
+     "as_printed": "Michelle J. Salvador"
+    },
+    {
+     "id": "name:hojjat-abdollahi-dblpbiaxfhje",
+     "as_printed": "Hojjat Abdollahi"
+    },
+    {
+     "id": "name:david-chan-dblpdixchib",
+     "as_printed": "David Chan"
+    },
+    {
+     "id": "name:mohammad-h-mahoor-dblpdgxdafb",
+     "as_printed": "Mohammad H. Mahoor"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Facial Expression Recognition in the Wild Using Improved Dense Trajectories and Fisher Vector Encoding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sadaf-afshar-dblpbhaxeehf",
+     "as_printed": "Sadaf Afshar"
+    },
+    {
+     "id": "name:albert-ali-salah-dblphfxeiei",
+     "as_printed": "Albert Ali Salah"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Towards an \"In-the-Wild\" Emotion Dataset Using a Game-Based Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-li-dblpgexgacfyhh",
+     "as_printed": "Wei Li"
+    },
+    {
+     "id": "name:farnaz-abtahi-dblpbaxbajca",
+     "as_printed": "Farnaz Abtahi"
+    },
+    {
+     "id": "name:christina-tsangouri-dblpbidxggcd",
+     "as_printed": "Christina Tsangouri"
+    },
+    {
+     "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+     "as_printed": "Zhigang Zhu"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Recurrent Convolutional Neural Network Regression for Continuous Pain Intensity Estimation in Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jing-zhou-dblpabxcdfg",
+     "as_printed": "Jing Zhou"
+    },
+    {
+     "id": "name:xiaopeng-hong-dblpagxfjc",
+     "as_printed": "Xiaopeng Hong"
+    },
+    {
+     "id": "name:fei-su-dblpgaxdaag",
+     "as_printed": "Fei Su"
+    },
+    {
+     "id": "name:guoying-zhao-dblpdfxibe",
+     "as_printed": "Guoying Zhao"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Towards Facial Expression Recognition in the Wild: A New Database and Deep Recognition System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xianlin-peng-dblpbibxacfe",
+     "as_printed": "Xianlin Peng"
+    },
+    {
+     "id": "name:zhaoqiang-xia-dblpbccxcgbe",
+     "as_printed": "Zhaoqiang Xia"
+    },
+    {
+     "id": "name:lei-li-dblpbdxhaahyi",
+     "as_printed": "Lei Li"
+    },
+    {
+     "id": "name:xiaoyi-feng-dblpaexdehd",
+     "as_printed": "Xiaoyi Feng"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:011",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A 3D Mask Face Anti-Spoofing Database with Real World Variations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siqi-liu-dblpgaxjdgayd",
+     "as_printed": "Siqi Liu"
+    },
+    {
+     "id": "name:baoyao-yang-dblpbjbxbagb",
+     "as_printed": "Baoyao Yang"
+    },
+    {
+     "id": "name:pong-c-yuen-dblpyxpongchiyuen",
+     "as_printed": "Pong C. Yuen"
+    },
+    {
+     "id": "name:guoying-zhao-dblpdfxibe",
+     "as_printed": "Guoying Zhao"
+    }
+   ]
+  },
+  {
+   "id": "cbar2016:012",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Sequential Face Alignment via Person-Specific Modeling in the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xi-peng-dblpbejxhhgcyf",
+     "as_printed": "Xi Peng"
+    },
+    {
+     "id": "name:junzhou-huang-dblpccxbbha",
+     "as_printed": "Junzhou Huang"
+    },
+    {
+     "id": "name:dimitris-n-metaxas-dblpmxdnmetaxas",
+     "as_printed": "Dimitris N. Metaxas"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:000",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Action-Affect-Gender Classification Using Multi-task Representation Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:timothy-j-shields-dblpbhhxijec",
+     "as_printed": "Timothy J. Shields"
+    },
+    {
+     "id": "name:mohamed-r-amer-dblpihxbahhb",
+     "as_printed": "Mohamed R. Amer"
+    },
+    {
+     "id": "name:max-ehrlich-dblpbhhxijji",
+     "as_printed": "Max Ehrlich"
+    },
+    {
+     "id": "name:amir-tamrakar-dblpiexddc",
+     "as_printed": "Amir Tamrakar"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:001",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "DyadGAN: Generating Facial Expressions in Dyadic Interactions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuchi-huang-dblpjjxciaa",
+     "as_printed": "Yuchi Huang"
+    },
+    {
+     "id": "name:saad-m-khan-dblpagxbagi",
+     "as_printed": "Saad M. Khan"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:002",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Exploring Contextual Engagement for Trauma Recovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:svati-dhamija-dblpcafxdjfh",
+     "as_printed": "Svati Dhamija"
+    },
+    {
+     "id": "name:terrance-e-boult-dblpaixgefi",
+     "as_printed": "Terrance E. Boult"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:003",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Facial Expression Recognition Using Enhanced Deep 3D Convolutional Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:behzad-hassani-dblpbiaxfehd",
+     "as_printed": "Behzad Hassani"
+    },
+    {
+     "id": "name:mohammad-h-mahoor-dblpdgxdafb",
+     "as_printed": "Mohammad H. Mahoor"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:004",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "DeepSpace: Mood-Based Image Texture Generation for Virtual Reality from Music",
+   "session": "",
+   "people": [
+    {
+     "id": "name:misha-sra-dblpbbjxefef",
+     "as_printed": "Misha Sra"
+    },
+    {
+     "id": "name:prashanth-vijayaraghavan-dblpbiaxbffi",
+     "as_printed": "Prashanth Vijayaraghavan"
+    },
+    {
+     "id": "name:ognjen-rudovic-dblpfdxcb",
+     "as_printed": "Ognjen Rudovic"
+    },
+    {
+     "id": "name:pattie-maes-dblpmxpattiemaes",
+     "as_printed": "Pattie Maes"
+    },
+    {
+     "id": "name:deb-roy-dblpbgxbfcj",
+     "as_printed": "Deb Roy"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:005",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "It's Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xucong-zhang-dblpbbjxieif",
+     "as_printed": "Xucong Zhang"
+    },
+    {
+     "id": "name:yusuke-sugano-dblpihxcdid",
+     "as_printed": "Yusuke Sugano"
+    },
+    {
+     "id": "name:mario-fritz-dblpahxfhab",
+     "as_printed": "Mario Fritz"
+    },
+    {
+     "id": "name:andreas-bulling-dblpghxbfed",
+     "as_printed": "Andreas Bulling"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:006",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "EMOTIC: Emotions in Context Dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ronak-kosti-dblpcafxdjie",
+     "as_printed": "Ronak Kosti"
+    },
+    {
+     "id": "name:jose-m-alvarez-dblpfjxghad",
+     "as_printed": "José M. Álvarez"
+    },
+    {
+     "id": "name:adria-recasens-dblpbddxhgaf",
+     "as_printed": "Adrià Recasens"
+    },
+    {
+     "id": "name:agata-lapedriza-dblpiaxciih",
+     "as_printed": "Àgata Lapedriza"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:007",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Personalized Automatic Estimation of Self-Reported Pain Intensity from Facial Expressions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-lopez-martinez-dblpbjixigdd",
+     "as_printed": "Daniel Lopez Martinez"
+    },
+    {
+     "id": "name:ognjen-rudovic-dblpfdxcb",
+     "as_printed": "Ognjen Rudovic"
+    },
+    {
+     "id": "name:rosalind-w-picard-dblppxrwpicard",
+     "as_printed": "Rosalind W. Picard"
+    }
+   ]
+  },
+  {
+   "id": "cbar2017:008",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Speech-Driven 3D Facial Animation with Implicit Emotional Awareness: A Deep Learning Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hai-xuan-pham-dblpbffxdbdi",
+     "as_printed": "Hai Xuan Pham"
+    },
+    {
+     "id": "name:samuel-cheung-dblpcafxdjii",
+     "as_printed": "Samuel Cheung"
+    },
+    {
+     "id": "name:vladimir-pavlovic-dblpjixcfag",
+     "as_printed": "Vladimir Pavlovic"
+    }
+   ]
+  }
+ ]
+}

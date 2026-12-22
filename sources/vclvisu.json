@@ -1,0 +1,789 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "vclvisu",
+  "short": "VCL-ViSU",
+  "name": "Joint Workshop on Visual and Contextual Learning from Annotated Images and Videos, and Visual Scene Understanding",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/vclvisu/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2009,
+   "dates": "June 20-25, 2009",
+   "place": "Miami, FL, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+   "name": "Mohan M. Trivedi",
+   "aliases": [],
+   "dblp": [
+    "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-rabinovich-dblpibxebjd",
+   "name": "Andrew Rabinovich",
+   "aliases": [],
+   "dblp": [
+    "81/4193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anup-doshi-dblpchxfcde",
+   "name": "Anup Doshi",
+   "aliases": [],
+   "dblp": [
+    "27/5234"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bangpeng-yao-dblpcgxghfb",
+   "name": "Bangpeng Yao",
+   "aliases": [],
+   "dblp": [
+    "26/6751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhaskar-d-rao-dblpdcxbeia",
+   "name": "Bhaskar D. Rao",
+   "aliases": [],
+   "dblp": [
+    "32/1480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-h-lampert-dblpghxcbdg",
+   "name": "Christoph H. Lampert",
+   "aliases": [],
+   "dblp": [
+    "67/2136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deborah-estrin-dblpexdeborahestrin",
+   "name": "Deborah Estrin",
+   "aliases": [],
+   "dblp": [
+    "e/DeborahEstrin"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatos-t-yarman-vural-dblpyxfatostyarmanvural",
+   "name": "Fatos T. Yarman-Vural",
+   "aliases": [],
+   "dblp": [
+    "y/FatosTYarmanVural"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hae-jong-seo-dblpjfxdahb",
+   "name": "Hae Jong Seo",
+   "aliases": [],
+   "dblp": [
+    "95/3071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hidehito-nakagawa-dblpbhcxdfff",
+   "name": "Hidehito Nakagawa",
+   "aliases": [],
+   "dblp": [
+    "172/3555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hitoshi-habe-dblpajxedh",
+   "name": "Hitoshi Habe",
+   "aliases": [],
+   "dblp": [
+    "09/437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-lu-dblpehxcdebyb",
+   "name": "Hong Lu",
+   "aliases": [],
+   "dblp": [
+    "47/2341-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jitao-sang-dblpiexcig",
+   "name": "Jitao Sang",
+   "aliases": [],
+   "dblp": [
+    "84/286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juan-carlos-niebles-dblpcgxgeh",
+   "name": "Juan Carlos Niebles",
+   "aliases": [],
+   "dblp": [
+    "26/647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-fei-fei-dblphjxcfci",
+   "name": "Li Fei-Fei",
+   "aliases": [],
+   "dblp": [
+    "79/2528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martial-hebert-dblphxmartialhebert",
+   "name": "Martial Hebert",
+   "aliases": [],
+   "dblp": [
+    "h/MartialHebert"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masatsugu-kidode-dblpccxcfhj",
+   "name": "Masatsugu Kidode",
+   "aliases": [],
+   "dblp": [
+    "22/2579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oksana-yakhnenko-dblpdfxbic",
+   "name": "Oksana Yakhnenko",
+   "aliases": [],
+   "dblp": [
+    "35/182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paramveer-s-dhillon-dblpdfxdjjd",
+   "name": "Paramveer S. Dhillon",
+   "aliases": [],
+   "dblp": [
+    "35/3993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petr-cisar-dblpfcxbejh",
+   "name": "Petr Císar",
+   "aliases": [],
+   "dblp": [
+    "52/1497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peyman-milanfar-dblpeixgiic",
+   "name": "Peyman Milanfar",
+   "aliases": [],
+   "dblp": [
+    "48/6882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+   "name": "Raymond J. Mooney",
+   "aliases": [],
+   "dblp": [
+    "m/RaymondJMooney"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-nowozin-dblpbfxcdbc",
+   "name": "Sebastian Nowozin",
+   "aliases": [],
+   "dblp": [
+    "15/2312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-j-belongie-dblpbxsjbelongie",
+   "name": "Serge J. Belongie",
+   "aliases": [],
+   "dblp": [
+    "b/SJBelongie"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shankar-t-shivappa-dblpgdxhhcj",
+   "name": "Shankar T. Shivappa",
+   "aliases": [],
+   "dblp": [
+    "63/7729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengcai-liao-dblpbgxidbd",
+   "name": "Shengcai Liao",
+   "aliases": [],
+   "dblp": [
+    "16/8313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sonal-gupta-dblpebxdeag",
+   "name": "Sonal Gupta",
+   "aliases": [],
+   "dblp": [
+    "41/3406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stan-z-li-dblplxstanzli",
+   "name": "Stan Z. Li",
+   "aliases": [],
+   "dblp": [
+    "l/StanZLi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-soatto-dblpaixbcgc",
+   "name": "Stefano Soatto",
+   "aliases": [],
+   "dblp": [
+    "08/1262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:teresa-ko-dblpcixfjhc",
+   "name": "Teresa Ko",
+   "aliases": [],
+   "dblp": [
+    "28/5972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tetsuaki-suzuki-dblpaaxibag",
+   "name": "Tetsuaki Suzuki",
+   "aliases": [],
+   "dblp": [
+    "00/8106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasant-g-honavar-dblphxvasanthonavar",
+   "name": "Vasant G. Honavar",
+   "aliases": [],
+   "dblp": [
+    "h/VasantHonavar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangyang-xue-dblpiexdhjb",
+   "name": "Xiangyang Xue",
+   "aliases": [],
+   "dblp": [
+    "84/3791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yingbin-zheng-dblpaexggjj",
+   "name": "Yingbin Zheng",
+   "aliases": [],
+   "dblp": [
+    "04/6699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuejie-zhang-dblpajxfhig",
+   "name": "Yuejie Zhang",
+   "aliases": [],
+   "dblp": [
+    "09/5786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunqian-ma-dblpcaxcghi",
+   "name": "Yunqian Ma",
+   "aliases": [],
+   "dblp": [
+    "20/2678"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhen-lei-dblpffxbbcyb",
+   "name": "Zhen Lei",
+   "aliases": [],
+   "dblp": [
+    "55/112-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ozge-oztimur-karadag-dblpbddxjfcb",
+   "name": "Özge Öztimur Karadag",
+   "aliases": [],
+   "dblp": [
+    "133/9521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "vclvisu2009:000",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Adaptive object classification in surveillance system by exploiting scene context",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jitao-sang-dblpiexcig",
+     "as_printed": "Jitao Sang"
+    },
+    {
+     "id": "name:zhen-lei-dblpffxbbcyb",
+     "as_printed": "Zhen Lei"
+    },
+    {
+     "id": "name:shengcai-liao-dblpbgxidbd",
+     "as_printed": "Shengcai Liao"
+    },
+    {
+     "id": "name:stan-z-li-dblplxstanzli",
+     "as_printed": "Stan Z. Li"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:001",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Multiple label prediction for image annotation with multiple Kernel correlation models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oksana-yakhnenko-dblpdfxbic",
+     "as_printed": "Oksana Yakhnenko"
+    },
+    {
+     "id": "name:vasant-g-honavar-dblphxvasanthonavar",
+     "as_printed": "Vasant G. Honavar"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:002",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "HANOLISTIC: A Hierarchical Automatic Image Annotation System Using Holistic Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ozge-oztimur-karadag-dblpbddxjfcb",
+     "as_printed": "Özge Öztimur Karadag"
+    },
+    {
+     "id": "name:fatos-t-yarman-vural-dblpyxfatostyarmanvural",
+     "as_printed": "Fatos T. Yarman-Vural"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:003",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Combining appearance and motion for human action classification in videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paramveer-s-dhillon-dblpdfxdjjd",
+     "as_printed": "Paramveer S. Dhillon"
+    },
+    {
+     "id": "name:sebastian-nowozin-dblpbfxcdbc",
+     "as_printed": "Sebastian Nowozin"
+    },
+    {
+     "id": "name:christoph-h-lampert-dblpghxcbdg",
+     "as_printed": "Christoph H. Lampert"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:004",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Using closed captions to train activity recognizers that improve video retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sonal-gupta-dblpebxdeag",
+     "as_printed": "Sonal Gupta"
+    },
+    {
+     "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond J. Mooney"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:005",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Event detection using local binary pattern based dynamic textures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yunqian-ma-dblpcaxcghi",
+     "as_printed": "Yunqian Ma"
+    },
+    {
+     "id": "name:petr-cisar-dblpfcxbejh",
+     "as_printed": "Petr Císar"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:006",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Nonparametric bottom-up saliency detection by self-resemblance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hae-jong-seo-dblpjfxdahb",
+     "as_printed": "Hae Jong Seo"
+    },
+    {
+     "id": "name:peyman-milanfar-dblpeixgiic",
+     "as_printed": "Peyman Milanfar"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:007",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Categorization in natural time-varying image sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:teresa-ko-dblpcixfjhc",
+     "as_printed": "Teresa Ko"
+    },
+    {
+     "id": "name:stefano-soatto-dblpaixbcgc",
+     "as_printed": "Stefano Soatto"
+    },
+    {
+     "id": "name:deborah-estrin-dblpexdeborahestrin",
+     "as_printed": "Deborah Estrin"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:008",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Content and context-based multi-label image annotation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hong-lu-dblpehxcdebyb",
+     "as_printed": "Hong Lu"
+    },
+    {
+     "id": "name:yingbin-zheng-dblpaexggjj",
+     "as_printed": "Yingbin Zheng"
+    },
+    {
+     "id": "name:xiangyang-xue-dblpiexdhjb",
+     "as_printed": "Xiangyang Xue"
+    },
+    {
+     "id": "name:yuejie-zhang-dblpajxfhig",
+     "as_printed": "Yuejie Zhang"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:009",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Estimating object region from local contour configuration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tetsuaki-suzuki-dblpaaxibag",
+     "as_printed": "Tetsuaki Suzuki"
+    },
+    {
+     "id": "name:martial-hebert-dblphxmartialhebert",
+     "as_printed": "Martial Hebert"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:010",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Head and gaze dynamics in visual attention and context learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anup-doshi-dblpchxfcde",
+     "as_printed": "Anup Doshi"
+    },
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:011",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Efficient acquisition of human existence priors from motion trajectories",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hitoshi-habe-dblpajxedh",
+     "as_printed": "Hitoshi Habe"
+    },
+    {
+     "id": "name:hidehito-nakagawa-dblpbhcxdfff",
+     "as_printed": "Hidehito Nakagawa"
+    },
+    {
+     "id": "name:masatsugu-kidode-dblpccxcfhj",
+     "as_printed": "Masatsugu Kidode"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:012",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Scenes vs. objects: A comparative study of two approaches to context based recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-rabinovich-dblpibxebjd",
+     "as_printed": "Andrew Rabinovich"
+    },
+    {
+     "id": "name:serge-j-belongie-dblpbxsjbelongie",
+     "as_printed": "Serge J. Belongie"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:013",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Mining discriminative adjectives and prepositions for natural scene recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bangpeng-yao-dblpcgxghfb",
+     "as_printed": "Bangpeng Yao"
+    },
+    {
+     "id": "name:juan-carlos-niebles-dblpcgxgeh",
+     "as_printed": "Juan Carlos Niebles"
+    },
+    {
+     "id": "name:li-fei-fei-dblphjxcfci",
+     "as_printed": "Li Fei-Fei"
+    }
+   ]
+  },
+  {
+   "id": "vclvisu2009:014",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Hierarchical audio-visual cue integration framework for activity analysis in intelligent meeting rooms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shankar-t-shivappa-dblpgdxhhcj",
+     "as_printed": "Shankar T. Shivappa"
+    },
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    },
+    {
+     "id": "name:bhaskar-d-rao-dblpdcxbeia",
+     "as_printed": "Bhaskar D. Rao"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,819 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wmsc",
+  "short": "WMSC",
+  "name": "IEEE Workshop on Multimodal Sentient Computing: Sensors, Algorithms, and Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/wmsc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2007,
+   "dates": "June 18-23, 2007",
+   "place": "Minneapolis, MN, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+   "name": "Zhigang Zhu",
+   "aliases": [],
+   "dblp": [
+    "13/3771-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-s-huang-dblphxthomasshuang",
+   "name": "Thomas S. Huang",
+   "aliases": [],
+   "dblp": [
+    "h/ThomasSHuang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-a-kale-dblpfexfbgj",
+   "name": "Amit A. Kale",
+   "aliases": [],
+   "dblp": [
+    "54/5169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury",
+   "name": "Amit K. Roy-Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "c/AmitKRoyChowdhury"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhiksha-raj-dblpgaxdjjg",
+   "name": "Bhiksha Raj",
+   "aliases": [],
+   "dblp": [
+    "60/3996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-middendorff-dblpegxbeed",
+   "name": "Christopher Middendorff",
+   "aliases": [],
+   "dblp": [
+    "46/1443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-town-dblpcexhhh",
+   "name": "Christopher Town",
+   "aliases": [],
+   "dblp": [
+    "24/777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diego-a-socolinsky-dblpdgxcfid",
+   "name": "Diego A. Socolinsky",
+   "aliases": [],
+   "dblp": [
+    "36/2583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dmitry-n-zotkin-dblpcfxdcfe",
+   "name": "Dmitry N. Zotkin",
+   "aliases": [],
+   "dblp": [
+    "25/3254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dragos-datcu-dblpigxecjd",
+   "name": "Dragos Datcu",
+   "aliases": [],
+   "dblp": [
+    "86/4293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edgardo-molina-dblpggxiee",
+   "name": "Edgardo Molina",
+   "aliases": [],
+   "dblp": [
+    "66/844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-wolberg-dblpegxdhgd",
+   "name": "George Wolberg",
+   "aliases": [],
+   "dblp": [
+    "46/3763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gopal-pingali-dblppxgopalsarmapingali",
+   "name": "Gopal Pingali",
+   "aliases": [],
+   "dblp": [
+    "p/GopalSarmaPingali"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harry-stavropoulos-dblpjcxefjd",
+   "name": "Harry Stavropoulos",
+   "aliases": [],
+   "dblp": [
+    "92/4593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-w-pelecanos-dblpcaxhicd",
+   "name": "Jason W. Pelecanos",
+   "aliases": [],
+   "dblp": [
+    "20/7823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeff-houser-dblpcjxcafg",
+   "name": "Jeff Houser",
+   "aliases": [],
+   "dblp": [
+    "29/2056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaustubh-kalgaonkar-dblphjxchhb",
+   "name": "Kaustubh Kalgaonkar",
+   "aliases": [],
+   "dblp": [
+    "79/2771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-w-bowyer-dblpbxkevinwbowyer",
+   "name": "Kevin W. Bowyer",
+   "aliases": [],
+   "dblp": [
+    "b/KevinWBowyer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:larry-s-davis-dblpdxlarrysdavis",
+   "name": "Larry S. Davis",
+   "aliases": [],
+   "dblp": [
+    "d/LarrySDavis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-zong-dblpgaxgdig",
+   "name": "Lei Zong",
+   "aliases": [],
+   "dblp": [
+    "60/6386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-yu-dblphaxfjbd",
+   "name": "Li Yu",
+   "aliases": [],
+   "dblp": [
+    "70/5913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leon-j-m-rothkrantz-dblpgaxfbge",
+   "name": "Léon J. M. Rothkrantz",
+   "aliases": [],
+   "dblp": [
+    "60/5164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-podlaseck-dblpjgxfihc",
+   "name": "Mark Podlaseck",
+   "aliases": [],
+   "dblp": [
+    "96/5872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paris-smaragdis-dblpadxeaei",
+   "name": "Paris Smaragdis",
+   "aliases": [],
+   "dblp": [
+    "03/4048"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ping-yan-dblpiixghjh",
+   "name": "Ping Yan",
+   "aliases": [],
+   "dblp": [
+    "88/6797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rama-chellappa-dblpcxramachellappa",
+   "name": "Rama Chellappa",
+   "aliases": [],
+   "dblp": [
+    "c/RamaChellappa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramani-duraiswami-dblpdxramaniduraiswami",
+   "name": "Ramani Duraiswami",
+   "aliases": [],
+   "dblp": [
+    "d/RamaniDuraiswami"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rufeng-chu-dblpjbxgcbh",
+   "name": "Rufeng Chu",
+   "aliases": [],
+   "dblp": [
+    "91/6217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shahram-ebadollahi-dblpfdxchee",
+   "name": "Shahram Ebadollahi",
+   "aliases": [],
+   "dblp": [
+    "53/2744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengcai-liao-dblpbgxidbd",
+   "name": "Shengcai Liao",
+   "aliases": [],
+   "dblp": [
+    "16/8313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stan-z-li-dblplxstanzli",
+   "name": "Stan Z. Li",
+   "aliases": [],
+   "dblp": [
+    "l/StanZLi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-m-chu-dblpeixhfc",
+   "name": "Stephen M. Chu",
+   "aliases": [],
+   "dblp": [
+    "48/752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terrance-e-boult-dblpaixgefi",
+   "name": "Terrance E. Boult",
+   "aliases": [],
+   "dblp": [
+    "08/6458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tieniu-tan-dblptxtieniutan",
+   "name": "Tieniu Tan",
+   "aliases": [],
+   "dblp": [
+    "t/TieniuTan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vikas-c-raykar-dblpcdxibg",
+   "name": "Vikas C. Raykar",
+   "aliases": [],
+   "dblp": [
+    "23/816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weihong-li-dblpgcxdcgc",
+   "name": "Weihong Li",
+   "aliases": [],
+   "dblp": [
+    "62/3262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-li-tian-dblpfexicfa",
+   "name": "Ying-li Tian",
+   "aliases": [],
+   "dblp": [
+    "54/8250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yufei-han-dblphexcfah",
+   "name": "Yufei Han",
+   "aliases": [],
+   "dblp": [
+    "74/2507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenan-sun-dblpbdxfjbg",
+   "name": "Zhenan Sun",
+   "aliases": [],
+   "dblp": [
+    "13/5916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenke-yang-dblpdgxeejf",
+   "name": "Zhenke Yang",
+   "aliases": [],
+   "dblp": [
+    "36/4495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wmsc2007:000",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Multimodal Surveillance: an Introduction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+     "as_printed": "Zhigang Zhu"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:001",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Multi-Modal Biometrics Involving the Human Ear",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christopher-middendorff-dblpegxbeed",
+     "as_printed": "Christopher Middendorff"
+    },
+    {
+     "id": "name:kevin-w-bowyer-dblpbxkevinwbowyer",
+     "as_printed": "Kevin W. Bowyer"
+    },
+    {
+     "id": "name:ping-yan-dblpiixghjh",
+     "as_printed": "Ping Yan"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:002",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Fusion of Face and Palmprint for Personal Identification Based on Ordinal Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rufeng-chu-dblpjbxgcbh",
+     "as_printed": "Rufeng Chu"
+    },
+    {
+     "id": "name:shengcai-liao-dblpbgxidbd",
+     "as_printed": "Shengcai Liao"
+    },
+    {
+     "id": "name:yufei-han-dblphexcfah",
+     "as_printed": "Yufei Han"
+    },
+    {
+     "id": "name:zhenan-sun-dblpbdxfjbg",
+     "as_printed": "Zhenan Sun"
+    },
+    {
+     "id": "name:stan-z-li-dblplxstanzli",
+     "as_printed": "Stan Z. Li"
+    },
+    {
+     "id": "name:tieniu-tan-dblptxtieniutan",
+     "as_printed": "Tieniu Tan"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:003",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Human Identification using Gait and Face",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rama-chellappa-dblpcxramachellappa",
+     "as_printed": "Rama Chellappa"
+    },
+    {
+     "id": "name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury",
+     "as_printed": "Amit K. Roy-Chowdhury"
+    },
+    {
+     "id": "name:amit-a-kale-dblpfexfbgj",
+     "as_printed": "Amit A. Kale"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:004",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Audio-Visual Speech Fusion Using Coupled Hidden Markov Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-m-chu-dblpeixhfc",
+     "as_printed": "Stephen M. Chu"
+    },
+    {
+     "id": "name:thomas-s-huang-dblphxthomasshuang",
+     "as_printed": "Thomas S. Huang"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:005",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Multimodal Tracking for Smart Videoconferencing and Video Surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dmitry-n-zotkin-dblpcfxdcfe",
+     "as_printed": "Dmitry N. Zotkin"
+    },
+    {
+     "id": "name:vikas-c-raykar-dblpcdxibg",
+     "as_printed": "Vikas C. Raykar"
+    },
+    {
+     "id": "name:ramani-duraiswami-dblpdxramaniduraiswami",
+     "as_printed": "Ramani Duraiswami"
+    },
+    {
+     "id": "name:larry-s-davis-dblpdxlarrysdavis",
+     "as_printed": "Larry S. Davis"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:006",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Sensor Fusion and Environmental Modelling for Multimodal Sentient Computing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christopher-town-dblpcexhhh",
+     "as_printed": "Christopher Town"
+    },
+    {
+     "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+     "as_printed": "Zhigang Zhu"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:007",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "An end-to-end eChronicling System for Mobile Human Surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gopal-pingali-dblppxgopalsarmapingali",
+     "as_printed": "Gopal Pingali"
+    },
+    {
+     "id": "name:ying-li-tian-dblpfexicfa",
+     "as_printed": "Ying-li Tian"
+    },
+    {
+     "id": "name:shahram-ebadollahi-dblpfdxchee",
+     "as_printed": "Shahram Ebadollahi"
+    },
+    {
+     "id": "name:jason-w-pelecanos-dblpcaxhicd",
+     "as_printed": "Jason W. Pelecanos"
+    },
+    {
+     "id": "name:mark-podlaseck-dblpjgxfihc",
+     "as_printed": "Mark Podlaseck"
+    },
+    {
+     "id": "name:harry-stavropoulos-dblpjcxefjd",
+     "as_printed": "Harry Stavropoulos"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:008",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Systems issues in distributed multi-modal surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-yu-dblphaxfjbd",
+     "as_printed": "Li Yu"
+    },
+    {
+     "id": "name:terrance-e-boult-dblpaixgefi",
+     "as_printed": "Terrance E. Boult"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:009",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Multimodal workbench for automatic surveillance applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dragos-datcu-dblpigxecjd",
+     "as_printed": "Dragos Datcu"
+    },
+    {
+     "id": "name:zhenke-yang-dblpdgxeejf",
+     "as_printed": "Zhenke Yang"
+    },
+    {
+     "id": "name:leon-j-m-rothkrantz-dblpgaxfbge",
+     "as_printed": "Léon J. M. Rothkrantz"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:010",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "The ARL Multi-Modal Sensor: A research tool for target signature collection, algorithm validation, and emplacement studies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeff-houser-dblpcjxcafg",
+     "as_printed": "Jeff Houser"
+    },
+    {
+     "id": "name:lei-zong-dblpgaxgdig",
+     "as_printed": "Lei Zong"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:011",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Design and Deployment of Visible-Thermal Biometric Surveillance Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:diego-a-socolinsky-dblpdgxcfid",
+     "as_printed": "Diego A. Socolinsky"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:012",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "LDV Sensing and Processing for Remote Hearing in a Multimodal Surveillance System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+     "as_printed": "Zhigang Zhu"
+    },
+    {
+     "id": "name:weihong-li-dblpgcxdcgc",
+     "as_printed": "Weihong Li"
+    },
+    {
+     "id": "name:edgardo-molina-dblpggxiee",
+     "as_printed": "Edgardo Molina"
+    },
+    {
+     "id": "name:george-wolberg-dblpegxdhgd",
+     "as_printed": "George Wolberg"
+    }
+   ]
+  },
+  {
+   "id": "wmsc2007:013",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Sensor and Data Systems, Audio-Assisted Cameras and Acoustic Doppler Sensors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kaustubh-kalgaonkar-dblphjxchhb",
+     "as_printed": "Kaustubh Kalgaonkar"
+    },
+    {
+     "id": "name:paris-smaragdis-dblpadxeaei",
+     "as_printed": "Paris Smaragdis"
+    },
+    {
+     "id": "name:bhiksha-raj-dblpgaxdjjg",
+     "as_printed": "Bhiksha Raj"
+    }
+   ]
+  }
+ ]
+}

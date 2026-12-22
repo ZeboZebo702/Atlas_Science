@@ -1,0 +1,593 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "autopilot",
+  "short": "AUTOPILOT",
+  "name": "Workshop on Autonomous Understanding Through Open-World Perception and Integrated Language Models for On-Road Tasks",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/autopilot/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "June 3-7, 2026",
+   "place": "Denver, CO, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2026_workshops/AUTOPILOT",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alain-pagani-dblpfjxdfea",
+   "name": "Alain Pagani",
+   "aliases": [],
+   "dblp": [
+    "59/3540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alejandro-farinas-nubla",
+   "name": "Alejandro Farinas Nubla",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alptekin-temizel-dblpdixcbbe",
+   "name": "Alptekin Temizel",
+   "aliases": [],
+   "dblp": [
+    "38/2114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-hernandez-ros-briales",
+   "name": "Antonio Hernandez-Ros Briales",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-yu-wang-dblpjixbacbc",
+   "name": "Chen-Yu Wang",
+   "aliases": [],
+   "dblp": [
+    "98/10212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-peng-chang-dblpdhcxaeag",
+   "name": "Chun-Peng Chang",
+   "aliases": [],
+   "dblp": [
+    "372/0406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-b-work-dblpbfxdgce",
+   "name": "Daniel B. Work",
+   "aliases": [],
+   "dblp": [
+    "15/3624"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrique-sanchez",
+   "name": "Enrique Sanchez",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-ling",
+   "name": "Feng Ling",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:halil-ibrahim-ozturk-dblpcigxjeaa",
+   "name": "Halil Ibrahim Öztürk",
+   "aliases": [],
+   "dblp": [
+    "286/9400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:holger-caesar-dblpbcfxhega",
+   "name": "Holger Caesar",
+   "aliases": [],
+   "dblp": [
+    "125/7460"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:indrajit-ghosh-dblpbghxhgii",
+   "name": "Indrajit Ghosh",
+   "aliases": [],
+   "dblp": [
+    "167/7688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-gruber-dblpbiexdech",
+   "name": "Ivan Gruber",
+   "aliases": [],
+   "dblp": [
+    "184/3427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-sprinkle-dblpjexceih",
+   "name": "Jonathan Sprinkle",
+   "aliases": [],
+   "dblp": [
+    "94/2487"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-picek-dblpccexbjjb",
+   "name": "Lukas Picek",
+   "aliases": [],
+   "dblp": [
+    "224/1991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marek-hanzl-dblpdfjxabhg",
+   "name": "Marek Hanzl",
+   "aliases": [],
+   "dblp": [
+    "359/0176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marek-hruz-dblpeixibgc",
+   "name": "Marek Hrúz",
+   "aliases": [],
+   "dblp": [
+    "48/8162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meiyi-ma-dblpegxbbaai",
+   "name": "Meiyi Ma",
+   "aliases": [],
+   "dblp": [
+    "46/11008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-cermak-dblpbcgxbibc",
+   "name": "Michal Čermák",
+   "aliases": [],
+   "dblp": [
+    "126/1812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammet-esat-kalfaoglu-dblpcehxihji",
+   "name": "Muhammet Esat Kalfaoglu",
+   "aliases": [],
+   "dblp": [
+    "247/8798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ondrej-valach-dblpebcxfjgb",
+   "name": "Ondřej Valach",
+   "aliases": [],
+   "dblp": [
+    "412/5961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ozsel-kilinc-dblpbhhxbhhh",
+   "name": "Ozsel Kilinc",
+   "aliases": [],
+   "dblp": [
+    "177/1777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:preetam-chhimpa",
+   "name": "Preetam Chhimpa",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaclav-divis-dblpchfxfddi",
+   "name": "Vaclav Divis",
+   "aliases": [],
+   "dblp": [
+    "275/5338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:venice-erin-liong-dblpbfhxhgge",
+   "name": "Venice Erin Liong",
+   "aliases": [],
+   "dblp": [
+    "157/7664"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vojtech-cermak-dblpdaexcjjc",
+   "name": "Vojtěch Čermák",
+   "aliases": [],
+   "dblp": [
+    "304/2992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weijie-wei-dblpbhjxfdbi",
+   "name": "Weijie Wei",
+   "aliases": [],
+   "dblp": [
+    "179/5318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xia-wang",
+   "name": "Xia Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuhang-zhang",
+   "name": "Yuhang Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhipeng-luo-dblpbcaxhffe",
+   "name": "Zhipeng Luo",
+   "aliases": [],
+   "dblp": [
+    "120/7554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziyan-an-dblpdbexfhah",
+   "name": "Ziyan An",
+   "aliases": [],
+   "dblp": [
+    "314/5707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inigo-barcelo-alvarez",
+   "name": "Íñigo Barcelo Álvarez",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "autopilot2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Probing the Reliability of Driving VLMs: From Inconsistent Responses to Grounded Temporal Reasoning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chun-peng-chang-dblpdhcxaeag",
+     "as_printed": "Chun-Peng Chang"
+    },
+    {
+     "id": "name:chen-yu-wang-dblpjixbacbc",
+     "as_printed": "Chen-Yu Wang"
+    },
+    {
+     "id": "name:holger-caesar-dblpbcfxhega",
+     "as_printed": "Holger Caesar"
+    },
+    {
+     "id": "name:alain-pagani-dblpfjxdfea",
+     "as_printed": "Alain Pagani"
+    }
+   ]
+  },
+  {
+   "id": "autopilot2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "OmniSieve: Query-Guided Adaptive Token Allocation for Efficient Multi-View Vision-Language Reasoning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:preetam-chhimpa",
+     "as_printed": "Preetam Chhimpa"
+    },
+    {
+     "id": "name:indrajit-ghosh-dblpbghxhgii",
+     "as_printed": "Indrajit Ghosh"
+    }
+   ]
+  },
+  {
+   "id": "autopilot2026:002",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Automingo: Seeing the Unseen - Vision-Language Edge Case Dataset for Detection and Analysis of Autonomous Driving",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vaclav-divis-dblpchfxfddi",
+     "as_printed": "Vaclav Divis"
+    },
+    {
+     "id": "name:inigo-barcelo-alvarez",
+     "as_printed": "Íñigo Barcelo Álvarez"
+    },
+    {
+     "id": "name:alejandro-farinas-nubla",
+     "as_printed": "Alejandro Farinas Nubla"
+    },
+    {
+     "id": "name:enrique-sanchez",
+     "as_printed": "Enrique Sanchez"
+    },
+    {
+     "id": "name:antonio-hernandez-ros-briales",
+     "as_printed": "Antonio Hernandez-Ros Briales"
+    },
+    {
+     "id": "name:ondrej-valach-dblpebcxfjgb",
+     "as_printed": "Ondřej Valach"
+    },
+    {
+     "id": "name:ivan-gruber-dblpbiexdech",
+     "as_printed": "Ivan Gruber"
+    },
+    {
+     "id": "name:marek-hruz-dblpeixibgc",
+     "as_printed": "Marek Hrúz"
+    }
+   ]
+  },
+  {
+   "id": "autopilot2026:003",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "TopoMaskV3: 3D Mask Head with Dense Offset and Height Predictions for Road Topology Understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:muhammet-esat-kalfaoglu-dblpcehxihji",
+     "as_printed": "Muhammet Esat Kalfaoglu"
+    },
+    {
+     "id": "name:halil-ibrahim-ozturk-dblpcigxjeaa",
+     "as_printed": "Halil Ibrahim Öztürk"
+    },
+    {
+     "id": "name:ozsel-kilinc-dblpbhhxbhhh",
+     "as_printed": "Ozsel Kilinc"
+    },
+    {
+     "id": "name:alptekin-temizel-dblpdixcbbe",
+     "as_printed": "Alptekin Temizel"
+    }
+   ]
+  },
+  {
+   "id": "autopilot2026:004",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "ACCIDENT: A Benchmark Dataset for Vehicle Accident Detection from Traffic Surveillance Videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lukas-picek-dblpccexbjjb",
+     "as_printed": "Lukas Picek"
+    },
+    {
+     "id": "name:michal-cermak-dblpbcgxbibc",
+     "as_printed": "Michal Čermák"
+    },
+    {
+     "id": "name:marek-hanzl-dblpdfjxabhg",
+     "as_printed": "Marek Hanzl"
+    },
+    {
+     "id": "name:vojtech-cermak-dblpdaexcjjc",
+     "as_printed": "Vojtěch Čermák"
+    }
+   ]
+  },
+  {
+   "id": "autopilot2026:005",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Drive Like Humans, Plan Like Machines: An Explicit Sense and Safety Aware Autonomous Driving Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xia-wang",
+     "as_printed": "Xia Wang"
+    },
+    {
+     "id": "name:ziyan-an-dblpdbexfhah",
+     "as_printed": "Ziyan An"
+    },
+    {
+     "id": "name:yuhang-zhang",
+     "as_printed": "Yuhang Zhang"
+    },
+    {
+     "id": "name:meiyi-ma-dblpegxbbaai",
+     "as_printed": "Meiyi Ma"
+    },
+    {
+     "id": "name:daniel-b-work-dblpbfxdgce",
+     "as_printed": "Daniel B. Work"
+    },
+    {
+     "id": "name:jonathan-sprinkle-dblpjexceih",
+     "as_printed": "Jonathan Sprinkle"
+    }
+   ]
+  },
+  {
+   "id": "autopilot2026:006",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Spatial-aware Vision Language Model for Autonomous Driving",
+   "session": "",
+   "people": [
+    {
+     "id": "name:weijie-wei-dblpbhjxfdbi",
+     "as_printed": "Weijie Wei"
+    },
+    {
+     "id": "name:zhipeng-luo-dblpbcaxhffe",
+     "as_printed": "Zhipeng Luo"
+    },
+    {
+     "id": "name:feng-ling",
+     "as_printed": "Feng Ling"
+    },
+    {
+     "id": "name:venice-erin-liong-dblpbfhxhgge",
+     "as_printed": "Venice Erin Liong"
+    }
+   ]
+  }
+ ]
+}
