@@ -272,7 +272,7 @@ def nest_offset(rh, rw, share):
     return max(0.0, rh + rw - 2 * share * rw) if rw <= rh else rh * (1 - share)
 
 
-def nest_galaxies(placed, hosts, ties, ids=None, stay=None):
+def nest_galaxies(placed, hosts, ties, ids=None, stay=None, new=()):
     """Put every hosted workshop galaxy into (or partly into) its host galaxy. The workshop sticks out
     towards the other galaxies it shares most people with (or straight up, with none). Two workshops
     inside one host are spread evenly around it (two of them on opposite sides): the one least inside
@@ -378,6 +378,11 @@ def nest_galaxies(placed, hosts, ties, ids=None, stay=None):
             taken.append((x, y, rw))
             if w in late:
                 out[w] = (round(x, 1), round(y, 1))
+    # does the workshop w at (x, y) stay clear of the other galaxies and of the workshops sticking out of them?
+    clear = lambda w, x, y: all(                                       # noqa: E731
+        math.hypot(x - ox, y - oy) >= apart(placed[w], placed[o])
+        for o in placed if o != hosts[w][0] and o != w and (o not in hosts or (o in out and hosts[o][0] != hosts[w][0]))
+        for ox, oy in [out.get(o) or (placed[o]["x"], placed[o]["y"])])
     # events of two conferences first: their side (towards the second host) is fixed
     for w, (h, share) in sorted(hosts.items(), key=lambda x: (not two(x[0]), x[1][1], -placed.get(x[0], {"r": 0})["r"], x[0])):
         if h not in placed or w not in placed or (h in many and not two(w)):
@@ -393,6 +398,9 @@ def nest_galaxies(placed, hosts, ties, ids=None, stay=None):
             dd = math.hypot(dx, dy) or 1.0
             m = nest_offset(g["r"], me["r"], share / 2)
             out[w] = (round(g["x"] + dx / dd * m, 1), round(g["y"] + dy / dd * m, 1))
+            continue
+        if stay and w in stay:            # an old workshop keeps its place (see update_galaxies)
+            out[w] = stay[w]
             continue
         d = nest_offset(g["r"], me["r"], share)
         pull = [(t, n) for (a, b), n in sorted(tie.items()) for t in [b if a == w else a if b == w else None]
@@ -420,7 +428,8 @@ def nest_galaxies(placed, hosts, ties, ids=None, stay=None):
         for k in range(73):
             a = a0 + math.radians(5 * ((k + 1) // 2) * (1 if k % 2 else -1))
             x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
-            if all(math.hypot(x - sx, y - sy) >= me["r"] + sr + 60 for (sx, sy), sr in sibs):
+            if all(math.hypot(x - sx, y - sy) >= me["r"] + sr + 60 for (sx, sy), sr in sibs) \
+                    and (w not in new or clear(w, x, y)):
                 best = (x, y)
                 break
         x, y = best or (g["x"] + d * math.cos(a0), g["y"] + d * math.sin(a0))
@@ -685,11 +694,11 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}
     # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
     # (and a host galaxy, which may have got a workshop inside)
-    # (only a host whose room changed: one that did not grow stays where it is)
-    # (a host is free when it is new, grew, or got a new workshop; its room, with the workshops sticking out
-    # of it, is not compared with the radius kept in galaxies.json, which is its own size)
-    free = set(redo) | {h for w, (h, _) in hosts.items()
-                        if h not in old_gal or abs(size[h] - old_gal[h]["r"]) > 0.05 or w not in old_gal}
+    # (only a host that is new or whose own size changed: one that did not grow stays where it is. A new
+    # workshop that sticks out of it looks for a free side of the host instead, see nest_galaxies. Example: AxC,
+    # half of it outside its host, on 2026-12-22; before, such a workshop pushed the whole host away)
+    free = set(redo) | {h for h, _ in hosts.values()
+                        if h not in old_gal or abs(size[h] - old_gal[h]["r"]) > 0.05}
     pairs = host_pairs(hosts)
     push_free(placed, free, pairs)
     # two conferences held together touch each other, and their shared event lies where they touch
@@ -704,12 +713,20 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
     # a workshop sticking out of a crowded host keeps its place of the last build (moved with its host),
     # when it was in the same host and has the same size (see nest_galaxies)
+    # a workshop of another host keeps its place too, when also its share is the same; a new one (`new`) looks for
+    # a side of its host where it covers no other galaxy
     stay = {}
-    for w in late:
+    new = {w for w in hosts if w not in old_gal}
+    many = crowded(hosts)
+    for w in hosts:
+        if hosts[w][0] in many and w not in late:
+            continue                      # packed inside its host (see pack_workshops)
         o, h = old_gal.get(w), hosts[w][0]
-        if o and h in old_gal and "in" in o and move(o["in"]) == h and abs(o["r"] - size[w]) < 0.05:
+        if o and h in old_gal and "in" in o and move(o["in"]) == h and abs(o["r"] - size[w]) < 0.05 \
+                and (w in late or (abs(old_gal[h]["r"] - size[h]) < 0.05 and o["share"] == round(hosts[w][1], 3)
+                                   and getattr(hosts[w], "also", None) is None)):
             stay[w] = (round(o["x"] + placed[h]["x"] - old_gal[h]["x"], 1), round(o["y"] + placed[h]["y"] - old_gal[h]["y"], 1))
-    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], ids, stay).items():
+    for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], ids, stay, new).items():
         placed[w]["x"], placed[w]["y"] = x, y
     # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
     shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])

@@ -1,0 +1,2769 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "duhde",
+  "short": "DUHDe",
+  "name": "Workshop on Design Automation for Understanding Hardware Designs",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/DATE_atlas",
+  "site": "https://atlas-science.github.io/DATE_atlas/duhde/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "March 28, 2014",
+   "place": "Dresden, Germany",
+   "web": "https://past.date-conference.com/date14/conference/workshop-w4",
+   "programme": true,
+   "host": "date"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "March 13, 2015",
+   "place": "Grenoble, France",
+   "web": "https://past.date-conference.com/date15/conference/workshop-w04",
+   "programme": true,
+   "host": "date"
+  },
+  {
+   "n": 3,
+   "year": 2016,
+   "dates": "March 18, 2016",
+   "place": "Dresden, Germany",
+   "web": "https://past.date-conference.com/date16/conference/workshop-w02",
+   "programme": true,
+   "host": "date"
+  },
+  {
+   "n": 4,
+   "year": 2017,
+   "dates": "March 31, 2017",
+   "place": "Lausanne, Switzerland",
+   "web": "https://past.date-conference.com/date17/conference/workshop-w03",
+   "programme": true,
+   "host": "date"
+  },
+  {
+   "n": 5,
+   "year": 2018,
+   "dates": "March 23, 2018",
+   "place": "Dresden, Germany",
+   "web": "https://past.date-conference.com/date18/conference/workshop-w04",
+   "programme": true,
+   "host": "date"
+  },
+  {
+   "n": 6,
+   "year": 2019,
+   "dates": "March 29, 2019",
+   "place": "Florence, Italy",
+   "web": "https://date19.date-conference.com/conference/workshop-w04",
+   "programme": false,
+   "host": "date"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+   "name": "Rolf Drechsler",
+   "aliases": [],
+   "dblp": [
+    "d/RolfDrechsler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jannis-stoppe-dblpdbxifhd",
+   "name": "Jannis Stoppe",
+   "aliases": [],
+   "dblp": [
+    "31/8573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gorschwin-fey-dblpcaxehhg",
+   "name": "Görschwin Fey",
+   "aliases": [],
+   "dblp": [
+    "20/4776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-malburg-dblpgdxhehg",
+   "name": "Jan Malburg",
+   "aliases": [],
+   "dblp": [
+    "63/7476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-g-harris-dblpjjxecae",
+   "name": "Ian G. Harris",
+   "aliases": [],
+   "dblp": [
+    "99/4204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-minerve-louerat-dblpagxdgae",
+   "name": "Marie-Minerve Louërat",
+   "aliases": [],
+   "dblp": [
+    "06/3604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masahiro-fujita-dblpfgxbhgiye",
+   "name": "Masahiro Fujita",
+   "aliases": [],
+   "dblp": [
+    "56/1768-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuelle-encrenaz-tiphene-dblpexeencrenaz",
+   "name": "Emmanuelle Encrenaz-Tiphène",
+   "aliases": [],
+   "dblp": [
+    "e/EEncrenaz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:clifford-wolf-dblpbcbxbegj",
+   "name": "Clifford Wolf",
+   "aliases": [],
+   "dblp": [
+    "121/1469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-pecheux-dblpbjxdifc",
+   "name": "François Pêcheux",
+   "aliases": [],
+   "dblp": [
+    "19/3852"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-keszocze-dblpfixbaafc",
+   "name": "Oliver Keszöcze",
+   "aliases": [],
+   "dblp": [
+    "58/10052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaan-raik-dblpffxgcid",
+   "name": "Jaan Raik",
+   "aliases": [],
+   "dblp": [
+    "55/6283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-masoud-gharehbaghi-dblpfixcfig",
+   "name": "Amir Masoud Gharehbaghi",
+   "aliases": [],
+   "dblp": [
+    "58/2586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:axel-jantsch-dblpdixfhee",
+   "name": "Axel Jantsch",
+   "aliases": [],
+   "dblp": [
+    "38/5744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-krieg-dblpbcexcejg",
+   "name": "Christian Krieg",
+   "aliases": [],
+   "dblp": [
+    "124/2496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-b-harris-dblpbgdxgjbb",
+   "name": "Christopher B. Harris",
+   "aliases": [],
+   "dblp": [
+    "163/6911"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heinz-riener-dblpbbhxcfhh",
+   "name": "Heinz Riener",
+   "aliases": [],
+   "dblp": [
+    "117/2577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-schmitz-dblpbeixbiaf",
+   "name": "Kenneth Schmitz",
+   "aliases": [],
+   "dblp": [
+    "148/1805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ludovic-apvrille-dblpefxbdgh",
+   "name": "Ludovic Apvrille",
+   "aliases": [],
+   "dblp": [
+    "45/1367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maksim-jenihhin-dblpdixggii",
+   "name": "Maksim Jenihhin",
+   "aliases": [],
+   "dblp": [
+    "38/6688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-mosbeck-dblpcdcxacjj",
+   "name": "Martin Mosbeck",
+   "aliases": [],
+   "dblp": [
+    "232/0299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-ring-dblpbdcxajga",
+   "name": "Martin Ring",
+   "aliases": [],
+   "dblp": [
+    "132/0960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masayoshi-yoshimura-dblpggxdbfe",
+   "name": "Masayoshi Yoshimura",
+   "aliases": [],
+   "dblp": [
+    "66/3154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathias-soeken-dblpcaxdegg",
+   "name": "Mathias Soeken",
+   "aliases": [],
+   "dblp": [
+    "20/3466"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-k-brayton-dblpbxrobertkbrayton",
+   "name": "Robert K. Brayton",
+   "aliases": [],
+   "dblp": [
+    "b/RobertKBrayton"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-wille-dblpjixbhee",
+   "name": "Robert Wille",
+   "aliases": [],
+   "dblp": [
+    "98/1744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syed-saif-abrar-dblpbjxfijg",
+   "name": "Syed Saif Abrar",
+   "aliases": [],
+   "dblp": [
+    "19/5896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takeshi-matsumoto-dblpagxehdb",
+   "name": "Takeshi Matsumoto",
+   "aliases": [],
+   "dblp": [
+    "06/4731"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshinori-hosokawa-dblpefxidj",
+   "name": "Toshinori Hosokawa",
+   "aliases": [],
+   "dblp": [
+    "45/839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominique-borrione-dblpajxggie",
+   "name": "Dominique Borrione",
+   "aliases": [],
+   "dblp": [
+    "09/6684"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthieu-moy-dblpaaxfjdd",
+   "name": "Matthieu Moy",
+   "aliases": [],
+   "dblp": [
+    "00/5933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alejandro-rago-dblpbcfxicee",
+   "name": "Alejandro Rago",
+   "aliases": [],
+   "dblp": [
+    "125/8244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-finder-dblpiexibig",
+   "name": "Alexander Finder",
+   "aliases": [],
+   "dblp": [
+    "84/8186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alper-sen-dblpfjxdgacyb",
+   "name": "Alper Sen",
+   "aliases": [],
+   "dblp": [
+    "59/3602-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ana-petkovska-dblpbfexdabh",
+   "name": "Ana Petkovska",
+   "aliases": [],
+   "dblp": [
+    "154/3017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-pols",
+   "name": "Andre Pols",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-enrici-dblpbfbxbeai",
+   "name": "Andrea Enrici",
+   "aliases": [],
+   "dblp": [
+    "151/1408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baruch-sterin-dblpghxfiib",
+   "name": "Baruch Sterin",
+   "aliases": [],
+   "dblp": [
+    "67/5881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-vernay-dblpbfjxeajb",
+   "name": "Benoît Vernay",
+   "aliases": [],
+   "dblp": [
+    "159/4091"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruno-robisson-dblpjhxdebe",
+   "name": "Bruno Robisson",
+   "aliases": [],
+   "dblp": [
+    "97/3414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cherif-r-salama-dblpigxbfj",
+   "name": "Cherif R. Salama",
+   "aliases": [],
+   "dblp": [
+    "86/159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-luth-dblplxcluth",
+   "name": "Christoph Lüth",
+   "aliases": [],
+   "dblp": [
+    "l/CLuth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-a-marcos-dblpdcxhedc",
+   "name": "Claudia A. Marcos",
+   "aliases": [],
+   "dblp": [
+    "32/7432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cedric-ben-aoun-dblpbfjxecga",
+   "name": "Cédric Ben Aoun",
+   "aliases": [],
+   "dblp": [
+    "159/4260"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniela-genius-dblpdbxefcg",
+   "name": "Daniela Genius",
+   "aliases": [],
+   "dblp": [
+    "31/4526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:denis-becker-dblpgixbacic",
+   "name": "Denis Becker",
+   "aliases": [],
+   "dblp": [
+    "68/10282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farakh-javid-dblpcixbadfd",
+   "name": "Farakh Javid",
+   "aliases": [],
+   "dblp": [
+    "28/10353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatemeh-javaheri-dblpdgxjafg",
+   "name": "Fatemeh Javaheri",
+   "aliases": [],
+   "dblp": [
+    "36/9056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregoire-hirt-dblpdbcxaeea",
+   "name": "Grégoire Hirt",
+   "aliases": [],
+   "dblp": [
+    "312/0440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gunter-bartsch-dblpjfxddgi",
+   "name": "Günter Bartsch",
+   "aliases": [],
+   "dblp": [
+    "95/3368"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haralampos-g-stratigopoulos-dblpbbxeab",
+   "name": "Haralampos-G. Stratigopoulos",
+   "aliases": [],
+   "dblp": [
+    "11/401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hideo-fujiwara-dblpgexbbeg",
+   "name": "Hideo Fujiwara",
+   "aliases": [],
+   "dblp": [
+    "64/1146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroshi-yamazaki-dblpgdxeahd",
+   "name": "Hiroshi Yamazaki",
+   "aliases": [],
+   "dblp": [
+    "63/4073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-andres-diaz-pace-dblpjaxbdbd",
+   "name": "J. Andres Diaz-Pace",
+   "aliases": [],
+   "dblp": [
+    "90/1313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jabier-martinez-dblpigxdhgh",
+   "name": "Jabier Martinez",
+   "aliases": [],
+   "dblp": [
+    "86/3767"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-madsen-dblpmxjanmadsen",
+   "name": "Jan Madsen",
+   "aliases": [],
+   "dblp": [
+    "m/JanMadsen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-nishimaki-dblpbhhxbbdc",
+   "name": "Jun Nishimaki",
+   "aliases": [],
+   "dblp": [
+    "177/1132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerome-cornet-dblpcjxehie",
+   "name": "Jérôme Cornet",
+   "aliases": [],
+   "dblp": [
+    "29/4784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karine-heydemann-dblpbcxcjg",
+   "name": "Karine Heydemann",
+   "aliases": [],
+   "dblp": [
+    "12/296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karsten-einwich-dblpahxehaa",
+   "name": "Karsten Einwich",
+   "aliases": [],
+   "dblp": [
+    "07/4700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katell-morin-allory-dblpgcxdgfj",
+   "name": "Katell Morin-Allory",
+   "aliases": [],
+   "dblp": [
+    "62/3659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kohei-ohyama",
+   "name": "Kohei Ohyama",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kousuke-oshima",
+   "name": "Kousuke Oshima",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liliana-andrade-dblpbfjxebca",
+   "name": "Liliana Andrade",
+   "aliases": [],
+   "dblp": [
+    "159/4120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-michael-dblpgixbaefj",
+   "name": "Marc Michael",
+   "aliases": [],
+   "dblp": [
+    "68/10459"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-barnasconi-dblpggxhjbe",
+   "name": "Martin Barnasconi",
+   "aliases": [],
+   "dblp": [
+    "66/7914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-moro-dblpbdcxcjhe",
+   "name": "Nicolas Moro",
+   "aliases": [],
+   "dblp": [
+    "132/2974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niklas-krafczyk-dblpbffxgaaj",
+   "name": "Niklas Krafczyk",
+   "aliases": [],
+   "dblp": [
+    "155/6009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onder-kalaci-dblpbgdxgieh",
+   "name": "Onder Kalaci",
+   "aliases": [],
+   "dblp": [
+    "163/6847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-ienne-dblpixpienne",
+   "name": "Paolo Ienne",
+   "aliases": [],
+   "dblp": [
+    "i/PIenne"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramy-iskander-dblpfixcdge",
+   "name": "Ramy Iskander",
+   "aliases": [],
+   "dblp": [
+    "58/2364"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raviv-gal-dblpbdjxcfhd",
+   "name": "Raviv Gal",
+   "aliases": [],
+   "dblp": [
+    "139/2573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rehab-massoud-dblpcafxccbe",
+   "name": "Rehab Massoud",
+   "aliases": [],
+   "dblp": [
+    "205/2214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:renaud-pacalet-dblpcixhei",
+   "name": "Renaud Pacalet",
+   "aliases": [],
+   "dblp": [
+    "28/748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satoshi-jo-dblpbcdxigbc",
+   "name": "Satoshi Jo",
+   "aliases": [],
+   "dblp": [
+    "123/8612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shridhar-choudhary-dblpbeaxcadg",
+   "name": "Shridhar Choudhary",
+   "aliases": [],
+   "dblp": [
+    "140/2036"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sophia-balkovski-dblpcbaxfijb",
+   "name": "Sophia Balkovski",
+   "aliases": [],
+   "dblp": [
+    "210/5891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syed-hussein-syed-alwi-dblpbcbxbfce",
+   "name": "Syed-Hussein Syed-Alwi",
+   "aliases": [],
+   "dblp": [
+    "121/1524"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syun-takeda",
+   "name": "Syun Takeda",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tewfik-ziadi-dblpfexeebf",
+   "name": "Tewfik Ziadi",
+   "aliases": [],
+   "dblp": [
+    "54/4415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thilo-vortler-dblpbbfxibce",
+   "name": "Thilo Vörtler",
+   "aliases": [],
+   "dblp": [
+    "115/8124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tino-flenker-dblpbhhxbbeb",
+   "name": "Tino Flenker",
+   "aliases": [],
+   "dblp": [
+    "177/1141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-maehne-dblphjxgfbj",
+   "name": "Torsten Maehne",
+   "aliases": [],
+   "dblp": [
+    "79/6519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valentin-tihhomirov-dblpcbxfbb",
+   "name": "Valentin Tihhomirov",
+   "aliases": [],
+   "dblp": [
+    "21/511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walid-taha-dblpfdxffcf",
+   "name": "Walid Taha",
+   "aliases": [],
+   "dblp": [
+    "53/5525"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-li-dblpjgxbdyj",
+   "name": "Yao Li",
+   "aliases": [],
+   "dblp": [
+    "96/13-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshinobu-okuda",
+   "name": "Yoshinobu Okuda",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-yun-dai-dblpbgdxdhad",
+   "name": "Yu-Yun Dai",
+   "aliases": [],
+   "dblp": [
+    "163/3703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhi-wang-dblpjfxgfedyf",
+   "name": "Zhi Wang",
+   "aliases": [],
+   "dblp": [
+    "95/6543-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lyes-benalycherif-dblpdgxegab",
+   "name": "Lyes Benalycherif",
+   "aliases": [],
+   "dblp": [
+    "36/4601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raik-brinkmann-dblpjixggaa",
+   "name": "Raik Brinkmann",
+   "aliases": [],
+   "dblp": [
+    "98/6600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-rath-dblpbcjxedfc",
+   "name": "Alexander Rath",
+   "aliases": [],
+   "dblp": [
+    "129/4352"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:barbara-jobstmann-dblpffxfagc",
+   "name": "Barbara Jobstmann",
+   "aliases": [],
+   "dblp": [
+    "55/5062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eli-arbel-dblpdcxbhji",
+   "name": "Eli Arbel",
+   "aliases": [],
+   "dblp": [
+    "32/1798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:franco-fummi-dblpfaxcaij",
+   "name": "Franco Fummi",
+   "aliases": [],
+   "dblp": [
+    "50/2089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-monperrus-dblpgcxfcjc",
+   "name": "Martin Monperrus",
+   "aliases": [],
+   "dblp": [
+    "62/5292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:priyank-kalla-dblpcaxehfj",
+   "name": "Priyank Kalla",
+   "aliases": [],
+   "dblp": [
+    "20/4759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rainer-koschke-dblpiexgijj",
+   "name": "Rainer Koschke",
+   "aliases": [],
+   "dblp": [
+    "84/6899"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sandip-ray-dblpgbxbe",
+   "name": "Sandip Ray",
+   "aliases": [],
+   "dblp": [
+    "61/14"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shobha-vasudevan-dblphaxfhbi",
+   "name": "Shobha Vasudevan",
+   "aliases": [],
+   "dblp": [
+    "70/5718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "duhde2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Opening Session",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey",
+     "role": "chair"
+    },
+    {
+     "id": "name:emmanuelle-encrenaz-tiphene-dblpexeencrenaz",
+     "as_printed": "Emmanuelle Encrenaz-Tiphène",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "invited",
+   "title": "Managing Design Knowledge for IP Cores - State-of-the-art and Open Questions",
+   "session": "Opening Session",
+   "people": [
+    {
+     "id": "name:alexander-rath-dblpbcjxedfc",
+     "as_printed": "Alexander Rath"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Formal and semi-formal",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2014:003",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Automatic identification of logical relationships among internal signals with small numbers of test vectors",
+   "session": "Formal and semi-formal",
+   "people": [
+    {
+     "id": "name:masahiro-fujita-dblpfgxbhgiye",
+     "as_printed": "Masahiro Fujita"
+    },
+    {
+     "id": "name:takeshi-matsumoto-dblpagxehdb",
+     "as_printed": "Takeshi Matsumoto"
+    },
+    {
+     "id": "name:satoshi-jo-dblpbcdxigbc",
+     "as_printed": "Satoshi Jo"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:004",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Using Natural Language Documentation in the Formal Verification of Hardware Designs",
+   "session": "Formal and semi-formal",
+   "people": [
+    {
+     "id": "name:christopher-b-harris-dblpbgdxgjbb",
+     "as_printed": "Christopher B. Harris"
+    },
+    {
+     "id": "name:ian-g-harris-dblpjjxecae",
+     "as_printed": "Ian G. Harris"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:005",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Understanding Compound Systems from their Components' Properties",
+   "session": "Formal and semi-formal",
+   "people": [
+    {
+     "id": "name:syed-hussein-syed-alwi-dblpbcbxbfce",
+     "as_printed": "Syed-Hussein Syed-Alwi"
+    },
+    {
+     "id": "name:emmanuelle-encrenaz-tiphene-dblpexeencrenaz",
+     "as_printed": "Emmanuelle Encrenaz-Tiphène"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:006",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Design Understanding with Fast Prototyping from Assertions",
+   "session": "Formal and semi-formal",
+   "people": [
+    {
+     "id": "name:katell-morin-allory-dblpgcxdgfj",
+     "as_printed": "Katell Morin-Allory"
+    },
+    {
+     "id": "name:fatemeh-javaheri-dblpdgxjafg",
+     "as_printed": "Fatemeh Javaheri"
+    },
+    {
+     "id": "name:dominique-borrione-dblpajxggie",
+     "as_printed": "Dominique Borrione"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:007",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Posters",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2014:008",
+   "edition": 1,
+   "year": 2014,
+   "kind": "poster",
+   "title": "Detecting Concurrency Problems in System Level Designs",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:alper-sen-dblpfjxdgacyb",
+     "as_printed": "Alper Sen"
+    },
+    {
+     "id": "name:onder-kalaci-dblpbgdxgieh",
+     "as_printed": "Onder Kalaci"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:009",
+   "edition": 1,
+   "year": 2014,
+   "kind": "poster",
+   "title": "Automatically connecting hardware blocks via light-weight matching techniques",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:jan-malburg-dblpgdxhehg",
+     "as_printed": "Jan Malburg"
+    },
+    {
+     "id": "name:niklas-krafczyk-dblpbffxgaaj",
+     "as_printed": "Niklas Krafczyk"
+    },
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:010",
+   "edition": 1,
+   "year": 2014,
+   "kind": "poster",
+   "title": "Exact Solution for Trace Signal Selection with Pseudo Boolean Optimization (PBO)",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:shridhar-choudhary-dblpbeaxcadg",
+     "as_printed": "Shridhar Choudhary"
+    },
+    {
+     "id": "name:kousuke-oshima",
+     "as_printed": "Kousuke Oshima"
+    },
+    {
+     "id": "name:amir-masoud-gharehbaghi-dblpfixcfig",
+     "as_printed": "Amir Masoud Gharehbaghi"
+    },
+    {
+     "id": "name:takeshi-matsumoto-dblpagxehdb",
+     "as_printed": "Takeshi Matsumoto"
+    },
+    {
+     "id": "name:masahiro-fujita-dblpfgxbhgiye",
+     "as_printed": "Masahiro Fujita"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:011",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Invited talks",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2014:012",
+   "edition": 1,
+   "year": 2014,
+   "kind": "invited",
+   "title": "Capturing and Validating Design Understanding using Formal Properties",
+   "session": "Invited talks",
+   "people": [
+    {
+     "id": "name:raik-brinkmann-dblpjixggaa",
+     "as_printed": "Raik Brinkmann"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:013",
+   "edition": 1,
+   "year": 2014,
+   "kind": "invited",
+   "title": "Design Understanding in SOC Development - Recent Advances and New Challenges",
+   "session": "Invited talks",
+   "people": [
+    {
+     "id": "name:lyes-benalycherif-dblpdgxegab",
+     "as_printed": "Lyes Benalycherif"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:014",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "System level productivity",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2014:015",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "DiplodocusDF: Analyzing Hardware/Software Interactions with a Dinosaur",
+   "session": "System level productivity",
+   "people": [
+    {
+     "id": "name:andrea-enrici-dblpbfbxbeai",
+     "as_printed": "Andrea Enrici"
+    },
+    {
+     "id": "name:ludovic-apvrille-dblpefxbdgh",
+     "as_printed": "Ludovic Apvrille"
+    },
+    {
+     "id": "name:renaud-pacalet-dblpcixhei",
+     "as_printed": "Renaud Pacalet"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:016",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Towards a Multi-dimensional and Dynamic Visualization for ESL Designs",
+   "session": "System level productivity",
+   "people": [
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:marc-michael-dblpgixbaefj",
+     "as_printed": "Marc Michael"
+    },
+    {
+     "id": "name:mathias-soeken-dblpcaxdegg",
+     "as_printed": "Mathias Soeken"
+    },
+    {
+     "id": "name:robert-wille-dblpjixbhee",
+     "as_printed": "Robert Wille"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:017",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Reverse and automatic engineering",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2014:018",
+   "edition": 1,
+   "year": 2014,
+   "kind": "invited",
+   "title": "Software Reverse Engineering",
+   "session": "Reverse and automatic engineering",
+   "people": [
+    {
+     "id": "name:rainer-koschke-dblpiexgijj",
+     "as_printed": "Rainer Koschke"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:019",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Increasing Verilog's Generative Power",
+   "session": "Reverse and automatic engineering",
+   "people": [
+    {
+     "id": "name:cherif-r-salama-dblpigxbfj",
+     "as_printed": "Cherif R. Salama"
+    },
+    {
+     "id": "name:walid-taha-dblpfdxffcf",
+     "as_printed": "Walid Taha"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:020",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "zamiaCAD: Understand, Develop and Debug Hardware Designs",
+   "session": "Reverse and automatic engineering",
+   "people": [
+    {
+     "id": "name:maksim-jenihhin-dblpdixggii",
+     "as_printed": "Maksim Jenihhin"
+    },
+    {
+     "id": "name:valentin-tihhomirov-dblpcbxfbb",
+     "as_printed": "Valentin Tihhomirov"
+    },
+    {
+     "id": "name:syed-saif-abrar-dblpbjxfijg",
+     "as_printed": "Syed Saif Abrar"
+    },
+    {
+     "id": "name:jaan-raik-dblpffxgcid",
+     "as_printed": "Jaan Raik"
+    },
+    {
+     "id": "name:gunter-bartsch-dblpjfxddgi",
+     "as_printed": "Günter Bartsch"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:021",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Mutation based Feature Localization",
+   "session": "Reverse and automatic engineering",
+   "people": [
+    {
+     "id": "name:jan-malburg-dblpgdxhehg",
+     "as_printed": "Jan Malburg"
+    },
+    {
+     "id": "name:emmanuelle-encrenaz-tiphene-dblpexeencrenaz",
+     "as_printed": "Emmanuelle Encrenaz-Tiphène"
+    },
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey"
+    }
+   ]
+  },
+  {
+   "id": "duhde2014:022",
+   "edition": 1,
+   "year": 2014,
+   "kind": "panel",
+   "title": "Design understanding - where do industry and academia team up?",
+   "session": "Reverse and automatic engineering",
+   "people": [
+    {
+     "id": "name:ian-g-harris-dblpjjxecae",
+     "as_printed": "Ian G. Harris"
+    },
+    {
+     "id": "name:lyes-benalycherif-dblpdgxegab",
+     "as_printed": "Lyes Benalycherif"
+    },
+    {
+     "id": "name:raik-brinkmann-dblpjixggaa",
+     "as_printed": "Raik Brinkmann"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "invited",
+   "title": "Practical applications of hardware design understanding using formal methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eli-arbel-dblpdcxbhji",
+     "as_printed": "Eli Arbel"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Technical session 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2015:002",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "SystemC-Based Loose Models: RTL Abstraction for Design Understanding",
+   "session": "Technical session 1",
+   "people": [
+    {
+     "id": "name:syed-saif-abrar-dblpbjxfijg",
+     "as_printed": "Syed Saif Abrar"
+    },
+    {
+     "id": "name:maksim-jenihhin-dblpdixggii",
+     "as_printed": "Maksim Jenihhin"
+    },
+    {
+     "id": "name:jaan-raik-dblpffxgcid",
+     "as_printed": "Jaan Raik"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:003",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Ecore Model Generation from SystemC/C++ Implementations",
+   "session": "Technical session 1",
+   "people": [
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:004",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Towards analysing feature locations through testing traces with BUT4Reuse",
+   "session": "Technical session 1",
+   "people": [
+    {
+     "id": "name:jabier-martinez-dblpigxdhgh",
+     "as_printed": "Jabier Martinez"
+    },
+    {
+     "id": "name:jan-malburg-dblpgdxhehg",
+     "as_printed": "Jan Malburg"
+    },
+    {
+     "id": "name:tewfik-ziadi-dblpfexeebf",
+     "as_printed": "Tewfik Ziadi"
+    },
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:005",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Technical session 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2015:006",
+   "edition": 2,
+   "year": 2015,
+   "kind": "invited",
+   "title": "Assertion Mining",
+   "session": "Technical session 2",
+   "people": [
+    {
+     "id": "name:shobha-vasudevan-dblphaxfhbi",
+     "as_printed": "Shobha Vasudevan"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:007",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Learning Grammars for Assertion Creation from Natural Language",
+   "session": "Technical session 2",
+   "people": [
+    {
+     "id": "name:christopher-b-harris-dblpbgdxgjbb",
+     "as_printed": "Christopher B. Harris"
+    },
+    {
+     "id": "name:ian-g-harris-dblpjjxecae",
+     "as_printed": "Ian G. Harris"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:008",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Binding Method for Hierarchical Testability Using Results of Test Environment Generation",
+   "session": "Technical session 2",
+   "people": [
+    {
+     "id": "name:jun-nishimaki-dblpbhhxbbdc",
+     "as_printed": "Jun Nishimaki"
+    },
+    {
+     "id": "name:toshinori-hosokawa-dblpefxidj",
+     "as_printed": "Toshinori Hosokawa"
+    },
+    {
+     "id": "name:hideo-fujiwara-dblpgexbbeg",
+     "as_printed": "Hideo Fujiwara"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:009",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Poster session",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2015:010",
+   "edition": 2,
+   "year": 2015,
+   "kind": "poster",
+   "title": "Is there a chance that computers understand analog design?",
+   "session": "Poster session",
+   "people": [
+    {
+     "id": "name:ramy-iskander-dblpfixcdge",
+     "as_printed": "Ramy Iskander"
+    },
+    {
+     "id": "name:farakh-javid-dblpcixbadfd",
+     "as_printed": "Farakh Javid"
+    },
+    {
+     "id": "name:marie-minerve-louerat-dblpagxdgae",
+     "as_printed": "Marie-Minerve Louërat"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:011",
+   "edition": 2,
+   "year": 2015,
+   "kind": "poster",
+   "title": "Understanding the Heterogeneous Hardware: Do not forget the interconnection!",
+   "session": "Poster session",
+   "people": [
+    {
+     "id": "name:liliana-andrade-dblpbfjxebca",
+     "as_printed": "Liliana Andrade"
+    },
+    {
+     "id": "name:cedric-ben-aoun-dblpbfjxecga",
+     "as_printed": "Cédric Ben Aoun"
+    },
+    {
+     "id": "name:benoit-vernay-dblpbfjxeajb",
+     "as_printed": "Benoît Vernay"
+    },
+    {
+     "id": "name:torsten-maehne-dblphjxgfbj",
+     "as_printed": "Torsten Maehne"
+    },
+    {
+     "id": "name:francois-pecheux-dblpbjxdifc",
+     "as_printed": "François Pêcheux"
+    },
+    {
+     "id": "name:marie-minerve-louerat-dblpagxdgae",
+     "as_printed": "Marie-Minerve Louërat"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:012",
+   "edition": 2,
+   "year": 2015,
+   "kind": "poster",
+   "title": "AMS System-level exploration and verification using UVM in SystemC and SystemC AMS",
+   "session": "Poster session",
+   "people": [
+    {
+     "id": "name:yao-li-dblpjgxbdyj",
+     "as_printed": "Yao Li"
+    },
+    {
+     "id": "name:zhi-wang-dblpjfxgfedyf",
+     "as_printed": "Zhi Wang"
+    },
+    {
+     "id": "name:francois-pecheux-dblpbjxdifc",
+     "as_printed": "François Pêcheux"
+    },
+    {
+     "id": "name:marie-minerve-louerat-dblpagxdgae",
+     "as_printed": "Marie-Minerve Louërat"
+    },
+    {
+     "id": "name:martin-barnasconi-dblpggxhjbe",
+     "as_printed": "Martin Barnasconi"
+    },
+    {
+     "id": "name:thilo-vortler-dblpbbfxibce",
+     "as_printed": "Thilo Vörtler"
+    },
+    {
+     "id": "name:karsten-einwich-dblpahxehaa",
+     "as_printed": "Karsten Einwich"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:013",
+   "edition": 2,
+   "year": 2015,
+   "kind": "poster",
+   "title": "Debugging Hardware Designs Using Dynamic Dependency Graphs",
+   "session": "Poster session",
+   "people": [
+    {
+     "id": "name:jan-malburg-dblpgdxhehg",
+     "as_printed": "Jan Malburg"
+    },
+    {
+     "id": "name:alexander-finder-dblpiexibig",
+     "as_printed": "Alexander Finder"
+    },
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:014",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Technical session 3",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2015:015",
+   "edition": 2,
+   "year": 2015,
+   "kind": "invited",
+   "title": "Parallelization of SystemC-TLM simulations, and modelling of time and power consumption",
+   "session": "Technical session 3",
+   "people": [
+    {
+     "id": "name:matthieu-moy-dblpaaxfjdd",
+     "as_printed": "Matthieu Moy"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:016",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A simulator to understand the effects of fault injection attacks on a microcontroller",
+   "session": "Technical session 3",
+   "people": [
+    {
+     "id": "name:nicolas-moro-dblpbdcxcjhe",
+     "as_printed": "Nicolas Moro"
+    },
+    {
+     "id": "name:karine-heydemann-dblpbcxcjg",
+     "as_printed": "Karine Heydemann"
+    },
+    {
+     "id": "name:bruno-robisson-dblpjhxdebe",
+     "as_printed": "Bruno Robisson"
+    },
+    {
+     "id": "name:emmanuelle-encrenaz-tiphene-dblpexeencrenaz",
+     "as_printed": "Emmanuelle Encrenaz-Tiphène"
+    }
+   ]
+  },
+  {
+   "id": "duhde2015:017",
+   "edition": 2,
+   "year": 2015,
+   "kind": "panel",
+   "title": "Panel",
+   "session": "Technical session 3",
+   "people": [
+    {
+     "id": "name:lyes-benalycherif-dblpdgxegab",
+     "as_printed": "Lyes Benalycherif"
+    },
+    {
+     "id": "name:dominique-borrione-dblpajxggie",
+     "as_printed": "Dominique Borrione"
+    },
+    {
+     "id": "name:franco-fummi-dblpfaxcaij",
+     "as_printed": "Franco Fummi"
+    },
+    {
+     "id": "name:jaan-raik-dblpffxgcid",
+     "as_printed": "Jaan Raik"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:000",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2016:001",
+   "edition": 3,
+   "year": 2016,
+   "kind": "invited",
+   "title": "Where Are My Requirements? A Forgotten Piece of the Trustworthy Design Puzzle",
+   "session": "Session 1",
+   "people": [
+    {
+     "id": "name:sandip-ray-dblpgbxbe",
+     "as_printed": "Sandip Ray"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:002",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Verification and debugging of scientific computations with hardware through extraction of arithmetic assertions",
+   "session": "Session 1",
+   "people": [
+    {
+     "id": "name:masahiro-fujita-dblpfgxbhgiye",
+     "as_printed": "Masahiro Fujita"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:003",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2016:004",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The Subset Permutation-Independent Conditional Equivalence Checking Problem",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:mathias-soeken-dblpcaxdegg",
+     "as_printed": "Mathias Soeken"
+    },
+    {
+     "id": "name:baruch-sterin-dblpghxfiib",
+     "as_printed": "Baruch Sterin"
+    },
+    {
+     "id": "name:robert-k-brayton-dblpbxrobertkbrayton",
+     "as_printed": "Robert K. Brayton"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:005",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Transparent Logic in Hardware Designs",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:yu-yun-dai-dblpbgdxdhad",
+     "as_printed": "Yu-Yun Dai"
+    },
+    {
+     "id": "name:robert-k-brayton-dblpbxrobertkbrayton",
+     "as_printed": "Robert K. Brayton"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:006",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Signature-Based Sub-Circuit Extraction",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:amir-masoud-gharehbaghi-dblpfixcfig",
+     "as_printed": "Amir Masoud Gharehbaghi"
+    },
+    {
+     "id": "name:masahiro-fujita-dblpfgxbhgiye",
+     "as_printed": "Masahiro Fujita"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:007",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Matching Abstract and Concrete Hardware Models for Design Understanding",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:tino-flenker-dblpbhhxbbeb",
+     "as_printed": "Tino Flenker"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:008",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 3",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2016:009",
+   "edition": 3,
+   "year": 2016,
+   "kind": "invited",
+   "title": "What can Algebraic Geometry tell us about the Function implemented by a Circuit?",
+   "session": "Session 3",
+   "people": [
+    {
+     "id": "name:priyank-kalla-dblpcaxehfj",
+     "as_printed": "Priyank Kalla"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:010",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Change Management for Hardware Designers",
+   "session": "Session 3",
+   "people": [
+    {
+     "id": "name:martin-ring-dblpbdcxajga",
+     "as_printed": "Martin Ring"
+    },
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:christoph-luth-dblplxcluth",
+     "as_printed": "Christoph Lüth"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:011",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 4",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2016:012",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Opportunities for Analyzing Hardware Specifications with NLP Techniques",
+   "session": "Session 4",
+   "people": [
+    {
+     "id": "name:alejandro-rago-dblpbcfxicee",
+     "as_printed": "Alejandro Rago"
+    },
+    {
+     "id": "name:claudia-a-marcos-dblpdcxhedc",
+     "as_printed": "Claudia A. Marcos"
+    },
+    {
+     "id": "name:j-andres-diaz-pace-dblpjaxbdbd",
+     "as_printed": "J. Andres Diaz-Pace"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:013",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "SycView: Visualize and Profile SystemC Simulations",
+   "session": "Session 4",
+   "people": [
+    {
+     "id": "name:denis-becker-dblpgixbacic",
+     "as_printed": "Denis Becker"
+    },
+    {
+     "id": "name:matthieu-moy-dblpaaxfjdd",
+     "as_printed": "Matthieu Moy"
+    },
+    {
+     "id": "name:jerome-cornet-dblpcjxehie",
+     "as_printed": "Jérôme Cornet"
+    }
+   ]
+  },
+  {
+   "id": "duhde2016:014",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Visualizing Microfluidic Biochips Interactively",
+   "session": "Session 4",
+   "people": [
+    {
+     "id": "name:oliver-keszocze-dblpfixbaafc",
+     "as_printed": "Oliver Keszöcze"
+    },
+    {
+     "id": "name:robert-wille-dblpjixbhee",
+     "as_printed": "Robert Wille"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:000",
+   "edition": 4,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Reactive Program Synthesis and Repair",
+   "session": "",
+   "people": [
+    {
+     "id": "name:barbara-jobstmann-dblpffxfagc",
+     "as_printed": "Barbara Jobstmann"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:001",
+   "edition": 4,
+   "year": 2017,
+   "kind": "session",
+   "title": "Research Session 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2017:002",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "ELVE: An Interactive and Extensible Visualisation Tool for Logic Circuits",
+   "session": "Research Session 1",
+   "people": [
+    {
+     "id": "name:gregoire-hirt-dblpdbcxaeea",
+     "as_printed": "Grégoire Hirt"
+    },
+    {
+     "id": "name:ana-petkovska-dblpbfexdabh",
+     "as_printed": "Ana Petkovska"
+    },
+    {
+     "id": "name:paolo-ienne-dblpixpienne",
+     "as_printed": "Paolo Ienne"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:003",
+   "edition": 4,
+   "year": 2017,
+   "kind": "invited",
+   "title": "When and how to automatically repair bugs?",
+   "session": "Research Session 1",
+   "people": [
+    {
+     "id": "name:martin-monperrus-dblpgcxfcjc",
+     "as_printed": "Martin Monperrus"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:004",
+   "edition": 4,
+   "year": 2017,
+   "kind": "session",
+   "title": "Research Session 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2017:005",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Mining Latency Guarantees for RT-level Designs",
+   "session": "Research Session 2",
+   "people": [
+    {
+     "id": "name:jan-malburg-dblpgdxhehg",
+     "as_printed": "Jan Malburg"
+    },
+    {
+     "id": "name:heinz-riener-dblpbbhxcfhh",
+     "as_printed": "Heinz Riener"
+    },
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:006",
+   "edition": 4,
+   "year": 2017,
+   "kind": "session",
+   "title": "Research Session 3",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2017:007",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Verilog2GEXF Dynamic Large Scale Circuit Visualization",
+   "session": "Research Session 3",
+   "people": [
+    {
+     "id": "name:kenneth-schmitz-dblpbeixbiaf",
+     "as_printed": "Kenneth Schmitz"
+    },
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:008",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Computing Exact Fault Candidates Incrementally",
+   "session": "Research Session 3",
+   "people": [
+    {
+     "id": "name:heinz-riener-dblpbbhxcfhh",
+     "as_printed": "Heinz Riener"
+    },
+    {
+     "id": "name:gorschwin-fey-dblpcaxehhg",
+     "as_printed": "Görschwin Fey"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:009",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Human-Centered Approach to Routing for Digital Microfluidic Biochip",
+   "session": "Research Session 3",
+   "people": [
+    {
+     "id": "name:oliver-keszocze-dblpfixbaafc",
+     "as_printed": "Oliver Keszöcze"
+    },
+    {
+     "id": "name:andre-pols",
+     "as_printed": "Andre Pols"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:010",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Making Waveforms Great Again",
+   "session": "Research Session 3",
+   "people": [
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:011",
+   "edition": 4,
+   "year": 2017,
+   "kind": "session",
+   "title": "Research Session 4",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2017:012",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Natural Language Interface to Design Cyber-Physical Systems",
+   "session": "Research Session 4",
+   "people": [
+    {
+     "id": "name:sophia-balkovski-dblpcbaxfijb",
+     "as_printed": "Sophia Balkovski"
+    },
+    {
+     "id": "name:ian-g-harris-dblpjjxecae",
+     "as_printed": "Ian G. Harris"
+    }
+   ]
+  },
+  {
+   "id": "duhde2017:013",
+   "edition": 4,
+   "year": 2017,
+   "kind": "paper",
+   "title": "On Identifying Functional Primitives in Hardware Description Language (HDL) Specifications",
+   "session": "Research Session 4",
+   "people": [
+    {
+     "id": "name:christian-krieg-dblpbcexcejg",
+     "as_printed": "Christian Krieg"
+    },
+    {
+     "id": "name:martin-mosbeck-dblpcdcxacjj",
+     "as_printed": "Martin Mosbeck"
+    },
+    {
+     "id": "name:clifford-wolf-dblpbcbxbegj",
+     "as_printed": "Clifford Wolf"
+    },
+    {
+     "id": "name:axel-jantsch-dblpdixfhee",
+     "as_printed": "Axel Jantsch"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:000",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Design Understanding for Risk Reduction",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2018:001",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Design Risk Analysis Based on Version Control Data",
+   "session": "Design Understanding for Risk Reduction",
+   "people": [
+    {
+     "id": "name:raviv-gal-dblpbdjxcfhd",
+     "as_printed": "Raviv Gal"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:002",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Test Register Assignment Method to Reduce the Number of Test Patterns Using Controller Augmentation",
+   "session": "Design Understanding for Risk Reduction",
+   "people": [
+    {
+     "id": "name:syun-takeda",
+     "as_printed": "Syun Takeda"
+    },
+    {
+     "id": "name:toshinori-hosokawa-dblpefxidj",
+     "as_printed": "Toshinori Hosokawa"
+    },
+    {
+     "id": "name:hiroshi-yamazaki-dblpgdxeahd",
+     "as_printed": "Hiroshi Yamazaki"
+    },
+    {
+     "id": "name:masayoshi-yoshimura-dblpggxdbfe",
+     "as_printed": "Masayoshi Yoshimura"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:003",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Secure Design Method to Detect for Trojan Circuit inserted in Manufacturing Process",
+   "session": "Design Understanding for Risk Reduction",
+   "people": [
+    {
+     "id": "name:yoshinobu-okuda",
+     "as_printed": "Yoshinobu Okuda"
+    },
+    {
+     "id": "name:kohei-ohyama",
+     "as_printed": "Kohei Ohyama"
+    },
+    {
+     "id": "name:masayoshi-yoshimura-dblpggxdbfe",
+     "as_printed": "Masayoshi Yoshimura"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:004",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Turning Data into Knowledge: Tools and Applications I",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2018:005",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "SymbiYosys: Investigating and Verifying Hardware Designs with Formal Open Source Tools",
+   "session": "Turning Data into Knowledge: Tools and Applications I",
+   "people": [
+    {
+     "id": "name:clifford-wolf-dblpbcbxbegj",
+     "as_printed": "Clifford Wolf"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:006",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Modeling Heterogeneous Embedded Systems with TTool",
+   "session": "Turning Data into Knowledge: Tools and Applications I",
+   "people": [
+    {
+     "id": "name:daniela-genius-dblpdbxefcg",
+     "as_printed": "Daniela Genius"
+    },
+    {
+     "id": "name:marie-minerve-louerat-dblpagxdgae",
+     "as_printed": "Marie-Minerve Louërat"
+    },
+    {
+     "id": "name:francois-pecheux-dblpbjxdifc",
+     "as_printed": "François Pêcheux"
+    },
+    {
+     "id": "name:ludovic-apvrille-dblpefxbdgh",
+     "as_printed": "Ludovic Apvrille"
+    },
+    {
+     "id": "name:haralampos-g-stratigopoulos-dblpbbxeab",
+     "as_printed": "Haralampos-G. Stratigopoulos"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:007",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Turning Data into Knowledge: Tools and Applications II",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2018:008",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "UMLAUT: Synthesis of Natural Language from Constrained UML Models",
+   "session": "Turning Data into Knowledge: Tools and Applications II",
+   "people": [
+    {
+     "id": "name:martin-ring-dblpbdcxajga",
+     "as_printed": "Martin Ring"
+    },
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:009",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Subtree Identification for Generating Assertions from Natural Language Descriptions",
+   "session": "Turning Data into Knowledge: Tools and Applications II",
+   "people": [
+    {
+     "id": "name:ian-g-harris-dblpjjxecae",
+     "as_printed": "Ian G. Harris"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:010",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Time-stamps for Hardware Simulation Models Accurate Time-back Annotation",
+   "session": "Turning Data into Knowledge: Tools and Applications II",
+   "people": [
+    {
+     "id": "name:rehab-massoud-dblpcafxccbe",
+     "as_printed": "Rehab Massoud"
+    },
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:011",
+   "edition": 5,
+   "year": 2018,
+   "kind": "session",
+   "title": "Current and Future Techniques",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "duhde2018:012",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Unconventional Computing - What, Why and How",
+   "session": "Current and Future Techniques",
+   "people": [
+    {
+     "id": "name:jan-madsen-dblpmxjanmadsen",
+     "as_printed": "Jan Madsen"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:013",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "PGSL: Identifying Functional Primitives in Hardware Description Language (HDL) Specifications",
+   "session": "Current and Future Techniques",
+   "people": [
+    {
+     "id": "name:christian-krieg-dblpbcexcejg",
+     "as_printed": "Christian Krieg"
+    },
+    {
+     "id": "name:martin-mosbeck-dblpcdcxacjj",
+     "as_printed": "Martin Mosbeck"
+    },
+    {
+     "id": "name:clifford-wolf-dblpbcbxbegj",
+     "as_printed": "Clifford Wolf"
+    },
+    {
+     "id": "name:axel-jantsch-dblpdixfhee",
+     "as_printed": "Axel Jantsch"
+    }
+   ]
+  },
+  {
+   "id": "duhde2018:014",
+   "edition": 5,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Execution Environment for Dynamic Software Runtime Examination",
+   "session": "Current and Future Techniques",
+   "people": [
+    {
+     "id": "name:kenneth-schmitz-dblpbeixbiaf",
+     "as_printed": "Kenneth Schmitz"
+    },
+    {
+     "id": "name:oliver-keszocze-dblpfixbaafc",
+     "as_printed": "Oliver Keszöcze"
+    },
+    {
+     "id": "name:jannis-stoppe-dblpdbxifhd",
+     "as_printed": "Jannis Stoppe"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  }
+ ]
+}
