@@ -809,9 +809,22 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     return pos, galaxies
 
 
+def heart(pts):
+    """The middle of the densest part of the people `pts` [(x, y)] of a galaxy: starting from the middle person, again
+    and again the average of everyone within a quarter of the radius (1 = the whole galaxy)."""
+    x, y = (sorted(p[i] for p in pts)[len(pts) // 2] for i in (0, 1))
+    for reach in (0.4, 0.3) + (0.25,) * 20:
+        near = [p for p in pts if math.hypot(p[0] - x, p[1] - y) < reach]
+        if near:
+            x, y = sum(p[0] for p in near) / len(near), sum(p[1] for p in near) / len(near)
+    return complex(x, y)
+
+
 def squeeze_hosts(pos, home, galaxies):
     """The people of a galaxy were laid out in a circle; here they are brought into its outline (`shape`, an oval, see
     together.py): everyone comes nearer to the centre by as much as the edge does in that direction.
+    The dense group of a conference is put in the middle of its oval (the owner's wish of 2026-12-22, about CVPR): the
+    whole circle is shifted smoothly so that `heart` comes to the centre and the rim stays the rim (a Moebius map).
     A host galaxy with many workshops inside keeps its own people in the middle, inside the ring of its workshops:
     an oval of the same form, but smaller. Without this the host's people under the workshops would be pushed
     out of them by clear_workshops, and many would end up outside the galaxy, alone.
@@ -824,7 +837,13 @@ def squeeze_hosts(pos, home, galaxies):
         lives[home[p]].append(p)
     ins = collections.Counter(g["in"] for g in galaxies if "in" in g and "ins" not in g and "in2" not in g)
     for g in galaxies:
-        k = 1.0 / g.get("own", g["r"])
+        mine = lives[g["c"]]
+        far = max([math.hypot(pos[p][0] - g["x"], pos[p][1] - g["y"]) for p in mine] + [g.get("own", g["r"])])
+        spot = {p: complex(pos[p][0] - g["x"], pos[p][1] - g["y"]) / far for p in mine}
+        if "in" not in g and mine:
+            c = heart([(z.real, z.imag) for z in spot.values()])
+            spot = {p: (z - c) / (1 - c.conjugate() * z) for p, z in spot.items()}
+        k = 1.0
         if ins[g["c"]] > CROWD and "own" in g:
             # how far in do the workshops inside come? (24 points round each of them)
             free = 1.0
@@ -834,14 +853,11 @@ def squeeze_hosts(pos, home, galaxies):
                         dx, dy = w["x"] + (w["r"] + 40) * math.cos(a) - g["x"], w["y"] + (w["r"] + 40) * math.sin(a) - g["y"]
                         d = math.hypot(dx, dy) or 1.0
                         free = min(free, d / edge(g, dx / d, dy / d))
-            middle[g["c"]] = free
-            far = max((math.hypot(pos[p][0] - g["x"], pos[p][1] - g["y"]) for p in lives[g["c"]]), default=0) or 1.0
-            k = free / far
-        for p in lives[g["c"]]:
-            dx, dy = pos[p][0] - g["x"], pos[p][1] - g["y"]
-            d = math.hypot(dx, dy) or 1.0
-            f = k * edge(g, dx / d, dy / d)
-            out[p] = [round(g["x"] + dx * f, 1), round(g["y"] + dy * f, 1)]
+            middle[g["c"]] = k = free
+        for p, z in spot.items():
+            d = abs(z) or 1.0
+            f = k * edge(g, z.real / d, z.imag / d)
+            out[p] = [round(g["x"] + z.real * f, 1), round(g["y"] + z.imag * f, 1)]
     return out, middle
 
 
