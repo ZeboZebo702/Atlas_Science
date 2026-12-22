@@ -77,6 +77,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 470px); gap: 12px; min-height: 0; }
 .netwrap { position: relative; min-height: 0; min-width: 0; }
 #net { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; height: 100%; box-sizing: border-box; }
+#net canvas { border-radius: 9px; }
 /* the list of colours opens and closes with a small button, so it does not cover the map */
 .legendbox { position: absolute; left: 10px; bottom: 8px; max-width: calc(100% - 20px); }
 .legendbox button { font: inherit; font-size: 0.75rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
@@ -495,18 +496,6 @@ function atlasBoot(A, API) {
   // Its name is written in another, lighter font (IBM Plex Sans Condensed), smaller, and only once it is big enough to read on the screen
   // (it grows when one zooms in). Example: FlexScience inside HPDC.
   const INSIDE = new Set((GAL || []).filter(g => g.in !== undefined || GAL.some(h => h.r > g.r && within(h, g.x, g.y))).map(g => g.c));
-  // The conferences that have a workshop in common with another one (its galaxy has "ins": the other conferences it lies in).
-  const MEETS = new Set((GAL || []).filter(g => g.ins).flatMap(g => [g.in, ...g.ins]));
-  const bodies = new Map();
-  const bodyOf = (g, by = 1) => {
-    const key = g.c + "/" + by;
-    if (!bodies.has(key)) {
-      const p = new Path2D(), n = g.r > 1500 ? 720 : 180;
-      for (let k = 0; k < n; k++) { const a = k * 2 * Math.PI / n, r = reachOf(g, a) * by; p.lineTo(g.x + r * Math.cos(a), g.y + r * Math.sin(a)); }
-      p.closePath(); bodies.set(key, p);
-    }
-    return bodies.get(key);
-  };
   // A long name is written in two lines: "FlexScience (ScienceCloud)" -> "FlexScience" / "(ScienceCloud)"
   const twoLines = s => {
     if (s.length <= 12) return [s];
@@ -812,6 +801,79 @@ function atlasBoot(A, API) {
   // The far picture of every galaxy: its people as dots and their lines, drawn once into an image.
   // It is made a moment after the page is ready, one galaxy at a time (small ones first), so that the
   // page answers at once; a newer paint() cancels an older, unfinished one.
+  // The background colour of a galaxy: a soft cloud without any outline, like a real galaxy in the sky. It is strong
+  // where many people stand close together, weaker where there are few, and fades out to nothing at the edge.
+  // A small picture (at most 128 points wide) holds how strong the colour is at each point: SKY parts are a
+  // plain fade from the middle of the oval to its edge, the rest is the people of the far picture, blurred.
+  const SKY = 0.45, CLOUD = 0.3, LINES = 0.05, clouds = new Map();
+  // the workshops held with this conference and others: its colour reaches softly around them (ROSS: SC, HPDC and ICS)
+  const sharedOf = g => GAL.filter(w => w.ins && (w.in === g.c || w.ins.includes(g.c)));
+  const fadeAt = (g, x, y, by) => {             // 1 in the middle of the oval g, 0 from `by` times its size on, no edge between
+    const dx = x - g.x, dy = y - g.y, q = Math.hypot(dx, dy) / (reachOf(g, Math.atan2(dy, dx)) * by);
+    return q >= 1 ? 0 : (1 - q * q) ** 2;
+  };
+  function cloudBase(g) {
+    const friends = sharedOf(g), H = Math.max(g.r * 1.35, ...friends.map(w => Math.max(Math.abs(w.x - g.x), Math.abs(w.y - g.y)) + w.r * 1.6));
+    const S = g.r > 1500 ? 128 : g.r > 500 ? 64 : 40, base = new Float32Array(S * S);
+    for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) {
+      const x = g.x - H + (i + 0.5) * 2 * H / S, y = g.y - H + (j + 0.5) * 2 * H / S;
+      const own = fadeAt(g, x, y, 1.12), near = friends.reduce((m, w) => Math.max(m, fadeAt(w, x, y, 1.6)), 0);
+      base[j * S + i] = own + near * (1 - own) * 0.45;
+    }
+    return { g, H, S, base, cv: document.createElement("canvas") };
+  }
+  // The average of the points around each point, three times: a soft blur
+  function blur(a, S, n) {
+    let b = new Float32Array(S * S);
+    for (let turn = 0; turn < 6; turn++) {      // along the rows and, because the result is turned, along the columns
+      for (let j = 0; j < S; j++) {
+        let sum = 0;
+        for (let i = -n; i < S; i++) {
+          if (i + n < S) sum += a[j * S + i + n];
+          if (i - n - 1 >= 0) sum -= a[j * S + i - n - 1];
+          if (i >= 0) b[i * S + j] = sum / (2 * n + 1);
+        }
+      }
+      [a, b] = [b, a];
+    }
+    return a;
+  }
+  // Make the cloud of galaxy g in its colour; `pic` = its far picture { R, cv } (none yet: only the plain fade)
+  function makeCloud(g, col, pic) {
+    const c = clouds.get(g.c) || cloudBase(g), { S, H, base } = c;
+    clouds.set(g.c, c);
+    if (pic !== undefined) c.people = null;
+    if (pic) {
+      const t = document.createElement("canvas"); t.width = t.height = S;
+      const x = t.getContext("2d", { willReadFrequently: true }), w = S * pic.R / H;
+      x.imageSmoothingQuality = "high";
+      // only the people count, not the faint lines (put on itself, a faint thing vanishes); then half the size again
+      // and again, so that every person counts and none is skipped
+      let from = document.createElement("canvas"); from.width = from.height = Math.min(pic.cv.width, 1024);
+      { const y = from.getContext("2d"); y.drawImage(pic.cv, 0, 0, from.width, from.width);
+        y.globalCompositeOperation = "destination-in"; y.drawImage(pic.cv, 0, 0, from.width, from.width); }
+      while (from.width > 2 * w && from.width > 8) {
+        const h = document.createElement("canvas"); h.width = h.height = Math.ceil(from.width / 2);
+        h.getContext("2d").drawImage(from, 0, 0, h.width, h.height); from = h;
+      }
+      x.drawImage(from, (S - w) / 2, (S - w) / 2, w, w);
+      try {
+        const px = x.getImageData(0, 0, S, S).data, a = new Float32Array(S * S);
+        for (let i = 0; i < a.length; i++) a[i] = px[4 * i + 3] / 255;
+        const d = blur(a, S, Math.max(1, Math.round(S / 32))), top = d.reduce((m, v) => Math.max(m, v), 0) || 1;
+        c.people = d.map(v => (v / top) ** 0.6);
+      } catch (err) { /* the page may not read pictures here: the plain fade is enough */ }
+    }
+    c.cv.width = c.cv.height = S; c.col = col;
+    const x = c.cv.getContext("2d"), im = x.createImageData(S, S);
+    for (let i = 0; i < base.length; i++) {
+      const rim = Math.min(1, base[i] * 12);    // the last bit of the way out: down to nothing
+      im.data[4 * i + 3] = 255 * (c.people ? SKY * base[i] + (1 - SKY) * c.people[i] * rim : SKY * base[i]);
+    }
+    x.putImageData(im, 0, 0);
+    x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, S, S);
+    return c;
+  }
   let dustRun = 0;
   function makeDust() {
     dust = [];
@@ -820,7 +882,11 @@ function atlasBoot(A, API) {
     const byG = new Map(GAL.map(g => [g.c, []]));
     pair.forEach((w, key) => { const a = kA(key), b = kB(key);
       if (gOf(a) === gOf(b) && byG.has(gOf(a))) byG.get(gOf(a)).push(a, b); });
-    const todo = GAL.slice().sort((a, b) => a.n - b.n);
+    // first the ready pictures, the biggest galaxies before the small ones; then the galaxies to be drawn here
+    const todo = GAL.slice().sort((a, b) => partIn(a.c) - partIn(b.c) || (partIn(a.c) ? a.n - b.n : b.n - a.n));
+    // hundreds of pictures come one by one: the map is drawn again a few times a second, not after each of them
+    let wait = 0;
+    const show = () => { wait = wait || setTimeout(() => { wait = 0; try { net.redraw(); } catch (err) { /* the map is not made yet */ } }, 150); };
     const one = () => {
       if (run !== dustRun || !todo.length) return;
       const g = todo.shift();
@@ -829,10 +895,12 @@ function atlasBoot(A, API) {
         if (far) API.image(far.src).then(img => {
           if (run !== dustRun) return;
           const R = g.r * 1.05, cv = document.createElement("canvas"); cv.width = img.width; cv.height = img.height;
-          const x = cv.getContext("2d"); x.drawImage(img, 0, 0);
+          const x = cv.getContext("2d"), put = n => { while (n--) x.drawImage(img, 0, 0); };
+          // the picture was made with stronger lines (22%): put on itself like this they become faint (3%), the people stay
+          put(3); x.globalCompositeOperation = "destination-in"; put(2);
           x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, cv.width, cv.height);
-          dust.push({ g, R, cv });
-          try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+          dust.push({ g, R, cv }); makeCloud(g, col, { R, cv });
+          show();
         }).catch(() => {});
         setTimeout(one, 0);
         return;
@@ -842,7 +910,7 @@ function atlasBoot(A, API) {
       const cv = document.createElement("canvas"); cv.width = cv.height = S;
       const x = cv.getContext("2d");
       const X = v => (v - g.x + R) * k, Y = v => (v - g.y + R) * k;
-      x.globalAlpha = 0.22; x.strokeStyle = edgeCol; x.lineWidth = Math.max(0.5, 2 * k);
+      x.globalAlpha = LINES; x.strokeStyle = edgeCol; x.lineWidth = Math.max(0.5, 2 * k);
       const e = byG.get(g.c);
       for (let s = 0; s < e.length; s += 6000) {          // many short paths draw faster than one huge path
         x.beginPath();
@@ -862,7 +930,8 @@ function atlasBoot(A, API) {
         x.beginPath(); x.arc(X(nX(v)), Y(nY(v)), r, 0, 2 * Math.PI); x.fill(); any++;
       }
       if (any) dust.push({ g, R, cv });
-      try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+      makeCloud(g, confColor(g.c), any ? { R, cv } : null);
+      show();
       setTimeout(one, 0);
     };
     setTimeout(one, 0);
@@ -981,6 +1050,9 @@ function atlasBoot(A, API) {
   if (GAL) {
     const galColor = c => confColor(c);
     net.on("beforeDrawing", ctx => {
+      // the colour of the sky first: the faint clouds are mixed with it exactly (over an empty canvas they get dark rims)
+      const sky = css("--surface"), night = parseInt(sky.slice(1, 3), 16) < 128;
+      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = sky; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height); ctx.restore();
       // Bridges between galaxies: one soft band for each pair of conferences that share people (someone who
       // took part in both). The more such people, the thicker the band (log scale, so a small tie still shows).
       // Bright from far away, pale when you come close to read the names. The numbers are already in the
@@ -1068,27 +1140,13 @@ function atlasBoot(A, API) {
       GAL.forEach(g => {
         if (!CF.has(g.c)) return;
         const col = galColor(g.c);
-        // a conference with workshops held with other conferences too: its colour is even up to its edge and ends there,
-        // so one sees where two conferences meet and which workshops lie in both
-        if (MEETS.has(g.c)) {
-          ctx.save(); ctx.fillStyle = col + "24"; ctx.fill(bodyOf(g));
-          ctx.strokeStyle = col + "50"; ctx.lineWidth = 1.2 / net.getScale(); ctx.stroke(bodyOf(g)); ctx.restore();
-          return;
-        }
-        const r = g.r * 1.15, grd = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, r);
-        grd.addColorStop(0, col + "2e"); grd.addColorStop(0.6, col + "14"); grd.addColorStop(1, col + "00");
-        // (the glow has the shape of the galaxy, and fades out in three steps just outside it)
-        ctx.fillStyle = grd; ctx.fill(bodyOf(g, 1.04));
-        ctx.fillStyle = col + "08"; [1, 1.05, 1.1].forEach(by => ctx.fill(bodyOf(g, by)));
+        let c = clouds.get(g.c);
+        if (!c || c.col !== col) c = makeCloud(g, col);
+        ctx.save(); ctx.globalAlpha *= CLOUD;
+        if (night) ctx.globalCompositeOperation = "lighter";      // light is added to light, as in the sky
+        ctx.drawImage(c.cv, g.x - c.H, g.y - c.H, 2 * c.H, 2 * c.H);
+        ctx.restore();
       });
-      // A workshop held with several conferences is one circle partly inside each of them ("in" and "ins"): the colour of
-      // every one of these conferences reaches around it, so they cover each other there and nowhere else. Example:
-      // ROSS, held with SC, HPDC and ICS, lies where the three meet, and each of the three bulges out around it.
-      GAL.forEach(g => g.ins && CF.has(g.c) && [g.in, ...g.ins].forEach(h => {
-        if (!CF.has(h)) return;
-        ctx.save(); ctx.fillStyle = galColor(h) + "24"; ctx.strokeStyle = galColor(h) + "50"; ctx.lineWidth = 1.2 / net.getScale();
-        ctx.fill(bodyOf(g)); ctx.stroke(bodyOf(g)); ctx.restore();
-      }));
       // the far picture of the people: clear from far away, fading out when the real circles are there
       const sc = net.getScale(), al = sc < NEAR || focusSet ? 1 : capHit ? 0.5 : 0;
       // the view was moved by the page itself (no zoom event then): check which people are in view
@@ -1117,7 +1175,7 @@ function atlasBoot(A, API) {
       const W = Math.ceil(w * k) + 2, H = Math.ceil(h * k) + 2;
       if (W > 4096 || H > 4096 || W < 2 || H < 2) return;
       if (nameCv.width < W || nameCv.height < H) { nameCv.width = Math.max(W, nameCv.width); nameCv.height = Math.max(H, nameCv.height); }
-      n.setTransform(1, 0, 0, 1, 0, 0); n.clearRect(0, 0, W, H);
+      n.setTransform(1, 0, 0, 1, 0, 0); n.clearRect(0, 0, W + 4, H + 4);   // a bit more: nothing of the last name at the border
       n.setTransform(k, 0, 0, k, -(cx - w / 2) * k + 1, -top * k + 1);
       n.textAlign = "left"; n.textBaseline = "bottom"; n.lineJoin = "round";
       const each = fn => rows.forEach((r, i) => {
