@@ -882,7 +882,11 @@ function atlasBoot(A, API) {
     const byG = new Map(GAL.map(g => [g.c, []]));
     pair.forEach((w, key) => { const a = kA(key), b = kB(key);
       if (gOf(a) === gOf(b) && byG.has(gOf(a))) byG.get(gOf(a)).push(a, b); });
-    const todo = GAL.slice().sort((a, b) => a.n - b.n);
+    // first the ready pictures, the biggest galaxies before the small ones; then the galaxies to be drawn here
+    const todo = GAL.slice().sort((a, b) => partIn(a.c) - partIn(b.c) || (partIn(a.c) ? a.n - b.n : b.n - a.n));
+    // hundreds of pictures come one by one: the map is drawn again a few times a second, not after each of them
+    let wait = 0;
+    const show = () => { wait = wait || setTimeout(() => { wait = 0; try { net.redraw(); } catch (err) { /* the map is not made yet */ } }, 150); };
     const one = () => {
       if (run !== dustRun || !todo.length) return;
       const g = todo.shift();
@@ -896,7 +900,7 @@ function atlasBoot(A, API) {
           put(3); x.globalCompositeOperation = "destination-in"; put(2);
           x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, cv.width, cv.height);
           dust.push({ g, R, cv }); makeCloud(g, col, { R, cv });
-          try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+          show();
         }).catch(() => {});
         setTimeout(one, 0);
         return;
@@ -927,7 +931,7 @@ function atlasBoot(A, API) {
       }
       if (any) dust.push({ g, R, cv });
       makeCloud(g, confColor(g.c), any ? { R, cv } : null);
-      try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+      show();
       setTimeout(one, 0);
     };
     setTimeout(one, 0);
