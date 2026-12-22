@@ -1,0 +1,676 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wordplay",
+  "short": "Wordplay",
+  "name": "Wordplay: When Language Meets Games",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/wordplay/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "December 3-8, 2018",
+   "place": "Montreal, Canada",
+   "web": "https://neurips.cc/Conferences/2018/Schedule?showEvent=10938",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16160",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:marc-alexandre-cote-dblpbbixjgdg",
+   "name": "Marc-Alexandre Côté",
+   "aliases": [],
+   "dblp": [
+    "118/9636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-o-riedl-dblprxmarkoriedl",
+   "name": "Mark O. Riedl",
+   "aliases": [
+    "Mark Riedl"
+   ],
+   "dblp": [
+    "r/MarkORiedl"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prithviraj-ammanabrolu-dblpcacxcdfb",
+   "name": "Prithviraj Ammanabrolu",
+   "aliases": [],
+   "dblp": [
+    "202/2351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xingdi-yuan-dblpeaxbabeh",
+   "name": "Xingdi Yuan",
+   "aliases": [],
+   "dblp": [
+    "40/10147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:layla-el-asri-dblpbcaxciih",
+   "name": "Layla El Asri",
+   "aliases": [],
+   "dblp": [
+    "120/2887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruo-yu-tao-dblpcdcxbjfd",
+   "name": "Ruo Yu Tao",
+   "aliases": [],
+   "dblp": [
+    "232/1953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-trischler-dblpbhhxjbdh",
+   "name": "Adam Trischler",
+   "aliases": [],
+   "dblp": [
+    "177/9137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alessandro-sordoni-dblpfhxhgec",
+   "name": "Alessandro Sordoni",
+   "aliases": [],
+   "dblp": [
+    "57/7642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:angela-fan-dblpbjcxbihc",
+   "name": "Angela Fan",
+   "aliases": [],
+   "dblp": [
+    "192/1872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:angeliki-lazaridou-dblphjxjgfg",
+   "name": "Angeliki Lazaridou",
+   "aliases": [],
+   "dblp": [
+    "79/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:catherine-wong",
+   "name": "Catherine Wong",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dafna-shahaf-dblpacxcghc",
+   "name": "Dafna Shahaf",
+   "aliases": [],
+   "dblp": [
+    "02/2672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-ricks-dblpbjixbfcd",
+   "name": "Daniel Ricks",
+   "aliases": [],
+   "dblp": [
+    "198/1523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:faeze-brahman-dblpchgxgaaf",
+   "name": "Faeze Brahman",
+   "aliases": [],
+   "dblp": [
+    "276/6005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hal-daume-iii-dblphhxcifg",
+   "name": "Hal Daumé III",
+   "aliases": [],
+   "dblp": [
+    "77/2856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-weston-dblpcjxgjhh",
+   "name": "Jason Weston",
+   "aliases": [],
+   "dblp": [
+    "29/6977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-urbanek",
+   "name": "John Urbanek",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:karthik-narasimhan-dblpbehxadcc",
+   "name": "Karthik Narasimhan",
+   "aliases": [],
+   "dblp": [
+    "147/0322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kory-mathewson-korymath",
+   "name": "Kory Mathewson @korymath",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-hausknecht-dblpeaixibgg",
+   "name": "Matthew Hausknecht",
+   "aliases": [],
+   "dblp": [
+    "408/8166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nanyun-peng-dblpbbhxeadg",
+   "name": "Nanyun Peng",
+   "aliases": [],
+   "dblp": [
+    "117/4036"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nate-kushman-dblpjixgggb",
+   "name": "Nate Kushman",
+   "aliases": [],
+   "dblp": [
+    "98/6661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nick-walton",
+   "name": "Nick Walton",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ronen-tamari-dblpbiixfhhb",
+   "name": "Ronen Tamari",
+   "aliases": [],
+   "dblp": [
+    "188/5771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sahith-dambekodi",
+   "name": "Sahith Dambekodi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tom-zahavy-dblpbejxabec",
+   "name": "Tom Zahavy",
+   "aliases": [],
+   "dblp": [
+    "149/0142"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wendy-tay-dblpccexcacc",
+   "name": "Wendy Tay",
+   "aliases": [],
+   "dblp": [
+    "224/2022"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yonatan-bisk-dblpdixjcic",
+   "name": "Yonatan Bisk",
+   "aliases": [],
+   "dblp": [
+    "38/9282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wordplay2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Playing Text-Adventure Games with Graph-Based Deep Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:prithviraj-ammanabrolu-dblpcacxcdfb",
+     "as_printed": "Prithviraj Ammanabrolu"
+    },
+    {
+     "id": "name:mark-o-riedl-dblprxmarkoriedl",
+     "as_printed": "Mark O. Riedl"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Towards Solving Text-based Games by Producing Adaptive Action Spaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ruo-yu-tao-dblpcdcxbjfd",
+     "as_printed": "Ruo Yu Tao"
+    },
+    {
+     "id": "name:marc-alexandre-cote-dblpbbixjgdg",
+     "as_printed": "Marc-Alexandre Côté"
+    },
+    {
+     "id": "name:xingdi-yuan-dblpeaxbabeh",
+     "as_printed": "Xingdi Yuan"
+    },
+    {
+     "id": "name:layla-el-asri-dblpbcaxciih",
+     "as_printed": "Layla El Asri"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wordplay2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:adam-trischler-dblpbhhxjbdh",
+     "as_printed": "Adam Trischler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:angeliki-lazaridou-dblphjxjgfg",
+     "as_printed": "Angeliki Lazaridou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yonatan-bisk-dblpdixjcic",
+     "as_printed": "Yonatan Bisk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wendy-tay-dblpccexcacc",
+     "as_printed": "Wendy Tay",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nate-kushman-dblpjixgggb",
+     "as_printed": "Nate Kushman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marc-alexandre-cote-dblpbbixjgdg",
+     "as_printed": "Marc-Alexandre Côté",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alessandro-sordoni-dblpfhxhgec",
+     "as_printed": "Alessandro Sordoni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:daniel-ricks-dblpbjixbfcd",
+     "as_printed": "Daniel Ricks",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tom-zahavy-dblpbejxabec",
+     "as_printed": "Tom Zahavy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hal-daume-iii-dblphhxcifg",
+     "as_printed": "Hal Daumé III",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wordplay2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "From Ground Truth to Grounded Truth",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dafna-shahaf-dblpacxcghc",
+     "as_printed": "Dafna Shahaf"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "LIGHT: Language in Games with Humans and Text",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:angela-fan-dblpbjcxbihc",
+     "as_printed": "Angela Fan"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Bringing Back Text Understanding into Text-based Games",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:karthik-narasimhan-dblpbehxadcc",
+     "as_printed": "Karthik Narasimhan"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Creative Language Generation: Stories, Sarcasms, and Similes",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nanyun-peng-dblpbbhxeadg",
+     "as_printed": "Nanyun Peng"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "AI powered games that enable unlimited creativity in infinite worlds",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nick-walton",
+     "as_printed": "Nick Walton"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Process-Level Representation of Scientific Protocols with a Text-Based Game Annotation Interface",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ronen-tamari-dblpbiixfhhb",
+     "as_printed": "Ronen Tamari"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:007",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "The Game Engineer's Challenge: Generalizing and Grounding Language Abstractly and Concretely",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:catherine-wong",
+     "as_printed": "Catherine Wong"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:008",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Towards Emotion-Aware Storytelling Using Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:faeze-brahman-dblpchgxgaaf",
+     "as_printed": "Faeze Brahman"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:009",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Playing Text-Based Games with Common Sense",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sahith-dambekodi",
+     "as_printed": "Sahith Dambekodi"
+    }
+   ]
+  },
+  {
+   "id": "wordplay2020:010",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wordplay2020:011",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:prithviraj-ammanabrolu-dblpcacxcdfb",
+     "as_printed": "Prithviraj Ammanabrolu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-hausknecht-dblpeaixibgg",
+     "as_printed": "Matthew Hausknecht",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xingdi-yuan-dblpeaxbabeh",
+     "as_printed": "Xingdi Yuan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marc-alexandre-cote-dblpbbixjgdg",
+     "as_printed": "Marc-Alexandre Côté",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adam-trischler-dblpbhhxjbdh",
+     "as_printed": "Adam Trischler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kory-mathewson-korymath",
+     "as_printed": "Kory Mathewson @korymath",
+     "role": "organizer"
+    },
+    {
+     "id": "name:john-urbanek",
+     "as_printed": "John Urbanek",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jason-weston-dblpcjxgjhh",
+     "as_printed": "Jason Weston",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-o-riedl-dblprxmarkoriedl",
+     "as_printed": "Mark Riedl",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

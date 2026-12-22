@@ -1,0 +1,615 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "oodbrain",
+  "short": "OOD Brains",
+  "name": "Out-of-distribution Generalization and Adaptation in Natural and Artificial Intelligence",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/oodbrain/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21852",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:weiwei-yang-dblpajxghed",
+   "name": "Weiwei Yang",
+   "aliases": [],
+   "dblp": [
+    "09/6743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-t-vogelstein-dblpaexhaa",
+   "name": "Joshua T Vogelstein",
+   "aliases": [],
+   "dblp": [
+    "04/700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johnathan-flowers-dblpdbjxjfde",
+   "name": "Johnathan Flowers",
+   "aliases": [],
+   "dblp": [
+    "319/9534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soledad-villar-dblpbfaxgfcc",
+   "name": "Soledad Villar",
+   "aliases": [],
+   "dblp": [
+    "150/6522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zenna-tavares-dblpccjxifee",
+   "name": "Zenna Tavares",
+   "aliases": [],
+   "dblp": [
+    "229/8544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-sharma",
+   "name": "Amit Sharma",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anima-anandkumar-dblpcfxbfcj",
+   "name": "Anima Anandkumar",
+   "aliases": [],
+   "dblp": [
+    "25/1529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brenden-lake-dblpehxjfgh",
+   "name": "Brenden Lake",
+   "aliases": [],
+   "dblp": [
+    "47/9567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:celeste-kidd-dblpbhgxaccb",
+   "name": "Celeste Kidd",
+   "aliases": [],
+   "dblp": [
+    "176/0221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:doug-burger-dblpbxdougburger",
+   "name": "Doug Burger",
+   "aliases": [],
+   "dblp": [
+    "b/DougBurger"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emre-kiciman-dblpijxbcgd",
+   "name": "Emre Kiciman",
+   "aliases": [],
+   "dblp": [
+    "89/1263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-engert-dblpcdbxhgfd",
+   "name": "Florian Engert",
+   "aliases": [],
+   "dblp": [
+    "231/7653"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jane-wang-dblpiixbahfh",
+   "name": "Jane Wang",
+   "aliases": [],
+   "dblp": [
+    "88/10757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+   "name": "Josh Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "t/JoshuaBTenenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-fan-dblpbeixiief",
+   "name": "Judith Fan",
+   "aliases": [],
+   "dblp": [
+    "148/8845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-ellis-dblpbfaxfjfb",
+   "name": "Kevin Ellis",
+   "aliases": [],
+   "dblp": [
+    "150/5951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konrad-kording-dblpjdxchce",
+   "name": "Konrad Kording",
+   "aliases": [],
+   "dblp": [
+    "93/2724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leyla-isik-dblpbehxejgb",
+   "name": "Leyla Isik",
+   "aliases": [],
+   "dblp": [
+    "147/4961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:max-welling-dblpbgxccig",
+   "name": "Max Welling",
+   "aliases": [],
+   "dblp": [
+    "16/2286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralph-etienne-cummings-dblpexralphetiennecummings",
+   "name": "Ralph Etienne-Cummings",
+   "aliases": [],
+   "dblp": [
+    "e/RalphEtienneCummings"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sujeeth-bharadwaj-dblpbdgxfdbf",
+   "name": "Sujeeth Bharadwaj",
+   "aliases": [],
+   "dblp": [
+    "136/5315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:susan-athey-dblpfjxgadc",
+   "name": "Susan Athey",
+   "aliases": [],
+   "dblp": [
+    "59/6032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:teresa-huang-dblpchdxdjhj",
+   "name": "Teresa Huang",
+   "aliases": [],
+   "dblp": [
+    "273/3979"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terry-sejnowski-dblpcgxcbjh",
+   "name": "Terry Sejnowski",
+   "aliases": [],
+   "dblp": [
+    "26/2197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-verstynen",
+   "name": "Timothy Verstynen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onyema-osuagwu-dblpdbbxfdfd",
+   "name": "Onyema Osuagwu",
+   "aliases": [],
+   "dblp": [
+    "311/5353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:weishung-liu-dblpdgcxcbib",
+   "name": "Weishung Liu",
+   "aliases": [],
+   "dblp": [
+    "362/2181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "oodbrain2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "General Discussion 1 - What is out of distribution (OOD) generalization and why is it important? with Yoshua Bengio, Leyla Isik, Max Welling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio"
+    },
+    {
+     "id": "name:leyla-isik-dblpbehxejgb",
+     "as_printed": "Leyla Isik"
+    },
+    {
+     "id": "name:max-welling-dblpbgxccig",
+     "as_printed": "Max Welling"
+    },
+    {
+     "id": "name:joshua-t-vogelstein-dblpaexhaa",
+     "as_printed": "Joshua T Vogelstein"
+    },
+    {
+     "id": "name:weiwei-yang-dblpajxghed",
+     "as_printed": "Weiwei Yang"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "General Discussion 2 - What does the OOD problem mean to you and your field? with Anima Anandkumar, Terry Sejnowski, Chris White: General Discussion 2",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anima-anandkumar-dblpcfxbfcj",
+     "as_printed": "Anima Anandkumar"
+    },
+    {
+     "id": "name:terry-sejnowski-dblpcgxcbjh",
+     "as_printed": "Terry Sejnowski"
+    },
+    {
+     "id": "name:weiwei-yang-dblpajxghed",
+     "as_printed": "Weiwei Yang"
+    },
+    {
+     "id": "name:joshua-t-vogelstein-dblpaexhaa",
+     "as_printed": "Joshua T Vogelstein"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Constraints with Doug Burger, Alysson Muotri, Ralph-Etienne-Cummings, Florian Engert",
+   "session": "",
+   "people": [
+    {
+     "id": "name:doug-burger-dblpbxdougburger",
+     "as_printed": "Doug Burger"
+    },
+    {
+     "id": "name:florian-engert-dblpcdbxhgfd",
+     "as_printed": "Florian Engert"
+    },
+    {
+     "id": "name:ralph-etienne-cummings-dblpexralphetiennecummings",
+     "as_printed": "Ralph Etienne-Cummings"
+    },
+    {
+     "id": "name:soledad-villar-dblpbfaxgfcc",
+     "as_printed": "Soledad Villar"
+    },
+    {
+     "id": "name:teresa-huang-dblpchdxdjhj",
+     "as_printed": "Teresa Huang"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Causality with Susan Athey, Konrad Kording, Amit Sharma",
+   "session": "",
+   "people": [
+    {
+     "id": "name:susan-athey-dblpfjxgadc",
+     "as_printed": "Susan Athey"
+    },
+    {
+     "id": "name:konrad-kording-dblpjdxchce",
+     "as_printed": "Konrad Kording"
+    },
+    {
+     "id": "name:amit-sharma",
+     "as_printed": "Amit Sharma"
+    },
+    {
+     "id": "name:emre-kiciman-dblpijxbcgd",
+     "as_printed": "Emre Kiciman"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Compositional with Kevin Ellis, Judith Fan, Brenden Lake, Josh Tenenbaum",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-ellis-dblpbfaxfjfb",
+     "as_printed": "Kevin Ellis"
+    },
+    {
+     "id": "name:judith-fan-dblpbeixiief",
+     "as_printed": "Judith Fan"
+    },
+    {
+     "id": "name:brenden-lake-dblpehxjfgh",
+     "as_printed": "Brenden Lake"
+    },
+    {
+     "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Josh Tenenbaum"
+    },
+    {
+     "id": "name:zenna-tavares-dblpccjxifee",
+     "as_printed": "Zenna Tavares"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Curiosity with Chelsea Finn, Celeste Kidd, Timothy Verstynen",
+   "session": "",
+   "people": [
+    {
+     "id": "name:celeste-kidd-dblpbhgxaccb",
+     "as_printed": "Celeste Kidd"
+    },
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    },
+    {
+     "id": "name:timothy-verstynen",
+     "as_printed": "Timothy Verstynen"
+    },
+    {
+     "id": "name:johnathan-flowers-dblpdbjxjfde",
+     "as_printed": "Johnathan Flowers"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Continual with Sujeeth Bharadwaj, Gabriel Silva, Eric Traut",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sujeeth-bharadwaj-dblpbdgxfdbf",
+     "as_printed": "Sujeeth Bharadwaj"
+    },
+    {
+     "id": "name:jane-wang-dblpiixbahfh",
+     "as_printed": "Jane Wang"
+    },
+    {
+     "id": "name:weiwei-yang-dblpajxghed",
+     "as_printed": "Weiwei Yang"
+    }
+   ]
+  },
+  {
+   "id": "oodbrain2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "oodbrain2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:joshua-t-vogelstein-dblpaexhaa",
+     "as_printed": "Joshua T Vogelstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:weiwei-yang-dblpajxghed",
+     "as_printed": "Weiwei Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:soledad-villar-dblpbfaxgfcc",
+     "as_printed": "Soledad Villar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zenna-tavares-dblpccjxifee",
+     "as_printed": "Zenna Tavares",
+     "role": "organizer"
+    },
+    {
+     "id": "name:johnathan-flowers-dblpdbjxjfde",
+     "as_printed": "Johnathan Flowers",
+     "role": "organizer"
+    },
+    {
+     "id": "name:onyema-osuagwu-dblpdbbxfdfd",
+     "as_printed": "Onyema Osuagwu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:weishung-liu-dblpdgcxcbib",
+     "as_printed": "Weishung Liu",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,992 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "causlearn",
+  "short": "Causal Learning",
+  "name": "Causal Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/causlearn/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "December 3-8, 2018",
+   "place": "Montreal, Canada",
+   "web": "https://neurips.cc/Conferences/2018/Schedule?showEvent=10907",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:thorsten-joachims-dblpjxthorstenjoachims",
+   "name": "Thorsten Joachims",
+   "aliases": [],
+   "dblp": [
+    "j/ThorstenJoachims"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adarsh-subbaswamy-dblpbfbxhdhb",
+   "name": "Adarsh Subbaswamy",
+   "aliases": [],
+   "dblp": [
+    "151/7371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandros-g-dimakis-dblpbjxfaaa",
+   "name": "Alexandros G. Dimakis",
+   "aliases": [],
+   "dblp": [
+    "19/5000"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aman-agarwal-dblpcfxiegi",
+   "name": "Aman Agarwal",
+   "aliases": [],
+   "dblp": [
+    "25/8468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amanda-gentzel-dblpgaxicgj",
+   "name": "Amanda Gentzel",
+   "aliases": [],
+   "dblp": [
+    "60/8269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-melnik-dblpcbixffhb",
+   "name": "Andrew Melnik",
+   "aliases": [],
+   "dblp": [
+    "218/5571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angelina-wang-dblpcbaxbabe",
+   "name": "Angelina Wang",
+   "aliases": [],
+   "dblp": [
+    "210/1014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-guez-dblphjxghbd",
+   "name": "Arthur Guez",
+   "aliases": [],
+   "dblp": [
+    "79/6713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aviv-tamar-dblpejxbagcc",
+   "name": "Aviv Tamar",
+   "aliases": [],
+   "dblp": [
+    "49/10622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:constantine-caramanis-dblpjgxfhga",
+   "name": "Constantine Caramanis",
+   "aliases": [],
+   "dblp": [
+    "96/5760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-garant-dblpbgaxeddf",
+   "name": "Dan Garant",
+   "aliases": [],
+   "dblp": [
+    "160/4335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-c-parkes-dblppxdavidcparkes",
+   "name": "David C. Parkes",
+   "aliases": [],
+   "dblp": [
+    "p/DavidCParkes"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-d-jensen-dblpdixici",
+   "name": "David D. Jensen",
+   "aliases": [],
+   "dblp": [
+    "38/828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-rohde-dblpbaxejid",
+   "name": "David Rohde",
+   "aliases": [],
+   "dblp": [
+    "10/4983"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:debmalya-mandal-dblpbfbxdgif",
+   "name": "Debmalya Mandal",
+   "aliases": [],
+   "dblp": [
+    "151/3685"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dinesh-jayaraman-dblpbefxdiha",
+   "name": "Dinesh Jayaraman",
+   "aliases": [],
+   "dblp": [
+    "145/3870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:helge-j-ritter-dblprxhritter",
+   "name": "Helge J. Ritter",
+   "aliases": [],
+   "dblp": [
+    "r/HRitter"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-baptiste-lespiau-dblpcdaxebhb",
+   "name": "Jean-Baptiste Lespiau",
+   "aliases": [],
+   "dblp": [
+    "230/4171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joris-m-mooij-dblpaixfgji",
+   "name": "Joris M. Mooij",
+   "aliases": [],
+   "dblp": [
+    "08/5698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kara-liu-dblpcebxgbad",
+   "name": "Kara Liu",
+   "aliases": [],
+   "dblp": [
+    "241/6103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lars-buesing-dblpbgxeefd",
+   "name": "Lars Buesing",
+   "aliases": [],
+   "dblp": [
+    "16/4453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lequn-wang-dblpccaxdigb",
+   "name": "Lequn Wang",
+   "aliases": [],
+   "dblp": [
+    "220/3861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:malte-schilling-dblpjdxdbhi",
+   "name": "Malte Schilling",
+   "aliases": [],
+   "dblp": [
+    "93/3178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michele-santacatterina-dblpcdaxdgbd",
+   "name": "Michele Santacatterina",
+   "aliases": [],
+   "dblp": [
+    "230/3613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:murat-kocaoglu-dblphexbbded",
+   "name": "Murat Kocaoglu",
+   "aliases": [],
+   "dblp": [
+    "74/11343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-heess-dblphgxjbib",
+   "name": "Nicolas Heess",
+   "aliases": [],
+   "dblp": [
+    "76/9181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-schulam-dblpbbhxebaf",
+   "name": "Peter Schulam",
+   "aliases": [],
+   "dblp": [
+    "117/4105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-versteeg-dblpcadxihec",
+   "name": "Philip Versteeg",
+   "aliases": [],
+   "dblp": [
+    "203/8742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pieter-abbeel-dblpaxpieterabbeel",
+   "name": "Pieter Abbeel",
+   "aliases": [],
+   "dblp": [
+    "a/PieterAbbeel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pim-de-haan-dblpccdxfgcb",
+   "name": "Pim de Haan",
+   "aliases": [],
+   "dblp": [
+    "223/5621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanjay-shakkottai-dblpgbxefjg",
+   "name": "Sanjay Shakkottai",
+   "aliases": [],
+   "dblp": [
+    "61/4596"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-magliacane-dblpbcaxfcfg",
+   "name": "Sara Magliacane",
+   "aliases": [],
+   "dblp": [
+    "120/5256"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sascha-fleer-dblpcahxehfb",
+   "name": "Sascha Fleer",
+   "aliases": [],
+   "dblp": [
+    "207/4751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergey-levine-dblpiaxhfje",
+   "name": "Sergey Levine",
+   "aliases": [],
+   "dblp": [
+    "80/7594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sriram-vishwanath-dblphbxciae",
+   "name": "Sriram Vishwanath",
+   "aliases": [],
+   "dblp": [
+    "71/2804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-bongers-dblpbifxahff",
+   "name": "Stephan Bongers",
+   "aliases": [],
+   "dblp": [
+    "185/0755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suchi-saria-dblphcxcedd",
+   "name": "Suchi Saria",
+   "aliases": [],
+   "dblp": [
+    "72/2433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-racaniere-dblpacxjjjg",
+   "name": "Sébastien Racanière",
+   "aliases": [],
+   "dblp": [
+    "02/9996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thanard-kurutach-dblpbhdxfbic",
+   "name": "Thanard Kurutach",
+   "aliases": [],
+   "dblp": [
+    "173/5182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theophane-weber-dblpbhxhccf",
+   "name": "Theophane Weber",
+   "aliases": [],
+   "dblp": [
+    "17/7225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thijs-van-ommen-dblpbehxfdfd",
+   "name": "Thijs van Ommen",
+   "aliases": [],
+   "dblp": [
+    "147/5353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-claassen-dblpaaxbaefc",
+   "name": "Tom Claassen",
+   "aliases": [],
+   "dblp": [
+    "00/10452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-su-dblpjixdebh",
+   "name": "Yi Su",
+   "aliases": [],
+   "dblp": [
+    "98/3417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yori-zwols-dblpibxhchd",
+   "name": "Yori Zwols",
+   "aliases": [],
+   "dblp": [
+    "81/7273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhichong-fang-dblpcdaxdhdh",
+   "name": "Zhichong Fang",
+   "aliases": [],
+   "dblp": [
+    "230/3737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-klimovskaia-dblpdeaxccih",
+   "name": "Anna Klimovskaia",
+   "aliases": [],
+   "dblp": [
+    "340/2287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christina-heinze-deml-dblpbgexgcdg",
+   "name": "Christina Heinze-Deml",
+   "aliases": [],
+   "dblp": [
+    "164/6236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-lopez-paz-dblphexbaeib",
+   "name": "David Lopez-Paz",
+   "aliases": [],
+   "dblp": [
+    "74/10481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leon-bottou-dblpdaxbaeg",
+   "name": "Leon Bottou",
+   "aliases": [],
+   "dblp": [
+    "30/1046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-arjovsky-dblpbgexgbac",
+   "name": "Martin Arjovsky",
+   "aliases": [],
+   "dblp": [
+    "164/6102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maxime-oquab-dblpbfbxiiia",
+   "name": "Maxime Oquab",
+   "aliases": [],
+   "dblp": [
+    "151/8880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "causlearn2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lars-buesing-dblpbgxeefd",
+     "as_printed": "Lars Buesing"
+    },
+    {
+     "id": "name:theophane-weber-dblpbhxhccf",
+     "as_printed": "Theophane Weber"
+    },
+    {
+     "id": "name:yori-zwols-dblpibxhchd",
+     "as_printed": "Yori Zwols"
+    },
+    {
+     "id": "name:sebastien-racaniere-dblpacxjjjg",
+     "as_printed": "Sébastien Racanière"
+    },
+    {
+     "id": "name:arthur-guez-dblphjxghbd",
+     "as_printed": "Arthur Guez"
+    },
+    {
+     "id": "name:jean-baptiste-lespiau-dblpcdaxebhb",
+     "as_printed": "Jean-Baptiste Lespiau"
+    },
+    {
+     "id": "name:nicolas-heess-dblphgxjbib",
+     "as_printed": "Nicolas Heess"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The Case for Evaluating Causal Models Using Interventional Measures and Empirical Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amanda-gentzel-dblpgaxicgj",
+     "as_printed": "Amanda Gentzel"
+    },
+    {
+     "id": "name:dan-garant-dblpbgaxeddf",
+     "as_printed": "Dan Garant"
+    },
+    {
+     "id": "name:david-d-jensen-dblpdixici",
+     "as_printed": "David D. Jensen"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Domain Adaptation by Using Causal Inference to Predict Invariant Conditional Distributions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sara-magliacane-dblpbcaxfcfg",
+     "as_printed": "Sara Magliacane"
+    },
+    {
+     "id": "name:thijs-van-ommen-dblpbehxfdfd",
+     "as_printed": "Thijs van Ommen"
+    },
+    {
+     "id": "name:tom-claassen-dblpaaxbaefc",
+     "as_printed": "Tom Claassen"
+    },
+    {
+     "id": "name:stephan-bongers-dblpbifxahff",
+     "as_printed": "Stephan Bongers"
+    },
+    {
+     "id": "name:philip-versteeg-dblpcadxihec",
+     "as_printed": "Philip Versteeg"
+    },
+    {
+     "id": "name:joris-m-mooij-dblpaixfgji",
+     "as_printed": "Joris M. Mooij"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Learning Predictive Models That Transport",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adarsh-subbaswamy-dblpbfbxhdhb",
+     "as_printed": "Adarsh Subbaswamy"
+    },
+    {
+     "id": "name:peter-schulam-dblpbbhxebaf",
+     "as_printed": "Peter Schulam"
+    },
+    {
+     "id": "name:suchi-saria-dblphcxcedd",
+     "as_printed": "Suchi Saria"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Causal Confusion in Imitation Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pim-de-haan-dblpccdxfgcb",
+     "as_printed": "Pim de Haan"
+    },
+    {
+     "id": "name:dinesh-jayaraman-dblpbefxdiha",
+     "as_printed": "Dinesh Jayaraman"
+    },
+    {
+     "id": "name:sergey-levine-dblpiaxhfje",
+     "as_printed": "Sergey Levine"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Modularization of End-to-End Learning: Case Study in Arcade Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-melnik-dblpcbixffhb",
+     "as_printed": "Andrew Melnik"
+    },
+    {
+     "id": "name:sascha-fleer-dblpcahxehfb",
+     "as_printed": "Sascha Fleer"
+    },
+    {
+     "id": "name:malte-schilling-dblpjdxdbhi",
+     "as_printed": "Malte Schilling"
+    },
+    {
+     "id": "name:helge-j-ritter-dblprxhritter",
+     "as_printed": "Helge J. Ritter"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Weighted Tensor Completion for Time-Series Causal Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:debmalya-mandal-dblpbfbxdgif",
+     "as_printed": "Debmalya Mandal"
+    },
+    {
+     "id": "name:david-c-parkes-dblppxdavidcparkes",
+     "as_printed": "David C. Parkes"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Intervention Harvesting for Context-Dependent Examination-Bias Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhichong-fang-dblpcdaxdhdh",
+     "as_printed": "Zhichong Fang"
+    },
+    {
+     "id": "name:aman-agarwal-dblpcfxiegi",
+     "as_printed": "Aman Agarwal"
+    },
+    {
+     "id": "name:thorsten-joachims-dblpjxthorstenjoachims",
+     "as_printed": "Thorsten Joachims"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Entropic Latent Variable Discovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:murat-kocaoglu-dblphexbbded",
+     "as_printed": "Murat Kocaoglu"
+    },
+    {
+     "id": "name:sanjay-shakkottai-dblpgbxefjg",
+     "as_printed": "Sanjay Shakkottai"
+    },
+    {
+     "id": "name:alexandros-g-dimakis-dblpbjxfaaa",
+     "as_printed": "Alexandros G. Dimakis"
+    },
+    {
+     "id": "name:constantine-caramanis-dblpjgxfhga",
+     "as_printed": "Constantine Caramanis"
+    },
+    {
+     "id": "name:sriram-vishwanath-dblphbxciae",
+     "as_printed": "Sriram Vishwanath"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Bayesian Solution to the M-Bias Problem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-rohde-dblpbaxejid",
+     "as_printed": "David Rohde"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "CAB: Continuous Adaptive Blending Estimator for Policy Evaluation and Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yi-su-dblpjixdebh",
+     "as_printed": "Yi Su"
+    },
+    {
+     "id": "name:lequn-wang-dblpccaxdigb",
+     "as_printed": "Lequn Wang"
+    },
+    {
+     "id": "name:michele-santacatterina-dblpcdaxdgbd",
+     "as_printed": "Michele Santacatterina"
+    },
+    {
+     "id": "name:thorsten-joachims-dblpjxthorstenjoachims",
+     "as_printed": "Thorsten Joachims"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Learning Robotic Manipulation through Visual Planning and Acting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:angelina-wang-dblpcbaxbabe",
+     "as_printed": "Angelina Wang"
+    },
+    {
+     "id": "name:thanard-kurutach-dblpbhdxfbic",
+     "as_printed": "Thanard Kurutach"
+    },
+    {
+     "id": "name:kara-liu-dblpcebxgbad",
+     "as_printed": "Kara Liu"
+    },
+    {
+     "id": "name:pieter-abbeel-dblpaxpieterabbeel",
+     "as_printed": "Pieter Abbeel"
+    },
+    {
+     "id": "name:aviv-tamar-dblpejxbagcc",
+     "as_printed": "Aviv Tamar"
+    }
+   ]
+  },
+  {
+   "id": "causlearn2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "causlearn2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-arjovsky-dblpbgexgbac",
+     "as_printed": "Martin Arjovsky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:christina-heinze-deml-dblpbgexgcdg",
+     "as_printed": "Christina Heinze-Deml",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-klimovskaia-dblpdeaxccih",
+     "as_printed": "Anna Klimovskaia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:maxime-oquab-dblpbfbxiiia",
+     "as_printed": "Maxime Oquab",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leon-bottou-dblpdaxbaeg",
+     "as_printed": "Leon Bottou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-lopez-paz-dblphexbaeib",
+     "as_printed": "David Lopez-Paz",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

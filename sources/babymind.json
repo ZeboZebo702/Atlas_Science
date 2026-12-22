@@ -1,0 +1,468 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "babymind",
+  "short": "BabyMind",
+  "name": "BabyMind: How Babies Learn and How Machines Can Imitate",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/babymind/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16107",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:angelo-cangelosi-dblphjxeeea",
+   "name": "Angelo Cangelosi",
+   "aliases": [],
+   "dblp": [
+    "79/4440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:byoung-tak-zhang-dblpajxfgic",
+   "name": "Byoung-Tak Zhang",
+   "aliases": [],
+   "dblp": [
+    "09/5682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:celeste-kidd-dblpbhgxaccb",
+   "name": "Celeste Kidd",
+   "aliases": [],
+   "dblp": [
+    "176/0221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chen-yu",
+   "name": "Chen Yu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-vernon-dblpgjxfdjd",
+   "name": "David Vernon",
+   "aliases": [],
+   "dblp": [
+    "69/5393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deokgun-park-dblpbeexfedh",
+   "name": "Deokgun Park",
+   "aliases": [],
+   "dblp": [
+    "144/5437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eon-suk-ko-dblpjhxjceh",
+   "name": "Eon-Suk Ko",
+   "aliases": [],
+   "dblp": [
+    "97/9247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gary-marcus-dblpbgexfjbj",
+   "name": "Gary Marcus",
+   "aliases": [],
+   "dblp": [
+    "164/5919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jaeseo-lim-dblpcdgxgcea",
+   "name": "Jaeseo Lim",
+   "aliases": [],
+   "dblp": [
+    "236/6240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jelena-sucevic-dblpcbcxeacb",
+   "name": "Jelena Sucevic",
+   "aliases": [],
+   "dblp": [
+    "212/4021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+   "name": "Josh Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "t/JoshuaBTenenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:klaus-obermayer-dblpoxklausobermayer",
+   "name": "Klaus Obermayer",
+   "aliases": [],
+   "dblp": [
+    "o/KlausObermayer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oliver-brock-dblpbxoliverbrock",
+   "name": "Oliver Brock",
+   "aliases": [],
+   "dblp": [
+    "b/OliverBrock"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pia-knoeferle-dblpdbxgfib",
+   "name": "Pia Knoeferle",
+   "aliases": [],
+   "dblp": [
+    "31/6581"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sabera-talukder-dblpchixaaae",
+   "name": "Sabera Talukder",
+   "aliases": [],
+   "dblp": [
+    "278/0004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:won-seok-choi",
+   "name": "Won-Seok Choi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xu-ji",
+   "name": "Xu Ji",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zack-dulberg-dblpchaxacai",
+   "name": "Zack Dulberg",
+   "aliases": [],
+   "dblp": [
+    "270/0208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "babymind2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "babymind2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Latent Diversity in Human Concepts",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:celeste-kidd-dblpbhgxaccb",
+     "as_printed": "Celeste Kidd"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "The Role of Embodiment in Development",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:oliver-brock-dblpbxoliverbrock",
+     "as_printed": "Oliver Brock"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Developmental Robotics: Language Learning, Trust and Theory of Mind",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:angelo-cangelosi-dblphjxeeea",
+     "as_printed": "Angelo Cangelosi"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Growing into intelligence the human way: What do we start with, and how do we learn the rest?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Josh Tenenbaum"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Automatic Recall Machines: Internal Replay, Continual Learning and the Brain",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:xu-ji",
+     "as_printed": "Xu Ji"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Architecture Agnostic Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sabera-talukder-dblpchixaaae",
+     "as_printed": "Sabera Talukder"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Human-Like Active Learning: Machines Simulating Human Learning Process",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jaeseo-lim-dblpcdgxgcea",
+     "as_printed": "Jaeseo Lim"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "What can babies teach us about contrastive methods?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jelena-sucevic-dblpcbcxeacb",
+     "as_printed": "Jelena Sucevic"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Learning Canonical Transformations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zack-dulberg-dblpchaxacai",
+     "as_printed": "Zack Dulberg"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Modeling Social Interaction for Baby in Simulated Environment for Developmental Robotics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:deokgun-park-dblpbeexfedh",
+     "as_printed": "Deokgun Park"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "ARLET: Adaptive Representation Learning with End-to-end Training",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:won-seok-choi",
+     "as_printed": "Won-Seok Choi"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Not all input is equal: the efficacy of book reading in infants' word learning is mediated by child-directed speech",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:eon-suk-ko-dblpjhxjceh",
+     "as_printed": "Eon-Suk Ko"
+    }
+   ]
+  },
+  {
+   "id": "babymind2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "babymind2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:byoung-tak-zhang-dblpajxfgic",
+     "as_printed": "Byoung-Tak Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gary-marcus-dblpbgexfjbj",
+     "as_printed": "Gary Marcus",
+     "role": "organizer"
+    },
+    {
+     "id": "name:angelo-cangelosi-dblphjxeeea",
+     "as_printed": "Angelo Cangelosi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pia-knoeferle-dblpdbxgfib",
+     "as_printed": "Pia Knoeferle",
+     "role": "organizer"
+    },
+    {
+     "id": "name:klaus-obermayer-dblpoxklausobermayer",
+     "as_printed": "Klaus Obermayer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-vernon-dblpgjxfdjd",
+     "as_printed": "David Vernon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chen-yu",
+     "as_printed": "Chen Yu",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

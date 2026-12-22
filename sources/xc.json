@@ -1,0 +1,662 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "xc",
+  "short": "Extreme Classification",
+  "name": "Extreme Classification: Multi-class and Multi-label Learning in Extremely Large Label Spaces",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/xc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "December 5-8, 2013",
+   "place": "Lake Tahoe, NV, USA",
+   "web": "https://neurips.cc/Conferences/2013/Schedule?showEvent=3707",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "December 7-12, 2015",
+   "place": "Montreal, Canada",
+   "web": "https://neurips.cc/Conferences/2015/Schedule?showEvent=4914",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 3,
+   "year": 2016,
+   "dates": "December 5-10, 2016",
+   "place": "Barcelona, Spain",
+   "web": "https://neurips.cc/Conferences/2016/Schedule?showEvent=6211",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 4,
+   "year": 2017,
+   "dates": "December 4-9, 2017",
+   "place": "Long Beach, CA, USA",
+   "web": "https://neurips.cc/Conferences/2017/Schedule?showEvent=8759",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:marius-kloft-dblphdxccbh",
+   "name": "Marius Kloft",
+   "aliases": [],
+   "dblp": [
+    "73/2217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moustapha-cisse-dblphfxifhf",
+   "name": "Moustapha Cisse",
+   "aliases": [
+    "Moustapha Cissé"
+   ],
+   "dblp": [
+    "75/8575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armand-joulin-dblpgixigfd",
+   "name": "Armand Joulin",
+   "aliases": [],
+   "dblp": [
+    "68/8653"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-scholkopf-dblpjhxbbj",
+   "name": "Bernhard Schölkopf",
+   "aliases": [],
+   "dblp": [
+    "97/119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:caiming-xiong-dblpiaxhcic",
+   "name": "Caiming Xiong",
+   "aliases": [],
+   "dblp": [
+    "80/7282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-grangier-dblpfhxbbjc",
+   "name": "David Grangier",
+   "aliases": [],
+   "dblp": [
+    "57/1192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edouard-grave-dblpfaxbacgb",
+   "name": "Edouard Grave",
+   "aliases": [],
+   "dblp": [
+    "50/10261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:herve-jegou-dblpbjxcbbf",
+   "name": "Hervé Jégou",
+   "aliases": [],
+   "dblp": [
+    "19/2115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-bradbury-dblpbgaxddic",
+   "name": "James Bradbury",
+   "aliases": [],
+   "dblp": [
+    "160/3382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julian-zimmert-dblpbjaxhgdg",
+   "name": "Julian Zimmert",
+   "aliases": [],
+   "dblp": [
+    "190/7636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kalina-jasinska-dblpbicxijeh",
+   "name": "Kalina Jasinska",
+   "aliases": [],
+   "dblp": [
+    "182/8947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maximilian-alber-dblpbjaxhcid",
+   "name": "Maximilian Alber",
+   "aliases": [],
+   "dblp": [
+    "190/7283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nagarajan-natarajan-dblpicxihhi",
+   "name": "Nagarajan Natarajan",
+   "aliases": [],
+   "dblp": [
+    "82/8778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikos-karampatziakis-dblpjbxihhe",
+   "name": "Nikos Karampatziakis",
+   "aliases": [],
+   "dblp": [
+    "91/8774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prateek-jain-dblpdcxegfyc",
+   "name": "Prateek Jain",
+   "aliases": [],
+   "dblp": [
+    "32/465-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-socher-dblphjxbci",
+   "name": "Richard Socher",
+   "aliases": [],
+   "dblp": [
+    "79/128"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rohit-babbar-dblpcgxiifh",
+   "name": "Rohit Babbar",
+   "aliases": [],
+   "dblp": [
+    "26/8857"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanjeev-arora-dblpaxsarora",
+   "name": "Sanjeev Arora",
+   "aliases": [],
+   "dblp": [
+    "a/SArora"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-merity-dblpbhhxjcif",
+   "name": "Stephen Merity",
+   "aliases": [],
+   "dblp": [
+    "177/9285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tengyu-ma-dblpfexjagb",
+   "name": "Tengyu Ma",
+   "aliases": [],
+   "dblp": [
+    "54/9061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yingyu-liang-dblpiixhefi",
+   "name": "Yingyu Liang",
+   "aliases": [],
+   "dblp": [
+    "88/7458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:urun-dogan-dblpbbixehdj",
+   "name": "Ürün Dogan",
+   "aliases": [],
+   "dblp": [
+    "118/4739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manik-varma-dblpahxjbi",
+   "name": "Manik Varma",
+   "aliases": [],
+   "dblp": [
+    "07/918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-langford-dblphhxeeii",
+   "name": "John Langford",
+   "aliases": [],
+   "dblp": [
+    "77/4488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:krzysztof-dembczynski-dblpjbxdfgj",
+   "name": "Krzysztof Dembczynski",
+   "aliases": [],
+   "dblp": [
+    "91/3569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:moustapha-m-cisse",
+   "name": "Moustapha M Cisse",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samy-bengio-dblpbxsamybengio",
+   "name": "Samy Bengio",
+   "aliases": [],
+   "dblp": [
+    "b/SamyBengio"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "xc2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "xc2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manik-varma-dblpahxjbi",
+     "as_printed": "Manik Varma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:john-langford-dblphhxeeii",
+     "as_printed": "John Langford",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "xc2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "xc2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manik-varma-dblpahxjbi",
+     "as_printed": "Manik Varma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:moustapha-m-cisse",
+     "as_printed": "Moustapha M Cisse",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:000",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Distributed Optimization of Multi-Class SVMs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maximilian-alber-dblpbjaxhcid",
+     "as_printed": "Maximilian Alber"
+    },
+    {
+     "id": "name:julian-zimmert-dblpbjaxhgdg",
+     "as_printed": "Julian Zimmert"
+    },
+    {
+     "id": "name:urun-dogan-dblpbbixehdj",
+     "as_printed": "Ürün Dogan"
+    },
+    {
+     "id": "name:marius-kloft-dblphdxccbh",
+     "as_printed": "Marius Kloft"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:001",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "DiSMEC - Distributed Sparse Machines for Extreme Multi-label Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rohit-babbar-dblpcgxiifh",
+     "as_printed": "Rohit Babbar"
+    },
+    {
+     "id": "name:bernhard-scholkopf-dblpjhxbbj",
+     "as_printed": "Bernhard Schölkopf"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:002",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Log-time and Log-space Extreme Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kalina-jasinska-dblpbicxijeh",
+     "as_printed": "Kalina Jasinska"
+    },
+    {
+     "id": "name:nikos-karampatziakis-dblpjbxihhe",
+     "as_printed": "Nikos Karampatziakis"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:003",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Regret Bounds for Non-decomposable Metrics with Missing Labels",
+   "session": "",
+   "people": [
+    {
+     "id": "name:prateek-jain-dblpdcxegfyc",
+     "as_printed": "Prateek Jain"
+    },
+    {
+     "id": "name:nagarajan-natarajan-dblpicxihhi",
+     "as_printed": "Nagarajan Natarajan"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:004",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Efficient softmax approximation for GPUs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:edouard-grave-dblpfaxbacgb",
+     "as_printed": "Edouard Grave"
+    },
+    {
+     "id": "name:armand-joulin-dblpgixigfd",
+     "as_printed": "Armand Joulin"
+    },
+    {
+     "id": "name:moustapha-cisse-dblphfxifhf",
+     "as_printed": "Moustapha Cissé"
+    },
+    {
+     "id": "name:david-grangier-dblpfhxbbjc",
+     "as_printed": "David Grangier"
+    },
+    {
+     "id": "name:herve-jegou-dblpbjxcbbf",
+     "as_printed": "Hervé Jégou"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:005",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Pointer Sentinel Mixture Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-merity-dblpbhhxjcif",
+     "as_printed": "Stephen Merity"
+    },
+    {
+     "id": "name:caiming-xiong-dblpiaxhcic",
+     "as_printed": "Caiming Xiong"
+    },
+    {
+     "id": "name:james-bradbury-dblpbgaxddic",
+     "as_printed": "James Bradbury"
+    },
+    {
+     "id": "name:richard-socher-dblphjxbci",
+     "as_printed": "Richard Socher"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:006",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Simple but Tough-to-Beat Baseline for Sentence Embeddings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sanjeev-arora-dblpaxsarora",
+     "as_printed": "Sanjeev Arora"
+    },
+    {
+     "id": "name:yingyu-liang-dblpiixhefi",
+     "as_printed": "Yingyu Liang"
+    },
+    {
+     "id": "name:tengyu-ma-dblpfexjagb",
+     "as_printed": "Tengyu Ma"
+    }
+   ]
+  },
+  {
+   "id": "xc2016:007",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "xc2016:008",
+   "edition": 3,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:moustapha-cisse-dblphfxifhf",
+     "as_printed": "Moustapha Cisse",
+     "role": "organizer"
+    },
+    {
+     "id": "name:manik-varma-dblpahxjbi",
+     "as_printed": "Manik Varma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:samy-bengio-dblpbxsamybengio",
+     "as_printed": "Samy Bengio",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "xc2017:000",
+   "edition": 4,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "xc2017:001",
+   "edition": 4,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manik-varma-dblpahxjbi",
+     "as_printed": "Manik Varma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marius-kloft-dblphdxccbh",
+     "as_printed": "Marius Kloft",
+     "role": "organizer"
+    },
+    {
+     "id": "name:krzysztof-dembczynski-dblpjbxdfgj",
+     "as_printed": "Krzysztof Dembczynski",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

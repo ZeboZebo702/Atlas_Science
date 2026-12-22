@@ -1,0 +1,1167 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "physind",
+  "short": "Inductive Biases",
+  "name": "Interpretable Inductive Biases and Physically Structured Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/physind/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16120",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ferran-alet-dblpcahxhgcg",
+   "name": "Ferran Alet",
+   "aliases": [],
+   "dblp": [
+    "207/7626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-kawaguchi-dblpbchxhebb",
+   "name": "Kenji Kawaguchi",
+   "aliases": [],
+   "dblp": [
+    "127/7411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leslie-pack-kaelbling-dblpkxlesliepackkaelbling",
+   "name": "Leslie Pack Kaelbling",
+   "aliases": [],
+   "dblp": [
+    "k/LesliePackKaelbling"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-bauza-dblpbhjxcdec",
+   "name": "Maria Bauzá",
+   "aliases": [],
+   "dblp": [
+    "179/2342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nurullah-giray-kuru-dblpdbjxecej",
+   "name": "Nurullah Giray Kuru",
+   "aliases": [],
+   "dblp": [
+    "319/4249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-lozano-perez-dblpjaxhfc",
+   "name": "Tomás Lozano-Pérez",
+   "aliases": [],
+   "dblp": [
+    "90/752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-wang-dblpagxccjdyig",
+   "name": "Rui Wang",
+   "aliases": [],
+   "dblp": [
+    "06/2293-86"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-terenin-dblpbifxbaea",
+   "name": "Alexander Terenin",
+   "aliases": [],
+   "dblp": [
+    "185/1040"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amartya-sanyal-dblpcadxiiah",
+   "name": "Amartya Sanyal",
+   "aliases": [],
+   "dblp": [
+    "203/8807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:augustin-harter-dblpchixhigd",
+   "name": "Augustin Harter",
+   "aliases": [],
+   "dblp": [
+    "278/7863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-k-miller",
+   "name": "Benjamin K Miller",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-wild-dblpbdbxjfaa",
+   "name": "Benjamin Wild",
+   "aliases": [],
+   "dblp": [
+    "131/9500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chacha-chen-dblpcebxgbah",
+   "name": "Chacha Chen",
+   "aliases": [],
+   "dblp": [
+    "241/6107"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dharma-r-kc",
+   "name": "Dharma R KC",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ellen-rushe-dblpcedxgged",
+   "name": "Ellen Rushe",
+   "aliases": [],
+   "dblp": [
+    "243/6643"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frank-noe-dblpegxgaah",
+   "name": "Frank Noe",
+   "aliases": [],
+   "dblp": [
+    "46/6007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:franziska-meier-dblpidxbidg",
+   "name": "Franziska Meier",
+   "aliases": [],
+   "dblp": [
+    "83/1836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giorgio-giannone-dblpcdcxbibj",
+   "name": "Giorgio Giannone",
+   "aliases": [],
+   "dblp": [
+    "232/1819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gregoire-mialon-dblpccixjbjb",
+   "name": "Grégoire Mialon",
+   "aliases": [],
+   "dblp": [
+    "228/9191"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hannes-bergkvist-dblpcjjxccda",
+   "name": "Hannes Bergkvist",
+   "aliases": [],
+   "dblp": [
+    "299/2230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeannette-bohg-dblpfcxhdhh",
+   "name": "Jeannette Bohg",
+   "aliases": [],
+   "dblp": [
+    "52/7377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jessica-hamrick-dblpbffxbiif",
+   "name": "Jessica Hamrick",
+   "aliases": [],
+   "dblp": [
+    "155/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiaxin-zhang",
+   "name": "Jiaxin Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kimberly-stachenfeld-dblpebdxgcgj",
+   "name": "Kimberly Stachenfeld",
+   "aliases": [],
+   "dblp": [
+    "413/6269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lei-wang",
+   "name": "Lei Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luz-blaz",
+   "name": "Luz Blaz",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manu-kalia-dblpcjexihbi",
+   "name": "Manu Kalia",
+   "aliases": [],
+   "dblp": [
+    "294/8718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-painter-dblpcchxdbji",
+   "name": "Matthew Painter",
+   "aliases": [],
+   "dblp": [
+    "227/3198"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maziar-raissi-dblpbhjxcbfe",
+   "name": "Maziar Raissi",
+   "aliases": [],
+   "dblp": [
+    "179/2154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-lutter-dblpcdexcfcc",
+   "name": "Michael Lutter",
+   "aliases": [],
+   "dblp": [
+    "234/2522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nils-thuerey-dblpecxehi",
+   "name": "Nils Thuerey",
+   "aliases": [],
+   "dblp": [
+    "42/478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nima-dehmamy-dblpbjixbddi",
+   "name": "Nima Dehmamy",
+   "aliases": [],
+   "dblp": [
+    "198/1338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nitin-kamra-dblpbgjxceci",
+   "name": "Nitin Kamra",
+   "aliases": [],
+   "dblp": [
+    "169/2428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:patrick-emami-dblpbfdxhhbg",
+   "name": "Patrick Emami",
+   "aliases": [],
+   "dblp": [
+    "153/7716"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pranay-pasula-dblpchaxjdcb",
+   "name": "Pranay Pasula",
+   "aliases": [],
+   "dblp": [
+    "270/9321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ricards-marcinkevics-dblpcdexiffd",
+   "name": "Ričards Marcinkevičs",
+   "aliases": [],
+   "dblp": [
+    "234/8553"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robin-rombach-dblpcgdxjhif",
+   "name": "Robin Rombach",
+   "aliases": [],
+   "dblp": [
+    "263/9785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rose-yu-dblpbgexhdbe",
+   "name": "Rose Yu",
+   "aliases": [],
+   "dblp": [
+    "164/7314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sameer-dharur-dblpchhxahjf",
+   "name": "Sameer Dharur",
+   "aliases": [],
+   "dblp": [
+    "277/0795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanghoon-myung-dblpcijxhabd",
+   "name": "Sanghoon Myung",
+   "aliases": [],
+   "dblp": [
+    "289/7013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sangwon-kim",
+   "name": "Sangwon Kim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sebastian-kaltenbach-dblpchfxdifj",
+   "name": "Sebastian Kaltenbach",
+   "aliases": [],
+   "dblp": [
+    "275/3859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shirley-ho-dblpbgcxccbi",
+   "name": "Shirley Ho",
+   "aliases": [],
+   "dblp": [
+    "162/2218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tatiana-lopez-guevara-dblpcaixajjg",
+   "name": "Tatiana López-Guevara",
+   "aliases": [],
+   "dblp": [
+    "208/0996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thao-nguyen-dblphhxcjcc",
+   "name": "Thao Nguyen",
+   "aliases": [],
+   "dblp": [
+    "77/2922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-pierrot-dblpccixhhdj",
+   "name": "Thomas PIERROT",
+   "aliases": [],
+   "dblp": [
+    "228/7739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "physind2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Tailoring: encoding inductive biases by optimizing unsupervised objectives at prediction time",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ferran-alet-dblpcahxhgcg",
+     "as_printed": "Ferran Alet"
+    },
+    {
+     "id": "name:maria-bauza-dblpbhjxcdec",
+     "as_printed": "Maria Bauzá"
+    },
+    {
+     "id": "name:kenji-kawaguchi-dblpbchxhebb",
+     "as_printed": "Kenji Kawaguchi"
+    },
+    {
+     "id": "name:nurullah-giray-kuru-dblpdbjxecej",
+     "as_printed": "Nurullah Giray Kuru"
+    },
+    {
+     "id": "name:tomas-lozano-perez-dblpjaxhfc",
+     "as_printed": "Tomás Lozano-Pérez"
+    },
+    {
+     "id": "name:leslie-pack-kaelbling-dblpkxlesliepackkaelbling",
+     "as_printed": "Leslie Pack Kaelbling"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "physind2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Learning Compositional Neural Programs for Continuous Control",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-pierrot-dblpccixhhdj",
+     "as_printed": "Thomas PIERROT"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Structured Computation and Representation in Deep Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jessica-hamrick-dblpbffxbiif",
+     "as_printed": "Jessica Hamrick"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Deep learning of normal form autoencoders for universal, parameter-dependent dynamics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:manu-kalia-dblpcjexihbi",
+     "as_printed": "Manu Kalia"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Physics-Guided AI for Learning Spatiotemporal Dynamics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rose-yu-dblpbgexhdbe",
+     "as_printed": "Rose Yu"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Frank Noé - PauliNet: Deep Neural Network Solution of the Electronic Schrödinger Equation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:frank-noe-dblpegxgaah",
+     "as_printed": "Frank Noe"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Graph Networks with Spectral Message Passing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kimberly-stachenfeld-dblpebdxgcgj",
+     "as_printed": "Kimberly Stachenfeld"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Inductive Biases for Models and Learning-to-Learn",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:franziska-meier-dblpidxbidg",
+     "as_printed": "Franziska Meier"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Shapley Explanation Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rui-wang-dblpagxccjdyig",
+     "as_printed": "Rui Wang"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Jeanette Bohg - One the Role of Hierarchies for Learning Manipulation Skills",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jeannette-bohg-dblpfcxhdhh",
+     "as_printed": "Jeannette Bohg"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "1 - Real-time Classification from Short Event-Camera Streams using Input-filtering Neural ODEs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:giorgio-giannone-dblpcdcxbibj",
+     "as_printed": "Giorgio Giannone"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "2 - Relevance of Rotationally Equivariant Convolutions for Predicting Molecular Properties",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:benjamin-k-miller",
+     "as_printed": "Benjamin K Miller"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "3 - Improving the trustworthiness of image classification models by utilizing bounding-box annotations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dharma-r-kc",
+     "as_printed": "Dharma R KC"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "4 - Physics-informed Generative Adversarial Networks for Sequence Generation with Limited Data",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chacha-chen-dblpcebxgbah",
+     "as_printed": "Chacha Chen"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "5 - On the Structure of Cyclic Linear Disentangled Representations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matthew-painter-dblpcchxdbji",
+     "as_printed": "Matthew Painter"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "6 - Interpretable Models for Granger Causality Using Self-explaining Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ricards-marcinkevics-dblpcdexiffd",
+     "as_printed": "Ričards Marcinkevičs"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "7 - A Symmetric and Object-Centric World Model for Stochastic Environments",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:patrick-emami-dblpbfdxhhbg",
+     "as_printed": "Patrick Emami"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "8 - Individuality in the hive - Learning to embed lifetime social behavior of honey bees",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:benjamin-wild-dblpbdbxjfaa",
+     "as_printed": "Benjamin Wild"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "9 - Thermodynamic Consistent Neural Networks for Learning Material Interfacial Mechanics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jiaxin-zhang",
+     "as_printed": "Jiaxin Zhang"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "10 - A Trainable Optimal Transport Embedding for Feature Aggregation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:gregoire-mialon-dblpccixjbjb",
+     "as_printed": "Grégoire Mialon"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "11 - A novel approach for semiconductor etching process with inductive biases",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sanghoon-myung-dblpcijxhabd",
+     "as_printed": "Sanghoon Myung"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "12 - Physics-aware, data-driven discovery of slow and stable coarse-grained dynamics for high-dimensional multiscale systems",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sebastian-kaltenbach-dblpchfxdifj",
+     "as_printed": "Sebastian Kaltenbach"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "12 - IV-Posterior: Inverse Value Estimation forInterpretable Policy Certificates",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tatiana-lopez-guevara-dblpcaixajjg",
+     "as_printed": "Tatiana López-Guevara"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:024",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "13 - Gradient-based Optimization for Multi-resource Spatial Coverage",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nitin-kamra-dblpbgjxceci",
+     "as_printed": "Nitin Kamra"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:025",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "14 - Learning Dynamical Systems Requires Rethinking Generalization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rui-wang-dblpagxccjdyig",
+     "as_printed": "Rui Wang"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:026",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "15 - Lie Algebra Convolutional Networks with Automatic Symmetry Extraction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nima-dehmamy-dblpbjixbddi",
+     "as_printed": "Nima Dehmamy"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:027",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "16 - An Image is Worth 16 × 16 Tokens: Visual Priors for Efficient Image Synthesis with Transformers",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:robin-rombach-dblpcgdxjhif",
+     "as_printed": "Robin Rombach"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:028",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "17 - Uncovering How Neural Network Representations Vary with Width and Depth",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thao-nguyen-dblphhxcjcc",
+     "as_printed": "Thao Nguyen"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:029",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "19 - Choice of Representation Matters for Adversarial Robustness",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:amartya-sanyal-dblpcadxiiah",
+     "as_printed": "Amartya Sanyal"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:030",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "20 -SOrT-ing VQA Models : Contrastive Gradient Learning for Improved Consistency",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sameer-dharur-dblpchhxahjf",
+     "as_printed": "Sameer Dharur"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:031",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "21 - Solving Physics Puzzles by Reasoning about Paths",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:augustin-harter-dblpchixhigd",
+     "as_printed": "Augustin Harter"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:032",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "22 - Modelling Advertising Awareness, an Interpretable and Differentiable Approach",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:luz-blaz",
+     "as_printed": "Luz Blaz"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:033",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "23 - Constraining neural networks output by an interpolating loss function with region priors",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hannes-bergkvist-dblpcjjxccda",
+     "as_printed": "Hannes Bergkvist"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:034",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "24 - Deep Context-Aware Novelty Detection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ellen-rushe-dblpcedxgged",
+     "as_printed": "Ellen Rushe"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:035",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "25 - Complex Skill Acquisition through Simple Skill Imitation Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pranay-pasula-dblpchaxjdcb",
+     "as_printed": "Pranay Pasula"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:036",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "26 - Is the Surrogate Model Interpretable?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sangwon-kim",
+     "as_printed": "Sangwon Kim"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:037",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Liwei Chen - Deep Learning Surrogates for Computational Fluid Dynamics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nils-thuerey-dblpecxehi",
+     "as_printed": "Nils Thuerey"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:038",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Hidden Physics Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:maziar-raissi-dblpbhjxcbfe",
+     "as_printed": "Maziar Raissi"
+    }
+   ]
+  },
+  {
+   "id": "physind2020:039",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "physind2020:040",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-lutter-dblpcdexcfcc",
+     "as_printed": "Michael Lutter",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alexander-terenin-dblpbifxbaea",
+     "as_printed": "Alexander Terenin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shirley-ho-dblpbgcxccbi",
+     "as_printed": "Shirley Ho",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lei-wang",
+     "as_printed": "Lei Wang",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

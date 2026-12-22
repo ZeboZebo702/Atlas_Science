@@ -1,0 +1,1223 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sas",
+  "short": "SAS",
+  "name": "Self-Supervised Learning for Speech and Audio Processing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/sas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16153",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:james-r-glass-dblpdhxgfia",
+   "name": "James R. Glass",
+   "aliases": [],
+   "dblp": [
+    "37/6580"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-ning-hsu-dblpbgaxjjcd",
+   "name": "Wei-Ning Hsu",
+   "aliases": [],
+   "dblp": [
+    "160/9923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abdelrahman-mohamed-dblpcixihfj",
+   "name": "Abdelrahman Mohamed",
+   "aliases": [],
+   "dblp": [
+    "28/8759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hung-yi-lee-dblpibxiafg",
+   "name": "Hung-yi Lee",
+   "aliases": [],
+   "dblp": [
+    "81/8056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexei-baevski-dblpcchxddhe",
+   "name": "Alexei Baevski",
+   "aliases": [],
+   "dblp": [
+    "227/3374"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ariya-rastrow-dblpgixhicd",
+   "name": "Ariya Rastrow",
+   "aliases": [],
+   "dblp": [
+    "68/7823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+   "name": "Aäron van den Oord",
+   "aliases": [],
+   "dblp": [
+    "118/3205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-bolte-dblpaaxjahj",
+   "name": "Benjamin Bolte",
+   "aliases": [],
+   "dblp": [
+    "00/9079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-van-niekerk-dblpbgjxjacd",
+   "name": "Benjamin van Niekerk",
+   "aliases": [],
+   "dblp": [
+    "169/9023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-song-dblpcdfxehhj",
+   "name": "Christopher Song",
+   "aliases": [],
+   "dblp": [
+    "235/4779"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chung-cheng-chiu-dblpjjxcage",
+   "name": "Chung-Cheng Chiu",
+   "aliases": [],
+   "dblp": [
+    "99/2064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:da-rong-liu-dblpbjaxhica",
+   "name": "Da-Rong Liu",
+   "aliases": [],
+   "dblp": [
+    "190/7820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-s-park-dblpcdjxgfea",
+   "name": "Daniel S. Park",
+   "aliases": [],
+   "dblp": [
+    "239/6540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-harwath-dblpbcaxhbhh",
+   "name": "David Harwath",
+   "aliases": [],
+   "dblp": [
+    "120/7177"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:denis-filimonov-dblpbexibga",
+   "name": "Denis Filimonov",
+   "aliases": [],
+   "dblp": [
+    "14/8160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuel-dupoux-dblpebxibga",
+   "name": "Emmanuel Dupoux",
+   "aliases": [],
+   "dblp": [
+    "41/8160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evgeny-kharitonov-dblpadxidbg",
+   "name": "Evgeny Kharitonov",
+   "aliases": [],
+   "dblp": [
+    "03/8316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ewan-dunbar-dblpbcixgaje",
+   "name": "Ewan Dunbar",
+   "aliases": [],
+   "dblp": [
+    "128/6094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gene-ping-yang-dblpcdjxfgee",
+   "name": "Gene-Ping Yang",
+   "aliases": [],
+   "dblp": [
+    "239/5644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:herman-kamper-dblpjjxbagei",
+   "name": "Herman Kamper",
+   "aliases": [],
+   "dblp": [
+    "99/10648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-qin-dblpcdgxgaca",
+   "name": "James Qin",
+   "aliases": [],
+   "dblp": [
+    "236/6020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kayode-olaleye-dblpcibxhbfe",
+   "name": "Kayode Olaleye",
+   "aliases": [],
+   "dblp": [
+    "281/7154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luyu-wang-dblpbjdxjcih",
+   "name": "Luyu Wang",
+   "aliases": [],
+   "dblp": [
+    "193/9287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maureen-de-seyssel-dblpcefxaadf",
+   "name": "Maureen de Seyssel",
+   "aliases": [],
+   "dblp": [
+    "245/0035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:morgane-riviere-dblpbeixiijb",
+   "name": "Morgane Rivière",
+   "aliases": [],
+   "dblp": [
+    "148/8891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patricia-roze-dblpchjxdigc",
+   "name": "Patricia Rozé",
+   "aliases": [],
+   "dblp": [
+    "279/3862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quoc-v-le-dblpcjxgbgg",
+   "name": "Quoc V. Le",
+   "aliases": [],
+   "dblp": [
+    "29/6166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravi-teja-gadde-dblpcdaxdgad",
+   "name": "Ravi Teja Gadde",
+   "aliases": [],
+   "dblp": [
+    "230/3603"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruoming-pang-dblpdcxcjea",
+   "name": "Ruoming Pang",
+   "aliases": [],
+   "dblp": [
+    "32/2940"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruslan-salakhutdinov-dblpgcxfiie",
+   "name": "Ruslan Salakhutdinov",
+   "aliases": [],
+   "dblp": [
+    "62/5884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shun-po-chuang-dblpbjaxhcea",
+   "name": "Shun-Po Chuang",
+   "aliases": [],
+   "dblp": [
+    "190/7240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sung-feng-huang-dblpcbhxdafc",
+   "name": "Sung-Feng Huang",
+   "aliases": [],
+   "dblp": [
+    "217/3052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tu-anh-nguyen-dblpdhxbbbcb",
+   "name": "Tu Anh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "37/11121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tyler-miller-dblpcegxabcd",
+   "name": "Tyler Miller",
+   "aliases": [],
+   "dblp": [
+    "246/0123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-han-dblpicxbjbbyc",
+   "name": "Wei Han",
+   "aliases": [],
+   "dblp": [
+    "82/1911-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-hung-hubert-tsai-dblpbfexdhac",
+   "name": "Yao-Hung Hubert Tsai",
+   "aliases": [],
+   "dblp": [
+    "154/3702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-chen-chen-dblpgixbab",
+   "name": "Yi-Chen Chen",
+   "aliases": [],
+   "dblp": [
+    "68/101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yonatan-belinkov-dblpbdgxihaf",
+   "name": "Yonatan Belinkov",
+   "aliases": [],
+   "dblp": [
+    "136/8705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yonghui-wu-dblpcgxcbij",
+   "name": "Yonghui Wu",
+   "aliases": [],
+   "dblp": [
+    "26/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-zhang-dblpfaxghbydd",
+   "name": "Yu Zhang",
+   "aliases": [],
+   "dblp": [
+    "50/671-33"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-an-chung-dblpbgixdadf",
+   "name": "Yu-An Chung",
+   "aliases": [],
+   "dblp": [
+    "168/3035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aswin-sivaraman-dblpcbdxicad",
+   "name": "Aswin Sivaraman",
+   "aliases": [],
+   "dblp": [
+    "213/8203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bhuvana-ramabhadran-dblpdjxbiej",
+   "name": "Bhuvana Ramabhadran",
+   "aliases": [],
+   "dblp": [
+    "39/1849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cheng-i-jeff-lai-dblpccgxcadj",
+   "name": "Cheng-I Jeff Lai",
+   "aliases": [],
+   "dblp": [
+    "226/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dong-yu-dblphbxefjiyb",
+   "name": "Dong Yu",
+   "aliases": [],
+   "dblp": [
+    "71/4598-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:efthymios-tzinis-dblpcabxhagh",
+   "name": "Efthymios Tzinis",
+   "aliases": [],
+   "dblp": [
+    "201/7067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jaesung-huh-dblpcefxejch",
+   "name": "Jaesung Huh",
+   "aliases": [],
+   "dblp": [
+    "245/4927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:junwen-bai-dblpbiixgehj",
+   "name": "Junwen Bai",
+   "aliases": [],
+   "dblp": [
+    "188/6479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:karen-livescu-dblpfbxcege",
+   "name": "Karen Livescu",
+   "aliases": [],
+   "dblp": [
+    "51/2464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:katrin-kirchhhoff",
+   "name": "Katrin Kirchhhoff",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luke-zettlemoyer-dblpcbxghjd",
+   "name": "Luke Zettlemoyer",
+   "aliases": [],
+   "dblp": [
+    "21/6793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-hasegawa-johnson-dblphaxdbig",
+   "name": "Mark Hasegawa-Johnson",
+   "aliases": [],
+   "dblp": [
+    "70/3186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mirco-ravanelli-dblpbdixacie",
+   "name": "Mirco Ravanelli",
+   "aliases": [],
+   "dblp": [
+    "138/0284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:puyuan-peng-dblpciaxdedb",
+   "name": "Puyuan Peng",
+   "aliases": [],
+   "dblp": [
+    "280/3431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shang-wen-li-dblpdfxjcdcyb",
+   "name": "Shang-Wen Li",
+   "aliases": [],
+   "dblp": [
+    "35/9232-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shinji-watanabe-dblpdjxdcefyb",
+   "name": "Shinji Watanabe",
+   "aliases": [],
+   "dblp": [
+    "39/3245-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tara-sainath-dblpeafxcccb",
+   "name": "Tara Sainath",
+   "aliases": [],
+   "dblp": [
+    "405/2221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sas2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Self-supervised Pre-training Reduces Label Permutation Instability of Speech Separation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sung-feng-huang-dblpcbhxdafc",
+     "as_printed": "Sung-Feng Huang"
+    },
+    {
+     "id": "name:shun-po-chuang-dblpbjaxhcea",
+     "as_printed": "Shun-Po Chuang"
+    },
+    {
+     "id": "name:da-rong-liu-dblpbjaxhica",
+     "as_printed": "Da-Rong Liu"
+    },
+    {
+     "id": "name:yi-chen-chen-dblpgixbab",
+     "as_printed": "Yi-Chen Chen"
+    },
+    {
+     "id": "name:gene-ping-yang-dblpcdjxfgee",
+     "as_printed": "Gene-Ping Yang"
+    },
+    {
+     "id": "name:hung-yi-lee-dblpibxiafg",
+     "as_printed": "Hung-yi Lee"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Neural Composition: Learning to Generate from Multiple Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:denis-filimonov-dblpbexibga",
+     "as_printed": "Denis Filimonov"
+    },
+    {
+     "id": "name:ravi-teja-gadde-dblpcdaxdgad",
+     "as_printed": "Ravi Teja Gadde"
+    },
+    {
+     "id": "name:ariya-rastrow-dblpgixhicd",
+     "as_printed": "Ariya Rastrow"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "The Zero Resource Speech Benchmark 2021. Metrics and baselines for unsupervised spoken language modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tu-anh-nguyen-dblpdhxbbbcb",
+     "as_printed": "Tu Anh Nguyen"
+    },
+    {
+     "id": "name:maureen-de-seyssel-dblpcefxaadf",
+     "as_printed": "Maureen de Seyssel"
+    },
+    {
+     "id": "name:patricia-roze-dblpchjxdigc",
+     "as_printed": "Patricia Rozé"
+    },
+    {
+     "id": "name:morgane-riviere-dblpbeixiijb",
+     "as_printed": "Morgane Rivière"
+    },
+    {
+     "id": "name:evgeny-kharitonov-dblpadxidbg",
+     "as_printed": "Evgeny Kharitonov"
+    },
+    {
+     "id": "name:alexei-baevski-dblpcchxddhe",
+     "as_printed": "Alexei Baevski"
+    },
+    {
+     "id": "name:ewan-dunbar-dblpbcixgaje",
+     "as_printed": "Ewan Dunbar"
+    },
+    {
+     "id": "name:emmanuel-dupoux-dblpebxibga",
+     "as_printed": "Emmanuel Dupoux"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Towards Localisation of Keywords in Speech Using Weak Supervision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kayode-olaleye-dblpcibxhbfe",
+     "as_printed": "Kayode Olaleye"
+    },
+    {
+     "id": "name:benjamin-van-niekerk-dblpbgjxjacd",
+     "as_printed": "Benjamin van Niekerk"
+    },
+    {
+     "id": "name:herman-kamper-dblpjjxbagei",
+     "as_printed": "Herman Kamper"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Text-Free Image-to-Speech Synthesis Using Learned Segmental Units",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-ning-hsu-dblpbgaxjjcd",
+     "as_printed": "Wei-Ning Hsu"
+    },
+    {
+     "id": "name:david-harwath-dblpbcaxhbhh",
+     "as_printed": "David Harwath"
+    },
+    {
+     "id": "name:tyler-miller-dblpcegxabcd",
+     "as_printed": "Tyler Miller"
+    },
+    {
+     "id": "name:christopher-song-dblpcdfxehhj",
+     "as_printed": "Christopher Song"
+    },
+    {
+     "id": "name:james-r-glass-dblpdhxgfia",
+     "as_printed": "James R. Glass"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Multi-Format Contrastive Learning of Audio Representations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luyu-wang-dblpbjdxjcih",
+     "as_printed": "Luyu Wang"
+    },
+    {
+     "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+     "as_printed": "Aäron van den Oord"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Similarity Analysis of Self-Supervised Speech Representations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-an-chung-dblpbgixdadf",
+     "as_printed": "Yu-An Chung"
+    },
+    {
+     "id": "name:yonatan-belinkov-dblpbdgxihaf",
+     "as_printed": "Yonatan Belinkov"
+    },
+    {
+     "id": "name:james-r-glass-dblpdhxgfia",
+     "as_printed": "James R. Glass"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Pushing the Limits of Semi-Supervised Learning for Automatic Speech Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-zhang-dblpfaxghbydd",
+     "as_printed": "Yu Zhang"
+    },
+    {
+     "id": "name:james-qin-dblpcdgxgaca",
+     "as_printed": "James Qin"
+    },
+    {
+     "id": "name:daniel-s-park-dblpcdjxgfea",
+     "as_printed": "Daniel S. Park"
+    },
+    {
+     "id": "name:wei-han-dblpicxbjbbyc",
+     "as_printed": "Wei Han"
+    },
+    {
+     "id": "name:chung-cheng-chiu-dblpjjxcage",
+     "as_printed": "Chung-Cheng Chiu"
+    },
+    {
+     "id": "name:ruoming-pang-dblpdcxcjea",
+     "as_printed": "Ruoming Pang"
+    },
+    {
+     "id": "name:quoc-v-le-dblpcjxgbgg",
+     "as_printed": "Quoc V. Le"
+    },
+    {
+     "id": "name:yonghui-wu-dblpcgxcbij",
+     "as_printed": "Yonghui Wu"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "HUBERT: How much can a bad teacher benefit ASR pre-training?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-ning-hsu-dblpbgaxjjcd",
+     "as_printed": "Wei-Ning Hsu"
+    },
+    {
+     "id": "name:yao-hung-hubert-tsai-dblpbfexdhac",
+     "as_printed": "Yao-Hung Hubert Tsai"
+    },
+    {
+     "id": "name:benjamin-bolte-dblpaaxjahj",
+     "as_printed": "Benjamin Bolte"
+    },
+    {
+     "id": "name:ruslan-salakhutdinov-dblpgcxfiie",
+     "as_printed": "Ruslan Salakhutdinov"
+    },
+    {
+     "id": "name:abdelrahman-mohamed-dblpcixihfj",
+     "as_printed": "Abdelrahman Mohamed"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sas2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "A Broad Perspective into Self Supervised Learning for Speech Recognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bhuvana-ramabhadran-dblpdjxbiej",
+     "as_printed": "Bhuvana Ramabhadran"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Multimodal Distant Supervision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mark-hasegawa-johnson-dblphaxdbig",
+     "as_printed": "Mark Hasegawa-Johnson"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Speech Processing with Weak Supervision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dong-yu-dblphbxefjiyb",
+     "as_printed": "Dong Yu"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Underfitting and Uncertainty in Self-Supervised Predictive Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Towards robust self-supervised learning of speech representations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mirco-ravanelli-dblpbdixacie",
+     "as_printed": "Mirco Ravanelli"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Flexible contextualized speech representation learning for diverse downstream tasks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:katrin-kirchhhoff",
+     "as_printed": "Katrin Kirchhhoff"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "De-noising Sequence-to-Sequence Pre-training",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:luke-zettlemoyer-dblpcbxghjd",
+     "as_printed": "Luke Zettlemoyer"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Self-Supervised Learning using Contrastive Mixtures for Personalized Speech Enhancement",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aswin-sivaraman-dblpcbdxicad",
+     "as_printed": "Aswin Sivaraman"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Augmentation adversarial training for self-supervised speaker recognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jaesung-huh-dblpcefxejch",
+     "as_printed": "Jaesung Huh"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Towards Semi-Supervised Semantics Understanding from Speech",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cheng-i-jeff-lai-dblpccgxcadj",
+     "as_printed": "Cheng-I Jeff Lai"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Self-Supervised Audio-Visual Separation of On-Screen Sounds from Unlabeled Videos",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:efthymios-tzinis-dblpcabxhagh",
+     "as_printed": "Efthymios Tzinis"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Representation Learning for Sequence Data with Deep Autoencoding Predictive",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:junwen-bai-dblpbiixgehj",
+     "as_printed": "Junwen Bai"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "A Correspondence Variational Autoencoder for Unsupervised Acoustic Word Embedding",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:puyuan-peng-dblpciaxdedb",
+     "as_printed": "Puyuan Peng"
+    }
+   ]
+  },
+  {
+   "id": "sas2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sas2020:024",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:abdelrahman-mohamed-dblpcixihfj",
+     "as_printed": "Abdelrahman Mohamed",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hung-yi-lee-dblpibxiafg",
+     "as_printed": "Hung-yi Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shinji-watanabe-dblpdjxdcefyb",
+     "as_printed": "Shinji Watanabe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shang-wen-li-dblpdfxjcdcyb",
+     "as_printed": "Shang-Wen Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tara-sainath-dblpeafxcccb",
+     "as_printed": "Tara Sainath",
+     "role": "organizer"
+    },
+    {
+     "id": "name:karen-livescu-dblpfbxcege",
+     "as_printed": "Karen Livescu",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

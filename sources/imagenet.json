@@ -1,0 +1,692 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "imagenet",
+  "short": "ImageNet PPF",
+  "name": "ImageNet: Past, Present, and Future",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/imagenet/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21879",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alex-hanna-dblpcffxeiag",
+   "name": "Alex Hanna",
+   "aliases": [],
+   "dblp": [
+    "255/4806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+   "name": "Alexander Kolesnikov",
+   "aliases": [],
+   "dblp": [
+    "137/6963-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-hendrycks-dblpbicxcfae",
+   "name": "Dan Hendrycks",
+   "aliases": [],
+   "dblp": [
+    "182/2504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emily-denton-dblpbbhxecce",
+   "name": "Emily Denton",
+   "aliases": [],
+   "dblp": [
+    "117/4224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucas-beyer-dblpbcgxehca",
+   "name": "Lucas Beyer",
+   "aliases": [],
+   "dblp": [
+    "126/4720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-russakovsky-dblpfcxgiid",
+   "name": "Olga Russakovsky",
+   "aliases": [],
+   "dblp": [
+    "52/6883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaohua-zhai-dblpggxgdg",
+   "name": "Xiaohua Zhai",
+   "aliases": [],
+   "dblp": [
+    "66/636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+   "name": "Aäron van den Oord",
+   "aliases": [],
+   "dblp": [
+    "118/3205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaiyu-yang-dblpbhhxjchgyb",
+   "name": "Kaiyu Yang",
+   "aliases": [],
+   "dblp": [
+    "177/9276-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-j-henaff-dblpbfgxaadf",
+   "name": "Olivier J. Hénaff",
+   "aliases": [],
+   "dblp": [
+    "156/0035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:becca-roelofs-dblpbefxccce",
+   "name": "Becca Roelofs",
+   "aliases": [],
+   "dblp": [
+    "145/2224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthias-bethge-dblphhxdaaf",
+   "name": "Matthias Bethge",
+   "aliases": [],
+   "dblp": [
+    "77/3005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ross-wightman-dblpcjfxijaf",
+   "name": "Ross Wightman",
+   "aliases": [],
+   "dblp": [
+    "295/8905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shibani-santurkar-dblpbfdxcbeg",
+   "name": "Shibani Santurkar",
+   "aliases": [],
+   "dblp": [
+    "153/2146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vittorio-ferrari-dblpbgxdgai",
+   "name": "Vittorio Ferrari",
+   "aliases": [],
+   "dblp": [
+    "16/3608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:a-sophia-koepke-dblpccdxjifj",
+   "name": "A. Sophia Koepke",
+   "aliases": [],
+   "dblp": [
+    "223/9859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chaitanya-ryali-dblpcdbxhghc",
+   "name": "Chaitanya Ryali",
+   "aliases": [],
+   "dblp": [
+    "231/7672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:diane-larlus-dblpeixeadd",
+   "name": "Diane Larlus",
+   "aliases": [],
+   "dblp": [
+    "48/4033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hugo-touvron-dblpcedxdejc",
+   "name": "Hugo Touvron",
+   "aliases": [],
+   "dblp": [
+    "243/3492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rafael-rezende-dblpbdaxdgeh",
+   "name": "Rafael Rezende",
+   "aliases": [],
+   "dblp": [
+    "130/3647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sangdoo-yun-dblpbcexdaaj",
+   "name": "Sangdoo Yun",
+   "aliases": [],
+   "dblp": [
+    "124/3009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanghyuk-chun-dblpcbdxbajf",
+   "name": "Sanghyuk Chun",
+   "aliases": [],
+   "dblp": [
+    "213/1095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seong-joon-oh-dblpbgixiidf",
+   "name": "Seong Joon Oh",
+   "aliases": [],
+   "dblp": [
+    "168/8835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yixuan-li-dblpbeexgaihyb",
+   "name": "Yixuan Li",
+   "aliases": [],
+   "dblp": [
+    "144/6087-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zeynep-akata-dblpbbhxeidi",
+   "name": "Zeynep Akata",
+   "aliases": [],
+   "dblp": [
+    "117/4838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "imagenet2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Fairness and privacy aspects of ImageNet",
+   "session": "",
+   "people": [
+    {
+     "id": "name:olga-russakovsky-dblpfcxgiid",
+     "as_printed": "Olga Russakovsky"
+    },
+    {
+     "id": "name:kaiyu-yang-dblpbhhxjchgyb",
+     "as_printed": "Kaiyu Yang"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Are we done with ImageNet?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lucas-beyer-dblpbcgxehca",
+     "as_printed": "Lucas Beyer"
+    },
+    {
+     "id": "name:olivier-j-henaff-dblpbfgxaadf",
+     "as_printed": "Olivier J. Hénaff"
+    },
+    {
+     "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+     "as_printed": "Alexander Kolesnikov"
+    },
+    {
+     "id": "name:xiaohua-zhai-dblpggxgdg",
+     "as_printed": "Xiaohua Zhai"
+    },
+    {
+     "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+     "as_printed": "Aäron van den Oord"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Using ImageNet to Measure Robustness and Uncertainty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song"
+    },
+    {
+     "id": "name:dan-hendrycks-dblpbicxcfae",
+     "as_printed": "Dan Hendrycks"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "ImageNets of \"x\": ImageNet's Infrastructural Impact",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emily-denton-dblpbbhxecce",
+     "as_printed": "Emily Denton"
+    },
+    {
+     "id": "name:alex-hanna-dblpcffxeiag",
+     "as_printed": "Alex Hanna"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "imagenet2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "OpenImages: One Dataset for Many Computer Vision Tasks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vittorio-ferrari-dblpbgxdgai",
+     "as_printed": "Vittorio Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Object recognition in machines and brains",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matthias-bethge-dblphhxdaaf",
+     "as_printed": "Matthias Bethge"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "ResNet strikes back: An improved training procedure in timm",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hugo-touvron-dblpcedxdejc",
+     "as_printed": "Hugo Touvron"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Is ImageNet Solved? Evaluating Machine Accuracy",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:becca-roelofs-dblpbefxccce",
+     "as_printed": "Becca Roelofs"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "From ImageNet to Image Classification",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shibani-santurkar-dblpbfdxcbeg",
+     "as_printed": "Shibani Santurkar"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Uncovering the Deep Unknowns of ImageNet Model: Challenges and Opportunties",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yixuan-li-dblpbeexgaihyb",
+     "as_printed": "Yixuan Li"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "ImageNet models from the trenches",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ross-wightman-dblpcjfxijaf",
+     "as_printed": "Ross Wightman"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Learning Background Invariance Improves Generalization and Robustness in Self Supervised Learning on ImageNet and Beyond",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chaitanya-ryali-dblpcdbxhghc",
+     "as_printed": "Chaitanya Ryali"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "The future of ImageNet",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matthias-bethge-dblphhxdaaf",
+     "as_printed": "Matthias Bethge"
+    },
+    {
+     "id": "name:vittorio-ferrari-dblpbgxdgai",
+     "as_printed": "Vittorio Ferrari"
+    },
+    {
+     "id": "name:olga-russakovsky-dblpfcxgiid",
+     "as_printed": "Olga Russakovsky"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Did we solve ImageNet?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shibani-santurkar-dblpbfdxcbeg",
+     "as_printed": "Shibani Santurkar"
+    },
+    {
+     "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+     "as_printed": "Alexander Kolesnikov"
+    },
+    {
+     "id": "name:becca-roelofs-dblpbefxccce",
+     "as_printed": "Becca Roelofs"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Perspectives on ImageNet",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song"
+    },
+    {
+     "id": "name:ross-wightman-dblpcjfxijaf",
+     "as_printed": "Ross Wightman"
+    },
+    {
+     "id": "name:dan-hendrycks-dblpbicxcfae",
+     "as_printed": "Dan Hendrycks"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "ImageNets of \"x\": ImageNet's Infrastructural Impact",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:emily-denton-dblpbbhxecce",
+     "as_printed": "Emily Denton"
+    },
+    {
+     "id": "name:alex-hanna-dblpcffxeiag",
+     "as_printed": "Alex Hanna"
+    }
+   ]
+  },
+  {
+   "id": "imagenet2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "imagenet2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zeynep-akata-dblpbbhxeidi",
+     "as_printed": "Zeynep Akata",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lucas-beyer-dblpbcgxehca",
+     "as_printed": "Lucas Beyer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sanghyuk-chun-dblpcbdxbajf",
+     "as_printed": "Sanghyuk Chun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:a-sophia-koepke-dblpccdxjifj",
+     "as_printed": "A. Sophia Koepke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:diane-larlus-dblpeixeadd",
+     "as_printed": "Diane Larlus",
+     "role": "organizer"
+    },
+    {
+     "id": "name:seong-joon-oh-dblpbgixiidf",
+     "as_printed": "Seong Joon Oh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rafael-rezende-dblpbdaxdgeh",
+     "as_printed": "Rafael Rezende",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sangdoo-yun-dblpbcexdaaj",
+     "as_printed": "Sangdoo Yun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiaohua-zhai-dblpggxgdg",
+     "as_printed": "Xiaohua Zhai",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

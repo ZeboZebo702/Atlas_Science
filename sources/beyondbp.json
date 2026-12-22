@@ -1,0 +1,762 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "beyondbp",
+  "short": "Beyond Backpropagation",
+  "name": "Beyond Backpropagation: Novel Ideas for Training Neural Architectures",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/beyondbp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16108",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alex-beatson-dblpbfhxgffj",
+   "name": "Alex Beatson",
+   "aliases": [],
+   "dblp": [
+    "157/6559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-lewandowski-dblpchjxdbde",
+   "name": "Alex Lewandowski",
+   "aliases": [],
+   "dblp": [
+    "279/3134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deniz-oktay-dblpbjbxegfe",
+   "name": "Deniz Oktay",
+   "aliases": [],
+   "dblp": [
+    "191/4654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florent-krzakala-dblpcfxbcic",
+   "name": "Florent Krzakala",
+   "aliases": [],
+   "dblp": [
+    "25/1282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iacopo-poli-dblpccaxeccj",
+   "name": "Iacopo Poli",
+   "aliases": [],
+   "dblp": [
+    "220/4229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julien-launay-dblpcecxjcje",
+   "name": "Julien Launay",
+   "aliases": [],
+   "dblp": [
+    "242/9294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-daudet-dblpeixgjef",
+   "name": "Laurent Daudet",
+   "aliases": [],
+   "dblp": [
+    "48/6945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-mcgreivy-dblpchaxifha",
+   "name": "Nick McGreivy",
+   "aliases": [],
+   "dblp": [
+    "270/8570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-adams-dblpdcxjaj",
+   "name": "Ryan Adams",
+   "aliases": [],
+   "dblp": [
+    "32/909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:varun-ranganathan-dblpcbfxdjih",
+   "name": "Varun Ranganathan",
+   "aliases": [],
+   "dblp": [
+    "215/3987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-choromanska-dblpffxbbdfc",
+   "name": "Anna Choromanska",
+   "aliases": [],
+   "dblp": [
+    "55/11352"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mateusz-malinowski-dblpbaxdefb",
+   "name": "Mateusz Malinowski",
+   "aliases": [],
+   "dblp": [
+    "10/3451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yanping-huang-dblpaaxbabae",
+   "name": "Yanping Huang",
+   "aliases": [],
+   "dblp": [
+    "00/10104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sindy-lowe-dblpccdxehea",
+   "name": "Sindy Löwe",
+   "aliases": [],
+   "dblp": [
+    "223/4740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:viorica-patraucean-dblpcbxigbi",
+   "name": "Viorica Patraucean",
+   "aliases": [],
+   "dblp": [
+    "21/8618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bas-veeling-dblpcccxbjae",
+   "name": "Bas Veeling",
+   "aliases": [],
+   "dblp": [
+    "222/1904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cristina-savin-dblpcdxbaicj",
+   "name": "Cristina Savin",
+   "aliases": [],
+   "dblp": [
+    "23/10829"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danielle-s-bassett-dblpgixbahef",
+   "name": "Danielle S Bassett",
+   "aliases": [],
+   "dblp": [
+    "68/10745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-duvenaud-dblpigxjdia",
+   "name": "David Duvenaud",
+   "aliases": [],
+   "dblp": [
+    "86/9380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:karl-friston-dblpjcxiei",
+   "name": "Karl Friston",
+   "aliases": [],
+   "dblp": [
+    "92/848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:olivier-teytaud-dblpfdxcfie",
+   "name": "Olivier Teytaud",
+   "aliases": [],
+   "dblp": [
+    "53/2584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:grzegorz-swirszcz-dblpfexgdeb",
+   "name": "Grzegorz Swirszcz",
+   "aliases": [],
+   "dblp": [
+    "54/6341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-gori-dblpgxmarcogori",
+   "name": "Marco Gori",
+   "aliases": [],
+   "dblp": [
+    "g/MarcoGori"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nemanja-rakicevic-dblpbhcxhjcd",
+   "name": "Nemanja Rakicevic",
+   "aliases": [],
+   "dblp": [
+    "172/7923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "beyondbp2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Orals 1.1: Randomized Automatic Differentiation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:deniz-oktay-dblpbjbxegfe",
+     "as_printed": "Deniz Oktay"
+    },
+    {
+     "id": "name:nick-mcgreivy-dblpchaxifha",
+     "as_printed": "Nick McGreivy"
+    },
+    {
+     "id": "name:alex-beatson-dblpbfhxgffj",
+     "as_printed": "Alex Beatson"
+    },
+    {
+     "id": "name:ryan-adams-dblpdcxjaj",
+     "as_printed": "Ryan Adams"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Orals 1.2: ZORB: A Derivative-Free Backpropagation Algorithm for Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:varun-ranganathan-dblpcbfxdjih",
+     "as_printed": "Varun Ranganathan"
+    },
+    {
+     "id": "name:alex-lewandowski-dblpchjxdbde",
+     "as_printed": "Alex Lewandowski"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Orals 2.2: Hardware Beyond Backpropagation: a Photonic Co-Processor for Direct Feedback Alignmen",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julien-launay-dblpcecxjcje",
+     "as_printed": "Julien Launay"
+    },
+    {
+     "id": "name:iacopo-poli-dblpccaxeccj",
+     "as_printed": "Iacopo Poli"
+    },
+    {
+     "id": "name:laurent-daudet-dblpeixgjef",
+     "as_printed": "Laurent Daudet"
+    },
+    {
+     "id": "name:florent-krzakala-dblpcfxbcic",
+     "as_printed": "Florent Krzakala"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "beyondbp2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Bastiaan Veeling",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bas-veeling-dblpcccxbjae",
+     "as_printed": "Bas Veeling"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:olivier-teytaud-dblpfdxcfie",
+     "as_printed": "Olivier Teytaud"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:karl-friston-dblpjcxiei",
+     "as_printed": "Karl Friston"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Danielle Bassett",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danielle-s-bassett-dblpgixbahef",
+     "as_printed": "Danielle S Bassett"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:david-duvenaud-dblpigxjdia",
+     "as_printed": "David Duvenaud"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cristina-savin-dblpcdxbaicj",
+     "as_printed": "Cristina Savin"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Bastiaan Veeling",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mateusz-malinowski-dblpbaxdefb",
+     "as_printed": "Mateusz Malinowski"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Olivier Teytaud",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sindy-lowe-dblpccdxehea",
+     "as_printed": "Sindy Löwe"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Karl Friston",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mateusz-malinowski-dblpbaxdefb",
+     "as_printed": "Mateusz Malinowski"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Yoshua Bengio",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anna-choromanska-dblpffxbbdfc",
+     "as_printed": "Anna Choromanska"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Danielle Bassett",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anna-choromanska-dblpffxbbdfc",
+     "as_printed": "Anna Choromanska"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Oral 1.1 and Oral 1.2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:viorica-patraucean-dblpcbxigbi",
+     "as_printed": "Viorica Patraucean"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Oral 2.1 and Oral 2.2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:viorica-patraucean-dblpcbxigbi",
+     "as_printed": "Viorica Patraucean"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Orals 2.1: Policy Manifold Search for Improving Diversity-based Neuroevolution",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nemanja-rakicevic-dblpbhcxhjcd",
+     "as_printed": "Nemanja Rakicevic"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: David Duvenaud",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yanping-huang-dblpaaxbabae",
+     "as_printed": "Yanping Huang"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Introduction: Cristina Savin",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yanping-huang-dblpaaxbabae",
+     "as_printed": "Yanping Huang"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion 1",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bas-veeling-dblpcccxbjae",
+     "as_printed": "Bas Veeling"
+    },
+    {
+     "id": "name:olivier-teytaud-dblpfdxcfie",
+     "as_printed": "Olivier Teytaud"
+    },
+    {
+     "id": "name:karl-friston-dblpjcxiei",
+     "as_printed": "Karl Friston"
+    },
+    {
+     "id": "name:sindy-lowe-dblpccdxehea",
+     "as_printed": "Sindy Löwe"
+    },
+    {
+     "id": "name:mateusz-malinowski-dblpbaxdefb",
+     "as_printed": "Mateusz Malinowski"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion 2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danielle-s-bassett-dblpgixbahef",
+     "as_printed": "Danielle S Bassett"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio"
+    },
+    {
+     "id": "name:cristina-savin-dblpcdxbaicj",
+     "as_printed": "Cristina Savin"
+    },
+    {
+     "id": "name:david-duvenaud-dblpigxjdia",
+     "as_printed": "David Duvenaud"
+    },
+    {
+     "id": "name:anna-choromanska-dblpffxbbdfc",
+     "as_printed": "Anna Choromanska"
+    },
+    {
+     "id": "name:yanping-huang-dblpaaxbabae",
+     "as_printed": "Yanping Huang"
+    }
+   ]
+  },
+  {
+   "id": "beyondbp2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "beyondbp2020:024",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mateusz-malinowski-dblpbaxdefb",
+     "as_printed": "Mateusz Malinowski",
+     "role": "organizer"
+    },
+    {
+     "id": "name:grzegorz-swirszcz-dblpfexgdeb",
+     "as_printed": "Grzegorz Swirszcz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:viorica-patraucean-dblpcbxigbi",
+     "as_printed": "Viorica Patraucean",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-gori-dblpgxmarcogori",
+     "as_printed": "Marco Gori",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yanping-huang-dblpaaxbabae",
+     "as_printed": "Yanping Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sindy-lowe-dblpccdxehea",
+     "as_printed": "Sindy Löwe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-choromanska-dblpffxbbdfc",
+     "as_printed": "Anna Choromanska",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

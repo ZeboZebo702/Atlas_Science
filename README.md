@@ -26,6 +26,9 @@ one person can be followed **across conferences**, and co-author links can be se
 | CVPR: IEEE/CVF Conference on Computer Vision and Pattern Recognition (1983-2026) | [site](https://atlas-science.github.io/CVPR_atlas/) · [repository](https://github.com/ATLAS-science/CVPR_atlas) |
 | 198 workshops held only with CVPR (2003-2026) | [list](https://github.com/ATLAS-science/CVPR_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/CVPR_atlas) (a folder for each) |
 | 114 workshops held with CVPR and also with other conferences (2003-2026) | [list](https://atlas-science.github.io/CV-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/CV-Workshops_atlas) (a folder for each) |
+| NeurIPS: Conference on Neural Information Processing Systems (NIPS until 2017; 1987-2026) | [site](https://atlas-science.github.io/NeurIPS_atlas/) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) |
+| 205 workshops held only with NeurIPS (1998-2026) | [list](https://github.com/ATLAS-science/NeurIPS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) (a folder for each) |
+| 50 workshops held with NeurIPS and also with other conferences (2007-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
 
 ## What you see
 
@@ -47,9 +50,11 @@ one person can be followed **across conferences**, and co-author links can be se
   them**. These conferences stand next to each other and meet only there, in their common workshops.
   ROSS met with SC (2020-2026), HPDC (2015-2019) and ICS (2011-2014): it lies where the three galaxies meet. When a new
   conference shares workshops with one on the map, they are moved together (`tools/together.py`).
-- **Galaxies are not round.** Each one is a smooth oval that follows its inner part, the biggest group of co-authors.
+- **Galaxies have different shapes.** Most are not round: each one is a smooth oval that follows its inner part, the biggest group of co-authors.
   Conferences with common workshops are longer and thinner: they lie side by side like the petals of a flower, with
   their common workshops in a row between them. The other workshops of a conference lie evenly around its middle.
+  A conference without common workshops that joins the map from now on may be round, oval or roundish with several
+  bulges, as its people lie (`free_shape` in `tools/together.py`); its people are then spread more evenly.
 - **Two conferences held together** that share an event **touch each other**, and the shared event lies
   **where they touch, half in each**: the DSD and SEAA galaxies touch, and the Work in Progress session
   of both (its meetings are marked `host: dsd seaa`) lies half in DSD and half in SEAA.
@@ -72,7 +77,7 @@ one person can be followed **across conferences**, and co-author links can be se
   upcoming meetings); a list opens with a click.
 - "Colour: conference" with **up to 8 ticked conferences**: each ticked conference has its own colour (its galaxy
   and its people), and the legend lists exactly them; people of several ticked conferences are drawn in the text colour.
-- With **more than 8 ticked**, the colours are those of **topics** (11 topics, listed in
+- With **more than 8 ticked**, the colours are those of **topics** (12 topics, listed in
   [`data/topics.yaml`](data/topics.yaml) with the words that find them in a paper title): a person has the colour
   of his or her main topic, a galaxy the mix of the colours of its topics in the shares of its papers (FPL: mostly
   the FPGA colour, a quarter of "architecture"). Grey: no topic found. Hovering over a person shows the topics:

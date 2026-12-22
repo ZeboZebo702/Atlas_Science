@@ -1,0 +1,794 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "medgt",
+  "short": "Med Datasets",
+  "name": "Machine Learning from Ground Truth: New Medical Imaging Datasets for Unsolved Medical Problems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/medgt/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21851",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:katy-haynes",
+   "name": "Katy Haynes",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emma-pierson-dblpbfjxafhc",
+   "name": "Emma Pierson",
+   "aliases": [],
+   "dblp": [
+    "159/0572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marzyeh-ghassemi-dblpbefxgfgd",
+   "name": "Marzyeh Ghassemi",
+   "aliases": [],
+   "dblp": [
+    "145/6563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-lungren-dblpcajxjhdc",
+   "name": "Matthew Lungren",
+   "aliases": [],
+   "dblp": [
+    "209/9732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sendhil-mullainathan-dblpcfxbgj",
+   "name": "Sendhil Mullainathan",
+   "aliases": [],
+   "dblp": [
+    "25/169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziad-obermeyer-dblpcbbxhjcg",
+   "name": "Ziad Obermeyer",
+   "aliases": [],
+   "dblp": [
+    "211/7926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aneesh-p-chopra",
+   "name": "Aneesh P Chopra",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ari-robicsek-dblpcdjxageh",
+   "name": "Ari Robicsek",
+   "aliases": [],
+   "dblp": [
+    "239/0647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bin-yu-dblpchxbbgyb",
+   "name": "Bin Yu",
+   "aliases": [],
+   "dblp": [
+    "27/116-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chintan-ghate-dblpdbixbbcc",
+   "name": "Chintan Ghate",
+   "aliases": [],
+   "dblp": [
+    "318/1122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christina-chen-dblpchixcieh",
+   "name": "Christina Chen",
+   "aliases": [],
+   "dblp": [
+    "278/2847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-gedon-dblpcfdxgcbj",
+   "name": "Daniel Gedon",
+   "aliases": [],
+   "dblp": [
+    "253/6219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-yang-dblpacxbbbhi",
+   "name": "Daniel Yang",
+   "aliases": [],
+   "dblp": [
+    "02/11178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diana-mincu-dblpchixcgff",
+   "name": "Diana Mincu",
+   "aliases": [],
+   "dblp": [
+    "278/2655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elaine-nsoesie",
+   "name": "Elaine Nsoesie",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-schmidt",
+   "name": "Eric Schmidt",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-topol-dblpebixcjdj",
+   "name": "Eric Topol",
+   "aliases": [],
+   "dblp": [
+    "418/2939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fletcher-lee-hartsell-dblpdbixbbac",
+   "name": "Fletcher Lee Hartsell",
+   "aliases": [],
+   "dblp": [
+    "318/1102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jennifer-chayes-dblpcxjennifertchayes",
+   "name": "Jennifer Chayes",
+   "aliases": [],
+   "dblp": [
+    "c/JenniferTChayes"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jessica-schrouff-dblpjgxjeej",
+   "name": "Jessica Schrouff",
+   "aliases": [],
+   "dblp": [
+    "96/9449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judy-wawira",
+   "name": "Judy Wawira",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katherine-a-heller-dblpdcxeead",
+   "name": "Katherine A. Heller",
+   "aliases": [],
+   "dblp": [
+    "32/4403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katherine-baicker",
+   "name": "Katherine Baicker",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-g-volpp-dblpcdjxaijb",
+   "name": "Kevin G Volpp",
+   "aliases": [],
+   "dblp": [
+    "239/0891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lev-proleev-dblpdbixbcid",
+   "name": "Lev Proleev",
+   "aliases": [],
+   "dblp": [
+    "318/1283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalie-harris-dblpdabxcfdc",
+   "name": "Natalie Harris",
+   "aliases": [],
+   "dblp": [
+    "301/2532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:negar-rostamzadeh-dblpbcgxajic",
+   "name": "Negar Rostamzadeh",
+   "aliases": [],
+   "dblp": [
+    "126/0982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nenad-tomasev-dblpiaxbece",
+   "name": "Nenad Tomasev",
+   "aliases": [],
+   "dblp": [
+    "80/1424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:regina-barzilay-dblpbxreginabarzilay",
+   "name": "Regina Barzilay",
+   "aliases": [],
+   "dblp": [
+    "b/ReginaBarzilay"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roxana-daneshjou-dblpegxjhia",
+   "name": "Roxana Daneshjou",
+   "aliases": [],
+   "dblp": [
+    "46/9780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sabri-boughorbel-dblpifxdia",
+   "name": "Sabri Boughorbel",
+   "aliases": [],
+   "dblp": [
+    "85/380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharmita-dey-dblpcegxbaeh",
+   "name": "Sharmita Dey",
+   "aliases": [],
+   "dblp": [
+    "246/1047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subhrajit-roy-dblphdxiicj",
+   "name": "Subhrajit Roy",
+   "aliases": [],
+   "dblp": [
+    "73/8829"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:testmatt-testmcdermott",
+   "name": "TestMatt TestMcDermott",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aakanksha-rana-dblpbfdxjafh",
+   "name": "Aakanksha Rana",
+   "aliases": [],
+   "dblp": [
+    "153/9057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:allen-ding-dblpidxfjca",
+   "name": "Allen Ding",
+   "aliases": [],
+   "dblp": [
+    "83/5920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-risley-dblpchexbceg",
+   "name": "Josh Risley",
+   "aliases": [],
+   "dblp": [
+    "274/1246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-mcdermott-dblpcbixgjie",
+   "name": "Matthew McDermott",
+   "aliases": [],
+   "dblp": [
+    "218/6984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "medgt2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Machine learning from ground truth: introductory remarks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ziad-obermeyer-dblpcbbxhjcg",
+     "as_printed": "Ziad Obermeyer"
+    },
+    {
+     "id": "name:sendhil-mullainathan-dblpcfxbgj",
+     "as_printed": "Sendhil Mullainathan"
+    },
+    {
+     "id": "name:katy-haynes",
+     "as_printed": "Katy Haynes"
+    },
+    {
+     "id": "name:eric-schmidt",
+     "as_printed": "Eric Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "What are “meaningful” ML datasets and the opportunities and challenges in creating them?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:judy-wawira",
+     "as_printed": "Judy Wawira"
+    },
+    {
+     "id": "name:matthew-lungren-dblpcajxjhdc",
+     "as_printed": "Matthew Lungren"
+    },
+    {
+     "id": "name:elaine-nsoesie",
+     "as_printed": "Elaine Nsoesie"
+    },
+    {
+     "id": "name:ari-robicsek-dblpcdjxageh",
+     "as_printed": "Ari Robicsek"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "new datasets and research finalists",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roxana-daneshjou-dblpegxjhia",
+     "as_printed": "Roxana Daneshjou"
+    },
+    {
+     "id": "name:sharmita-dey-dblpcegxbaeh",
+     "as_printed": "Sharmita Dey"
+    },
+    {
+     "id": "name:sabri-boughorbel-dblpifxdia",
+     "as_printed": "Sabri Boughorbel"
+    },
+    {
+     "id": "name:testmatt-testmcdermott",
+     "as_printed": "TestMatt TestMcDermott"
+    },
+    {
+     "id": "name:daniel-gedon-dblpcfdxgcbj",
+     "as_printed": "Daniel Gedon"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A conversation around medical mysteries, featuring Kevin Volpp &",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-g-volpp-dblpcdjxaijb",
+     "as_printed": "Kevin G Volpp"
+    },
+    {
+     "id": "name:eric-topol-dblpebixcjdj",
+     "as_printed": "Eric Topol"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Data science for healthcare in academia and government",
+   "session": "",
+   "people": [
+    {
+     "id": "name:katherine-baicker",
+     "as_printed": "Katherine Baicker"
+    },
+    {
+     "id": "name:jennifer-chayes-dblpcxjennifertchayes",
+     "as_printed": "Jennifer Chayes"
+    },
+    {
+     "id": "name:aneesh-p-chopra",
+     "as_printed": "Aneesh P Chopra"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Data Opportunities: unsolved medical problems and where new data can help",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bin-yu-dblpchxbbgyb",
+     "as_printed": "Bin Yu"
+    },
+    {
+     "id": "name:regina-barzilay-dblpbxreginabarzilay",
+     "as_printed": "Regina Barzilay"
+    },
+    {
+     "id": "name:marzyeh-ghassemi-dblpbefxgfgd",
+     "as_printed": "Marzyeh Ghassemi"
+    },
+    {
+     "id": "name:emma-pierson-dblpbfjxafhc",
+     "as_printed": "Emma Pierson"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Disability prediction in multiple sclerosis using performance outcome measures and demographic data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:subhrajit-roy-dblphdxiicj",
+     "as_printed": "Subhrajit Roy"
+    },
+    {
+     "id": "name:diana-mincu-dblpchixcgff",
+     "as_printed": "Diana Mincu"
+    },
+    {
+     "id": "name:lev-proleev-dblpdbixbcid",
+     "as_printed": "Lev Proleev"
+    },
+    {
+     "id": "name:negar-rostamzadeh-dblpbcgxajic",
+     "as_printed": "Negar Rostamzadeh"
+    },
+    {
+     "id": "name:chintan-ghate-dblpdbixbbcc",
+     "as_printed": "Chintan Ghate"
+    },
+    {
+     "id": "name:natalie-harris-dblpdabxcfdc",
+     "as_printed": "Natalie Harris"
+    },
+    {
+     "id": "name:christina-chen-dblpchixcieh",
+     "as_printed": "Christina Chen"
+    },
+    {
+     "id": "name:jessica-schrouff-dblpjgxjeej",
+     "as_printed": "Jessica Schrouff"
+    },
+    {
+     "id": "name:nenad-tomasev-dblpiaxbece",
+     "as_printed": "Nenad Tomasev"
+    },
+    {
+     "id": "name:fletcher-lee-hartsell-dblpdbixbbac",
+     "as_printed": "Fletcher Lee Hartsell"
+    },
+    {
+     "id": "name:katherine-a-heller-dblpdcxeead",
+     "as_printed": "Katherine A. Heller"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "What problems get funded in computational medicine?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-yang-dblpacxbbbhi",
+     "as_printed": "Daniel Yang"
+    },
+    {
+     "id": "name:katy-haynes",
+     "as_printed": "Katy Haynes"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "medgt2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Pain Prediction in Neurological Spine Disease Patient Using Digital Phenotyping",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aakanksha-rana-dblpbfdxjafh",
+     "as_printed": "Aakanksha Rana"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Assessing Changes in BNP from Chest Radiographs using Convolutional Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:allen-ding-dblpidxfjca",
+     "as_printed": "Allen Ding"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Nightingale Open Science platform launch and video demonstration",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:josh-risley-dblpchexbceg",
+     "as_printed": "Josh Risley"
+    }
+   ]
+  },
+  {
+   "id": "medgt2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "medgt2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:katy-haynes",
+     "as_printed": "Katy Haynes",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ziad-obermeyer-dblpcbbxhjcg",
+     "as_printed": "Ziad Obermeyer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:emma-pierson-dblpbfjxafhc",
+     "as_printed": "Emma Pierson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marzyeh-ghassemi-dblpbefxgfgd",
+     "as_printed": "Marzyeh Ghassemi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-lungren-dblpcajxjhdc",
+     "as_printed": "Matthew Lungren",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sendhil-mullainathan-dblpcfxbgj",
+     "as_printed": "Sendhil Mullainathan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-mcdermott-dblpcbixgjie",
+     "as_printed": "Matthew McDermott",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

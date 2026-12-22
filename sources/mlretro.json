@@ -1,0 +1,588 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mlretro",
+  "short": "ML Retrospectives",
+  "name": "ML Retrospectives, Surveys and Meta-Analyses",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/mlretro/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "December 8-14, 2019",
+   "place": "Vancouver, Canada",
+   "web": "https://neurips.cc/Conferences/2019/Schedule?showEvent=13190",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16143",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:abhishek-gupta",
+   "name": "Abhishek Gupta",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jessica-forde-dblpcdjxiejg",
+   "name": "Jessica Forde",
+   "aliases": [],
+   "dblp": [
+    "239/8496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joelle-pineau-dblppxjoellepineau",
+   "name": "Joelle Pineau",
+   "aliases": [],
+   "dblp": [
+    "p/JoellePineau"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kilian-weinberger-dblpiixeiab",
+   "name": "Kilian Weinberger",
+   "aliases": [],
+   "dblp": [
+    "88/4801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maria-de-arteaga-dblpbfaxfbee",
+   "name": "Maria De-Arteaga",
+   "aliases": [],
+   "dblp": [
+    "150/5144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-henderson-dblphxpeterhendersonc",
+   "name": "Peter Henderson",
+   "aliases": [],
+   "dblp": [
+    "h/PeterHenderson2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ryan-lowe-dblpbccxdfgd",
+   "name": "Ryan Lowe",
+   "aliases": [],
+   "dblp": [
+    "122/3563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shibani-santurkar-dblpbfdxcbeg",
+   "name": "Shibani Santurkar",
+   "aliases": [],
+   "dblp": [
+    "153/2146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chhavi-yadav-dblpcebxjeed",
+   "name": "Chhavi Yadav",
+   "aliases": [],
+   "dblp": [
+    "241/9443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deborah-raji-dblpceaxedbj",
+   "name": "Deborah Raji",
+   "aliases": [],
+   "dblp": [
+    "240/4319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jesse-dodge-dblpejxbbecf",
+   "name": "Jesse Dodge",
+   "aliases": [],
+   "dblp": [
+    "49/11425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joel-lehman-dblpehxicif",
+   "name": "Joel Lehman",
+   "aliases": [],
+   "dblp": [
+    "47/8285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-frankle-dblpbgjxjhhg",
+   "name": "Jonathan Frankle",
+   "aliases": [],
+   "dblp": [
+    "169/9776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kanika-madan-dblpcccxhbad",
+   "name": "Kanika Madan",
+   "aliases": [],
+   "dblp": [
+    "222/7103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koustuv-sinha-dblpcbaxaija",
+   "name": "Koustuv Sinha",
+   "aliases": [],
+   "dblp": [
+    "210/0890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lana-sinapayen-dblpbhdxgdfi",
+   "name": "Lana Sinapayen",
+   "aliases": [],
+   "dblp": [
+    "173/6358"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mayoore-jaiswal-dblpbfjxjjfj",
+   "name": "Mayoore Jaiswal",
+   "aliases": [],
+   "dblp": [
+    "159/9959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michela-paganini-dblpcbaxcgaj",
+   "name": "Michela Paganini",
+   "aliases": [],
+   "dblp": [
+    "210/2609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prabhu-pradhan-dblpcedxfhda",
+   "name": "Prabhu Pradhan",
+   "aliases": [],
+   "dblp": [
+    "243/5730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:reza-shokri-dblpcaxdbab",
+   "name": "Reza Shokri",
+   "aliases": [],
+   "dblp": [
+    "20/3101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shagun-sodhani-dblpbhdxfbbb",
+   "name": "Shagun Sodhani",
+   "aliases": [],
+   "dblp": [
+    "173/5111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shakir-mohamed-dblpadxgagd",
+   "name": "Shakir Mohamed",
+   "aliases": [],
+   "dblp": [
+    "03/6063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xavier-bouthillier-dblpbdhxibca",
+   "name": "Xavier Bouthillier",
+   "aliases": [],
+   "dblp": [
+    "137/8120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mlretro2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mlretro2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ryan-lowe-dblpbccxdfgd",
+     "as_printed": "Ryan Lowe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joelle-pineau-dblppxjoellepineau",
+     "as_printed": "Joelle Pineau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michela-paganini-dblpcbaxcgaj",
+     "as_printed": "Michela Paganini",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jessica-forde-dblpcdjxiejg",
+     "as_printed": "Jessica Forde",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shagun-sodhani-dblpbhdxfbbb",
+     "as_printed": "Shagun Sodhani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abhishek-gupta",
+     "as_printed": "Abhishek Gupta",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joel-lehman-dblpehxicif",
+     "as_printed": "Joel Lehman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peter-henderson-dblphxpeterhendersonc",
+     "as_printed": "Peter Henderson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kanika-madan-dblpcccxhbad",
+     "as_printed": "Kanika Madan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:koustuv-sinha-dblpcbaxaija",
+     "as_printed": "Koustuv Sinha",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xavier-bouthillier-dblpbdhxibca",
+     "as_printed": "Xavier Bouthillier",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mlretro2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shakir-mohamed-dblpadxgagd",
+     "as_printed": "Shakir Mohamed"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kilian-weinberger-dblpiixeiab",
+     "as_printed": "Kilian Weinberger"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Maria De-Artega",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:maria-de-arteaga-dblpbfaxfbee",
+     "as_printed": "Maria De-Arteaga"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shibani-santurkar-dblpbfdxcbeg",
+     "as_printed": "Shibani Santurkar"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lana-sinapayen-dblpbhdxgdfi",
+     "as_printed": "Lana Sinapayen"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:reza-shokri-dblpcaxdbab",
+     "as_printed": "Reza Shokri"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:007",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kilian-weinberger-dblpiixeiab",
+     "as_printed": "Kilian Weinberger"
+    },
+    {
+     "id": "name:maria-de-arteaga-dblpbfaxfbee",
+     "as_printed": "Maria De-Arteaga"
+    },
+    {
+     "id": "name:shibani-santurkar-dblpbfdxcbeg",
+     "as_printed": "Shibani Santurkar"
+    },
+    {
+     "id": "name:jonathan-frankle-dblpbgjxjhhg",
+     "as_printed": "Jonathan Frankle"
+    },
+    {
+     "id": "name:deborah-raji-dblpceaxedbj",
+     "as_printed": "Deborah Raji"
+    }
+   ]
+  },
+  {
+   "id": "mlretro2020:008",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mlretro2020:009",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chhavi-yadav-dblpcebxjeed",
+     "as_printed": "Chhavi Yadav",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prabhu-pradhan-dblpcedxfhda",
+     "as_printed": "Prabhu Pradhan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jesse-dodge-dblpejxbbecf",
+     "as_printed": "Jesse Dodge",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mayoore-jaiswal-dblpbfjxjjfj",
+     "as_printed": "Mayoore Jaiswal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peter-henderson-dblphxpeterhendersonc",
+     "as_printed": "Peter Henderson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abhishek-gupta",
+     "as_printed": "Abhishek Gupta",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ryan-lowe-dblpbccxdfgd",
+     "as_printed": "Ryan Lowe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jessica-forde-dblpcdjxiejg",
+     "as_printed": "Jessica Forde",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joelle-pineau-dblppxjoellepineau",
+     "as_printed": "Joelle Pineau",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

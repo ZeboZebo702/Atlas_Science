@@ -1,0 +1,912 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "web3",
+  "short": "Web3 ML",
+  "name": "Decentralization and Trustworthy Machine Learning in Web3",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/web3/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "November 28 - December 9, 2022",
+   "place": "New Orleans, LA, USA, and online",
+   "web": "https://neurips.cc/virtual/2022/workshop/50001",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:richard-blythman-dblpcgjxccbe",
+   "name": "Richard Blythman",
+   "aliases": [],
+   "dblp": [
+    "269/2214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jakub-smekal-dblpddcxafjg",
+   "name": "Jakub Smékal",
+   "aliases": [],
+   "dblp": [
+    "332/0596"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-singh-dblpchxcdciyf",
+   "name": "Abhishek Singh",
+   "aliases": [],
+   "dblp": [
+    "27/2328-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditya-balu-dblpbjcxbfac",
+   "name": "Aditya Balu",
+   "aliases": [],
+   "dblp": [
+    "192/1502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahan-m-r",
+   "name": "Ahan M R",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ala-shaabana-dblpbgbxdefd",
+   "name": "Ala Shaabana",
+   "aliases": [],
+   "dblp": [
+    "161/3453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baihe-ma-dblpcdixfhfd",
+   "name": "Baihe Ma",
+   "aliases": [],
+   "dblp": [
+    "238/5753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:caijun-sun-dblpcbgxjbaa",
+   "name": "Caijun Sun",
+   "aliases": [],
+   "dblp": [
+    "216/9100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fateme-fotouhi-dblpciixjdae",
+   "name": "Fateme Fotouhi",
+   "aliases": [],
+   "dblp": [
+    "288/9304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederic-berdoz-dblpdchxgebc",
+   "name": "Frédéric Berdoz",
+   "aliases": [],
+   "dblp": [
+    "327/6412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guangsheng-yu-dblpcdgxdehi",
+   "name": "Guangsheng Yu",
+   "aliases": [],
+   "dblp": [
+    "236/3478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hithesh-shaji-dblpddcxaiff",
+   "name": "Hithesh Shaji",
+   "aliases": [],
+   "dblp": [
+    "332/0855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacqueline-dawn",
+   "name": "Jacqueline Dawn",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiahao-sun-dblpbicxecba",
+   "name": "Jiahao Sun",
+   "aliases": [],
+   "dblp": [
+    "182/4210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-jaggi-dblpbhxeeac",
+   "name": "Martin Jaggi",
+   "aliases": [],
+   "dblp": [
+    "17/4402"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-arshath-dblpddcxbbaf",
+   "name": "Mohamed Arshath",
+   "aliases": [],
+   "dblp": [
+    "332/1105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nassim-dehouche-dblpbidxieja",
+   "name": "Nassim Dehouche",
+   "aliases": [],
+   "dblp": [
+    "183/8490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramesh-raskar-dblprxrameshraskar",
+   "name": "Ramesh Raskar",
+   "aliases": [],
+   "dblp": [
+    "r/RameshRaskar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ren-ping-liu-dblphaxeceb",
+   "name": "Ren Ping Liu",
+   "aliases": [],
+   "dblp": [
+    "70/4241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robin-lehmann-dblpddcxajie",
+   "name": "Robin Lehmann",
+   "aliases": [],
+   "dblp": [
+    "332/0984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sal-vivona-dblpcccxbfff",
+   "name": "Sal Vivona",
+   "aliases": [],
+   "dblp": [
+    "222/1555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salman-jahani-dblpcdaxaidb",
+   "name": "Salman Jahani",
+   "aliases": [],
+   "dblp": [
+    "230/0831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shady-el-damaty-dblpdegxcghe",
+   "name": "Shady El Damaty",
+   "aliases": [],
+   "dblp": [
+    "346/2674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuhao-zheng-dblpdafxdffg",
+   "name": "Shuhao Zheng",
+   "aliases": [],
+   "dblp": [
+    "305/3556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuoying-zhang-dblpddcxgffi",
+   "name": "Shuoying Zhang",
+   "aliases": [],
+   "dblp": [
+    "332/6558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soumik-sarkar-dblpddxhafd",
+   "name": "Soumik Sarkar",
+   "aliases": [],
+   "dblp": [
+    "33/7053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-ni-dblpdbxcfjhyb",
+   "name": "Wei Ni",
+   "aliases": [],
+   "dblp": [
+    "31/2597-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-chen-dblpbgxdcidyba",
+   "name": "Xi Chen",
+   "aliases": [],
+   "dblp": [
+    "16/3283-10"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xu-wang-dblpwxxuwange",
+   "name": "Xu Wang",
+   "aliases": [],
+   "dblp": [
+    "w/XuWang4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanna-jiang-dblpbgixgahc",
+   "name": "Yanna Jiang",
+   "aliases": [],
+   "dblp": [
+    "168/6072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yasaman-esfandiari-dblpcfbxdbib",
+   "name": "Yasaman Esfandiari",
+   "aliases": [],
+   "dblp": [
+    "251/3181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuan-zhou-dblpeaxhabiyh",
+   "name": "Yuan Zhou",
+   "aliases": [],
+   "dblp": [
+    "40/7018-7"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuqian-hu-dblpchaxebii",
+   "name": "Yuqian Hu",
+   "aliases": [],
+   "dblp": [
+    "270/4188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhanhong-jiang-dblpbhdxfadb",
+   "name": "Zhanhong Jiang",
+   "aliases": [],
+   "dblp": [
+    "173/5031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhieng-wang",
+   "name": "Zhieng Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zishuo-zhao-dblpceexjgah",
+   "name": "Zishuo Zhao",
+   "aliases": [],
+   "dblp": [
+    "244/9607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-li",
+   "name": "Bo Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chejian-xu-dblpdafxebcj",
+   "name": "Chejian Xu",
+   "aliases": [],
+   "dblp": [
+    "305/4129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jian-lou-dblpafxegcfyb",
+   "name": "Jian Lou",
+   "aliases": [],
+   "dblp": [
+    "05/4625-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mani-swetha-mandava",
+   "name": "Mani Swetha Mandava",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-kairouz-dblpbcjxbcfe",
+   "name": "Peter Kairouz",
+   "aliases": [],
+   "dblp": [
+    "129/1254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:salvatore-vivona-dblpcfbxcjij",
+   "name": "Salvatore Vivona",
+   "aliases": [],
+   "dblp": [
+    "251/2989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zairah-mustahsan-dblpcafxcedb",
+   "name": "Zairah Mustahsan",
+   "aliases": [],
+   "dblp": [
+    "205/2431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhiguang-wang-dblphjxeegc",
+   "name": "Zhiguang Wang",
+   "aliases": [],
+   "dblp": [
+    "79/4462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "web32022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Bayesian-Nash-Incentive-Compatible Mechanism for Blockchain Transaction Fee Allocation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zishuo-zhao-dblpceexjgah",
+     "as_printed": "Zishuo Zhao"
+    },
+    {
+     "id": "name:xi-chen-dblpbgxdcidyba",
+     "as_printed": "Xi Chen"
+    },
+    {
+     "id": "name:yuan-zhou-dblpeaxhabiyh",
+     "as_printed": "Yuan Zhou"
+    }
+   ]
+  },
+  {
+   "id": "web32022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "FLock: Defending Malicious Behaviors in Federated Learning with Blockchain",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiahao-sun-dblpbicxecba",
+     "as_printed": "Jiahao Sun"
+    },
+    {
+     "id": "name:shuoying-zhang-dblpddcxgffi",
+     "as_printed": "Shuoying Zhang"
+    },
+    {
+     "id": "name:shuhao-zheng-dblpdafxdffg",
+     "as_printed": "Shuhao Zheng"
+    },
+    {
+     "id": "name:zhieng-wang",
+     "as_printed": "Zhieng Wang"
+    }
+   ]
+  },
+  {
+   "id": "web32022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Scalable Collaborative Learning via Representation Sharing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frederic-berdoz-dblpdchxgebc",
+     "as_printed": "Frédéric Berdoz"
+    },
+    {
+     "id": "name:abhishek-singh-dblpchxcdciyf",
+     "as_printed": "Abhishek Singh"
+    },
+    {
+     "id": "name:martin-jaggi-dblpbhxeeac",
+     "as_printed": "Martin Jaggi"
+    },
+    {
+     "id": "name:ramesh-raskar-dblprxrameshraskar",
+     "as_printed": "Ramesh Raskar"
+    }
+   ]
+  },
+  {
+   "id": "web32022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "A Blockchain Protocol for Human-in-the-Loop AI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nassim-dehouche-dblpbidxieja",
+     "as_printed": "Nassim Dehouche"
+    },
+    {
+     "id": "name:richard-blythman-dblpcgjxccbe",
+     "as_printed": "Richard Blythman"
+    }
+   ]
+  },
+  {
+   "id": "web32022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Communication-efficient Decentralized Deep Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fateme-fotouhi-dblpciixjdae",
+     "as_printed": "Fateme Fotouhi"
+    },
+    {
+     "id": "name:aditya-balu-dblpbjcxbfac",
+     "as_printed": "Aditya Balu"
+    },
+    {
+     "id": "name:zhanhong-jiang-dblpbhdxfadb",
+     "as_printed": "Zhanhong Jiang"
+    },
+    {
+     "id": "name:yasaman-esfandiari-dblpcfbxdbib",
+     "as_printed": "Yasaman Esfandiari"
+    },
+    {
+     "id": "name:salman-jahani-dblpcdaxaidb",
+     "as_printed": "Salman Jahani"
+    },
+    {
+     "id": "name:soumik-sarkar-dblpddxhafd",
+     "as_printed": "Soumik Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "web32022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "A Secure Aggregation for Federated Learning on Long-Tailed Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yanna-jiang-dblpbgixgahc",
+     "as_printed": "Yanna Jiang"
+    },
+    {
+     "id": "name:baihe-ma-dblpcdixfhfd",
+     "as_printed": "Baihe Ma"
+    },
+    {
+     "id": "name:xu-wang-dblpwxxuwange",
+     "as_printed": "Xu Wang"
+    },
+    {
+     "id": "name:guangsheng-yu-dblpcdgxdehi",
+     "as_printed": "Guangsheng Yu"
+    },
+    {
+     "id": "name:caijun-sun-dblpcbgxjbaa",
+     "as_printed": "Caijun Sun"
+    },
+    {
+     "id": "name:wei-ni-dblpdbxcfjhyb",
+     "as_printed": "Wei Ni"
+    },
+    {
+     "id": "name:ren-ping-liu-dblphaxeceb",
+     "as_printed": "Ren Ping Liu"
+    }
+   ]
+  },
+  {
+   "id": "web32022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Simulations for Open Science Token Communities: Designing the Knowledge Commons",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jakub-smekal-dblpddcxafjg",
+     "as_printed": "Jakub Smékal"
+    },
+    {
+     "id": "name:shady-el-damaty-dblpdegxcghe",
+     "as_printed": "Shady El Damaty"
+    }
+   ]
+  },
+  {
+   "id": "web32022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Incentivizing Intelligence: The Bittensor Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuqian-hu-dblpchaxebii",
+     "as_printed": "Yuqian Hu"
+    },
+    {
+     "id": "name:jacqueline-dawn",
+     "as_printed": "Jacqueline Dawn"
+    },
+    {
+     "id": "name:ala-shaabana-dblpbgbxdefd",
+     "as_printed": "Ala Shaabana"
+    }
+   ]
+  },
+  {
+   "id": "web32022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Addressing bias in Face Detectors using Decentralised Data collection with incentives",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ahan-m-r",
+     "as_printed": "Ahan M R"
+    },
+    {
+     "id": "name:robin-lehmann-dblpddcxajie",
+     "as_printed": "Robin Lehmann"
+    },
+    {
+     "id": "name:richard-blythman-dblpcgjxccbe",
+     "as_printed": "Richard Blythman"
+    }
+   ]
+  },
+  {
+   "id": "web32022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Opportunities for Decentralized Technologies within AI Hubs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:richard-blythman-dblpcgjxccbe",
+     "as_printed": "Richard Blythman"
+    },
+    {
+     "id": "name:mohamed-arshath-dblpddcxbbaf",
+     "as_printed": "Mohamed Arshath"
+    },
+    {
+     "id": "name:sal-vivona-dblpcccxbfff",
+     "as_printed": "Sal Vivona"
+    },
+    {
+     "id": "name:jakub-smekal-dblpddcxafjg",
+     "as_printed": "Jakub Smékal"
+    },
+    {
+     "id": "name:hithesh-shaji-dblpddcxaiff",
+     "as_printed": "Hithesh Shaji"
+    }
+   ]
+  },
+  {
+   "id": "web32022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "web32022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "The Fundamental Price of Secure Aggregation in Differentially Private Federated Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:peter-kairouz-dblpbcjxbcfe",
+     "as_printed": "Peter Kairouz"
+    }
+   ]
+  },
+  {
+   "id": "web32022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Richard Socher, Swetha Mandava, Zairah Mustahsan - Becoming Data-Centric at You.com - a privacy focussed search engine",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zairah-mustahsan-dblpcafxcedb",
+     "as_printed": "Zairah Mustahsan"
+    },
+    {
+     "id": "name:mani-swetha-mandava",
+     "as_printed": "Mani Swetha Mandava"
+    }
+   ]
+  },
+  {
+   "id": "web32022:013",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Modulus: An Open Modular Design for Interoperable and Reusable Machine Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:salvatore-vivona-dblpcfbxcjij",
+     "as_printed": "Salvatore Vivona"
+    }
+   ]
+  },
+  {
+   "id": "web32022:014",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "web32022:015",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jian-lou-dblpafxegcfyb",
+     "as_printed": "Jian Lou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhiguang-wang-dblphjxeegc",
+     "as_printed": "Zhiguang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chejian-xu-dblpdafxebcj",
+     "as_printed": "Chejian Xu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bo-li",
+     "as_printed": "Bo Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
