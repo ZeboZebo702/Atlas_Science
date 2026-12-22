@@ -41,10 +41,13 @@ one person can be followed **across conferences**, and co-author links can be se
   is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
   with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
   under the workshop, so no two circles lie on top of each other.
-- A workshop held with **several conferences in different years** has its galaxy in the one it met with most often
-  and a **branch** in each of the others: a small circle at the edge with only the people of the meetings held there,
-  joined to the galaxy by a dashed line. ROSS lies in SC (2020-2026) and has branches in HPDC (2015-2019) and ICS
-  (2011-2014). A branch is shown when both the workshop and the conference are ticked.
+- A workshop held with **several conferences in different years** is **one circle that lies partly inside every one of
+  them**. These conferences stand next to each other and meet only there, in their common workshops.
+  ROSS met with SC (2020-2026), HPDC (2015-2019) and ICS (2011-2014): it lies where the three galaxies meet. When a new
+  conference shares workshops with one on the map, they are moved together (`tools/together.py`).
+- **Galaxies are not round.** Each one is a smooth oval that follows its inner part, the biggest group of co-authors.
+  Conferences with common workshops are longer and thinner: they lie side by side like the petals of a flower, with
+  their common workshops in a row between them. The other workshops of a conference lie evenly around its middle.
 - **Two conferences held together** that share an event **touch each other**, and the shared event lies
   **where they touch, half in each**: the DSD and SEAA galaxies touch, and the Work in Progress session
   of both (its meetings are marked `host: dsd seaa`) lies half in DSD and half in SEAA.
@@ -109,10 +112,10 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
 | `data/people.csv`, `data/across.md`, `data/stats.json` | results of the build |
 | `data/layout.json` | positions of the circles (kept between builds) |
-| `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places (only `--layout` lays out the whole universe again) |
+| `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places, except that conferences with common workshops are moved next to each other (`--settle` works these places out again, `--layout` lays out the whole universe again) |
 | `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
 | `docs/parts/` | the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.js` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.js` holds every name for the search box |
-| `tools/fetch_sources.py`, `tools/build_combined.py` | the scripts; `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
+| `tools/fetch_sources.py`, `tools/build_combined.py`, `tools/together.py` | the scripts (`together.py`: places for conferences with common workshops); `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
 
 ## Private conference repositories
 
@@ -128,6 +131,7 @@ GitHub Pages site, so its own atlas page is not public; the combined atlas shows
 pip install -r requirements.txt
 python3 tools/fetch_sources.py              # copy the newest exchange files
 python3 tools/build_combined.py             # build docs/atlas.js, docs/parts/ and data/*
+python3 tools/build_combined.py --settle    # the same, with new places for the conferences with common workshops
 python3 tools/build_combined.py --layout    # the same, with new positions for everyone
 ```
 
