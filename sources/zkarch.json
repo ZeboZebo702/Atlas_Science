@@ -1,0 +1,602 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "zkarch",
+  "short": "ZKArch",
+  "name": "Workshop on Architectures for Zero-Knowledge Proofs and Verifiable Computation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/zkarch/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "October 18-22, 2025",
+   "place": "Seoul, Korea",
+   "web": "https://wp.nyu.edu/baahl/zkarch-2025/",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "October 31 - November 4, 2026",
+   "place": "Athens, Greece",
+   "web": "https://baahl-nyu.github.io/zkarch2026",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alhad-daftardar-dblpchdxcdic",
+   "name": "Alhad Daftardar",
+   "aliases": [],
+   "dblp": [
+    "273/2382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brandon-reagen-dblpbdfxicad",
+   "name": "Brandon Reagen",
+   "aliases": [],
+   "dblp": [
+    "135/8203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brendan-sweezy",
+   "name": "Brendan Sweezy",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jianqiao-mo-dblpcgaxeade",
+   "name": "Jianqiao Mo",
+   "aliases": [],
+   "dblp": [
+    "260/4034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:naifeng-zhang-dblpcgbxdfhc",
+   "name": "Naifeng Zhang",
+   "aliases": [],
+   "dblp": [
+    "261/3572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bowen-duan",
+   "name": "Bowen Duan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:changxu-liu-dblpdhhxfahc",
+   "name": "Changxu Liu",
+   "aliases": [],
+   "dblp": [
+    "377/5072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cheng-wang-dblpfexcagcyaabd",
+   "name": "Cheng Wang",
+   "aliases": [],
+   "dblp": [
+    "54/2062-0013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lan-yang",
+   "name": "Lan Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lutan-zhao-dblpcdixcbai",
+   "name": "Lutan Zhao",
+   "aliases": [],
+   "dblp": [
+    "238/2108"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-gao-dblpbeixfjfg",
+   "name": "Michael Gao",
+   "aliases": [],
+   "dblp": [
+    "148/5956"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:radi-cojbasic",
+   "name": "Radi Cojbasic",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shanie-winitz",
+   "name": "Shanie Winitz",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siddharth-garg-dblpjexdiah",
+   "name": "Siddharth Garg",
+   "aliases": [],
+   "dblp": [
+    "94/3807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefanos-chaliasos-dblpceixiaad",
+   "name": "Stefanos Chaliasos",
+   "aliases": [],
+   "dblp": [
+    "248/8003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sunchae-kim-dblpedjxeiec",
+   "name": "Sunchae Kim",
+   "aliases": [],
+   "dblp": [
+    "439/4842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tarunesh-verma-dblpcjaxigac",
+   "name": "Tarunesh Verma",
+   "aliases": [],
+   "dblp": [
+    "290/8602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yueteng-yu-dblpdgaxegcf",
+   "name": "Yueteng Yu",
+   "aliases": [],
+   "dblp": [
+    "360/4625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhuoran-ji-dblpcdaxiadd",
+   "name": "Zhuoran Ji",
+   "aliases": [],
+   "dblp": [
+    "230/8033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "zkarch2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "zkarch2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alhad-daftardar-dblpchdxcdic",
+     "as_printed": "Alhad Daftardar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jianqiao-mo-dblpcgaxeade",
+     "as_printed": "Jianqiao Mo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brandon-reagen-dblpbdfxicad",
+     "as_printed": "Brandon Reagen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:siddharth-garg-dblpjexdiah",
+     "as_printed": "Siddharth Garg",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "zkarch2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Accelerating Verifiable Computing Revolution",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:radi-cojbasic",
+     "as_printed": "Radi Cojbasic"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "LegoZK: a Dynamically Reconfigurable Accelerator for Zero Knowledge Proofs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lutan-zhao-dblpcdixcbai",
+     "as_printed": "Lutan Zhao"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Accelerating Zero-Knowledge Proofs with Multi-GPU Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zhuoran-ji-dblpcdaxiadd",
+     "as_printed": "Zhuoran Ji"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:naifeng-zhang-dblpcgbxdfhc",
+     "as_printed": "Naifeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Accelerating the Sumcheck Protocol in Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shanie-winitz",
+     "as_printed": "Shanie Winitz"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Accelerating HyperPlonk for Zero-Knowledge Proofs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alhad-daftardar-dblpchdxcdic",
+     "as_printed": "Alhad Daftardar"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "AcclMT: A Highly Resource-Efficient and Flexible Poseidon Hash-Based Merkle Tree Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:changxu-liu-dblpdhhxfahc",
+     "as_printed": "Changxu Liu"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Lessons from Building the World's First Verifiable Processing Unit (VPU)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-gao-dblpbeixfjfg",
+     "as_printed": "Michael Gao"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "zkarch2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alhad-daftardar-dblpchdxcdic",
+     "as_printed": "Alhad Daftardar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jianqiao-mo-dblpcgaxeade",
+     "as_printed": "Jianqiao Mo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brendan-sweezy",
+     "as_printed": "Brendan Sweezy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brandon-reagen-dblpbdfxicad",
+     "as_printed": "Brandon Reagen",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:002",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "zkarch2026:003",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "ZKProphet: Understanding Performance of Zero-Knowledge Proofs on GPUs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tarunesh-verma-dblpcjaxigac",
+     "as_printed": "Tarunesh Verma"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:004",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Zero-Knowledge Proofs with Unified Architectures",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cheng-wang-dblpfexcagcyaabd",
+     "as_printed": "Cheng Wang"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:005",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Scalable NTT and MSM Acceleration for Zero-Knowledge Proofs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lan-yang",
+     "as_printed": "Lan Yang"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:006",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:naifeng-zhang-dblpcgbxdfhc",
+     "as_printed": "Naifeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:007",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sunchae-kim-dblpedjxeiec",
+     "as_printed": "Sunchae Kim"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:008",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Locus: A Framework for Exploring and Optimizing Point Addition Hardware for Zero-Knowledge Proofs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alhad-daftardar-dblpchdxcdic",
+     "as_printed": "Alhad Daftardar"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:009",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "The State of ZKP Security Tools and Verification Efforts",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stefanos-chaliasos-dblpceixiaad",
+     "as_printed": "Stefanos Chaliasos"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:010",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating ZKP Provers from Algorithm to Hardware Stack",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bowen-duan",
+     "as_printed": "Bowen Duan"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:011",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Plonkish Witness Generation on GPUs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yueteng-yu-dblpdgaxegcf",
+     "as_printed": "Yueteng Yu"
+    }
+   ]
+  },
+  {
+   "id": "zkarch2026:012",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Folding-Based ZKPs for Low-Memory Proving",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:brendan-sweezy",
+     "as_printed": "Brendan Sweezy"
+    }
+   ]
+  }
+ ]
+}

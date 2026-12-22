@@ -1,0 +1,2283 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cbp",
+  "short": "CBP",
+  "name": "Championship Branch Prediction",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CBP_atlas",
+  "site": "https://atlas-science.github.io/CBP_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2004,
+   "dates": "December 4-8, 2004",
+   "place": "Portland, OR, USA",
+   "web": "https://jilp.org/cbp/Agenda-and-Results.htm",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 2,
+   "year": 2006,
+   "dates": "December 9, 2006",
+   "place": "Orlando, FL, USA",
+   "web": "http://www.microarch.org/micro39/",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 3,
+   "year": 2011,
+   "dates": "June 4, 2011",
+   "place": "San Jose, CA, USA",
+   "web": "https://jilp.org/jwac-2/program/JWAC-2-program.htm",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 4,
+   "year": 2014,
+   "dates": "June 15, 2014",
+   "place": "Minneapolis, MN, USA",
+   "web": "https://jilp.org/cbp2014/program.html",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 5,
+   "year": 2016,
+   "dates": "June 18, 2016",
+   "place": "Seoul, South Korea",
+   "web": "http://www.jilp.org/cbp2016/program.html",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 6,
+   "year": 2025,
+   "dates": "June 21, 2025",
+   "place": "Tokyo, Japan",
+   "web": "https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/",
+   "programme": true,
+   "host": "isca"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andre-seznec-dblpaixgaee",
+   "name": "André Seznec",
+   "aliases": [],
+   "dblp": [
+    "08/6044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+   "name": "Daniel A. Jiménez",
+   "aliases": [],
+   "dblp": [
+    "96/2151"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yasuo-ishii-dblphixhagc",
+   "name": "Yasuo Ishii",
+   "aliases": [],
+   "dblp": [
+    "78/7062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiyang-zhou-dblpjbxdbbb",
+   "name": "Huiyang Zhou",
+   "aliases": [],
+   "dblp": [
+    "91/3111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-michaud-dblpiexcccf",
+   "name": "Pierre Michaud",
+   "aliases": [],
+   "dblp": [
+    "84/2225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongliang-gao-dblpbbxgbfi",
+   "name": "Hongliang Gao",
+   "aliases": [],
+   "dblp": [
+    "11/6158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kei-hiraki-dblpaexefcc",
+   "name": "Kei Hiraki",
+   "aliases": [],
+   "dblp": [
+    "04/4522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keisuke-kuroyanagi-dblpcifxfahe",
+   "name": "Keisuke Kuroyanagi",
+   "aliases": [],
+   "dblp": [
+    "285/5074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-inaba-dblpidxbcdh",
+   "name": "Mary Inaba",
+   "aliases": [],
+   "dblp": [
+    "83/1237"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikko-h-lipasti-dblpacxbhdc",
+   "name": "Mikko H. Lipasti",
+   "aliases": [],
+   "dblp": [
+    "02/1732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takeo-sawada",
+   "name": "Takeo Sawada",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yale-n-patt-dblppxyalenpatt",
+   "name": "Yale N. Patt",
+   "aliases": [],
+   "dblp": [
+    "p/YaleNPatt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-ros-dblpicxdffg",
+   "name": "Alberto Ros",
+   "aliases": [],
+   "dblp": [
+    "82/3556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandra-w-chadwick-dblpdhaxciig",
+   "name": "Alexandra W. Chadwick",
+   "aliases": [],
+   "dblp": [
+    "370/2886"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-fakhrzadehgan-dblpbgbxaiaf",
+   "name": "Ali Fakhrzadehgan",
+   "aliases": [],
+   "dblp": [
+    "161/0805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-mansoorshahi-dblpdhcxcdge",
+   "name": "Ali Mansoorshahi",
+   "aliases": [],
+   "dblp": [
+    "372/2364"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-moshovos-dblpmxandreasmoshovos",
+   "name": "Andreas Moshovos",
+   "aliases": [],
+   "dblp": [
+    "m/AndreasMoshovos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aniket-deshmukh-dblpdhfxbhhgyc",
+   "name": "Aniket Deshmukh",
+   "aliases": [],
+   "dblp": [
+    "375/1776-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-lin-dblpfixdici",
+   "name": "Ben Lin",
+   "aliases": [],
+   "dblp": [
+    "58/3828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-panirwala",
+   "name": "C. Panirwala",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chester-cai",
+   "name": "Chester Cai",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-m-koppelman-dblpedxcihg",
+   "name": "David M. Koppelman",
+   "aliases": [],
+   "dblp": [
+    "43/2876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dibakar-gope-dblpbcdxcgeg",
+   "name": "Dibakar Gope",
+   "aliases": [],
+   "dblp": [
+    "123/2646"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eitan-frachtenberg-dblpjaxjdj",
+   "name": "Eitan Frachtenberg",
+   "aliases": [],
+   "dblp": [
+    "90/939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emet-behrendt-dblpeajxjgca",
+   "name": "Emet Behrendt",
+   "aliases": [],
+   "dblp": [
+    "409/9620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evan-lai-dblpdbexhjad",
+   "name": "Evan Lai",
+   "aliases": [],
+   "dblp": [
+    "314/7903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:g-shi",
+   "name": "G. Shi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-h-loh-dblpadxchic",
+   "name": "Gabriel H. Loh",
+   "aliases": [],
+   "dblp": [
+    "03/2782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hans-vandierendonck-dblpdexbdfa",
+   "name": "Hans Vandierendonck",
+   "aliases": [],
+   "dblp": [
+    "34/1350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ibrahim-burak-karsli-dblpbfgxcjib",
+   "name": "Ibrahim Burak Karsli",
+   "aliases": [],
+   "dblp": [
+    "156/2981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isaac-nudelman",
+   "name": "Isaac Nudelman",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeanine-e-cook-dblpebxeeda",
+   "name": "Jeanine E. Cook",
+   "aliases": [],
+   "dblp": [
+    "41/4430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiayi-nie-dblpdcjxfbda",
+   "name": "Jiayi Nie",
+   "aliases": [],
+   "dblp": [
+    "329/5130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorge-albericio-dblpaaxbaigb",
+   "name": "Jorge Albericio",
+   "aliases": [],
+   "dblp": [
+    "00/10861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-san-miguel-dblpbfhxchhe",
+   "name": "Joshua San Miguel",
+   "aliases": [],
+   "dblp": [
+    "157/2774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-fan",
+   "name": "Jun Fan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-h-mose-dblpeacxdfjj",
+   "name": "Karl H. Mose",
+   "aliases": [],
+   "dblp": [
+    "402/3599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaushik-garikipati",
+   "name": "Kaushik Garikipati",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koen-de-bosschere-dblpbxkoenraaddebosschere",
+   "name": "Koen De Bosschere",
+   "aliases": [],
+   "dblp": [
+    "b/KoenraadDeBosschere"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koki-abe",
+   "name": "Kôki Abe",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lingrui-gou-dblpddcxbgae",
+   "name": "Lingrui Gou",
+   "aliases": [],
+   "dblp": [
+    "332/1604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-peng-dblpbgxgbjjyb",
+   "name": "Lu Peng",
+   "aliases": [],
+   "dblp": [
+    "16/6199-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marton-erdos-dblpcdixffda",
+   "name": "Marton Erdos",
+   "aliases": [],
+   "dblp": [
+    "238/5530"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maru-kuroki-dblpeeexcgfb",
+   "name": "Maru Kuroki",
+   "aliases": [],
+   "dblp": [
+    "444/2651"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masanari-mizuno-dblpeeexcdec",
+   "name": "Masanari Mizuno",
+   "aliases": [],
+   "dblp": [
+    "444/2342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ferdman-dblpegxedhh",
+   "name": "Michael Ferdman",
+   "aliases": [],
+   "dblp": [
+    "46/4377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:milan-patnaik-dblpbddxfiia",
+   "name": "Milan Patnaik",
+   "aliases": [],
+   "dblp": [
+    "133/5880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingyu-chen-dblpgcxfffi",
+   "name": "Mingyu Chen",
+   "aliases": [],
+   "dblp": [
+    "62/5558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mircea-tatulescu",
+   "name": "Mircea Tatulescu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:n-bhansali",
+   "name": "N. Bhansali",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalie-d-enright-jerger-dblpgbxfeic",
+   "name": "Natalie D. Enright Jerger",
+   "aliases": [],
+   "dblp": [
+    "61/5482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olaf-m-lubeck-dblpehxeeda",
+   "name": "Olaf M. Lubeck",
+   "aliases": [],
+   "dblp": [
+    "47/4430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prashant-j-nair-dblpbfjxaahd",
+   "name": "Prashant J. Nair",
+   "aliases": [],
+   "dblp": [
+    "159/0073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ram-srinivasan-dblpabxeebi",
+   "name": "Ram Srinivasan",
+   "aliases": [],
+   "dblp": [
+    "01/4418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:resit-sendag-dblpifxdgej",
+   "name": "Resit Sendag",
+   "aliases": [],
+   "dblp": [
+    "85/3649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rika-antonova-dblpbhjxffad",
+   "name": "Rika Antonova",
+   "aliases": [],
+   "dblp": [
+    "179/5503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-d-mullins-dblpdbxhij",
+   "name": "Robert D. Mullins",
+   "aliases": [],
+   "dblp": [
+    "31/789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryota-shioya-dblpjgxeaeb",
+   "name": "Ryota Shioya",
+   "aliases": [],
+   "dblp": [
+    "96/4041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samir-otiv-dblpcccxaeff",
+   "name": "Samir Otiv",
+   "aliases": [],
+   "dblp": [
+    "222/0455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-pakin-dblpabxdjh",
+   "name": "Scott Pakin",
+   "aliases": [],
+   "dblp": [
+    "01/397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shing-wai-pun-dblpeajxjfcf",
+   "name": "Shing Wai Pun",
+   "aliases": [],
+   "dblp": [
+    "409/9525"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siavash-zangeneh-dblpcdexigbe",
+   "name": "Siavash Zangeneh",
+   "aliases": [],
+   "dblp": [
+    "234/8614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-pruett-dblpbhcxecfa",
+   "name": "Stephen Pruett",
+   "aliases": [],
+   "dblp": [
+    "172/4250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-m-jones-dblpgcxbbdb",
+   "name": "Timothy M. Jones",
+   "aliases": [],
+   "dblp": [
+    "62/1131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomoaki-tsumura-dblpgexcjbi",
+   "name": "Tomoaki Tsumura",
+   "aliases": [],
+   "dblp": [
+    "64/2918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toru-koizumi-dblpbjgxbjdeyb",
+   "name": "Toru Koizumi",
+   "aliases": [],
+   "dblp": [
+    "196/1934-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshiki-maekawa-dblpeeexchbc",
+   "name": "Toshiki Maekawa",
+   "aliases": [],
+   "dblp": [
+    "444/2712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:v-kamakoti-dblpcfxdddg",
+   "name": "V. Kamakoti",
+   "aliases": [],
+   "dblp": [
+    "25/3336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:veerle-desmet-dblpdcxdjab",
+   "name": "Veerle Desmet",
+   "aliases": [],
+   "dblp": [
+    "32/3901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-man-dblpdgixhhec",
+   "name": "Yang Man",
+   "aliases": [],
+   "dblp": [
+    "368/7742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yasuyuki-ninomiya-dblpbcaxgigg",
+   "name": "Yasuyuki Ninomiya",
+   "aliases": [],
+   "dblp": [
+    "120/6866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yongming-shen-dblpbfgxgehg",
+   "name": "Yongming Shen",
+   "aliases": [],
+   "dblp": [
+    "156/6476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-hu-dblpdexfiaiyg",
+   "name": "Yue Hu",
+   "aliases": [],
+   "dblp": [
+    "34/5808-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuhang-liu",
+   "name": "Yuhang Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yungang-bao-dblpaixgjdh",
+   "name": "Yungang Bao",
+   "aliases": [],
+   "dblp": [
+    "08/6937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-wilkerson-dblpjjxhgj",
+   "name": "Chris Wilkerson",
+   "aliases": [],
+   "dblp": [
+    "99/769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alaa-r-alameldeen-dblphhxfaih",
+   "name": "Alaa R. Alameldeen",
+   "aliases": [],
+   "dblp": [
+    "77/5087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maximilien-breughe-dblpfaxbbchi",
+   "name": "Maximilien Breughe",
+   "aliases": [],
+   "dblp": [
+    "50/11278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:trevor-n-mudge-dblpmxtrevornmudge",
+   "name": "Trevor N. Mudge",
+   "aliases": [],
+   "dblp": [
+    "m/TrevorNMudge"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aamer-jaleel-dblpjjxgjae",
+   "name": "Aamer Jaleel",
+   "aliases": [],
+   "dblp": [
+    "99/6904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fuzhou-jou",
+   "name": "Fuzhou Jou",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-dundas-dblpdexege",
+   "name": "James Dundas",
+   "aliases": [],
+   "dblp": [
+    "34/464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jared-stark-dblpaixbgbc",
+   "name": "Jared Stark",
+   "aliases": [],
+   "dblp": [
+    "08/1612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:juhwan-kim",
+   "name": "JuHwan Kim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:moinuddin-k-qureshi-dblpgaxgjde",
+   "name": "Moinuddin K. Qureshi",
+   "aliases": [],
+   "dblp": [
+    "60/6934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philip-g-emma-dblpdjxbgdh",
+   "name": "Philip G. Emma",
+   "aliases": [],
+   "dblp": [
+    "39/1637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rami-sheikh-dblpjjxjgea",
+   "name": "Rami Sheikh",
+   "aliases": [],
+   "dblp": [
+    "99/9640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sandeep-gupta",
+   "name": "Sandeep Gupta",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saransh-jain-dblpbixhici",
+   "name": "Saransh Jain",
+   "aliases": [],
+   "dblp": [
+    "18/7828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cbp2004:000",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2004:001",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jared-stark-dblpaixbgbc",
+     "as_printed": "Jared Stark",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chris-wilkerson-dblpjjxhgj",
+     "as_printed": "Chris Wilkerson",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:002",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2004:003",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Perceptrons for Dummies",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:004",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Idealized Piecewise Linear Branch Prediction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:005",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "A PPM-like, Tag-based Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pierre-michaud-dblpiexcccf",
+     "as_printed": "Pierre Michaud"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:006",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Adaptive Information Processing: An Effective Way to Improve Perceptron Predictors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hongliang-gao-dblpbbxgbfi",
+     "as_printed": "Hongliang Gao"
+    },
+    {
+     "id": "name:huiyang-zhou-dblpjbxdbbb",
+     "as_printed": "Huiyang Zhou"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:007",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "A 2bcgskew Predictor Fused by a Redundant History Skewed Perceptron Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:veerle-desmet-dblpdcxdjab",
+     "as_printed": "Veerle Desmet"
+    },
+    {
+     "id": "name:hans-vandierendonck-dblpdexbdfa",
+     "as_printed": "Hans Vandierendonck"
+    },
+    {
+     "id": "name:koen-de-bosschere-dblpbxkoenraaddebosschere",
+     "as_printed": "Koen De Bosschere"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:008",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "The O-GEHL Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:009",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "The Frankenpredictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gabriel-h-loh-dblpadxchic",
+     "as_printed": "Gabriel H. Loh"
+    }
+   ]
+  },
+  {
+   "id": "cbp2004:010",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Branch Prediction Caveats and Second-Order Effects",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philip-g-emma-dblpdjxbgdh",
+     "as_printed": "Philip G. Emma"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:000",
+   "edition": 2,
+   "year": 2006,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2006:001",
+   "edition": 2,
+   "year": 2006,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:002",
+   "edition": 2,
+   "year": 2006,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2006:003",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "A 256 Kbits L-TAGE Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:004",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Path Traced Perceptron Branch Predictor Using Local History for Weight Selection",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yasuyuki-ninomiya-dblpbcaxgigg",
+     "as_printed": "Yasuyuki Ninomiya"
+    },
+    {
+     "id": "name:koki-abe",
+     "as_printed": "Kôki Abe"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:005",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Fused Two-Level Branch Prediction with Ahead Calculation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yasuo-ishii-dblphixhagc",
+     "as_printed": "Yasuo Ishii"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:006",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "PMPM: Prediction by combining Multiple Partial Matches",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hongliang-gao-dblpbbxgbfi",
+     "as_printed": "Hongliang Gao"
+    },
+    {
+     "id": "name:huiyang-zhou-dblpjbxdbbb",
+     "as_printed": "Huiyang Zhou"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:007",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Looking for Limits in Branch Prediction with the GTL Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2006:008",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Neuro-PPM Branch Prediction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ram-srinivasan-dblpabxeebi",
+     "as_printed": "Ram Srinivasan"
+    },
+    {
+     "id": "name:eitan-frachtenberg-dblpjaxjdj",
+     "as_printed": "Eitan Frachtenberg"
+    },
+    {
+     "id": "name:scott-pakin-dblpabxdjh",
+     "as_printed": "Scott Pakin"
+    },
+    {
+     "id": "name:olaf-m-lubeck-dblpehxeeda",
+     "as_printed": "Olaf M. Lubeck"
+    },
+    {
+     "id": "name:jeanine-e-cook-dblpebxeeda",
+     "as_printed": "Jeanine E. Cook"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:000",
+   "edition": 3,
+   "year": 2011,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2011:001",
+   "edition": 3,
+   "year": 2011,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alaa-r-alameldeen-dblphhxfaih",
+     "as_printed": "Alaa R. Alameldeen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hongliang-gao-dblpbbxgbfi",
+     "as_printed": "Hongliang Gao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chris-wilkerson-dblpjjxhgj",
+     "as_printed": "Chris Wilkerson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-n-mudge-dblpmxtrevornmudge",
+     "as_printed": "Trevor N. Mudge",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:002",
+   "edition": 3,
+   "year": 2011,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2011:003",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Perceptron Branch Prediction with Separated Taken/Not-Taken Weight Tables",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:g-shi",
+     "as_printed": "G. Shi"
+    },
+    {
+     "id": "name:mikko-h-lipasti-dblpacxbhdc",
+     "as_printed": "Mikko H. Lipasti"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:004",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "OH-SNAP: Optimized Hybrid Scaled Neural Analog Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:005",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A 64 Kbytes ISL-TAGE branch predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:006",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Penalty-Sensitive L-TAGE Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yue-hu-dblpdexfiaiyg",
+     "as_printed": "Yue Hu"
+    },
+    {
+     "id": "name:david-m-koppelman-dblpedxcihg",
+     "as_printed": "David M. Koppelman"
+    },
+    {
+     "id": "name:lu-peng-dblpbgxgbjjyb",
+     "as_printed": "Lu Peng"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:007",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Revisiting Local History for Improving Fused Two-Level Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yasuo-ishii-dblphixhagc",
+     "as_printed": "Yasuo Ishii"
+    },
+    {
+     "id": "name:keisuke-kuroyanagi-dblpcifxfahe",
+     "as_printed": "Keisuke Kuroyanagi"
+    },
+    {
+     "id": "name:takeo-sawada",
+     "as_printed": "Takeo Sawada"
+    },
+    {
+     "id": "name:mary-inaba-dblpidxbcdh",
+     "as_printed": "Mary Inaba"
+    },
+    {
+     "id": "name:kei-hiraki-dblpaexefcc",
+     "as_printed": "Kei Hiraki"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:008",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Exploring Correlation for Indirect Branch Prediction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:n-bhansali",
+     "as_printed": "N. Bhansali"
+    },
+    {
+     "id": "name:c-panirwala",
+     "as_printed": "C. Panirwala"
+    },
+    {
+     "id": "name:huiyang-zhou-dblpjbxdbbb",
+     "as_printed": "Huiyang Zhou"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:009",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A 64-Kbytes ITTAGE indirect branch predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:010",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Bimode Cascading: Adaptive Rehashing for ITTAGE Indirect Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yasuo-ishii-dblphixhagc",
+     "as_printed": "Yasuo Ishii"
+    },
+    {
+     "id": "name:takeo-sawada",
+     "as_printed": "Takeo Sawada"
+    },
+    {
+     "id": "name:keisuke-kuroyanagi-dblpcifxfahe",
+     "as_printed": "Keisuke Kuroyanagi"
+    },
+    {
+     "id": "name:mary-inaba-dblpidxbcdh",
+     "as_printed": "Mary Inaba"
+    },
+    {
+     "id": "name:kei-hiraki-dblpaexefcc",
+     "as_printed": "Kei Hiraki"
+    }
+   ]
+  },
+  {
+   "id": "cbp2011:011",
+   "edition": 3,
+   "year": 2011,
+   "kind": "paper",
+   "title": "SNIP: Scaled Neural Indirect Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:000",
+   "edition": 4,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2014:001",
+   "edition": 4,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:moinuddin-k-qureshi-dblpgaxgjde",
+     "as_printed": "Moinuddin K. Qureshi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alaa-r-alameldeen-dblphhxfaih",
+     "as_printed": "Alaa R. Alameldeen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aamer-jaleel-dblpjjxgjae",
+     "as_printed": "Aamer Jaleel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chris-wilkerson-dblpjjxhgj",
+     "as_printed": "Chris Wilkerson",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:002",
+   "edition": 4,
+   "year": 2014,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2014:003",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Bias-Free Neural Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dibakar-gope-dblpbcdxcgeg",
+     "as_printed": "Dibakar Gope"
+    },
+    {
+     "id": "name:mikko-h-lipasti-dblpacxbhdc",
+     "as_printed": "Mikko H. Lipasti"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:004",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Strided Sampling Hashed Perceptron Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:005",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Wormhole Branch Prediction using Multi-dimensional Histories",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jorge-albericio-dblpaaxbaigb",
+     "as_printed": "Jorge Albericio"
+    },
+    {
+     "id": "name:joshua-san-miguel-dblpbfhxchhe",
+     "as_printed": "Joshua San Miguel"
+    },
+    {
+     "id": "name:natalie-d-enright-jerger-dblpgbxfeic",
+     "as_printed": "Natalie D. Enright Jerger"
+    },
+    {
+     "id": "name:andreas-moshovos-dblpmxandreasmoshovos",
+     "as_printed": "Andreas Moshovos"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:006",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Temporal Stream Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yongming-shen-dblpbfgxgehg",
+     "as_printed": "Yongming Shen"
+    },
+    {
+     "id": "name:michael-ferdman-dblpegxedhh",
+     "as_printed": "Michael Ferdman"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:007",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "H-Pattern: A Hybrid Pattern Based Dynamic Branch Predictor with Performance Based Adaptation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samir-otiv-dblpcccxaeff",
+     "as_printed": "Samir Otiv"
+    },
+    {
+     "id": "name:kaushik-garikipati",
+     "as_printed": "Kaushik Garikipati"
+    },
+    {
+     "id": "name:milan-patnaik-dblpbddxfiia",
+     "as_printed": "Milan Patnaik"
+    },
+    {
+     "id": "name:v-kamakoti-dblpcfxdddg",
+     "as_printed": "V. Kamakoti"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:008",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "T-BAG: Bootstrap Aggregating the TAGE predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ibrahim-burak-karsli-dblpbfgxcjib",
+     "as_printed": "Ibrahim Burak Karsli"
+    },
+    {
+     "id": "name:resit-sendag-dblpifxdgej",
+     "as_printed": "Resit Sendag"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:009",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Global-Local Combined Branch History: The Alternative Way to Improve TAGE Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yasuo-ishii-dblphixhagc",
+     "as_printed": "Yasuo Ishii"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:010",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "TAGE-SC-L branch predictors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:011",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Five poTAGEs and a COLT for an Unrealistic Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pierre-michaud-dblpiexcccf",
+     "as_printed": "Pierre Michaud"
+    }
+   ]
+  },
+  {
+   "id": "cbp2014:012",
+   "edition": 4,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Pushing the Branch Predictability Limits with the Multi-poTAGE+SC Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pierre-michaud-dblpiexcccf",
+     "as_printed": "Pierre Michaud"
+    },
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:000",
+   "edition": 5,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2016:001",
+   "edition": 5,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:james-dundas-dblpdexege",
+     "as_printed": "James Dundas",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sandeep-gupta",
+     "as_printed": "Sandeep Gupta",
+     "role": "organizer"
+    },
+    {
+     "id": "name:juhwan-kim",
+     "as_printed": "JuHwan Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fuzhou-jou",
+     "as_printed": "Fuzhou Jou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:maximilien-breughe-dblpfaxbbchi",
+     "as_printed": "Maximilien Breughe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-n-mudge-dblpmxtrevornmudge",
+     "as_printed": "Trevor N. Mudge",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:002",
+   "edition": 5,
+   "year": 2016,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2016:003",
+   "edition": 5,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Discussion of trace selection",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:maximilien-breughe-dblpfaxbbchi",
+     "as_printed": "Maximilien Breughe"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:004",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "TAGE-SC-L Branch Predictors Again",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:005",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Exploring branch predictability limits with the MTAGE+SC predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:006",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Multiperspective Perceptron Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:007",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Multiperspective Perceptron Predictor with TAGE",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2016:008",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Dynamically Sizing the TAGE Branch Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stephen-pruett-dblpbhcxecfa",
+     "as_printed": "Stephen Pruett"
+    },
+    {
+     "id": "name:siavash-zangeneh-dblpcdexigbe",
+     "as_printed": "Siavash Zangeneh"
+    },
+    {
+     "id": "name:ali-fakhrzadehgan-dblpbgbxaiaf",
+     "as_printed": "Ali Fakhrzadehgan"
+    },
+    {
+     "id": "name:ben-lin-dblpfixdici",
+     "as_printed": "Ben Lin"
+    },
+    {
+     "id": "name:yale-n-patt-dblppxyalenpatt",
+     "as_printed": "Yale N. Patt"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:000",
+   "edition": 6,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2025:001",
+   "edition": 6,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rami-sheikh-dblpjjxjgea",
+     "as_printed": "Rami Sheikh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:saransh-jain-dblpbixhici",
+     "as_printed": "Saransh Jain",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:002",
+   "edition": 6,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cbp2025:003",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "TAGE-SC for CBP2025",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andre-seznec-dblpaixgaee",
+     "as_printed": "André Seznec"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:004",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "A Deep Dive Into TAGE-SC-L",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alberto-ros-dblpicxdffg",
+     "as_printed": "Alberto Ros"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:005",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "RUNLTS: Register-value-aware predictor Utilizing Nested Large TableS",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:toru-koizumi-dblpbjgxbjdeyb",
+     "as_printed": "Toru Koizumi"
+    },
+    {
+     "id": "name:toshiki-maekawa-dblpeeexchbc",
+     "as_printed": "Toshiki Maekawa"
+    },
+    {
+     "id": "name:masanari-mizuno-dblpeeexcdec",
+     "as_printed": "Masanari Mizuno"
+    },
+    {
+     "id": "name:maru-kuroki-dblpeeexcgfb",
+     "as_printed": "Maru Kuroki"
+    },
+    {
+     "id": "name:tomoaki-tsumura-dblpgexcjbi",
+     "as_printed": "Tomoaki Tsumura"
+    },
+    {
+     "id": "name:ryota-shioya-dblpjgxeaeb",
+     "as_printed": "Ryota Shioya"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:006",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "LVCP: A Load Value Correlated Predictor for TAGE-SC-L",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yang-man-dblpdgixhhec",
+     "as_printed": "Yang Man"
+    },
+    {
+     "id": "name:lingrui-gou-dblpddcxbgae",
+     "as_printed": "Lingrui Gou"
+    },
+    {
+     "id": "name:yuhang-liu",
+     "as_printed": "Yuhang Liu"
+    },
+    {
+     "id": "name:mingyu-chen-dblpgcxfffi",
+     "as_printed": "Mingyu Chen"
+    },
+    {
+     "id": "name:yungang-bao-dblpaixgjdh",
+     "as_printed": "Yungang Bao"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:007",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "PIP: An Ensemble of Programming-Idiom Predictors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:karl-h-mose-dblpeacxdfjj",
+     "as_printed": "Karl H. Mose"
+    },
+    {
+     "id": "name:alexandra-w-chadwick-dblpdhaxciig",
+     "as_printed": "Alexandra W. Chadwick"
+    },
+    {
+     "id": "name:marton-erdos-dblpcdixffda",
+     "as_printed": "Marton Erdos"
+    },
+    {
+     "id": "name:jiayi-nie-dblpdcjxfbda",
+     "as_printed": "Jiayi Nie"
+    },
+    {
+     "id": "name:rika-antonova-dblpbhjxffad",
+     "as_printed": "Rika Antonova"
+    },
+    {
+     "id": "name:timothy-m-jones-dblpgcxbbdb",
+     "as_printed": "Timothy M. Jones"
+    },
+    {
+     "id": "name:robert-d-mullins-dblpdbxhij",
+     "as_printed": "Robert D. Mullins"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:008",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "TAGE-SC-L with a Code Structure Correlator",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chester-cai",
+     "as_printed": "Chester Cai"
+    },
+    {
+     "id": "name:aniket-deshmukh-dblpdhfxbhhgyc",
+     "as_printed": "Aniket Deshmukh"
+    },
+    {
+     "id": "name:evan-lai-dblpdbexhjad",
+     "as_printed": "Evan Lai"
+    },
+    {
+     "id": "name:ali-mansoorshahi-dblpdhcxcdge",
+     "as_printed": "Ali Mansoorshahi"
+    },
+    {
+     "id": "name:mircea-tatulescu",
+     "as_printed": "Mircea Tatulescu"
+    },
+    {
+     "id": "name:isaac-nudelman",
+     "as_printed": "Isaac Nudelman"
+    },
+    {
+     "id": "name:yale-n-patt-dblppxyalenpatt",
+     "as_printed": "Yale N. Patt"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:009",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Multiperspective Perceptron Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-a-jimenez-dblpjgxcbfb",
+     "as_printed": "Daniel A. Jiménez"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:010",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Taming Wild Branches: Overcoming Hard-to-Predict Branches using the Bullseye Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:emet-behrendt-dblpeajxjgca",
+     "as_printed": "Emet Behrendt"
+    },
+    {
+     "id": "name:shing-wai-pun-dblpeajxjfcf",
+     "as_printed": "Shing Wai Pun"
+    },
+    {
+     "id": "name:prashant-j-nair-dblpbfjxaahd",
+     "as_printed": "Prashant J. Nair"
+    }
+   ]
+  },
+  {
+   "id": "cbp2025:011",
+   "edition": 6,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Branch Prediction via Load Value Prediction: A Case of BALL (Branch-ALU-Load-Load) Predictor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jun-fan",
+     "as_printed": "Jun Fan"
+    }
+   ]
+  }
+ ]
+}

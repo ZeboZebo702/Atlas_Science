@@ -1,0 +1,6924 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "carrv",
+  "short": "CARRV",
+  "name": "Workshop on Computer Architecture Research with RISC-V",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CARRV_atlas",
+  "site": "https://atlas-science.github.io/CARRV_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "October 14, 2017",
+   "place": "Cambridge, MA, USA",
+   "web": "https://carrv.github.io/2017/",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 2,
+   "year": 2018,
+   "dates": "June 2, 2018",
+   "place": "Los Angeles, CA, USA",
+   "web": "https://carrv.github.io/2018/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 3,
+   "year": 2019,
+   "dates": "June 22, 2019",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://carrv.github.io/2019/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 4,
+   "year": 2020,
+   "dates": "May 29, 2020",
+   "place": "online",
+   "web": "https://carrv.github.io/2020/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 5,
+   "year": 2021,
+   "dates": "June 17, 2021",
+   "place": "online",
+   "web": "https://carrv.github.io/2021/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 6,
+   "year": 2022,
+   "dates": "June 19, 2022",
+   "place": "New York, NY, USA",
+   "web": "https://carrv.github.io/2022/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 7,
+   "year": 2023,
+   "dates": "June 17, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://carrv.github.io/2023/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 8,
+   "year": 2024,
+   "dates": "November 3, 2024",
+   "place": "Austin, TX, USA",
+   "web": "https://carrv.github.io/2024/",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+   "name": "Krste Asanovic",
+   "aliases": [],
+   "dblp": [
+    "a/KrsteAsanovic"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyesoon-kim-dblpihxfhed",
+   "name": "Hyesoon Kim",
+   "aliases": [],
+   "dblp": [
+    "87/5743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-benini-dblpbxlucabenini",
+   "name": "Luca Benini",
+   "aliases": [],
+   "dblp": [
+    "b/LucaBenini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:blaise-tine-dblpcahxfdhd",
+   "name": "Blaise Tine",
+   "aliases": [],
+   "dblp": [
+    "207/5373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:borivoje-nikolic-dblpeaxgjji",
+   "name": "Borivoje Nikolic",
+   "aliases": [],
+   "dblp": [
+    "40/6998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-batten-dblpcaxegab",
+   "name": "Christopher Batten",
+   "aliases": [],
+   "dblp": [
+    "20/4601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-celio-dblpcaxjbae",
+   "name": "Christopher Celio",
+   "aliases": [],
+   "dblp": [
+    "20/9104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-biancolin-dblpbfixibjh",
+   "name": "David Biancolin",
+   "aliases": [],
+   "dblp": [
+    "158/8197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-bachrach-dblpjcxcaij",
+   "name": "Jonathan Bachrach",
+   "aliases": [],
+   "dblp": [
+    "92/2089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhangxi-tan-dblpdjxfedh",
+   "name": "Zhangxi Tan",
+   "aliases": [],
+   "dblp": [
+    "39/5437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-d-mullins-dblpdbxhij",
+   "name": "Robert D. Mullins",
+   "aliases": [],
+   "dblp": [
+    "31/789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-b-taylor-dblpajxdfgi",
+   "name": "Michael B. Taylor",
+   "aliases": [],
+   "dblp": [
+    "09/3568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abraham-gonzalez-dblpchbxddhi",
+   "name": "Abraham Gonzalez",
+   "aliases": [],
+   "dblp": [
+    "271/3378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-j-ou-dblpbjgxdihe",
+   "name": "Albert J. Ou",
+   "aliases": [],
+   "dblp": [
+    "196/3874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alec-roelke-dblpbifxfhge",
+   "name": "Alec Roelke",
+   "aliases": [],
+   "dblp": [
+    "185/5764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alon-amid-dblpcbixfiaa",
+   "name": "Alon Amid",
+   "aliases": [],
+   "dblp": [
+    "218/5800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alper-buyuktosunoglu-dblpbixcigd",
+   "name": "Alper Buyuktosunoglu",
+   "aliases": [],
+   "dblp": [
+    "18/2863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arunkumar-m-v",
+   "name": "Arunkumar M. V",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:austin-rovinski-dblpbfjxaahg",
+   "name": "Austin Rovinski",
+   "aliases": [],
+   "dblp": [
+    "159/0076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-korpan-dblpdaexhfhc",
+   "name": "Ben Korpan",
+   "aliases": [],
+   "dblp": [
+    "304/7572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cong-kha-pham-dblpecxfjga",
+   "name": "Cong-Kha Pham",
+   "aliases": [],
+   "dblp": [
+    "42/5960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-r-kaeli-dblpkxdavidrkaeli",
+   "name": "David R. Kaeli",
+   "aliases": [],
+   "dblp": [
+    "k/DavidRKaeli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-giri-dblpbfixaiga",
+   "name": "Davide Giri",
+   "aliases": [],
+   "dblp": [
+    "158/0860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dayeol-lee-dblpccdxhhfj",
+   "name": "Dayeol Lee",
+   "aliases": [],
+   "dblp": [
+    "223/7759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-gizopoulos-dblphjxbgjb",
+   "name": "Dimitris Gizopoulos",
+   "aliases": [],
+   "dblp": [
+    "79/1691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donggyu-kim-dblpbbxccec",
+   "name": "Donggyu Kim",
+   "aliases": [],
+   "dblp": [
+    "11/2242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-papadimitriou-dblpfexccbfyb",
+   "name": "George Papadimitriou",
+   "aliases": [],
+   "dblp": [
+    "54/2215-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-marios-fragkoulis-dblpcjfxjadh",
+   "name": "George-Marios Fragkoulis",
+   "aliases": [],
+   "dblp": [
+    "295/9037"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harshal-g-hayatnagarkar-dblpbffxffef",
+   "name": "Harshal G. Hayatnagarkar",
+   "aliases": [],
+   "dblp": [
+    "155/5545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerry-zhao-dblpaixfbic",
+   "name": "Jerry Zhao",
+   "aliases": [],
+   "dblp": [
+    "08/5182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-deters-dblpbjdxghed",
+   "name": "Justin Deters",
+   "aliases": [],
+   "dblp": [
+    "193/6743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuniyasu-suzaki-dblpccxchie",
+   "name": "Kuniyasu Suzaki",
+   "aliases": [],
+   "dblp": [
+    "22/2784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-p-carloni-dblpgixcgee",
+   "name": "Luca P. Carloni",
+   "aliases": [],
+   "dblp": [
+    "68/2644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-vega-dblpbeaxiceh",
+   "name": "Luis Vega",
+   "aliases": [],
+   "dblp": [
+    "140/8247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magnus-jahre-dblpiixcibi",
+   "name": "Magnus Jahre",
+   "aliases": [],
+   "dblp": [
+    "88/2818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mircea-r-stan-dblpsxmircearstan",
+   "name": "Mircea R. Stan",
+   "aliases": [],
+   "dblp": [
+    "s/MirceaRStan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nandhini-chandramoorthy-dblpcjxbbegj",
+   "name": "Nandhini Chandramoorthy",
+   "aliases": [],
+   "dblp": [
+    "29/11469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-mantovani-dblpbixfiac",
+   "name": "Paolo Mantovani",
+   "aliases": [],
+   "dblp": [
+    "18/5802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pasquale-davide-schiavone-dblpbifxagig",
+   "name": "Pasquale Davide Schiavone",
+   "aliases": [],
+   "dblp": [
+    "185/0686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pirmin-vogel-dblpbefxhffc",
+   "name": "Pirmin Vogel",
+   "aliases": [],
+   "dblp": [
+    "145/7552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pradip-bose-dblpcbxegbc",
+   "name": "Pradip Bose",
+   "aliases": [],
+   "dblp": [
+    "21/4612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ron-k-cytron-dblpcxrcytron",
+   "name": "Ron K. Cytron",
+   "aliases": [],
+   "dblp": [
+    "c/RCytron"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sagar-karandikar-dblpbefxcchf",
+   "name": "Sagar Karandikar",
+   "aliases": [],
+   "dblp": [
+    "145/2275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:schuyler-eldridge-dblpbefxhfej",
+   "name": "Schuyler Eldridge",
+   "aliases": [],
+   "dblp": [
+    "145/7549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tuan-ta-dblpbccxejej",
+   "name": "Tuan Ta",
+   "aliases": [],
+   "dblp": [
+    "122/4949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuan-guo-dblpicxcjaf",
+   "name": "Xuan Guo",
+   "aliases": [],
+   "dblp": [
+    "82/2905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunsi-fei-dblpghxfggh",
+   "name": "Yunsi Fei",
+   "aliases": [],
+   "dblp": [
+    "67/5667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trevor-e-carlson-dblpdhxbaeeb",
+   "name": "Trevor E. Carlson",
+   "aliases": [],
+   "dblp": [
+    "37/10441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yungang-bao-dblpaixgjdh",
+   "name": "Yungang Bao",
+   "aliases": [],
+   "dblp": [
+    "08/6937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunsup-lee-dblpdjxhfii",
+   "name": "Yunsup Lee",
+   "aliases": [],
+   "dblp": [
+    "39/7588"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-cook-dblpfdxegih",
+   "name": "Henry Cook",
+   "aliases": [],
+   "dblp": [
+    "53/4687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-maas-dblpagxgbehyb",
+   "name": "Martin Maas",
+   "aliases": [],
+   "dblp": [
+    "06/6147-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-w-moore-dblpmxsimonwmoore",
+   "name": "Simon W. Moore",
+   "aliases": [],
+   "dblp": [
+    "m/SimonWMoore"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ajay-joshi-dblpcdxdcja",
+   "name": "Ajay Joshi",
+   "aliases": [],
+   "dblp": [
+    "23/3290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akira-tsukamoto-dblpjcxfcba",
+   "name": "Akira Tsukamoto",
+   "aliases": [],
+   "dblp": [
+    "92/5210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-cohen-dblpibxifiyb",
+   "name": "Albert Cohen",
+   "aliases": [],
+   "dblp": [
+    "81/858-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-capotondi-dblpbdcxgeih",
+   "name": "Alessandro Capotondi",
+   "aliases": [],
+   "dblp": [
+    "132/6487"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-thomas-dblpcfxfgab",
+   "name": "Alexander Thomas",
+   "aliases": [],
+   "dblp": [
+    "25/5601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-underwood-dblpcefxgddf",
+   "name": "Alexander Underwood",
+   "aliases": [],
+   "dblp": [
+    "245/6335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexis-engelke-dblpcacxggbi",
+   "name": "Alexis Engelke",
+   "aliases": [],
+   "dblp": [
+    "202/6618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:allen-baum-dblpifxbbcdb",
+   "name": "Allen Baum",
+   "aliases": [],
+   "dblp": [
+    "85/11231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ammar-a-ratnani",
+   "name": "Ammar A. Ratnani",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-bocco-dblpcfbxcgbi",
+   "name": "Andrea Bocco",
+   "aliases": [],
+   "dblp": [
+    "251/2618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-marongiu-dblpfixfgbb",
+   "name": "Andrea Marongiu",
+   "aliases": [],
+   "dblp": [
+    "58/5611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-mondelli-dblpbgcxfbeh",
+   "name": "Andrea Mondelli",
+   "aliases": [],
+   "dblp": [
+    "162/5147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-kurth-dblpbjhxabcg",
+   "name": "Andreas Kurth",
+   "aliases": [],
+   "dblp": [
+    "197/0126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anh-tien-le-dblpcifxeffb",
+   "name": "Anh-Tien Le",
+   "aliases": [],
+   "dblp": [
+    "285/4551"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anish-athalye-dblpcadxihja",
+   "name": "Anish Athalye",
+   "aliases": [],
+   "dblp": [
+    "203/8790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anuj-rao-dblpbibxbide",
+   "name": "Anuj Rao",
+   "aliases": [],
+   "dblp": [
+    "181/1834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anurag-kar-dblpdeixjaeh",
+   "name": "Anurag Kar",
+   "aliases": [],
+   "dblp": [
+    "348/9047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aporva-amarnath-dblpcaexedjg",
+   "name": "Aporva Amarnath",
+   "aliases": [],
+   "dblp": [
+    "204/4396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armin-ettenhofer-dblpdfixfjdb",
+   "name": "Armin Ettenhofer",
+   "aliases": [],
+   "dblp": [
+    "358/5931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arun-isaac-dblpdfhxbggh",
+   "name": "Arun Isaac",
+   "aliases": [],
+   "dblp": [
+    "357/1667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asbjorn-djupdal-dblpicxebjc",
+   "name": "Asbjørn Djupdal",
+   "aliases": [],
+   "dblp": [
+    "82/4192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:austin-adams-dblpdhxhjfc",
+   "name": "Austin Adams",
+   "aliases": [],
+   "dblp": [
+    "37/7952"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayaz-akram-dblpbjaxfbgb",
+   "name": "Ayaz Akram",
+   "aliases": [],
+   "dblp": [
+    "190/5161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ba-anh-dao-dblpcifxeeja",
+   "name": "Ba-Anh Dao",
+   "aliases": [],
+   "dblp": [
+    "285/4490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bahar-asgari-dblpbjdxhddc",
+   "name": "Bahar Asgari",
+   "aliases": [],
+   "dblp": [
+    "193/7332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bandhav-veluri-dblpcbixcfeb",
+   "name": "Bandhav Veluri",
+   "aliases": [],
+   "dblp": [
+    "218/2541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-marshall-dblpccaxbbhc",
+   "name": "Ben Marshall",
+   "aliases": [],
+   "dblp": [
+    "220/1172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bincai-sui",
+   "name": "Bincai Sui",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:biswabandan-panda-dblpbbixijge",
+   "name": "Biswabandan Panda",
+   "aliases": [],
+   "dblp": [
+    "118/8964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bowen-huang-dblpbfjxaafe",
+   "name": "Bowen Huang",
+   "aliases": [],
+   "dblp": [
+    "159/0054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruce-hoult",
+   "name": "Bruce Hoult",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carles-hernandez-dblphhxhede",
+   "name": "Carles Hernández",
+   "aliases": [],
+   "dblp": [
+    "77/7434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:caroline-collange-dblpcfbxcagi",
+   "name": "Caroline Collange",
+   "aliases": [],
+   "dblp": [
+    "251/2068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cecilia-gonzalez-alvarez-dblpgfxdfji",
+   "name": "Cecilia González-Alvarez",
+   "aliases": [],
+   "dblp": [
+    "65/3598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-fabre-dblpijxehea",
+   "name": "Christian Fabre",
+   "aliases": [],
+   "dblp": [
+    "89/4740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-torng-dblpbdbxfbcd",
+   "name": "Christopher Torng",
+   "aliases": [],
+   "dblp": [
+    "131/5123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-zhao-dblpffxfej",
+   "name": "Chun Zhao",
+   "aliases": [],
+   "dblp": [
+    "55/549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chung-ho-chen-dblpcixfddf",
+   "name": "Chung-Ho Chen",
+   "aliases": [],
+   "dblp": [
+    "28/5335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ckristian-duran-dblpbjbxhfif",
+   "name": "Ckristian Duran",
+   "aliases": [],
+   "dblp": [
+    "191/7585"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-page-dblppxdanpage",
+   "name": "Dan Page",
+   "aliases": [],
+   "dblp": [
+    "p/DanPage"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-m-zimmerman-dblpzxdmzimmerman",
+   "name": "Daniel M. Zimmerman",
+   "aliases": [],
+   "dblp": [
+    "z/DMZimmerman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-patterson-dblppxdapatterson",
+   "name": "David A. Patterson",
+   "aliases": [],
+   "dblp": [
+    "p/DAPatterson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-kohlbrenner-dblpbdbxfajd",
+   "name": "David Kohlbrenner",
+   "aliases": [],
+   "dblp": [
+    "131/5093"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-wentzlaff-dblpejxecdj",
+   "name": "David Wentzlaff",
+   "aliases": [],
+   "dblp": [
+    "49/4239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-rossi-dblpedxcibfyb",
+   "name": "Davide Rossi",
+   "aliases": [],
+   "dblp": [
+    "43/2815-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:derek-rodriguez-dblpbdhxeaid",
+   "name": "Derek Rodriguez",
+   "aliases": [],
+   "dblp": [
+    "137/4083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:derek-zijie-tu",
+   "name": "Derek Zijie Tu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dionisios-n-pnevmatikatos-dblpaexdgjg",
+   "name": "Dionisios N. Pnevmatikatos",
+   "aliases": [],
+   "dblp": [
+    "04/3696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dorian-bourgeoisat-dblpecdxbiee",
+   "name": "Dorian Bourgeoisat",
+   "aliases": [],
+   "dblp": [
+    "423/1844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ed-younis-dblpcjgxadbg",
+   "name": "Ed Younis",
+   "aliases": [],
+   "dblp": [
+    "296/0316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:efraim-flashner",
+   "name": "Efraim Flashner",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ekaitz-zarraga",
+   "name": "Ekaitz Zarraga",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-matthews-dblpibxjiga",
+   "name": "Eric Matthews",
+   "aliases": [],
+   "dblp": [
+    "81/9860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-garrison-dblpjixjhbi",
+   "name": "Erik Garrison",
+   "aliases": [],
+   "dblp": [
+    "98/9718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fares-elsabbagh-dblpcfjxcdej",
+   "name": "Fares Elsabbagh",
+   "aliases": [],
+   "dblp": [
+    "259/2349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fei-gao-dblpbgxhccybg",
+   "name": "Fei Gao",
+   "aliases": [],
+   "dblp": [
+    "16/722-16"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felix-krayer-dblpeahxgbdd",
+   "name": "Felix Krayer",
+   "aliases": [],
+   "dblp": [
+    "407/6133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florent-de-dinechin-dblphexbcae",
+   "name": "Florent de Dinechin",
+   "aliases": [],
+   "dblp": [
+    "74/1204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-zaruba-dblpcdgxchjj",
+   "name": "Florian Zaruba",
+   "aliases": [],
+   "dblp": [
+    "236/2799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francisco-garcia-herrero-dblpbexbajdf",
+   "name": "Francisco García-Herrero",
+   "aliases": [],
+   "dblp": [
+    "14/10935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-k-gurkaynak-dblpcixgchc",
+   "name": "Frank K. Gürkaynak",
+   "aliases": [],
+   "dblp": [
+    "28/6272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franz-a-fuchs-dblpdgexhejf",
+   "name": "Franz A. Fuchs",
+   "aliases": [],
+   "dblp": [
+    "364/7495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gai-liu-dblpbejxdjbf",
+   "name": "Gai Liu",
+   "aliases": [],
+   "dblp": [
+    "149/3915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaute-myklebust-dblphixdgfe",
+   "name": "Gaute Myklebust",
+   "aliases": [],
+   "dblp": [
+    "78/3654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gernot-heiser-dblphxgernotheiser",
+   "name": "Gernot Heiser",
+   "aliases": [],
+   "dblp": [
+    "h/GernotHeiser"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-tagliavini-dblpaixjjch",
+   "name": "Giuseppe Tagliavini",
+   "aliases": [],
+   "dblp": [
+    "08/9927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:griffin-knipe",
+   "name": "Griffin Knipe",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gui-andrade",
+   "name": "Gui Andrade",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guy-eichler-dblpcjgxdjeb",
+   "name": "Guy Eichler",
+   "aliases": [],
+   "dblp": [
+    "296/3941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gulce-pulat-dblpdcixefeb",
+   "name": "Gülce Pulat",
+   "aliases": [],
+   "dblp": [
+    "328/4541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hadi-rayan-al-sandid-dblpcjhxedbb",
+   "name": "Hadi Rayan Al Sandid",
+   "aliases": [],
+   "dblp": [
+    "297/4311"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hansung-kim-dblpeexeihbye",
+   "name": "Hansung Kim",
+   "aliases": [],
+   "dblp": [
+    "44/4871-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haven-skinner",
+   "name": "Haven Skinner",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hidetaro-tanaka-dblpddexfdbe",
+   "name": "Hidetaro Tanaka",
+   "aliases": [],
+   "dblp": [
+    "334/5314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hironori-nakajo-dblpjhxgicg",
+   "name": "Hironori Nakajo",
+   "aliases": [],
+   "dblp": [
+    "97/6826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyunyoung-oh-dblpcdgxhafa",
+   "name": "Hyunyoung Oh",
+   "aliases": [],
+   "dblp": [
+    "236/7050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:imad-al-assir-dblpcjhxeeia",
+   "name": "Imad Al Assir",
+   "aliases": [],
+   "dblp": [
+    "297/4480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-vatistas-kostalabros",
+   "name": "Ioannis-Vatistas Kostalabros",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jack-b-dennis-dblpfixbfia",
+   "name": "Jack B. Dennis",
+   "aliases": [],
+   "dblp": [
+    "58/1580"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacques-fournier-dblphixdhhb",
+   "name": "Jacques Fournier",
+   "aliases": [],
+   "dblp": [
+    "78/3771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaekyu-lee-dblpacxhfff",
+   "name": "Jaekyu Lee",
+   "aliases": [],
+   "dblp": [
+    "02/7555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaewon-lee-dblpebxcdha",
+   "name": "Jaewon Lee",
+   "aliases": [],
+   "dblp": [
+    "41/2370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaewoong-sim-dblpcfxbajff",
+   "name": "Jaewoong Sim",
+   "aliases": [],
+   "dblp": [
+    "25/10955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-e-stine-dblpcdxbgej",
+   "name": "James E. Stine",
+   "aliases": [],
+   "dblp": [
+    "23/1649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-gray-dblpbdbxeiga",
+   "name": "Jan Gray",
+   "aliases": [],
+   "dblp": [
+    "131/4860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-van-nieuwenhuizen",
+   "name": "Jan van Nieuwenhuizen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-lowe-power-dblpbdixebgg",
+   "name": "Jason Lowe-Power",
+   "aliases": [],
+   "dblp": [
+    "138/4166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-louis-lanet-dblplxjeanlouislanet",
+   "name": "Jean-Louis Lanet",
+   "aliases": [],
+   "dblp": [
+    "l/JeanLouisLanet"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-s-vetter-dblpbdxfcia",
+   "name": "Jeffrey S. Vetter",
+   "aliases": [],
+   "dblp": [
+    "13/5280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jin-cui",
+   "name": "Jin Cui",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinzheng-tu",
+   "name": "Jinzheng Tu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiuyue-ma-dblpbehxbecf",
+   "name": "Jiuyue Ma",
+   "aliases": [],
+   "dblp": [
+    "147/1425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-kubiatowicz-dblpkxjohnkubiatowicz",
+   "name": "John Kubiatowicz",
+   "aliases": [],
+   "dblp": [
+    "k/JohnKubiatowicz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-lauer-dblpecexfbgf",
+   "name": "Jonas Lauer",
+   "aliases": [],
+   "dblp": [
+    "424/5165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-balkind-dblpbfhxcibc",
+   "name": "Jonathan Balkind",
+   "aliases": [],
+   "dblp": [
+    "157/2812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-woodruff-dblpbdgxdjab",
+   "name": "Jonathan Woodruff",
+   "aliases": [],
+   "dblp": [
+    "136/3901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-renau-dblpibxgajh",
+   "name": "Jose Renau",
+   "aliases": [],
+   "dblp": [
+    "81/6097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-r-kiniry-dblpkxjosephkiniry",
+   "name": "Joseph R. Kiniry",
+   "aliases": [],
+   "dblp": [
+    "k/JosephKiniry"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-zuckerman-dblpchexajed",
+   "name": "Joseph Zuckerman",
+   "aliases": [],
+   "dblp": [
+    "274/0943"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-you-dblpdigxceaa",
+   "name": "Joshua You",
+   "aliases": [],
+   "dblp": [
+    "386/2400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joao-mario-domingos-dblpcjixigca",
+   "name": "João Mário Domingos",
+   "aliases": [],
+   "dblp": [
+    "298/8620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juan-antonio-maestro-dblphhxbge",
+   "name": "Juan Antonio Maestro",
+   "aliases": [],
+   "dblp": [
+    "77/164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jubee-tada-dblpbbixbiac",
+   "name": "Jubee Tada",
+   "aliases": [],
+   "dblp": [
+    "118/1802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junmo-park",
+   "name": "Junmo Park",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-kristian-amundsen",
+   "name": "Kai Kristian Amundsen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karthik-swaminathan-dblpbdxdhbb",
+   "name": "Karthik Swaminathan",
+   "aliases": [],
+   "dblp": [
+    "13/3711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katie-lim-dblpcbhxaggg",
+   "name": "Katie Lim",
+   "aliases": [],
+   "dblp": [
+    "217/0666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keiji-kimura-dblpjixdghc",
+   "name": "Keiji Kimura",
+   "aliases": [],
+   "dblp": [
+    "98/3672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khalid-al-hawaj-dblpcahxbiaj",
+   "name": "Khalid Al-Hawaj",
+   "aliases": [],
+   "dblp": [
+    "207/1809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiyofumi-tanaka-dblpidxebdg",
+   "name": "Kiyofumi Tanaka",
+   "aliases": [],
+   "dblp": [
+    "83/4136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-nikas-dblphbxhedc",
+   "name": "Konstantinos Nikas",
+   "aliases": [],
+   "dblp": [
+    "71/7432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuan-lin-chiu-dblpajxhigj",
+   "name": "Kuan-Lin Chiu",
+   "aliases": [],
+   "dblp": [
+    "09/7869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-sauvage-dblpegxgefj",
+   "name": "Laurent Sauvage",
+   "aliases": [],
+   "dblp": [
+    "46/6459"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leandro-batista-ribeiro-dblpbiixbgid",
+   "name": "Leandro Batista Ribeiro",
+   "aliases": [],
+   "dblp": [
+    "188/1683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leila-delshadtehrani-dblpbhbxgiac",
+   "name": "Leila Delshadtehrani",
+   "aliases": [],
+   "dblp": [
+    "171/6802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonel-sousa-dblpsxleonelsousa",
+   "name": "Leonel Sousa",
+   "aliases": [],
+   "dblp": [
+    "s/LeonelSousa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lesley-shannon-dblpecxbbej",
+   "name": "Lesley Shannon",
+   "aliases": [],
+   "dblp": [
+    "42/1149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liang-chou-chen-dblpeajxjdjh",
+   "name": "Liang-Chou Chen",
+   "aliases": [],
+   "dblp": [
+    "409/9397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:libo-huang-dblpeixeigdyc",
+   "name": "Libo Huang",
+   "aliases": [],
+   "dblp": [
+    "48/4863-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lin-cheng",
+   "name": "Lin Cheng",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lina-sawalha-dblpagxbaejc",
+   "name": "Lina Sawalha",
+   "aliases": [],
+   "dblp": [
+    "06/10492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liu-yingying-dblpebcxcihh",
+   "name": "Liu Yingying",
+   "aliases": [],
+   "dblp": [
+    "412/2877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luming-wang-dblpeaxbahfd",
+   "name": "Luming Wang",
+   "aliases": [],
+   "dblp": [
+    "40/10753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-frans-kaashoek-dblpkxmfranskaashoek",
+   "name": "M. Frans Kaashoek",
+   "aliases": [],
+   "dblp": [
+    "k/MFransKaashoek"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magnus-sjalander-dblpfdxbhch",
+   "name": "Magnus Själander",
+   "aliases": [],
+   "dblp": [
+    "53/1727"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maja-malenko-dblpbjhxfaeg",
+   "name": "Maja Malenko",
+   "aliases": [],
+   "dblp": [
+    "197/5046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:majid-sabbagh-dblpbfjxjehe",
+   "name": "Majid Sabbagh",
+   "aliases": [],
+   "dblp": [
+    "159/9474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:malte-von-ehren",
+   "name": "Malte von Ehren",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcel-baunach-dblpagxbfif",
+   "name": "Marcel Baunach",
+   "aliases": [],
+   "dblp": [
+    "06/1585"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcia-sahaya-louis",
+   "name": "Marcia Sahaya Louis",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-hill",
+   "name": "Mark Hill (Huawei)",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-cowley-dblpdccxaccg",
+   "name": "Martin Cowley",
+   "aliases": [],
+   "dblp": [
+    "322/0226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-schulz-dblpahxgffj",
+   "name": "Martin Schulz",
+   "aliases": [],
+   "dblp": [
+    "07/6559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathieu-escouteloup-dblpcfbxjcda",
+   "name": "Mathieu Escouteloup",
+   "aliases": [],
+   "dblp": [
+    "251/9230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-perotti-dblpcjgxaicf",
+   "name": "Matteo Perotti",
+   "aliases": [],
+   "dblp": [
+    "296/0825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:max-doblas-dblpciaxceba",
+   "name": "Max Doblas",
+   "aliases": [],
+   "dblp": [
+    "280/2410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:max-whale",
+   "name": "Max Whale",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mazen-a-r-saghir-dblpahxgiic",
+   "name": "Mazen A. R. Saghir",
+   "aliases": [],
+   "dblp": [
+    "07/6882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehmetali-semi-yenimol-dblpdcixeaff",
+   "name": "Mehmetali Semi Yenimol",
+   "aliases": [],
+   "dblp": [
+    "328/4055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-clark-dblpggxbgfh",
+   "name": "Michael Clark",
+   "aliases": [],
+   "dblp": [
+    "66/1657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-jungmair-dblpcgfxjgbb",
+   "name": "Michael Jungmair",
+   "aliases": [],
+   "dblp": [
+    "265/9611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-m-swift-dblpsxmichaelmswift",
+   "name": "Michael M. Swift",
+   "aliases": [],
+   "dblp": [
+    "s/MichaelMSwift"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-schaffner-dblpbjxjeif",
+   "name": "Michael Schaffner",
+   "aliases": [],
+   "dblp": [
+    "19/9485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-silva-dblpaixbcda",
+   "name": "Miguel Silva",
+   "aliases": [],
+   "dblp": [
+    "08/1230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingyu-chen-dblpgcxfffi",
+   "name": "Mingyu Chen",
+   "aliases": [],
+   "dblp": [
+    "62/5558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingzi-wang-dblpdifxagag",
+   "name": "Mingzi Wang",
+   "aliases": [],
+   "dblp": [
+    "385/0606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miquel-moreto-dblpiaxbjae",
+   "name": "Miquel Moretó",
+   "aliases": [],
+   "dblp": [
+    "80/1904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamad-el-iskandarani-dblpcjhxfafh",
+   "name": "Mohamad El Iskandarani",
+   "aliases": [],
+   "dblp": [
+    "297/5057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moritz-schneider-dblpbffxehdcyb",
+   "name": "Moritz Schneider",
+   "aliases": [],
+   "dblp": [
+    "155/4732-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mriganka-shekhar-chakravarty-dblpcjfxijej",
+   "name": "Mriganka Shekhar Chakravarty",
+   "aliases": [],
+   "dblp": [
+    "295/8949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:myonghoon-yang-dblpcdgxgjdh",
+   "name": "Myonghoon Yang",
+   "aliases": [],
+   "dblp": [
+    "236/6937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marius-monton-dblpbhxgfhj",
+   "name": "Màrius Montón",
+   "aliases": [],
+   "dblp": [
+    "17/6579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-pemberton-dblpccdxhhag",
+   "name": "Nathan Pemberton",
+   "aliases": [],
+   "dblp": [
+    "223/7706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naxin-zhang-dblpbgbxacbb",
+   "name": "Naxin Zhang",
+   "aliases": [],
+   "dblp": [
+    "161/0211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nectarios-koziris-dblpcexegch",
+   "name": "Nectarios Koziris",
+   "aliases": [],
+   "dblp": [
+    "24/4627"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neel-gala-dblpbebxafih",
+   "name": "Neel Gala",
+   "aliases": [],
+   "dblp": [
+    "141/0587"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neethu-bal-mallya-dblpbgbxdchc",
+   "name": "Neethu Bal Mallya",
+   "aliases": [],
+   "dblp": [
+    "161/3272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nickolai-zeldovich-dblpjjxfhia",
+   "name": "Nickolai Zeldovich",
+   "aliases": [],
+   "dblp": [
+    "99/5780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikhita-kunati-dblpddcxcaje",
+   "name": "Nikhita Kunati",
+   "aliases": [],
+   "dblp": [
+    "332/2094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolaos-charalampos-papadopoulos-dblpchexhceh",
+   "name": "Nikolaos Charalampos Papadopoulos",
+   "aliases": [],
+   "dblp": [
+    "274/7247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikos-karystinos-dblpdhjxedaa",
+   "name": "Nikos Karystinos",
+   "aliases": [],
+   "dblp": [
+    "379/4300"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nils-wistoff-dblpcgexfebh",
+   "name": "Nils Wistoff",
+   "aliases": [],
+   "dblp": [
+    "264/5417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ninghui-sun-dblpcdxgdce",
+   "name": "Ninghui Sun",
+   "aliases": [],
+   "dblp": [
+    "23/6324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ningxiao-sun-dblpbgbxdijb",
+   "name": "Ningxiao Sun",
+   "aliases": [],
+   "dblp": [
+    "161/3891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-moroze-dblpdchxcbgh",
+   "name": "Noah Moroze",
+   "aliases": [],
+   "dblp": [
+    "327/2167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noam-gallmann",
+   "name": "Noam Gallmann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:odysseas-chatzopoulos-dblpcjfxifig",
+   "name": "Odysseas Chatzopoulos",
+   "aliases": [],
+   "dblp": [
+    "295/8586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ozcan-ozturk-dblpijxbhjfyb",
+   "name": "Ozcan Ozturk",
+   "aliases": [],
+   "dblp": [
+    "89/1795-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-gao",
+   "name": "Paul Gao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-h-j-kelly-dblpgaxhdc",
+   "name": "Paul H. J. Kelly",
+   "aliases": [],
+   "dblp": [
+    "60/732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-rigge-dblpbbgxcjgi",
+   "name": "Paul Rigge",
+   "aliases": [],
+   "dblp": [
+    "116/2968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-tomas-dblpibxfbdh",
+   "name": "Pedro Tomás",
+   "aliases": [],
+   "dblp": [
+    "81/5137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pengcheng-xu-dblpgfxeggjyf",
+   "name": "Pengcheng Xu",
+   "aliases": [],
+   "dblp": [
+    "65/4669-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:per-gunnar-kjeldsberg-dblpaexfijc",
+   "name": "Per Gunnar Kjeldsberg",
+   "aliases": [],
+   "dblp": [
+    "04/5892"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pete-warden-dblpbhhxijgh",
+   "name": "Pete Warden",
+   "aliases": [],
+   "dblp": [
+    "177/8967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-g-neumann-dblpnxpetergneumann",
+   "name": "Peter G. Neumann",
+   "aliases": [],
+   "dblp": [
+    "n/PeterGNeumann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-yuen-ho-hin",
+   "name": "Peter Yuen Ho Hin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippos-papaphilippou-dblpcccxbjcg",
+   "name": "Philippos Papaphilippou",
+   "aliases": [],
+   "dblp": [
+    "222/1926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pi-feng-chiu-dblphgxjcfg",
+   "name": "Pi-Feng Chiu",
+   "aliases": [],
+   "dblp": [
+    "76/9256"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pjotr-prins-dblpabxihbc",
+   "name": "Pjotr Prins",
+   "aliases": [],
+   "dblp": [
+    "01/8712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pulkit-gupta-dblpiaxjgeh",
+   "name": "Pulkit Gupta",
+   "aliases": [],
+   "dblp": [
+    "80/9647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafael-trapani-possignolo-dblpfhxbafjg",
+   "name": "Rafael Trapani Possignolo",
+   "aliases": [],
+   "dblp": [
+    "57/10596"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajesh-k-gupta-dblpcbdxjbdiyb",
+   "name": "Rajesh K. Gupta",
+   "aliases": [],
+   "dblp": [
+    "213/9138-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajiv-v-joshi-dblpecxfjhg",
+   "name": "Rajiv V. Joshi",
+   "aliases": [],
+   "dblp": [
+    "42/5976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:randy-h-katz-dblpkxrandyhkatz",
+   "name": "Randy H. Katz",
+   "aliases": [],
+   "dblp": [
+    "k/RandyHKatz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rishiyur-s-nikhil-dblpjbxdeg",
+   "name": "Rishiyur S. Nikhil",
+   "aliases": [],
+   "dblp": [
+    "91/346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ritchie-zhao-dblpbgdxdgcj",
+   "name": "Ritchie Zhao",
+   "aliases": [],
+   "dblp": [
+    "163/3629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-dockins-dblpgaxhfa",
+   "name": "Robert Dockins",
+   "aliases": [],
+   "dblp": [
+    "60/750"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-n-m-watson-dblphaxcbbi",
+   "name": "Robert N. M. Watson",
+   "aliases": [],
+   "dblp": [
+    "70/2118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronald-g-dreslinski-dblpidxbgbd",
+   "name": "Ronald G. Dreslinski",
+   "aliases": [],
+   "dblp": [
+    "83/1613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronan-lashermes-dblpbbjxbbjc",
+   "name": "Ronan Lashermes",
+   "aliases": [],
+   "dblp": [
+    "119/1192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rongkai-zhan",
+   "name": "Rongkai Zhan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruobing-han-dblpcdgxeihh",
+   "name": "Ruobing Han",
+   "aliases": [],
+   "dblp": [
+    "236/4877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruohan-yan-dblpdebxbcgd",
+   "name": "Ruohan Yan",
+   "aliases": [],
+   "dblp": [
+    "341/1263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryosuke-higashi-dblpbjgxhjhg",
+   "name": "Ryosuke Higashi",
+   "aliases": [],
+   "dblp": [
+    "196/7976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-pawan-kumar",
+   "name": "S. Pawan Kumar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sai-ganesh-bhairathi",
+   "name": "Sai Ganesh Bhairathi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandro-pinto-dblpbhaxaddb",
+   "name": "Sandro Pinto",
+   "aliases": [],
+   "dblp": [
+    "170/0331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-davidson-dblpffxgdjgyb",
+   "name": "Scott Davidson",
+   "aliases": [],
+   "dblp": [
+    "55/6396-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sean-peisert-dblpeaxejdi",
+   "name": "Sean Peisert",
+   "aliases": [],
+   "dblp": [
+    "40/4938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seyong-lee-dblpedxbeii",
+   "name": "Seyong Lee",
+   "aliases": [],
+   "dblp": [
+    "43/1488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaolin-xie-dblpbhixdcca",
+   "name": "Shaolin Xie",
+   "aliases": [],
+   "dblp": [
+    "178/3220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sheng-ma-dblphaxjhc",
+   "name": "Sheng Ma",
+   "aliases": [],
+   "dblp": [
+    "70/972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shrreya-singh",
+   "name": "Shrreya Singh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddant-singh",
+   "name": "Siddant Singh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:snorre-aunet-dblpghxgbdc",
+   "name": "Snorre Aunet",
+   "aliases": [],
+   "dblp": [
+    "67/6132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songyue-wang-dblpdeaxefdh",
+   "name": "Songyue Wang",
+   "aliases": [],
+   "dblp": [
+    "340/4537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-kaminsky",
+   "name": "Stephan Kaminsky",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steve-dai-dblpiaxbadjh",
+   "name": "Steve Dai",
+   "aliases": [],
+   "dblp": [
+    "80/10397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudhakar-yalamanchili-dblpbexfcda",
+   "name": "Sudhakar Yalamanchili",
+   "aliases": [],
+   "dblp": [
+    "14/5230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suyog-gupta-dblpbfbxggcf",
+   "name": "Suyog Gupta",
+   "aliases": [],
+   "dblp": [
+    "151/6625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takefumi-miyoshi-dblpbcxdije",
+   "name": "Takefumi Miyoshi",
+   "aliases": [],
+   "dblp": [
+    "12/3894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tamara-lehman-dblpbjbxhhjc",
+   "name": "Tamara Lehman",
+   "aliases": [],
+   "dblp": [
+    "191/7792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tariq-kurd",
+   "name": "Tariq Kurd",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thannirmalai-muthukaruppan-somu",
+   "name": "Thannirmalai Muthukaruppan Somu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thinh-hung-pham-dblpcchxcbij",
+   "name": "Thinh Hung Pham",
+   "aliases": [],
+   "dblp": [
+    "227/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiago-gomes-dblpbcixahja",
+   "name": "Tiago Gomes",
+   "aliases": [],
+   "dblp": [
+    "128/0790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiago-t-jost-dblpbjaxfbce",
+   "name": "Tiago T. Jost",
+   "aliases": [],
+   "dblp": [
+    "190/5124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianyue-lu-dblpbcfxcbbc",
+   "name": "Tianyue Lu",
+   "aliases": [],
+   "dblp": [
+    "125/2112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tieliang-vamber",
+   "name": "Tieliang Vamber",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-schmidt",
+   "name": "Tobias Schmidt",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomoaki-tanaka-dblpgdxciji",
+   "name": "Tomoaki Tanaka",
+   "aliases": [],
+   "dblp": [
+    "63/2898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trong-thuc-hoang-dblpbggxhbee",
+   "name": "Trong-Thuc Hoang",
+   "aliases": [],
+   "dblp": [
+    "166/7144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tuan-nguyen",
+   "name": "Tuan Nguyen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tutu-ajayi-dblpcaexecgd",
+   "name": "Tutu Ajayi",
+   "aliases": [],
+   "dblp": [
+    "204/4263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaibhav-verma-dblpbebxafij",
+   "name": "Vaibhav Verma",
+   "aliases": [],
+   "dblp": [
+    "141/0589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasileios-karakostas-dblpebxjgjd",
+   "name": "Vasileios Karakostas",
+   "aliases": [],
+   "dblp": [
+    "41/9693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:venkatesh-akella-dblpaxvenkateshakella",
+   "name": "Venkatesh Akella",
+   "aliases": [],
+   "dblp": [
+    "a/VenkateshAkella"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vijay-janapa-reddi-dblpiixcgba",
+   "name": "Vijay Janapa Reddi",
+   "aliases": [],
+   "dblp": [
+    "88/2610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wayne-luk-dblplxwayneluk",
+   "name": "Wayne Luk",
+   "aliases": [],
+   "dblp": [
+    "l/WayneLuk"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wesley-w-terpstra-dblphdxbfba",
+   "name": "Wesley W. Terpstra",
+   "aliases": [],
+   "dblp": [
+    "73/1510"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:willie-y-p-lim-dblpggxgdha",
+   "name": "Willie Y.-P. Lim",
+   "aliases": [],
+   "dblp": [
+    "66/6370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaobo-fan-dblpgexeaee",
+   "name": "Xiaobo Fan",
+   "aliases": [],
+   "dblp": [
+    "64/4044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinfei-guo-dblpbefxjbdh",
+   "name": "Xinfei Guo",
+   "aliases": [],
+   "dblp": [
+    "145/9137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiongfei-liao-dblpbfxfadh",
+   "name": "Xiongfei Liao",
+   "aliases": [],
+   "dblp": [
+    "15/5037"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yakun-sophia-shao-dblpbddxjjeb",
+   "name": "Yakun Sophia Shao",
+   "aliases": [],
+   "dblp": [
+    "133/9941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-ming-kuo-dblpfcxffci",
+   "name": "Yao-Ming Kuo",
+   "aliases": [],
+   "dblp": [
+    "52/5528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yasunori-osana-dblpbgxeb",
+   "name": "Yasunori Osana",
+   "aliases": [],
+   "dblp": [
+    "16/41"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ye-cao",
+   "name": "Ye Cao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yihai-zhang-dblpabxhicg",
+   "name": "Yihai Zhang",
+   "aliases": [],
+   "dblp": [
+    "01/7826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yijun-cui-dblpbgaxaica",
+   "name": "Yijun Cui",
+   "aliases": [],
+   "dblp": [
+    "160/0820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yonghae-kim-dblpcdhxabgg",
+   "name": "Yonghae Kim",
+   "aliases": [],
+   "dblp": [
+    "237/0166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yongje-lee-dblphcxgdec",
+   "name": "Yongje Lee",
+   "aliases": [],
+   "dblp": [
+    "72/6342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yongwen-wang-dblpgexdjia",
+   "name": "Yongwen Wang",
+   "aliases": [],
+   "dblp": [
+    "64/3980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-omori-dblpcfbxbdea",
+   "name": "Yu Omori",
+   "aliases": [],
+   "dblp": [
+    "251/1340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-yu-hsiao-dblpeajxjhjb",
+   "name": "Yu-Yu Hsiao",
+   "aliases": [],
+   "dblp": [
+    "409/9791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuanhu-cheng-dblpddfxbgjd",
+   "name": "Yuanhu Cheng",
+   "aliases": [],
+   "dblp": [
+    "335/1693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yun-liang-dblpidxccgf",
+   "name": "Yun Liang",
+   "aliases": [],
+   "dblp": [
+    "83/2265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunheung-paek-dblpgfxdhfb",
+   "name": "Yunheung Paek",
+   "aliases": [],
+   "dblp": [
+    "65/3751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yves-durand-dblpchxfjja",
+   "name": "Yves Durand",
+   "aliases": [],
+   "dblp": [
+    "27/5990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zach-moolman-dblpeaixddib",
+   "name": "Zach Moolman",
+   "aliases": [],
+   "dblp": [
+    "408/3381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zahra-azad-dblpcaaxaiaj",
+   "name": "Zahra Azad",
+   "aliases": [],
+   "dblp": [
+    "200/0809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zexin-fu-dblpdegxidcd",
+   "name": "Zexin Fu",
+   "aliases": [],
+   "dblp": [
+    "346/8323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiru-zhang-dblpibxecch",
+   "name": "Zhiru Zhang",
+   "aliases": [],
+   "dblp": [
+    "81/4227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhixuan-xu-dblpchexcagb",
+   "name": "Zhixuan Xu",
+   "aliases": [],
+   "dblp": [
+    "274/2061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zihao-yu-dblpbfixjjjg",
+   "name": "Zihao Yu",
+   "aliases": [],
+   "dblp": [
+    "158/9996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arun-thomas-dblpjdxfhd",
+   "name": "Arun Thomas",
+   "aliases": [],
+   "dblp": [
+    "93/573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:silviu-chiricescu-dblpbfbxhfch",
+   "name": "Silviu Chiricescu",
+   "aliases": [],
+   "dblp": [
+    "151/7527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-bradbury-dblpbdixcfjd",
+   "name": "Alex Bradbury",
+   "aliases": [],
+   "dblp": [
+    "138/2593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:g-s-madhusudan-dblpbefxhdde",
+   "name": "G. S. Madhusudan",
+   "aliases": [],
+   "dblp": [
+    "145/7334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arvind-dblpaxarvind",
+   "name": "Arvind",
+   "aliases": [],
+   "dblp": [
+    "a/Arvind"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:caroline-trippel-dblpbgcxjjjj",
+   "name": "Caroline Trippel",
+   "aliases": [],
+   "dblp": [
+    "162/9999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mengyuan-li-dblpbfhxeedhye",
+   "name": "Mengyuan Li",
+   "aliases": [],
+   "dblp": [
+    "157/4437-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeyavijayan-rajendran-dblphjxjaag",
+   "name": "Jeyavijayan Rajendran",
+   "aliases": [],
+   "dblp": [
+    "79/9006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kaki-ryan-dblpdeexfhdi",
+   "name": "Kaki Ryan",
+   "aliases": [],
+   "dblp": [
+    "344/5738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mengjia-yan-dblpbdhxafja",
+   "name": "Mengjia Yan",
+   "aliases": [],
+   "dblp": [
+    "137/0590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ognjen-glamocanin-dblpcfjxdjaj",
+   "name": "Ognjen Glamocanin",
+   "aliases": [],
+   "dblp": [
+    "259/3909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:patrick-schaumont-dblpdjxbcgj",
+   "name": "Patrick Schaumont",
+   "aliases": [],
+   "dblp": [
+    "39/1269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "carrv2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:arvind-dblpaxarvind",
+     "as_printed": "Arvind",
+     "role": "organizer"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silviu-chiricescu-dblpbfbxhfch",
+     "as_printed": "Silviu Chiricescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yunsup-lee-dblpdjxhfii",
+     "as_printed": "Yunsup Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-b-taylor-dblpajxdfgi",
+     "as_printed": "Michael B. Taylor",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-thomas-dblpjdxfhd",
+     "as_printed": "Arun Thomas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Computer Architecture Research with RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Experiences Using the RISC-V Ecosystem to Design an Accelerator-Centric SoC in TSMC 16nm",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tutu-ajayi-dblpcaexecgd",
+     "as_printed": "Tutu Ajayi"
+    },
+    {
+     "id": "name:khalid-al-hawaj-dblpcahxbiaj",
+     "as_printed": "Khalid Al-Hawaj"
+    },
+    {
+     "id": "name:aporva-amarnath-dblpcaexedjg",
+     "as_printed": "Aporva Amarnath"
+    },
+    {
+     "id": "name:steve-dai-dblpiaxbadjh",
+     "as_printed": "Steve Dai"
+    },
+    {
+     "id": "name:scott-davidson-dblpffxgdjgyb",
+     "as_printed": "Scott Davidson"
+    },
+    {
+     "id": "name:paul-gao",
+     "as_printed": "Paul Gao"
+    },
+    {
+     "id": "name:gai-liu-dblpbejxdjbf",
+     "as_printed": "Gai Liu"
+    },
+    {
+     "id": "name:anuj-rao-dblpbibxbide",
+     "as_printed": "Anuj Rao"
+    },
+    {
+     "id": "name:austin-rovinski-dblpbfjxaahg",
+     "as_printed": "Austin Rovinski"
+    },
+    {
+     "id": "name:ningxiao-sun-dblpbgbxdijb",
+     "as_printed": "Ningxiao Sun"
+    },
+    {
+     "id": "name:christopher-torng-dblpbdbxfbcd",
+     "as_printed": "Christopher Torng"
+    },
+    {
+     "id": "name:luis-vega-dblpbeaxiceh",
+     "as_printed": "Luis Vega"
+    },
+    {
+     "id": "name:bandhav-veluri-dblpcbixcfeb",
+     "as_printed": "Bandhav Veluri"
+    },
+    {
+     "id": "name:shaolin-xie-dblpbhixdcca",
+     "as_printed": "Shaolin Xie"
+    },
+    {
+     "id": "name:chun-zhao-dblpffxfej",
+     "as_printed": "Chun Zhao"
+    },
+    {
+     "id": "name:ritchie-zhao-dblpbgdxdgcj",
+     "as_printed": "Ritchie Zhao"
+    },
+    {
+     "id": "name:christopher-batten-dblpcaxegab",
+     "as_printed": "Christopher Batten"
+    },
+    {
+     "id": "name:ronald-g-dreslinski-dblpidxbgbd",
+     "as_printed": "Ronald G. Dreslinski"
+    },
+    {
+     "id": "name:rajesh-k-gupta-dblpcbdxjbdiyb",
+     "as_printed": "Rajesh K. Gupta"
+    },
+    {
+     "id": "name:michael-b-taylor-dblpajxdfgi",
+     "as_printed": "Michael B. Taylor"
+    },
+    {
+     "id": "name:zhiru-zhang-dblpibxecch",
+     "as_printed": "Zhiru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Low Voltage RISC-V Heterogeneous System",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:schuyler-eldridge-dblpbefxhfej",
+     "as_printed": "Schuyler Eldridge"
+    },
+    {
+     "id": "name:karthik-swaminathan-dblpbdxdhbb",
+     "as_printed": "Karthik Swaminathan"
+    },
+    {
+     "id": "name:nandhini-chandramoorthy-dblpcjxbbegj",
+     "as_printed": "Nandhini Chandramoorthy"
+    },
+    {
+     "id": "name:alper-buyuktosunoglu-dblpbixcigd",
+     "as_printed": "Alper Buyuktosunoglu"
+    },
+    {
+     "id": "name:alec-roelke-dblpbifxfhge",
+     "as_printed": "Alec Roelke"
+    },
+    {
+     "id": "name:xinfei-guo-dblpbefxjbdh",
+     "as_printed": "Xinfei Guo"
+    },
+    {
+     "id": "name:vaibhav-verma-dblpbebxafij",
+     "as_printed": "Vaibhav Verma"
+    },
+    {
+     "id": "name:rajiv-v-joshi-dblpecxfjhg",
+     "as_printed": "Rajiv V. Joshi"
+    },
+    {
+     "id": "name:mircea-r-stan-dblpsxmircearstan",
+     "as_printed": "Mircea R. Stan"
+    },
+    {
+     "id": "name:pradip-bose-dblpcbxegbc",
+     "as_printed": "Pradip Bose"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "BOOMv2: an open-source out-of-order RISC-V core",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:christopher-celio-dblpcaxjbae",
+     "as_printed": "Christopher Celio"
+    },
+    {
+     "id": "name:pi-feng-chiu-dblphgxjcfg",
+     "as_printed": "Pi-Feng Chiu"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "Borivoje Nikolic"
+    },
+    {
+     "id": "name:david-a-patterson-dblppxdapatterson",
+     "as_printed": "David A. Patterson"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Diplomatic Design Patterns: A TileLink Case Study",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:henry-cook-dblpfdxegih",
+     "as_printed": "Henry Cook"
+    },
+    {
+     "id": "name:wesley-w-terpstra-dblphdxbfba",
+     "as_printed": "Wesley W. Terpstra"
+    },
+    {
+     "id": "name:yunsup-lee-dblpdjxhfii",
+     "as_printed": "Yunsup Lee"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "HERO: Heterogeneous Embedded Research Platform for Exploring RISC-V Manycore Accelerators on FPGA",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andreas-kurth-dblpbjhxabcg",
+     "as_printed": "Andreas Kurth"
+    },
+    {
+     "id": "name:pirmin-vogel-dblpbefxhffc",
+     "as_printed": "Pirmin Vogel"
+    },
+    {
+     "id": "name:andrea-marongiu-dblpfixfgbb",
+     "as_printed": "Andrea Marongiu"
+    },
+    {
+     "id": "name:alessandro-capotondi-dblpbdcxgeih",
+     "as_printed": "Alessandro Capotondi"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Framework, and a 1680-core, 26 MB SRAM Parallel Processor Overlay on Xilinx UltraScale+ VU9P",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jan-gray-dblpbdbxeiga",
+     "as_printed": "Jan Gray"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Taiga: A Configurable RISC-V soft-processor framework for Heterogeneous Computing Systems Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eric-matthews-dblpibxjiga",
+     "as_printed": "Eric Matthews"
+    },
+    {
+     "id": "name:lesley-shannon-dblpecxbbej",
+     "as_printed": "Lesley Shannon"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A RISC V Extension for the Fresh Breeze Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jack-b-dennis-dblpfixbfia",
+     "as_printed": "Jack B. Dennis"
+    },
+    {
+     "id": "name:willie-y-p-lim-dblpggxgdha",
+     "as_printed": "Willie Y.-P. Lim"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:012",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Simty: generalized SIMT execution on RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:caroline-collange-dblpcfbxcagi",
+     "as_printed": "Caroline Collange"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:013",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Building Hardware Components for Memory Protection of Applications on a Tiny Processor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hyunyoung-oh-dblpcdgxhafa",
+     "as_printed": "Hyunyoung Oh"
+    },
+    {
+     "id": "name:yongje-lee-dblphcxgdec",
+     "as_printed": "Yongje Lee"
+    },
+    {
+     "id": "name:junmo-park",
+     "as_printed": "Junmo Park"
+    },
+    {
+     "id": "name:myonghoon-yang-dblpcdgxgjdh",
+     "as_printed": "Myonghoon Yang"
+    },
+    {
+     "id": "name:yunheung-paek-dblpgfxdhfb",
+     "as_printed": "Yunheung Paek"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:014",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Labeled RISC-V: A New Perspective on Software-Defined Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zihao-yu-dblpbfixjjjg",
+     "as_printed": "Zihao Yu"
+    },
+    {
+     "id": "name:bowen-huang-dblpbfjxaafe",
+     "as_printed": "Bowen Huang"
+    },
+    {
+     "id": "name:jiuyue-ma-dblpbehxbecf",
+     "as_printed": "Jiuyue Ma"
+    },
+    {
+     "id": "name:ninghui-sun-dblpcdxgdce",
+     "as_printed": "Ninghui Sun"
+    },
+    {
+     "id": "name:yungang-bao-dblpaixgjdh",
+     "as_printed": "Yungang Bao"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:015",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "RV-IOV: Tethering RISC-V Processors via Scalable I/O Virtualization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:luis-vega-dblpbeaxiceh",
+     "as_printed": "Luis Vega"
+    },
+    {
+     "id": "name:michael-b-taylor-dblpajxdfgi",
+     "as_printed": "Michael B. Taylor"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:016",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Evaluation of RISC-V RTL Designs with FPGA Simulation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:donggyu-kim-dblpbbxccec",
+     "as_printed": "Donggyu Kim"
+    },
+    {
+     "id": "name:christopher-celio-dblpcaxjbae",
+     "as_printed": "Christopher Celio"
+    },
+    {
+     "id": "name:david-biancolin-dblpbfixibjh",
+     "as_printed": "David Biancolin"
+    },
+    {
+     "id": "name:jonathan-bachrach-dblpjcxcaij",
+     "as_printed": "Jonathan Bachrach"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:017",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Full-System Simulation of Java Workloads With RISC-V and the Jikes Research Virtual Machine",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-maas-dblpagxgbehyb",
+     "as_printed": "Martin Maas"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    },
+    {
+     "id": "name:john-kubiatowicz-dblpkxjohnkubiatowicz",
+     "as_printed": "John Kubiatowicz"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:018",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "rv8: a high performance RISC-V to x86 binary translator",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-clark-dblpggxbgfh",
+     "as_printed": "Michael Clark"
+    },
+    {
+     "id": "name:bruce-hoult",
+     "as_printed": "Bruce Hoult"
+    }
+   ]
+  },
+  {
+   "id": "carrv2017:019",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "RISC5: Implementing the RISC-V ISA in gem5",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alec-roelke-dblpbifxfhge",
+     "as_printed": "Alec Roelke"
+    },
+    {
+     "id": "name:mircea-r-stan-dblpsxmircearstan",
+     "as_printed": "Mircea R. Stan"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:000",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2018:001",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:arvind-dblpaxarvind",
+     "as_printed": "Arvind",
+     "role": "organizer"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silviu-chiricescu-dblpbfbxhfch",
+     "as_printed": "Silviu Chiricescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yunsup-lee-dblpdjxhfii",
+     "as_printed": "Yunsup Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-b-taylor-dblpajxdfgi",
+     "as_printed": "Michael B. Taylor",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-thomas-dblpjdxfhd",
+     "as_printed": "Arun Thomas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:002",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2018:003",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Chiffre: A Configurable Hardware Fault Injection Framework for RISC-V Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:schuyler-eldridge-dblpbefxhfej",
+     "as_printed": "Schuyler Eldridge"
+    },
+    {
+     "id": "name:alper-buyuktosunoglu-dblpbixcigd",
+     "as_printed": "Alper Buyuktosunoglu"
+    },
+    {
+     "id": "name:pradip-bose-dblpcbxegbc",
+     "as_printed": "Pradip Bose"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:004",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Flexible Timing Simulation of RISC-V Processors with Sniper",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:neethu-bal-mallya-dblpbgbxdchc",
+     "as_printed": "Neethu Bal Mallya"
+    },
+    {
+     "id": "name:cecilia-gonzalez-alvarez-dblpgfxdfji",
+     "as_printed": "Cecilia González-Alvarez"
+    },
+    {
+     "id": "name:trevor-e-carlson-dblpdhxbaeeb",
+     "as_printed": "Trevor E. Carlson"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:005",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Implementation of Direct Segments on a RISC-V Processor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nikhita-kunati-dblpddcxcaje",
+     "as_printed": "Nikhita Kunati"
+    },
+    {
+     "id": "name:michael-m-swift-dblpsxmichaelmswift",
+     "as_printed": "Michael M. Swift"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:006",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Formally Verified Cryptographic Extension to a RISC-V Processor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:joseph-r-kiniry-dblpkxjosephkiniry",
+     "as_printed": "Joseph R. Kiniry"
+    },
+    {
+     "id": "name:daniel-m-zimmerman-dblpzxdmzimmerman",
+     "as_printed": "Daniel M. Zimmerman"
+    },
+    {
+     "id": "name:robert-dockins-dblpgaxhfa",
+     "as_printed": "Robert Dockins"
+    },
+    {
+     "id": "name:rishiyur-s-nikhil-dblpjbxdeg",
+     "as_printed": "Rishiyur S. Nikhil"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:007",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Designing Digital Signal Processors with RocketChip",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:paul-rigge-dblpbbgxcjgi",
+     "as_printed": "Paul Rigge"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "Borivoje Nikolic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:008",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Automating the Area-Delay Trade-off Problem",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:haven-skinner",
+     "as_printed": "Haven Skinner"
+    },
+    {
+     "id": "name:rafael-trapani-possignolo-dblpfhxbafjg",
+     "as_printed": "Rafael Trapani Possignolo"
+    },
+    {
+     "id": "name:jose-renau-dblpibxgajh",
+     "as_printed": "Jose Renau"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:009",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Debugging RISC-V Processors with FPGA-Accelerated RTL Simulation in the FPGA Cloud",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:donggyu-kim-dblpbbxccec",
+     "as_printed": "Donggyu Kim"
+    },
+    {
+     "id": "name:christopher-celio-dblpcaxjbae",
+     "as_printed": "Christopher Celio"
+    },
+    {
+     "id": "name:sagar-karandikar-dblpbefxcchf",
+     "as_printed": "Sagar Karandikar"
+    },
+    {
+     "id": "name:david-biancolin-dblpbfixibjh",
+     "as_printed": "David Biancolin"
+    },
+    {
+     "id": "name:jonathan-bachrach-dblpjcxcaij",
+     "as_printed": "Jonathan Bachrach"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2018:010",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Simulating Multi-Core RISC-V Systems in gem5",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tuan-ta-dblpbccxejej",
+     "as_printed": "Tuan Ta"
+    },
+    {
+     "id": "name:lin-cheng",
+     "as_printed": "Lin Cheng"
+    },
+    {
+     "id": "name:christopher-batten-dblpcaxegab",
+     "as_printed": "Christopher Batten"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:000",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2019:001",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-e-carlson-dblpdhxbaeeb",
+     "as_printed": "Trevor E. Carlson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silviu-chiricescu-dblpbfbxhfch",
+     "as_printed": "Silviu Chiricescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-thomas-dblpjdxfhd",
+     "as_printed": "Arun Thomas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:002",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2019:003",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "OpenPiton+Ariane: The First SMP Linux-booting RISC-V System Scaling from One to Many Cores",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jonathan-balkind-dblpbfhxcibc",
+     "as_printed": "Jonathan Balkind"
+    },
+    {
+     "id": "name:michael-schaffner-dblpbjxjeif",
+     "as_printed": "Michael Schaffner"
+    },
+    {
+     "id": "name:katie-lim-dblpcbhxaggg",
+     "as_printed": "Katie Lim"
+    },
+    {
+     "id": "name:florian-zaruba-dblpcdgxchjj",
+     "as_printed": "Florian Zaruba"
+    },
+    {
+     "id": "name:fei-gao-dblpbgxhccybg",
+     "as_printed": "Fei Gao"
+    },
+    {
+     "id": "name:jinzheng-tu",
+     "as_printed": "Jinzheng Tu"
+    },
+    {
+     "id": "name:david-wentzlaff-dblpejxecdj",
+     "as_printed": "David Wentzlaff"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:004",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Replicating and Mitigating Spectre Attacks on a Open Source RISC-V Microarchitecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:abraham-gonzalez-dblpchbxddhi",
+     "as_printed": "Abraham Gonzalez"
+    },
+    {
+     "id": "name:ben-korpan-dblpdaexhfhc",
+     "as_printed": "Ben Korpan"
+    },
+    {
+     "id": "name:jerry-zhao-dblpaixfbic",
+     "as_printed": "Jerry Zhao"
+    },
+    {
+     "id": "name:ed-younis-dblpcjgxadbg",
+     "as_printed": "Ed Younis"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:005",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Finger Finder: A Low-Energy Peak Detection Accelerator for Capacitive Touch Controllers",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kai-kristian-amundsen",
+     "as_printed": "Kai Kristian Amundsen"
+    },
+    {
+     "id": "name:gaute-myklebust-dblphixdgfe",
+     "as_printed": "Gaute Myklebust"
+    },
+    {
+     "id": "name:per-gunnar-kjeldsberg-dblpaexfijc",
+     "as_printed": "Per Gunnar Kjeldsberg"
+    },
+    {
+     "id": "name:magnus-jahre-dblpiixcibi",
+     "as_printed": "Magnus Jahre"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:006",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Vortex RISC-V GPGPU system: Extending the ISA, Synthesizing the Microarchitecture, and Modeling the Software Stack",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fares-elsabbagh-dblpcfjxcdej",
+     "as_printed": "Fares Elsabbagh"
+    },
+    {
+     "id": "name:bahar-asgari-dblpbjdxhddc",
+     "as_printed": "Bahar Asgari"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    },
+    {
+     "id": "name:sudhakar-yalamanchili-dblpbexfcda",
+     "as_printed": "Sudhakar Yalamanchili"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:007",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Variable Precision Floating-Point RISC-V Coprocessor Evaluation using Lightweight Software and Compiler Support",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tiago-t-jost-dblpbjaxfbce",
+     "as_printed": "Tiago T. Jost"
+    },
+    {
+     "id": "name:andrea-bocco-dblpcfbxcgbi",
+     "as_printed": "Andrea Bocco"
+    },
+    {
+     "id": "name:yves-durand-dblpchxfjja",
+     "as_printed": "Yves Durand"
+    },
+    {
+     "id": "name:christian-fabre-dblpijxehea",
+     "as_printed": "Christian Fabre"
+    },
+    {
+     "id": "name:florent-de-dinechin-dblphexbcae",
+     "as_printed": "Florent de Dinechin"
+    },
+    {
+     "id": "name:albert-cohen-dblpibxifiyb",
+     "as_printed": "Albert Cohen"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:008",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "IEEE Floating-Point Extensions for Containing Error in the RISC-V Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexander-underwood-dblpcefxgddf",
+     "as_printed": "Alexander Underwood"
+    },
+    {
+     "id": "name:tuan-nguyen",
+     "as_printed": "Tuan Nguyen"
+    },
+    {
+     "id": "name:james-e-stine-dblpcdxbgej",
+     "as_printed": "James E. Stine"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:009",
+   "edition": 3,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Federation: An Open-Source Chip Design Workflow",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:henry-cook-dblpfdxegih",
+     "as_printed": "Henry Cook"
+    },
+    {
+     "id": "name:yunsup-lee-dblpdjxhfii",
+     "as_printed": "Yunsup Lee"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:010",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Using FireSim to Enable Agile End-to-End RISC-V Computer Architecture Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sagar-karandikar-dblpbefxcchf",
+     "as_printed": "Sagar Karandikar"
+    },
+    {
+     "id": "name:david-biancolin-dblpbfixibjh",
+     "as_printed": "David Biancolin"
+    },
+    {
+     "id": "name:alon-amid-dblpcbixfiaa",
+     "as_printed": "Alon Amid"
+    },
+    {
+     "id": "name:nathan-pemberton-dblpccdxhhag",
+     "as_printed": "Nathan Pemberton"
+    },
+    {
+     "id": "name:albert-j-ou-dblpbjgxdihe",
+     "as_printed": "Albert J. Ou"
+    },
+    {
+     "id": "name:randy-h-katz-dblpkxrandyhkatz",
+     "as_printed": "Randy H. Katz"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "Borivoje Nikolic"
+    },
+    {
+     "id": "name:jonathan-bachrach-dblpjcxcaij",
+     "as_printed": "Jonathan Bachrach"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:011",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Fast TLB Simulation for RISC-V Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:xuan-guo-dblpicxcjaf",
+     "as_printed": "Xuan Guo"
+    },
+    {
+     "id": "name:robert-d-mullins-dblpdbxhij",
+     "as_printed": "Robert D. Mullins"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:012",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Towards Deep Learning using TensorFlow Lite on RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:marcia-sahaya-louis",
+     "as_printed": "Marcia Sahaya Louis"
+    },
+    {
+     "id": "name:zahra-azad-dblpcaaxaiaj",
+     "as_printed": "Zahra Azad"
+    },
+    {
+     "id": "name:leila-delshadtehrani-dblpbhbxgiac",
+     "as_printed": "Leila Delshadtehrani"
+    },
+    {
+     "id": "name:suyog-gupta-dblpbfbxggcf",
+     "as_printed": "Suyog Gupta"
+    },
+    {
+     "id": "name:pete-warden-dblpbhhxijgh",
+     "as_printed": "Pete Warden"
+    },
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi"
+    },
+    {
+     "id": "name:ajay-joshi-dblpcdxdcja",
+     "as_printed": "Ajay Joshi"
+    }
+   ]
+  },
+  {
+   "id": "carrv2019:013",
+   "edition": 3,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Nested-Parallelism PageRank on RISC-V Vector Multi-Processors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alon-amid-dblpcbixfiaa",
+     "as_printed": "Alon Amid"
+    },
+    {
+     "id": "name:albert-j-ou-dblpbjgxdihe",
+     "as_printed": "Albert J. Ou"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "Borivoje Nikolic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:000",
+   "edition": 4,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2020:001",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yungang-bao-dblpaixgjdh",
+     "as_printed": "Yungang Bao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-bradbury-dblpbdixcfjd",
+     "as_printed": "Alex Bradbury",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-e-carlson-dblpdhxbaeeb",
+     "as_printed": "Trevor E. Carlson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silviu-chiricescu-dblpbfbxhfch",
+     "as_printed": "Silviu Chiricescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:g-s-madhusudan-dblpbefxhdde",
+     "as_printed": "G. S. Madhusudan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:robert-d-mullins-dblpdbxhij",
+     "as_printed": "Robert D. Mullins",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-thomas-dblpjdxfhd",
+     "as_printed": "Arun Thomas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:002",
+   "edition": 4,
+   "year": 2020,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2020:003",
+   "edition": 4,
+   "year": 2020,
+   "kind": "invited",
+   "title": "CHERI-RISC-V: A Full Stack Solution Mitigating Spatial and Temporal Memory Vulnerabilities",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:simon-w-moore-dblpmxsimonwmoore",
+     "as_printed": "Simon W. Moore"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:004",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "TEE Boot Procedure with Crypto-accelerators in RISC-V Processors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ckristian-duran-dblpbjbxhfif",
+     "as_printed": "Ckristian Duran"
+    },
+    {
+     "id": "name:trong-thuc-hoang-dblpbggxhbee",
+     "as_printed": "Trong-Thuc Hoang"
+    },
+    {
+     "id": "name:akira-tsukamoto-dblpjcxfcba",
+     "as_printed": "Akira Tsukamoto"
+    },
+    {
+     "id": "name:kuniyasu-suzaki-dblpccxchie",
+     "as_printed": "Kuniyasu Suzaki"
+    },
+    {
+     "id": "name:cong-kha-pham-dblpecxfjga",
+     "as_printed": "Cong-Kha Pham"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:005",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Experiment on Replication of Side Channel Attack via Cache of RISC-V Berkeley Out-of-order Machine (BOOM) Implemented on FPGA",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anh-tien-le-dblpcifxeffb",
+     "as_printed": "Anh-Tien Le"
+    },
+    {
+     "id": "name:ba-anh-dao-dblpcifxeeja",
+     "as_printed": "Ba-Anh Dao"
+    },
+    {
+     "id": "name:kuniyasu-suzaki-dblpccxchie",
+     "as_printed": "Kuniyasu Suzaki"
+    },
+    {
+     "id": "name:cong-kha-pham-dblpecxfjga",
+     "as_printed": "Cong-Kha Pham"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:006",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Automatic Code Generation for Rocket Chip RoCC Accelerators",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pengcheng-xu-dblpgfxeggjyf",
+     "as_printed": "Pengcheng Xu"
+    },
+    {
+     "id": "name:yun-liang-dblpidxccgf",
+     "as_printed": "Yun Liang"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:007",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Efficient Multiple-ISA Embedded Processor Core Design Based on RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yuanhu-cheng-dblpddfxbgjd",
+     "as_printed": "Yuanhu Cheng"
+    },
+    {
+     "id": "name:libo-huang-dblpeixeigdyc",
+     "as_printed": "Libo Huang"
+    },
+    {
+     "id": "name:yijun-cui-dblpbgaxaica",
+     "as_printed": "Yijun Cui"
+    },
+    {
+     "id": "name:sheng-ma-dblphaxjhc",
+     "as_printed": "Sheng Ma"
+    },
+    {
+     "id": "name:yongwen-wang-dblpgexdjia",
+     "as_printed": "Yongwen Wang"
+    },
+    {
+     "id": "name:bincai-sui",
+     "as_printed": "Bincai Sui"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:008",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "PERC: Posit Enhanced Rocket Chip",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:arunkumar-m-v",
+     "as_printed": "Arunkumar M. V"
+    },
+    {
+     "id": "name:sai-ganesh-bhairathi",
+     "as_printed": "Sai Ganesh Bhairathi"
+    },
+    {
+     "id": "name:harshal-g-hayatnagarkar-dblpbffxffef",
+     "as_printed": "Harshal G. Hayatnagarkar"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:009",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Accelerate Cycle-Level Full-System Simulation of Multi-Core RISC-V Systems with Binary Translation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:xuan-guo-dblpicxcjaf",
+     "as_printed": "Xuan Guo"
+    },
+    {
+     "id": "name:robert-d-mullins-dblpdbxhij",
+     "as_printed": "Robert D. Mullins"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:010",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "A RISC-V SystemC-TLM simulator",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:marius-monton-dblpbhxgfhj",
+     "as_printed": "Màrius Montón"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:011",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Enabling Hardware Randomization Across the Cache Hierarchy in Linux-Class Processors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-doblas-dblpciaxceba",
+     "as_printed": "Max Doblas"
+    },
+    {
+     "id": "name:ioannis-vatistas-kostalabros",
+     "as_printed": "Ioannis-Vatistas Kostalabros"
+    },
+    {
+     "id": "name:miquel-moreto-dblpiaxbjae",
+     "as_printed": "Miquel Moretó"
+    },
+    {
+     "id": "name:carles-hernandez-dblphhxhede",
+     "as_printed": "Carles Hernández"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:012",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Recommendations for a Radically Secure ISA",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mathieu-escouteloup-dblpcfbxjcda",
+     "as_printed": "Mathieu Escouteloup"
+    },
+    {
+     "id": "name:jacques-fournier-dblphixdhhb",
+     "as_printed": "Jacques Fournier"
+    },
+    {
+     "id": "name:jean-louis-lanet-dblplxjeanlouislanet",
+     "as_printed": "Jean-Louis Lanet"
+    },
+    {
+     "id": "name:ronan-lashermes-dblpbbjxbbjc",
+     "as_printed": "Ronan Lashermes"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:013",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Prevention of Microarchitectural Covert Channels on an Open-Source 64-bit RISC-V Core",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nils-wistoff-dblpcgexfebh",
+     "as_printed": "Nils Wistoff"
+    },
+    {
+     "id": "name:moritz-schneider-dblpbffxehdcyb",
+     "as_printed": "Moritz Schneider"
+    },
+    {
+     "id": "name:frank-k-gurkaynak-dblpcixgchc",
+     "as_printed": "Frank K. Gürkaynak"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini"
+    },
+    {
+     "id": "name:gernot-heiser-dblphxgernotheiser",
+     "as_printed": "Gernot Heiser"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:014",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Enabling Virtual Memory Research on RISC-V with a Configurable TLB Hierarchy for the Rocket Chip Generator",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nikolaos-charalampos-papadopoulos-dblpchexhceh",
+     "as_printed": "Nikolaos Charalampos Papadopoulos"
+    },
+    {
+     "id": "name:vasileios-karakostas-dblpebxjgjd",
+     "as_printed": "Vasileios Karakostas"
+    },
+    {
+     "id": "name:konstantinos-nikas-dblphbxhedc",
+     "as_printed": "Konstantinos Nikas"
+    },
+    {
+     "id": "name:nectarios-koziris-dblpcexegch",
+     "as_printed": "Nectarios Koziris"
+    },
+    {
+     "id": "name:dionisios-n-pnevmatikatos-dblpaexdgjg",
+     "as_printed": "Dionisios N. Pnevmatikatos"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:015",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "HW/SW Approaches for RISC-V Code Size Reduction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:matteo-perotti-dblpcjgxaicf",
+     "as_printed": "Matteo Perotti"
+    },
+    {
+     "id": "name:pasquale-davide-schiavone-dblpbifxagig",
+     "as_printed": "Pasquale Davide Schiavone"
+    },
+    {
+     "id": "name:giuseppe-tagliavini-dblpaixjjch",
+     "as_printed": "Giuseppe Tagliavini"
+    },
+    {
+     "id": "name:davide-rossi-dblpedxcibfyb",
+     "as_printed": "Davide Rossi"
+    },
+    {
+     "id": "name:tariq-kurd",
+     "as_printed": "Tariq Kurd"
+    },
+    {
+     "id": "name:mark-hill",
+     "as_printed": "Mark Hill (Huawei)"
+    },
+    {
+     "id": "name:liu-yingying-dblpebcxcihh",
+     "as_printed": "Liu Yingying"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:016",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Software-Based Off-Chip Memory Protection for RISC-V Trusted Execution Environments",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gui-andrade",
+     "as_printed": "Gui Andrade"
+    },
+    {
+     "id": "name:dayeol-lee-dblpccdxhhfj",
+     "as_printed": "Dayeol Lee"
+    },
+    {
+     "id": "name:david-kohlbrenner-dblpbdbxfajd",
+     "as_printed": "David Kohlbrenner"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:017",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Ariane + NVDLA: Seamless Third-Party IP Integration with ESP",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:davide-giri-dblpbfixaiga",
+     "as_printed": "Davide Giri"
+    },
+    {
+     "id": "name:kuan-lin-chiu-dblpajxhigj",
+     "as_printed": "Kuan-Lin Chiu"
+    },
+    {
+     "id": "name:guy-eichler-dblpcjgxdjeb",
+     "as_printed": "Guy Eichler"
+    },
+    {
+     "id": "name:paolo-mantovani-dblpbixfiac",
+     "as_printed": "Paolo Mantovani"
+    },
+    {
+     "id": "name:nandhini-chandramoorthy-dblpcjxbbegj",
+     "as_printed": "Nandhini Chandramoorthy"
+    },
+    {
+     "id": "name:luca-p-carloni-dblpgixcgee",
+     "as_printed": "Luca P. Carloni"
+    }
+   ]
+  },
+  {
+   "id": "carrv2020:018",
+   "edition": 4,
+   "year": 2020,
+   "kind": "paper",
+   "title": "SonicBOOM: The 3rd Generation Berkeley Out-of-Order Machine",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jerry-zhao-dblpaixfbic",
+     "as_printed": "Jerry Zhao"
+    },
+    {
+     "id": "name:ben-korpan-dblpdaexhfhc",
+     "as_printed": "Ben Korpan"
+    },
+    {
+     "id": "name:abraham-gonzalez-dblpchbxddhi",
+     "as_printed": "Abraham Gonzalez"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:000",
+   "edition": 5,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2021:001",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yungang-bao-dblpaixgjdh",
+     "as_printed": "Yungang Bao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-bradbury-dblpbdixcfjd",
+     "as_printed": "Alex Bradbury",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-e-carlson-dblpdhxbaeeb",
+     "as_printed": "Trevor E. Carlson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silviu-chiricescu-dblpbfbxhfch",
+     "as_printed": "Silviu Chiricescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:g-s-madhusudan-dblpbefxhdde",
+     "as_printed": "G. S. Madhusudan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:robert-d-mullins-dblpdbxhij",
+     "as_printed": "Robert D. Mullins",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-thomas-dblpjdxfhd",
+     "as_printed": "Arun Thomas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:002",
+   "edition": 5,
+   "year": 2021,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2021:003",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "RISKA: Towards an Open-source RISC-V based Domain-specific System-on-Chip for SKA Data Processing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:arunkumar-m-v",
+     "as_printed": "Arunkumar M. V"
+    },
+    {
+     "id": "name:harshal-g-hayatnagarkar-dblpbffxffef",
+     "as_printed": "Harshal G. Hayatnagarkar"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:004",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "NeuralScale: A RISC-V Based Neural Processor Boosting AI Inference in Clouds",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rongkai-zhan",
+     "as_printed": "Rongkai Zhan"
+    },
+    {
+     "id": "name:xiaobo-fan-dblpgexeaee",
+     "as_printed": "Xiaobo Fan"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:005",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "RISC-V Dataflow Extension",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-cowley-dblpdccxaccg",
+     "as_printed": "Martin Cowley"
+    },
+    {
+     "id": "name:lina-sawalha-dblpagxbaejc",
+     "as_printed": "Lina Sawalha"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:006",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Versatile RISC-V ISA Galois Field arithmetic extension for cryptography and error-correction codes",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yao-ming-kuo-dblpfcxffci",
+     "as_printed": "Yao-Ming Kuo"
+    },
+    {
+     "id": "name:francisco-garcia-herrero-dblpbexbajdf",
+     "as_printed": "Francisco García-Herrero"
+    },
+    {
+     "id": "name:juan-antonio-maestro-dblphhxbge",
+     "as_printed": "Juan Antonio Maestro"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:007",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Performance Counter Design Variation in Rocket Chip via Feature-Oriented Programming",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:justin-deters-dblpbjdxghed",
+     "as_printed": "Justin Deters"
+    },
+    {
+     "id": "name:ron-k-cytron-dblpcxrcytron",
+     "as_printed": "Ron K. Cytron"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:008",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Supporting RISC-V Performance Counters through Performance analysis tools for Linux (Perf)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:joao-mario-domingos-dblpcjixigca",
+     "as_printed": "João Mário Domingos"
+    },
+    {
+     "id": "name:pedro-tomas-dblpibxfbdh",
+     "as_printed": "Pedro Tomás"
+    },
+    {
+     "id": "name:leonel-sousa-dblpsxleonelsousa",
+     "as_printed": "Leonel Sousa"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:009",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Towards Accurate Performance Modeling of RISC-V Designs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:odysseas-chatzopoulos-dblpcjfxifig",
+     "as_printed": "Odysseas Chatzopoulos"
+    },
+    {
+     "id": "name:george-marios-fragkoulis-dblpcjfxjadh",
+     "as_printed": "George-Marios Fragkoulis"
+    },
+    {
+     "id": "name:george-papadimitriou-dblpfexccbfyb",
+     "as_printed": "George Papadimitriou"
+    },
+    {
+     "id": "name:dimitris-gizopoulos-dblphjxbgjb",
+     "as_printed": "Dimitris Gizopoulos"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:010",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "From Swift to Mighty: A Cost-Benefit Analysis of Ibex and CV32E40P Regarding Application Performance, Power and Area",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:noam-gallmann",
+     "as_printed": "Noam Gallmann"
+    },
+    {
+     "id": "name:pirmin-vogel-dblpbefxhffc",
+     "as_printed": "Pirmin Vogel"
+    },
+    {
+     "id": "name:pasquale-davide-schiavone-dblpbifxagig",
+     "as_printed": "Pasquale Davide Schiavone"
+    },
+    {
+     "id": "name:luca-benini-dblpbxlucabenini",
+     "as_printed": "Luca Benini"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:011",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Introducing Fast and Secure Deterministic Stash Free Write Only Oblivious RAMs for Demand Paging in Keystone",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mriganka-shekhar-chakravarty-dblpcjfxijej",
+     "as_printed": "Mriganka Shekhar Chakravarty"
+    },
+    {
+     "id": "name:biswabandan-panda-dblpbbixijge",
+     "as_printed": "Biswabandan Panda"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:012",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Developing a Test Suite for Transient-Execution Attacks on RISC-V and CHERI-RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:franz-a-fuchs-dblpdgexhejf",
+     "as_printed": "Franz A. Fuchs"
+    },
+    {
+     "id": "name:jonathan-woodruff-dblpbdgxdjab",
+     "as_printed": "Jonathan Woodruff"
+    },
+    {
+     "id": "name:simon-w-moore-dblpmxsimonwmoore",
+     "as_printed": "Simon W. Moore"
+    },
+    {
+     "id": "name:peter-g-neumann-dblpnxpetergneumann",
+     "as_printed": "Peter G. Neumann"
+    },
+    {
+     "id": "name:robert-n-m-watson-dblphaxcbbi",
+     "as_printed": "Robert N. M. Watson"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:013",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Secure Speculative Execution via RISC-V Open Hardware Design",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:majid-sabbagh-dblpbfjxjehe",
+     "as_printed": "Majid Sabbagh"
+    },
+    {
+     "id": "name:yunsi-fei-dblpghxfggh",
+     "as_printed": "Yunsi Fei"
+    },
+    {
+     "id": "name:david-r-kaeli-dblpkxdavidrkaeli",
+     "as_printed": "David R. Kaeli"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:014",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Cryptography Acceleration in a RISC-V GPGPU",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:austin-adams-dblpdhxhjfc",
+     "as_printed": "Austin Adams"
+    },
+    {
+     "id": "name:pulkit-gupta-dblpiaxjgeh",
+     "as_printed": "Pulkit Gupta"
+    },
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:015",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Supporting RISC-V Full System Simulation in gem5",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:peter-yuen-ho-hin",
+     "as_printed": "Peter Yuen Ho Hin"
+    },
+    {
+     "id": "name:xiongfei-liao-dblpbfxfadh",
+     "as_printed": "Xiongfei Liao"
+    },
+    {
+     "id": "name:jin-cui",
+     "as_printed": "Jin Cui"
+    },
+    {
+     "id": "name:andrea-mondelli-dblpbgcxfbeh",
+     "as_printed": "Andrea Mondelli"
+    },
+    {
+     "id": "name:thannirmalai-muthukaruppan-somu",
+     "as_printed": "Thannirmalai Muthukaruppan Somu"
+    },
+    {
+     "id": "name:naxin-zhang-dblpbgbxacbb",
+     "as_printed": "Naxin Zhang"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:016",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Leveraging RISC-V to build an open-source (hardware) OS framework for reconfigurable IoT devices",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:miguel-silva-dblpaixbcda",
+     "as_printed": "Miguel Silva"
+    },
+    {
+     "id": "name:tiago-gomes-dblpbcixahja",
+     "as_printed": "Tiago Gomes"
+    },
+    {
+     "id": "name:sandro-pinto-dblpbhaxaddb",
+     "as_printed": "Sandro Pinto"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:017",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Flexible Uncore Infrastructure for RISC-V Core Development",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-jungmair-dblpcgfxjgbb",
+     "as_printed": "Michael Jungmair"
+    },
+    {
+     "id": "name:tobias-schmidt",
+     "as_printed": "Tobias Schmidt"
+    },
+    {
+     "id": "name:alexis-engelke-dblpcacxggbi",
+     "as_printed": "Alexis Engelke"
+    },
+    {
+     "id": "name:armin-ettenhofer-dblpdfixfjdb",
+     "as_printed": "Armin Ettenhofer"
+    },
+    {
+     "id": "name:felix-krayer-dblpeahxgbdd",
+     "as_printed": "Felix Krayer"
+    },
+    {
+     "id": "name:jonas-lauer-dblpecexfbgf",
+     "as_printed": "Jonas Lauer"
+    },
+    {
+     "id": "name:malte-von-ehren",
+     "as_printed": "Malte von Ehren"
+    },
+    {
+     "id": "name:martin-schulz-dblpahxgffj",
+     "as_printed": "Martin Schulz"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:018",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "rtlv: push-button verification of software on hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:noah-moroze-dblpdchxcbgh",
+     "as_printed": "Noah Moroze"
+    },
+    {
+     "id": "name:anish-athalye-dblpcadxihja",
+     "as_printed": "Anish Athalye"
+    },
+    {
+     "id": "name:m-frans-kaashoek-dblpkxmfranskaashoek",
+     "as_printed": "M. Frans Kaashoek"
+    },
+    {
+     "id": "name:nickolai-zeldovich-dblpjjxfhia",
+     "as_printed": "Nickolai Zeldovich"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:019",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Extending the RISC-V ISA for exploring advanced reconfigurable SIMD instructions",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philippos-papaphilippou-dblpcccxbjcg",
+     "as_printed": "Philippos Papaphilippou"
+    },
+    {
+     "id": "name:paul-h-j-kelly-dblpgaxhdc",
+     "as_printed": "Paul H. J. Kelly"
+    },
+    {
+     "id": "name:wayne-luk-dblplxwayneluk",
+     "as_printed": "Wayne Luk"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:020",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Supporting CUDA for an extended RISC-V GPU architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ruobing-han-dblpcdgxeihh",
+     "as_printed": "Ruobing Han"
+    },
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    },
+    {
+     "id": "name:jaewon-lee-dblpebxcdha",
+     "as_printed": "Jaewon Lee"
+    },
+    {
+     "id": "name:jaewoong-sim-dblpcfxbajff",
+     "as_printed": "Jaewoong Sim"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:021",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Arrow: A RISC-V Vector Accelerator for Machine Learning Inference",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:imad-al-assir-dblpcjhxeeia",
+     "as_printed": "Imad Al Assir"
+    },
+    {
+     "id": "name:mohamad-el-iskandarani-dblpcjhxfafh",
+     "as_printed": "Mohamad El Iskandarani"
+    },
+    {
+     "id": "name:hadi-rayan-al-sandid-dblpcjhxedbb",
+     "as_printed": "Hadi Rayan Al Sandid"
+    },
+    {
+     "id": "name:mazen-a-r-saghir-dblpahxgiic",
+     "as_printed": "Mazen A. R. Saghir"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:022",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Bringing OpenCL to Commodity RISC-V CPUs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    },
+    {
+     "id": "name:seyong-lee-dblpedxbeii",
+     "as_printed": "Seyong Lee"
+    },
+    {
+     "id": "name:jeffrey-s-vetter-dblpbdxfcia",
+     "as_printed": "Jeffrey S. Vetter"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:023",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "RISC-V Microarchitecture Simulation State Enumeration",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:griffin-knipe",
+     "as_printed": "Griffin Knipe"
+    },
+    {
+     "id": "name:derek-rodriguez-dblpbdhxeaid",
+     "as_printed": "Derek Rodriguez"
+    },
+    {
+     "id": "name:yunsi-fei-dblpghxfggh",
+     "as_printed": "Yunsi Fei"
+    },
+    {
+     "id": "name:david-r-kaeli-dblpkxdavidrkaeli",
+     "as_printed": "David R. Kaeli"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:024",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Enabling Design Space Exploration for RISC-V Secure Compute Environments",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ayaz-akram-dblpbjaxfbgb",
+     "as_printed": "Ayaz Akram"
+    },
+    {
+     "id": "name:venkatesh-akella-dblpaxvenkateshakella",
+     "as_printed": "Venkatesh Akella"
+    },
+    {
+     "id": "name:sean-peisert-dblpeaxejdi",
+     "as_printed": "Sean Peisert"
+    },
+    {
+     "id": "name:jason-lowe-power-dblpbdixebgg",
+     "as_printed": "Jason Lowe-Power"
+    }
+   ]
+  },
+  {
+   "id": "carrv2021:025",
+   "edition": 5,
+   "year": 2021,
+   "kind": "paper",
+   "title": "ERTOS: Enclaves in Real-Time Operating Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexander-thomas-dblpcfxfgab",
+     "as_printed": "Alexander Thomas"
+    },
+    {
+     "id": "name:stephan-kaminsky",
+     "as_printed": "Stephan Kaminsky"
+    },
+    {
+     "id": "name:dayeol-lee-dblpccdxhhfj",
+     "as_printed": "Dayeol Lee"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:000",
+   "edition": 6,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2022:001",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yungang-bao-dblpaixgjdh",
+     "as_printed": "Yungang Bao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-bradbury-dblpbdixcfjd",
+     "as_printed": "Alex Bradbury",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-e-carlson-dblpdhxbaeeb",
+     "as_printed": "Trevor E. Carlson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:silviu-chiricescu-dblpbfbxhfch",
+     "as_printed": "Silviu Chiricescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:g-s-madhusudan-dblpbefxhdde",
+     "as_printed": "G. S. Madhusudan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:robert-d-mullins-dblpdbxhij",
+     "as_printed": "Robert D. Mullins",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-thomas-dblpjdxfhd",
+     "as_printed": "Arun Thomas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:002",
+   "edition": 6,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2022:003",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Architecture and RISC-V ISA Extension Supporting Asynchronous and Flexible Parallel Far Memory Access",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:songyue-wang-dblpdeaxefdh",
+     "as_printed": "Songyue Wang"
+    },
+    {
+     "id": "name:luming-wang-dblpeaxbahfd",
+     "as_printed": "Luming Wang"
+    },
+    {
+     "id": "name:tianyue-lu-dblpbcfxcbbc",
+     "as_printed": "Tianyue Lu"
+    },
+    {
+     "id": "name:mingyu-chen-dblpgcxfffi",
+     "as_printed": "Mingyu Chen"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:004",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "The Case for Using Guix to Enable Reproducible RISC-V Software & Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:christopher-batten-dblpcaxegab",
+     "as_printed": "Christopher Batten"
+    },
+    {
+     "id": "name:pjotr-prins-dblpabxihbc",
+     "as_printed": "Pjotr Prins"
+    },
+    {
+     "id": "name:efraim-flashner",
+     "as_printed": "Efraim Flashner"
+    },
+    {
+     "id": "name:arun-isaac-dblpdfhxbggh",
+     "as_printed": "Arun Isaac"
+    },
+    {
+     "id": "name:jan-van-nieuwenhuizen",
+     "as_printed": "Jan van Nieuwenhuizen"
+    },
+    {
+     "id": "name:ekaitz-zarraga",
+     "as_printed": "Ekaitz Zarraga"
+    },
+    {
+     "id": "name:tuan-ta-dblpbccxejej",
+     "as_printed": "Tuan Ta"
+    },
+    {
+     "id": "name:austin-rovinski-dblpbfjxaahg",
+     "as_printed": "Austin Rovinski"
+    },
+    {
+     "id": "name:erik-garrison-dblpjixjhbi",
+     "as_printed": "Erik Garrison"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:005",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Automating Generation and Maintenance of a High-Quality Architectural Test Suite for RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:s-pawan-kumar",
+     "as_printed": "S. Pawan Kumar"
+    },
+    {
+     "id": "name:shrreya-singh",
+     "as_printed": "Shrreya Singh"
+    },
+    {
+     "id": "name:neel-gala-dblpbebxafih",
+     "as_printed": "Neel Gala"
+    },
+    {
+     "id": "name:allen-baum-dblpifxbbcdb",
+     "as_printed": "Allen Baum"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:006",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Enabling Heterogeneous, Multicore SoC Research with RISC-V and ESP",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:joseph-zuckerman-dblpchexajed",
+     "as_printed": "Joseph Zuckerman"
+    },
+    {
+     "id": "name:paolo-mantovani-dblpbixfiac",
+     "as_printed": "Paolo Mantovani"
+    },
+    {
+     "id": "name:davide-giri-dblpbfixaiga",
+     "as_printed": "Davide Giri"
+    },
+    {
+     "id": "name:luca-p-carloni-dblpgixcgee",
+     "as_printed": "Luca P. Carloni"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:007",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Open-Source RISC-V Linux-Compatible NVMM Emulator",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yu-omori-dblpcfbxbdea",
+     "as_printed": "Yu Omori"
+    },
+    {
+     "id": "name:keiji-kimura-dblpjixdghc",
+     "as_printed": "Keiji Kimura"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:008",
+   "edition": 6,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Hardware Support for Managed Languages: An Old Idea Whose Time Has Finally Come?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-maas-dblpagxgbehyb",
+     "as_printed": "Martin Maas"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:009",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "AOS-RISC-V: Towards Always-On Heap Memory Safety",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yonghae-kim-dblpcdhxabgg",
+     "as_printed": "Yonghae Kim"
+    },
+    {
+     "id": "name:anurag-kar-dblpdeixjaeh",
+     "as_printed": "Anurag Kar"
+    },
+    {
+     "id": "name:siddant-singh",
+     "as_printed": "Siddant Singh"
+    },
+    {
+     "id": "name:ammar-a-ratnani",
+     "as_printed": "Ammar A. Ratnani"
+    },
+    {
+     "id": "name:jaekyu-lee-dblpacxhfff",
+     "as_printed": "Jaekyu Lee"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:010",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Protection and Relocation Extension for RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:maja-malenko-dblpbjhxfaeg",
+     "as_printed": "Maja Malenko"
+    },
+    {
+     "id": "name:leandro-batista-ribeiro-dblpbiixbgid",
+     "as_printed": "Leandro Batista Ribeiro"
+    },
+    {
+     "id": "name:marcel-baunach-dblpagxbfif",
+     "as_printed": "Marcel Baunach"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:011",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "HYDRA: A Multi-core RISC-V with Cryptographically Useful Modes of Operation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ben-marshall-dblpccaxbbhc",
+     "as_printed": "Ben Marshall"
+    },
+    {
+     "id": "name:dan-page-dblppxdanpage",
+     "as_printed": "Dan Page"
+    },
+    {
+     "id": "name:thinh-hung-pham-dblpcchxcbij",
+     "as_printed": "Thinh Hung Pham"
+    },
+    {
+     "id": "name:max-whale",
+     "as_printed": "Max Whale"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:012",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "RISC-V Instruction Set Extension for Graph Applications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mehmetali-semi-yenimol-dblpdcixeaff",
+     "as_printed": "Mehmetali Semi Yenimol"
+    },
+    {
+     "id": "name:gulce-pulat-dblpdcixefeb",
+     "as_printed": "Gülce Pulat"
+    },
+    {
+     "id": "name:ozcan-ozturk-dblpijxbhjfyb",
+     "as_printed": "Ozcan Ozturk"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:013",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Shared Vector Register of RISC-V for the Future Hardware Acceleration",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tomoaki-tanaka-dblpgdxciji",
+     "as_printed": "Tomoaki Tanaka"
+    },
+    {
+     "id": "name:ryosuke-higashi-dblpbjgxhjhg",
+     "as_printed": "Ryosuke Higashi"
+    },
+    {
+     "id": "name:hidetaro-tanaka-dblpddexfdbe",
+     "as_printed": "Hidetaro Tanaka"
+    },
+    {
+     "id": "name:takefumi-miyoshi-dblpbcxdije",
+     "as_printed": "Takefumi Miyoshi"
+    },
+    {
+     "id": "name:yasunori-osana-dblpbgxeb",
+     "as_printed": "Yasunori Osana"
+    },
+    {
+     "id": "name:jubee-tada-dblpbbixbiac",
+     "as_printed": "Jubee Tada"
+    },
+    {
+     "id": "name:kiyofumi-tanaka-dblpidxebdg",
+     "as_printed": "Kiyofumi Tanaka"
+    },
+    {
+     "id": "name:hironori-nakajo-dblpjhxgicg",
+     "as_printed": "Hironori Nakajo"
+    }
+   ]
+  },
+  {
+   "id": "carrv2022:014",
+   "edition": 6,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Implementing Hardware Extensions for Multicore RISC-V GPUs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:000",
+   "edition": 7,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2023:001",
+   "edition": 7,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Feature-Oriented Cache Designs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:justin-deters-dblpbjdxghed",
+     "as_printed": "Justin Deters"
+    },
+    {
+     "id": "name:ron-k-cytron-dblpcxrcytron",
+     "as_printed": "Ron K. Cytron"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:002",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Design and Implementation of the Labeled RISC-V Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yungang-bao-dblpaixgjdh",
+     "as_printed": "Yungang Bao"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:003",
+   "edition": 7,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Minimizing the Energy Usage of Tiny RISC-V Cores",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:asbjorn-djupdal-dblpicxebjc",
+     "as_printed": "Asbjørn Djupdal"
+    },
+    {
+     "id": "name:magnus-sjalander-dblpfdxbhch",
+     "as_printed": "Magnus Själander"
+    },
+    {
+     "id": "name:magnus-jahre-dblpiixcibi",
+     "as_printed": "Magnus Jahre"
+    },
+    {
+     "id": "name:snorre-aunet-dblpghxgbdc",
+     "as_printed": "Snorre Aunet"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:004",
+   "edition": 7,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Cache Coherent Framework for RISC-V Many-core Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zexin-fu-dblpdegxidcd",
+     "as_printed": "Zexin Fu"
+    },
+    {
+     "id": "name:mingzi-wang-dblpdifxagag",
+     "as_printed": "Mingzi Wang"
+    },
+    {
+     "id": "name:yihai-zhang-dblpabxhicg",
+     "as_printed": "Yihai Zhang"
+    },
+    {
+     "id": "name:zhangxi-tan-dblpdjxfedh",
+     "as_printed": "Zhangxi Tan"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:005",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "The Double-Edged Sword: Uncovering Security Implications of Performance Optimization in TEE Design",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mengyuan-li-dblpbfhxeedhye",
+     "as_printed": "Mengyuan Li"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:006",
+   "edition": 7,
+   "year": 2023,
+   "kind": "paper",
+   "title": "RGen: A Tool for Generating RISC-V Compiler, Simulator, and Application Support",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:derek-zijie-tu",
+     "as_printed": "Derek Zijie Tu"
+    },
+    {
+     "id": "name:zhangxi-tan-dblpdjxfedh",
+     "as_printed": "Zhangxi Tan"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:007",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Instruction-Level Power Side-Channel Leakage Evaluation of Soft-Core CPUs on Shared FPGAs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ognjen-glamocanin-dblpcfjxdjaj",
+     "as_printed": "Ognjen Glamocanin"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:008",
+   "edition": 7,
+   "year": 2023,
+   "kind": "paper",
+   "title": "QEMU-CAS: A Full-System Cycle-Accurate Simulation Framework based on QEMU",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ye-cao",
+     "as_printed": "Ye Cao"
+    },
+    {
+     "id": "name:zhixuan-xu-dblpchexcagb",
+     "as_printed": "Zhixuan Xu"
+    },
+    {
+     "id": "name:zhangxi-tan-dblpdjxfedh",
+     "as_printed": "Zhangxi Tan"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:009",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Bringing Symbolic Execution to the Security Verification of Hardware Designs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kaki-ryan-dblpdeexfhdi",
+     "as_printed": "Kaki Ryan"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:010",
+   "edition": 7,
+   "year": 2023,
+   "kind": "paper",
+   "title": "A Genetic Algorithm for a Spectre Attack Agnostic to Branch Predictors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dorian-bourgeoisat-dblpecdxbiee",
+     "as_printed": "Dorian Bourgeoisat"
+    },
+    {
+     "id": "name:laurent-sauvage-dblpegxgefj",
+     "as_printed": "Laurent Sauvage"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:011",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Uncovering Transmitter Instructions on the RISC-V CVA6 Processor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:caroline-trippel-dblpbgcxjjjj",
+     "as_printed": "Caroline Trippel"
+    }
+   ]
+  },
+  {
+   "id": "carrv2023:012",
+   "edition": 7,
+   "year": 2023,
+   "kind": "panel",
+   "title": "Implications for the Design and Validation of Secure Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mengyuan-li-dblpbfhxeedhye",
+     "as_printed": "Mengyuan Li",
+     "role": "panelist"
+    },
+    {
+     "id": "name:caroline-trippel-dblpbgcxjjjj",
+     "as_printed": "Caroline Trippel",
+     "role": "panelist"
+    },
+    {
+     "id": "name:mengjia-yan-dblpbdhxafja",
+     "as_printed": "Mengjia Yan",
+     "role": "panelist"
+    }
+   ]
+  },
+  {
+   "id": "carrv2024:000",
+   "edition": 8,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carrv2024:001",
+   "edition": 8,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Pre-silicon Side-channel Leakage Assessment Across the Hardware/Software Boundary",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:patrick-schaumont-dblpdjxbcgj",
+     "as_printed": "Patrick Schaumont"
+    }
+   ]
+  },
+  {
+   "id": "carrv2024:002",
+   "edition": 8,
+   "year": 2024,
+   "kind": "paper",
+   "title": "GPGPU Pipeline Visualization for RISC-V SIMT Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yu-yu-hsiao-dblpeajxjhjb",
+     "as_printed": "Yu-Yu Hsiao"
+    },
+    {
+     "id": "name:liang-chou-chen-dblpeajxjdjh",
+     "as_printed": "Liang-Chou Chen"
+    },
+    {
+     "id": "name:chung-ho-chen-dblpcixfddf",
+     "as_printed": "Chung-Ho Chen"
+    }
+   ]
+  },
+  {
+   "id": "carrv2024:003",
+   "edition": 8,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Advancing Cloud Computing Capabilities on gem5 by Implementing the RISC-V Hypervisor Extension",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:george-marios-fragkoulis-dblpcjfxjadh",
+     "as_printed": "George-Marios Fragkoulis"
+    },
+    {
+     "id": "name:nikos-karystinos-dblpdhjxedaa",
+     "as_printed": "Nikos Karystinos"
+    },
+    {
+     "id": "name:george-papadimitriou-dblpfexccbfyb",
+     "as_printed": "George Papadimitriou"
+    },
+    {
+     "id": "name:dimitris-gizopoulos-dblphjxbgjb",
+     "as_printed": "Dimitris Gizopoulos"
+    }
+   ]
+  },
+  {
+   "id": "carrv2024:004",
+   "edition": 8,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Hardware Fuzzing: What? Why? How?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jeyavijayan-rajendran-dblphjxjaag",
+     "as_printed": "Jeyavijayan Rajendran"
+    }
+   ]
+  },
+  {
+   "id": "carrv2024:005",
+   "edition": 8,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Virgo: Cluster-level Matrix Unit Integration in GPUs for Scalability and Energy Efficiency",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hansung-kim-dblpeexeihbye",
+     "as_printed": "Hansung Kim"
+    },
+    {
+     "id": "name:ruohan-yan-dblpdebxbcgd",
+     "as_printed": "Ruohan Yan"
+    },
+    {
+     "id": "name:joshua-you-dblpdigxceaa",
+     "as_printed": "Joshua You"
+    },
+    {
+     "id": "name:tieliang-vamber",
+     "as_printed": "Tieliang Vamber"
+    },
+    {
+     "id": "name:yakun-sophia-shao-dblpbddxjjeb",
+     "as_printed": "Yakun Sophia Shao"
+    }
+   ]
+  },
+  {
+   "id": "carrv2024:006",
+   "edition": 8,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Extending RISC-V Keystone to Include Efficient Secure Memory",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tamara-lehman-dblpbjbxhhjc",
+     "as_printed": "Tamara Lehman"
+    },
+    {
+     "id": "name:zach-moolman-dblpeaixddib",
+     "as_printed": "Zach Moolman"
+    }
+   ]
+  }
+ ]
+}

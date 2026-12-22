@@ -1,0 +1,280 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "emergingbench",
+  "short": "EmergingBench",
+  "name": "Workshop on Driving Architecture Specialization with Benchmarks for Emerging Applications",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/emergingbench/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "October 2, 2022",
+   "place": "Chicago, IL, USA",
+   "web": "https://adacenter.org/micro-workshop-2022/",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andrew-mccrabb-dblpcebxedbc",
+   "name": "Andrew McCrabb",
+   "aliases": [],
+   "dblp": [
+    "241/4312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:antonino-tumeo-dblpfdxdgfe",
+   "name": "Antonino Tumeo",
+   "aliases": [],
+   "dblp": [
+    "53/3654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:baris-kasikci-dblpdbxbbacj",
+   "name": "Baris Kasikci",
+   "aliases": [],
+   "dblp": [
+    "31/11029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:reetuparna-das-dblpebxbcdb",
+   "name": "Reetuparna Das",
+   "aliases": [],
+   "dblp": [
+    "41/1231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:todd-austin-dblpaxtoddmaustin",
+   "name": "Todd Austin",
+   "aliases": [],
+   "dblp": [
+    "a/ToddMAustin"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:udit-gupta-dblphjxihfjyb",
+   "name": "Udit Gupta",
+   "aliases": [],
+   "dblp": [
+    "79/8759-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vijay-janapa-reddi-dblpiixcgba",
+   "name": "Vijay Janapa Reddi",
+   "aliases": [],
+   "dblp": [
+    "88/2610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sharad-malik-dblphjxgjde",
+   "name": "Sharad Malik",
+   "aliases": [],
+   "dblp": [
+    "79/6934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "emergingbench2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "emergingbench2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "ML Metrics: The Past, Present, and Future of Benchmarking ML Systems, Datasets, and Use Cases",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Genomics Bench: A benchmark suite of modern genomics workloads",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:reetuparna-das-dblpebxbcdb",
+     "as_printed": "Reetuparna Das"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "DeepRecSys: A System for Optimizing End-To-End At-scale Neural Recommendation Inference",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:udit-gupta-dblphjxihfjyb",
+     "as_printed": "Udit Gupta"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "VIP-Bench: A Benchmark Suite for Evaluating Privacy-Enhanced Computation Frameworks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:todd-austin-dblpaxtoddmaustin",
+     "as_printed": "Todd Austin"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Datacenter Applications: Past, Present, Future",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:baris-kasikci-dblpdbxbbacj",
+     "as_printed": "Baris Kasikci"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "DyGraph: A Dynamic Graph Generator and Benchmark Suite",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-mccrabb-dblpcebxedbc",
+     "as_printed": "Andrew McCrabb"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Benchmarking HPC systems for Mixed-Analytic Workloads",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:antonino-tumeo-dblpfdxdgfe",
+     "as_printed": "Antonino Tumeo"
+    }
+   ]
+  },
+  {
+   "id": "emergingbench2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "panel",
+   "title": "Benchmarks Panel",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sharad-malik-dblphjxgjde",
+     "as_printed": "Sharad Malik",
+     "role": "moderator"
+    },
+    {
+     "id": "name:todd-austin-dblpaxtoddmaustin",
+     "as_printed": "Todd Austin",
+     "role": "panelist"
+    },
+    {
+     "id": "name:reetuparna-das-dblpebxbcdb",
+     "as_printed": "Reetuparna Das",
+     "role": "panelist"
+    },
+    {
+     "id": "name:udit-gupta-dblphjxihfjyb",
+     "as_printed": "Udit Gupta",
+     "role": "panelist"
+    },
+    {
+     "id": "name:baris-kasikci-dblpdbxbbacj",
+     "as_printed": "Baris Kasikci",
+     "role": "panelist"
+    },
+    {
+     "id": "name:andrew-mccrabb-dblpcebxedbc",
+     "as_printed": "Andrew McCrabb",
+     "role": "panelist"
+    },
+    {
+     "id": "name:antonino-tumeo-dblpfdxdgfe",
+     "as_printed": "Antonino Tumeo",
+     "role": "panelist"
+    },
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi",
+     "role": "panelist"
+    }
+   ]
+  }
+ ]
+}

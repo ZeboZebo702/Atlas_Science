@@ -1,0 +1,178 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wntc",
+  "short": "WNTC",
+  "name": "Workshop on Near-Threshold Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/wntc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "December 2, 2012",
+   "place": "Vancouver, BC, Canada",
+   "web": "https://sigarch.org/call-contributions/wntc-2012-workshop-with-micro-2012",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amirali-baniasadi-dblpbfxdgfb",
+   "name": "Amirali Baniasadi",
+   "aliases": [],
+   "dblp": [
+    "15/3651"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farrukh-hijaz-dblpigxbafae",
+   "name": "Farrukh Hijaz",
+   "aliases": [],
+   "dblp": [
+    "86/10504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyoun-kyu-cho-dblpbbxbbacj",
+   "name": "Hyoun Kyu Cho",
+   "aliases": [],
+   "dblp": [
+    "11/11029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mostafa-farahani-dblpjexhdda",
+   "name": "Mostafa Farahani",
+   "aliases": [],
+   "dblp": [
+    "94/7330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omer-khan-dblpbaxfaaf",
+   "name": "Omer Khan",
+   "aliases": [],
+   "dblp": [
+    "10/5005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qingchuan-shi-dblpbdaxdbfd",
+   "name": "Qingchuan Shi",
+   "aliases": [],
+   "dblp": [
+    "130/3153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-a-mahlke-dblpmxsamahlke",
+   "name": "Scott A. Mahlke",
+   "aliases": [],
+   "dblp": [
+    "m/SAMahlke"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wntc2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wntc2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Dynamic acceleration of multithreaded program critical paths in near-threshold systems",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hyoun-kyu-cho-dblpbbxbbacj",
+     "as_printed": "Hyoun Kyu Cho"
+    },
+    {
+     "id": "name:scott-a-mahlke-dblpmxsamahlke",
+     "as_printed": "Scott A. Mahlke"
+    }
+   ]
+  },
+  {
+   "id": "wntc2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Low-Latency Mechanisms for Near-Threshold Operation of Private Caches in Shared Memory Multicores",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:farrukh-hijaz-dblpigxbafae",
+     "as_printed": "Farrukh Hijaz"
+    },
+    {
+     "id": "name:qingchuan-shi-dblpbdaxdbfd",
+     "as_printed": "Qingchuan Shi"
+    },
+    {
+     "id": "name:omer-khan-dblpbaxfaaf",
+     "as_printed": "Omer Khan"
+    }
+   ]
+  },
+  {
+   "id": "wntc2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Performance and Power Solutions for Caches Using 8T SRAM Cells",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:mostafa-farahani-dblpjexhdda",
+     "as_printed": "Mostafa Farahani"
+    },
+    {
+     "id": "name:amirali-baniasadi-dblpbfxdgfb",
+     "as_printed": "Amirali Baniasadi"
+    }
+   ]
+  }
+ ]
+}

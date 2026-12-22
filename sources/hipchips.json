@@ -1,0 +1,2372 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "hipchips",
+  "short": "HiPChips",
+  "name": "Workshop on High Performance Chiplet and Interconnect Architectures",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/HiPChips_atlas",
+  "site": "https://atlas-science.github.io/HiPChips_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "June 19, 2022",
+   "place": "New York, NY, USA",
+   "web": "https://hipchips.github.io/isca2022/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 2,
+   "year": 2023,
+   "dates": "February 26, 2023",
+   "place": "Montreal, Canada",
+   "web": "https://hipchips.github.io/hpca2023/",
+   "programme": true,
+   "host": "hpca"
+  },
+  {
+   "n": 3,
+   "year": 2023,
+   "dates": "June 17, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://hipchips.github.io/isca2023/",
+   "programme": true,
+   "host": "isca"
+  },
+  {
+   "n": 4,
+   "year": 2024,
+   "dates": "November 2-6, 2024",
+   "place": "Austin, TX, USA",
+   "web": "https://hipchips.github.io/micro2024",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 5,
+   "year": 2025,
+   "dates": "October 18-22, 2025",
+   "place": "Seoul, Korea",
+   "web": "https://hipchips.github.io/micro2025",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:weifeng-zhang-dblpbjxjejyd",
+   "name": "Weifeng Zhang",
+   "aliases": [],
+   "dblp": [
+    "19/949-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dharmesh-jani-dblpchexhdag",
+   "name": "Dharmesh Jani",
+   "aliases": [],
+   "dblp": [
+    "274/7306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bapi-vinnakota-dblpdbxfchb",
+   "name": "Bapi Vinnakota",
+   "aliases": [],
+   "dblp": [
+    "31/5271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:debendra-das-sharma-dblphjxceaa",
+   "name": "Debendra Das Sharma",
+   "aliases": [],
+   "dblp": [
+    "79/2400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kaisheng-ma-dblpbddxeafd",
+   "name": "Kaisheng Ma",
+   "aliases": [],
+   "dblp": [
+    "133/4053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arindam-mallik-dblphaxciif",
+   "name": "Arindam Mallik",
+   "aliases": [],
+   "dblp": [
+    "70/2885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chester-park-dblphexigae",
+   "name": "Chester Park",
+   "aliases": [],
+   "dblp": [
+    "74/8604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chixiao-chen-dblpbcfxcefc",
+   "name": "Chixiao Chen",
+   "aliases": [],
+   "dblp": [
+    "125/2452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:durgesh-srivastava-dblpcaxbbbhi",
+   "name": "Durgesh Srivastava",
+   "aliases": [],
+   "dblp": [
+    "20/11178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:elad-alon-dblpfjxffgb",
+   "name": "Elad Alon",
+   "aliases": [],
+   "dblp": [
+    "59/5561"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fitzgerald-park-dblpdhxbaijbyb",
+   "name": "Fitzgerald Park",
+   "aliases": [],
+   "dblp": [
+    "37/10891-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabriel-h-loh-dblpadxchic",
+   "name": "Gabriel H. Loh",
+   "aliases": [],
+   "dblp": [
+    "03/2782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:huaiyu-meng-dblpccfxefgi",
+   "name": "Huaiyu Meng",
+   "aliases": [],
+   "dblp": [
+    "225/4568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jayaprakash-balachandran-dblpbcbxdcie",
+   "name": "Jayaprakash Balachandran",
+   "aliases": [],
+   "dblp": [
+    "121/3284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-j-wuu-dblpdgxbacff",
+   "name": "John J. Wuu",
+   "aliases": [],
+   "dblp": [
+    "36/10255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:minsoon-hwang-dblpbdaxcecd",
+   "name": "Minsoon Hwang",
+   "aliases": [],
+   "dblp": [
+    "130/2423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathan-kalyanasundharam-dblpfixihj",
+   "name": "Nathan Kalyanasundharam",
+   "aliases": [],
+   "dblp": [
+    "58/879"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:olivia-wu",
+   "name": "Olivia Wu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peipei-zhou-dblpbfaxjedg",
+   "name": "Peipei Zhou",
+   "aliases": [],
+   "dblp": [
+    "150/9436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ravi-agarwal-dblpbdbxicdf",
+   "name": "Ravi Agarwal",
+   "aliases": [],
+   "dblp": [
+    "131/8235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tawfik-arabi-dblpehxihef",
+   "name": "Tawfik Arabi",
+   "aliases": [],
+   "dblp": [
+    "47/8745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuan-xie-dblpxxyuanxie",
+   "name": "Yuan Xie",
+   "aliases": [],
+   "dblp": [
+    "x/YuanXie"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-burlak-dblpcebxifde",
+   "name": "Alex Burlak",
+   "aliases": [],
+   "dblp": [
+    "241/8534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:allan-cantle-dblphcxfejf",
+   "name": "Allan Cantle",
+   "aliases": [],
+   "dblp": [
+    "72/5495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anshuman-mittal",
+   "name": "Anshuman Mittal",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anu-ramamurthy",
+   "name": "Anu Ramamurthy",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bob-brennan-dblpjjxjcd",
+   "name": "Bob Brennan",
+   "aliases": [],
+   "dblp": [
+    "99/923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carole-jean-wu-dblpcgxjgff",
+   "name": "Carole-Jean Wu",
+   "aliases": [],
+   "dblp": [
+    "26/9655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cliff-grossner",
+   "name": "Cliff Grossner",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cliff-young-dblpgexbcei",
+   "name": "Cliff Young",
+   "aliases": [],
+   "dblp": [
+    "64/1248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-z-pan-dblppxdavidzhigangpan",
+   "name": "David Z. Pan",
+   "aliases": [],
+   "dblp": [
+    "p/DavidZhigangPan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dinesh-patil-dblpejxeajd",
+   "name": "Dinesh Patil",
+   "aliases": [],
+   "dblp": [
+    "49/4093"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:doyoung-kim",
+   "name": "Doyoung Kim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:duncan-w-haldane-dblpbcdxghdg",
+   "name": "Duncan W. Haldane",
+   "aliases": [],
+   "dblp": [
+    "123/6736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eduard-roytman-dblpjgxbadfa",
+   "name": "Eduard Roytman",
+   "aliases": [],
+   "dblp": [
+    "96/10350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frederic-t-chong-dblpcxftchong",
+   "name": "Frederic T. Chong",
+   "aliases": [],
+   "dblp": [
+    "c/FTChong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gokul-krishnan-dblpbfbxbbgf",
+   "name": "Gokul Krishnan",
+   "aliases": [],
+   "dblp": [
+    "151/1165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeff-defilippi",
+   "name": "Jeff Defilippi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiaqi-gu-dblpbehxbbjayc",
+   "name": "Jiaqi Gu",
+   "aliases": [],
+   "dblp": [
+    "147/1190-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-wilson-dblpcgxcjfd",
+   "name": "John Wilson",
+   "aliases": [],
+   "dblp": [
+    "26/2953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ken-chang-dblpecxbacfe",
+   "name": "Ken Chang",
+   "aliases": [],
+   "dblp": [
+    "42/10254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koichi-yamaguchi-dblphixcbjd",
+   "name": "Koichi Yamaguchi",
+   "aliases": [],
+   "dblp": [
+    "78/2193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyoungmin-lee",
+   "name": "Kyoungmin Lee",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lihong-cao-dblpbbjxjcdc",
+   "name": "Lihong Cao",
+   "aliases": [],
+   "dblp": [
+    "119/9232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mahesh-maddury-dblpdihxafhe",
+   "name": "Mahesh Maddury",
+   "aliases": [],
+   "dblp": [
+    "387/0574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mahmut-yilmaz-dblpdaxdcgd",
+   "name": "Mahmut Yilmaz",
+   "aliases": [],
+   "dblp": [
+    "30/3263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-b-taylor-dblpajxdfgi",
+   "name": "Michael B. Taylor",
+   "aliases": [],
+   "dblp": [
+    "09/3568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:navid-asadizanjani-dblpbdfxfdjg",
+   "name": "Navid Asadizanjani",
+   "aliases": [],
+   "dblp": [
+    "135/5396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nir-sever-dblpeajxidii",
+   "name": "Nir Sever",
+   "aliases": [],
+   "dblp": [
+    "409/8388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:onur-mutlu-dblpmxonurmutlu",
+   "name": "Onur Mutlu",
+   "aliases": [],
+   "dblp": [
+    "m/OnurMutlu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prudhvi-nethi",
+   "name": "Prudhvi Nethi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:puneet-gupta-dblpagxbdidyb",
+   "name": "Puneet Gupta",
+   "aliases": [],
+   "dblp": [
+    "06/1383-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raja-swaminathan-dblpdbgxdbie",
+   "name": "Raja Swaminathan",
+   "aliases": [],
+   "dblp": [
+    "316/3184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rakesh-kumar-dblpjixedhbyc",
+   "name": "Rakesh Kumar",
+   "aliases": [],
+   "dblp": [
+    "98/4371-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rishi-chugh",
+   "name": "Rishi Chugh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rohit-mittal-dblpddxdjg",
+   "name": "Rohit Mittal",
+   "aliases": [],
+   "dblp": [
+    "33/396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saeed-fathololoumi-dblpcgfxbcei",
+   "name": "Saeed Fathololoumi",
+   "aliases": [],
+   "dblp": [
+    "265/1248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sajjad-moazeni-dblpbefxfeab",
+   "name": "Sajjad Moazeni",
+   "aliases": [],
+   "dblp": [
+    "145/5401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shahab-ardalan-dblpjfxdfhc",
+   "name": "Shahab Ardalan",
+   "aliases": [],
+   "dblp": [
+    "95/3572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shalabh-gupta-dblpbixhec",
+   "name": "Shalabh Gupta",
+   "aliases": [],
+   "dblp": [
+    "18/742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siamak-tavallaei-dblpedaxgibc",
+   "name": "Siamak Tavallaei",
+   "aliases": [],
+   "dblp": [
+    "430/6812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srikant-bharadwaj-dblpcdcxabdh",
+   "name": "Srikant Bharadwaj",
+   "aliases": [],
+   "dblp": [
+    "232/0137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srilatha-manne-dblpihxfach",
+   "name": "Srilatha Manne",
+   "aliases": [],
+   "dblp": [
+    "87/5027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sung-kyu-lim-dblpfixccdf",
+   "name": "Sung Kyu Lim",
+   "aliases": [],
+   "dblp": [
+    "58/2235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sunil-gupta",
+   "name": "Sunil Gupta",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:suresh-subramaniam",
+   "name": "Suresh Subramaniam",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:syrus-ziai",
+   "name": "Syrus Ziai",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tianqi-tang-dblpbgaxbgbgyb",
+   "name": "Tianqi Tang",
+   "aliases": [],
+   "dblp": [
+    "160/1616-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tushar-krishna-dblpfaxcecb",
+   "name": "Tushar Krishna",
+   "aliases": [],
+   "dblp": [
+    "50/2421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:venkat-ramesh-dblpdhhxdhcd",
+   "name": "Venkat Ramesh",
+   "aliases": [],
+   "dblp": [
+    "377/3723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vijay-janapa-reddi-dblpiixcgba",
+   "name": "Vijay Janapa Reddi",
+   "aliases": [],
+   "dblp": [
+    "88/2610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:weiming-zhao-dblpfgxdade",
+   "name": "Weiming Zhao",
+   "aliases": [],
+   "dblp": [
+    "56/3034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yarui-peng-dblpgfxbajhi",
+   "name": "Yarui Peng",
+   "aliases": [],
+   "dblp": [
+    "65/10978"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yu-cao-dblpgixgfgdyb",
+   "name": "Yu Cao",
+   "aliases": [],
+   "dblp": [
+    "68/6563-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "hipchips2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-b-taylor-dblpajxdfgi",
+     "as_printed": "Michael B. Taylor",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuan-xie-dblpxxyuanxie",
+     "as_printed": "Yuan Xie",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Memory Centric Computing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Chiplet-based Waferscale Computing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rakesh-kumar-dblpjixedhbyc",
+     "as_printed": "Rakesh Kumar"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "OCP Open Domain Specific Architecture (ODSA): Approach to Creating Open Chiplet Ecosystem under OCP",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bapi-vinnakota-dblpdbxfchb",
+     "as_printed": "Bapi Vinnakota"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "OCP ODSA's Bunch of Wire (BoW) Interface for Die to Die Applications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bapi-vinnakota-dblpdbxfchb",
+     "as_printed": "Bapi Vinnakota"
+    },
+    {
+     "id": "name:elad-alon-dblpfjxffgb",
+     "as_printed": "Elad Alon"
+    },
+    {
+     "id": "name:jayaprakash-balachandran-dblpbcbxdcie",
+     "as_printed": "Jayaprakash Balachandran"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Redefining Computing Architecture Boundaries with Off-Package Chiplets - An Energy Centric Computing Perspective",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:allan-cantle-dblphcxfejf",
+     "as_printed": "Allan Cantle"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "HALO: a compiler framework for heterogeneous chiplet architectures with near-zero interconnect latencies",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:weiming-zhao-dblpfgxdade",
+     "as_printed": "Weiming Zhao"
+    },
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "The Case for a Universal Chiplet Revolution",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cliff-young-dblpgexbcei",
+     "as_printed": "Cliff Young"
+    },
+    {
+     "id": "name:rohit-mittal-dblpddxdjg",
+     "as_printed": "Rohit Mittal"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "HPC/AI system opportunity with integrated photonics chiplets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eduard-roytman-dblpjgxbadfa",
+     "as_printed": "Eduard Roytman"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "What is the right Die-to-Die Interface? A Comparison Study",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shahab-ardalan-dblpjfxdfhc",
+     "as_printed": "Shahab Ardalan"
+    },
+    {
+     "id": "name:bapi-vinnakota-dblpdbxfchb",
+     "as_printed": "Bapi Vinnakota"
+    },
+    {
+     "id": "name:tawfik-arabi-dblpehxihef",
+     "as_printed": "Tawfik Arabi"
+    },
+    {
+     "id": "name:elad-alon-dblpfjxffgb",
+     "as_printed": "Elad Alon"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Heterogeneous Chiplet-based Architecture for In-Memory Acceleration of DNNs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gokul-krishnan-dblpbfbxbbgf",
+     "as_printed": "Gokul Krishnan"
+    },
+    {
+     "id": "name:yu-cao-dblpgixgfgdyb",
+     "as_printed": "Yu Cao"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:013",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Dual-Stripline Configuration for Efficient Signal Routing in the Bunch-of-Wires (BOW) Interface",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shalabh-gupta-dblpbixhec",
+     "as_printed": "Shalabh Gupta"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:014",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Design Space for Chiplet IO",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ken-chang-dblpecxbacfe",
+     "as_printed": "Ken Chang"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:015",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Software-defined Design for Systems of Chiplets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:duncan-w-haldane-dblpbcdxghdg",
+     "as_printed": "Duncan W. Haldane"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:016",
+   "edition": 1,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Chiplet's March to the 3D V-Cache and Beyond",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:john-j-wuu-dblpdgxbacff",
+     "as_printed": "John J. Wuu"
+    },
+    {
+     "id": "name:raja-swaminathan-dblpdbgxdbie",
+     "as_printed": "Raja Swaminathan"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:017",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Configurable IO Chiplet Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rishi-chugh",
+     "as_printed": "Rishi Chugh"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:018",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Hyperscaler use cases and challenges for heterogeneous integration",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ravi-agarwal-dblpbdbxicdf",
+     "as_printed": "Ravi Agarwal"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:019",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Glass Interposer Integration of Logic and Memory Chiplets: PPA and Power/Signal Integrity Benefits",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sung-kyu-lim-dblpfixccdf",
+     "as_printed": "Sung Kyu Lim"
+    },
+    {
+     "id": "name:ravi-agarwal-dblpbdbxicdf",
+     "as_printed": "Ravi Agarwal"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:020",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Chiplets and Sustainability",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:srilatha-manne-dblpihxfach",
+     "as_printed": "Srilatha Manne"
+    },
+    {
+     "id": "name:carole-jean-wu-dblpcgxjgff",
+     "as_printed": "Carole-Jean Wu"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:021",
+   "edition": 1,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Chiplets open the world of collaboration",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bob-brennan-dblpjjxjcd",
+     "as_printed": "Bob Brennan"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:022",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Cost-Aware Exploration for Chiplet-Based Architecture with Advanced Packaging Technologies",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tianqi-tang-dblpbgaxbgbgyb",
+     "as_printed": "Tianqi Tang"
+    },
+    {
+     "id": "name:yuan-xie-dblpxxyuanxie",
+     "as_printed": "Yuan Xie"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:023",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Designing and Pathfinding Scale-out Chiplet Based Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:puneet-gupta-dblpagxbdidyb",
+     "as_printed": "Puneet Gupta"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:024",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Using In-Chip Monitoring and Deep Data Analytics for High Bandwidth Die-to-Die Characterization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alex-burlak-dblpcebxifde",
+     "as_printed": "Alex Burlak"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:025",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "High-Bandwidth Density, Energy-Efficient, Short-Reach Signaling that Enables Massively Scalable Parallelism",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:john-wilson-dblpcgxcjfd",
+     "as_printed": "John Wilson"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2022:026",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The Road to Data Center Power Efficiency",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tawfik-arabi-dblpehxihef",
+     "as_printed": "Tawfik Arabi"
+    },
+    {
+     "id": "name:anshuman-mittal",
+     "as_printed": "Anshuman Mittal"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:000",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2023:001",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:002",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2023:003",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Chiplets for AI/ML: challenges and opportunities",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:004",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Optical Network-on-Chip for large scale chiplet architectures",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:huaiyu-meng-dblpccfxefgi",
+     "as_printed": "Huaiyu Meng"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:005",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "A Scalable Methodology for Designing Efficient Interconnection Network of Chiplets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kaisheng-ma-dblpbddxeafd",
+     "as_printed": "Kaisheng Ma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:006",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Challenges and Obstacles to Overcome to Reach Chiplet Nirvana",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nathan-kalyanasundharam-dblpfixihj",
+     "as_printed": "Nathan Kalyanasundharam"
+    },
+    {
+     "id": "name:john-j-wuu-dblpdgxbacff",
+     "as_printed": "John J. Wuu"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:007",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Building Heterogeneous Chiplets with AMBA Interconnects",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jeff-defilippi",
+     "as_printed": "Jeff Defilippi"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:008",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Universal Chiplet Interconnect Express (UCIe): An open standard for innovations at the package level",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:debendra-das-sharma-dblphjxceaa",
+     "as_printed": "Debendra Das Sharma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:009",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Next Generation Co-Packaged Optics for Future Disaggregated AI System",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sajjad-moazeni-dblpbefxfeab",
+     "as_printed": "Sajjad Moazeni"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:010",
+   "edition": 2,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Establishing a New Open Chiplet Economy",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cliff-grossner",
+     "as_printed": "Cliff Grossner"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023:011",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Enabling Polymorphic AI Architecture via Composable Chiplet Technologies",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:000",
+   "edition": 3,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2023b:001",
+   "edition": 3,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peipei-zhou-dblpbfaxjedg",
+     "as_printed": "Peipei Zhou",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:002",
+   "edition": 3,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2023b:003",
+   "edition": 3,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Modular, Distributed, and Hybrid Systems with Quantum Chiplet",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:frederic-t-chong-dblpcxftchong",
+     "as_printed": "Frederic T. Chong"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:004",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "High Performance Die-to-Die PHYs for Chiplets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:syrus-ziai",
+     "as_printed": "Syrus Ziai"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:005",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Enable large scale computing with 3D optical chiplet interconnect",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:huaiyu-meng-dblpccfxefgi",
+     "as_printed": "Huaiyu Meng"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:006",
+   "edition": 3,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Chiplet-Package Co-Design CAD Tools for Heterogeneous-System-in-Package (HeSiP)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yarui-peng-dblpgfxbajhi",
+     "as_printed": "Yarui Peng"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:007",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Large Scale Generative Inference Acceleration with Chiplets and In-Memory Compute",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jayaprakash-balachandran-dblpbcbxdcie",
+     "as_printed": "Jayaprakash Balachandran"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:008",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Chiplet Usecases in Consumer Electronics: Opportunities and Challenges",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sunil-gupta",
+     "as_printed": "Sunil Gupta"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:009",
+   "edition": 3,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Physical Assurance of Microelectronics from Chiplets to Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:navid-asadizanjani-dblpbdfxfdjg",
+     "as_printed": "Navid Asadizanjani"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:010",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Introducing ACC 1.0: Advanced Cost-driven Chiplet Interface Standard",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kaisheng-ma-dblpbddxeafd",
+     "as_printed": "Kaisheng Ma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:011",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Monitoring High Density D2D Interconnect",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nir-sever-dblpeajxidii",
+     "as_printed": "Nir Sever"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:012",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "A chiplet based SmartNIC platform using an open die to die standard (BoW)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:suresh-subramaniam",
+     "as_printed": "Suresh Subramaniam"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:013",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "CXL-enabled systems start their roots on a die!",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:siamak-tavallaei-dblpedaxgibc",
+     "as_printed": "Siamak Tavallaei"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:014",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Chiplet Security Threat Analysis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:durgesh-srivastava-dblpcaxbbbhi",
+     "as_printed": "Durgesh Srivastava"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:015",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Universal Chiplet Interconnect Express (UCIe): An open standard approach for constructing future SoCs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:debendra-das-sharma-dblphjxceaa",
+     "as_printed": "Debendra Das Sharma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2023b:016",
+   "edition": 3,
+   "year": 2023,
+   "kind": "invited",
+   "title": "New and Open Chiplet Ecconomy",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bapi-vinnakota-dblpdbxfchb",
+     "as_printed": "Bapi Vinnakota"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:000",
+   "edition": 4,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2024:001",
+   "edition": 4,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peipei-zhou-dblpbfaxjedg",
+     "as_printed": "Peipei Zhou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chester-park-dblphexigae",
+     "as_printed": "Chester Park",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prudhvi-nethi",
+     "as_printed": "Prudhvi Nethi",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:002",
+   "edition": 4,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2024:003",
+   "edition": 4,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "The Evolution and Impact of Digital Computing Demand on the Semiconductor Industry",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:arindam-mallik-dblphaxciif",
+     "as_printed": "Arindam Mallik"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:004",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Pre-RTL Simulation Based Design Space Exploration for Multi-chiplet Dataflows",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fitzgerald-park-dblpdhxbaijbyb",
+     "as_printed": "Fitzgerald Park"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:005",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Interconnection Network Architecture based on Advanced Packaging: From Chiplets to Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kaisheng-ma-dblpbddxeafd",
+     "as_printed": "Kaisheng Ma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:006",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "CHIPS NAPMP: Leveraging Advanced Packaging for Chiplets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bapi-vinnakota-dblpdbxfchb",
+     "as_printed": "Bapi Vinnakota"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:007",
+   "edition": 4,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "AI for 3D Heterogeneous Integration of Everything: Digital, Analog, RF, Photonics, and beyond",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:david-z-pan-dblppxdavidzhigangpan",
+     "as_printed": "David Z. Pan"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:008",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Silicon Dreams: Towards the AI Singularity",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:009",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Overcoming Manufacturing and Packaging Challenges for Chiplet Integration: A Small Company's Perspective",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:durgesh-srivastava-dblpcaxbbbhi",
+     "as_printed": "Durgesh Srivastava"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:010",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Connecting XPUs using Optical Compute Interconnect Chiplets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:saeed-fathololoumi-dblpcgfxbcei",
+     "as_printed": "Saeed Fathololoumi"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:011",
+   "edition": 4,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Ultra Accelerator Link (UALink)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nathan-kalyanasundharam-dblpfixihj",
+     "as_printed": "Nathan Kalyanasundharam"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:012",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "UCIe 2.0: Progress towards open chiplet ecosystem",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:debendra-das-sharma-dblphjxceaa",
+     "as_printed": "Debendra Das Sharma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:013",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Cross-Layer Co-Design and Design Automation Toward Reconfigurable, Robust, and Secure Heterogeneous Electronic-Photonic AI",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jiaqi-gu-dblpbehxbbjayc",
+     "as_printed": "Jiaqi Gu"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:014",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "TACOS: Topology-Aware Collective Algorithm Synthesizer for Diverse AI Platforms",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tushar-krishna-dblpfaxcecb",
+     "as_printed": "Tushar Krishna"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:015",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Hardware Diagnostics: Spanning Hardware Lifecycle for Silicon through Clusters",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:venkat-ramesh-dblpdhhxdhcd",
+     "as_printed": "Venkat Ramesh"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:016",
+   "edition": 4,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Advanced Packaging Technology for Chiplet and Heterogeneous Integration",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lihong-cao-dblpbbjxjcdc",
+     "as_printed": "Lihong Cao"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:017",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "InC2: Design of Interconnection Systems for Composable Chiplet Architectures",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:srikant-bharadwaj-dblpcdcxabdh",
+     "as_printed": "Srikant Bharadwaj"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:018",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "3D Chiplet Technologies for AR Applications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:koichi-yamaguchi-dblphixcbjd",
+     "as_printed": "Koichi Yamaguchi"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:019",
+   "edition": 4,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Using NVIDIA MATHS for Silicon Lifecycle Management: From Wafer Probe to In-System Test and RMA",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mahmut-yilmaz-dblpdaxdcgd",
+     "as_printed": "Mahmut Yilmaz"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2024:020",
+   "edition": 4,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Polymorphic Architecture: from chiplets to large-scale computing clusters",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:000",
+   "edition": 5,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2025:001",
+   "edition": 5,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chester-park-dblphexigae",
+     "as_printed": "Chester Park",
+     "role": "organizer"
+    },
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dharmesh-jani-dblpchexhdag",
+     "as_printed": "Dharmesh Jani",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:002",
+   "edition": 5,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hipchips2025:003",
+   "edition": 5,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "Chiplet-Based Architectures for Next-Generation Automotive Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:arindam-mallik-dblphaxciif",
+     "as_printed": "Arindam Mallik"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:004",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Design space exploration with reinforcement learning for multi-die dataflows based on network simulator NetTLMSim",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fitzgerald-park-dblpdhxbaijbyb",
+     "as_printed": "Fitzgerald Park"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:005",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Democratizing the Chiplet Ecosystem",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anu-ramamurthy",
+     "as_printed": "Anu Ramamurthy"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:006",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "D2D interconnects for Wearable devices",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dinesh-patil-dblpejxeajd",
+     "as_printed": "Dinesh Patil"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:007",
+   "edition": 5,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "The Rapid and Continued Evolution of Chiplet Technologies",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gabriel-h-loh-dblpadxchic",
+     "as_printed": "Gabriel H. Loh"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:008",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Challenges of Chiplet for Mobile Application",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kyoungmin-lee",
+     "as_printed": "Kyoungmin Lee"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:009",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Building Chiplet Ecosystem: Introducing Polar Bear Hub, NPU and GPU Dies",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kaisheng-ma-dblpbddxeafd",
+     "as_printed": "Kaisheng Ma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:010",
+   "edition": 5,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "Scalable 3D Compute-in/near-Memory Systems with Reusable Active Interposer",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chixiao-chen-dblpbcfxcefc",
+     "as_printed": "Chixiao Chen"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:011",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "UALink update",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:doyoung-kim",
+     "as_printed": "Doyoung Kim"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:012",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Why need chiplet technology and how to implement for AI-driven memory applications?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:minsoon-hwang-dblpbdaxcecd",
+     "as_printed": "Minsoon Hwang"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:013",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Chiplet Unleashed: The Hidden Cost of D2D in AI Accelerators",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:olivia-wu",
+     "as_printed": "Olivia Wu"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:014",
+   "edition": 5,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "UCIe 3.0: Chiplet Innovation with a backwards compatible open standard",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:debendra-das-sharma-dblphjxceaa",
+     "as_printed": "Debendra Das Sharma"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:015",
+   "edition": 5,
+   "year": 2025,
+   "kind": "invited",
+   "title": "High Bandwidth Flash Implication to AI Workloads",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mahesh-maddury-dblpdihxafhe",
+     "as_printed": "Mahesh Maddury"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:016",
+   "edition": 5,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Democratizing the chiplet architecture: what are the challenges?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chester-park-dblphexigae",
+     "as_printed": "Chester Park",
+     "role": "moderator"
+    },
+    {
+     "id": "name:arindam-mallik-dblphaxciif",
+     "as_printed": "Arindam Mallik",
+     "role": "panelist"
+    },
+    {
+     "id": "name:minsoon-hwang-dblpbdaxcecd",
+     "as_printed": "Minsoon Hwang",
+     "role": "panelist"
+    },
+    {
+     "id": "name:gabriel-h-loh-dblpadxchic",
+     "as_printed": "Gabriel H. Loh",
+     "role": "panelist"
+    },
+    {
+     "id": "name:chixiao-chen-dblpbcfxcefc",
+     "as_printed": "Chixiao Chen",
+     "role": "panelist"
+    },
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang",
+     "role": "panelist"
+    },
+    {
+     "id": "name:olivia-wu",
+     "as_printed": "Olivia Wu",
+     "role": "panelist"
+    }
+   ]
+  },
+  {
+   "id": "hipchips2025:017",
+   "edition": 5,
+   "year": 2025,
+   "kind": "talk",
+   "title": "AI Computing Morphability vs. Sustainability: from chiplet, server, to super node",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:weifeng-zhang-dblpbjxjejyd",
+     "as_printed": "Weifeng Zhang"
+    }
+   ]
+  }
+ ]
+}
