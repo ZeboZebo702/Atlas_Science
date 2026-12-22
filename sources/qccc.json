@@ -1,0 +1,1331 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "qccc",
+  "short": "QCCC",
+  "name": "International Workshop on Quantum Classical Cooperative Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/QCCC_atlas",
+  "site": "https://zebozebo702.github.io/QCCC_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "May 30, 2022",
+   "place": "online (planned in Lyon, France)",
+   "web": "https://uuudown.github.io/qccc",
+   "programme": true,
+   "host": "ipdps"
+  },
+  {
+   "n": 2,
+   "year": 2024,
+   "dates": "June 4, 2024",
+   "place": "Kyoto, Japan",
+   "web": "https://ics2024.github.io/workshop.html",
+   "programme": true,
+   "host": "ics"
+  },
+  {
+   "n": 3,
+   "year": 2025,
+   "dates": "June 21, 2025",
+   "place": "Tokyo, Japan",
+   "web": "https://easychair.org/cfp/qccc-25",
+   "programme": false,
+   "host": "isca"
+  },
+  {
+   "n": 4,
+   "year": 2026,
+   "dates": "June 27, 2026",
+   "place": "Raleigh, NC, USA",
+   "web": "https://qcccadmin.github.io/qccc/",
+   "programme": true,
+   "host": "isca"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ang-li-dblpddxciafyg",
+   "name": "Ang Li",
+   "aliases": [],
+   "dblp": [
+    "33/2805-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiang-guan-dblpcaxbcff",
+   "name": "Qiang Guan",
+   "aliases": [],
+   "dblp": [
+    "20/1255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-stein-dblpchexhghf",
+   "name": "Samuel Stein",
+   "aliases": [
+    "Samuel Alexander Stein",
+    "Samuel A. Stein"
+   ],
+   "dblp": [
+    "274/7675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-mueller",
+   "name": "Frank Mueller",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuai-xu-dblpdcxifbc",
+   "name": "Shuai Xu",
+   "aliases": [],
+   "dblp": [
+    "32/8512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vipin-chaudhary-dblpcxvipinchaudhary",
+   "name": "Vipin Chaudhary",
+   "aliases": [],
+   "dblp": [
+    "c/VipinChaudhary"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-wiebe-dblpcaxgbgi",
+   "name": "Nathan Wiebe",
+   "aliases": [],
+   "dblp": [
+    "20/6168"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:betis-baheri-dblpcgexfcbi",
+   "name": "Betis Baheri",
+   "aliases": [],
+   "dblp": [
+    "264/5218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-fang-dblpigxdiiyc",
+   "name": "Bo Fang",
+   "aliases": [],
+   "dblp": [
+    "86/388-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-yu-liu-dblpccexgjaj",
+   "name": "Chen-Yu Liu",
+   "aliases": [],
+   "dblp": [
+    "224/6909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chenxu-liu-dblpcdixhibc",
+   "name": "Chenxu Liu",
+   "aliases": [],
+   "dblp": [
+    "238/7812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-ang-dblpbgjxhjga",
+   "name": "James Ang",
+   "aliases": [],
+   "dblp": [
+    "169/7960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuan-cheng-chen-dblpaexbjdd",
+   "name": "Kuan-Cheng Chen",
+   "aliases": [],
+   "dblp": [
+    "04/1933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masoud-hakimi-heris-dblpedgxacci",
+   "name": "Masoud Hakimi Heris",
+   "aliases": [],
+   "dblp": [
+    "436/0228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramin-ayanzadeh-dblpahxjggh",
+   "name": "Ramin Ayanzadeh",
+   "aliases": [],
+   "dblp": [
+    "07/9667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuan-liu",
+   "name": "Yuan Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-hutchings-dblpdjbxibee",
+   "name": "Adam Hutchings",
+   "aliases": [],
+   "dblp": [
+    "391/8144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aitor-gomez-tejedor-dblpdffxabcj",
+   "name": "Aitor Gomez-Tejedor",
+   "aliases": [],
+   "dblp": [
+    "355/0129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avah-banerjee-dblpcffxgbjj",
+   "name": "Avah Banerjee",
+   "aliases": [],
+   "dblp": [
+    "255/6199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:boyuan-zhang-dblpbccxejdjyc",
+   "name": "Boyuan Zhang",
+   "aliases": [],
+   "dblp": [
+    "122/4939-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-chang-lu-dblpcdxdeei",
+   "name": "Cheng Chang Lu",
+   "aliases": [],
+   "dblp": [
+    "23/3448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-kang-dblpbfixfdhj",
+   "name": "Christopher Kang",
+   "aliases": [],
+   "dblp": [
+    "158/5379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dingwen-tao-dblpbgcxaiac",
+   "name": "Dingwen Tao",
+   "aliases": [],
+   "dblp": [
+    "162/0802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elisha-siddiqui-matekole-dblpdcgxbaad",
+   "name": "Elisha Siddiqui Matekole",
+   "aliases": [],
+   "dblp": [
+    "326/1003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eneko-osaba-dblpehxbabdi",
+   "name": "Eneko Osaba",
+   "aliases": [],
+   "dblp": [
+    "47/10138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-yarnot-dblpdjbxibde",
+   "name": "Eric Yarnot",
+   "aliases": [],
+   "dblp": [
+    "391/8134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:esther-villar-rodriguez",
+   "name": "Esther Villar-Rodriguez",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fanjiang-ye-dblpdicxgdhe",
+   "name": "Fanjiang Ye",
+   "aliases": [],
+   "dblp": [
+    "382/6374"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:izaskun-oregi-dblpcacxicei",
+   "name": "Izaskun Oregi",
+   "aliases": [],
+   "dblp": [
+    "202/8248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jocelyn-li-dblpedgxaige",
+   "name": "Jocelyn Li",
+   "aliases": [],
+   "dblp": [
+    "436/0864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johannes-muelmenstaedt",
+   "name": "Johannes Muelmenstaedt",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-j-joven",
+   "name": "Kevin J. Joven",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:margaret-martonosi-dblpmxmargaretmartonosi",
+   "name": "Margaret Martonosi",
+   "aliases": [],
+   "dblp": [
+    "m/MargaretMartonosi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meifeng-lin-dblpbeixbchf",
+   "name": "Meifeng Lin",
+   "aliases": [],
+   "dblp": [
+    "148/1275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meng-wang-dblpjdxghgfydd",
+   "name": "Meng Wang",
+   "aliases": [],
+   "dblp": [
+    "93/6765-33"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muqing-zheng-dblpchgxhfhi",
+   "name": "Muqing Zheng",
+   "aliases": [],
+   "dblp": [
+    "276/7578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:narges-alavisamani-dblpddcxbccf",
+   "name": "Narges Alavisamani",
+   "aliases": [],
+   "dblp": [
+    "332/1225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ning-xie",
+   "name": "Ning Xie",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:priyabrata-senapati-dblpcghxffab",
+   "name": "Priyabrata Senapati",
+   "aliases": [],
+   "dblp": [
+    "267/5501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-tohid-dblpbhexebhj",
+   "name": "R. Tohid",
+   "aliases": [],
+   "dblp": [
+    "174/4179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ria-patel-dblpdcaxibjc",
+   "name": "Ria Patel",
+   "aliases": [],
+   "dblp": [
+    "320/8192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shipra-singh-dblpbibxahje",
+   "name": "Shipra Singh",
+   "aliases": [],
+   "dblp": [
+    "181/0794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuwen-kan-dblpdhixdiij",
+   "name": "Shuwen Kan",
+   "aliases": [],
+   "dblp": [
+    "378/3889"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:spencer-h-bryngelson-dblpcfgxifgf",
+   "name": "Spencer H. Bryngelson",
+   "aliases": [],
+   "dblp": [
+    "256/8565"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tamara-lehman-dblpbjbxhhjc",
+   "name": "Tamara Lehman",
+   "aliases": [],
+   "dblp": [
+    "191/7792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanner-smith-dblpeejxifid",
+   "name": "Tanner Smith",
+   "aliases": [],
+   "dblp": [
+    "449/8583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vinooth-rao-kulkarni-dblpdfdxhaic",
+   "name": "Vinooth Rao Kulkarni",
+   "aliases": [],
+   "dblp": [
+    "353/7082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangyu-li",
+   "name": "Xiangyu Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaotian-xu-dblpiixedia",
+   "name": "Xiaotian Xu",
+   "aliases": [],
+   "dblp": [
+    "88/4380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-liang-dblpdbxhehf",
+   "name": "Xin Liang",
+   "aliases": [],
+   "dblp": [
+    "31/7475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinpeng-li",
+   "name": "Xinpeng Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-li",
+   "name": "Yan Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-lung-l-fang-dblpcaexafhd",
+   "name": "Yao-Lung L. Fang",
+   "aliases": [],
+   "dblp": [
+    "204/0573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-mao-dblpeaxbidhyb",
+   "name": "Ying Mao",
+   "aliases": [],
+   "dblp": [
+    "40/1837-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuchao-su-dblpccexbijayb",
+   "name": "Yuchao Su",
+   "aliases": [],
+   "dblp": [
+    "224/1890-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhixin-song-dblpbffxiagh",
+   "name": "Zhixin Song",
+   "aliases": [],
+   "dblp": [
+    "155/8067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiyang-zhou-dblpjbxdbbb",
+   "name": "Huiyang Zhou",
+   "aliases": [],
+   "dblp": [
+    "91/3111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shigeru-yamashita-dblpiexihi",
+   "name": "Shigeru Yamashita",
+   "aliases": [],
+   "dblp": [
+    "84/878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vincent-r-pascuzzi-dblpcijxbheh",
+   "name": "Vincent R. Pascuzzi",
+   "aliases": [],
+   "dblp": [
+    "289/1747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "qccc2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Hybrid Quantum / Classical Algorithms for Machine Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathan-wiebe-dblpcaxgbgi",
+     "as_printed": "Nathan Wiebe"
+    }
+   ]
+  },
+  {
+   "id": "qccc2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Methods and Results for Quantum Optimal Pulse Control on Superconducting Qubit Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elisha-siddiqui-matekole-dblpdcgxbaad",
+     "as_printed": "Elisha Siddiqui Matekole"
+    },
+    {
+     "id": "name:yao-lung-l-fang-dblpcaexafhd",
+     "as_printed": "Yao-Lung L. Fang"
+    },
+    {
+     "id": "name:meifeng-lin-dblpbeixbchf",
+     "as_printed": "Meifeng Lin"
+    }
+   ]
+  },
+  {
+   "id": "qccc2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Locality-aware Qubit Routing for the Grid Architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:avah-banerjee-dblpcffxgbjj",
+     "as_printed": "Avah Banerjee"
+    },
+    {
+     "id": "name:xin-liang-dblpdbxhehf",
+     "as_printed": "Xin Liang"
+    },
+    {
+     "id": "name:r-tohid-dblpbhexebhj",
+     "as_printed": "R. Tohid"
+    }
+   ]
+  },
+  {
+   "id": "qccc2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "SQCC: Smart Quantum Circuit Cutting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:betis-baheri-dblpcgexfcbi",
+     "as_printed": "Betis Baheri"
+    },
+    {
+     "id": "name:qiang-guan-dblpcaxbcff",
+     "as_printed": "Qiang Guan"
+    },
+    {
+     "id": "name:shuai-xu-dblpdcxifbc",
+     "as_printed": "Shuai Xu"
+    },
+    {
+     "id": "name:vipin-chaudhary-dblpcxvipinchaudhary",
+     "as_printed": "Vipin Chaudhary"
+    }
+   ]
+  },
+  {
+   "id": "qccc2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Improving Variational Quantum Algorithms performance through Weighted Quantum Ensembles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samuel-stein-dblpchexhghf",
+     "as_printed": "Samuel Alexander Stein"
+    },
+    {
+     "id": "name:nathan-wiebe-dblpcaxgbgi",
+     "as_printed": "Nathan Wiebe"
+    },
+    {
+     "id": "name:james-ang-dblpbgjxhjga",
+     "as_printed": "James Ang"
+    },
+    {
+     "id": "name:ang-li-dblpddxciafyg",
+     "as_printed": "Ang Li"
+    }
+   ]
+  },
+  {
+   "id": "qccc2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Benchmarking Quantum Processor Performance through Quantum Distance Metrics Over An Algorithm Suite",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samuel-stein-dblpchexhghf",
+     "as_printed": "Samuel A. Stein"
+    },
+    {
+     "id": "name:nathan-wiebe-dblpcaxgbgi",
+     "as_printed": "Nathan Wiebe"
+    },
+    {
+     "id": "name:james-ang-dblpbgjxhjga",
+     "as_printed": "James Ang"
+    },
+    {
+     "id": "name:ang-li-dblpddxciafyg",
+     "as_printed": "Ang Li"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:000",
+   "edition": 2,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Quantum-centric Supercomputing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-r-pascuzzi-dblpcijxbheh",
+     "as_printed": "Vincent R. Pascuzzi"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:001",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Hybrid Quantum Solvers in Production: how to succeed in the NISQ era?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eneko-osaba-dblpehxbabdi",
+     "as_printed": "Eneko Osaba"
+    },
+    {
+     "id": "name:esther-villar-rodriguez",
+     "as_printed": "Esther Villar-Rodriguez"
+    },
+    {
+     "id": "name:aitor-gomez-tejedor-dblpdffxabcj",
+     "as_printed": "Aitor Gomez-Tejedor"
+    },
+    {
+     "id": "name:izaskun-oregi-dblpcacxicei",
+     "as_printed": "Izaskun Oregi"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:002",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Analysis of Reconfigurable Networked Microgrids QAOA under Realistic Noise",
+   "session": "",
+   "people": [
+    {
+     "id": "name:betis-baheri-dblpcgexfcbi",
+     "as_printed": "Betis Baheri"
+    },
+    {
+     "id": "name:bo-fang-dblpigxdiiyc",
+     "as_printed": "Bo Fang"
+    },
+    {
+     "id": "name:ang-li-dblpddxciafyg",
+     "as_printed": "Ang Li"
+    },
+    {
+     "id": "name:yan-li",
+     "as_printed": "Yan Li"
+    },
+    {
+     "id": "name:qiang-guan-dblpcaxbcff",
+     "as_printed": "Qiang Guan"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:003",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Noise-Aware Distributed Quantum Approximate Optimization Algorithm on Near-term Quantum Hardware",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kuan-cheng-chen-dblpaexbjdd",
+     "as_printed": "Kuan-Cheng Chen"
+    },
+    {
+     "id": "name:chen-yu-liu-dblpccexgjaj",
+     "as_printed": "Chen-Yu Liu"
+    },
+    {
+     "id": "name:xiaotian-xu-dblpiixedia",
+     "as_printed": "Xiaotian Xu"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:004",
+   "edition": 2,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shigeru-yamashita-dblpiexihi",
+     "as_printed": "Shigeru Yamashita"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:005",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Parallel Quantum Local Search via Evolutionary Mechanism",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chen-yu-liu-dblpccexgjaj",
+     "as_printed": "Chen-Yu Liu"
+    },
+    {
+     "id": "name:kuan-cheng-chen-dblpaexbjdd",
+     "as_printed": "Kuan-Cheng Chen"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:006",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Random Qubit Measurement to Optimize Variational Quantum Circuit Compilation Technique",
+   "session": "",
+   "people": [
+    {
+     "id": "name:priyabrata-senapati-dblpcghxffab",
+     "as_printed": "Priyabrata Senapati"
+    },
+    {
+     "id": "name:vinooth-rao-kulkarni-dblpdfdxhaic",
+     "as_printed": "Vinooth Rao Kulkarni"
+    },
+    {
+     "id": "name:cheng-chang-lu-dblpcdxdeei",
+     "as_printed": "Cheng Chang Lu"
+    },
+    {
+     "id": "name:shuai-xu-dblpdcxifbc",
+     "as_printed": "Shuai Xu"
+    },
+    {
+     "id": "name:qiang-guan-dblpcaxbcff",
+     "as_printed": "Qiang Guan"
+    },
+    {
+     "id": "name:vipin-chaudhary-dblpcxvipinchaudhary",
+     "as_printed": "Vipin Chaudhary"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:007",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "ZOE: Memory Efficient High-performance Quantum Phase Estimation on GPUs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:boyuan-zhang-dblpbccxejdjyc",
+     "as_printed": "Boyuan Zhang"
+    },
+    {
+     "id": "name:fanjiang-ye-dblpdicxgdhe",
+     "as_printed": "Fanjiang Ye"
+    },
+    {
+     "id": "name:bo-fang-dblpigxdiiyc",
+     "as_printed": "Bo Fang"
+    },
+    {
+     "id": "name:christopher-kang-dblpbfixfdhj",
+     "as_printed": "Christopher Kang"
+    },
+    {
+     "id": "name:ang-li-dblpddxciafyg",
+     "as_printed": "Ang Li"
+    },
+    {
+     "id": "name:dingwen-tao-dblpbgcxaiac",
+     "as_printed": "Dingwen Tao"
+    }
+   ]
+  },
+  {
+   "id": "qccc2024:008",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Approaches to Simultaneously Solving Variational Quantum Eigensolver Problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adam-hutchings-dblpdjbxibee",
+     "as_printed": "Adam Hutchings"
+    },
+    {
+     "id": "name:eric-yarnot-dblpdjbxibde",
+     "as_printed": "Eric Yarnot"
+    },
+    {
+     "id": "name:xinpeng-li",
+     "as_printed": "Xinpeng Li"
+    },
+    {
+     "id": "name:qiang-guan-dblpcaxbcff",
+     "as_printed": "Qiang Guan"
+    },
+    {
+     "id": "name:ning-xie",
+     "as_printed": "Ning Xie"
+    },
+    {
+     "id": "name:shuai-xu-dblpdcxifbc",
+     "as_printed": "Shuai Xu"
+    },
+    {
+     "id": "name:vipin-chaudhary-dblpcxvipinchaudhary",
+     "as_printed": "Vipin Chaudhary"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:000",
+   "edition": 4,
+   "year": 2026,
+   "kind": "invited",
+   "title": "Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huiyang-zhou-dblpjbxdbbb",
+     "as_printed": "Huiyang Zhou"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:001",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Real-Time Post-Decoding for Quantum Error Correction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shipra-singh-dblpbibxahje",
+     "as_printed": "Shipra Singh"
+    },
+    {
+     "id": "name:narges-alavisamani-dblpddcxbccf",
+     "as_printed": "Narges Alavisamani"
+    },
+    {
+     "id": "name:ramin-ayanzadeh-dblpahxjggh",
+     "as_printed": "Ramin Ayanzadeh"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:002",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "An Analysis of Speculative Window Decoders for Quantum Error Correction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jocelyn-li-dblpedgxaige",
+     "as_printed": "Jocelyn Li"
+    },
+    {
+     "id": "name:margaret-martonosi-dblpmxmargaretmartonosi",
+     "as_printed": "Margaret Martonosi"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:003",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "A Quantum-Classical Approach to Distributed Lattice Surgery via Heralded Punctures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shuwen-kan-dblpdhixdiij",
+     "as_printed": "Shuwen Kan"
+    },
+    {
+     "id": "name:chenxu-liu-dblpcdixhibc",
+     "as_printed": "Chenxu Liu"
+    },
+    {
+     "id": "name:ying-mao-dblpeaxbidhyb",
+     "as_printed": "Ying Mao"
+    },
+    {
+     "id": "name:samuel-stein-dblpchexhghf",
+     "as_printed": "Samuel Stein"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:004",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Synthesizing Compound Pulse Gadgets for Hamiltonian Simulation on Trapped-Ion Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ria-patel-dblpdcaxibjc",
+     "as_printed": "Ria Patel"
+    },
+    {
+     "id": "name:masoud-hakimi-heris-dblpedgxacci",
+     "as_printed": "Masoud Hakimi Heris"
+    },
+    {
+     "id": "name:yuan-liu",
+     "as_printed": "Yuan Liu"
+    },
+    {
+     "id": "name:frank-mueller",
+     "as_printed": "Frank Mueller"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:005",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "NWQRE: A Modular Quantum Resource Estimation Workflow for Fault-Tolerant Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhixin-song-dblpbffxiagh",
+     "as_printed": "Zhixin Song"
+    },
+    {
+     "id": "name:meng-wang-dblpjdxghgfydd",
+     "as_printed": "Meng Wang"
+    },
+    {
+     "id": "name:muqing-zheng-dblpchgxhfhi",
+     "as_printed": "Muqing Zheng"
+    },
+    {
+     "id": "name:samuel-stein-dblpchexhghf",
+     "as_printed": "Samuel Stein"
+    },
+    {
+     "id": "name:spencer-h-bryngelson-dblpcfgxifgf",
+     "as_printed": "Spencer H. Bryngelson"
+    },
+    {
+     "id": "name:johannes-muelmenstaedt",
+     "as_printed": "Johannes Muelmenstaedt"
+    },
+    {
+     "id": "name:xiangyu-li",
+     "as_printed": "Xiangyu Li"
+    },
+    {
+     "id": "name:ang-li-dblpddxciafyg",
+     "as_printed": "Ang Li"
+    },
+    {
+     "id": "name:chenxu-liu-dblpcdixhibc",
+     "as_printed": "Chenxu Liu"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:006",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Diagonal-Aware SpMV and SpMSpM Kernels for GPU-Accelerated Hamiltonian Simulation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuchao-su-dblpccexbijayb",
+     "as_printed": "Yuchao Su"
+    },
+    {
+     "id": "name:frank-mueller",
+     "as_printed": "Frank Mueller"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:007",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "A Catalyzed Approach to Applying Fault Tolerant T^{1/2^k} Rotations to Surface Codes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tanner-smith-dblpeejxifid",
+     "as_printed": "Tanner Smith"
+    },
+    {
+     "id": "name:tamara-lehman-dblpbjbxhhjc",
+     "as_printed": "Tamara Lehman"
+    },
+    {
+     "id": "name:ramin-ayanzadeh-dblpahxjggh",
+     "as_printed": "Ramin Ayanzadeh"
+    }
+   ]
+  },
+  {
+   "id": "qccc2026:008",
+   "edition": 4,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Toward Compact Multiqubit Gates on Trapped Ions: A Hardware-Aware Pulse Synthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masoud-hakimi-heris-dblpedgxacci",
+     "as_printed": "Masoud Hakimi Heris"
+    },
+    {
+     "id": "name:kevin-j-joven",
+     "as_printed": "Kevin J. Joven"
+    },
+    {
+     "id": "name:yuan-liu",
+     "as_printed": "Yuan Liu"
+    },
+    {
+     "id": "name:frank-mueller",
+     "as_printed": "Frank Mueller"
+    }
+   ]
+  }
+ ]
+}

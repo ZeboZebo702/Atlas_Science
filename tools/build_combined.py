@@ -175,10 +175,14 @@ PART = 0.75
 # lies just inside the edge is wide and flat, so MUCS (832, held there once in 8 times) needs a circle of 500 to
 # leave room for it. The sizes were tried out: with these every workshop lies inside by its own share, and ICAC
 # grows least. VTDC lies in HPDC, but its edition of 2009 was held with ICAC: its room is kept here too.
+# ICS (2026-12-22): FTAC is packed; WOCC, Arch4Health, QCCC and MCCSys were held there once in 3 or more times and
+# stick out. ROSS (2011-14), WOLFHPC (2011) and HMEM (2020, 2022) lie in SC, but met with ICS too: their room is
+# kept here. ICS is big enough for all of them: it did not have to grow.
 RESERVE = {"hpdc": {"vtdc": 630, "ftxs": 580, "ross": 440, "works": 280},
            "sc": {"drbsd": 1030, "supercompcloud": 780, "wolfhpc": 720, "ipdrm": 630, "interactivehpc": 390,
                   "riscvhpc": 370, "supercheck": 350, "whpc": 300, "hmem": 250, "opensuco": 250, "vhpc": 150},
-           "icac": {"ecas": 500, "mucs": 500, "feedback": 450, "amgcc": 430, "vtdc": 360, "dss": 290, "soar": 190}}
+           "icac": {"ecas": 500, "mucs": 500, "feedback": 450, "amgcc": 430, "vtdc": 360, "dss": 290, "soar": 190},
+           "ics": {"ross": 330, "wocc": 300, "arch4health": 260, "qccc": 260, "mccsys": 250, "wolfhpc": 200, "hmem": 130}}
 
 
 def apart(a, b):

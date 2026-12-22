@@ -1,0 +1,929 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "arch4health",
+  "short": "Arch4Health",
+  "name": "Workshop on Architecture for Health",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/Arch4Health_atlas",
+  "site": "https://zebozebo702.github.io/Arch4Health_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "October 18, 2025",
+   "place": "Seoul, South Korea",
+   "web": "https://nikamgh.github.io/arch4health/",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "January 31, 2026",
+   "place": "Sydney, Australia",
+   "web": "https://events.safari.ethz.ch/hpca26-arch4health/",
+   "programme": true,
+   "host": "hpca"
+  },
+  {
+   "n": 3,
+   "year": 2026,
+   "dates": "July 6, 2026",
+   "place": "Belfast, UK",
+   "web": "https://events.safari.ethz.ch/ics26-arch4health/",
+   "programme": true,
+   "host": "ics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+   "name": "Nika Mansouri-Ghiasi",
+   "aliases": [],
+   "dblp": [
+    "205/1623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onur-mutlu-dblpmxonurmutlu",
+   "name": "Onur Mutlu",
+   "aliases": [],
+   "dblp": [
+    "m/OnurMutlu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:berkan-sahin-dblpebaxhhhg",
+   "name": "Berkan Sahin",
+   "aliases": [],
+   "dblp": [
+    "410/7776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:can-alkan-dblpaxcanalkan",
+   "name": "Can Alkan",
+   "aliases": [],
+   "dblp": [
+    "a/CanAlkan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantina-koliogeorgi-dblpcacxcjce",
+   "name": "Konstantina Koliogeorgi",
+   "aliases": [],
+   "dblp": [
+    "202/2924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hasindu-gamaarachchi-dblpbffxjiii",
+   "name": "Hasindu Gamaarachchi",
+   "aliases": [],
+   "dblp": [
+    "155/9888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bertil-schmidt-dblpiaxbhdh",
+   "name": "Bertil Schmidt",
+   "aliases": [],
+   "dblp": [
+    "80/1737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ecem-ilgun-dblpeebxihhb",
+   "name": "Ecem Ilgün",
+   "aliases": [],
+   "dblp": [
+    "441/8771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hirsa-kia-dblpdidxfejh",
+   "name": "Hirsa Kia",
+   "aliases": [],
+   "dblp": [
+    "383/5497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klea-zambaku-dblpebaxbbac",
+   "name": "Klea Zambaku",
+   "aliases": [],
+   "dblp": [
+    "410/1102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-kant-dblpcfxcfheyb",
+   "name": "Krishna Kant",
+   "aliases": [],
+   "dblp": [
+    "25/2574-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toygar-tanriverdi-dblpeebxihdg",
+   "name": "Toygar Tanriverdi",
+   "aliases": [],
+   "dblp": [
+    "441/8736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zeynep-akcil-dblpeebxiebe",
+   "name": "Zeynep Akcil",
+   "aliases": [],
+   "dblp": [
+    "441/8414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zulal-bingol-dblpchbxibbd",
+   "name": "Zülal Bingöl",
+   "aliases": [],
+   "dblp": [
+    "271/8113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:can-firtina-dblpbidxihjf",
+   "name": "Can Firtina",
+   "aliases": [],
+   "dblp": [
+    "183/8795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eirini-tzermpou-dblpefaxbdcd",
+   "name": "Eirini Tzermpou",
+   "aliases": [],
+   "dblp": [
+    "450/1323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:elton-shih",
+   "name": "Elton Shih",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eric-santigosa-lepe",
+   "name": "Eric Santigosa-Lepe",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:harun-mustafa-dblpcdfxgfde",
+   "name": "Harun Mustafa",
+   "aliases": [],
+   "dblp": [
+    "235/6534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hunjun-lee-dblpcfaxiiib",
+   "name": "Hunjun Lee",
+   "aliases": [],
+   "dblp": [
+    "250/8881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julien-eudine-dblpddexabja",
+   "name": "Julien Eudine",
+   "aliases": [],
+   "dblp": [
+    "334/0190"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kisaru-liyanage-dblpcfixacge",
+   "name": "Kisaru Liyanage",
+   "aliases": [],
+   "dblp": [
+    "258/0264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lizy-k-john-dblpjxlizykurianjohn",
+   "name": "Lizy K. John",
+   "aliases": [],
+   "dblp": [
+    "j/LizyKurianJohn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lukas-breitwieser-dblpbidxgcbi",
+   "name": "Lukas Breitwieser",
+   "aliases": [],
+   "dblp": [
+    "183/6218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:max-doblas-dblpciaxceba",
+   "name": "Max Doblas",
+   "aliases": [],
+   "dblp": [
+    "280/2410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mile-sikic-dblpgaxbadfh",
+   "name": "Mile Sikic",
+   "aliases": [],
+   "dblp": [
+    "60/10357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:noelia-oliete-escuin-dblpdfjxcfbi",
+   "name": "Noelia Oliete Escuin",
+   "aliases": [],
+   "dblp": [
+    "359/2518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raghu-shankar-dblpbgaxhefi",
+   "name": "Raghu Shankar",
+   "aliases": [],
+   "dblp": [
+    "160/7458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sang-woo-jun-dblpbcexhcab",
+   "name": "Sang Woo Jun",
+   "aliases": [],
+   "dblp": [
+    "124/7201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seunghee-han-dblpfcxbbfch",
+   "name": "Seunghee Han",
+   "aliases": [],
+   "dblp": [
+    "52/11527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:syrine-ben-driss",
+   "name": "Syrine Ben Driss",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yatish-turakhia-dblpbcjxhfhh",
+   "name": "Yatish Turakhia",
+   "aliases": [],
+   "dblp": [
+    "129/7577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "arch4health2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Pathfinding Future BCI System with Full-Stack Design Space Exploration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hunjun-lee-dblpcfaxiiib",
+     "as_printed": "Hunjun Lee"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Energy-Efficient Neural Networks for Medical Wearables",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lizy-k-john-dblpjxlizykurianjohn",
+     "as_printed": "Lizy K. John"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Addressing the Data Movement Overhead of Genomic Accelerators",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sang-woo-jun-dblpbcexhcab",
+     "as_printed": "Sang Woo Jun"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Algorithms & Architectures for Long Read Sequence Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hasindu-gamaarachchi-dblpbffxjiii",
+     "as_printed": "Hasindu Gamaarachchi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Towards an Edge Algorithm-Hardware Co-Design Framework for Adaptive Sampling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elton-shih",
+     "as_printed": "Elton Shih"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "From Genomics to Proteomics: Architectural Solutions for Memory-Intensive Health Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seunghee-han-dblpfcxbbfch",
+     "as_printed": "Seunghee Han"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Storage-Centric Systems for Genomics and Metagenomics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+     "as_printed": "Nika Mansouri-Ghiasi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:konstantina-koliogeorgi-dblpcacxcjce",
+     "as_printed": "Konstantina Koliogeorgi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "A Tightly-Coupled Hardware Accelerator for Fast Pattern Exact-Matching in Genome Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:noelia-oliete-escuin-dblpdfjxcfbi",
+     "as_printed": "Noelia Oliete Escuin"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Current State and Future Directions in Scalable Agent-Based Simulation with TeraAgent",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lukas-breitwieser-dblpbidxgcbi",
+     "as_printed": "Lukas Breitwieser"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Genome Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Tackling Bioinformatics Challenges with Computer Architecture and HPC",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kisaru-liyanage-dblpcfixacge",
+     "as_printed": "Kisaru Liyanage"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:002",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Lost in Translation: Harnessing the Power of Nanopore Electrical Signals in Genomics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:can-firtina-dblpbidxihjf",
+     "as_printed": "Can Firtina"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:003",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Efficient, Accurate, Petabyte-Scale Indexing and Query of Biological Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:harun-mustafa-dblpcdfxgfde",
+     "as_printed": "Harun Mustafa"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:004",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "From algorithms to AI in biology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mile-sikic-dblpgaxbadfh",
+     "as_printed": "Mile Sikic"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:005",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Storage-Centric System Design for Fast, Efficient, and Low-Cost Genomics and Metagenomics Analyses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+     "as_printed": "Nika Mansouri-Ghiasi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:006",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "When Biology Outpaces Compute: Compiler and Architecture Co-Design for Computational Biology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:syrine-ben-driss",
+     "as_printed": "Syrine Ben Driss"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:007",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:konstantina-koliogeorgi-dblpcacxcjce",
+     "as_printed": "Konstantina Koliogeorgi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:008",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Enabling Genome Analysis at Extreme Scale: Algorithms, Software, and Hardware Accelerators",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yatish-turakhia-dblpbcjxhfhh",
+     "as_printed": "Yatish Turakhia"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026:009",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "GenPairX: A Hardware-Algorithm Co-Designed Accelerator for Paired-End Read Mapping",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julien-eudine-dblpddexabja",
+     "as_printed": "Julien Eudine"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:000",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Scalable, Portable and Live Nanopore Sequence Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hasindu-gamaarachchi-dblpbffxjiii",
+     "as_printed": "Hasindu Gamaarachchi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:001",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Chronic Disease Management Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:krishna-kant-dblpcfxcfheyb",
+     "as_printed": "Krishna Kant"
+    },
+    {
+     "id": "name:hirsa-kia-dblpdidxfejh",
+     "as_printed": "Hirsa Kia"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:002",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Addressing Key Challenges in Accelerated Computing for Omics Pipelines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bertil-schmidt-dblpiaxbhdh",
+     "as_printed": "Bertil Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:003",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "POACHA: Partial Order Alignment Computation Hardware Acceleration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zeynep-akcil-dblpeebxiebe",
+     "as_printed": "Zeynep Akcil"
+    },
+    {
+     "id": "name:berkan-sahin-dblpebaxhhhg",
+     "as_printed": "Berkan Sahin"
+    },
+    {
+     "id": "name:toygar-tanriverdi-dblpeebxihdg",
+     "as_printed": "Toygar Tanriverdi"
+    },
+    {
+     "id": "name:zulal-bingol-dblpchbxibbd",
+     "as_printed": "Zülal Bingöl"
+    },
+    {
+     "id": "name:can-alkan-dblpaxcanalkan",
+     "as_printed": "Can Alkan"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:004",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "In-depth data movement characterization of DNA read mapping algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:berkan-sahin-dblpebaxhhhg",
+     "as_printed": "Berkan Sahin"
+    },
+    {
+     "id": "name:ecem-ilgun-dblpeebxihhb",
+     "as_printed": "Ecem Ilgün"
+    },
+    {
+     "id": "name:klea-zambaku-dblpebaxbbac",
+     "as_printed": "Klea Zambaku"
+    },
+    {
+     "id": "name:can-alkan-dblpaxcanalkan",
+     "as_printed": "Can Alkan"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:005",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses via Storage-Centric System Designs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+     "as_printed": "Nika Mansouri-Ghiasi"
+    },
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:006",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Architecture for Health Initiative (Arch4Health): Computational Challenges in Health-Related Applications and the Role of Computer Architecture in Addressing Them",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+     "as_printed": "Nika Mansouri-Ghiasi"
+    },
+    {
+     "id": "name:konstantina-koliogeorgi-dblpcacxcjce",
+     "as_printed": "Konstantina Koliogeorgi"
+    },
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:007",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "From Algorithm to Silicon: Hardware-Software Co-Design of a RISC-V Edit Distance Accelerator for Sequence Alignment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:max-doblas-dblpciaxceba",
+     "as_printed": "Max Doblas"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:008",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Genome Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:009",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "A High-Performance and Low-Cost Algorithm-Architecture Co-Design for Graph-based Genome Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eirini-tzermpou-dblpefaxbdcd",
+     "as_printed": "Eirini Tzermpou"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:010",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Sequence Alignment Acceleration on the Edge Using an FPGA MPSoC",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-santigosa-lepe",
+     "as_printed": "Eric Santigosa-Lepe"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:011",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Genomics: Scale-up and Scale-out with System in a Package as-a-Platform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raghu-shankar-dblpbgaxhefi",
+     "as_printed": "Raghu Shankar"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026b:012",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:konstantina-koliogeorgi-dblpcacxcjce",
+     "as_printed": "Konstantina Koliogeorgi"
+    }
+   ]
+  }
+ ]
+}
