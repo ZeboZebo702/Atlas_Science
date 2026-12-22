@@ -1,0 +1,1817 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "aware",
+  "short": "AWARE (AWARENESS)",
+  "name": "Workshop on Challenges for Achieving Self-Awareness in Autonomic Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ZeboZebo702/SASO_atlas",
+  "site": "https://zebozebo702.github.io/SASO_atlas/aware/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "October 3-7, 2011",
+   "place": "Ann Arbor, MI, USA",
+   "web": "https://dblp.org/db/conf/saso/",
+   "programme": true,
+   "host": "saso"
+  },
+  {
+   "n": 2,
+   "year": 2012,
+   "dates": "September 10, 2012",
+   "place": "Lyon, France",
+   "web": "https://saso2012.univ-lyon1.fr/",
+   "programme": true,
+   "host": "saso"
+  },
+  {
+   "n": 3,
+   "year": 2013,
+   "dates": "September 13, 2013",
+   "place": "Philadelphia, PA, USA",
+   "web": "https://www.cs.drexel.edu/saso2013/",
+   "programme": true,
+   "host": "saso"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+   "name": "Jeremy Pitt",
+   "aliases": [],
+   "dblp": [
+    "p/JeremyVPitt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franco-zambonelli-dblpfexdbea",
+   "name": "Franco Zambonelli",
+   "aliases": [],
+   "dblp": [
+    "54/3140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giacomo-cabri-dblpfbxfjga",
+   "name": "Giacomo Cabri",
+   "aliases": [],
+   "dblp": [
+    "51/5960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julia-schaumeier-dblphixbadad",
+   "name": "Julia Schaumeier",
+   "aliases": [],
+   "dblp": [
+    "78/10303"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arjun-chandra-dblpeexdcdg",
+   "name": "Arjun Chandra",
+   "aliases": [],
+   "dblp": [
+    "44/3236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jim-torresen-dblpagxcfha",
+   "name": "Jim Tørresen",
+   "aliases": [],
+   "dblp": [
+    "06/2570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariachiara-puviani-dblpabxgdi",
+   "name": "Mariachiara Puviani",
+   "aliases": [],
+   "dblp": [
+    "01/638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicklas-hoch-dblpbbgxfjhh",
+   "name": "Nicklas Hoch",
+   "aliases": [],
+   "dblp": [
+    "116/5977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-capodieci-dblpbbhxicec",
+   "name": "Nicola Capodieci",
+   "aliases": [],
+   "dblp": [
+    "117/8242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-r-lewis-dblpcexeeia",
+   "name": "Peter R. Lewis",
+   "aliases": [],
+   "dblp": [
+    "24/4480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rosario-pugliese-dblppxrosariopugliese",
+   "name": "Rosario Pugliese",
+   "aliases": [],
+   "dblp": [
+    "p/RosarioPugliese"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abbas-heydarnoori-dblphxabbasheydarnoori",
+   "name": "Abbas Heydarnoori",
+   "aliases": [],
+   "dblp": [
+    "h/AbbasHeydarnoori"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aikaterini-bourazeri-dblpbcixfdhc",
+   "name": "Aikaterini Bourazeri",
+   "aliases": [],
+   "dblp": [
+    "128/5372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akla-esso-tchao-dblpjbxbadhd",
+   "name": "Akla-Esso Tchao",
+   "aliases": [],
+   "dblp": [
+    "91/10373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-campo-dblphdxegah",
+   "name": "Alexandre Campo",
+   "aliases": [],
+   "dblp": [
+    "73/4607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andras-kokuti-dblpbbjxadic",
+   "name": "András Kokuti",
+   "aliases": [],
+   "dblp": [
+    "119/0382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andy-m-tyrrell-dblptxamtyrrell",
+   "name": "Andy M. Tyrrell",
+   "aliases": [],
+   "dblp": [
+    "t/AMTyrrell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annabelle-klarl-dblpbeexbede",
+   "name": "Annabelle Klarl",
+   "aliases": [],
+   "dblp": [
+    "144/1434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antinisca-di-marco-dblpmxantiniscadimarco",
+   "name": "Antinisca Di Marco",
+   "aliases": [],
+   "dblp": [
+    "m/AntiniscaDiMarco"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernat-wiandt-dblpbbhxdbhi",
+   "name": "Bernát Wiandt",
+   "aliases": [],
+   "dblp": [
+    "117/3178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cesare-stefanini-dblphexieh",
+   "name": "Cesare Stefanini",
+   "aliases": [],
+   "dblp": [
+    "74/847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-muller-schloer-dblpdfxihd",
+   "name": "Christian Müller-Schloer",
+   "aliases": [],
+   "dblp": [
+    "35/873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-moslinger-dblpecxbggh",
+   "name": "Christoph Möslinger",
+   "aliases": [],
+   "dblp": [
+    "42/1667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-thomsen-dblpifxdeci",
+   "name": "Dan Thomsen",
+   "aliases": [],
+   "dblp": [
+    "85/3428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-d-mcdonald-dblpecxdjedyc",
+   "name": "David D. McDonald",
+   "aliases": [],
+   "dblp": [
+    "42/3943-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-j-musliner-dblpmxdavidjmusliner",
+   "name": "David J. Musliner",
+   "aliases": [],
+   "dblp": [
+    "m/DavidJMusliner"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-sanderson-dblpdaxbahbf",
+   "name": "David Sanderson",
+   "aliases": [],
+   "dblp": [
+    "30/10715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dhaminda-b-abeywickrama-dblpdixbaaab",
+   "name": "Dhaminda B. Abeywickrama",
+   "aliases": [],
+   "dblp": [
+    "38/10001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donny-k-sutantyo-dblpeixbaaee",
+   "name": "Donny K. Sutantyo",
+   "aliases": [],
+   "dblp": [
+    "48/10044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:didac-busquets-dblpjhxcfhf",
+   "name": "Dídac Busquets",
+   "aliases": [],
+   "dblp": [
+    "97/2575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edward-robinson-dblpjjxjah",
+   "name": "Edward Robinson",
+   "aliases": [],
+   "dblp": [
+    "99/907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-nardini-dblpefxefj",
+   "name": "Elena Nardini",
+   "aliases": [],
+   "dblp": [
+    "45/459"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emil-vassev-dblpvxemilvassev",
+   "name": "Emil Vassev",
+   "aliases": [],
+   "dblp": [
+    "v/EmilVassev"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emma-hart-dblpjfxdjfb",
+   "name": "Emma Hart",
+   "aliases": [],
+   "dblp": [
+    "95/3951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evangelia-kokolaki-dblpjhxbbcad",
+   "name": "Evangelia Kokolaki",
+   "aliases": [],
+   "dblp": [
+    "97/11203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:flavia-di-paolo-dblpbcixfecd",
+   "name": "Flavia Di Paolo",
+   "aliases": [],
+   "dblp": [
+    "128/5423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-tiezzi-dblpiaxebheyb",
+   "name": "Francesco Tiezzi",
+   "aliases": [],
+   "dblp": [
+    "80/4174-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriella-castelli-dblpcaxeigd",
+   "name": "Gabriella Castelli",
+   "aliases": [],
+   "dblp": [
+    "20/4863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giacoma-valentina-monreale-dblpeixgfhb",
+   "name": "Giacoma Valentina Monreale",
+   "aliases": [],
+   "dblp": [
+    "48/6571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giovanna-di-marzo-serugendo-dblpsxgdmserugendo",
+   "name": "Giovanna Di Marzo Serugendo",
+   "aliases": [],
+   "dblp": [
+    "s/GDMSerugendo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hernan-astudillo-dblpgjxdggi",
+   "name": "Hernán Astudillo",
+   "aliases": [],
+   "dblp": [
+    "69/3668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilias-gerostathopoulos-dblpbdaxejfj",
+   "name": "Ilias Gerostathopoulos",
+   "aliases": [],
+   "dblp": [
+    "130/4959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inmaculada-rodriguez-dblpbdxbecc",
+   "name": "Inmaculada Rodríguez",
+   "aliases": [],
+   "dblp": [
+    "13/1422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-stavrakakis-dblpsxioannisstavrakakis",
+   "name": "Ioannis Stavrakakis",
+   "aliases": [],
+   "dblp": [
+    "s/IoannisStavrakakis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-a-hilder-dblpdgxbgde",
+   "name": "James A. Hilder",
+   "aliases": [],
+   "dblp": [
+    "36/1634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaroslav-keznikl-dblpcaxbaeae",
+   "name": "Jaroslav Keznikl",
+   "aliases": [],
+   "dblp": [
+    "20/10404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-m-rye-dblpajxiihi",
+   "name": "Jeffrey M. Rye",
+   "aliases": [],
+   "dblp": [
+    "09/8878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jon-timmis-dblptxjonathantimmis",
+   "name": "Jon Timmis",
+   "aliases": [],
+   "dblp": [
+    "t/JonathanTimmis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-halloy-dblpdbxih",
+   "name": "José Halloy",
+   "aliases": [],
+   "dblp": [
+    "31/87"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristian-nymoen-dblpgixbagdg",
+   "name": "Kristian Nymoen",
+   "aliases": [],
+   "dblp": [
+    "68/10636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyrre-glette-dblpacxebgh",
+   "name": "Kyrre Glette",
+   "aliases": [],
+   "dblp": [
+    "02/4167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:letizia-leonardi-dblpbaxgihc",
+   "name": "Letizia Leonardi",
+   "aliases": [],
+   "dblp": [
+    "10/6872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-berardinelli-dblpbgxhjbf",
+   "name": "Luca Berardinelli",
+   "aliases": [],
+   "dblp": [
+    "16/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-manfredi-dblpibxef",
+   "name": "Luigi Manfredi",
+   "aliases": [],
+   "dblp": [
+    "81/45"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-klejnowski-dblpbhxhjcd",
+   "name": "Lukas Klejnowski",
+   "aliases": [],
+   "dblp": [
+    "17/7923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maite-lopez-sanchez-dblpcjxcjjb",
+   "name": "Maite López-Sánchez",
+   "aliases": [],
+   "dblp": [
+    "29/2991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-mamei-dblpjaxgfdc",
+   "name": "Marco Mamei",
+   "aliases": [],
+   "dblp": [
+    "90/6532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-h-burstein-dblpbcxhdh",
+   "name": "Mark H. Burstein",
+   "aliases": [],
+   "dblp": [
+    "12/737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-read-dblpcdxgdhc",
+   "name": "Mark Read",
+   "aliases": [],
+   "dblp": [
+    "23/6372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-wirsing-dblpwxmartinwirsing",
+   "name": "Martin Wirsing",
+   "aliases": [],
+   "dblp": [
+    "w/MartinWirsing"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:merkourios-karaliopoulos-dblpbixfbd",
+   "name": "Merkourios Karaliopoulos",
+   "aliases": [],
+   "dblp": [
+    "18/513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-kit-dblpbcbxbjcg",
+   "name": "Michal Kit",
+   "aliases": [],
+   "dblp": [
+    "121/1926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mike-hinchey-dblphxmichaelghinchey",
+   "name": "Mike Hinchey",
+   "aliases": [],
+   "dblp": [
+    "h/MichaelGHinchey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mirko-viroli-dblpvxmirkoviroli",
+   "name": "Mirko Viroli",
+   "aliases": [],
+   "dblp": [
+    "v/MirkoViroli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-ghafari-dblpbbjxdgei",
+   "name": "Mohammad Ghafari",
+   "aliases": [],
+   "dblp": [
+    "119/3648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nelly-bencomo-dblpjgxggih",
+   "name": "Nelly Bencomo",
+   "aliases": [],
+   "dblp": [
+    "96/6687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-bicocchi-dblphexhabe",
+   "name": "Nicola Bicocchi",
+   "aliases": [],
+   "dblp": [
+    "74/7014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikola-b-serbedzija-dblpaexgegh",
+   "name": "Nikola B. Serbedzija",
+   "aliases": [],
+   "dblp": [
+    "04/6467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nora-koch-dblpkxnorakoch",
+   "name": "Nora Koch",
+   "aliases": [],
+   "dblp": [
+    "k/NoraKoch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-almajano-dblpfixidef",
+   "name": "Pablo Almajano",
+   "aliases": [],
+   "dblp": [
+    "58/8345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-robertson-dblpegxefehyb",
+   "name": "Paul Robertson",
+   "aliases": [],
+   "dblp": [
+    "46/4547-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-mayer-dblpbexgjej",
+   "name": "Philip Mayer",
+   "aliases": [],
+   "dblp": [
+    "14/6949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rami-bahsoon-dblpgbxeega",
+   "name": "Rami Bahsoon",
+   "aliases": [],
+   "dblp": [
+    "61/4460"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rocco-de-nicola-dblpnxrdnicola",
+   "name": "Rocco De Nicola",
+   "aliases": [],
+   "dblp": [
+    "n/RDNicola"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rolf-hennicker-dblphxrolfhennicker",
+   "name": "Rolf Hennicker",
+   "aliases": [],
+   "dblp": [
+    "h/RolfHennicker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:romina-torres-dblpihxfija",
+   "name": "Romina Torres",
+   "aliases": [],
+   "dblp": [
+    "87/5890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronald-thenius-dblpfexgfg",
+   "name": "Ronald Thenius",
+   "aliases": [],
+   "dblp": [
+    "54/656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-kernbach-dblpjhxhaig",
+   "name": "Serge Kernbach",
+   "aliases": [],
+   "dblp": [
+    "97/7086"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaun-parsons-dblpbcexieai",
+   "name": "Shaun Parsons",
+   "aliases": [],
+   "dblp": [
+    "124/8408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-orofino-dblpbbgxgdjf",
+   "name": "Stefano Orofino",
+   "aliases": [],
+   "dblp": [
+    "116/6395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-c-stilkerich-dblpbcfxcgih",
+   "name": "Stephan C. Stilkerich",
+   "aliases": [],
+   "dblp": [
+    "125/2687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stuart-holland-dblpbfbxdffd",
+   "name": "Stuart Holland",
+   "aliases": [],
+   "dblp": [
+    "151/3553"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tatiana-djaba-nya-dblpbfbxdfcg",
+   "name": "Tatiana Djaba Nya",
+   "aliases": [],
+   "dblp": [
+    "151/3526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-schmickl-dblpgaxddbd",
+   "name": "Thomas Schmickl",
+   "aliases": [],
+   "dblp": [
+    "60/3313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-dipper-dblpcjxbaaed",
+   "name": "Tobias Dipper",
+   "aliases": [],
+   "dblp": [
+    "29/10043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toma-bure-dblpbfbxdffj",
+   "name": "Toma Bure",
+   "aliases": [],
+   "dblp": [
+    "151/3559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-bures-dblpdixbfac",
+   "name": "Tomás Bures",
+   "aliases": [],
+   "dblp": [
+    "38/1502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ugo-montanari-dblpmxugomontanari",
+   "name": "Ugo Montanari",
+   "aliases": [],
+   "dblp": [
+    "m/UgoMontanari"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vilmos-simon-dblpahxgaci",
+   "name": "Vilmos Simon",
+   "aliases": [],
+   "dblp": [
+    "07/6028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-yao-dblpcgxdgeg",
+   "name": "Xin Yao",
+   "aliases": [],
+   "dblp": [
+    "26/3646"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yvonne-bernard-dblpfaxhjcd",
+   "name": "Yvonne Bernard",
+   "aliases": [],
+   "dblp": [
+    "50/7923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "aware2011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A Survey of Self-Awareness and Its Application in Computing Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    },
+    {
+     "id": "name:arjun-chandra-dblpeexdcdg",
+     "as_printed": "Arjun Chandra"
+    },
+    {
+     "id": "name:shaun-parsons-dblpbcexieai",
+     "as_printed": "Shaun Parsons"
+    },
+    {
+     "id": "name:edward-robinson-dblpjjxjah",
+     "as_printed": "Edward Robinson"
+    },
+    {
+     "id": "name:kyrre-glette-dblpacxebgh",
+     "as_printed": "Kyrre Glette"
+    },
+    {
+     "id": "name:rami-bahsoon-dblpgbxeega",
+     "as_printed": "Rami Bahsoon"
+    },
+    {
+     "id": "name:jim-torresen-dblpagxcfha",
+     "as_printed": "Jim Tørresen"
+    },
+    {
+     "id": "name:xin-yao-dblpcgxdgeg",
+     "as_printed": "Xin Yao"
+    }
+   ]
+  },
+  {
+   "id": "aware2011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "On Self-Adaptation, Self-Expression, and Self-Awareness in Autonomic Service Component Ensembles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:franco-zambonelli-dblpfexdbea",
+     "as_printed": "Franco Zambonelli"
+    },
+    {
+     "id": "name:nicola-bicocchi-dblphexhabe",
+     "as_printed": "Nicola Bicocchi"
+    },
+    {
+     "id": "name:giacomo-cabri-dblpfbxfjga",
+     "as_printed": "Giacomo Cabri"
+    },
+    {
+     "id": "name:letizia-leonardi-dblpbaxgihc",
+     "as_printed": "Letizia Leonardi"
+    },
+    {
+     "id": "name:mariachiara-puviani-dblpabxgdi",
+     "as_printed": "Mariachiara Puviani"
+    }
+   ]
+  },
+  {
+   "id": "aware2011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A Coordination Approach to Adaptive Pervasive Service Ecosystems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mirko-viroli-dblpvxmirkoviroli",
+     "as_printed": "Mirko Viroli"
+    },
+    {
+     "id": "name:elena-nardini-dblpefxefj",
+     "as_printed": "Elena Nardini"
+    },
+    {
+     "id": "name:gabriella-castelli-dblpcaxeigd",
+     "as_printed": "Gabriella Castelli"
+    },
+    {
+     "id": "name:marco-mamei-dblpjaxgfdc",
+     "as_printed": "Marco Mamei"
+    },
+    {
+     "id": "name:franco-zambonelli-dblpfexdbea",
+     "as_printed": "Franco Zambonelli"
+    }
+   ]
+  },
+  {
+   "id": "aware2011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "CoCoRo - The Self-Aware Underwater Swarm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-schmickl-dblpgaxddbd",
+     "as_printed": "Thomas Schmickl"
+    },
+    {
+     "id": "name:ronald-thenius-dblpfexgfg",
+     "as_printed": "Ronald Thenius"
+    },
+    {
+     "id": "name:christoph-moslinger-dblpecxbggh",
+     "as_printed": "Christoph Möslinger"
+    },
+    {
+     "id": "name:jon-timmis-dblptxjonathantimmis",
+     "as_printed": "Jon Timmis"
+    },
+    {
+     "id": "name:andy-m-tyrrell-dblptxamtyrrell",
+     "as_printed": "Andy M. Tyrrell"
+    },
+    {
+     "id": "name:mark-read-dblpcdxgdhc",
+     "as_printed": "Mark Read"
+    },
+    {
+     "id": "name:james-a-hilder-dblpdgxbgde",
+     "as_printed": "James A. Hilder"
+    },
+    {
+     "id": "name:jose-halloy-dblpdbxih",
+     "as_printed": "José Halloy"
+    },
+    {
+     "id": "name:alexandre-campo-dblphdxegah",
+     "as_printed": "Alexandre Campo"
+    },
+    {
+     "id": "name:cesare-stefanini-dblphexieh",
+     "as_printed": "Cesare Stefanini"
+    },
+    {
+     "id": "name:luigi-manfredi-dblpibxef",
+     "as_printed": "Luigi Manfredi"
+    },
+    {
+     "id": "name:stefano-orofino-dblpbbgxgdjf",
+     "as_printed": "Stefano Orofino"
+    },
+    {
+     "id": "name:serge-kernbach-dblpjhxhaig",
+     "as_printed": "Serge Kernbach"
+    },
+    {
+     "id": "name:tobias-dipper-dblpcjxbaaed",
+     "as_printed": "Tobias Dipper"
+    },
+    {
+     "id": "name:donny-k-sutantyo-dblpeixbaaee",
+     "as_printed": "Donny K. Sutantyo"
+    }
+   ]
+  },
+  {
+   "id": "aware2011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "From Self-Organising Institutions to Self-Aware Institutions: Experimental Results and Prospective Challenges",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julia-schaumeier-dblphixbadad",
+     "as_printed": "Julia Schaumeier"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    }
+   ]
+  },
+  {
+   "id": "aware2011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Self-Awareness in Autonomous Nano-Technology Swarm Missions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emil-vassev-dblpvxemilvassev",
+     "as_printed": "Emil Vassev"
+    },
+    {
+     "id": "name:mike-hinchey-dblphxmichaelghinchey",
+     "as_printed": "Mike Hinchey"
+    }
+   ]
+  },
+  {
+   "id": "aware2011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "FUZZBUSTER: Towards Adaptive Immunity from Cyber Threats",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-j-musliner-dblpmxdavidjmusliner",
+     "as_printed": "David J. Musliner"
+    },
+    {
+     "id": "name:jeffrey-m-rye-dblpajxiihi",
+     "as_printed": "Jeffrey M. Rye"
+    },
+    {
+     "id": "name:dan-thomsen-dblpifxdeci",
+     "as_printed": "Dan Thomsen"
+    },
+    {
+     "id": "name:david-d-mcdonald-dblpecxdjedyc",
+     "as_printed": "David D. McDonald"
+    },
+    {
+     "id": "name:mark-h-burstein-dblpbcxhdh",
+     "as_printed": "Mark H. Burstein"
+    },
+    {
+     "id": "name:paul-robertson-dblpegxefehyb",
+     "as_printed": "Paul Robertson"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:000",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Conceptual Map and Classification in Ensembles of Autonomic Components: from Awareness to Organization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicola-capodieci-dblpbbhxicec",
+     "as_printed": "Nicola Capodieci"
+    },
+    {
+     "id": "name:giacomo-cabri-dblpfbxfjga",
+     "as_printed": "Giacomo Cabri"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:001",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Towards Simulating Architectural Patterns for Self-Aware and Self-Adaptive Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dhaminda-b-abeywickrama-dblpdixbaaab",
+     "as_printed": "Dhaminda B. Abeywickrama"
+    },
+    {
+     "id": "name:franco-zambonelli-dblpfexdbea",
+     "as_printed": "Franco Zambonelli"
+    },
+    {
+     "id": "name:nicklas-hoch-dblpbbgxfjhh",
+     "as_printed": "Nicklas Hoch"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:002",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "MICE: Monitoring and ModelIng the Context Evolution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luca-berardinelli-dblpbgxhjbf",
+     "as_printed": "Luca Berardinelli"
+    },
+    {
+     "id": "name:antinisca-di-marco-dblpmxantiniscadimarco",
+     "as_printed": "Antinisca Di Marco"
+    },
+    {
+     "id": "name:flavia-di-paolo-dblpbcixfecd",
+     "as_printed": "Flavia Di Paolo"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:003",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Meet the Meter: Visualising SmartGrids Using Self-Organising Electronic Institutions and Serious Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aikaterini-bourazeri-dblpbcixfdhc",
+     "as_printed": "Aikaterini Bourazeri"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    },
+    {
+     "id": "name:pablo-almajano-dblpfixidef",
+     "as_printed": "Pablo Almajano"
+    },
+    {
+     "id": "name:inmaculada-rodriguez-dblpbdxbecc",
+     "as_printed": "Inmaculada Rodríguez"
+    },
+    {
+     "id": "name:maite-lopez-sanchez-dblpcjxcjjb",
+     "as_printed": "Maite López-Sánchez"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:004",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "SmartContent: A Self-Protecting and Context-Aware Active Content",
+   "session": "",
+   "people": [
+    {
+     "id": "name:akla-esso-tchao-dblpjbxbadhd",
+     "as_printed": "Akla-Esso Tchao"
+    },
+    {
+     "id": "name:giovanna-di-marzo-serugendo-dblpsxgdmserugendo",
+     "as_printed": "Giovanna Di Marzo Serugendo"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:005",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "A Tripartite Analytic Framework for Characterising Awareness and Self-Awareness in Autonomic Systems Research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julia-schaumeier-dblphixbadad",
+     "as_printed": "Julia Schaumeier"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    },
+    {
+     "id": "name:giacomo-cabri-dblpfbxfjga",
+     "as_printed": "Giacomo Cabri"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:006",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Enduring Institutions and Self-Organising Trust-Adaptive Systems for an Open Grid Computing Infrastructure",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yvonne-bernard-dblpfaxhjcd",
+     "as_printed": "Yvonne Bernard"
+    },
+    {
+     "id": "name:lukas-klejnowski-dblpbhxhjcd",
+     "as_printed": "Lukas Klejnowski"
+    },
+    {
+     "id": "name:christian-muller-schloer-dblpdfxihd",
+     "as_printed": "Christian Müller-Schloer"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    },
+    {
+     "id": "name:julia-schaumeier-dblphixbadad",
+     "as_printed": "Julia Schaumeier"
+    }
+   ]
+  },
+  {
+   "id": "aware2012:007",
+   "edition": 2,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Market-Awareness in Service-Based Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:romina-torres-dblpihxfija",
+     "as_printed": "Romina Torres"
+    },
+    {
+     "id": "name:nelly-bencomo-dblpjgxggih",
+     "as_printed": "Nelly Bencomo"
+    },
+    {
+     "id": "name:hernan-astudillo-dblpgjxdggi",
+     "as_printed": "Hernán Astudillo"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:000",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Designing Self-Aware Adaptive Systems: From Autonomic Computing to Cognitive Immune Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicola-capodieci-dblpbbhxicec",
+     "as_printed": "Nicola Capodieci"
+    },
+    {
+     "id": "name:emma-hart-dblpjfxdjfb",
+     "as_printed": "Emma Hart"
+    },
+    {
+     "id": "name:giacomo-cabri-dblpfbxfjga",
+     "as_printed": "Giacomo Cabri"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:001",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Modelling and Simulation Environment for Self-Aware and Self-Expressive Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tatiana-djaba-nya-dblpbfbxdfcg",
+     "as_printed": "Tatiana Djaba Nya"
+    },
+    {
+     "id": "name:stephan-c-stilkerich-dblpbcfxcgih",
+     "as_printed": "Stephan C. Stilkerich"
+    },
+    {
+     "id": "name:peter-r-lewis-dblpcexeeia",
+     "as_printed": "Peter R. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:002",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Life Cycle for the Development of Autonomic Systems: The E-mobility Showcase",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomas-bures-dblpdixbfac",
+     "as_printed": "Tomás Bures"
+    },
+    {
+     "id": "name:rocco-de-nicola-dblpnxrdnicola",
+     "as_printed": "Rocco De Nicola"
+    },
+    {
+     "id": "name:ilias-gerostathopoulos-dblpbdaxejfj",
+     "as_printed": "Ilias Gerostathopoulos"
+    },
+    {
+     "id": "name:nicklas-hoch-dblpbbgxfjhh",
+     "as_printed": "Nicklas Hoch"
+    },
+    {
+     "id": "name:michal-kit-dblpbcbxbjcg",
+     "as_printed": "Michal Kit"
+    },
+    {
+     "id": "name:nora-koch-dblpkxnorakoch",
+     "as_printed": "Nora Koch"
+    },
+    {
+     "id": "name:giacoma-valentina-monreale-dblpeixgfhb",
+     "as_printed": "Giacoma Valentina Monreale"
+    },
+    {
+     "id": "name:ugo-montanari-dblpmxugomontanari",
+     "as_printed": "Ugo Montanari"
+    },
+    {
+     "id": "name:rosario-pugliese-dblppxrosariopugliese",
+     "as_printed": "Rosario Pugliese"
+    },
+    {
+     "id": "name:nikola-b-serbedzija-dblpaexgegh",
+     "as_printed": "Nikola B. Serbedzija"
+    },
+    {
+     "id": "name:martin-wirsing-dblpwxmartinwirsing",
+     "as_printed": "Martin Wirsing"
+    },
+    {
+     "id": "name:franco-zambonelli-dblpfexdbea",
+     "as_printed": "Franco Zambonelli"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:003",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Parking Assisting Applications: Effectiveness and Side-Issues in Managing Public Goods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:evangelia-kokolaki-dblpjhxbbcad",
+     "as_printed": "Evangelia Kokolaki"
+    },
+    {
+     "id": "name:merkourios-karaliopoulos-dblpbixfbd",
+     "as_printed": "Merkourios Karaliopoulos"
+    },
+    {
+     "id": "name:ioannis-stavrakakis-dblpsxioannisstavrakakis",
+     "as_printed": "Ioannis Stavrakakis"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:004",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Partial Scalability to Ensure Reliable Dynamic Reconfiguration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammad-ghafari-dblpbbjxdgei",
+     "as_printed": "Mohammad Ghafari"
+    },
+    {
+     "id": "name:abbas-heydarnoori-dblphxabbasheydarnoori",
+     "as_printed": "Abbas Heydarnoori"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:005",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "The Autonomic Cloud: A Vision of Voluntary, Peer-2-Peer Cloud Computing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philip-mayer-dblpbexgjej",
+     "as_printed": "Philip Mayer"
+    },
+    {
+     "id": "name:annabelle-klarl-dblpbeexbede",
+     "as_printed": "Annabelle Klarl"
+    },
+    {
+     "id": "name:rolf-hennicker-dblphxrolfhennicker",
+     "as_printed": "Rolf Hennicker"
+    },
+    {
+     "id": "name:mariachiara-puviani-dblpabxgdi",
+     "as_printed": "Mariachiara Puviani"
+    },
+    {
+     "id": "name:francesco-tiezzi-dblpiaxebheyb",
+     "as_printed": "Francesco Tiezzi"
+    },
+    {
+     "id": "name:rosario-pugliese-dblppxrosariopugliese",
+     "as_printed": "Rosario Pugliese"
+    },
+    {
+     "id": "name:jaroslav-keznikl-dblpcaxbaeae",
+     "as_printed": "Jaroslav Keznikl"
+    },
+    {
+     "id": "name:toma-bure-dblpbfbxdffj",
+     "as_printed": "Toma Bure"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:006",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "The Challenge of Decentralised Synchronisation in Interactive Music Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kristian-nymoen-dblpgixbagdg",
+     "as_printed": "Kristian Nymoen"
+    },
+    {
+     "id": "name:arjun-chandra-dblpeexdcdg",
+     "as_printed": "Arjun Chandra"
+    },
+    {
+     "id": "name:jim-torresen-dblpagxcfha",
+     "as_printed": "Jim Tørresen"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:007",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Reasoning and Reflection in the Game of Nomic: Self-Organising Self-Aware Agents with Mutable Rule-Sets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stuart-holland-dblpbfbxdffd",
+     "as_printed": "Stuart Holland"
+    },
+    {
+     "id": "name:jeremy-pitt-dblppxjeremyvpitt",
+     "as_printed": "Jeremy Pitt"
+    },
+    {
+     "id": "name:david-sanderson-dblpdaxbahbf",
+     "as_printed": "David Sanderson"
+    },
+    {
+     "id": "name:didac-busquets-dblpjhxcfhf",
+     "as_printed": "Dídac Busquets"
+    }
+   ]
+  },
+  {
+   "id": "aware2013:008",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Novel Spatial Property Aware Multihop Communication Solution for Autonomous Mobile Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andras-kokuti-dblpbbjxadic",
+     "as_printed": "András Kokuti"
+    },
+    {
+     "id": "name:vilmos-simon-dblpahxgaci",
+     "as_printed": "Vilmos Simon"
+    },
+    {
+     "id": "name:bernat-wiandt-dblpbbhxdbhi",
+     "as_printed": "Bernát Wiandt"
+    }
+   ]
+  }
+ ]
+}
