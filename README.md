@@ -40,6 +40,10 @@ one person can be followed **across conferences**, and co-author links can be se
   is 10/17 inside the ISMVL galaxy and sticks out with the rest (the conference atlas marks such meetings
   with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
   under the workshop, so no two circles lie on top of each other.
+- A workshop held with **several conferences in different years** has its galaxy in the one it met with most often
+  and a **branch** in each of the others: a small circle at the edge with only the people of the meetings held there,
+  joined to the galaxy by a dashed line. ROSS lies in SC (2020-2026) and has branches in HPDC (2015-2019) and ICS
+  (2011-2014). A branch is shown when both the workshop and the conference are ticked.
 - **Two conferences held together** that share an event **touch each other**, and the shared event lies
   **where they touch, half in each**: the DSD and SEAA galaxies touch, and the Work in Progress session
   of both (its meetings are marked `host: dsd seaa`) lies half in DSD and half in SEAA.
