@@ -1,25 +1,36 @@
-"""Places for conferences that have workshops in common.
+"""Shapes and places of the galaxies: ovals like petals, and conferences that have workshops in common.
 
 In simple words. A workshop held with several conferences in different years is ONE circle that lies partly
 inside every one of them (the owner's rule of 2026-12-21). One circle can do that only where these conferences
-stand side by side: put three coins on a table so that they touch, and a small coin laid on the middle covers
-the edge of each. So conferences with common workshops are moved next to each other, their edges may cover
-each other a little, and the common workshops lie on the seam. Example: SC, HPDC and ICS stand together, and
-ROSS (held with all three) lies where they meet.
+stand side by side, so conferences with common workshops are moved next to each other. They must not cover each
+other: they meet in their common workshops and nowhere else (the owner's rule of 2026-12-22).
+Galaxies in the sky all have different shapes, and so have these: a galaxy is a smooth oval that is a little narrower
+at one end, like an egg. Its shape follows its inner part, the biggest group of co-authors (see core_shape); one
+with common workshops is as long and thin as they need (see petals), and lies like a petal of a flower.
+Example: SC and HPDC lie side by side, their common workshops (WORKS, FTXS) in a row between them; ICS comes with its
+end to one end of this row, where ROSS lies, held with all three.
 
-How: every wish is a distance between two centres that must not be too small or too big (see wishes). The sum of
-the squares of all misses is made as small as possible (L-BFGS), from many different starts, and the best result
-wins. Everything else on the map is heavy in proportion to its area: the big galaxies stay where they are, a small
-one that is in the way gives way.
+How: every wish (no overlap, each workshop partly inside, ...) is a number that is 0 when the wish is fulfilled. The sum
+of the squares is made as small as possible (L-BFGS), from many different starts, and the best result wins.
 """
 import math
 import random
 
 import numpy as np
 from scipy.optimize import minimize
+from scipy.spatial import ConvexHull
 
-DIP = 0.3          # a common workshop should lie at least this share of its width inside each of its conferences
-DIP_MIN = 0.15     # ... and with less than this the places are worked out again
+IN_MIN = 0.1       # with less than this share of its area inside one of its conferences a common workshop is reported
+STEPS = 72         # an outline is given in this many directions ...
+FINE = 180         # ... and that of a long thin galaxy in this many
+THIN = (0.55, 0.78)  # an oval is at least and at most this wide, compared with its length
+EGG = 0.16         # ... and one end may be narrower by up to this share
+PETAL = 0.5        # a conference with common workshops is about this wide, compared with its length ...
+SLIM = 0.36        # ... and not thinner than this
+BOW = 0.13         # a straight side of an outline is bent outwards by this share of its length
+CURVE = 20         # an outline is made smooth by averaging it with itself turned by up to this many degrees
+SLIT = 110         # the gap between two conferences with a common workshop
+AWAY = 900         # ... and between two others of the same group
 GAP = 140          # empty space between two conferences without common workshops (besides the glow)
 UNIT = 1000.0
 
@@ -36,129 +47,329 @@ def components(shared):
     return sorted(out, key=lambda g: sorted(g))
 
 
-def dip(g, w):
-    """How much of its width the workshop w lies inside the conference g (both {"x", "y", "r"})."""
-    return (g["r"] + w["r"] - math.hypot(g["x"] - w["x"], g["y"] - w["y"])) / (2 * w["r"])
+def pairs_of(shared):
+    """The pairs of conferences that have a workshop in common."""
+    return {frozenset((a, b)) for hs in shared.values() for a in hs for b in hs if a != b}
 
 
-def settled(tops, shops, shared, touch=()):
-    """Are all places good enough: each common workshop partly inside each of its conferences and clear of
-    everything else, and no conference on top of another one?"""
-    far = lambda a, b: math.hypot(a["x"] - b["x"], a["y"] - b["y"])       # noqa: E731
-    if any("x" not in shops[w] for w in shared):
-        return False
-    pair = {frozenset((a, b)) for hs in shared.values() for a in hs for b in hs if a != b}
-    for a in tops:
-        for b in tops:
-            if a < b:
-                g, h, both = tops[a], tops[b], frozenset((a, b))
-                need = max(g["r"] + h["mid"], h["r"] + g["mid"]) if both in pair else g["r"] + h["r"] - 2 if both in touch \
-                    else 1.15 * (g["out"] + h["out"]) + GAP - 5
-                if far(g, h) < need:
-                    return False
-    return all(dip(tops[h], shops[w]) >= DIP_MIN for w, hs in shared.items() for h in hs) and \
-        all(far(shops[a], shops[b]) >= shops[a]["r"] + shops[b]["r"] for a in shared for b in shared if a < b) and \
-        all(far(shops[w], g) >= shops[w]["r"] + (g["mid"] if h in hs else g["out"]) for w, hs in shared.items() for h, g in tops.items())
+def core_shape(pts):
+    """The shape of a galaxy from its inner part `pts` [(x, y)] (its biggest group of co-authors): [the direction of its
+    length in degrees, its width compared with its length, how much narrower one end is]. Example: a group twice as
+    long as wide gives an oval lying the same way."""
+    P = np.array(sorted(pts), dtype=float)
+    if len(P) < 3:
+        P = np.array([[0.0, 0.0], [1.0, 0.0], [0.3, 0.4]])
+    P = P - P.mean(0)
+    P = P[np.hypot(P[:, 0], P[:, 1]) <= np.quantile(np.hypot(P[:, 0], P[:, 1]), 0.9) + 1e-9]      # (without the far ends)
+    P = P - P.mean(0)
+    xx, yy, xy = (P[:, 0] ** 2).mean(), (P[:, 1] ** 2).mean(), (P[:, 0] * P[:, 1]).mean()
+    a = 0.5 * math.atan2(2 * xy, xx - yy)
+    big, small = (xx + yy) / 2 + math.hypot((xx - yy) / 2, xy), (xx + yy) / 2 - math.hypot((xx - yy) / 2, xy)
+    wide = min(THIN[1], max(THIN[0], (max(small, 0) / max(big, 1e-9)) ** 0.8))
+    along = P @ np.array([math.cos(a), math.sin(a)])
+    lean = float((along ** 3).mean() / max(big, 1e-9) ** 1.5)          # one long tail: that end is the narrow one
+    if lean < 0:
+        a += math.pi
+    return [round(math.degrees(a) % 360, 1), round(float(wide), 3), round(min(EGG, 0.05 + 0.2 * abs(lean)), 3)]
 
 
-def wishes(tops, shops, shared, touch):
-    """[(a, b, smallest distance, biggest distance, weight), ...] for the centres of a and b."""
-    big = 1e9
-    pair = {frozenset((a, b)) for hs in shared.values() for a in hs for b in hs if a != b}
-    names, out = sorted(tops), []
-    for i, a in enumerate(names):
-        ra, ma = tops[a]["r"], tops[a]["mid"]
-        for b in names[i + 1:]:
-            rb, mb = tops[b]["r"], tops[b]["mid"]
-            if frozenset((a, b)) in pair:
-                out.append((a, b, ra + rb, big, 0.03))                              # better not cover each other
-                out.append((a, b, max(ra + mb, rb + ma) + 100, big, 3))             # never the people in the middle
-            elif frozenset((a, b)) in touch:
-                out.append((a, b, ra + rb, ra + rb, 3))
-            else:
-                out.append((a, b, 1.15 * (tops[a]["out"] + tops[b]["out"]) + 1.5 * GAP, big, 1))
-    todo = sorted(shared)
-    for i, w in enumerate(todo):
-        rw = shops[w]["r"]
-        for v in todo[i + 1:]:
-            out.append((w, v, rw + shops[v]["r"] + 60, big, 3))
-        for h in names:
-            g = tops[h]
-            if h in shared[w]:
-                out.append((h, w, g["mid"] + rw + 30, g["r"] + rw - 2 * rw * DIP, 3))
-            else:
-                out.append((h, w, g["out"] + rw + GAP, big, 1))
-    return out
+def oval(core, steps=STEPS):
+    """The outline of an egg `core` (see core_shape): how far it reaches in `steps` even directions, 1 = the furthest."""
+    a, wide, egg = math.radians(core[0]), core[1], core[2]
+    t = 2 * math.pi * np.arange(720) / 720
+    x, y = np.cos(t), wide * np.sin(t) * (1 - egg * np.cos(t))          # narrower towards +x
+    return around(np.stack([x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)], 1), steps=steps)
 
 
-def bring_together(tops, shops, shared, touch=(), starts=200, frame=1.6):
-    """New places for the conferences and for the common workshops.
+def around(P, bow=0.0, steps=STEPS):
+    """How far the smallest shape without dents around the points P reaches in `steps` even directions from (0, 0).
+    `bow`: its long straight sides are bent outwards, like the sides of a drop, by this share of their length."""
+    P = P[ConvexHull(P).vertices]
+    if bow:
+        Q = np.roll(P, -1, 0)
+        d = Q - P
+        out = np.stack([d[:, 1], -d[:, 0]], 1)[np.hypot(d[:, 0], d[:, 1]) > 0.2]          # (the hull runs anticlockwise)
+        P0, d = P[np.hypot(d[:, 0], d[:, 1]) > 0.2], d[np.hypot(d[:, 0], d[:, 1]) > 0.2]
+        P = np.concatenate([P] + [P0 + k * d + 4 * k * (1 - k) * bow * out for k in np.arange(1, 16) / 16])
+        P = P / np.maximum(1.0, np.hypot(P[:, 0], P[:, 1]))[:, None]                      # (not out of the full circle)
+        P = P[ConvexHull(P).vertices]
+    Q = np.roll(P, -1, 0)
+    t = 2 * math.pi * np.arange(steps) / steps
+    # every side of the hull is a straight line n * p = c; the outline is the nearest of them in each direction
+    n = np.stack([Q[:, 1] - P[:, 1], P[:, 0] - Q[:, 0]], 1)
+    c = (n * P).sum(1)
+    d = np.cos(t)[:, None] * n[:, 0] + np.sin(t)[:, None] * n[:, 1]
+    with np.errstate(divide="ignore", invalid="ignore"):
+        far = np.where(d > 1e-12, c / d, np.inf).min(1)
+    return np.minimum(1.0, far)
 
-    tops: conference -> {"x", "y", "r", "mid", "out"} (mid: the radius of the middle that belongs to its own people, no
-    common workshop goes there; out: the radius with the workshops that stick out of it); shops: common workshop -> {"r"} and, when it has a place already, {"x", "y"};
-    shared: workshop -> its conferences; touch: pairs of conferences that must touch (DSD and SEAA).
-    starts: how many starts are tried besides the present places. Returns ({conference: (x, y)}, {workshop: (x, y)})."""
-    names = sorted(tops) + sorted(shared)
-    at = {n: i for i, n in enumerate(names)}
-    n_top = len(tops)
-    W = wishes(tops, shops, shared, touch)
-    A, B = np.array([at[w[0]] for w in W]), np.array([at[w[1]] for w in W])
-    lo, hi, k = (np.array([float(w[j]) for w in W]) for j in (2, 3, 4))
-    groups = components(shared)
-    linked = {h for g in groups for h in g}
-    X0 = np.array([[tops[n]["x"], tops[n]["y"]] if n in tops else [0.0, 0.0] for n in names])
-    # heavy = stays: by area; the conferences that have to come together are ten times lighter
-    hold = np.array([0.0 if n in shared else (4e-5 if n in linked else 4e-4) * (tops[n]["r"] / 2000) ** 2 for n in names])
-    glow = np.array([1.15 * tops[n]["out"] for n in names[:n_top]])
 
-    def score(z):
-        X = z.reshape(-1, 2) * UNIT
-        D = X[B] - X[A]
+def curved(P):
+    """The shape without dents around the points P, made smooth: the average of the shape and of its copies turned by
+    -CURVE ... +CURVE degrees around (0, 0). Straight sides become arcs and corners become round."""
+    a = 2 * math.pi * np.arange(360) / 360
+    reach = (np.cos(a)[:, None] * P[:, 0] + np.sin(a)[:, None] * P[:, 1]).max(1)             # how far it reaches in 360 directions
+    for _ in range(2):                                                                        # (two short averages: no corner is left)
+        reach = np.mean([np.roll(reach, k) for k in range(-CURVE // 2, CURVE // 2 + 1)], 0)
+    slope = (np.roll(reach, -1) - np.roll(reach, 1)) * 360 / (4 * math.pi)
+    return np.stack([reach * np.cos(a) - slope * np.sin(a), reach * np.sin(a) + slope * np.cos(a)], 1)
+
+
+def stretched(core, g, shops):
+    """The outline of the galaxy g with the inner part `core`, reaching its full radius towards each workshop of
+    `shops`: like a drop, never with a dent. Returns (the outline, the direction in degrees)."""
+    far, tips = oval(core), []
+    for w in shops:
+        dx, dy = w["x"] - g["x"], w["y"] - g["y"]
+        a, half = math.atan2(dy, dx), math.asin(min(1.0, w["r"] / max(math.hypot(dx, dy), 1e-9))) + 0.03
+        tips += [(math.cos(a + k * half / 4), math.sin(a + k * half / 4)) for k in range(-4, 5)]
+    if tips:
+        t = 2 * math.pi * np.arange(STEPS) / STEPS
+        ring = lambda: np.stack([far * np.cos(t), far * np.sin(t)], 1)                       # noqa: E731
+        far = around(np.concatenate([ring(), np.array(tips)]), BOW)
+        far = around(np.concatenate([curved(ring()), np.array(tips)]))
+    return [round(float(v), 3) for v in far], round(core[0], 1)
+
+
+def edge(g, ux, uy):
+    """How far the galaxy g reaches from its centre in the direction (ux, uy) of length 1: its radius "r", less where
+    its "shape" says so (see oval, stretched)."""
+    r = g["r"]
+    if g.get("shape"):
+        n = len(g["shape"])
+        k = (math.atan2(uy, ux) / (2 * math.pi) % 1) * n
+        i, f = int(k) % n, k - int(k)
+        r *= g["shape"][i] * (1 - f) + g["shape"][(i + 1) % n] * f
+    return r
+
+
+def holds(g, x, y, r=0.0):
+    """Does the point (x, y), or the whole circle of radius r around it, lie inside the galaxy g?"""
+    dx, dy = x - g["x"], y - g["y"]
+    if r:
+        if math.hypot(dx, dy) + r > g["r"]:
+            return False
+        if not g.get("shape"):
+            return True
+        return all(holds(g, x + r * math.cos(k * math.pi / 12), y + r * math.sin(k * math.pi / 12)) for k in range(24))
+    d = math.hypot(dx, dy)
+    return d < 1e-9 or d <= edge(g, dx / d, dy / d)
+
+
+def part_inside(g, w):
+    """The share of the area of the workshop w that lies inside the galaxy g (counted on 300 even points)."""
+    n = 300
+    pts = [(w["r"] * math.sqrt((k + 0.5) / n), k * 2.399963) for k in range(n)]
+    return sum(holds(g, w["x"] + d * math.cos(a), w["y"] + d * math.sin(a)) for d, a in pts) / n
+
+
+def beyond(px, py, x, y, c, s, a, b, egg):
+    """How far the points (px, py) lie outside the egg (centre x, y; its length lies along (c, s); half its length a,
+    half its width b): about the distance to its edge, below 0 inside. Works on whole arrays."""
+    dx, dy = px - x, py - y
+    u = (dx * c + dy * s) / a
+    side = b * (1 - egg * np.clip(u, -1.6, 1.6))
+    v = (dy * c - dx * s) / side
+    f = np.sqrt(u * u + v * v) + 1e-9
+    return (f - 1) * f / np.sqrt((u / a) ** 2 + (v / side) ** 2 + 1e-18)
+
+
+def off_edge(g, px, py):
+    """The same for a galaxy g with the egg "core" = [direction in degrees, width / length, egg]."""
+    t = math.radians(g["core"][0])
+    return beyond(px, py, g["x"], g["y"], math.cos(t), math.sin(t), g["r"], g["r"] * g["core"][1], g["core"][2])
+
+
+def least(cost, z, rounds):
+    """The minimum of `cost` near z; cost takes many z at once, so that the slope is measured by small steps."""
+    n, h = len(z), 1e-5
+    steps = np.concatenate([np.eye(n), -np.eye(n)]) * h
+
+    def both(z):
+        v = cost(np.concatenate([z[None], z + steps]))
+        return v[0], (v[1:n + 1] - v[n + 1:]) / (2 * h)
+    return minimize(both, z, jac=True, method="L-BFGS-B", options={"maxiter": rounds, "maxfun": 2 * rounds})
+
+
+def petals(area, shops, shared, egg=0.1, starts=60, begin=None):
+    """Places and shapes for one group of conferences with common workshops (see components), like petals of a flower.
+
+    area: conference -> the root of (half its length x half its width): its size, which is kept while the shape
+    changes; shops: common workshop -> its radius; shared: workshop -> its conferences.
+    begin: ({conference: galaxy}, {workshop: (x, y)}) to start from instead of `starts` random places.
+    Returns ({conference: {"x", "y", "r", "core"}}, {workshop: (x, y)})."""
+    H, W = sorted(area), sorted(shops)
+    nh, nw = len(H), len(W)
+    R, r = np.array([area[h] for h in H]) / UNIT, np.array([shops[w] for w in W]) / UNIT
+    own = np.array([[h in shared[w] for h in H] for w in W])
+    k0, k1 = -0.5 * math.log(PETAL), -0.5 * math.log(SLIM)
+    duo = [(i, j) for i in range(nh) for j in range(nh) if i != j]
+    A, B = np.array([d[0] for d in duo]), np.array([d[1] for d in duo])
+    gap = np.array([SLIT if (own[:, i] & own[:, j]).any() else AWAY for i, j in duo]) / UNIT
+    two = [(i, j) for i in range(nw) for j in range(i)]
+    P, Q = np.array([d[0] for d in two], int), np.array([d[1] for d in two], int)
+    t = 2 * math.pi * np.arange(72) / 72
+    ct, st = np.cos(t), np.sin(t) * (1 - egg * np.cos(t))
+
+    def cost(z, hard=1.0, every=1):
+        Z, S = z[:, :4 * nh].reshape(-1, nh, 4), z[:, 4 * nh:].reshape(-1, nw, 2)
+        x, y, c, s = Z[..., 0], Z[..., 1], np.cos(Z[..., 2]), np.sin(Z[..., 2])
+        long = np.clip(Z[..., 3], -1, 1.5)
+        a, b = R * np.exp(long), R * np.exp(-long)
+        # no conference covers another one: 72 points of the edge of each stay outside every other
+        ex, ey = a[..., None] * ct[::every], b[..., None] * st[::every]
+        X, Y = x[..., None] + ex * c[..., None] - ey * s[..., None], y[..., None] + ex * s[..., None] + ey * c[..., None]
+        at = lambda v: v[:, B, None]                                                                 # noqa: E731
+        d = beyond(X[:, A], Y[:, A], at(x), at(y), at(c), at(s), at(a), at(b), egg)
+        e = hard * (np.maximum(0, gap[None, :, None] - d) ** 2).sum((1, 2))
+        # the middle of a common workshop lies near the edge of each of its conferences, and it stays out of the others
+        at = lambda v: v[:, None]                                                                    # noqa: E731
+        d = beyond(S[:, :, None, 0], S[:, :, None, 1], at(x), at(y), at(c), at(s), at(a), at(b), egg)
+        rr = r[None, :, None]
+        miss = np.maximum(0, d - 0.3 * rr) ** 2 + 8 * np.maximum(0, d - 0.4 * rr) ** 2 + np.maximum(0, -d - 0.35 * rr) ** 2
+        e += 12 * (miss * own).sum((1, 2)) + 6 * (np.maximum(0, rr + 0.25 - d) ** 2 * ~own).sum((1, 2))
+        if two:
+            e += 12 * hard * (np.maximum(0, r[P] + r[Q] + 0.1 - np.hypot(S[:, P, 0] - S[:, Q, 0], S[:, P, 1] - S[:, Q, 1])) ** 2).sum(1)
+        # not thinner than needed, and close together
+        k = Z[..., 3]
+        e += ((0.25 * (k - k0) ** 2 + 20 * np.maximum(0, k - k1) ** 2 + 20 * np.maximum(0, -k) ** 2) * R ** 2).sum(1)
+        return e + 0.002 * ((x - x.mean(1, keepdims=True)) ** 2 + (y - y.mean(1, keepdims=True)) ** 2).sum(1)
+
+    def start(seed):
+        rng, z = random.Random(seed), np.zeros(4 * nh + 2 * nw)
+        for i in range(nh):
+            z[4 * i:4 * i + 4] = [rng.gauss(0, 1.6 * R.max()), rng.gauss(0, 1.6 * R.max()), rng.uniform(0, 2 * math.pi), k0]
+        for w in range(nw):
+            m = np.mean([z[4 * i:4 * i + 2] for i in range(nh) if own[w, i]], 0)
+            z[4 * nh + 2 * w:4 * nh + 2 * w + 2] = m + [rng.gauss(0, 0.8), rng.gauss(0, 0.8)]
+        return z
+    if begin:
+        tops, seats = begin
+        best = [np.array([v for h in H for v in (tops[h]["x"] / UNIT, tops[h]["y"] / UNIT, math.radians(tops[h]["core"][0]),
+                                                 -0.5 * math.log(tops[h]["core"][1]))] + [v / UNIT for w in W for v in seats[w]])]
+    else:
+        # (first roughly, with every fourth point; then the best ones better)
+        tried = sorted((least(lambda z: cost(z, 1.0, 4), start(s), 200) for s in range(starts)), key=lambda m: m.fun)
+        best = [m.x for m in tried[:4]]
+    z = min((least(cost, z, 300) for z in best), key=lambda m: m.fun).x
+    z = least(lambda z: cost(z, 40.0), z, 600).x
+    out = {}
+    for i, h in enumerate(H):           # (plain Python numbers: numpy rounds a little differently)
+        x, y, turn, k = (float(v) for v in z[4 * i:4 * i + 4])
+        out[h] = {"x": round(x * UNIT, 1), "y": round(y * UNIT, 1), "r": round(float(R[i]) * math.exp(k) * UNIT, 1),
+                  "core": [round(math.degrees(turn) % 360, 1), round(math.exp(-2 * k), 3), egg]}
+    S = z[4 * nh:].reshape(nw, 2) * UNIT
+    return out, {w: (round(float(S[i, 0]), 1), round(float(S[i, 1]), 1)) for i, w in enumerate(W)}
+
+
+def spread(g, sizes, taken, middle, tries=4):
+    """Places for the workshops inside the galaxy g (an egg, see off_edge), spread evenly over the ring between its edge
+    and its middle, the same egg `middle` times as big, which belongs to its own people.
+    sizes: workshop -> radius; taken: [(x, y, r)] circles that are there already.
+    They push each other away until the smallest gap between them is as big as it can be: 50, 80, 120, ...
+    Returns {workshop: (x, y)}, or None when they do not fit."""
+    W = sorted(sizes, key=lambda w: (-sizes[w], w))
+    n = len(W)
+    if not n:
+        return {}
+    r = np.array([sizes[w] for w in W]) / UNIT
+    T = np.array([[(x - g["x"]) / UNIT, (y - g["y"]) / UNIT, q / UNIT] for x, y, q in taken] or [[1e3, 1e3, 0.0]])
+    here = {**g, "x": 0.0, "y": 0.0, "r": g["r"] / UNIT}
+    core = {**here, "r": here["r"] * middle}
+    I, J = np.triu_indices(n, 1)
+
+    def cost(z, pad):
+        """The sum of the squares of all overlaps, and its slope."""
+        X = z.reshape(n, 2)
+        G = np.zeros((n, 2))
+        D = X[I] - X[J]
         d = np.hypot(D[:, 0], D[:, 1]) + 1e-9
-        near, far = np.maximum(0, lo - d), np.maximum(0, d - hi)
-        grad = np.zeros_like(X)
-        pull = (2 * k * (far - near) / d)[:, None] * D / UNIT
-        np.add.at(grad, B, pull)
-        np.add.at(grad, A, -pull)
-        off = X - X0
-        grad += 2 * hold[:, None] * off / UNIT
-        e = (k * (near ** 2 + far ** 2)).sum() + (hold * (off ** 2).sum(1)).sum()
-        # the whole map in a wide screen (16 : 10): a small price for making its frame bigger
-        c = X[:n_top]
-        ends = [(c[:, 0] + glow).argmax(), (c[:, 0] - glow).argmin(), (c[:, 1] + glow).argmax(), (c[:, 1] - glow).argmin()]
-        w = c[ends[0], 0] + glow[ends[0]] - c[ends[1], 0] + glow[ends[1]]
-        h = c[ends[2], 1] + glow[ends[2]] - c[ends[3], 1] + glow[ends[3]]
-        p = 0.02
-        if w / frame > h:
-            grad[ends[0], 0] += p / frame; grad[ends[1], 0] -= p / frame
-        else:
-            grad[ends[2], 1] += p; grad[ends[3], 1] -= p
-        return e / UNIT ** 2 + p * max(w / frame, h) / UNIT, grad.ravel()
+        m = np.maximum(0, r[I] + r[J] + pad - d)
+        push = (-2 * m / d)[:, None] * D
+        np.add.at(G, I, push)
+        np.add.at(G, J, -push)
+        D = X[:, None] - T[None, :, :2]
+        dt = np.hypot(D[..., 0], D[..., 1]) + 1e-9
+        mt = np.maximum(0, r[:, None] + T[:, 2] + pad - dt)
+        G += ((-2 * mt / dt)[..., None] * D).sum(1)
+        e = (m ** 2).sum() + (mt ** 2).sum()
+        for egg, sign, room in ((here, 1, r + min(pad, 0.09)), (core, -1, r + pad)):
+            f = lambda x, y: np.maximum(0, room + sign * off_edge(egg, x, y))                       # noqa: E731,B023
+            q = f(X[:, 0], X[:, 1])
+            e += (q ** 2).sum()
+            for k, (hx, hy) in enumerate(((1e-5, 0), (0, 1e-5))):
+                G[:, k] += 2 * q * (f(X[:, 0] + hx, X[:, 1] + hy) - f(X[:, 0] - hx, X[:, 1] - hy)) / 2e-5
+        return e, G.ravel()
 
-    def begin(seed):
-        X = X0.copy()
+    def settle(z, pad):
+        m = minimize(cost, z, args=(pad,), jac=True, method="L-BFGS-B", options={"maxiter": 600, "maxfun": 900})
+        return m.x, m.fun < 1e-6
+    turn, wide = math.radians(g["core"][0]), g["core"][1]
+    found = None
+    for seed in range(tries):
         rng = random.Random(seed)
-        if seed:
-            for g in groups:
-                big = rng.choice(sorted(g))          # this one stays, the others start around it
-                for h in sorted(g - {big}):
-                    a, d = rng.uniform(0, 2 * math.pi), rng.uniform(0.8, 2.0) * (tops[big]["r"] + tops[h]["r"])
-                    X[at[h]] = X0[at[big]] + [d * math.cos(a), d * math.sin(a)]
-            for n in names[:n_top]:
-                if n not in linked:
-                    s = 6e6 / tops[n]["r"] / 2
-                    X[at[n]] += [rng.gauss(0, s), rng.gauss(0, s)]
-        for w, hs in sorted(shared.items()):
-            if not seed and "x" in shops[w]:
-                X[at[w]] = [shops[w]["x"], shops[w]["y"]]
-                continue
-            m = np.mean([X[at[h]] for h in hs], 0)
-            X[at[w]] = m + [rng.gauss(0, 2500), rng.gauss(0, 2500)]
-        return X.ravel() / UNIT
+        # the start: evenly round the ring (the golden angle, so that big ones do not stand together)
+        z = []
+        for i in range(n):
+            a, f = 2.399963 * i + seed, here["r"] * (middle + (1 - middle) * rng.uniform(0.25, 0.75))
+            u, v = f * math.cos(a), f * wide * math.sin(a)
+            z += [u * math.cos(turn) - v * math.sin(turn), u * math.sin(turn) + v * math.cos(turn)]
+        z, ok = settle(np.array(z), 0.05)
+        if ok:
+            found = z
+            break
+    if found is None:
+        return None
+    best = 0.05
+    for pad in (0.08, 0.12, 0.17, 0.23, 0.3, 0.4, 0.5, 0.65, 0.8, 1.0, 1.3):
+        z, ok = settle(found, pad)
+        if not ok:
+            break
+        found = z
+        best = pad
+    # still more even: they push each other from further away, then the smallest gap is made good again
+    for wide_pad in (2.0, 3.0, 2.0):
+        z, ok = settle(settle(found, wide_pad * best)[0], best)
+        if ok:
+            found = z
+    X = found.reshape(n, 2) * UNIT
+    return {w: (round(float(X[i, 0]) + g["x"], 1), round(float(X[i, 1]) + g["y"], 1)) for i, w in enumerate(W)}
 
-    best = min((minimize(score, begin(s), jac=True, method="L-BFGS-B", options={"maxiter": 250}) for s in range(starts + 1)),
-               key=lambda m: m.fun)
-    best = minimize(score, best.x, jac=True, method="L-BFGS-B", options={"maxiter": 3000, "maxfun": 6000})
-    X = best.x.reshape(-1, 2) * UNIT
-    place = {n: (round(float(X[at[n]][0]), 1), round(float(X[at[n]][1]), 1)) for n in names}
-    return {n: place[n] for n in tops}, {w: place[w] for w in shared}
+
+def arrange(bodies, frame=1.6, starts=40):
+    """New places for whole groups of galaxies on the map: a group moves and turns as one piece, a galaxy of its own only
+    moves. No two come closer than their circles allow, everything moves as little as it can (big ones less), and
+    the map stays about as wide as a screen (16 : 10).
+    bodies: name -> {"discs": [(x, y, r), ...], "turns": may it turn, "hold": how much it wants to stay}.
+    Returns {name: (centre x, centre y, dx, dy, turn in radians)}: turn around the centre, then move by (dx, dy)."""
+    names = sorted(bodies)
+    n = len(names)
+    mid = {b: np.average([d[:2] for d in bodies[b]["discs"]], axis=0, weights=[d[2] ** 2 for d in bodies[b]["discs"]]) for b in names}
+    D = np.array([[*(np.array(d[:2]) - mid[b]) / UNIT, d[2] / UNIT, i] for i, b in enumerate(names) for d in bodies[b]["discs"]])
+    own = D[:, 3].astype(int)
+    M = np.array([mid[b] for b in names]) / UNIT
+    turns, hold = np.array([bool(bodies[b]["turns"]) for b in names]), np.array([bodies[b]["hold"] for b in names])
+    I, J = np.triu_indices(len(D), 1)
+    keep = own[I] != own[J]
+    I, J = I[keep], J[keep]
+
+    def cost(z):
+        Z = z.reshape(-1, n, 3)
+        a = (Z[..., 2] * turns)[:, own]
+        X = (M + Z[..., :2])[:, own, 0] + D[:, 0] * np.cos(a) - D[:, 1] * np.sin(a)
+        Y = (M + Z[..., :2])[:, own, 1] + D[:, 0] * np.sin(a) + D[:, 1] * np.cos(a)
+        e = (np.maximum(0, D[I, 2] + D[J, 2] - np.hypot(X[:, I] - X[:, J], Y[:, I] - Y[:, J])) ** 2).sum(1)
+        e += (hold * (Z[..., 0] ** 2 + Z[..., 1] ** 2)).sum(1)
+        w = (X + D[:, 2]).max(1) - (X - D[:, 2]).min(1)
+        h = (Y + D[:, 2]).max(1) - (Y - D[:, 2]).min(1)
+        return e + 0.12 * np.maximum(w / frame, h) + 0.02 * (w / frame + h)
+
+    def start(seed):
+        rng, z = random.Random(seed), np.zeros((n, 3))
+        for i in range(n):
+            if seed:
+                z[i] = [rng.gauss(0, 3), rng.gauss(0, 3), rng.uniform(-math.pi, math.pi) if turns[i] else 0.0]
+        return z.ravel()
+    best = min((least(cost, start(s), 150) for s in range(starts)), key=lambda m: m.fun)
+    z = least(cost, best.x, 1500).x.reshape(n, 3)
+    return {b: tuple(float(v) for v in (*mid[b], z[i, 0] * UNIT, z[i, 1] * UNIT, z[i, 2] * turns[i])) for i, b in enumerate(names)}

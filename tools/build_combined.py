@@ -37,7 +37,8 @@ import sys
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
 from build_atlas import OTHER_WORK, Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
-from together import bring_together, dip, settled
+from together import (FINE, GAP as BETWEEN, IN_MIN, arrange, components, core_shape, edge, holds, off_edge, oval, part_inside,
+                      petals, spread, stretched)
 
 
 def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
@@ -177,12 +178,12 @@ GAP = 140          # empty space between two galaxies (besides their glow, 1.15 
 MIN_STEP = 16      # a galaxy laid out now has a radius of at least 30 + MIN_STEP x root of all its people
 REDO_SHARE = 0.2   # a kept galaxy is laid out again when more than this share of its people are new in it
 CROWD = 3          # a host with more workshops than this inside it packs them (see crowded, pack_workshops)
-CORE = 0.45        # ... keeping the middle of its own layout (this share of its own radius) free for its own people
+OVAL = 0.62        # an oval has about this share of the area of the full circle in which its people were laid out
+MIDDLE = 0.72      # ... which is at most this share as long and as wide as the host
+FILL = 0.55        # workshops inside a host cover about this share of the ring around the middle
 # A workshop held with a crowded host at least this share of its years is packed inside it like one held with it
 # always (SNTA: 6 of 7 times with HPDC); below it, it sticks out of the edge by the years held elsewhere.
 PART = 0.75
-HEART = 250        # ... and this much more of the middle stays free of the workshops held with several conferences
-SOLID = 0.78       # a conference that is not crowded: workshops held with several come no nearer than this to its middle
 
 
 def apart(a, b):
@@ -344,55 +345,64 @@ def crowded(hosts):
     return {h for h, k in n.items() if k > CROWD}
 
 
-def first_radius(own_r, ws_r):
-    """The radius a crowded host galaxy starts with: the workshops inside it (`ws_r`: [(radius, share inside)]) cover
-    60% of the ring around its middle (radius own_r * CORE), which stays free for its own people. Where they still
-    find no room, it grows (see update_galaxies). Example: HPDC (own radius 3246) with its workshops starts at 3800."""
-    return round(max(own_r, math.sqrt(sum(r * r * s for r, s in ws_r) / 0.6 + (CORE * own_r) ** 2)), 1)
+def petal_size(own_r, ws_r):
+    """The size of an oval galaxy (the root of half its length x half its width): room for its own people, laid out in
+    a circle of radius `own_r`, in the middle, and round them a ring for the workshops inside it (`ws_r`: [(radius,
+    share inside)]). Example: DATE (own radius 6359) with 36 small workshops gets 5900, about 8300 x 4200."""
+    return math.sqrt(OVAL * own_r * own_r + sum((r + 60) ** 2 * s for r, s in ws_r) / FILL)
 
 
 def seat_workshops(h, placed, hosts, stay, seated):
     """Places for the workshops of one crowded host galaxy h (those held with it only; the ones held with several
     conferences have their places already, in `seated`, like the workshops of the hosts done before).
 
-    1. A workshop of the last build keeps its place (`stay`) if it is still free.
+    1. When all workshops of the last build (`stay`) still have a good place, they keep it.
     2. A workshop held with h only some of its years (share below PART) sticks out of the edge by the share of the
        others, on the side where it has most room.
-    3. The others are packed inside, from the edge inwards (see pack_workshops).
-    None of them covers another one or another conference: the edge of a neighbour that covers the edge of h
-    (they have a workshop in common) stays empty. Returns {workshop: (x, y)}, or None when there is no room."""
+    3. The others are spread evenly inside, over the ring round the people of h (see spread in together.py).
+    None of them covers another one or another conference. Returns {workshop: (x, y)}, or None when there is no room."""
     g = placed[h]
-    core = CORE * g.get("own", g["r"])
     mine = sorted((w for w in hosts if hosts[w][0] == h and w not in seated and getattr(hosts[w], "also", None) is None),
                   key=lambda w: (-placed[w]["r"], w))
-    tops = [(o["x"], o["y"], o["r"]) for c, o in sorted(placed.items()) if c not in hosts and c != h]
+    tops = [o for c, o in sorted(placed.items()) if c not in hosts and c != h]
     done = [(x, y, placed[w]["r"]) for w, (x, y) in sorted(seated.items())]
     out = {}
+    partly = lambda w: hosts[w][1] < PART                              # noqa: E731
 
-    def free(x, y, r, gap, top_gap):
+    def free(x, y, r, gap, top_gap=None):
         return all(math.hypot(x - ox, y - oy) >= r + orr + gap for ox, oy, orr in done) and \
-            all(math.hypot(x - ox, y - oy) >= r + orr + top_gap for ox, oy, orr in tops)
+            (top_gap is None or all(off_edge(o, x, y) >= r + top_gap if o["c"] in ovals else
+                                    math.hypot(x - o["x"], y - o["y"]) >= r + o["r"] + top_gap for o in tops))
+    ovals = {o["c"] for o in tops if "own" in o}
 
     def put(w, x, y):
         out[w] = (round(x, 1), round(y, 1))
         done.append((*out[w], placed[w]["r"]))
-    partly = lambda w: hosts[w][1] < PART                              # noqa: E731
     for w in mine:
-        if w in stay:
-            r, d = placed[w]["r"], math.hypot(stay[w][0] - g["x"], stay[w][1] - g["y"])
-            if d - r >= core - 1 and (partly(w) or d + r <= g["r"]) and free(*stay[w], r, 20, 20):
-                put(w, *stay[w])
+        if w in stay and free(*stay[w], placed[w]["r"], 20, 20 if partly(w) else None) and \
+                (partly(w) or off_edge(g, *stay[w]) <= 5 - placed[w]["r"]):
+            put(w, *stay[w])
+    # points along the edge, with the direction straight out
+    turn, wide, egg = math.radians(g["core"][0]), g["core"][1], g["core"][2]
+    rim = []
+    for k in range(360):
+        t = 2 * math.pi * k / 360
+        u, v = math.cos(t), wide * math.sin(t) * (1 - egg * math.cos(t))
+        du, dv = -math.sin(t), wide * (math.cos(t) - egg * math.cos(2 * t))
+        n = math.hypot(du, dv)
+        rot = lambda a, b: (a * math.cos(turn) - b * math.sin(turn), a * math.sin(turn) + b * math.cos(turn))     # noqa: E731
+        (x, y), (nx, ny) = rot(u, v), rot(dv / n, -du / n)
+        rim.append((g["x"] + g["r"] * x, g["y"] + g["r"] * y, nx, ny))
     for w in sorted((w for w in mine if partly(w) and w not in out), key=lambda w: (-(1 - hosts[w][1]) * placed[w]["r"], w)):
-        r, d0, best = placed[w]["r"], nest_offset(g["r"], placed[w]["r"], hosts[w][1]), None
-        side = [math.atan2(y - g["y"], x - g["x"]) for x, y, _ in done if abs(math.hypot(x - g["x"], y - g["y"]) - g["r"]) < 1500]
+        r, best = placed[w]["r"], None
+        side = [(x, y) for x, y, q in done if abs(off_edge(g, x, y)) < q]
         # (where it fits nowhere: up to a quarter of its width deeper in, then further out)
         for by in [0, -0.08, -0.16, -0.24, 0.08, 0.16, 0.24]:
-            d = d0 + 2 * r * by
-            for k in range(180):
-                a = -math.pi / 2 + 2 * math.pi * k / 180
-                x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
+            for ex, ey, nx, ny in rim:
+                d = r - 2 * r * (hosts[w][1] - by)
+                x, y = ex + nx * d, ey + ny * d
                 if free(x, y, r, 40, GAP):
-                    room = min([abs((a - b + math.pi) % (2 * math.pi) - math.pi) for b in side], default=math.pi)
+                    room = min([math.hypot(x - a, y - b) for a, b in side], default=0.0)
                     if best is None or room > best[0] + 1e-6:
                         best = (room, x, y)
             if best:
@@ -400,36 +410,15 @@ def seat_workshops(h, placed, hosts, stay, seated):
         if best is None:
             return None
         put(w, best[1], best[2])
-    rest = pack_workshops(g, [w for w in mine if w not in out], placed, -math.pi / 2, core, done + tops)
-    return None if rest is None else {**out, **rest}
-
-
-def pack_workshops(g, ws, placed, a0, core=0.0, taken=()):
-    """Places for the many workshops of one crowded host galaxy g ({"x", "y", "r"}): the biggest first,
-    each as close to the host's edge as it can be (the host's own big group stays in the middle), on
-    rings going inwards, starting at the angle a0 and going round in small steps, never on another one.
-    `ws`: the workshops, biggest first; none of them comes nearer to the centre than `core` (with its
-    edge), or covers one of the circles `taken` [(x, y, r)].
-    Returns {workshop: (x, y)}, or None when they do not all fit."""
-    out, done = {}, [t for t in taken if math.hypot(t[0] - g["x"], t[1] - g["y"]) < g["r"] + t[2] + 40]
-    for w in ws:
-        r = placed[w]["r"]
-        best = None
-        d = g["r"] - r - 30
-        while best is None and d - r >= core:
-            steps = max(12, int(2 * math.pi * max(d, 1) / 40))
-            for k in range(steps):
-                a = a0 + 2 * math.pi * k / steps
-                x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
-                if all(math.hypot(x - ox, y - oy) >= r + orr + 40 for ox, oy, orr in done):
-                    best = (x, y)
-                    break
-            d -= max(40, r / 2)
-        if best is None:
-            return None
-        x, y = best
-        done.append((x, y, r))
-        out[w] = (round(x, 1), round(y, 1))
+    rest = {w: placed[w]["r"] for w in mine if w not in out}
+    if rest:
+        # the middle for the people of h: as big as in their own layout, a little less when there is no room
+        full = math.sqrt(OVAL * g["own"] ** 2 / (g["r"] ** 2 * wide))
+        for f in (1.0, 0.94, 0.88, 0.82, 0.76):
+            found = spread(g, rest, done, min(MIDDLE, full) * f)
+            if found:
+                return {**out, **found}
+        return None
     return out
 
 
@@ -548,6 +537,97 @@ def push_free(placed, free, pairs=None, near=()):
             break
 
 
+def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, redo, room, move, settle):
+    """Places and shapes for the conferences with common workshops and for the crowded hosts (`groups`, each laid out as one
+    piece: see petals in together.py), and places for the workshops inside them. Changes `placed`.
+
+    A group whose places of the last build are still good keeps them. Otherwise it is laid out again, near its old
+    place; a host without room for its workshops grows by 3% and all is done again. Then the whole map makes
+    room for the groups laid out again (see arrange).
+    Returns {workshop: (x, y)} for the common workshops and those of the crowded hosts."""
+    seated, fresh = {}, []
+    for group in groups:
+        shared = {w: hs for w, hs in common.items() if hs[0] in group}
+        mine = [w for w in hosts if hosts[w][0] in group and w not in shared and getattr(hosts[w], "also", None) is None
+                and hosts[w][0] in many]
+        size = {h: area[h] for h in group}
+        good = not settle and all(h in old_gal and h not in redo and "own" in old_gal[h] for h in group) and all(
+            w in old_gal and abs(old_gal[w]["r"] - placed[w]["r"]) < 0.05
+            and [move(c) for c in hosts_in(old_gal[w])] == list(hs) for w, hs in shared.items())
+        have = {h: old_gal[h]["r"] * math.sqrt(old_gal[h]["core"][1]) for h in group} if good else {}
+        good = good and all(0.98 * size[h] <= have[h] <= 1.5 * size[h] for h in group)
+        start = None
+        if good:
+            size = have
+            start = ({h: old_gal[h] for h in group}, {w: (old_gal[w]["x"], old_gal[w]["y"]) for w in shared})
+        stay = {w: (old_gal[w]["x"], old_gal[w]["y"]) for w in mine if good and w in old_gal and move(old_gal[w].get("in", -1)) == hosts[w][0]
+                and abs(old_gal[w]["r"] - placed[w]["r"]) < 0.05}
+        for _ in range(40):
+            if good:
+                tops, shops = start
+                tops = {h: {k: tops[h][k] for k in ("x", "y", "r", "core")} for h in tops}
+            elif shared:
+                tops, shops = petals(size, {w: placed[w]["r"] for w in shared}, shared, begin=start)
+            else:
+                (h,), shops = group, {}
+                x, y = (placed[h][k] for k in "xy") if h in placed else (0.0, 0.0)
+                tops = {h: {"x": x, "y": y, "r": round(size[h] / math.sqrt(core[h][1]), 1), "core": core[h]}}
+            start, crowd = (tops, shops), {}
+            local = {**{w: placed[w] for w in hosts}, **{h: {"c": h, "own": own[h], **tops[h]} for h in group}}
+            seats = dict(shops)
+            for h in sorted(group & many, key=lambda h: (-tops[h]["r"], h)):
+                spots = seat_workshops(h, local, hosts, stay, seats)
+                if spots is None and stay:              # no room between the old ones: all of them get new places
+                    spots = seat_workshops(h, local, hosts, {}, seats)
+                if spots is None:
+                    crowd[h] = True
+                    break
+                seats.update(spots)
+            if not crowd:
+                break
+            good, stay = False, {}
+            for h in crowd:
+                size[h] *= 1.03
+        for h in group:
+            placed[h] = local[h]
+        seated.update(seats)
+        if not good:
+            fresh.append(group)
+    if not fresh:
+        return seated
+    # the whole map: a petal is covered by seven circles along its length, its workshops that stick out by one each
+    weight = lambda c: (placed[c]["r"] / 2000) ** 2                                                # noqa: E731
+    bodies, member = {}, {}
+    for k, group in enumerate(groups):
+        discs = []
+        for h in sorted(group):
+            g = placed[h]
+            t, wide = math.radians(g["core"][0]), g["core"][1]
+            for u in (-0.84, -0.6, -0.3, 0.0, 0.3, 0.6, 0.84):
+                q = g["r"] * wide * math.sqrt(1 - u * u) * 1.12
+                discs.append((g["x"] + u * g["r"] * math.cos(t), g["y"] + u * g["r"] * math.sin(t), q + BETWEEN))
+            discs += [(*seated[w], placed[w]["r"] + BETWEEN) for w in sorted(seated) if hosts[w][0] == h and hosts[w][1] < PART]
+        bodies[f"petals {k}"] = {"discs": discs, "turns": True, "hold": 4e-5 * sum(weight(h) for h in group)}
+        member[f"petals {k}"] = sorted(group)
+    for c in sorted(c for c in placed if c not in hosts and not any(c in g for g in groups)):
+        two = next((sorted(p) for p in pairs if c in p), [c])
+        if c == two[0]:                                 # (two conferences held together move together)
+            bodies[f"galaxy {c}"] = {"discs": [(placed[o]["x"], placed[o]["y"], 1.15 * room[o] + BETWEEN / 2) for o in two], "turns": False,
+                                     "hold": 4e-4 * sum(weight(o) for o in two)}
+            member[f"galaxy {c}"] = two
+    for name, (cx, cy, dx, dy, turn) in arrange(bodies).items():
+        goto = lambda x, y: (round(cx + dx + (x - cx) * math.cos(turn) - (y - cy) * math.sin(turn), 1),       # noqa: E731,B023
+                             round(cy + dy + (x - cx) * math.sin(turn) + (y - cy) * math.cos(turn), 1))      # noqa: B023
+        for c in member[name]:
+            placed[c]["x"], placed[c]["y"] = goto(placed[c]["x"], placed[c]["y"])
+            if name.startswith("petals"):
+                placed[c]["core"] = [round((placed[c]["core"][0] + math.degrees(turn)) % 360, 1), *placed[c]["core"][1:]]
+        for w in seated:
+            if hosts[w][0] in member[name]:
+                seated[w] = goto(*seated[w])
+    return seated
+
+
 def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=None, settle=False):
     """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
 
@@ -589,15 +669,16 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
     common, many = common_workshops(hosts), crowded(hosts)
-    near = {frozenset((a, b)) for hs in common.values() for a in hs for b in hs if a != b}
-    # a crowded host is bigger than its own layout, so that its workshops fit inside it at full size (see below);
-    # "own" in galaxies.json keeps the radius of its own layout
-    own = {}
-    for h in sorted(many):
-        own[h] = local[h][1] if h in redo else old_gal[h].get("own", old_gal[h]["r"])
-        if h in redo or settle or "own" not in old_gal[h]:
-            size[h] = first_radius(own[h], [(size[w], 0.4 if w in common else hosts[w][1]) for w in hosts
-                                            if h in common.get(w, [hosts[w][0]]) and getattr(hosts[w], "also", None) is None])
+    # the galaxies that are laid like petals (see together.py): conferences with common workshops, and crowded hosts.
+    # "own" in galaxies.json keeps the radius of the circle in which their people were laid out
+    groups = components(common)
+    groups += [{h} for h in sorted(many) if not any(h in g for g in groups)]
+    petal = {h for g in groups for h in g}
+    near = {frozenset((a, b)) for g in groups for a in g for b in g if a != b}
+    own = {h: local[h][1] if h in redo else old_gal[h].get("own", old_gal[h]["r"]) for h in sorted(petal)}
+    area = {h: petal_size(own[h], [(size[w], 0.3 if w in common else hosts[w][1]) for w in sorted(hosts) if h in many
+                                   and h in common.get(w, [hosts[w][0]]) and getattr(hosts[w], "also", None) is None])
+            for h in own}
     seats = {w for w in hosts if w in common or (hosts[w][0] in many and getattr(hosts[w], "also", None) is None)}
     room = {c: outer_radius(c, size, hosts, seats) for c in count}
     # where a workshop sticks out of its host, it keeps a new galaxy away (at its place of the last build)
@@ -623,6 +704,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         else:
             x, y = free_spot(r, {**placed, **stick}, ties)
         placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}
+    # (the petals get their places below, see lay_petals; here they only keep others away)
     # an old galaxy laid out again may have grown into a neighbour: push only the re-laid ones away
     # (and a host galaxy, which may have got a workshop inside)
     # (only a host that is new or whose own size changed: one that did not grow stays where it is. A new
@@ -630,6 +712,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     # half of it outside its host, on 2026-12-22; before, such a workshop pushed the whole host away)
     free = set(redo) | {h for h, _ in hosts.values()
                         if h not in old_gal or abs(size[h] - old_gal[h]["r"]) > 0.05}
+    free -= petal
     pairs = host_pairs(hosts)
     push_free(placed, free, pairs, near)
     # two conferences held together touch each other, and their shared event lies where they touch
@@ -640,46 +723,40 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         placed[c]["r"] = round(size[c], 1)
         if c in own:
             placed[c]["own"] = round(own[c], 1)
+            placed[c].pop("shape", None)
     for w in hosts:
         placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
-    # the workshops: those held with several conferences first (together with the places of these conferences), then
-    # those of the crowded hosts; a host without room for all of them grows by 3% and all is done again.
-    # A workshop of the last build moves with its host and keeps its place there while it is free
-    middle = {c: CORE * own[c] + HEART if c in own else SOLID * size[c] for c in placed if c not in hosts}
+    # the shape of every galaxy follows its inner part, the biggest group of co-authors; it is kept ("core" in
+    # galaxies.json) until the galaxy is laid out again
+    core = {c: old_gal[c]["core"] for c in count if c not in redo and len(old_gal[c].get("core", ())) == 3}
+    clubs = collections.defaultdict(Union)
+    for a, b in sorted(edges):
+        if home[a] == home[b] and home[a] not in core:
+            clubs[home[a]].join(a, b)
+    lives = collections.defaultdict(list)
+    for p in sorted(home):
+        if home[p] not in core:
+            lives[home[p]].append(p)
+    for c in sorted(lives):
+        spot = local[c][0] if c in redo else pos
+        found = collections.defaultdict(list)
+        for p in lives[c]:
+            if p in spot:
+                found[clubs[c].find(p)].append(spot[p])
+        core[c] = core_shape(max(found.values(), key=lambda v: (len(v), sorted(v))) if found else [])
+    seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle)
+    for c in placed:
+        if c in petal:
+            core[c], size[c] = placed[c]["core"], placed[c]["r"]
+    shops = {w: {"r": placed[w]["r"], "x": seated[w][0], "y": seated[w][1]} for w in common}
+    poor = {w: min(part_inside({**placed[h], "shape": list(oval(core[h]))}, shops[w]) for h in hs) for w, hs in common.items()}
+    if any(p < IN_MIN for p in poor.values()):
+        print("WARNING: no good places for these workshops held with several conferences:",
+              ", ".join(f"{ids[w]} ({p:.2f} inside)" for w, p in poor.items() if p < IN_MIN))
     at = lambda w, h: (round(old_gal[w]["x"] + placed[h]["x"] - old_gal[h]["x"], 1),            # noqa: E731
                        round(old_gal[w]["y"] + placed[h]["y"] - old_gal[h]["y"], 1))
     was_in = lambda w: w in old_gal and hosts[w][0] in old_gal and "in" in old_gal[w] and \
         move(old_gal[w]["in"]) == hosts[w][0] and abs(old_gal[w]["r"] - size[w]) < 0.05         # noqa: E731
-    shops = {w: {"r": placed[w]["r"], **({"x": old_gal[w]["x"], "y": old_gal[w]["y"]} if w in old_gal else {})} for w in common}
-    first = True
-    for _ in range(60):
-        tops = {c: {**g, "mid": middle[c], "out": room[c] if c not in own else g["r"]} for c, g in placed.items() if c not in hosts}
-        if common and ((settle and first) or not settled(tops, shops, common, set(pairs))):
-            new_tops, new_shops = bring_together(tops, shops, common, set(pairs), starts=300 if first else 0)
-            first = False
-            for c, (x, y) in new_tops.items():
-                placed[c]["x"], placed[c]["y"] = x, y
-            for w, (x, y) in new_shops.items():
-                shops[w].update(x=x, y=y)
-            touch_pairs(placed, pairs, size)
-        seated, full = {w: (shops[w]["x"], shops[w]["y"]) for w in common}, []
-        for h in sorted(many, key=lambda h: (-placed[h]["r"], h)):
-            keep = {} if settle else {w: at(w, h) for w in seats if hosts[w][0] == h and was_in(w)}
-            spots = seat_workshops(h, placed, hosts, keep, seated)
-            if spots is None and keep:              # no room between the old ones: all of them get new places
-                spots = seat_workshops(h, placed, hosts, {}, seated)
-            if spots is None:
-                full.append(h)
-            else:
-                seated.update(spots)
-        if not full:
-            break
-        for h in full:
-            size[h] = placed[h]["r"] = room[h] = round(1.03 * placed[h]["r"], 1)
-    if common and not settled({c: {**g, "mid": middle[c], "out": room[c] if c not in own else g["r"]}
-                               for c, g in placed.items() if c not in hosts}, shops, common, set(pairs)):
-        print("WARNING: no good places for all workshops held with several conferences:",
-              ", ".join(f"{ids[w]} ({min(dip(placed[h], shops[w]) for h in hs):.2f} inside)" for w, hs in common.items()))
     # the others: a workshop keeps its place when it was in the same host with the same share, and the host did not
     # grow; a new one (`new`) looks for a side of its host where it covers no other galaxy
     new = {w for w in hosts if w not in old_gal}
@@ -687,6 +764,17 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             and abs(old_gal[hosts[w][0]]["r"] - size[hosts[w][0]]) < 0.05 and old_gal[w]["share"] == round(hosts[w][1], 3)}
     for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], stay, new, seated).items():
         placed[w]["x"], placed[w]["y"] = x, y
+    for c in placed:
+        placed[c]["core"] = core[c]
+        if c in common:         # a common workshop lies across the line where two of its conferences meet
+            a, b = (placed[h] for h in common[c][:2])
+            placed[c]["turn"] = round(math.degrees(math.atan2(b["y"] - a["y"], b["x"] - a["x"])) % 360, 1)
+            placed[c]["shape"] = [round(float(v), 3) for v in oval([placed[c]["turn"], *core[c][1:]])]
+        elif c in petal:
+            placed[c]["turn"], placed[c]["shape"] = core[c][0], [round(float(v), 3) for v in oval(core[c], FINE)]
+        else:
+            placed[c]["shape"], placed[c]["turn"] = stretched(
+                core[c], placed[c], [placed[w] for w in sorted(hosts) if c in hosts_in(inside(w, hosts))])
     # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
     shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])
              for c in placed if c in old_gal and c not in redo}
@@ -710,40 +798,50 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         if mate:
             x, y = pos[mate][0] + 14 * math.cos(ang), pos[mate][1] + 14 * math.sin(ang)
         else:
-            x, y = g["x"] + 0.9 * g["r"] * math.cos(ang), g["y"] + 0.9 * g["r"] * math.sin(ang)
+            far = 0.9 * g.get("own", g["r"])
+            x, y = g["x"] + far * math.cos(ang), g["y"] + far * math.sin(ang)
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
-    galaxies = [dict(placed[c], n=count[c], **inside(c, hosts), **({"own": round(own[c], 1)} if c in own else {}))
-                for c in order]
+    # (always in the same order of fields, so that a build without changes gives the same files)
+    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "turn", "shape")
+    full = {c: {**placed[c], "n": count[c], **inside(c, hosts)} for c in order}
+    galaxies = [{k: full[c][k] for k in fields if k in full[c]} for c in order]
     return pos, galaxies
 
 
 def squeeze_hosts(pos, home, galaxies):
-    """A host galaxy grown to hold many workshops (it has "own" in galaxies.json) keeps its own people
-    in the middle, inside the ring of its workshops: its own layout is shrunk towards its centre so that
-    it fits into the free middle. Without this the host's people under the workshops would be pushed
+    """The people of a galaxy were laid out in a circle; here they are brought into its outline (`shape`, an oval, see
+    together.py): everyone comes nearer to the centre by as much as the edge does in that direction.
+    A host galaxy with many workshops inside keeps its own people in the middle, inside the ring of its workshops:
+    an oval of the same form, but smaller. Without this the host's people under the workshops would be pushed
     out of them by clear_workshops, and many would end up outside the galaxy, alone.
-    Example: HPDC (own layout 3216 wide, workshops start 1993 from the centre): every HPDC circle comes
-    0.6 times as far from the centre, a person at 3000 moves to about 1800.
+    Example: DATE: its people fill an oval 0.7 times as long and as wide as the galaxy, the workshops lie around it.
     Only the positions shown are changed; data/galaxies.json keeps the layout itself.
-    Returns the new positions and {galaxy: radius of its free middle} for the squeezed galaxies."""
+    Returns the new positions and {galaxy: the size of its free middle, compared with the whole galaxy}."""
     out, middle = dict(pos), {}
+    lives = collections.defaultdict(list)
+    for p in pos:
+        lives[home[p]].append(p)
+    ins = collections.Counter(g["in"] for g in galaxies if "in" in g and "ins" not in g and "in2" not in g)
     for g in galaxies:
-        ws = [w for w in galaxies if g["c"] in hosts_in(w) and "in2" not in w]
-        if "own" not in g or not ws:
-            continue
-        # (also not under the edge of a neighbour it has a workshop in common with)
-        by = {c for w in ws if "ins" in w for c in hosts_in(w)} - {g["c"]}
-        free = min(math.hypot(w["x"] - g["x"], w["y"] - g["y"]) - w["r"] for w in ws + [o for o in galaxies if o["c"] in by]) - 40
-        mine = [p for p in pos if home[p] == g["c"]]
-        far = max((math.hypot(pos[p][0] - g["x"], pos[p][1] - g["y"]) for p in mine), default=0)
-        if free <= 0 or far <= 0:
-            continue
-        middle[g["c"]] = free
-        f = min(1.0, free / far)
-        for p in mine:
-            x, y = pos[p]
-            out[p] = [round(g["x"] + (x - g["x"]) * f, 1), round(g["y"] + (y - g["y"]) * f, 1)]
+        k = 1.0 / g.get("own", g["r"])
+        if ins[g["c"]] > CROWD and "own" in g:
+            # how far in do the workshops inside come? (24 points round each of them)
+            free = 1.0
+            for w in galaxies:
+                if g["c"] in hosts_in(w):
+                    for a in (2 * math.pi * i / 24 for i in range(24)):
+                        dx, dy = w["x"] + (w["r"] + 40) * math.cos(a) - g["x"], w["y"] + (w["r"] + 40) * math.sin(a) - g["y"]
+                        d = math.hypot(dx, dy) or 1.0
+                        free = min(free, d / edge(g, dx / d, dy / d))
+            middle[g["c"]] = free
+            far = max((math.hypot(pos[p][0] - g["x"], pos[p][1] - g["y"]) for p in lives[g["c"]]), default=0) or 1.0
+            k = free / far
+        for p in lives[g["c"]]:
+            dx, dy = pos[p][0] - g["x"], pos[p][1] - g["y"]
+            d = math.hypot(dx, dy) or 1.0
+            f = k * edge(g, dx / d, dy / d)
+            out[p] = [round(g["x"] + dx * f, 1), round(g["y"] + dy * f, 1)]
     return out, middle
 
 
@@ -790,7 +888,7 @@ def pull_lonely(pos, copies, home, galaxies):
         nn = sorted(min(nearest(x, y, k, 240), 240) for k, x, y in pts[c])
         usual = max(nn[len(nn) // 2], 10.0)
         for k, x, y in list(pts[c]):
-            outside = math.hypot(x - g["x"], y - g["y"]) > g["r"]     # also a circle outside its galaxy
+            outside = not holds(g, x, y)                              # also a circle outside its galaxy
             if not outside and nearest(x, y, k, max(3 * usual, 80)) <= max(3 * usual, 80):
                 continue
             dx, dy = g["x"] - x, g["y"] - y
@@ -803,7 +901,7 @@ def pull_lonely(pos, copies, home, galaxies):
                 if any(math.hypot(nx - w["x"], ny - w["y"]) < w["r"] + 15 for w in inner[c]):
                     continue
                 m = nearest(nx, ny, k, 2 * usual)
-                if 0.5 * usual <= m <= 2 * usual and math.hypot(nx - g["x"], ny - g["y"]) <= g["r"]:
+                if 0.5 * usual <= m <= 2 * usual and holds(g, nx, ny):
                     break
             else:
                 continue                      # nowhere better: stays
@@ -862,7 +960,7 @@ def clear_workshops(pos, copies, home, galaxies):
             for k in range(72):
                 a = a0 + (k + 1) // 2 * (1 if k % 2 else -1) * math.radians(5)
                 x1, y1 = wx + nd * math.cos(a), wy + nd * math.sin(a)
-                if math.hypot(x1 - hg["x"], y1 - hg["y"]) > hg["r"] - 15:
+                if not holds(hg, x1 + 15 * (x1 - hg["x"]) / hg["r"], y1 + 15 * (y1 - hg["y"]) / hg["r"]):
                     continue
                 if any(math.hypot(x1 - o["x"], y1 - o["y"]) < o["r"] + 15 for o in nested if hc in hosts_in(o)):
                     continue
@@ -940,7 +1038,8 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
                 # the host's own people, on the side facing that workshop (the one with most co-workers)
                 w = gal[ws[0][1]]
                 a = math.atan2(w["y"] - g["y"], w["x"] - g["x"]) + ((h % 1000) / 1000 - 0.5) * 0.5
-                x0, y0 = g["x"] + 0.9 * middle[c] * math.cos(a), g["y"] + 0.9 * middle[c] * math.sin(a)
+                rim = 0.93 * middle[c] * edge(g, math.cos(a), math.sin(a))
+                x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
                 r0 = 8
             elif ws:
                 # alone here, but he or she also took part in a workshop inside this galaxy: next to that
@@ -954,9 +1053,9 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
             else:
                 # near the edge of the galaxy (of its free middle, when it holds many workshops),
                 # turned a little where that spot lies under a workshop inside it
-                rim = 0.88 * (middle or {}).get(c, g["r"])
                 a = (h % 3600) / 3600 * 2 * math.pi
                 for k in range(72):
+                    rim = (0.93 * middle[c] if c in (middle or {}) else 0.88) * edge(g, math.cos(a), math.sin(a))
                     x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
                     if not any(math.hypot(x0 - w["x"], y0 - w["y"]) < w["r"] + 15 for w in inner.get(c, ())):
                         break
@@ -1472,7 +1571,7 @@ def main():
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
-        **({"galaxies": galaxies, "galaxy_links": links} if galaxies else {}),
+        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)

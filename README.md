@@ -42,9 +42,12 @@ one person can be followed **across conferences**, and co-author links can be se
   with `host`, see [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md)). ULSIWS, held at every ISMVL, lies fully inside it. The conference's circles are moved out from
   under the workshop, so no two circles lie on top of each other.
 - A workshop held with **several conferences in different years** is **one circle that lies partly inside every one of
-  them**. These conferences stand next to each other, and where they meet their edges may cover each other a little.
+  them**. These conferences stand next to each other and meet only there, in their common workshops.
   ROSS met with SC (2020-2026), HPDC (2015-2019) and ICS (2011-2014): it lies where the three galaxies meet. When a new
   conference shares workshops with one on the map, they are moved together (`tools/together.py`).
+- **Galaxies are not round.** Each one is a smooth oval that follows its inner part, the biggest group of co-authors.
+  Conferences with common workshops are longer and thinner: they lie side by side like the petals of a flower, with
+  their common workshops in a row between them. The other workshops of a conference lie evenly around its middle.
 - **Two conferences held together** that share an event **touch each other**, and the shared event lies
   **where they touch, half in each**: the DSD and SEAA galaxies touch, and the Work in Progress session
   of both (its meetings are marked `host: dsd seaa`) lies half in DSD and half in SEAA.
