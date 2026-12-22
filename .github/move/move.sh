@@ -14,7 +14,7 @@ for r in "$@"; do
   owner=$(gh api "repos/$from/$r" --jq .owner.login) || { echo "$r: NOT found"; failed=1; continue; }
   if [ "$owner" = "$from" ]; then
     open=$(gh api "repos/$from/$r/pulls?state=open" --jq length)
-    [ "$open" = 0 ] || { echo "$r: SKIPPED, open pull requests: $open"; failed=1; continue; }
+    [ "$open" = 0 ] || echo "$r: note, open pull requests move along: $open"
     gh api -X POST "repos/$from/$r/transfer" -f new_owner="$to" >/dev/null || { echo "$r: transfer FAILED"; failed=1; continue; }
   fi
   ok=; for _ in $(seq 30); do [ "$(gh api "repos/$to/$r" --jq .owner.login 2>/dev/null)" = "$to" ] && { ok=1; break; }; sleep 4; done
