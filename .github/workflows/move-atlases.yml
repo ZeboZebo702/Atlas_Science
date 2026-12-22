@@ -3,7 +3,7 @@
 # mode "check" changes nothing: it only shows whether both tokens work.
 # mode "move" moves the named repositories; mode "redirects" writes the pages that lead from the old
 # site addresses to the new ones (repository zebozebo702.github.io), for the named repositories.
-# Secrets: ATLAS_MOVE_TOKEN (classic, scope repo, short-lived), ATLAS_ADMIN_TOKEN (fine-grained, owner ATLAS-science).
+# Secrets: ATLAS_MOVE or ATLAS_MOVE_TOKEN (classic, scope repo, short-lived), ATLAS_ADMIN_TOKEN (fine-grained, owner ATLAS-science).
 name: move-atlases
 
 on:
@@ -24,7 +24,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     env:
-      GH_TOKEN: ${{ secrets.ATLAS_MOVE_TOKEN }}
+      GH_TOKEN: ${{ secrets.ATLAS_MOVE_TOKEN || secrets.ATLAS_MOVE }}
       REPOS: ${{ inputs.repos }}
     steps:
       - uses: actions/checkout@v4
@@ -36,8 +36,8 @@ jobs:
         env:
           ADMIN: ${{ secrets.ATLAS_ADMIN_TOKEN }}
         run: |
-          [ -n "$GH_TOKEN" ] || { echo "::error::ATLAS_MOVE_TOKEN is missing"; exit 1; }
-          gh api -i user | tr -d '\r' | grep -i '^x-oauth-scopes:' | grep -qw repo || { echo "::error::ATLAS_MOVE_TOKEN has no scope repo"; exit 1; }
+          [ -n "$GH_TOKEN" ] || { echo "::error::The secret ATLAS_MOVE is missing"; exit 1; }
+          gh api -i user | tr -d '\r' | grep -i '^x-oauth-scopes:' | grep -qw repo || { echo "::error::ATLAS_MOVE has no scope repo"; exit 1; }
           role=$(gh api user/memberships/orgs/ATLAS-science --jq .role 2>/dev/null || echo unknown); echo "role in ATLAS-science: $role"
           GH_TOKEN="$ADMIN" gh api orgs/ATLAS-science/repos --jq length >/dev/null && echo "ATLAS_ADMIN_TOKEN reads the organization" || echo "::warning::ATLAS_ADMIN_TOKEN does not read the organization"
       - name: Move
