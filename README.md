@@ -50,9 +50,12 @@ one person can be followed **across conferences**, and co-author links can be se
 - Click any circle of a person: all their circles light up (joined by dashed lines), and the card says
   "Took part in: IWLS 12 · IWSBP 5" and lists the papers, the newest first. Other forms of the name are
   shown in brackets after it: "Alexandre Petrenko (Alex Petrenko)".
-- **Posters** (poster sessions, interactive presentations, late breaking results, PhD forums) are a category of
-  their own: labelled "poster", counted apart from papers, with a tick box to hide them.
-- **First authors only** (a tick box): the map, the lists and the numbers count only the papers and posters
+- **Kinds of papers**: research papers, industry papers, demonstrations, posters (poster sessions, interactive
+  presentations, late breaking results, PhD forums) and journal papers presented at the conference. Each work is of
+  one kind, and every kind is counted apart. The card of a person shows the kind with the conference's own name for
+  that part, for example "Demo Night, FPL 2015". The list **Show** chooses the kinds, and also the talks, panels
+  and session chairs.
+- **First authors only** (a tick box): the map, the lists and the numbers count only the papers (of any kind)
   where a person is the first author (usually the one who did most of the work). Every card says
   "First author of 5 of 12 papers".
 - The meetings of each conference are folded lists under the numbers (one per conference, and one for the

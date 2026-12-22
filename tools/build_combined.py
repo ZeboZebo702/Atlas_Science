@@ -34,7 +34,7 @@ import re
 import sys
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
-from build_atlas import Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
+from build_atlas import OTHER_WORK, Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
 
 
 def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
@@ -199,7 +199,9 @@ def load_topics():
     for t in (load_yaml(DATA / "topics.yaml", {}) or {}).get("topics") or []:
         words = [w.strip() for w in str(t.get("words") or "").split(",") if w.strip()]
         out.append({"id": t["id"], "name": t["name"],
-                    "re": [re.compile(r"(?<![a-z0-9])" + w, re.I) for w in words]})
+                    "re": [re.compile(r"(?<![a-z0-9])" + w, re.I) for w in words],
+                    # all words at once: a quick "none of them", so that they are tried one by one only when needed
+                    "any": re.compile(r"(?<![a-z0-9])(?:" + "|".join(words or ["(?!)"]) + ")", re.I)})
     return out
 
 
@@ -209,6 +211,8 @@ def topic_of(title, topics):
     "Computer arithmetic" (floating-point, multiplier) and 1 of "FPGA": its topic is computer arithmetic."""
     best, k = 0, -1
     for i, t in enumerate(topics):
+        if not t["any"].search(title):
+            continue
         n = sum(1 for r in t["re"] if r.search(title))
         if n > best:
             best, k = n, i
@@ -797,11 +801,14 @@ def pull_lonely(pos, copies, home, galaxies):
         def nearest(x, y, me, reach):
             n = int(reach // S) + 1
             gx, gy, best = int(x // S), int(y // S), float("inf")
-            for a in range(-n, n + 1):
-                for b in range(-n, n + 1):
-                    for k, x1, y1 in grid[(gx + a, gy + b)]:
-                        if k != me:
-                            best = min(best, math.hypot(x1 - x, y1 - y))
+            for ring in range(n + 1):             # the square of cells around the circle, then the next one...
+                for a in range(-ring, ring + 1):
+                    for b in range(-ring, ring + 1) if abs(a) == ring else (-ring, ring):
+                        for k, x1, y1 in grid.get((gx + a, gy + b), ()):
+                            if k != me:
+                                best = min(best, math.hypot(x1 - x, y1 - y))
+                if best <= ring * S:              # everything further out is at least that far
+                    break
             return best
         nn = sorted(min(nearest(x, y, k, 240), 240) for k, x, y in pts[c])
         usual = max(nn[len(nn) // 2], 10.0)
@@ -847,6 +854,13 @@ def clear_workshops(pos, copies, home, galaxies):
     # a few rounds settle it
     nested = [g for g in galaxies if "in" in g]
     gal = {g["c"]: g for g in galaxies}
+    # who has a circle in each galaxy: at home, or as a copy (every circle moves on its own)
+    lives, guests = collections.defaultdict(list), collections.defaultdict(list)
+    for p in pos:
+        lives[home[p]].append(p)
+    for cps in copies.values():
+        for cp in cps:
+            guests[cp[0]].append(cp)
     for rnd, g in [(rnd, g) for rnd in range(8) for g in galaxies]:
         if "in" not in g:
             continue
@@ -880,17 +894,15 @@ def clear_workshops(pos, copies, home, galaxies):
             if best is None:        # no free spot around this workshop: as before, straight out
                 best = (wx + dx / d * nd, wy + dy / d * nd)
             return [round(best[0], 1), round(best[1], 1)]
-        for p in pos:
-            if home[p] in hs:
-                m = move(*out[p], home[p])
+        for hc in hs:
+            for p in lives[hc]:
+                m = move(*out[p], hc)
                 if m:
                     out[p] = m
-        for p, cps in copies.items():
-            for cp in cps:
-                if cp[0] in hs:
-                    m = move(cp[1], cp[2], cp[0])
-                    if m:
-                        cp[1], cp[2] = m
+            for cp in guests[hc]:
+                m = move(cp[1], cp[2], hc)
+                if m:
+                    cp[1], cp[2] = m
     return out
 
 
@@ -1019,6 +1031,7 @@ def write_split(docs, atlas):
         deg[b] += 1
     # what the page counts for a person over the whole atlas, so it is right before all parts are loaded:
     # papers, posters, talks (not chairs), works as first author, works, items, first year, co-authors
+    # and, only for a person who has some: industry papers, demonstrations, journal papers (OTHER_WORK)
     totals = []
     for i, q in enumerate(P):
         ks = q["p"]
@@ -1026,6 +1039,9 @@ def write_split(docs, atlas):
                        sum(1 for k in ks if talk(PP[k]) and PP[k]["k"] != "session"),
                        sum(1 for k in ks if not talk(PP[k]) and PP[k]["a"][0] == i), sum(1 for k in ks if not talk(PP[k])),
                        len(ks), min((PP[k]["y"] for k in ks), default=0), deg[i]])
+        other = [sum(1 for k in ks if PP[k]["k"] == kind) for kind in OTHER_WORK]
+        if any(other):
+            totals[-1] += other
     order = sorted(range(len(P)), key=lambda i: (P[i].get("h", 0), morton(P[i]["x"], P[i]["y"]), i))
     pack_of = [0] * len(P)
     for n, i in enumerate(order):
@@ -1150,7 +1166,7 @@ def far_picture(path, g, c, P, PP, ks, ed, Image, ImageDraw):
 
 
 def start_numbers(atlas, totals, cs_of, pack_of):
-    """The numbers of the start card for the first view (every conference, all years, posters on), so the
+    """The numbers of the start card for the first view (every conference, all years, every kind), so the
     page can show them before it has loaded any part. The same counting as overview() in the page."""
     P, PP, W = atlas["people"], atlas["papers"], atlas["workshops"]
     work = [q for q in PP if q["k"] in WORK_KINDS]
@@ -1169,7 +1185,9 @@ def start_numbers(atlas, totals, cs_of, pack_of):
                                                 key=lambda i: (-v(i), P[i]["name"].lower()))[:12]]
     return {"authors": len(authors), "papers": sum(1 for q in PP if q["k"] == "paper"),
             "posters": sum(1 for q in PP if q["k"] == "poster"),
+            **{k: sum(1 for q in PP if q["k"] == k) for k in OTHER_WORK},
             "talks": sum(1 for q in PP if q["k"] not in WORK_KINDS and q["k"] != "session"),
+            "panels": sum(1 for q in PP if q["k"] == "panel"),
             "sessions": sum(1 for q in PP if q["k"] == "session"),
             "links": len(links), "groups": len(groups), "largest": max(groups.values(), default=0),
             "people": len(P), "several": sum(1 for x in cs_of if len(x) > 1),
@@ -1280,8 +1298,12 @@ def join_people(confs, decisions):
         by_sur[sur].append((n, given))
     for sur, lst in by_sur.items():
         cand = {}
+        # two given names can only fit when they start with the same letter (or one is missing), so a person is
+        # compared with the people of that letter, not with all thousands called Wang; the order stays that of lst
+        at = {n: uf.find(n) for n, _ in lst}
+        same = {x: [(m, g2) for m, g2 in lst if not g2 or g2[0][:1] == x] for x in {g[0][:1] for _, g in lst if g}}
         for n, g in lst:
-            cand[n] = [(m, g2) for m, g2 in lst if m[0] != n[0] and uf.find(m) != uf.find(n)
+            cand[n] = [(m, g2) for m, g2 in (same[g[0][:1]] if g else lst) if m[0] != n[0] and at[m] != at[n]
                        and given_compatible(g, g2) and pair_ok(info[n]["name"], g, info[m]["name"], g2)]
         for n, g in lst:
             roots = {uf.find(m) for m, _ in cand[n]}
@@ -1375,6 +1397,7 @@ def main():
                               "web": e["web"], "has": e["programme"],
                               "papers": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == "paper"),
                               "posters": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == "poster"),
+                              **{k: m for k in OTHER_WORK if (m := sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == k))},
                               "talks": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] in TALK_KINDS)})
         for it in ex["items"]:
             items.append({**it, "c": c, "u": web.get(it["edition"], ""),
@@ -1462,7 +1485,7 @@ def main():
         "meta": meta, "conferences": conferences, "workshops": workshops,
         **({"topics": [{"id": t["id"], "name": t["name"]} for t in topics]} if topics else {}),
         "papers": [{"c": it["c"], "n": it["edition"], "y": it["year"], "t": it["title"], "u": it["u"], "k": it["kind"],
-                    "s": it["session"], "a": [idx[p] for p in it["uniq"]], **({"tp": it["tp"]} if it.get("tp", -1) >= 0 else {}),
+                    "s": it["session"], **({"tr": it["track"]} if it.get("track") else {}), "a": [idx[p] for p in it["uniq"]], **({"tp": it["tp"]} if it.get("tp", -1) >= 0 else {}),
                     **({"r": [[idx[a["pid"]], a["role"]] for a in it["pp"] if a.get("role") and a["role"] != "chair"]}
                        if any(a.get("role") and a["role"] != "chair" for a in it["pp"]) else {})} for it in items],
         "people": [{"id": p, "name": people[p]["name"], "al": people[p]["aliases"], "dblp": people[p]["dblp"],
@@ -1509,6 +1532,7 @@ def main():
         "editions_with_programme": sum(1 for w in workshops if w["has"]),
         "papers": sum(1 for it in items if it["kind"] == "paper"),
         "posters": sum(1 for it in items if it["kind"] == "poster"),
+        **{k: sum(1 for it in items if it["kind"] == k) for k in OTHER_WORK},
         "talks": sum(1 for it in items if it["kind"] in TALK_KINDS),
         "people": len(people),
         "people_in_several_conferences": len(multi),

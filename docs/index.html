@@ -87,6 +87,8 @@ aside { background: var(--surface); border: 1px solid var(--line); border-radius
 .pill.high { color: var(--hi); } .pill.medium { color: var(--mid); } .pill.low { color: var(--lo); }
 .pill.talk { color: var(--accent); margin-right: 6px; }
 .pill.poster { color: var(--g3); margin-right: 6px; }
+.pill.industry { color: var(--g4); margin-right: 6px; } .pill.demo { color: var(--g2); margin-right: 6px; } .pill.journal { color: var(--g5); margin-right: 6px; }
+.plist .track { color: var(--muted); font-size: 0.8rem; margin-right: 6px; }
 .pill.lead { color: var(--muted); margin-left: 6px; }
 .variants { color: var(--muted); font-weight: 500; font-size: 0.8em; }
 .cat { border-top: 1px solid var(--line); }
@@ -170,6 +172,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .confs .acts a { color: var(--accent); text-underline-offset: 2px; font-size: 0.82rem; }
 .confs .acts button { font: inherit; font-size: 0.8rem; padding: 2px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
 .confs .acts button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+/* "Show": the kinds of papers, talks and roles, in the row of filters */
+.kinds .pop { left: 0; right: auto; width: min(340px, calc(100vw - 32px)); }
+.kinds .pop h3:not(:first-of-type) { margin-top: 10px; }
+.kinds .pop label { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; cursor: pointer; color: var(--fg); }
+.kinds .pop label .n { margin-left: auto; color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
 .confs .foot { color: var(--muted); font-size: 0.8rem; margin: 8px 0 0; }
 code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 @media (max-width: 760px) {
@@ -254,9 +261,15 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       </select></label>
     <label><input type="checkbox" id="big"> <span id="l-big">only the largest group</span></label>
     <label><input type="checkbox" id="solo"> <span id="l-solo">hide authors without co-authors</span></label>
-    <label><input type="checkbox" id="talks" checked> <span id="l-talks">talks, panels and session chairs</span></label>
-    <label id="w-posters" hidden><input type="checkbox" id="posters" checked> <span>posters</span></label>
-    <label title="Count only the papers and posters where the person is the first author (usually the one who did most of the work; some papers list their authors in the order of the alphabet)"><input type="checkbox" id="lead"> <span>first authors only</span></label>
+    <details class="confs kinds" id="w-kinds">
+      <summary class="plain" id="kinds-btn">Show: everything</summary>
+      <div class="pop">
+        <div class="ctl"><button type="button" class="plain" id="kinds-all">all</button></div>
+        <div id="kinds-rows"></div>
+        <p class="foot">The map, the lists and the numbers follow the ticked kinds. Each work is counted once, in one kind.</p>
+      </div>
+    </details>
+    <label title="Count only the papers, posters and other joint works where the person is the first author (usually the one who did most of the work; some papers list their authors in the order of the alphabet)"><input type="checkbox" id="lead"> <span>first authors only</span></label>
     <label id="w-bridges" hidden title="Bands between the galaxies of the ticked conferences: the number of people who took part in both"><input type="checkbox" id="bridges"> <span>bridges between conferences</span></label>
     <button class="plain" id="back" aria-label="Back to the previous view" title="Back to the previous view" disabled>←</button>
     <button class="plain" id="home" aria-label="Start again: show everything" title="Start again: show everything">⌂</button>
@@ -295,13 +308,18 @@ function atlasBoot(A, API) {
     en: { title: MULTI ? M.name : `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
           big: "only the largest group", solo: "hide authors without co-authors",
           group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "conference",
-          stats: (a, p, s, k, po) => `${a} people · ${p} papers${po ? ` + ${po} posters` : ""}${k ? ` + ${k} talks` : ""} · ${s} ${Ed}s · click a circle`,
-          talksBox: "talks, panels and session chairs", talksH: "Talks and panels", kTalks: "keynotes, invited talks, other talks, panels", nt: "Talks",
+          stats: (a, s, ns) => `${a} people · ${ns.filter(x => x[0]).map(([n, w]) => `${n} ${w}`).join(" + ") || "0 papers"} · ${s} ${Ed}s · click a circle`,
+          talksH: "Talks and panels", kTalks: "keynotes, invited talks, other talks, panels", nt: "Talks",
           chairH: "Chaired sessions", kSess: "sessions with a named chair",
           dblpLink: d => `dblp page ${d}`,
-          kind: { keynote: "keynote", invited: "invited talk", talk: "talk", panel: "panel", session: "session", poster: "poster" },
-          postersH: "Posters", kPosters: "posters", leadPill: "first author",
-          leadOf: (n, w, po) => `First author of <b>${n}</b> of ${w} ${po ? "papers and posters" : (w === 1 ? "paper" : "papers")}`,
+          kind: { keynote: "keynote", invited: "invited talk", talk: "talk", panel: "panel", session: "session", poster: "poster",
+                  industry: "industry paper", demo: "demonstration", journal: "journal paper" },
+          // the list "Show": what a tick box says, the heading of the list in a person's card, the word in the numbers
+          kinds: { paper: ["research papers", MULTI ? "Papers" : `${M.short} papers`, "papers"], industry: ["industry papers", "Industry papers", "industry papers"],
+                   demo: ["demonstrations", "Demonstrations", "demonstrations"], poster: ["posters", "Posters", "posters"],
+                   journal: ["journal papers presented here", "Journal papers presented at the conference", "journal papers"],
+                   talk: ["keynotes, invited and other talks"], panel: ["panels"], session: ["session chairs"] }, leadPill: "first author",
+          leadOf: (n, w, more) => `First author of <b>${n}</b> of ${w} ${more ? "papers, posters and other joint works" : (w === 1 ? "paper" : "papers")}`,
           leadNote: "First author = the first name in the list of authors: usually the person who did most of the work (some papers list their authors in the order of the alphabet).",
           role: { moderator: "panel moderator", organizer: "panel organizer", chair: "session chair" },
           papersShort: "papers", talksShort: "talks",
@@ -314,7 +332,7 @@ function atlasBoot(A, API) {
           gaps: M.gaps,
           kAuthors: "authors", kLeads: "first authors", topLead: "Most papers as first author", kPapers: "papers", kLinks: "co-author links", nums: "Numbers", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
           top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
-          missing: "programme not found yet", upcoming: "upcoming", upcomingH: "Upcoming", dates: "Dates", npo: "Posters", matches: "Matches",
+          missing: "programme not found yet", upcoming: "upcoming", upcomingH: "Upcoming", dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
           group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
   };
@@ -330,28 +348,40 @@ function atlasBoot(A, API) {
   // the person's conferences may not be loaded yet: [papers, posters, talks, first author, works, items, first year, co-authors]
   const TOT = P.map(p => p.t || null);
   const firstYear = P.map((p, i) => TOT[i] ? TOT[i][6] : Math.min(...p.p.map(k => PP[k].y)));
-  // A "talk" is an item of the programme that is not a paper (keynote, invited talk, panel...).
-  // A poster is joint work like a paper (it joins its authors with lines) but is counted apart.
-  const isTalk = k => !!PP[k].k && PP[k].k !== "paper" && PP[k].k !== "poster";
-  const isPoster = k => PP[k].k === "poster";
-  const isPaper = k => !isTalk(k) && !isPoster(k);
-  const nWork = P.map((p, i) => TOT[i] ? TOT[i][4] : p.p.filter(k => !isTalk(k)).length);      // papers and posters
-  const nPap = P.map((p, i) => TOT[i] ? TOT[i][0] : p.p.filter(isPaper).length), nPost = P.map((p, i) => TOT[i] ? TOT[i][1] : p.p.filter(isPoster).length);
-  // the first author of a paper or poster: usually the person who did most of the work
+  // The kinds, each counted apart. Joint work (it joins its authors with lines): research paper, industry paper,
+  // demonstration, poster, journal paper presented at the conference. The rest are talks (keynote, invited talk,
+  // talk), panels and session chairs. Older data have no kind at a paper.
+  const WORK = ["paper", "industry", "demo", "poster", "journal"], KINDS = WORK.concat("talk", "panel", "session");
+  const kindOf = k => { const x = PP[k].k || "paper"; return x === "keynote" || x === "invited" ? "talk" : x; };
+  const isTalk = k => !!PP[k].k && !WORK.includes(PP[k].k);
+  const isKind = x => k => kindOf(k) === x;
+  const isPoster = isKind("poster"), isPaper = isKind("paper");
+  const nWork = P.map((p, i) => TOT[i] ? TOT[i][4] : p.p.filter(k => !isTalk(k)).length);      // all joint works
+  const NWORKS = PP.filter((p, k) => !isTalk(k)).length;
+  // the place of each kind in the person's whole-atlas numbers (TOT); a person without industry papers,
+  // demonstrations and journal papers has no places 8-10
+  const TI = { paper: 0, poster: 1, industry: 8, demo: 9, journal: 10 };
+  const nPost = P.map((p, i) => TOT[i] ? TOT[i][1] : p.p.filter(isPoster).length);
+  // the first author of a joint work: usually the person who did most of the work
   const nLead = P.map((p, i) => TOT[i] ? TOT[i][3] : p.p.filter(k => !isTalk(k) && PP[k].a[0] === i).length);
   const isChair = k => PP[k].k === "session";        // a chaired session: a role, not a talk
   const nTalk = P.map((p, i) => TOT[i] ? TOT[i][2] : p.p.filter(k => isTalk(k) && !isChair(k)).length);
   const nItems = P.map((p, i) => TOT[i] ? TOT[i][5] : p.p.length);
-  const NPAPERS = PP.filter((p, k) => isPaper(k)).length, NPOSTERS = PP.filter((p, k) => isPoster(k)).length;
-  const NSESS = PP.filter((p, k) => isChair(k)).length;
-  const NTALKS = PP.length - NPAPERS - NPOSTERS - NSESS;
   // A universe in parts: which conferences are here now. Until the parts of the ticked conferences have
   // come, the start card and the numbers come from the summary the build made (SUM).
   const LOADED = SP ? new Set(SP.loaded) : null, partIn = c => !SP || LOADED.has(c);
   const everyPart = () => !SP || LOADED.size === A.conferences.length;
-  const HAS_POSTERS = SUM && !everyPart() ? SUM.posters > 0 : NPOSTERS > 0, HAS_TALKS = SUM && !everyPart() ? SUM.talks + SUM.sessions > 0 : NTALKS > 0;
-  const talksOn = () => document.getElementById("talks").checked;
-  const postersOn = () => document.getElementById("posters").checked;
+  // how many there are of each kind in the whole atlas; a kind that this atlas does not have is not offered
+  const NKIND = Object.fromEntries(KINDS.map(x => [x, 0]));
+  if (SUM && !everyPart()) {
+    NKIND.paper = SUM.papers; NKIND.poster = SUM.posters; NKIND.panel = SUM.panels || 0; NKIND.session = SUM.sessions;
+    NKIND.talk = SUM.talks - NKIND.panel; ["industry", "demo", "journal"].forEach(x => { NKIND[x] = SUM[x] || 0; });
+  } else PP.forEach((p, k) => { NKIND[kindOf(k)]++; });
+  const HAS = KINDS.filter(x => NKIND[x]), HAS_TALKS = NKIND.talk + NKIND.panel + NKIND.session > 0;
+  const KON = new Set(HAS);                         // the kinds ticked in the list "Show"
+  const on = k => KON.has(kindOf(k));
+  const allKinds = () => KON.size === HAS.length;
+  const talksOn = () => KON.has("talk") || KON.has("panel") || KON.has("session");
   const leadOn = () => document.getElementById("lead").checked;
   const bridgesOn = () => document.getElementById("bridges").checked;
   const byNew = ks => ks.slice().sort((a, b) => PP[b].y - PP[a].y || b - a);   // the newest first
@@ -372,8 +402,8 @@ function atlasBoot(A, API) {
     return out.slice(0, 3);
   }
   const nameWith = i => { const v = variants(i); return v.length ? `${P[i].name} (${v.join(", ")})` : P[i].name; };
-  // Items that join their authors with lines: papers, and talks (not panels) when talks are on.
-  const joins = k => !isTalk(k) || (talksOn() && PP[k].k !== "panel" && !isChair(k));
+  // Items that join their authors with lines: joint works and talks (not panels) of the ticked kinds.
+  const joins = k => on(k) && PP[k].k !== "panel" && !isChair(k);
   const coCount = P.map(() => 0);
   A.edges.forEach(([a, b]) => { coCount[a]++; coCount[b]++; });
   TOT.forEach((x, i) => { if (x) coCount[i] = x[7]; });
@@ -425,13 +455,13 @@ function atlasBoot(A, API) {
   const cfOn = x => CF.has(x.c || 0);
   const tickedIn = () => !SP || [...CF].every(partIn);           // are the parts of all ticked conferences here?
   // the first view: every conference, all years, no filter (the build counted its numbers: SUM)
-  const firstView = () => allOn() && !leadOn() && postersOn() && talksOn() && !document.getElementById("big").checked &&
+  const firstView = () => allOn() && !leadOn() && allKinds() && !document.getElementById("big").checked &&
     !document.getElementById("solo").checked && document.getElementById("hl").value === "all" && (+document.getElementById("y0").value || Y0) === Y0 && (+document.getElementById("y1").value || Y1) === Y1;
   // When only some conferences are ticked, a person's numbers are shown for the ticked conferences,
   // with all of the person's numbers in brackets: "3 (12) papers".
   const partCf = () => MULTI && CF.size < CONFS.length;
   // ti: the place of this number in the person's whole-atlas numbers (TOT)
-  const cnt = (i, f, ti) => { const a = P[i].p.filter(f), all = TOT[i] && ti !== undefined ? TOT[i][ti] : a.length;
+  const cnt = (i, f, ti) => { const a = P[i].p.filter(f), all = TOT[i] && ti !== undefined ? TOT[i][ti] || 0 : a.length;
     return [partCf() ? a.filter(k => cfOn(PP[k])).length : all, all]; };
   const both = ([s, a]) => partCf() ? `${s} (${a})` : `${a}`;
   const isLead = i => k => !isTalk(k) && PP[k].a[0] === i;
@@ -517,9 +547,9 @@ function atlasBoot(A, API) {
   function visible() {
     const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
     const big = document.getElementById("big").checked, solo = document.getElementById("solo").checked;
-    const tk = talksOn(), po = postersOn(), lead = leadOn();
-    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && (tk || !isTalk(k)) && (po || !isPoster(k)) && cfOn(p));
-    // "first authors only": a person counts by the papers and posters he or she wrote as the first author
+    const lead = leadOn();
+    const inRange = PP.map((p, k) => p.y >= y0 && p.y <= y1 && on(k) && cfOn(p));
+    // "first authors only": a person counts by the joint works he or she wrote as the first author
     const mine = (k, i) => inRange[k] && (!lead || (!isTalk(k) && PP[k].a[0] === i));
     const showN = P.map((p, i) => p.p.some(k => mine(k, i)) && (!big || p.g === 0));
     // the universe view: a circle in every galaxy where the person has something shown; with an author
@@ -661,6 +691,12 @@ function atlasBoot(A, API) {
     const tp = topicsOf(i), n = tp.reduce((s, [, m]) => s + m, 0);
     return n ? "\nTopics: " + tp.slice(0, 4).map(([k, m]) => `${TOPICS[k].name} ${Math.round(100 * m / n)}%`).join(" · ") : "";
   }
+  // "12 papers + 2 posters": the ticked kinds the person has ("0 papers" for a speaker)
+  function workCounts(i) {
+    const out = WORK.filter(x => KON.has(x) && (TOT[i] ? TOT[i][TI[x]] : P[i].p.some(isKind(x))))
+      .map(x => `${both(cnt(i, isKind(x), TI[x]))} ${t().kinds[x][2]}`);
+    return out.length ? out.join(" + ") : `0 ${t().papersShort}`;
+  }
   function rowOf(v) {
     const i = own(v), p = P[i], { mine, col } = VIS, { mode, fg, surface, faded, ring } = look;
     const off = !bright(i);
@@ -669,8 +705,8 @@ function atlasBoot(A, API) {
     const [x, y] = ring.get(v) || [nX(v), nY(v)];
     const on = focusSet && !off;
     const row = { id: v, label: labelFor(i), x, y,
-      title: `${nameWith(i)} · ${both(cnt(i, isPaper, 0))} ${t().papersShort}` + (nPost[i] && postersOn() ? ` + ${both(cnt(i, isPoster, 1))} ${t().kPosters}` : "") +
-        (nTalk[i] && talksOn() ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k), 2))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i), 3))} as first author` : "") +
+      title: `${nameWith(i)} · ${workCounts(i)}` +
+        (nTalk[i] && (KON.has("talk") || KON.has("panel")) ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k), 2))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i), 3))} as first author` : "") +
         (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
       borderWidth: i === focus ? 3 : 1,
       color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
@@ -1068,21 +1104,26 @@ function atlasBoot(A, API) {
     const ttl = esc(p.t);
     const lab = `${cOf(p).short} ${p.y}`;
     const yr = p.u ? `<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(lab)}</a>` : esc(lab);
-    const sess = p.s && p.k !== "session" ? `<div class="au">${esc(p.s)}</div>` : "";
+    // a joint work that is not a research paper: next to its kind stands what the conference itself calls
+    // that part ("Industry Track, ACL 2026"): the track, or else the session
+    const special = !isTalk(k) && !isPaper(k), track = p.tr || (special ? p.s : "");
+    const sess = p.s && p.k !== "session" && p.s !== track ? `<div class="au">${esc(p.s)}</div>` : "";
     const mine = skip !== undefined && roleOf(skip);
     const kind = isTalk(k) ? `<span class="pill talk">${esc(mine || t().kind[p.k] || p.k)}</span>`
-      : isPoster(k) ? `<span class="pill poster">${esc(t().kind.poster)}</span>` : "";
+      : special ? `<span class="pill ${esc(p.k)}">${esc(t().kind[p.k])}</span>` : "";
+    const trk = track ? `<span class="track">${esc(track)}, ${esc(lab)}</span>` : "";
     const first = skip !== undefined && !isTalk(k) && p.a[0] === skip && p.a.length > 1 ? `<span class="pill lead">${esc(t().leadPill)}</span>` : "";
-    return `<li${partCf() && !cfOn(p) ? ' class="offcf"' : ""}><span class="yr">${yr}</span>${kind}${ttl}${first}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
+    return `<li${partCf() && !cfOn(p) ? ' class="offcf"' : ""}><span class="yr">${yr}</span>${kind}${trk}${ttl}${first}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
   }
   function show(i) {
     const p = P[i], L = t();
     const co = new Map();
     p.p.forEach(k => { if (joins(k)) PP[k].a.forEach(j => { if (j !== i) co.set(j, (co.get(j) || 0) + 1); }); });
     // every list: the newest first
-    const mine = byNew(p.p.filter(isPaper)), posters = byNew(p.p.filter(isPoster));
-    const spoke = talksOn() ? byNew(p.p.filter(k => isTalk(k) && !isChair(k))) : [];
-    const chaired = talksOn() ? byNew(p.p.filter(isChair)) : [];
+    const works = WORK.filter(x => KON.has(x)).map(x => [x, byNew(p.p.filter(isKind(x)))]).filter(z => z[1].length);
+    const spoke = byNew(p.p.filter(k => on(k) && isTalk(k) && !isChair(k)));
+    const chaired = byNew(p.p.filter(k => on(k) && isChair(k)));
+    const hidden = p.p.filter(k => !on(k)).length;
     const vars = variants(i);
     const coSel = partCf() ? [...co.keys()].filter(j => p.p.some(k => joins(k) && cfOn(PP[k]) && PP[k].a.includes(j))).length : co.size;
     const hd = list => partCf() ? `${list.filter(k => cfOn(PP[k])).length} (${list.length})` : `(${list.length})`;
@@ -1100,16 +1141,16 @@ function atlasBoot(A, API) {
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
       (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [x, CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[2]).map(z => `<span class="${CF.has(z[0]) ? "" : "offcf"}"><b>${esc(z[1])}</b> ${z[2]}</span>`).join(" · ")}</p>` : "") +
       (partCf() ? `<p class="muted">${esc(L.partNote)}</p>` : "") +
-      (nWork[i] ? `<p>${L.leadOf(both(cnt(i, isLead(i), 3)), both(cnt(i, k => !isTalk(k), 4)), nPost[i] > 0)}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
+      (nWork[i] ? `<p>${L.leadOf(both(cnt(i, isLead(i), 3)), both(cnt(i, k => !isTalk(k), 4)), nWork[i] > (TOT[i] ? TOT[i][0] : p.p.filter(isPaper).length))}.${leadOn() ? ` <span class="muted">${esc(L.leadNote)}</span>` : ""}</p>` : "") +
       (nWork[i] ? `<button type="button" class="revbtn" data-rev="${i}">🔍 Find reviewers for this author</button>` : "") +
       `<p class="muted">${esc(L.group_of(p.g, size))}.</p>` +
       `<p class="muted">${L.why}: ${esc(L.whyText[p.why] || p.why)}</p>` +
       (focus === i ? `<p class="muted">${esc(L.back)}</p>` : "") +
-      (mine.length ? `<h3>${L.papers} ${hd(mine)}</h3><ul class="plist">${mine.map(k => paperLine(k, i)).join("")}</ul>` : "") +
-      (posters.length ? `<h3>${L.postersH} ${hd(posters)}</h3><ul class="plist">${posters.map(k => paperLine(k, i)).join("")}</ul>` : "") +
+      works.map(([x, ks]) => `<h3>${L.kinds[x][1]} ${hd(ks)}</h3><ul class="plist">${ks.map(k => paperLine(k, i)).join("")}</ul>`).join("") +
       (spoke.length ? `<h3>${L.talksH} ${hd(spoke)}</h3><ul class="plist">${spoke.map(k => paperLine(k, i)).join("")}</ul>` : "") +
       (chaired.length ? `<h3>${L.chairH} ${hd(chaired)}</h3><ul class="plist">${chaired.map(k => paperLine(k, i)).join("")}</ul>` : "") +
-      (coRows ? `<h3>${L.coauthors} ${partCf() ? `${coSel} (${co.size})` : `(${co.size})`}</h3><div class="links">${coRows}</div>` : "");
+      (coRows ? `<h3>${L.coauthors} ${partCf() ? `${coSel} (${co.size})` : `(${co.size})`}</h3><div class="links">${coRows}</div>` : "") +
+      (hidden ? `<p class="muted">${hidden} more ${hidden === 1 ? "item is" : "items are"} hidden: not ticked in the list “Show”.</p>` : "");
   }
   // "Find reviewers": people who write on similar topics but are far from the author in the co-author web.
   // Topic = the words of the paper titles (common words like "a", "for", "design" are left out; a word used
@@ -1125,7 +1166,7 @@ function atlasBoot(A, API) {
     const pw = PP.map((p, k) => isTalk(k) ? [] : [...new Set(fold(p.t).split(/[^a-z0-9]+/)
       .filter(w => w.length > 2 && !STOP.has(w) && !/^[0-9]+$/.test(w)).map(stem))]);
     const df = new Map(); pw.forEach(ws => ws.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
-    const idf = w => Math.log(NPAPERS / df.get(w));
+    const idf = w => Math.log(NWORKS / df.get(w));
     // the topic of a person: the words of the titles of the given papers
     const vecOf = ks => {
       const v = new Map(); ks.forEach(k => pw[k].forEach(w => { if (df.get(w) > 1) v.set(w, (v.get(w) || 0) + idf(w)); }));
@@ -1221,7 +1262,7 @@ function atlasBoot(A, API) {
     // All numbers below follow the conferences ticked in the Conferences list (all by default):
     // papers per person, co-authors, links, groups of people joined by chains of co-authors.
     // With "first authors only", a paper counts only for its first author.
-    const lead = leadOn(), po = postersOn();
+    const lead = leadOn();
     const withData = S.filter(s => s.has).length;
     const which = allOn() ? "" : ` <span class="muted">(${ABC.filter(x => CF.has(x)).map(x => esc(CONFS[x].short)).join(", ")})</span>`;
     let kpis, tops;
@@ -1233,20 +1274,20 @@ function atlasBoot(A, API) {
         tops = `<h3>${L.top}</h3><div class="links">${N.top_papers.map(btn).join("")}</div>` +
           `<h3>${L.topCo}</h3><div class="links">${N.top_coauthors.map(btn).join("")}</div>`;
         kpis = `<h3>${L.nums}</h3><div class="kpis">${kpi(N.authors, L.kAuthors)}${kpi(N.papers, L.kPapers)}` +
-          (N.posters ? kpi(N.posters, L.kPosters) : "") + `${kpi(N.links, L.kLinks)}${kpi(N.groups, L.kGroups)}${kpi(N.largest, L.kBig)}` +
+          WORK.slice(1).map(x => NKIND[x] ? kpi(NKIND[x], L.kinds[x][2]) : "").join("") + `${kpi(N.links, L.kLinks)}${kpi(N.groups, L.kGroups)}${kpi(N.largest, L.kBig)}` +
           `${kpi(withData + " / " + S.length, L.kSym)}` + (N.talks ? kpi(N.talks, L.kTalks) : "") + (N.sessions ? kpi(N.sessions, L.kSess) : "") + `</div>`;
       } else {
         kpis = `<h3>${L.nums}${which}</h3><p class="muted">Loading the data of the ticked conferences…</p>`; tops = "";
       }
     } else {
       const tP = new Int32Array(NP), tW = new Int32Array(NP), co = new Array(NP).fill(null), links = new Set();
-      let nPapers = 0, nPosters = 0, nTalks = 0, nSess = 0;
+      const nK = Object.fromEntries(KINDS.map(x => [x, 0]));
       PP.forEach((p, k) => {
         if (!cfOn(p)) return;
-        if (isChair(k)) { nSess++; return; }
-        if (isTalk(k)) { nTalks++; return; }
-        if (isPoster(k)) { if (!po) return; nPosters++; } else nPapers++;
-        (lead ? p.a.slice(0, 1) : p.a).forEach(a => { tW[a]++; if (!isPoster(k)) tP[a]++;
+        if (!on(k)) return;
+        nK[kindOf(k)]++;
+        if (isTalk(k)) return;
+        (lead ? p.a.slice(0, 1) : p.a).forEach(a => { tW[a]++; if (!KON.has("paper") || isPaper(k)) tP[a]++;
           p.a.forEach(b => { if (b !== a) { (co[a] || (co[a] = new Set())).add(b); links.add(a < b ? a * NP + b : b * NP + a); } }); });
       });
       const tC = Array.from(co, x => x ? x.size : 0);
@@ -1261,13 +1302,13 @@ function atlasBoot(A, API) {
       const most = v => { const s = Float64Array.from(v).sort().reverse(), cut = Math.max(1, s[Math.min(11, s.length - 1)] || 0);
         return P.map((p, i) => i).filter(i => v[i] >= cut).sort((a, b) => v[b] - v[a] || P[a].name.localeCompare(P[b].name)).slice(0, 12); };
       const topP = most(tP), topC = most(tC);
-      tops = `<h3>${lead ? L.topLead : L.top}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
+      tops = `<h3>${lead ? L.topLead : KON.has("paper") ? L.top : "Most works of the ticked kinds"}${which}</h3><div class="links">${topP.map(i => `<button data-go="${i}"><small>${tP[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` +
         `<h3>${L.topCo}${which}</h3><div class="links">${topC.map(i => `<button data-go="${i}"><small>${tC[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>`;
       kpis = `<h3>${L.nums}${which}</h3>` +
-        `<div class="kpis">${kpi(tW.filter(n => n).length, lead ? L.kLeads : L.kAuthors)}${kpi(nPapers, L.kPapers)}` +
-        (nPosters ? kpi(nPosters, L.kPosters) : "") + `${kpi(nLinks, L.kLinks)}` +
+        `<div class="kpis">${kpi(tW.filter(n => n).length, lead ? L.kLeads : L.kAuthors)}${KON.has("paper") ? kpi(nK.paper, L.kPapers) : ""}` +
+        WORK.slice(1).map(x => nK[x] ? kpi(nK[x], L.kinds[x][2]) : "").join("") + `${kpi(nLinks, L.kLinks)}` +
         `${kpi(gsize.size, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
-        (nTalks ? kpi(nTalks, L.kTalks) : "") + (nSess ? kpi(nSess, L.kSess) : "") + `</div>`;
+        (nK.talk + nK.panel ? kpi(nK.talk + nK.panel, !KON.has("panel") ? L.kTalks.replace(/, panels$/, "") : KON.has("talk") ? L.kTalks : "panels") : "") + (nK.session ? kpi(nK.session, L.kSess) : "") + `</div>`;
     }
     // The meetings: one folded list per conference, and one for the meetings still to come.
     // Nothing is listed until a list is opened (a click on its line).
@@ -1296,10 +1337,10 @@ function atlasBoot(A, API) {
           `<td>${esc(s.place || "")}</td><td>${esc(s.dates || "")}</td></tr>`).join("") + "</table>";
     }
     const ws = S.filter(s => (s.c || 0) === +cat && !isUpcoming(s)).sort((a, b) => b.year - a.year);
-    const maxN = Math.max(1, ...ws.map(s => s.papers)), anyPo = ws.some(s => s.posters);
-    return `<table><tr><th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th>${anyPo ? `<th class="num">${L.npo}</th>` : ""}<th class="num">${L.nt}</th><th></th></tr>` +
+    const maxN = Math.max(1, ...ws.map(s => s.papers)), more = WORK.slice(1).map(x => [x, x === "poster" ? "posters" : x]).filter(([, f]) => ws.some(s => s[f]));
+    return `<table><tr><th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th>${more.map(([x]) => `<th class="num">${L.nk[x]}</th>`).join("")}<th class="num">${L.nt}</th><th></th></tr>` +
       ws.map(s => `<tr><td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
-        (anyPo ? `<td class="num">${s.posters || ""}</td>` : "") +
+        more.map(([, f]) => `<td class="num">${s[f] || ""}</td>`).join("") +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
         `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
         `${s.has ? "" : ` <span class="muted">${L.missing}</span>`}</td></tr>`).join("") + "</table>";
@@ -1310,16 +1351,16 @@ function atlasBoot(A, API) {
     d.lastElementChild.innerHTML = catRows(d.getAttribute("data-cat"));
   }, true);
   function stats(shown) {
+    const line = n => WORK.filter(x => KON.has(x)).map(x => [n[x], t().kinds[x][2]]).concat([[(KON.has("talk") ? n.talk : 0) + (KON.has("panel") ? n.panel : 0), "talks"]]);
     if (SP && !tickedIn()) {          // a universe in parts, not all here yet: the numbers the build counted
       document.getElementById("stats").textContent = firstView()
-        ? t().stats(SUM.people, SUM.papers, A.workshops.filter(s => s.has).length, SUM.talks, SUM.posters) : "Loading…";
+        ? t().stats(SUM.people, A.workshops.filter(s => s.has).length, line(NKIND)) : "Loading…";
       return;
     }
     // with one conference chosen, count only its papers, talks and workshops
-    const inCf = cfOn;
-    const nP = PP.filter((p, k) => inCf(p) && isPaper(k)).length, nT = PP.filter((p, k) => inCf(p) && isTalk(k) && !isChair(k)).length;
-    const nPo = PP.filter((p, k) => inCf(p) && isPoster(k)).length;
-    document.getElementById("stats").textContent = t().stats(shown, nP, A.workshops.filter(s => s.has && inCf(s)).length, talksOn() ? nT : 0, postersOn() ? nPo : 0);
+    const n = Object.fromEntries(KINDS.map(x => [x, 0]));
+    PP.forEach((p, k) => { if (cfOn(p)) n[kindOf(k)]++; });
+    document.getElementById("stats").textContent = t().stats(shown, A.workshops.filter(s => s.has && cfOn(s)).length, line(n));
   }
   function legend(mode) {
     const L = t();
@@ -1422,7 +1463,7 @@ function atlasBoot(A, API) {
     document.getElementById("l-color").textContent = L.color;
     document.getElementById("l-big").textContent = L.big;
     document.getElementById("l-solo").textContent = L.solo;
-    document.getElementById("l-talks").textContent = L.talksBox;
+    kindList();
     const sel = document.getElementById("color");
     ["group", "first", "conf", "cfr"].forEach((v, k) => { sel.options[k].text = L[v]; });
     document.title = L.title;
@@ -1568,18 +1609,41 @@ function atlasBoot(A, API) {
     document.addEventListener("keydown", ev => { if (ev.key === "Escape") box.open = false; });
   }
   ["y0", "y1", "big", "solo"].forEach(id => document.getElementById(id).addEventListener("change", () => { paint(); fitAll(); remember(); }));
-  // posters on or off, "first authors only": the same view, other numbers
-  ["posters", "lead"].forEach(id => document.getElementById(id).addEventListener("change", () => {
-    if (focus !== null && VIS && !visible().showN[focus]) setFocus(null);
+  // The list "Show": a tick box for every kind this atlas has. At least one stays ticked.
+  function kindList() {
+    const L = t(), row = x => `<label><input type="checkbox" data-kind="${x}"${KON.has(x) ? " checked" : ""}> <span>${esc(L.kinds[x][0])}</span><span class="n">${NKIND[x].toLocaleString("en")}</span></label>`;
+    const w = HAS.filter(x => WORK.includes(x)), r = HAS.filter(x => !WORK.includes(x));
+    document.getElementById("kinds-rows").innerHTML = (w.length ? `<h3>Papers and other joint works</h3>${w.map(row).join("")}` : "") +
+      (r.length ? `<h3>Talks and roles</h3>${r.map(row).join("")}` : "");
+    document.getElementById("kinds-btn").textContent = allKinds() ? "Show: everything"
+      : KON.size === 1 ? `Show: ${L.kinds[[...KON][0]][0]}` : `Show: ${KON.size} of ${HAS.length} kinds`;
+    document.getElementById("w-kinds").hidden = HAS.length < 2;
+  }
+  function setKinds(list) { KON.clear(); list.forEach(x => { if (HAS.includes(x)) KON.add(x); }); if (!KON.size) HAS.forEach(x => KON.add(x)); kindList(); }
+  // other kinds, "first authors only": the same view, other numbers
+  function sameView() {
+    if (focus !== null) setFocus(focus);
+    if (focus !== null && VIS && !visible().showN[focus]) { setFocus(null); net.unselectAll(); }
     paint(); focus === null ? overview() : show(focus); remember();
-  }));
-  document.getElementById("bridges").addEventListener("change", () => { net.redraw(); remember(); });
-  if (HAS_POSTERS) { document.getElementById("w-posters").hidden = false; document.querySelector('#hl option[value="posters"]').hidden = false; }
-  if (GAL) document.getElementById("w-bridges").hidden = false;
-  document.getElementById("talks").addEventListener("change", () => {
-    if (focus !== null && (nWork[focus] || talksOn())) { setFocus(focus); paint(); show(focus); }
-    else { setFocus(null); net.unselectAll(); paint(); overview(); }
+  }
+  document.getElementById("lead").addEventListener("change", sameView);
+  document.getElementById("kinds-rows").addEventListener("change", ev => {
+    const x = ev.target.getAttribute("data-kind"); if (!x) return;
+    if (ev.target.checked) KON.add(x); else if (KON.size > 1) KON.delete(x);
+    kindList(); sameView();
+    const b = document.querySelector(`[data-kind="${x}"]`); if (b) b.focus();
   });
+  // the list opens to the right of its button, or as far to the left as the window needs
+  document.getElementById("w-kinds").addEventListener("toggle", ev => {
+    const pop = ev.target.querySelector(".pop"); pop.style.left = "0";
+    if (ev.target.open) pop.style.left = `${Math.min(0, document.documentElement.clientWidth - 12 - pop.getBoundingClientRect().right)}px`;
+  });
+  document.getElementById("kinds-all").onclick = () => { setKinds(HAS); sameView(); };
+  document.addEventListener("click", ev => { const d = document.getElementById("w-kinds"); if (d.open && document.contains(ev.target) && !d.contains(ev.target)) d.open = false; });
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") document.getElementById("w-kinds").open = false; });
+  document.getElementById("bridges").addEventListener("change", () => { net.redraw(); remember(); });
+  if (NKIND.poster) document.querySelector('#hl option[value="posters"]').hidden = false;
+  if (GAL) document.getElementById("w-bridges").hidden = false;
   document.getElementById("color").addEventListener("change", paint);
   document.getElementById("hl").addEventListener("change", ev => {
     setHighlight(ev.target.value); paint();
@@ -1592,7 +1656,7 @@ function atlasBoot(A, API) {
   document.getElementById("home").onclick = () => {
     document.getElementById("q").value = "";
     document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
-    document.getElementById("posters").checked = true; document.getElementById("lead").checked = false;
+    setKinds(HAS); document.getElementById("lead").checked = false;
     setCF(CONFS.map((c, x) => x));
     setFocus(null); net.unselectAll(); paint(); fitAll({ animation: { duration: 800 } }); overview(); remember();
   };
@@ -1608,7 +1672,7 @@ function atlasBoot(A, API) {
     const y0 = +document.getElementById("y0").value || Y0, y1 = +document.getElementById("y1").value || Y1;
     if (y0 !== Y0 || y1 !== Y1) h.set("y", `${y0}-${y1}`);
     if (leadOn()) h.set("lead", "1");
-    if (!postersOn()) h.set("posters", "0");
+    if (!allKinds()) h.set("k", HAS.filter(x => KON.has(x)).join(","));
     if (bridgesOn()) h.set("bridges", "1");
     if (focus !== null) h.set("a", P[focus].id);
     const v = h.toString().replace(/%2C/gi, ","); return v ? "#" + v : "";
@@ -1630,7 +1694,8 @@ function atlasBoot(A, API) {
     const y = (h.get("y") || "").split("-").map(Number);
     document.getElementById("y0").value = y[0] || Y0; document.getElementById("y1").value = y[1] || Y1;
     document.getElementById("lead").checked = h.get("lead") === "1";
-    document.getElementById("posters").checked = h.get("posters") !== "0";
+    // "k": the kinds shown; an address saved earlier may say posters=0 instead
+    setKinds(h.get("k") ? h.get("k").split(",") : HAS.filter(x => x !== "poster" || h.get("posters") !== "0"));
     document.getElementById("bridges").checked = h.get("bridges") === "1";
     const a = h.get("a"), i = a ? P.findIndex(p => p.id === a) : -1;
     // a universe in parts: a person who is not loaded yet is found in the list of all names
@@ -1671,7 +1736,7 @@ function atlasBoot(A, API) {
           .sort((a, b) => b[1] - a[1] || NAMES[b[0]][4] - NAMES[a[0]][4]).slice(0, 20)
       : P.map((p, i) => [i, (nWork[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
           .filter(x => x[1]).sort((a, b) => b[1] - a[1] || nItems[b[0]] - nItems[a[0]]).slice(0, 20);
-    const what = PP.map((p, k) => [k, (talksOn() || !isTalk(k)) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
+    const what = PP.map((p, k) => [k, on(k) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
     // the map flies to the best match only when typing pauses, so it does not jump at every letter
     clearTimeout(qT);
     const best = !who.length ? undefined : NAMES ? SP.local.get(who[0][0]) : who[0][0];

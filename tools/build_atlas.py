@@ -38,8 +38,11 @@ import math
 import random
 import sys
 
-from atlas_lib import (CONFIDENCE, DATA, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, WORK_KINDS, config, fold, load_yaml, name_key,
+from atlas_lib import (CONFIDENCE, DATA, DOCS, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, WORK_KINDS, config, fold, load_yaml, name_key,
                        name_parts, parse_program, title_key, workshops, write_json)
+
+
+OTHER_WORK = tuple(k for k in WORK_KINDS if k not in ("paper", "poster"))      # industry, demo, journal
 
 
 class Union:
@@ -61,14 +64,16 @@ class Union:
 
 def load_items(ws, prefix):
     """Read every programme file named in workshops.yaml."""
-    items, seen = [], {}
+    items, seen, nth = [], {}, collections.Counter()
     for w in ws:
         if not w.get("program"):
             continue
         path = PROGRAMS / w["program"]
+        nth[w["year"]] += 1          # two editions in one year: ids 2019:000... and 2019b:000...
+        sfx = "" if nth[w["year"]] == 1 else "abcdefgh"[nth[w["year"]] - 1]
         for k, it in enumerate(parse_program(path)):
             it.update({"n": w["n"], "year": w["year"], "url": w.get("web", ""),
-                       "id": f"{prefix}{w['year']}:{k:03d}", "file": w["program"]})
+                       "id": f"{prefix}{w['year']}{sfx}:{k:03d}", "file": w["program"]})
             if it["kind"] in WORK_KINDS:
                 key = (w["n"], title_key(it["title"]))
                 if key in seen:
@@ -274,7 +279,7 @@ def layout(people, edges, old, recompute):
 
 def stamp_page(root, title, desc):
     """The page docs/index.html is the same in every atlas; only its title and description differ."""
-    page = root / "docs" / "index.html"
+    page = (root if root == DOCS or root.name == "docs" else root / "docs") / "index.html"   # a repository or its page folder
     html = page.read_text(encoding="utf-8")
     t = title.replace("&", "&amp;")
     html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1)
@@ -292,7 +297,7 @@ def main():
     items = load_items(ws, cfg["id"])
     names, keys_of, how, ambiguous = assign_people(items, decisions)
 
-    papers_of = collections.defaultdict(list)    # papers and posters of a person (joint work)
+    papers_of = collections.defaultdict(list)    # papers, posters, demonstrations... of a person (joint work)
     talks_of = collections.defaultdict(list)     # talks, panels and chaired sessions of a person
     coauthors = collections.defaultdict(set)
     edges = collections.Counter()                # co-authors of papers
@@ -402,9 +407,11 @@ def main():
                        "web": w.get("web", ""), "has": bool(w.get("program")),
                        "papers": sum(1 for it in items if it["n"] == w["n"] and it["kind"] == "paper"),
                        "posters": sum(1 for it in items if it["n"] == w["n"] and it["kind"] == "poster"),
+                       **{k: m for k in OTHER_WORK if (m := sum(1 for it in items if it["n"] == w["n"] and it["kind"] == k))},
                        "talks": sum(1 for it in items if it["n"] == w["n"] and is_talk(it))} for w in ws],
         "papers": [{"n": it["n"], "y": it["year"], "t": it["title"], "u": it["url"], "k": it["kind"],
-                    "s": it["session"], "a": [idx[a] for a in it["people"]],
+                    "s": it["session"], **({"tr": it["track"]} if it.get("track") else {}),
+                    "a": [idx[a] for a in it["people"]],
                     **({"r": [[idx[a["pid"]], a["role"]] for a in it["authors"] if a.get("role") and a["role"] != "chair"]}
                        if any(a.get("role") and a["role"] != "chair" for a in it["authors"]) else {})}
                    for it in item_list],
@@ -417,20 +424,20 @@ def main():
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
     }
-    stamp_page(ROOT, f"{cfg['short']} Authors Atlas", f"Who wrote with whom at the {cfg['name']} ({cfg['short']}).")
-    out = ROOT / "docs" / "atlas.js"
+    stamp_page(DOCS, f"{cfg['short']} Authors Atlas", f"Who wrote with whom at the {cfg['name']} ({cfg['short']}).")
+    out = DOCS / "atlas.js"
     out.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
                    encoding="utf-8")
 
     with open(DATA / "authors.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["person_id", "name", "other_spellings", "papers", "posters", "talks", "sessions_chaired",
+        w.writerow(["person_id", "name", "other_spellings", "papers", "industry_papers", "demonstrations", "posters",
+                    "journal_papers", "talks", "sessions_chaired",
                     "first_year", "last_year", "workshops", "coauthors", "group_rank", "confidence", "why"])
         for pid in order:
             pl = papers_of[pid] + talks_of[pid]
             w.writerow([pid, people[pid]["name"], "; ".join(people[pid]["aliases"]),
-                        sum(1 for q in papers_of[pid] if q["kind"] == "paper"),
-                        sum(1 for q in papers_of[pid] if q["kind"] == "poster"),
+                        *(sum(1 for q in papers_of[pid] if q["kind"] == k) for k in WORK_KINDS),
                         sum(1 for q in talks_of[pid] if q["kind"] in TALK_KINDS),
                         sum(1 for q in talks_of[pid] if q["kind"] in ROLE_KINDS),
                         min(p["year"] for p in pl), max(p["year"] for p in pl),
@@ -438,30 +445,32 @@ def main():
                         group_of[pid], people[pid]["confidence"], people[pid]["why"]])
     with open(DATA / "papers.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["edition", "year", "kind", "title", "people", "session", "programme"])
+        w.writerow(["edition", "year", "kind", "title", "people", "session", "track", "programme"])
         for it in item_list:
             w.writerow([it["n"], it["year"], it["kind"], it["title"],
                         "; ".join(people[a["pid"]]["name"] + (f" ({a['role']})" if a.get("role") and a["role"] != "chair" else "")
                                   for a in it["authors"]),
-                        it["session"], it["file"]])
+                        it["session"], it.get("track", ""), it["file"]])
 
     # The shared format (CONFERENCE-ATLAS.md): what a combined atlas of many conferences reads.
     exchange = {
         "format": "conference-atlas-exchange", "version": 1,
         "conference": {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site")},
         "editions": [{"n": w["n"], "year": w["year"], "dates": w["dates"], "place": w["place"],
-                      "web": w.get("web", ""), "programme": bool(w.get("program"))} for w in ws],
+                      "web": w.get("web", ""), "programme": bool(w.get("program")),
+                      # held inside (together with) another conference that year: its atlas id
+                      **({"host": w["host"]} if w.get("host") else {})} for w in ws],
         "people": [{"id": pid, "name": people[pid]["name"], "aliases": people[pid]["aliases"],
                     "dblp": people[pid]["dblp"], "orcid": people[pid]["orcid"],
                     "affiliations": people[pid]["affiliations"], "confidence": people[pid]["confidence"],
                     "why": people[pid]["why"]} for pid in order],
         "items": [{"id": it["id"], "edition": it["n"], "year": it["year"], "kind": it["kind"], "title": it["title"],
-                   "session": it["session"],
+                   "session": it["session"], **({"track": it["track"]} if it.get("track") else {}),
                    "people": [{"id": a["pid"], "as_printed": a["name"],
                                **({"role": a["role"]} if a.get("role") else {})} for a in it["authors"]]}
                   for it in item_list],
     }
-    write_json(ROOT / "docs" / "exchange.json", exchange)
+    write_json(DOCS / "exchange.json", exchange)
 
     sizes = atlas["groups"]
     stats = {
@@ -469,6 +478,7 @@ def main():
         "workshops_with_programme": sum(1 for w in ws if w.get("program")),
         "papers": sum(1 for it in items if it["kind"] == "paper"),
         "posters": sum(1 for it in items if it["kind"] == "poster"),
+        **{k: m for k in OTHER_WORK if (m := sum(1 for it in items if it["kind"] == k))},
         "talks": sum(1 for it in items if is_talk(it)),
         "talks_by_kind": {k: sum(1 for it in items if it["kind"] == k) for k in TALK_KINDS},
         "sessions": sum(1 for it in items if it["kind"] in ROLE_KINDS),
@@ -522,7 +532,8 @@ def main():
             lines.append(f"- {label(a)} / {label(b)}")
     (DATA / "name-review.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    print(f"{stats['papers']} papers + {stats['posters']} posters + {stats['talks']} talks + {stats['sessions']} sessions, "
+    print(f"{stats['papers']} papers + {stats['posters']} posters + " +
+          "".join(f"{stats[k]} {k} + " for k in OTHER_WORK if k in stats) + f"{stats['talks']} talks + {stats['sessions']} sessions, "
           f"{stats['authors']} authors + {stats['people_without_paper']} people without a paper, "
           f"{stats['coauthor_links']} co-author links, {stats['groups']} groups (largest {stats['largest_group']}), "
           f"{stats['ambiguous_initials']} ambiguous initials -> docs/atlas.js")

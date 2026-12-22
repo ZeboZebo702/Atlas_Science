@@ -50,19 +50,43 @@ page or program can read it. Version 1:
 
 - `people[].id` is the person inside **this** conference: `name:` + the folded name
   (no accents, lower case, words joined by `-`).
-- `items[].kind` is `paper`, `poster`, `keynote`, `invited`, `talk`, `panel` or `session`
-  (a session lists its chairs, role `chair`). Only papers and posters make co-author links.
-  A poster is a work shown in a poster session (also: interactive presentations, late breaking
-  results, a PhD forum); it is counted apart from the papers. A programme line `@poster Title | Authors`
-  is a poster, and so is any paper in a session whose title says so (`POSTER_SESSION` in `tools/atlas_lib.py`).
+- `items[].kind` says what the item is. The first group is joint work: it makes co-author links, and every
+  kind is counted apart, each work in one kind only.
+
+  | kind | what it is |
+  |---|---|
+  | `paper` | a research paper of the conference |
+  | `industry` | a paper of the industry part of the conference (Industry Track, Industrial Session) |
+  | `demo` | a demonstration (System Demonstrations, Demo Night, "Live demonstration: ...") |
+  | `poster` | a poster (poster session, interactive presentations, late breaking results, PhD forum) |
+  | `journal` | a paper of a journal that was presented at the conference (a journal track): it is counted here only, never also as a paper |
+  | `keynote`, `invited`, `talk`, `panel` | items of the programme that are not papers; no co-author links |
+  | `session` | a session; its people are the chairs (role `chair`) |
+
+- `items[].track` (only when set): the name the conference itself gives to that part, e.g. `"Industry Track"`.
+  The page shows it next to the kind: "industry paper · Industry Track, ACL 2026".
+
+How a line of a programme file (`data/programs/*.txt`) gets its kind (`tools/atlas_lib.py`), the first that fits:
+
+1. a line `@industry Title | Authors` (or `@demo`, `@poster`, `@journal`, `@keynote`...) says it itself;
+2. the lines after `@track industry Industry Track` are of that kind and carry the name of the track, until the
+   next `@track` line (`@track` alone goes back to the main part of the conference);
+3. the field `kinds` of `data/atlas.yaml` lists what this conference calls its sessions, e.g.
+   `industry: ["Designers' Forum"]`;
+4. clear wordings in the title of the paper or of the session ("Live demonstration: ...", "Poster Session 2",
+   "Industry Track", "Journal track");
+5. everything else is a `paper`.
+
+The page has one list, "Show", with a tick box for every kind the atlas has. The map, the lists and the numbers
+follow it.
+
 - `editions[].host` (only when set): the short id of another conference atlas that this edition was held
   together with (same week, usually the same city), e.g. a Reed-Muller Workshop held with ISMVL:
   `"host": "ismvl"`. In `data/workshops.yaml` it is the field `host`. The combined atlas draws a
   workshop held inside a conference partly inside that conference's galaxy (fully inside when every
   edition was held there; half inside when half of them were). An event that belongs to two conferences held
   together names both, separated by a space, e.g. the Work in Progress session of DSD and SEAA:
-  `"host": "dsd seaa"`; in the combined atlas the two host galaxies touch, and the event's galaxy lies
-  where they touch, half in each.
+  `"host": "dsd seaa"`; the combined atlas puts its galaxy between the two galaxies.
 - `people[].dblp` (dblp person ids) and `people[].orcid` are filled when known.
   They are the safest way to say that two people of two conferences are one person.
 
