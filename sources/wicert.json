@@ -1,0 +1,995 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wicert",
+  "short": "WICERT",
+  "name": "Workshop on Industry-Driven Approaches for Cost-effective Certification of Safety-Critical, Mixed-Criticality Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/DATE_atlas",
+  "site": "https://atlas-science.github.io/DATE_atlas/wicert/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "March 22, 2013",
+   "place": "Grenoble, France",
+   "web": "https://past.date-conference.com/date13/conference/workshop-w8",
+   "programme": true,
+   "host": "date"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:claus-stellwag-dblpbggxjcbf",
+   "name": "Claus Stellwag",
+   "aliases": [],
+   "dblp": [
+    "166/9215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alejandra-ruiz-dblpcadxjjdb",
+   "name": "Alejandra Ruiz Lopez",
+   "aliases": [
+    "Alejandra Ruiz"
+   ],
+   "dblp": [
+    "203/9931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-luis-gutierrez-rivas-dblpbdbxddfe",
+   "name": "José Luis Gutiérrez Rivas",
+   "aliases": [],
+   "dblp": [
+    "131/3354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-mendez",
+   "name": "Miguel Méndez",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oscar-slotosch-dblpjgxhfh",
+   "name": "Oscar Slotosch",
+   "aliases": [],
+   "dblp": [
+    "96/757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-voss-dblpjhxcfa",
+   "name": "Sebastian Voss",
+   "aliases": [],
+   "dblp": [
+    "97/250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:swapnil-gandhi-dblpcggxgbaj",
+   "name": "Swapnil Gandhi",
+   "aliases": [],
+   "dblp": [
+    "266/6109"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thorsten-rosenthal",
+   "name": "Thorsten Rosenthal",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huascar-espinoza-dblpaexejdb",
+   "name": "Huáscar Espinoza",
+   "aliases": [],
+   "dblp": [
+    "04/4931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ondrej-kotaba",
+   "name": "Ondrej Kotaba",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rolf-ernst-dblpexrolfernst",
+   "name": "Rolf Ernst",
+   "aliases": [],
+   "dblp": [
+    "e/RolfErnst"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uwe-kremer",
+   "name": "Uwe Kremer",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alejandro-alonso-dblpcbxcdgfyb",
+   "name": "Alejandro Alonso",
+   "aliases": [],
+   "dblp": [
+    "21/2365-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anton-hattendorf-dblpiexifhe",
+   "name": "Anton Hattendorf",
+   "aliases": [],
+   "dblp": [
+    "84/8574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-ficek",
+   "name": "Christoph Ficek",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christophe-jouvray-dblphfxfedj",
+   "name": "Christophe Jouvray",
+   "aliases": [],
+   "dblp": [
+    "75/5439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cyril-grepet-dblpddxedfa",
+   "name": "Cyril Grepet",
+   "aliases": [],
+   "dblp": [
+    "33/4350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-fernandez-garcia-valdecasas",
+   "name": "David Fernández García-Valdecasas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dragos-truscan-dblpifxdjhj",
+   "name": "Dragos Truscan",
+   "aliases": [],
+   "dblp": [
+    "85/3979"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franck-aime-dblpbgixcgef",
+   "name": "Franck Aimé",
+   "aliases": [],
+   "dblp": [
+    "168/2645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:glenn-farrall-dblpbccxggfc",
+   "name": "Glenn Farrall",
+   "aliases": [],
+   "dblp": [
+    "122/6652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henrik-theiling-dblpbcxdbjd",
+   "name": "Henrik Theiling",
+   "aliases": [],
+   "dblp": [
+    "12/3193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-nowotsch-dblphfxbbfcd",
+   "name": "Jan Nowotsch",
+   "aliases": [],
+   "dblp": [
+    "75/11523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-diaz-alonso-dblphdxhjeg",
+   "name": "Javier Díaz Alonso",
+   "aliases": [],
+   "dblp": [
+    "73/7946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiri-sevcovic",
+   "name": "Jiri Sevcovic",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-diemer-dblpijxhdfi",
+   "name": "Jonas Diemer",
+   "aliases": [],
+   "dblp": [
+    "89/7358"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josef-strnadel-dblpaixeiei",
+   "name": "Josef Strnadel",
+   "aliases": [],
+   "dblp": [
+    "08/4848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-e-simo-dblpgaxidhb",
+   "name": "José E. Simó",
+   "aliases": [],
+   "dblp": [
+    "60/8371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonidas-tsiopoulos-dblpcfxgigf",
+   "name": "Leonidas Tsiopoulos",
+   "aliases": [],
+   "dblp": [
+    "25/6865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-paulitsch-dblphjxddif",
+   "name": "Michael Paulitsch",
+   "aliases": [],
+   "dblp": [
+    "79/3385"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-kajan-dblpjdxiifg",
+   "name": "Michal Kajan",
+   "aliases": [],
+   "dblp": [
+    "93/8856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-a-de-miguel-dblpifxhacd",
+   "name": "Miguel A. de Miguel",
+   "aliases": [],
+   "dblp": [
+    "85/7023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalia-willey",
+   "name": "Natalia Willey",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-pop-dblpdcxcbaf",
+   "name": "Paul Pop",
+   "aliases": [],
+   "dblp": [
+    "32/2105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavel-zemcik-dblpgjxddjc",
+   "name": "Pavel Zemcik",
+   "aliases": [],
+   "dblp": [
+    "69/3392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavol-korcek-dblpddxbadgj",
+   "name": "Pavol Korcek",
+   "aliases": [],
+   "dblp": [
+    "33/10369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:risto-nevalainen-dblpecxccie",
+   "name": "Risto Nevalainen",
+   "aliases": [],
+   "dblp": [
+    "42/2284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salvador-trujillo-dblpajxebea",
+   "name": "Salvador Trujillo",
+   "aliases": [],
+   "dblp": [
+    "09/4140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-holmbacka-dblpcdxbaded",
+   "name": "Simon Holmbacka",
+   "aliases": [],
+   "dblp": [
+    "23/10343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-petters-dblpbhxbbagc",
+   "name": "Stefan Petters",
+   "aliases": [],
+   "dblp": [
+    "17/11062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulrik-nyman-dblpiaxeeb",
+   "name": "Ulrik Nyman",
+   "aliases": [],
+   "dblp": [
+    "80/441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vicky-wong-dblphaxgach",
+   "name": "Vicky Wong",
+   "aliases": [],
+   "dblp": [
+    "70/6027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guy-andre-berthon",
+   "name": "Guy-Andre Berthon",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-gatti-dblpeexbbbfi",
+   "name": "Marc Gatti",
+   "aliases": [],
+   "dblp": [
+    "44/11158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:simon-brewerton-dblpceixdgdg",
+   "name": "Simon Brewerton",
+   "aliases": [],
+   "dblp": [
+    "248/3636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wicert2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Keynote 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wicert2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "keynote",
+   "title": "MULCORS - The Use of MULticore proCessORs in airborne Systems. Project EASA.2011.OP.30",
+   "session": "Keynote 1",
+   "people": [
+    {
+     "id": "name:marc-gatti-dblpeexbbbfi",
+     "as_printed": "Marc Gatti"
+    },
+    {
+     "id": "name:guy-andre-berthon",
+     "as_printed": "Guy-Andre Berthon"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Mixed-criticality HW/SW platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rolf-ernst-dblpexrolfernst",
+     "as_printed": "Rolf Ernst",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Isolation of Cores",
+   "session": "Mixed-criticality HW/SW platforms",
+   "people": [
+    {
+     "id": "name:claus-stellwag-dblpbggxjcbf",
+     "as_printed": "Claus Stellwag"
+    },
+    {
+     "id": "name:swapnil-gandhi-dblpcggxgbaj",
+     "as_printed": "Swapnil Gandhi"
+    },
+    {
+     "id": "name:thorsten-rosenthal",
+     "as_printed": "Thorsten Rosenthal"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Open platform for mixed-criticality applications",
+   "session": "Mixed-criticality HW/SW platforms",
+   "people": [
+    {
+     "id": "name:miguel-mendez",
+     "as_printed": "Miguel Méndez"
+    },
+    {
+     "id": "name:jose-luis-gutierrez-rivas-dblpbdbxddfe",
+     "as_printed": "José Luis Gutiérrez Rivas"
+    },
+    {
+     "id": "name:david-fernandez-garcia-valdecasas",
+     "as_printed": "David Fernández García-Valdecasas"
+    },
+    {
+     "id": "name:javier-diaz-alonso-dblphdxhjeg",
+     "as_printed": "Javier Díaz Alonso"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Servosystem control for theatre stage equipment",
+   "session": "Mixed-criticality HW/SW platforms",
+   "people": [
+    {
+     "id": "name:pavel-zemcik-dblpgjxddjc",
+     "as_printed": "Pavel Zemcik"
+    },
+    {
+     "id": "name:jiri-sevcovic",
+     "as_printed": "Jiri Sevcovic"
+    },
+    {
+     "id": "name:pavol-korcek-dblpddxbadgj",
+     "as_printed": "Pavol Korcek"
+    },
+    {
+     "id": "name:michal-kajan-dblpjdxiifg",
+     "as_printed": "Michal Kajan"
+    },
+    {
+     "id": "name:josef-strnadel-dblpaixeiei",
+     "as_printed": "Josef Strnadel"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Certification on aerospace, automotive and automation industries with mixed-criticality",
+   "session": "",
+   "people": [
+    {
+     "id": "name:uwe-kremer",
+     "as_printed": "Uwe Kremer",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Hardware and Software Support for Mixed-Criticality Multicore Systems",
+   "session": "Certification on aerospace, automotive and automation industries with mixed-criticality",
+   "people": [
+    {
+     "id": "name:glenn-farrall-dblpbccxggfc",
+     "as_printed": "Glenn Farrall"
+    },
+    {
+     "id": "name:claus-stellwag-dblpbggxjcbf",
+     "as_printed": "Claus Stellwag"
+    },
+    {
+     "id": "name:jonas-diemer-dblpijxhdfi",
+     "as_printed": "Jonas Diemer"
+    },
+    {
+     "id": "name:rolf-ernst-dblpexrolfernst",
+     "as_printed": "Rolf Ernst"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:008",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "IFCIMA - Incremental Functional Certification on Integrated Modular Avionics (IMA)",
+   "session": "Certification on aerospace, automotive and automation industries with mixed-criticality",
+   "people": [
+    {
+     "id": "name:franck-aime-dblpbgixcgef",
+     "as_printed": "Franck Aimé"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:009",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Impact of multicore platforms in hardware and software certification",
+   "session": "Certification on aerospace, automotive and automation industries with mixed-criticality",
+   "people": [
+    {
+     "id": "name:risto-nevalainen-dblpecxccie",
+     "as_printed": "Risto Nevalainen"
+    },
+    {
+     "id": "name:uwe-kremer",
+     "as_printed": "Uwe Kremer"
+    },
+    {
+     "id": "name:oscar-slotosch-dblpjgxhfh",
+     "as_printed": "Oscar Slotosch"
+    },
+    {
+     "id": "name:dragos-truscan-dblpifxdjhj",
+     "as_printed": "Dragos Truscan"
+    },
+    {
+     "id": "name:vicky-wong-dblphaxgach",
+     "as_printed": "Vicky Wong"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:010",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Keynote 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wicert2013:011",
+   "edition": 1,
+   "year": 2013,
+   "kind": "keynote",
+   "title": "Industrial practice on mixed-criticality engineering and certification in the aerospace industry",
+   "session": "Keynote 2",
+   "people": [
+    {
+     "id": "name:ondrej-kotaba",
+     "as_printed": "Ondrej Kotaba"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:012",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Methods and tools for cost-effective certification of safety critical systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huascar-espinoza-dblpaexejdb",
+     "as_printed": "Huáscar Espinoza",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:013",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Methods and tools for reducing certification costs of mixed-criticality applications on multi-core platforms: the RECOMP approach",
+   "session": "Methods and tools for cost-effective certification of safety critical systems",
+   "people": [
+    {
+     "id": "name:paul-pop-dblpdcxcbaf",
+     "as_printed": "Paul Pop"
+    },
+    {
+     "id": "name:leonidas-tsiopoulos-dblpcfxgigf",
+     "as_printed": "Leonidas Tsiopoulos"
+    },
+    {
+     "id": "name:sebastian-voss-dblpjhxcfa",
+     "as_printed": "Sebastian Voss"
+    },
+    {
+     "id": "name:oscar-slotosch-dblpjgxhfh",
+     "as_printed": "Oscar Slotosch"
+    },
+    {
+     "id": "name:christoph-ficek",
+     "as_printed": "Christoph Ficek"
+    },
+    {
+     "id": "name:ulrik-nyman-dblpiaxeeb",
+     "as_printed": "Ulrik Nyman"
+    },
+    {
+     "id": "name:alejandra-ruiz-dblpcadxjjdb",
+     "as_printed": "Alejandra Ruiz Lopez"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:014",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Towards Model-Driven Engineering for Mixed-Criticality Systems: MultiPARTES Approach",
+   "session": "Methods and tools for cost-effective certification of safety critical systems",
+   "people": [
+    {
+     "id": "name:alejandro-alonso-dblpcbxcdgfyb",
+     "as_printed": "Alejandro Alonso"
+    },
+    {
+     "id": "name:christophe-jouvray-dblphfxfedj",
+     "as_printed": "Christophe Jouvray"
+    },
+    {
+     "id": "name:salvador-trujillo-dblpajxebea",
+     "as_printed": "Salvador Trujillo"
+    },
+    {
+     "id": "name:miguel-a-de-miguel-dblpifxhacd",
+     "as_printed": "Miguel A. de Miguel"
+    },
+    {
+     "id": "name:cyril-grepet-dblpddxedfa",
+     "as_printed": "Cyril Grepet"
+    },
+    {
+     "id": "name:jose-e-simo-dblpgaxidhb",
+     "as_printed": "José E. Simó"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:015",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Multicore In Real-Time Systems - Temporal Isolation Challenges Due To Shared Resources",
+   "session": "Methods and tools for cost-effective certification of safety critical systems",
+   "people": [
+    {
+     "id": "name:ondrej-kotaba",
+     "as_printed": "Ondrej Kotaba"
+    },
+    {
+     "id": "name:michael-paulitsch-dblphjxddif",
+     "as_printed": "Michael Paulitsch"
+    },
+    {
+     "id": "name:stefan-petters-dblpbhxbbagc",
+     "as_printed": "Stefan Petters"
+    },
+    {
+     "id": "name:henrik-theiling-dblpbcxdbjd",
+     "as_printed": "Henrik Theiling"
+    },
+    {
+     "id": "name:jan-nowotsch-dblphfxbbfcd",
+     "as_printed": "Jan Nowotsch"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:016",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Demonstrators and Posters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-brewerton-dblpceixdgdg",
+     "as_printed": "Simon Brewerton",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:017",
+   "edition": 1,
+   "year": 2013,
+   "kind": "poster",
+   "title": "Mixed-Critical Multi-Processor Motor Controller with Capabilities for Runtime Update of Software",
+   "session": "Demonstrators and Posters",
+   "people": [
+    {
+     "id": "name:simon-holmbacka-dblpcdxbaded",
+     "as_printed": "Simon Holmbacka"
+    },
+    {
+     "id": "name:jose-luis-gutierrez-rivas-dblpbdbxddfe",
+     "as_printed": "José Luis Gutiérrez Rivas"
+    },
+    {
+     "id": "name:miguel-mendez",
+     "as_printed": "Miguel Méndez"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:018",
+   "edition": 1,
+   "year": 2013,
+   "kind": "poster",
+   "title": "RECOMP Demonstration of Mixed-Criticality Approach",
+   "session": "Demonstrators and Posters",
+   "people": [
+    {
+     "id": "name:claus-stellwag-dblpbggxjcbf",
+     "as_printed": "Claus Stellwag"
+    },
+    {
+     "id": "name:natalia-willey",
+     "as_printed": "Natalia Willey"
+    },
+    {
+     "id": "name:swapnil-gandhi-dblpcggxgbaj",
+     "as_printed": "Swapnil Gandhi"
+    },
+    {
+     "id": "name:thorsten-rosenthal",
+     "as_printed": "Thorsten Rosenthal"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:019",
+   "edition": 1,
+   "year": 2013,
+   "kind": "poster",
+   "title": "Emergency Shutdown System Demonstrator",
+   "session": "Demonstrators and Posters",
+   "people": [
+    {
+     "id": "name:anton-hattendorf-dblpiexifhe",
+     "as_printed": "Anton Hattendorf"
+    },
+    {
+     "id": "name:sebastian-voss-dblpjhxcfa",
+     "as_printed": "Sebastian Voss"
+    }
+   ]
+  },
+  {
+   "id": "wicert2013:020",
+   "edition": 1,
+   "year": 2013,
+   "kind": "poster",
+   "title": "Tools for Compliance Management and Compositional Safety Assurance",
+   "session": "Demonstrators and Posters",
+   "people": [
+    {
+     "id": "name:alejandra-ruiz-dblpcadxjjdb",
+     "as_printed": "Alejandra Ruiz"
+    },
+    {
+     "id": "name:huascar-espinoza-dblpaexejdb",
+     "as_printed": "Huáscar Espinoza"
+    }
+   ]
+  }
+ ]
+}

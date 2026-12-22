@@ -1,0 +1,4428 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "axc",
+  "short": "AxC",
+  "name": "Workshop on Approximate Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AxC_atlas",
+  "site": "https://atlas-science.github.io/AxC_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2015,
+   "dates": "October 15-16, 2015",
+   "place": "Paderborn, Germany",
+   "web": "https://approximate.uni-paderborn.de/2015",
+   "programme": false
+  },
+  {
+   "n": 2,
+   "year": 2016,
+   "dates": "October 6, 2016",
+   "place": "Pittsburgh, PA, USA",
+   "web": "https://approximate.uni-paderborn.de",
+   "programme": true,
+   "host": "esweek"
+  },
+  {
+   "n": 3,
+   "year": 2018,
+   "dates": "May 31 - June 1, 2018",
+   "place": "Bremen, Germany",
+   "web": "https://www.lirmm.fr/axc18",
+   "programme": true,
+   "host": "ets"
+  },
+  {
+   "n": 4,
+   "year": 2019,
+   "dates": "March 29, 2019",
+   "place": "Florence, Italy",
+   "web": "https://date19.date-conference.com/conference/workshop-w05",
+   "programme": true,
+   "host": "date"
+  },
+  {
+   "n": 5,
+   "year": 2020,
+   "dates": "",
+   "place": "online",
+   "web": "",
+   "programme": false
+  },
+  {
+   "n": 6,
+   "year": 2021,
+   "dates": "November 4, 2021",
+   "place": "online",
+   "web": "",
+   "programme": true,
+   "host": "iccad"
+  },
+  {
+   "n": 7,
+   "year": 2022,
+   "dates": "July 10, 2022",
+   "place": "San Francisco, CA, USA",
+   "web": "https://www.iti.uni-stuttgart.de/en/chairs/ca/axc22",
+   "programme": true,
+   "host": "dac"
+  },
+  {
+   "n": 8,
+   "year": 2023,
+   "dates": "June 27, 2023",
+   "place": "Porto, Portugal",
+   "web": "https://www.iti.uni-stuttgart.de/en/chairs/ca/axc23",
+   "programme": true,
+   "host": "dsn"
+  },
+  {
+   "n": 9,
+   "year": 2024,
+   "dates": "October 31, 2024",
+   "place": "Newark, NJ, USA",
+   "web": "https://www.axc2024.ecaslab.org/",
+   "programme": false,
+   "host": "iccad"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alberto-bosio-dblpgcxbead",
+   "name": "Alberto Bosio",
+   "aliases": [],
+   "dblp": [
+    "62/1403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcello-traiola-dblpbjbxgigg",
+   "name": "Marcello Traiola",
+   "aliases": [],
+   "dblp": [
+    "191/6866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-barbareschi-dblpbdexbabj",
+   "name": "Mario Barbareschi",
+   "aliases": [],
+   "dblp": [
+    "134/1019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hans-joachim-wunderlich-dblpacxbcjh",
+   "name": "Hans-Joachim Wunderlich",
+   "aliases": [],
+   "dblp": [
+    "02/1297"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-savino-dblphdxhgie",
+   "name": "Alessandro Savino",
+   "aliases": [],
+   "dblp": [
+    "73/7684"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnaud-virazel-dblpegxgifd",
+   "name": "Arnaud Virazel",
+   "aliases": [],
+   "dblp": [
+    "46/6853"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-girard-dblpeixgbbdyb",
+   "name": "Patrick Girard",
+   "aliases": [],
+   "dblp": [
+    "48/6113-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-di-carlo-dblphixbbgj",
+   "name": "Stefano Di Carlo",
+   "aliases": [],
+   "dblp": [
+    "78/1169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorge-castro-godinez-dblpcbixbcae",
+   "name": "Jorge Castro-Godínez",
+   "aliases": [],
+   "dblp": [
+    "218/1204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-platzner-dblpgixdhci",
+   "name": "Marco Platzner",
+   "aliases": [],
+   "dblp": [
+    "68/3728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nima-taherinejad-dblpedxhcjb",
+   "name": "Nima TaheriNejad",
+   "aliases": [],
+   "dblp": [
+    "43/7291"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bastien-deveautour-dblpbidxfaha",
+   "name": "Bastien Deveautour",
+   "aliases": [],
+   "dblp": [
+    "183/5070"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristina-meinhardt-dblpdixbbbg",
+   "name": "Cristina Meinhardt",
+   "aliases": [],
+   "dblp": [
+    "38/1116"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ernesto-sanchez-dblpsxernestosanchez",
+   "name": "Ernesto Sánchez",
+   "aliases": [],
+   "dblp": [
+    "s/ErnestoSanchez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-neugebauer-dblpbjjxihaf",
+   "name": "Florian Neugebauer",
+   "aliases": [],
+   "dblp": [
+    "199/8705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-a-constantinides-dblpdixbjgg",
+   "name": "George A. Constantinides",
+   "aliases": [],
+   "dblp": [
+    "38/1966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hassan-ghasemzadeh-mohammadi-dblpgcxgacdyc",
+   "name": "Hassan Ghasemzadeh Mohammadi",
+   "aliases": [],
+   "dblp": [
+    "62/6023-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-o-connor-dblpaexbcji",
+   "name": "Ian O'Connor",
+   "aliases": [],
+   "dblp": [
+    "04/1298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilaria-scarabottolo-dblpcbixbbgi",
+   "name": "Ilaria Scarabottolo",
+   "aliases": [],
+   "dblp": [
+    "218/1168"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilia-polian-dblpjexeffc",
+   "name": "Ilia Polian",
+   "aliases": [],
+   "dblp": [
+    "94/4552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-p-hayes-dblpjcxcgci",
+   "name": "John P. Hayes",
+   "aliases": [],
+   "dblp": [
+    "92/2628"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-pozzi-dblppxlaurapozzi",
+   "name": "Laura Pozzi",
+   "aliases": [],
+   "dblp": [
+    "p/LauraPozzi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linus-witschen-dblpbhfxegde",
+   "name": "Linus Witschen",
+   "aliases": [],
+   "dblp": [
+    "175/4634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mateus-grellert-dblpcjxjifa",
+   "name": "Mateus Grellert",
+   "aliases": [],
+   "dblp": [
+    "29/9850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:morteza-rezaalipour-dblpccdxjeba",
+   "name": "Morteza Rezaalipour",
+   "aliases": [],
+   "dblp": [
+    "223/9410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salvatore-barone-dblpcedxbbcj",
+   "name": "Salvatore Barone",
+   "aliases": [],
+   "dblp": [
+    "243/1129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wilson-javier-perez-holguin-dblphixchf",
+   "name": "Wilson-Javier Pérez-Holguín",
+   "aliases": [],
+   "dblp": [
+    "78/275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandra-kourfali-dblpbfjxceij",
+   "name": "Alexandra Kourfali",
+   "aliases": [],
+   "dblp": [
+    "159/2489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-abdullah-hanif-dblpbjbxcefb",
+   "name": "Muhammad Abdullah Hanif",
+   "aliases": [],
+   "dblp": [
+    "191/2451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-shafique-dblpsxmuhammadshafique",
+   "name": "Muhammad Shafique",
+   "aliases": [],
+   "dblp": [
+    "s/MuhammadShafique"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-sentieys-dblpcixeabe",
+   "name": "Olivier Sentieys",
+   "aliases": [],
+   "dblp": [
+    "28/4014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zdenek-vasicek-dblpahxbgab",
+   "name": "Zdenek Vasícek",
+   "aliases": [],
+   "dblp": [
+    "07/1601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmad-sadigh-baroughi-dblpdfaxcabc",
+   "name": "Ahmad Sadigh Baroughi",
+   "aliases": [],
+   "dblp": [
+    "350/2012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-garcia-ortiz-dblpiaxddie",
+   "name": "Alberto García-Ortiz",
+   "aliases": [],
+   "dblp": [
+    "80/3384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-moriconi-dblpdebxfjhc",
+   "name": "Alberto Moriconi",
+   "aliases": [],
+   "dblp": [
+    "341/5972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-scholl-dblpbcdxhjha",
+   "name": "Alexander Schöll",
+   "aliases": [],
+   "dblp": [
+    "123/7970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-piri-dblpdccxjjbh",
+   "name": "Ali Piri",
+   "aliases": [],
+   "dblp": [
+    "322/9917"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-skaf-dblpjaxeacc",
+   "name": "Ali Skaf",
+   "aliases": [],
+   "dblp": [
+    "90/4022"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-yazdanbakhsh-dblpeexihef",
+   "name": "Amir Yazdanbakhsh",
+   "aliases": [],
+   "dblp": [
+    "44/8745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anca-molnos-dblpfjxdbei",
+   "name": "Anca Molnos",
+   "aliases": [],
+   "dblp": [
+    "59/3148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-guntoro-dblpjfxgdjd",
+   "name": "Andre Guntoro",
+   "aliases": [],
+   "dblp": [
+    "95/6393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-becher-dblpbfdxagfa",
+   "name": "Andreas Becher",
+   "aliases": [],
+   "dblp": [
+    "153/0650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-gerstlauer-dblpjgxcjfb",
+   "name": "Andreas Gerstlauer",
+   "aliases": [],
+   "dblp": [
+    "96/2951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankit-mondal-dblpcaaxcagd",
+   "name": "Ankit Mondal",
+   "aliases": [],
+   "dblp": [
+    "200/2063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankur-srivastava-dblpidxbgjf",
+   "name": "Ankur Srivastava",
+   "aliases": [],
+   "dblp": [
+    "83/1695"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonino-mazzeo-dblpegxca",
+   "name": "Antonino Mazzeo",
+   "aliases": [],
+   "dblp": [
+    "46/20"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ardalan-najafi-dblpbejxaecd",
+   "name": "Ardalan Najafi",
+   "aliases": [],
+   "dblp": [
+    "149/0423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-ruder",
+   "name": "Arthur Ruder",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:athanasios-papadimitriou-dblpbeexegcf",
+   "name": "Athanasios Papadimitriou",
+   "aliases": [],
+   "dblp": [
+    "144/4625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:augusto-berndt",
+   "name": "Augusto Berndt",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brunno-a-abreu-dblpcbaxbdfh",
+   "name": "Brunno A. Abreu",
+   "aliases": [],
+   "dblp": [
+    "210/1357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlo-sansone-dblpjaxfdhh",
+   "name": "Carlo Sansone",
+   "aliases": [],
+   "dblp": [
+    "90/5377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cecilia-hoffler",
+   "name": "Cecilia Höffler",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chang-min-yang-dblpbgixdihb",
+   "name": "Chang-Min Yang",
+   "aliases": [],
+   "dblp": [
+    "168/3871"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-ru-chen-dblpcbdxfagb",
+   "name": "Chao-Ru Chen",
+   "aliases": [],
+   "dblp": [
+    "213/5061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chi-hsuan-ho-dblpbdixcedc",
+   "name": "Chi-Hsuan Ho",
+   "aliases": [],
+   "dblp": [
+    "138/2432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chi-sheng-shih-dblpgdxbebe",
+   "name": "Chi-Sheng Shih",
+   "aliases": [],
+   "dblp": [
+    "63/1414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:choungki-song-dblpgixbbbia",
+   "name": "Choungki Song",
+   "aliases": [],
+   "dblp": [
+    "68/11180"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-fabre-dblpijxehea",
+   "name": "Christian Fabre",
+   "aliases": [],
+   "dblp": [
+    "89/4740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-plessl-dblphgxfjdi",
+   "name": "Christian Plessl",
+   "aliases": [],
+   "dblp": [
+    "76/5938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-schorn-dblpbjaxhcaj",
+   "name": "Christoph Schorn",
+   "aliases": [],
+   "dblp": [
+    "190/7209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-yo-lin",
+   "name": "Chun-Yo Lin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claus-braun-dblphfxiddh",
+   "name": "Claus Braun",
+   "aliases": [],
+   "dblp": [
+    "75/8337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-grosse-dblpgixhfi",
+   "name": "Daniel Große",
+   "aliases": [],
+   "dblp": [
+    "68/758"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-oliveira-dblpbcbxbjdc",
+   "name": "Daniel Oliveira",
+   "aliases": [],
+   "dblp": [
+    "121/1932"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-novo-dblpihxedfa",
+   "name": "David Novo",
+   "aliases": [],
+   "dblp": [
+    "87/4350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-patti-dblpjhxfij",
+   "name": "Davide Patti",
+   "aliases": [],
+   "dblp": [
+    "97/589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitrios-soudris-dblpsxdimitriossoudris",
+   "name": "Dimitrios Soudris",
+   "aliases": [],
+   "dblp": [
+    "s/DimitriosSoudris"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:domenico-amelino-dblpbihxjjfa",
+   "name": "Domenico Amelino",
+   "aliases": [],
+   "dblp": [
+    "187/9950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominik-stoffel-dblpjfxcdid",
+   "name": "Dominik Stoffel",
+   "aliases": [],
+   "dblp": [
+    "95/2383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduardo-a-c-da-costa-dblpdjxefb",
+   "name": "Eduardo A. C. da Costa",
+   "aliases": [],
+   "dblp": [
+    "39/451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etienne-dupuis-dblpcgfxifhf",
+   "name": "Etienne Dupuis",
+   "aliases": [],
+   "dblp": [
+    "265/8575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felipe-m-g-franca-dblpfxfelipemaiagalvaofranca",
+   "name": "Felipe M. G. França",
+   "aliases": [],
+   "dblp": [
+    "f/FelipeMaiaGalvaoFranca"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fernanda-lima-kastensmidt-dblplxfgdlimakastensmidt",
+   "name": "Fernanda Lima Kastensmidt",
+   "aliases": [],
+   "dblp": [
+    "l/FGdLimaKastensmidt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fernando-fernandes-dos-santos-dblpafxfaccyb",
+   "name": "Fernando Fernandes dos Santos",
+   "aliases": [],
+   "dblp": [
+    "05/5022-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-paillard-dblpdfxbfea",
+   "name": "Gabriel Paillard",
+   "aliases": [],
+   "dblp": [
+    "35/1540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gennaro-severino-rodrigues-dblpbiaxgjda",
+   "name": "Gennaro Severino Rodrigues",
+   "aliases": [],
+   "dblp": [
+    "180/6930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-zervakis-dblpbdfxaaai",
+   "name": "Georgios Zervakis",
+   "aliases": [],
+   "dblp": [
+    "135/0008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerd-ascheid-dblpacxfddg",
+   "name": "Gerd Ascheid",
+   "aliases": [],
+   "dblp": [
+    "02/5336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gianluca-palermo-dblpihxfgf",
+   "name": "Gianluca Palermo",
+   "aliases": [],
+   "dblp": [
+    "87/565"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-ascia-dblpcdxdfh",
+   "name": "Giuseppe Ascia",
+   "aliases": [],
+   "dblp": [
+    "23/357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:graziano-pravadelli-dblpiexcaeh",
+   "name": "Graziano Pravadelli",
+   "aliases": [],
+   "dblp": [
+    "84/2047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guilherme-paim-dblpbhaxbece",
+   "name": "Guilherme Paim",
+   "aliases": [],
+   "dblp": [
+    "170/1424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillermo-paya-vaya-dblpgexbfea",
+   "name": "Guillermo Payá-Vayá",
+   "aliases": [],
+   "dblp": [
+    "64/1540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hadi-esmaeilzadeh-dblpaaxiaj",
+   "name": "Hadi Esmaeilzadeh",
+   "aliases": [],
+   "dblp": [
+    "00/809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hadi-shahriar-shahhoseini-dblpcaxggbe",
+   "name": "Hadi Shahriar Shahhoseini",
+   "aliases": [],
+   "dblp": [
+    "20/6614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanieh-jafarzadeh-dblpdccxdefa",
+   "name": "Hanieh Jafarzadeh",
+   "aliases": [],
+   "dblp": [
+    "322/3450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hokchhay-tann-dblpbidxgcac",
+   "name": "Hokchhay Tann",
+   "aliases": [],
+   "dblp": [
+    "183/6202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:imran-wali-dblpbffxgbbc",
+   "name": "Imran Wali",
+   "aliases": [],
+   "dblp": [
+    "155/6112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-tsounis-dblpcehxaceb",
+   "name": "Ioannis Tsounis",
+   "aliases": [],
+   "dblp": [
+    "247/0241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isac-de-souza-campos-dblpciaxddig",
+   "name": "Isac de Souza Campos",
+   "aliases": [],
+   "dblp": [
+    "280/3386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ismael-seidel-dblpbdfxfbdh",
+   "name": "Ismael Seidel",
+   "aliases": [],
+   "dblp": [
+    "135/5137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-sacks-dblpcaixiidh",
+   "name": "Jacob Sacks",
+   "aliases": [],
+   "dblp": [
+    "208/8837"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jochen-rust-dblpbbgxbhga",
+   "name": "Jochen Rust",
+   "aliases": [],
+   "dblp": [
+    "116/1760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-jose-dblpbcdxhaec",
+   "name": "John Jose",
+   "aliases": [],
+   "dblp": [
+    "123/7042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonata-tyska-carvalho-dblpbjbxhchd",
+   "name": "Jonata Tyska Carvalho",
+   "aliases": [],
+   "dblp": [
+    "191/7273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorge-echavarria-dblpbfjxceii",
+   "name": "Jorge Echavarria",
+   "aliases": [],
+   "dblp": [
+    "159/2488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-luis-guntzel-dblpaexdcih",
+   "name": "José Luís Güntzel",
+   "aliases": [],
+   "dblp": [
+    "04/3287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jurgen-teich-dblptxjurgenteich",
+   "name": "Jürgen Teich",
+   "aliases": [],
+   "dblp": [
+    "t/JurgenTeich"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katja-schutz-dblpcdexbedf",
+   "name": "Katja Schütz",
+   "aliases": [],
+   "dblp": [
+    "234/1435"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ke-chen-dblpehxgfcjybi",
+   "name": "Ke Chen",
+   "aliases": [],
+   "dblp": [
+    "47/6529-18"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiamal-z-pekmestzi-dblpadxbfhh",
+   "name": "Kiamal Z. Pekmestzi",
+   "aliases": [],
+   "dblp": [
+    "03/1577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-fesquet-dblpghxdced",
+   "name": "Laurent Fesquet",
+   "aliases": [],
+   "dblp": [
+    "67/3243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-bandeira-soares-dblpbgaxafgc",
+   "name": "Leonardo Bandeira Soares",
+   "aliases": [],
+   "dblp": [
+    "160/0562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lizy-k-john-dblpjxlizykurianjohn",
+   "name": "Lizy K. John",
+   "aliases": [],
+   "dblp": [
+    "j/LizyKurianJohn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lorenzo-ferretti-dblpbifxhcea",
+   "name": "Lorenzo Ferretti",
+   "aliases": [],
+   "dblp": [
+    "185/7240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-g-leon-vega-dblpcfixebje",
+   "name": "Luis G. León-Vega",
+   "aliases": [],
+   "dblp": [
+    "258/4194"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-sekanina-dblpejxfijg",
+   "name": "Lukás Sekanina",
+   "aliases": [],
+   "dblp": [
+    "49/5896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-ammar-ben-khadra-dblpbecxhieh",
+   "name": "M. Ammar Ben Khadra",
+   "aliases": [],
+   "dblp": [
+    "142/7847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcio-monteiro-dblpjcxhiia",
+   "name": "Marcio Monteiro",
+   "aliases": [],
+   "dblp": [
+    "92/7880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-biasion-dblpdfexegce",
+   "name": "Marco Biasion",
+   "aliases": [],
+   "dblp": [
+    "354/4624"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-artmann-dblpceaxjcha",
+   "name": "Matthias Artmann",
+   "aliases": [],
+   "dblp": [
+    "240/9270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-roth-dblphcxijcd",
+   "name": "Matthias Roth",
+   "aliases": [],
+   "dblp": [
+    "72/8923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maurizio-palesi-dblpefxbacf",
+   "name": "Maurizio Palesi",
+   "aliases": [],
+   "dblp": [
+    "45/1025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-lass-dblpbjcxdegj",
+   "name": "Michael Lass",
+   "aliases": [],
+   "dblp": [
+    "192/3469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michele-portolan-dblpaaxfje",
+   "name": "Michele Portolan",
+   "aliases": [],
+   "dblp": [
+    "00/594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihalis-psarakis-dblpiaxbdic",
+   "name": "Mihalis Psarakis",
+   "aliases": [],
+   "dblp": [
+    "80/1382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-reza-reshadinezhad-dblpiixbbchg",
+   "name": "Mohammad Reza Reshadinezhad",
+   "aliases": [],
+   "dblp": [
+    "88/11276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mona-ezzadeen-dblpcedxbbdc",
+   "name": "Mona Ezzadeen",
+   "aliases": [],
+   "dblp": [
+    "243/1132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moreno-bragaglio-dblpcifxeach",
+   "name": "Moreno Bragaglio",
+   "aliases": [],
+   "dblp": [
+    "285/4027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moritz-weissbrich-dblpcajxdahd",
+   "name": "Moritz Weißbrich",
+   "aliases": [],
+   "dblp": [
+    "209/3073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mounir-benabdenbi-dblpdixgdjh",
+   "name": "Mounir Benabdenbi",
+   "aliases": [],
+   "dblp": [
+    "38/6397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-awais-dblpiaxdgdjyj",
+   "name": "Muhammad Awais",
+   "aliases": [],
+   "dblp": [
+    "80/3639-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nam-sung-kim-dblpbixbeac",
+   "name": "Nam Sung Kim",
+   "aliases": [],
+   "dblp": [
+    "18/1402"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalia-lylina-dblpcebxajdc",
+   "name": "Natalia Lylina",
+   "aliases": [],
+   "dblp": [
+    "241/0932"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-mazzocca-dblpcexcjbg",
+   "name": "Nicola Mazzocca",
+   "aliases": [],
+   "dblp": [
+    "24/2916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-gonthier-dblpccixgjhg",
+   "name": "Nicolas Gonthier",
+   "aliases": [],
+   "dblp": [
+    "228/6976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pao-chien-li",
+   "name": "Pao-Chien Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-bernardi-dblpgbxhiyc",
+   "name": "Paolo Bernardi",
+   "aliases": [],
+   "dblp": [
+    "61/78-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-rech-dblpgexfdea",
+   "name": "Paolo Rech",
+   "aliases": [],
+   "dblp": [
+    "64/5340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paulo-f-flores-dblpeaxgbbg",
+   "name": "Paulo F. Flores",
+   "aliases": [],
+   "dblp": [
+    "40/6116"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-t-l-pereira-dblpcfhxfcjd",
+   "name": "Pedro T. L. Pereira",
+   "aliases": [],
+   "dblp": [
+    "257/5293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pei-kuei-tsung-dblpddxbeee",
+   "name": "Pei-Kuei Tsung",
+   "aliases": [],
+   "dblp": [
+    "33/1444"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peipei-yin-dblphaxgfbg",
+   "name": "Peipei Yin",
+   "aliases": [],
+   "dblp": [
+    "70/6516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pejman-lotfi-kamran-dblpejxeieh",
+   "name": "Pejman Lotfi-Kamran",
+   "aliases": [],
+   "dblp": [
+    "49/4847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pengfei-huang-dblpifxgeha",
+   "name": "Pengfei Huang",
+   "aliases": [],
+   "dblp": [
+    "85/6470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-d-duben-dblpdjxbaiea",
+   "name": "Peter D. Düben",
+   "aliases": [],
+   "dblp": [
+    "39/10840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-iris-bahar-dblpgixdici",
+   "name": "R. Iris Bahar",
+   "aliases": [],
+   "dblp": [
+    "68/3828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-rocco-dblpcjbxefge",
+   "name": "Roberto Rocco",
+   "aliases": [],
+   "dblp": [
+    "291/4564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+   "name": "Rolf Drechsler",
+   "aliases": [],
+   "dblp": [
+    "d/RolfDrechsler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roy-ju-dblpjxroydzchingju",
+   "name": "Roy Ju",
+   "aliases": [],
+   "dblp": [
+    "j/RoyDzChingJu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rubens-almeida",
+   "name": "Rubens Almeida",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-mello",
+   "name": "Rui Mello Junior",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:regis-leveugle-dblpafxcgjg",
+   "name": "Régis Leveugle",
+   "aliases": [],
+   "dblp": [
+    "05/2696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salvatore-monteleone-dblpbbjxjffg",
+   "name": "Salvatore Monteleone",
+   "aliases": [],
+   "dblp": [
+    "119/9556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salvatore-pappalardo-dblpbhexjjjj",
+   "name": "Salvatore Pappalardo",
+   "aliases": [],
+   "dblp": [
+    "174/9999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saman-frohlich-dblpcacxhgia",
+   "name": "Saman Fröhlich",
+   "aliases": [],
+   "dblp": [
+    "202/7680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuele-germiniani-dblpcifxeaci",
+   "name": "Samuele Germiniani",
+   "aliases": [],
+   "dblp": [
+    "285/4028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuele-mori-dblpdddxhhda",
+   "name": "Samuele Mori",
+   "aliases": [],
+   "dblp": [
+    "333/7730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seogoo-lee-dblpbdhxjcfg",
+   "name": "Seogoo Lee",
+   "aliases": [],
+   "dblp": [
+    "137/9256"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sepide-saeedi-dblpdccxjgdh",
+   "name": "Sepide Saeedi",
+   "aliases": [],
+   "dblp": [
+    "322/9637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-bampi-dblpiexfgjd",
+   "name": "Sergio Bampi",
+   "aliases": [],
+   "dblp": [
+    "84/5693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seyed-erfan-fatemieh-dblpcjexicjb",
+   "name": "Seyed Erfan Fatemieh",
+   "aliases": [],
+   "dblp": [
+    "294/8291"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shang-en-chan-dblpcccxfecd",
+   "name": "Shang-En Chan",
+   "aliases": [],
+   "dblp": [
+    "222/5423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sherief-reda-dblpbbxgfci",
+   "name": "Sherief Reda",
+   "aliases": [],
+   "dblp": [
+    "11/6528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siyuan-liang-dblpcafxihghyc",
+   "name": "Siyuan Liang",
+   "aliases": [],
+   "dblp": [
+    "205/8767-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soheil-hashemi-dblpbhaxabbd",
+   "name": "Soheil Hashemi",
+   "aliases": [],
+   "dblp": [
+    "170/0113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somayeh-sadeghi-kohan-dblpeixbbaha",
+   "name": "Somayeh Sadeghi Kohan",
+   "aliases": [],
+   "dblp": [
+    "48/11070"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sotirios-xydis-dblpbjxbdch",
+   "name": "Sotirios Xydis",
+   "aliases": [],
+   "dblp": [
+    "19/1327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-holst-dblpfixdfae",
+   "name": "Stefan Holst",
+   "aliases": [],
+   "dblp": [
+    "58/3504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-huemer",
+   "name": "Stefan Huemer",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-wildermann-dblpcexfecc",
+   "name": "Stefan Wildermann",
+   "aliases": [],
+   "dblp": [
+    "24/5422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-marrone-dblpaixggagyc",
+   "name": "Stefano Marrone",
+   "aliases": [],
+   "dblp": [
+    "08/6606-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steffen-paul-dblpfhxdej",
+   "name": "Steffen Paul",
+   "aliases": [],
+   "dblp": [
+    "57/349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-jeffress-dblpbhfxcejf",
+   "name": "Stephen Jeffress",
+   "aliases": [],
+   "dblp": [
+    "175/2495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sybille-hellebrand-dblpjdxfhjj",
+   "name": "Sybille Hellebrand",
+   "aliases": [],
+   "dblp": [
+    "93/5799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-d-kuhne-dblpbgjxdbbd",
+   "name": "Thomas D. Kühne",
+   "aliases": [],
+   "dblp": [
+    "169/3113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-n-palmer-dblpabxjehe",
+   "name": "Tim N. Palmer",
+   "aliases": [],
+   "dblp": [
+    "01/9474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-gemmeke-dblpfcxbacb",
+   "name": "Tobias Gemmeke",
+   "aliases": [],
+   "dblp": [
+    "52/1021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-wiersema-dblpgaxbadbj",
+   "name": "Tobias Wiersema",
+   "aliases": [],
+   "dblp": [
+    "60/10319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomofumi-yuki-dblpbexiacf",
+   "name": "Tomofumi Yuki",
+   "aliases": [],
+   "dblp": [
+    "14/8025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tong-yu-hsieh-dblpfbxdhfe",
+   "name": "Tong-Yu Hsieh",
+   "aliases": [],
+   "dblp": [
+    "51/3754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:van-phu-ha-dblpcgixbfic",
+   "name": "Van-Phu Ha",
+   "aliases": [],
+   "dblp": [
+    "268/1582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasileios-tsoutsouras-dblpbjxjiah",
+   "name": "Vasileios Tsoutsouras",
+   "aliases": [],
+   "dblp": [
+    "19/9807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-pouget-dblpghxbfce",
+   "name": "Vincent Pouget",
+   "aliases": [],
+   "dblp": [
+    "67/1524"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-catania-dblpbcxfcj",
+   "name": "Vincenzo Catania",
+   "aliases": [],
+   "dblp": [
+    "12/529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-vekariya-dblpdfexedee",
+   "name": "Vivek Vekariya",
+   "aliases": [],
+   "dblp": [
+    "354/4344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vojtech-mrazek-dblpbfhxbdha",
+   "name": "Vojtech Mrazek",
+   "aliases": [],
+   "dblp": [
+    "157/1370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weiqiang-liu-dblpadxcaijyb",
+   "name": "Weiqiang Liu",
+   "aliases": [],
+   "dblp": [
+    "03/2089-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfgang-kunz-dblpgjxehde",
+   "name": "Wolfgang Kunz",
+   "aliases": [],
+   "dblp": [
+    "69/4734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-fan-dblpihxdacbyc",
+   "name": "Xin Fan",
+   "aliases": [],
+   "dblp": [
+    "87/3021-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yves-durand-dblpchxfjja",
+   "name": "Yves Durand",
+   "aliases": [],
+   "dblp": [
+    "27/5990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorg-henkel-dblphxjorghenkel",
+   "name": "Jörg Henkel",
+   "aliases": [],
+   "dblp": [
+    "h/JorgHenkel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alessandro-cilardo-dblpbixcjfb",
+   "name": "Alessandro Cilardo",
+   "aliases": [],
+   "dblp": [
+    "18/2951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anand-raghunathan-dblphexdheh",
+   "name": "Anand Raghunathan",
+   "aliases": [],
+   "dblp": [
+    "74/3747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-burg-dblpgjxjfeh",
+   "name": "Andreas Burg",
+   "aliases": [],
+   "dblp": [
+    "69/9547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:annachiara-ruospo-dblpcdgxdddh",
+   "name": "Annachiara Ruospo",
+   "aliases": [],
+   "dblp": [
+    "236/3337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-carrion-schafer-dblpjcxdajb",
+   "name": "Benjamin Carrión Schäfer",
+   "aliases": [],
+   "dblp": [
+    "92/3091"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cecilia-de-la-parra-dblpcgixcdfd",
+   "name": "Cecilia De la Parra",
+   "aliases": [],
+   "dblp": [
+    "268/2353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cristiano-malossi-dblpejxjhfc",
+   "name": "Cristiano Malossi",
+   "aliases": [],
+   "dblp": [
+    "49/9752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eva-darulova-dblphfxbadcc",
+   "name": "Eva Darulova",
+   "aliases": [],
+   "dblp": [
+    "75/10322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jari-nurmi-dblpdgxgfcj",
+   "name": "Jari Nurmi",
+   "aliases": [],
+   "dblp": [
+    "36/6529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kaushik-roy-dblprxkaushikroy",
+   "name": "Kaushik Roy",
+   "aliases": [],
+   "dblp": [
+    "r/KaushikRoy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lara-dolecek-dblpdfxdgja",
+   "name": "Lara Dolecek",
+   "aliases": [],
+   "dblp": [
+    "35/3690"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steve-dai-dblpiaxbadjh",
+   "name": "Steve Dai",
+   "aliases": [],
+   "dblp": [
+    "80/10397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:weiqiang-liu",
+   "name": "Weiqiang Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "axc2016:000",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Opening and Keynote",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hans-joachim-wunderlich-dblpacxbcjh",
+     "as_printed": "Hans-Joachim Wunderlich",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:001",
+   "edition": 2,
+   "year": 2016,
+   "kind": "keynote",
+   "title": "Approximate Computing: Ready for Prime Time?",
+   "session": "Opening and Keynote",
+   "people": [
+    {
+     "id": "name:anand-raghunathan-dblphexdheh",
+     "as_printed": "Anand Raghunathan"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:002",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Posters",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2016:003",
+   "edition": 2,
+   "year": 2016,
+   "kind": "poster",
+   "title": "Approximate Computing: Facing The Control Flow",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:m-ammar-ben-khadra-dblpbecxhieh",
+     "as_printed": "M. Ammar Ben Khadra"
+    },
+    {
+     "id": "name:dominik-stoffel-dblpjfxcdid",
+     "as_printed": "Dominik Stoffel"
+    },
+    {
+     "id": "name:wolfgang-kunz-dblpgjxehde",
+     "as_printed": "Wolfgang Kunz"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:004",
+   "edition": 2,
+   "year": 2016,
+   "kind": "poster",
+   "title": "Towards Approximate Computing Applications by Employing Mutation Code Approach",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:mario-barbareschi-dblpbdexbabj",
+     "as_printed": "Mario Barbareschi"
+    },
+    {
+     "id": "name:domenico-amelino-dblpbihxjjfa",
+     "as_printed": "Domenico Amelino"
+    },
+    {
+     "id": "name:antonino-mazzeo-dblpegxca",
+     "as_printed": "Antonino Mazzeo"
+    },
+    {
+     "id": "name:alberto-bosio-dblpgcxbead",
+     "as_printed": "Alberto Bosio"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:005",
+   "edition": 2,
+   "year": 2016,
+   "kind": "poster",
+   "title": "The Gamma multiset rewriting paradigm: a parallel approximate computing framework",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:gabriel-paillard-dblpdfxbfea",
+     "as_printed": "Gabriel Paillard"
+    },
+    {
+     "id": "name:rubens-almeida",
+     "as_printed": "Rubens Almeida"
+    },
+    {
+     "id": "name:rui-mello",
+     "as_printed": "Rui Mello Junior"
+    },
+    {
+     "id": "name:felipe-m-g-franca-dblpfxfelipemaiagalvaofranca",
+     "as_printed": "Felipe M. G. França"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:006",
+   "edition": 2,
+   "year": 2016,
+   "kind": "poster",
+   "title": "Data Driven Optimizations for MTJ based Stochastic Computing",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:ankit-mondal-dblpcaaxcagd",
+     "as_printed": "Ankit Mondal"
+    },
+    {
+     "id": "name:ankur-srivastava-dblpidxbgjf",
+     "as_printed": "Ankur Srivastava"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:007",
+   "edition": 2,
+   "year": 2016,
+   "kind": "poster",
+   "title": "Weather and Climate Simulations with Approximate Computing",
+   "session": "Posters",
+   "people": [
+    {
+     "id": "name:stephen-jeffress-dblpbhfxcejf",
+     "as_printed": "Stephen Jeffress"
+    },
+    {
+     "id": "name:tim-n-palmer-dblpabxjehe",
+     "as_printed": "Tim N. Palmer"
+    },
+    {
+     "id": "name:peter-d-duben-dblpdjxbaiea",
+     "as_printed": "Peter D. Düben"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:008",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 1: Multi-Level Design and Test",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jorg-henkel-dblphxjorghenkel",
+     "as_printed": "Jörg Henkel",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:009",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Data Dependent Loop Approximation Technique in High-Level Synthesis",
+   "session": "Session 1: Multi-Level Design and Test",
+   "people": [
+    {
+     "id": "name:seogoo-lee-dblpbdhxjcfg",
+     "as_printed": "Seogoo Lee"
+    },
+    {
+     "id": "name:lizy-k-john-dblpjxlizykurianjohn",
+     "as_printed": "Lizy K. John"
+    },
+    {
+     "id": "name:andreas-gerstlauer-dblpjgxcjfb",
+     "as_printed": "Andreas Gerstlauer"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:010",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Multi-Level Approximation for Inexact Accelerator Synthesis Under Voltage Island Constraints",
+   "session": "Session 1: Multi-Level Design and Test",
+   "people": [
+    {
+     "id": "name:georgios-zervakis-dblpbdfxaaai",
+     "as_printed": "Georgios Zervakis"
+    },
+    {
+     "id": "name:sotirios-xydis-dblpbjxbdch",
+     "as_printed": "Sotirios Xydis"
+    },
+    {
+     "id": "name:vasileios-tsoutsouras-dblpbjxjiah",
+     "as_printed": "Vasileios Tsoutsouras"
+    },
+    {
+     "id": "name:dimitrios-soudris-dblpsxdimitriossoudris",
+     "as_printed": "Dimitrios Soudris"
+    },
+    {
+     "id": "name:kiamal-z-pekmestzi-dblpadxbfhh",
+     "as_printed": "Kiamal Z. Pekmestzi"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:011",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Hardware/Software Co-Characterization for Approximate Computing",
+   "session": "Session 1: Multi-Level Design and Test",
+   "people": [
+    {
+     "id": "name:alexander-scholl-dblpbcdxhjha",
+     "as_printed": "Alexander Schöll"
+    },
+    {
+     "id": "name:claus-braun-dblphfxiddh",
+     "as_printed": "Claus Braun"
+    },
+    {
+     "id": "name:hans-joachim-wunderlich-dblpacxbcjh",
+     "as_printed": "Hans-Joachim Wunderlich"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:012",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Case Study on the Approximate Test of Integrated Circuits",
+   "session": "Session 1: Multi-Level Design and Test",
+   "people": [
+    {
+     "id": "name:imran-wali-dblpbffxgbbc",
+     "as_printed": "Imran Wali"
+    },
+    {
+     "id": "name:arnaud-virazel-dblpegxgifd",
+     "as_printed": "Arnaud Virazel"
+    },
+    {
+     "id": "name:patrick-girard-dblpeixgbbdyb",
+     "as_printed": "Patrick Girard"
+    },
+    {
+     "id": "name:mario-barbareschi-dblpbdexbabj",
+     "as_printed": "Mario Barbareschi"
+    },
+    {
+     "id": "name:alberto-bosio-dblpgcxbead",
+     "as_printed": "Alberto Bosio"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:013",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 2: Near Memory Computing and Deep Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-platzner-dblpgixdhci",
+     "as_printed": "Marco Platzner",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:014",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "NAX: Near Data Approximate Computing",
+   "session": "Session 2: Near Memory Computing and Deep Learning",
+   "people": [
+    {
+     "id": "name:amir-yazdanbakhsh-dblpeexihef",
+     "as_printed": "Amir Yazdanbakhsh"
+    },
+    {
+     "id": "name:choungki-song-dblpgixbbbia",
+     "as_printed": "Choungki Song"
+    },
+    {
+     "id": "name:pejman-lotfi-kamran-dblpejxeieh",
+     "as_printed": "Pejman Lotfi-Kamran"
+    },
+    {
+     "id": "name:hadi-esmaeilzadeh-dblpaaxiaj",
+     "as_printed": "Hadi Esmaeilzadeh"
+    },
+    {
+     "id": "name:nam-sung-kim-dblpbixbeac",
+     "as_printed": "Nam Sung Kim"
+    },
+    {
+     "id": "name:jacob-sacks-dblpcaixiidh",
+     "as_printed": "Jacob Sacks"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:015",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Approximate Computing in Deep Neural Networks",
+   "session": "Session 2: Near Memory Computing and Deep Learning",
+   "people": [
+    {
+     "id": "name:hokchhay-tann-dblpbidxgcac",
+     "as_printed": "Hokchhay Tann"
+    },
+    {
+     "id": "name:soheil-hashemi-dblpbhaxabbd",
+     "as_printed": "Soheil Hashemi"
+    },
+    {
+     "id": "name:r-iris-bahar-dblpgixdici",
+     "as_printed": "R. Iris Bahar"
+    },
+    {
+     "id": "name:sherief-reda-dblpbbxgfci",
+     "as_printed": "Sherief Reda"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:016",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Using deep learning and imprecise computation for safety critical applications",
+   "session": "Session 2: Near Memory Computing and Deep Learning",
+   "people": [
+    {
+     "id": "name:chi-sheng-shih-dblpgdxbebe",
+     "as_printed": "Chi-Sheng Shih"
+    },
+    {
+     "id": "name:chang-min-yang-dblpbgixdihb",
+     "as_printed": "Chang-Min Yang"
+    },
+    {
+     "id": "name:chun-yo-lin",
+     "as_printed": "Chun-Yo Lin"
+    },
+    {
+     "id": "name:pei-kuei-tsung-dblpddxbeee",
+     "as_printed": "Pei-Kuei Tsung"
+    },
+    {
+     "id": "name:roy-ju-dblpjxroydzchingju",
+     "as_printed": "Roy Ju"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:017",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Session 3: Applications",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2016:018",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Trading sharpness with energy consumption in a lens autofocus application",
+   "session": "Session 3: Applications",
+   "people": [
+    {
+     "id": "name:anca-molnos-dblpfjxdbei",
+     "as_printed": "Anca Molnos"
+    },
+    {
+     "id": "name:yves-durand-dblpchxfjja",
+     "as_printed": "Yves Durand"
+    },
+    {
+     "id": "name:nicolas-gonthier-dblpccixgjhg",
+     "as_printed": "Nicolas Gonthier"
+    },
+    {
+     "id": "name:christian-fabre-dblpijxehea",
+     "as_printed": "Christian Fabre"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:019",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Numeric Function Approximation with Separate Accuracy Domains",
+   "session": "Session 3: Applications",
+   "people": [
+    {
+     "id": "name:jochen-rust-dblpbbgxbhga",
+     "as_printed": "Jochen Rust"
+    },
+    {
+     "id": "name:steffen-paul-dblpfhxdej",
+     "as_printed": "Steffen Paul"
+    }
+   ]
+  },
+  {
+   "id": "axc2016:020",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Using Approximate Computing in Scientific Codes",
+   "session": "Session 3: Applications",
+   "people": [
+    {
+     "id": "name:michael-lass-dblpbjcxdegj",
+     "as_printed": "Michael Lass"
+    },
+    {
+     "id": "name:thomas-d-kuhne-dblpbgjxdbbd",
+     "as_printed": "Thomas D. Kühne"
+    },
+    {
+     "id": "name:christian-plessl-dblphgxfjdi",
+     "as_printed": "Christian Plessl"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:000",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Keynote 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2018:001",
+   "edition": 3,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Design and Test for Approximate Computing - On the Curse and Beauty of Randomness",
+   "session": "Keynote 1",
+   "people": [
+    {
+     "id": "name:andreas-burg-dblpgjxjfeh",
+     "as_printed": "Andreas Burg"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:002",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Session I: Test",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2018:003",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "On the Testing of Approximate Integrated Circuits for Embedded applications considering Average-Error Metrics",
+   "session": "Session I: Test",
+   "people": [
+    {
+     "id": "name:marcello-traiola-dblpbjbxgigg",
+     "as_printed": "Marcello Traiola"
+    },
+    {
+     "id": "name:arnaud-virazel-dblpegxgifd",
+     "as_printed": "Arnaud Virazel"
+    },
+    {
+     "id": "name:patrick-girard-dblpeixgbbdyb",
+     "as_printed": "Patrick Girard"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:004",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "ATE-Accuracy Trade-Offs for Approximate Adders and Multipliers in Pipelined Processor Datapaths",
+   "session": "Session I: Test",
+   "people": [
+    {
+     "id": "name:moritz-weissbrich-dblpcajxdahd",
+     "as_printed": "Moritz Weißbrich"
+    },
+    {
+     "id": "name:ardalan-najafi-dblpbejxaecd",
+     "as_printed": "Ardalan Najafi"
+    },
+    {
+     "id": "name:alberto-garcia-ortiz-dblpiaxddie",
+     "as_printed": "Alberto García-Ortiz"
+    },
+    {
+     "id": "name:guillermo-paya-vaya-dblpgexbfea",
+     "as_printed": "Guillermo Payá-Vayá"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:005",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Keynote 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2018:006",
+   "edition": 3,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Playing with number representations and operator-level approximations",
+   "session": "Keynote 2",
+   "people": [
+    {
+     "id": "name:olivier-sentieys-dblpcixeabe",
+     "as_printed": "Olivier Sentieys"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:007",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Session II: Design",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2018:008",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "On the Maximum Function in Stochastic Neural Networks",
+   "session": "Session II: Design",
+   "people": [
+    {
+     "id": "name:florian-neugebauer-dblpbjjxihaf",
+     "as_printed": "Florian Neugebauer"
+    },
+    {
+     "id": "name:ilia-polian-dblpjexeffc",
+     "as_printed": "Ilia Polian"
+    },
+    {
+     "id": "name:john-p-hayes-dblpjcxcgci",
+     "as_printed": "John P. Hayes"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:009",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "CIRCA: Towards a Modular and Extensible Framework for Approximate Circuit Generation",
+   "session": "Session II: Design",
+   "people": [
+    {
+     "id": "name:linus-witschen-dblpbhfxegde",
+     "as_printed": "Linus Witschen"
+    },
+    {
+     "id": "name:tobias-wiersema-dblpgaxbadbj",
+     "as_printed": "Tobias Wiersema"
+    },
+    {
+     "id": "name:hassan-ghasemzadeh-mohammadi-dblpgcxgacdyc",
+     "as_printed": "Hassan Ghasemzadeh Mohammadi"
+    },
+    {
+     "id": "name:muhammad-awais-dblpiaxdgdjyj",
+     "as_printed": "Muhammad Awais"
+    },
+    {
+     "id": "name:marco-platzner-dblpgixdhci",
+     "as_printed": "Marco Platzner"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:010",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Evaluation of Approximate Computing Techniques for Power Reduction on FPGAs",
+   "session": "Session II: Design",
+   "people": [
+    {
+     "id": "name:jorge-echavarria-dblpbfjxceii",
+     "as_printed": "Jorge Echavarria"
+    },
+    {
+     "id": "name:katja-schutz-dblpcdexbedf",
+     "as_printed": "Katja Schütz"
+    },
+    {
+     "id": "name:andreas-becher-dblpbfdxagfa",
+     "as_printed": "Andreas Becher"
+    },
+    {
+     "id": "name:stefan-wildermann-dblpcexfecc",
+     "as_printed": "Stefan Wildermann"
+    },
+    {
+     "id": "name:jurgen-teich-dblptxjurgenteich",
+     "as_printed": "Jürgen Teich"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:011",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Using MTBDDs for Error-Metric Evaluation in Computer Algebra Based Approximate Hardware Generation",
+   "session": "Session II: Design",
+   "people": [
+    {
+     "id": "name:saman-frohlich-dblpcacxhgia",
+     "as_printed": "Saman Fröhlich"
+    },
+    {
+     "id": "name:daniel-grosse-dblpgixhfi",
+     "as_printed": "Daniel Große"
+    },
+    {
+     "id": "name:rolf-drechsler-dblpdxrolfdrechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:012",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Special Session",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2018:013",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Approximate Computing for Machine Learning: A Cross-Layer Approach",
+   "session": "Special Session",
+   "people": [
+    {
+     "id": "name:muhammad-shafique-dblpsxmuhammadshafique",
+     "as_printed": "Muhammad Shafique"
+    },
+    {
+     "id": "name:muhammad-abdullah-hanif-dblpbjbxcefb",
+     "as_printed": "Muhammad Abdullah Hanif"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:014",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Error Propagation Estimation on Approximate Designs with Compiler-Driven Support",
+   "session": "Special Session",
+   "people": [
+    {
+     "id": "name:jorg-henkel-dblphxjorghenkel",
+     "as_printed": "Jörg Henkel"
+    },
+    {
+     "id": "name:jorge-castro-godinez-dblpcbixbcae",
+     "as_printed": "Jorge Castro-Godínez"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:015",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Automated synthesis of approximate circuits",
+   "session": "Special Session",
+   "people": [
+    {
+     "id": "name:zdenek-vasicek-dblpahxbgab",
+     "as_printed": "Zdenek Vasícek"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:016",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Session III: Reliability",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2018:017",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A low-cost approach for determining the impact of Functional Approximation",
+   "session": "Session III: Reliability",
+   "people": [
+    {
+     "id": "name:marcello-traiola-dblpbjbxgigg",
+     "as_printed": "Marcello Traiola"
+    },
+    {
+     "id": "name:alessandro-savino-dblphdxhgie",
+     "as_printed": "Alessandro Savino"
+    },
+    {
+     "id": "name:stefano-di-carlo-dblphixbbgj",
+     "as_printed": "Stefano Di Carlo"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:018",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "No-Reference Error-Tolerability Evaluation for Videos via Edge and Extreme-Value Checking",
+   "session": "Session III: Reliability",
+   "people": [
+    {
+     "id": "name:tong-yu-hsieh-dblpfbxdhfe",
+     "as_printed": "Tong-Yu Hsieh"
+    },
+    {
+     "id": "name:shang-en-chan-dblpcccxfecd",
+     "as_printed": "Shang-En Chan"
+    },
+    {
+     "id": "name:chao-ru-chen-dblpcbdxfagb",
+     "as_printed": "Chao-Ru Chen"
+    },
+    {
+     "id": "name:pao-chien-li",
+     "as_printed": "Pao-Chien Li"
+    },
+    {
+     "id": "name:chi-hsuan-ho-dblpbdixcedc",
+     "as_printed": "Chi-Hsuan Ho"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:019",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Increasing Circuit Lifetime by Accepting Precise Adders to work as Approximate Ones",
+   "session": "Session III: Reliability",
+   "people": [
+    {
+     "id": "name:wilson-javier-perez-holguin-dblphixchf",
+     "as_printed": "Wilson-Javier Pérez-Holguín"
+    },
+    {
+     "id": "name:ernesto-sanchez-dblpsxernestosanchez",
+     "as_printed": "Ernesto Sánchez"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:020",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "On Using Approximate Computing to Build an Error Detection Scheme",
+   "session": "Session III: Reliability",
+   "people": [
+    {
+     "id": "name:bastien-deveautour-dblpbidxfaha",
+     "as_printed": "Bastien Deveautour"
+    },
+    {
+     "id": "name:arnaud-virazel-dblpegxgifd",
+     "as_printed": "Arnaud Virazel"
+    },
+    {
+     "id": "name:patrick-girard-dblpeixgbbdyb",
+     "as_printed": "Patrick Girard"
+    }
+   ]
+  },
+  {
+   "id": "axc2018:021",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Performances VS Reliability: Approximate Computing can make the difference",
+   "session": "Session III: Reliability",
+   "people": [
+    {
+     "id": "name:gennaro-severino-rodrigues-dblpbiaxgjda",
+     "as_printed": "Gennaro Severino Rodrigues"
+    },
+    {
+     "id": "name:fernanda-lima-kastensmidt-dblplxfgdlimakastensmidt",
+     "as_printed": "Fernanda Lima Kastensmidt"
+    },
+    {
+     "id": "name:vincent-pouget-dblpghxbfce",
+     "as_printed": "Vincent Pouget"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:000",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Keynote 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2019:001",
+   "edition": 4,
+   "year": 2019,
+   "kind": "keynote",
+   "title": "Transprecision Computing for Energy-Efficiency",
+   "session": "Keynote 1",
+   "people": [
+    {
+     "id": "name:cristiano-malossi-dblpejxjhfc",
+     "as_printed": "Cristiano Malossi"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:002",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Invited Talk",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2019:003",
+   "edition": 4,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Approximate Computing in HPC: building from ground up",
+   "session": "Invited Talk",
+   "people": [
+    {
+     "id": "name:alessandro-cilardo-dblpbixcjfb",
+     "as_printed": "Alessandro Cilardo"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:004",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Keynote 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2019:005",
+   "edition": 4,
+   "year": 2019,
+   "kind": "keynote",
+   "title": "Re-Engineering Computing with Neuro-Inspired Learning: Devices, Circuits, Systems, and Approximations",
+   "session": "Keynote 2",
+   "people": [
+    {
+     "id": "name:kaushik-roy-dblprxkaushikroy",
+     "as_printed": "Kaushik Roy"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:006",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Technical Session 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2019:007",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Resilience-based Mapping of Deep Neural Network Operations to Approximate Computing Units",
+   "session": "Technical Session 1",
+   "people": [
+    {
+     "id": "name:christoph-schorn-dblpbjaxhcaj",
+     "as_printed": "Christoph Schorn"
+    },
+    {
+     "id": "name:matthias-roth-dblphcxijcd",
+     "as_printed": "Matthias Roth"
+    },
+    {
+     "id": "name:andre-guntoro-dblpjfxgdjd",
+     "as_printed": "Andre Guntoro"
+    },
+    {
+     "id": "name:gerd-ascheid-dblpacxfddg",
+     "as_printed": "Gerd Ascheid"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:008",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Noise Budgeting in Multiple-Kernel Word-Length Optimization",
+   "session": "Technical Session 1",
+   "people": [
+    {
+     "id": "name:van-phu-ha-dblpcgixbfic",
+     "as_printed": "Van-Phu Ha"
+    },
+    {
+     "id": "name:tomofumi-yuki-dblpbexiacf",
+     "as_printed": "Tomofumi Yuki"
+    },
+    {
+     "id": "name:olivier-sentieys-dblpcixeabe",
+     "as_printed": "Olivier Sentieys"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:009",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Reliability Evaluation of Mixed-Precision Architectures",
+   "session": "Technical Session 1",
+   "people": [
+    {
+     "id": "name:paolo-rech-dblpgexfdea",
+     "as_printed": "Paolo Rech"
+    },
+    {
+     "id": "name:fernando-fernandes-dos-santos-dblpafxfaccyb",
+     "as_printed": "Fernando Fernandes dos Santos"
+    },
+    {
+     "id": "name:daniel-oliveira-dblpbcbxbjdc",
+     "as_printed": "Daniel Oliveira"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:010",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Approximate Computing of Transcendental Functions Applied to Artificial Neural Networks",
+   "session": "Technical Session 1",
+   "people": [
+    {
+     "id": "name:xin-fan-dblpihxdacbyc",
+     "as_printed": "Xin Fan"
+    },
+    {
+     "id": "name:arthur-ruder",
+     "as_printed": "Arthur Ruder"
+    },
+    {
+     "id": "name:cecilia-hoffler",
+     "as_printed": "Cecilia Höffler"
+    },
+    {
+     "id": "name:tobias-gemmeke-dblpfcxbacb",
+     "as_printed": "Tobias Gemmeke"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:011",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Technical Session 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2019:012",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Targeting Approximation through Data Lifetime: A Quest for Optimization Metrics",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:alessandro-savino-dblphdxhgie",
+     "as_printed": "Alessandro Savino"
+    },
+    {
+     "id": "name:michele-portolan-dblpaaxfje",
+     "as_printed": "Michele Portolan"
+    },
+    {
+     "id": "name:stefano-di-carlo-dblphixbbgj",
+     "as_printed": "Stefano Di Carlo"
+    },
+    {
+     "id": "name:regis-leveugle-dblpafxcgjg",
+     "as_printed": "Régis Leveugle"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:013",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Jump Search: A Fast Technique for the Synthesis of Approximate Circuits",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:linus-witschen-dblpbhfxegde",
+     "as_printed": "Linus Witschen"
+    },
+    {
+     "id": "name:hassan-ghasemzadeh-mohammadi-dblpgcxgacdyc",
+     "as_printed": "Hassan Ghasemzadeh Mohammadi"
+    },
+    {
+     "id": "name:matthias-artmann-dblpceaxjcha",
+     "as_printed": "Matthias Artmann"
+    },
+    {
+     "id": "name:marco-platzner-dblpgixdhci",
+     "as_printed": "Marco Platzner"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:014",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "An Approximate Communication Technique for Energy Efficient Networks on Chip",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:giuseppe-ascia-dblpcdxdfh",
+     "as_printed": "Giuseppe Ascia"
+    },
+    {
+     "id": "name:vincenzo-catania-dblpbcxfcj",
+     "as_printed": "Vincenzo Catania"
+    },
+    {
+     "id": "name:john-jose-dblpbcdxhaec",
+     "as_printed": "John Jose"
+    },
+    {
+     "id": "name:salvatore-monteleone-dblpbbjxjffg",
+     "as_printed": "Salvatore Monteleone"
+    },
+    {
+     "id": "name:maurizio-palesi-dblpefxbacf",
+     "as_printed": "Maurizio Palesi"
+    },
+    {
+     "id": "name:davide-patti-dblpjhxfij",
+     "as_printed": "Davide Patti"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:015",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Adjustable Precision Computing Using Redundant Arithmetic",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:ali-skaf-dblpjaxeacc",
+     "as_printed": "Ali Skaf"
+    },
+    {
+     "id": "name:mona-ezzadeen-dblpcedxbbdc",
+     "as_printed": "Mona Ezzadeen"
+    },
+    {
+     "id": "name:mounir-benabdenbi-dblpdixgdjh",
+     "as_printed": "Mounir Benabdenbi"
+    },
+    {
+     "id": "name:laurent-fesquet-dblpghxdced",
+     "as_printed": "Laurent Fesquet"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:016",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Towards One Million Component Library of Approximate Circuits",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:lukas-sekanina-dblpejxfijg",
+     "as_printed": "Lukás Sekanina"
+    },
+    {
+     "id": "name:zdenek-vasicek-dblpahxbgab",
+     "as_printed": "Zdenek Vasícek"
+    },
+    {
+     "id": "name:vojtech-mrazek-dblpbfhxbdha",
+     "as_printed": "Vojtech Mrazek"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:017",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Exploiting Approximate Computing to Increase System Lifetime",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:ernesto-sanchez-dblpsxernestosanchez",
+     "as_printed": "Ernesto Sánchez"
+    },
+    {
+     "id": "name:paolo-bernardi-dblpgbxhiyc",
+     "as_printed": "Paolo Bernardi"
+    },
+    {
+     "id": "name:wilson-javier-perez-holguin-dblphixchf",
+     "as_printed": "Wilson-Javier Pérez-Holguín"
+    }
+   ]
+  },
+  {
+   "id": "axc2019:018",
+   "edition": 4,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Approximate Computing for Sizing Hidden Layer in CNN",
+   "session": "Technical Session 2",
+   "people": [
+    {
+     "id": "name:stefano-marrone-dblpaixggagyc",
+     "as_printed": "Stefano Marrone"
+    },
+    {
+     "id": "name:carlo-sansone-dblpjaxfdhh",
+     "as_printed": "Carlo Sansone"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:000",
+   "edition": 6,
+   "year": 2021,
+   "kind": "session",
+   "title": "Invited Talks",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2021:001",
+   "edition": 6,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Approximate Computing for Low Power Circuits and Systems",
+   "session": "Invited Talks",
+   "people": [
+    {
+     "id": "name:weiqiang-liu",
+     "as_printed": "Weiqiang Liu"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:002",
+   "edition": 6,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Automated and Sound Approximation of Numerical Kernels",
+   "session": "Invited Talks",
+   "people": [
+    {
+     "id": "name:eva-darulova-dblphfxbadcc",
+     "as_printed": "Eva Darulova"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:003",
+   "edition": 6,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Approximate Computing – The Holy Grail of Low-Energy Electronic Systems?",
+   "session": "Invited Talks",
+   "people": [
+    {
+     "id": "name:jari-nurmi-dblpdgxgfcj",
+     "as_printed": "Jari Nurmi"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:004",
+   "edition": 6,
+   "year": 2021,
+   "kind": "session",
+   "title": "Session 1: Approximate computing in Machine Learning and DSP Applications",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2021:005",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Neural Network Hardware Acceleration Based on Hybrid Approximate Multipliers",
+   "session": "Session 1: Approximate computing in Machine Learning and DSP Applications",
+   "people": [
+    {
+     "id": "name:siyuan-liang-dblpcafxihghyc",
+     "as_printed": "Siyuan Liang"
+    },
+    {
+     "id": "name:ke-chen-dblpehxgfcjybi",
+     "as_printed": "Ke Chen"
+    },
+    {
+     "id": "name:pengfei-huang-dblpifxgeha",
+     "as_printed": "Pengfei Huang"
+    },
+    {
+     "id": "name:peipei-yin-dblphaxgfbg",
+     "as_printed": "Peipei Yin"
+    },
+    {
+     "id": "name:weiqiang-liu-dblpadxcaijyb",
+     "as_printed": "Weiqiang Liu"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:006",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "CNN Compression through Retraining-free Weight Sharing",
+   "session": "Session 1: Approximate computing in Machine Learning and DSP Applications",
+   "people": [
+    {
+     "id": "name:etienne-dupuis-dblpcgfxifhf",
+     "as_printed": "Etienne Dupuis"
+    },
+    {
+     "id": "name:david-novo-dblpihxedfa",
+     "as_printed": "David Novo"
+    },
+    {
+     "id": "name:ian-o-connor-dblpaexbcji",
+     "as_printed": "Ian O'Connor"
+    },
+    {
+     "id": "name:alberto-bosio-dblpgcxbead",
+     "as_printed": "Alberto Bosio"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:007",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Combining Logic Refactoring and Approximate Computing to Power- and Area-Efficient Gaussian Filter Designs",
+   "session": "Session 1: Approximate computing in Machine Learning and DSP Applications",
+   "people": [
+    {
+     "id": "name:marcio-monteiro-dblpjcxhiia",
+     "as_printed": "Marcio Monteiro"
+    },
+    {
+     "id": "name:ismael-seidel-dblpbdfxfbdh",
+     "as_printed": "Ismael Seidel"
+    },
+    {
+     "id": "name:mateus-grellert-dblpcjxjifa",
+     "as_printed": "Mateus Grellert"
+    },
+    {
+     "id": "name:jose-luis-guntzel-dblpaexdcih",
+     "as_printed": "José Luís Güntzel"
+    },
+    {
+     "id": "name:leonardo-bandeira-soares-dblpbgaxafgc",
+     "as_printed": "Leonardo Bandeira Soares"
+    },
+    {
+     "id": "name:cristina-meinhardt-dblpdixbbbg",
+     "as_printed": "Cristina Meinhardt"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:008",
+   "edition": 6,
+   "year": 2021,
+   "kind": "session",
+   "title": "Session 2: Approximate Design Techniques",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2021:009",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Approximate PIM: An IMPLY-based Approximate Adder",
+   "session": "Session 2: Approximate Design Techniques",
+   "people": [
+    {
+     "id": "name:seyed-erfan-fatemieh-dblpcjexicjb",
+     "as_printed": "Seyed Erfan Fatemieh"
+    },
+    {
+     "id": "name:mohammad-reza-reshadinezhad-dblpiixbbchg",
+     "as_printed": "Mohammad Reza Reshadinezhad"
+    },
+    {
+     "id": "name:nima-taherinejad-dblpedxhcjb",
+     "as_printed": "Nima TaheriNejad"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:010",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Assertion-aware based approximate computing",
+   "session": "Session 2: Approximate Design Techniques",
+   "people": [
+    {
+     "id": "name:moreno-bragaglio-dblpcifxeach",
+     "as_printed": "Moreno Bragaglio"
+    },
+    {
+     "id": "name:samuele-mori-dblpdddxhhda",
+     "as_printed": "Samuele Mori"
+    },
+    {
+     "id": "name:samuele-germiniani-dblpcifxeaci",
+     "as_printed": "Samuele Germiniani"
+    },
+    {
+     "id": "name:alberto-bosio-dblpgcxbead",
+     "as_printed": "Alberto Bosio"
+    },
+    {
+     "id": "name:marcello-traiola-dblpbjbxgigg",
+     "as_printed": "Marcello Traiola"
+    },
+    {
+     "id": "name:graziano-pravadelli-dblpiexcaeh",
+     "as_printed": "Graziano Pravadelli"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:011",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Task Scheduling on Mixed-Precision MPSoC",
+   "session": "Session 2: Approximate Design Techniques",
+   "people": [
+    {
+     "id": "name:ahmad-sadigh-baroughi-dblpdfaxcabc",
+     "as_printed": "Ahmad Sadigh Baroughi"
+    },
+    {
+     "id": "name:stefan-huemer",
+     "as_printed": "Stefan Huemer"
+    },
+    {
+     "id": "name:hadi-shahriar-shahhoseini-dblpcaxggbe",
+     "as_printed": "Hadi Shahriar Shahhoseini"
+    },
+    {
+     "id": "name:nima-taherinejad-dblpedxhcjb",
+     "as_printed": "Nima TaheriNejad"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:012",
+   "edition": 6,
+   "year": 2021,
+   "kind": "session",
+   "title": "Session 3: Approximate Synthesis for FPGA targets",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2021:013",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Approximation Space Exploration for FPGA Accelerators Using Fault Injection",
+   "session": "Session 3: Approximate Synthesis for FPGA targets",
+   "people": [
+    {
+     "id": "name:ioannis-tsounis-dblpcehxaceb",
+     "as_printed": "Ioannis Tsounis"
+    },
+    {
+     "id": "name:athanasios-papadimitriou-dblpbeexegcf",
+     "as_printed": "Athanasios Papadimitriou"
+    },
+    {
+     "id": "name:mihalis-psarakis-dblpiaxbdic",
+     "as_printed": "Mihalis Psarakis"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:014",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Exploring a Decision Tree Synthesis Flow for Approximate Circuits",
+   "session": "Session 3: Approximate Synthesis for FPGA targets",
+   "people": [
+    {
+     "id": "name:isac-de-souza-campos-dblpciaxddig",
+     "as_printed": "Isac de Souza Campos"
+    },
+    {
+     "id": "name:augusto-berndt",
+     "as_printed": "Augusto Berndt"
+    },
+    {
+     "id": "name:brunno-a-abreu-dblpcbaxbdfh",
+     "as_printed": "Brunno A. Abreu"
+    },
+    {
+     "id": "name:jonata-tyska-carvalho-dblpbjbxhchd",
+     "as_printed": "Jonata Tyska Carvalho"
+    },
+    {
+     "id": "name:mateus-grellert-dblpcjxjifa",
+     "as_printed": "Mateus Grellert"
+    },
+    {
+     "id": "name:cristina-meinhardt-dblpdixbbbg",
+     "as_printed": "Cristina Meinhardt"
+    }
+   ]
+  },
+  {
+   "id": "axc2021:015",
+   "edition": 6,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Catalog-based AIG-Rewriting Approach to the Design of Approximate Components",
+   "session": "Session 3: Approximate Synthesis for FPGA targets",
+   "people": [
+    {
+     "id": "name:mario-barbareschi-dblpbdexbabj",
+     "as_printed": "Mario Barbareschi"
+    },
+    {
+     "id": "name:salvatore-barone-dblpcedxbbcj",
+     "as_printed": "Salvatore Barone"
+    },
+    {
+     "id": "name:nicola-mazzocca-dblpcexcjbg",
+     "as_printed": "Nicola Mazzocca"
+    },
+    {
+     "id": "name:alberto-moriconi-dblpdebxfjhc",
+     "as_printed": "Alberto Moriconi"
+    }
+   ]
+  },
+  {
+   "id": "axc2022:000",
+   "edition": 7,
+   "year": 2022,
+   "kind": "session",
+   "title": "Keynotes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:benjamin-carrion-schafer-dblpjcxdajb",
+     "as_printed": "Benjamin Carrión Schäfer",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "axc2022:001",
+   "edition": 7,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Using Error Correction Coding in Blockchain Systems",
+   "session": "Keynotes",
+   "people": [
+    {
+     "id": "name:lara-dolecek-dblpdfxdgja",
+     "as_printed": "Lara Dolecek"
+    }
+   ]
+  },
+  {
+   "id": "axc2022:002",
+   "edition": 7,
+   "year": 2022,
+   "kind": "keynote",
+   "title": "Quantization for Low-precision Deep Learning",
+   "session": "Keynotes",
+   "people": [
+    {
+     "id": "name:steve-dai-dblpiaxbadjh",
+     "as_printed": "Steve Dai"
+    }
+   ]
+  },
+  {
+   "id": "axc2022:003",
+   "edition": 7,
+   "year": 2022,
+   "kind": "session",
+   "title": "Session 1",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jorge-castro-godinez-dblpcbixbcae",
+     "as_printed": "Jorge Castro-Godínez",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "axc2022:004",
+   "edition": 7,
+   "year": 2022,
+   "kind": "session",
+   "title": "Session 2",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandra-kourfali-dblpbfjxceij",
+     "as_printed": "Alexandra Kourfali",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:000",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Keynote",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2023:001",
+   "edition": 8,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Approximate Computing for Machine Learning and Beyond",
+   "session": "Keynote",
+   "people": [
+    {
+     "id": "name:nima-taherinejad-dblpedxhcjb",
+     "as_printed": "Nima TaheriNejad"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:002",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Cross-Layer and AI-based Approximation",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2023:003",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Cross-Layer Approximations for System-Level Optimizations: Challenges and Opportunities",
+   "session": "Cross-Layer and AI-based Approximation",
+   "people": [
+    {
+     "id": "name:jorge-castro-godinez-dblpcbixbcae",
+     "as_printed": "Jorge Castro-Godínez"
+    },
+    {
+     "id": "name:muhammad-abdullah-hanif-dblpbjbxcefb",
+     "as_printed": "Muhammad Abdullah Hanif"
+    },
+    {
+     "id": "name:muhammad-shafique-dblpsxmuhammadshafique",
+     "as_printed": "Muhammad Shafique"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:004",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Design Space Exploration of Approximate Computing Techniques with a Reinforcement Learning Approach",
+   "session": "Cross-Layer and AI-based Approximation",
+   "people": [
+    {
+     "id": "name:sepide-saeedi-dblpdccxjgdh",
+     "as_printed": "Sepide Saeedi"
+    },
+    {
+     "id": "name:alessandro-savino-dblphdxhgie",
+     "as_printed": "Alessandro Savino"
+    },
+    {
+     "id": "name:stefano-di-carlo-dblphixbbgj",
+     "as_printed": "Stefano Di Carlo"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:005",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Invited Talk 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2023:006",
+   "edition": 8,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Approximate Computing Methods towards Resource-Efficient and Dependable Deep Learning for Industrial Applications",
+   "session": "Invited Talk 1",
+   "people": [
+    {
+     "id": "name:cecilia-de-la-parra-dblpcgixcdfd",
+     "as_printed": "Cecilia De la Parra"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:007",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Approximation in the Field",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2023:008",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Exploit Approximation to Support Fault Resiliency in MPI-based Applications",
+   "session": "Approximation in the Field",
+   "people": [
+    {
+     "id": "name:roberto-rocco-dblpcjbxefge",
+     "as_printed": "Roberto Rocco"
+    },
+    {
+     "id": "name:gianluca-palermo-dblpihxfgf",
+     "as_printed": "Gianluca Palermo"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:009",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Stochastic Computing as a Defence Against Adversarial Attacks",
+   "session": "Approximation in the Field",
+   "people": [
+    {
+     "id": "name:florian-neugebauer-dblpbjjxihaf",
+     "as_printed": "Florian Neugebauer"
+    },
+    {
+     "id": "name:vivek-vekariya-dblpdfexedee",
+     "as_printed": "Vivek Vekariya"
+    },
+    {
+     "id": "name:ilia-polian-dblpjexeffc",
+     "as_printed": "Ilia Polian"
+    },
+    {
+     "id": "name:john-p-hayes-dblpjcxcgci",
+     "as_printed": "John P. Hayes"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:010",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Guardband Optimization for the Preconditioned Conjugate Gradient Method",
+   "session": "Approximation in the Field",
+   "people": [
+    {
+     "id": "name:natalia-lylina-dblpcebxajdc",
+     "as_printed": "Natalia Lylina"
+    },
+    {
+     "id": "name:stefan-holst-dblpfixdfae",
+     "as_printed": "Stefan Holst"
+    },
+    {
+     "id": "name:hanieh-jafarzadeh-dblpdccxdefa",
+     "as_printed": "Hanieh Jafarzadeh"
+    },
+    {
+     "id": "name:alexandra-kourfali-dblpbfjxceij",
+     "as_printed": "Alexandra Kourfali"
+    },
+    {
+     "id": "name:hans-joachim-wunderlich-dblpacxbcjh",
+     "as_printed": "Hans-Joachim Wunderlich"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:011",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Multi-Metric SMT-Based Evaluation of Worst-Case-Error for Approximate Circuits",
+   "session": "Approximation in the Field",
+   "people": [
+    {
+     "id": "name:morteza-rezaalipour-dblpccdxjeba",
+     "as_printed": "Morteza Rezaalipour"
+    },
+    {
+     "id": "name:lorenzo-ferretti-dblpbifxhcea",
+     "as_printed": "Lorenzo Ferretti"
+    },
+    {
+     "id": "name:ilaria-scarabottolo-dblpcbixbbgi",
+     "as_printed": "Ilaria Scarabottolo"
+    },
+    {
+     "id": "name:george-a-constantinides-dblpdixbjgg",
+     "as_printed": "George A. Constantinides"
+    },
+    {
+     "id": "name:laura-pozzi-dblppxlaurapozzi",
+     "as_printed": "Laura Pozzi"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:012",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Low Power Streaming of Sensor Data Using Gray Code-Based Approximate Communication",
+   "session": "Approximation in the Field",
+   "people": [
+    {
+     "id": "name:somayeh-sadeghi-kohan-dblpeixbbaha",
+     "as_printed": "Somayeh Sadeghi Kohan"
+    },
+    {
+     "id": "name:sybille-hellebrand-dblpjdxfhjj",
+     "as_printed": "Sybille Hellebrand"
+    },
+    {
+     "id": "name:hans-joachim-wunderlich-dblpacxbcjh",
+     "as_printed": "Hans-Joachim Wunderlich"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:013",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Invited Talk 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2023:014",
+   "edition": 8,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Is it possible to reduce memory footprint without affecting reliability? An overview on DNNs exploiting approximate computing techniques",
+   "session": "Invited Talk 2",
+   "people": [
+    {
+     "id": "name:annachiara-ruospo-dblpcdgxdddh",
+     "as_printed": "Annachiara Ruospo"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:015",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Circuit Level Approximation",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "axc2023:016",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Generic Accuracy Configurable Matrix Multiplication-Addition Accelerator using HLS",
+   "session": "Circuit Level Approximation",
+   "people": [
+    {
+     "id": "name:luis-g-leon-vega-dblpcfixebje",
+     "as_printed": "Luis G. León-Vega"
+    },
+    {
+     "id": "name:jorge-castro-godinez-dblpcbixbcae",
+     "as_printed": "Jorge Castro-Godínez"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:017",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "A Parametrizable Template for Approximate Logic Synthesis",
+   "session": "Circuit Level Approximation",
+   "people": [
+    {
+     "id": "name:morteza-rezaalipour-dblpccdxjeba",
+     "as_printed": "Morteza Rezaalipour"
+    },
+    {
+     "id": "name:marco-biasion-dblpdfexegce",
+     "as_printed": "Marco Biasion"
+    },
+    {
+     "id": "name:ilaria-scarabottolo-dblpcbixbbgi",
+     "as_printed": "Ilaria Scarabottolo"
+    },
+    {
+     "id": "name:george-a-constantinides-dblpdixbjgg",
+     "as_printed": "George A. Constantinides"
+    },
+    {
+     "id": "name:laura-pozzi-dblppxlaurapozzi",
+     "as_printed": "Laura Pozzi"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:018",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Input-aware accuracy characterization for approximate circuits",
+   "session": "Circuit Level Approximation",
+   "people": [
+    {
+     "id": "name:ali-piri-dblpdccxjjbh",
+     "as_printed": "Ali Piri"
+    },
+    {
+     "id": "name:salvatore-pappalardo-dblpbhexjjjj",
+     "as_printed": "Salvatore Pappalardo"
+    },
+    {
+     "id": "name:salvatore-barone-dblpcedxbbcj",
+     "as_printed": "Salvatore Barone"
+    },
+    {
+     "id": "name:mario-barbareschi-dblpbdexbabj",
+     "as_printed": "Mario Barbareschi"
+    },
+    {
+     "id": "name:bastien-deveautour-dblpbidxfaha",
+     "as_printed": "Bastien Deveautour"
+    },
+    {
+     "id": "name:marcello-traiola-dblpbjbxgigg",
+     "as_printed": "Marcello Traiola"
+    },
+    {
+     "id": "name:ian-o-connor-dblpaexbcji",
+     "as_printed": "Ian O'Connor"
+    },
+    {
+     "id": "name:alberto-bosio-dblpgcxbead",
+     "as_printed": "Alberto Bosio"
+    }
+   ]
+  },
+  {
+   "id": "axc2023:019",
+   "edition": 8,
+   "year": 2023,
+   "kind": "paper",
+   "title": "AxASRE: A Novel Approach to Approximate Adder Synthesis Results Estimation",
+   "session": "Circuit Level Approximation",
+   "people": [
+    {
+     "id": "name:pedro-t-l-pereira-dblpcfhxfcjd",
+     "as_printed": "Pedro T. L. Pereira"
+    },
+    {
+     "id": "name:guilherme-paim-dblpbhaxbece",
+     "as_printed": "Guilherme Paim"
+    },
+    {
+     "id": "name:paulo-f-flores-dblpeaxgbbg",
+     "as_printed": "Paulo F. Flores"
+    },
+    {
+     "id": "name:eduardo-a-c-da-costa-dblpdjxefb",
+     "as_printed": "Eduardo A. C. da Costa"
+    },
+    {
+     "id": "name:sergio-bampi-dblpiexfgjd",
+     "as_printed": "Sergio Bampi"
+    }
+   ]
+  }
+ ]
+}
