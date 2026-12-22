@@ -810,9 +810,12 @@ function atlasBoot(A, API) {
     }
   }
   // The far picture of every galaxy: its people as dots and their lines, drawn once into an image.
-  // It is made a moment after the page is ready, one galaxy at a time (small ones first), so that the
-  // page answers at once; a newer paint() cancels an older, unfinished one.
-  let dustRun = 0;
+  // It is made a moment after the page is ready, one galaxy at a time, so that the page answers at once: first the
+  // ready pictures of the galaxies not loaded yet (the big ones first, they are seen from afar), then the others
+  // (small ones first); a newer paint() cancels an older, unfinished one.
+  let dustRun = 0, dustSoon = 0;
+  // many pictures come one after another: the map is drawn again at most every 150 ms, not after each of 500 pictures
+  const redrawSoon = () => { if (!dustSoon) dustSoon = setTimeout(() => { dustSoon = 0; try { net.redraw(); } catch (err) { /* the map is not made yet */ } }, 150); };
   function makeDust() {
     dust = [];
     if (!LOD) return;
@@ -820,7 +823,7 @@ function atlasBoot(A, API) {
     const byG = new Map(GAL.map(g => [g.c, []]));
     pair.forEach((w, key) => { const a = kA(key), b = kB(key);
       if (gOf(a) === gOf(b) && byG.has(gOf(a))) byG.get(gOf(a)).push(a, b); });
-    const todo = GAL.slice().sort((a, b) => a.n - b.n);
+    const todo = GAL.filter(g => !partIn(g.c)).sort((a, b) => b.r - a.r).concat(GAL.filter(g => partIn(g.c)).sort((a, b) => a.n - b.n));
     const one = () => {
       if (run !== dustRun || !todo.length) return;
       const g = todo.shift();
@@ -832,7 +835,7 @@ function atlasBoot(A, API) {
           const x = cv.getContext("2d"); x.drawImage(img, 0, 0);
           x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, cv.width, cv.height);
           dust.push({ g, R, cv });
-          try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+          redrawSoon();
         }).catch(() => {});
         setTimeout(one, 0);
         return;
@@ -862,7 +865,7 @@ function atlasBoot(A, API) {
         x.beginPath(); x.arc(X(nX(v)), Y(nY(v)), r, 0, 2 * Math.PI); x.fill(); any++;
       }
       if (any) dust.push({ g, R, cv });
-      try { net.redraw(); } catch (err) { /* the map is not made yet */ }
+      redrawSoon();
       setTimeout(one, 0);
     };
     setTimeout(one, 0);
