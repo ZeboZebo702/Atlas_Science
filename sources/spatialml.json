@@ -1,0 +1,418 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "spatialml",
+  "short": "Spatial ML",
+  "name": "Workshop on Spatial Machine Learning: Architectures, Designs, EDA, and Software",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ISFPGA_atlas",
+  "site": "https://atlas-science.github.io/ISFPGA_atlas/spatialml/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "March 3, 2024",
+   "place": "Monterey, CA, USA",
+   "web": "https://sites.google.com/view/isfpga24-spatialml/schedule",
+   "programme": true,
+   "host": "isfpga"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alex-montgomerie-dblpcfixacib",
+   "name": "Alex Montgomerie",
+   "aliases": [],
+   "dblp": [
+    "258/0281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-boutros-dblpbhfxehdc",
+   "name": "Andrew Boutros",
+   "aliases": [],
+   "dblp": [
+    "175/4732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:atefeh-sohrabizadeh-dblpcfjxdhig",
+   "name": "Atefeh Sohrabizadeh",
+   "aliases": [],
+   "dblp": [
+    "259/3786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christos-savvas-bouganis-dblphexfhgc",
+   "name": "Christos-Savvas Bouganis",
+   "aliases": [],
+   "dblp": [
+    "74/5762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-constantinides-dblpdixbjgg",
+   "name": "George Constantinides",
+   "aliases": [],
+   "dblp": [
+    "38/1966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-anderson-dblpegxehfd",
+   "name": "Jason Anderson",
+   "aliases": [],
+   "dblp": [
+    "46/4753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-cong-dblpcxjasoncong",
+   "name": "Jason Cong",
+   "aliases": [],
+   "dblp": [
+    "c/JasonCong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lei-xun-dblpcgixbgfa",
+   "name": "Lei Xun",
+   "aliases": [],
+   "dblp": [
+    "268/1650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-chow-dblpcxpaulchow",
+   "name": "Paul Chow",
+   "aliases": [],
+   "dblp": [
+    "c/PaulChow"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-bayliss-dblpacxjcjj",
+   "name": "Samuel Bayliss",
+   "aliases": [],
+   "dblp": [
+    "02/9299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:satnam-singh-dblpdbxdfd",
+   "name": "Satnam Singh",
+   "aliases": [],
+   "dblp": [
+    "31/353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-neuendorffer-dblpihxbdgg",
+   "name": "Stephen Neuendorffer",
+   "aliases": [],
+   "dblp": [
+    "87/1366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:theo-drane-dblpcdxbajfe",
+   "name": "Theo Drane",
+   "aliases": [],
+   "dblp": [
+    "23/10954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vaughn-betz-dblphgxbfda",
+   "name": "Vaughn Betz",
+   "aliases": [],
+   "dblp": [
+    "76/1530"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wayne-luk-dblplxwayneluk",
+   "name": "Wayne Luk",
+   "aliases": [],
+   "dblp": [
+    "l/WayneLuk"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhiru-zhang-dblpibxecch",
+   "name": "Zhiru Zhang",
+   "aliases": [],
+   "dblp": [
+    "81/4227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "spatialml2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "spatialml2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:george-constantinides-dblpdixbjgg",
+     "as_printed": "George Constantinides",
+     "role": "organizer"
+    },
+    {
+     "id": "name:christos-savvas-bouganis-dblphexfhgc",
+     "as_printed": "Christos-Savvas Bouganis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-boutros-dblpbhfxehdc",
+     "as_printed": "Andrew Boutros",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Talks",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "spatialml2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "The Architecture and Programming Model for the Groq TSP/LPU",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:satnam-singh-dblpdbxdfd",
+     "as_printed": "Satnam Singh"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "AIR - Spatial Programming for Ryzen AI and Beyond",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:samuel-bayliss-dblpacxjcjj",
+     "as_printed": "Samuel Bayliss"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Representation Learning for Computation Graphs",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:zhiru-zhang-dblpibxecch",
+     "as_printed": "Zhiru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Is it possible to build a multi-FPGA LLM?",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:paul-chow-dblpcxpaulchow",
+     "as_printed": "Paul Chow"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Dynamic DNNs and Runtime Resource Adaptation for Efficient On-Device Inference",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:lei-xun-dblpcgixbgfa",
+     "as_printed": "Lei Xun"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "FPGA Architecture for Deep Learning",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:vaughn-betz-dblphgxbfda",
+     "as_printed": "Vaughn Betz"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Robust GNN-based Representation Learning for HLS",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:atefeh-sohrabizadeh-dblpcfjxdhig",
+     "as_printed": "Atefeh Sohrabizadeh"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:010",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "FPGAConvNet: Automated Design of Convolutional Neural Network Accelerators for FPGAs",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:alex-montgomerie-dblpcfixacib",
+     "as_printed": "Alex Montgomerie"
+    }
+   ]
+  },
+  {
+   "id": "spatialml2024:011",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Panel",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "spatialml2024:012",
+   "edition": 1,
+   "year": 2024,
+   "kind": "panel",
+   "title": "Opportunities & Challenges for Working Across Abstraction Layers for DL",
+   "session": "Panel",
+   "people": [
+    {
+     "id": "name:jason-anderson-dblpegxehfd",
+     "as_printed": "Jason Anderson",
+     "role": "panelist"
+    },
+    {
+     "id": "name:jason-cong-dblpcxjasoncong",
+     "as_printed": "Jason Cong",
+     "role": "panelist"
+    },
+    {
+     "id": "name:stephen-neuendorffer-dblpihxbdgg",
+     "as_printed": "Stephen Neuendorffer",
+     "role": "panelist"
+    },
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane",
+     "role": "panelist"
+    },
+    {
+     "id": "name:wayne-luk-dblplxwayneluk",
+     "as_printed": "Wayne Luk",
+     "role": "panelist"
+    }
+   ]
+  }
+ ]
+}

@@ -29,6 +29,11 @@ one person can be followed **across conferences**, and co-author links can be se
 | NeurIPS: Conference on Neural Information Processing Systems (NIPS until 2017; 1987-2026) | [site](https://atlas-science.github.io/NeurIPS_atlas/) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) |
 | 205 workshops held only with NeurIPS (1998-2026) | [list](https://github.com/ATLAS-science/NeurIPS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) (a folder for each) |
 | 50 workshops held with NeurIPS and also with other conferences (2007-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
+| ISFPGA: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (1995-2026) | [site](https://atlas-science.github.io/ISFPGA_atlas/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
+| Spatial ML: a workshop held inside ISFPGA (2024) | [site](https://atlas-science.github.io/ISFPGA_atlas/spatialml/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
+| DS-FPGA: Workshop on Domain-Specialized FPGAs (2025-2026, held inside ISFPGA) | [site](https://atlas-science.github.io/ISFPGA_atlas/dsfpga/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
+| OLAF: International Workshop on Overlay Architectures for FPGAs (2013-2017, twice with ISFPGA) | [site](https://atlas-science.github.io/OLAF_atlas/) · [repository](https://github.com/ATLAS-science/OLAF_atlas) |
+| SCCM: Workshop on Security for Custom Computing Machines (2019-2025, with ISFPGA, FPL and FCCM) | [site](https://atlas-science.github.io/SCCM_atlas/) · [repository](https://github.com/ATLAS-science/SCCM_atlas) |
 
 ## What you see
 

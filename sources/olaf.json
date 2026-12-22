@@ -1,0 +1,971 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "olaf",
+  "short": "OLAF",
+  "name": "International Workshop on Overlay Architectures for FPGAs",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/OLAF_atlas",
+  "site": "https://atlas-science.github.io/OLAF_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "November 18, 2013",
+   "place": "Berkeley, CA, USA",
+   "web": "",
+   "programme": false
+  },
+  {
+   "n": 2,
+   "year": 2016,
+   "dates": "February 21, 2016",
+   "place": "Monterey, CA, USA",
+   "web": "https://arxiv.org/abs/1605.08149",
+   "programme": true,
+   "host": "isfpga"
+  },
+  {
+   "n": 3,
+   "year": 2017,
+   "dates": "February 22, 2017",
+   "place": "Monterey, CA, USA",
+   "web": "https://arxiv.org/abs/1704.08802",
+   "programme": true,
+   "host": "isfpga"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:guy-lemieux-dblpjdxgded",
+   "name": "Guy Lemieux",
+   "aliases": [],
+   "dblp": [
+    "93/6343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-gray-dblpbdbxeiga",
+   "name": "Jan Gray",
+   "aliases": [],
+   "dblp": [
+    "131/4860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-jain-dblpbdcxibad",
+   "name": "Abhishek Jain",
+   "aliases": [],
+   "dblp": [
+    "132/8103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:douglas-l-maskell-dblpgdxgggd",
+   "name": "Douglas L. Maskell",
+   "aliases": [
+    "Douglas Maskell"
+   ],
+   "dblp": [
+    "63/6663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suhaib-a-fahmy-dblpidxcgga",
+   "name": "Suhaib A. Fahmy",
+   "aliases": [
+    "Suhaib Fahmy"
+   ],
+   "dblp": [
+    "83/2660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hayden-kwok-hay-so-dblpjfxefhf",
+   "name": "Hayden Kwok-Hay So",
+   "aliases": [],
+   "dblp": [
+    "95/4575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-wawrzynek-dblpwxjohnwawrzynek",
+   "name": "John Wawrzynek",
+   "aliases": [],
+   "dblp": [
+    "w/JohnWawrzynek"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-severance-dblpbfxjcea",
+   "name": "Aaron Severance",
+   "aliases": [],
+   "dblp": [
+    "15/9240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abdullah-raouf-dblpcdixadee",
+   "name": "Abdullah Raouf",
+   "aliases": [],
+   "dblp": [
+    "238/0344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-kulkarni",
+   "name": "Amit Kulkarni",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-werner",
+   "name": "Andre Werner",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-liu",
+   "name": "Cheng Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-andrews-dblpcfxecbcyb",
+   "name": "David Andrews",
+   "aliases": [],
+   "dblp": [
+    "25/4212-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-wilson-dblpcdxhjeye",
+   "name": "David Wilson",
+   "aliases": [],
+   "dblp": [
+    "23/794-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dirk-stroobandt-dblpbexcejj",
+   "name": "Dirk Stroobandt",
+   "aliases": [],
+   "dblp": [
+    "14/2499"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eddie-hung-dblpbgxebcf",
+   "name": "Eddie Hung",
+   "aliases": [],
+   "dblp": [
+    "16/4125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatemeh-eslami-dblpacxhddb",
+   "name": "Fatemeh Eslami",
+   "aliases": [],
+   "dblp": [
+    "02/7331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-fricke-dblpbhhxdcfe",
+   "name": "Florian Fricke",
+   "aliases": [],
+   "dblp": [
+    "177/3254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:greg-stitt-dblpbfxbggh",
+   "name": "Greg Stitt",
+   "aliases": [],
+   "dblp": [
+    "15/1667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ho-cheung-ng-dblpbeaxccge",
+   "name": "Ho-Cheung Ng",
+   "aliases": [],
+   "dblp": [
+    "140/2264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hossein-omidian-dblpbebxjcia",
+   "name": "Hossein Omidian",
+   "aliases": [],
+   "dblp": [
+    "141/9280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joe-edwards-dblpbebxjcca",
+   "name": "Joe Edwards",
+   "aliases": [],
+   "dblp": [
+    "141/9220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joel-vandergriendt-dblpcdixacgi",
+   "name": "Joel Vandergriendt",
+   "aliases": [],
+   "dblp": [
+    "238/0268"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-andryc-dblpgfxhhig",
+   "name": "Kevin Andryc",
+   "aliases": [],
+   "dblp": [
+    "65/7786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-huebner-dblpfgxcjaa",
+   "name": "Michael Huebner",
+   "aliases": [],
+   "dblp": [
+    "56/2900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihalis-psarakis-dblpiaxbdic",
+   "name": "Mihalis Psarakis",
+   "aliases": [],
+   "dblp": [
+    "80/1382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nachiket-kapre-dblpehxfbag",
+   "name": "Nachiket Kapre",
+   "aliases": [],
+   "dblp": [
+    "47/5106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:russell-tessier-dblpcdxcdfd",
+   "name": "Russell Tessier",
+   "aliases": [],
+   "dblp": [
+    "23/2353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satwant-singh-dblpgfxeacg",
+   "name": "Satwant Singh",
+   "aliases": [],
+   "dblp": [
+    "65/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sen-ma-dblpiexheif",
+   "name": "Sen Ma",
+   "aliases": [],
+   "dblp": [
+    "84/7485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaoyi-cheng-dblpicxjcea",
+   "name": "Shaoyi Cheng",
+   "aliases": [],
+   "dblp": [
+    "82/9240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddhartha-dblpbfdxagei",
+   "name": "Siddhartha",
+   "aliases": [],
+   "dblp": [
+    "153/0648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-wilton-dblpwxstevenjewilton",
+   "name": "Steven Wilton",
+   "aliases": [],
+   "dblp": [
+    "w/StevenJEWilton"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tedy-thomas-dblpbghxjjdi",
+   "name": "Tedy Thomas",
+   "aliases": [],
+   "dblp": [
+    "167/9938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-watzka-dblpcdixaeda",
+   "name": "Tom Watzka",
+   "aliases": [],
+   "dblp": [
+    "238/0430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangwei-li-dblpbcaxjdij",
+   "name": "Xiangwei Li",
+   "aliases": [],
+   "dblp": [
+    "120/9389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zeyad-aklah-dblpbgaxhgfi",
+   "name": "Zeyad Aklah",
+   "aliases": [],
+   "dblp": [
+    "160/7658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-yiannacouras-dblpgbxdifc",
+   "name": "Peter Yiannacouras",
+   "aliases": [],
+   "dblp": [
+    "61/3852"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steve-trimberger-dblpjixbeii",
+   "name": "Steve Trimberger",
+   "aliases": [],
+   "dblp": [
+    "98/1488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "olaf2016:000",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "olaf2016:001",
+   "edition": 2,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hayden-kwok-hay-so-dblpjfxefhf",
+     "as_printed": "Hayden Kwok-Hay So",
+     "role": "organizer"
+    },
+    {
+     "id": "name:john-wawrzynek-dblpwxjohnwawrzynek",
+     "as_printed": "John Wawrzynek",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:002",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "olaf2016:003",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automated Space/Time Scaling of Streaming Task Graph",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hossein-omidian-dblpbebxjcia",
+     "as_printed": "Hossein Omidian"
+    },
+    {
+     "id": "name:guy-lemieux-dblpjdxgded",
+     "as_printed": "Guy Lemieux"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:004",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "An Area-Efficient FPGA Overlay Architecture using Time-multiplexed DSP Block based Functional Units",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:xiangwei-li-dblpbcaxjdij",
+     "as_printed": "Xiangwei Li"
+    },
+    {
+     "id": "name:abhishek-jain-dblpbdcxibad",
+     "as_printed": "Abhishek Jain"
+    },
+    {
+     "id": "name:douglas-l-maskell-dblpgdxgggd",
+     "as_printed": "Douglas Maskell"
+    },
+    {
+     "id": "name:suhaib-a-fahmy-dblpidxcgga",
+     "as_printed": "Suhaib Fahmy"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:005",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "High Level Synthesis with a Dataflow Architectural Template",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:shaoyi-cheng-dblpicxjcea",
+     "as_printed": "Shaoyi Cheng"
+    },
+    {
+     "id": "name:john-wawrzynek-dblpwxjohnwawrzynek",
+     "as_printed": "John Wawrzynek"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:006",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Reliability-Aware Overlay Architectures for FPGAs: Features and Design Challenges",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:mihalis-psarakis-dblpiaxbdic",
+     "as_printed": "Mihalis Psarakis"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:007",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Accelerator",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jan-gray-dblpbdbxeiga",
+     "as_printed": "Jan Gray"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:008",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Soft GPGPUs for Embedded FPGAs: An Architectural Evaluation",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:kevin-andryc-dblpgfxhhig",
+     "as_printed": "Kevin Andryc"
+    },
+    {
+     "id": "name:tedy-thomas-dblpbghxjjdi",
+     "as_printed": "Tedy Thomas"
+    },
+    {
+     "id": "name:russell-tessier-dblpcdxcdfd",
+     "as_printed": "Russell Tessier"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:009",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Soft Processor Overlay with Tightly-coupled FPGA Accelerator",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ho-cheung-ng-dblpbeaxccge",
+     "as_printed": "Ho-Cheung Ng"
+    },
+    {
+     "id": "name:cheng-liu",
+     "as_printed": "Cheng Liu"
+    },
+    {
+     "id": "name:hayden-kwok-hay-so-dblpjfxefhf",
+     "as_printed": "Hayden Kwok-Hay So"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:010",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Enabling Effective FPGA Debug using Overlays: Opportunities and Challenges",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:fatemeh-eslami-dblpacxhddb",
+     "as_printed": "Fatemeh Eslami"
+    },
+    {
+     "id": "name:eddie-hung-dblpbgxebcf",
+     "as_printed": "Eddie Hung"
+    },
+    {
+     "id": "name:steven-wilton-dblpwxstevenjewilton",
+     "as_printed": "Steven Wilton"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:011",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Dynamic Overlay Supporting Just-In-Time Assembly to Construct Customized Hardware Accelerators",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:zeyad-aklah-dblpbgaxhgfi",
+     "as_printed": "Zeyad Aklah"
+    },
+    {
+     "id": "name:sen-ma-dblpiexheif",
+     "as_printed": "Sen Ma"
+    },
+    {
+     "id": "name:david-andrews-dblpcfxecbcyb",
+     "as_printed": "David Andrews"
+    }
+   ]
+  },
+  {
+   "id": "olaf2016:012",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Panel",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "olaf2016:013",
+   "edition": 2,
+   "year": 2016,
+   "kind": "panel",
+   "title": "I need that last MHz of performance, take that overlay away!",
+   "session": "Panel",
+   "people": [
+    {
+     "id": "name:guy-lemieux-dblpjdxgded",
+     "as_printed": "Guy Lemieux",
+     "role": "panelist"
+    },
+    {
+     "id": "name:jan-gray-dblpbdbxeiga",
+     "as_printed": "Jan Gray",
+     "role": "panelist"
+    },
+    {
+     "id": "name:hayden-kwok-hay-so-dblpjfxefhf",
+     "as_printed": "Hayden Kwok-Hay So",
+     "role": "panelist"
+    },
+    {
+     "id": "name:steve-trimberger-dblpjixbeii",
+     "as_printed": "Steve Trimberger",
+     "role": "panelist"
+    },
+    {
+     "id": "name:peter-yiannacouras-dblpgbxdifc",
+     "as_printed": "Peter Yiannacouras",
+     "role": "panelist"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:000",
+   "edition": 3,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "olaf2017:001",
+   "edition": 3,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hayden-kwok-hay-so-dblpjfxefhf",
+     "as_printed": "Hayden Kwok-Hay So",
+     "role": "organizer"
+    },
+    {
+     "id": "name:john-wawrzynek-dblpwxjohnwawrzynek",
+     "as_printed": "John Wawrzynek",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:002",
+   "edition": 3,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talk",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "olaf2017:003",
+   "edition": 3,
+   "year": 2017,
+   "kind": "talk",
+   "title": "The State of FPGA Overlays",
+   "session": "Talk",
+   "people": [
+    {
+     "id": "name:hayden-kwok-hay-so-dblpjfxefhf",
+     "as_printed": "Hayden Kwok-Hay So"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:004",
+   "edition": 3,
+   "year": 2017,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "olaf2017:005",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Pixie: A heterogeneous Virtual Coarse-Grained Reconfigurable Array for high performance image processing applications",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:amit-kulkarni",
+     "as_printed": "Amit Kulkarni"
+    },
+    {
+     "id": "name:dirk-stroobandt-dblpbexcejj",
+     "as_printed": "Dirk Stroobandt"
+    },
+    {
+     "id": "name:andre-werner",
+     "as_printed": "Andre Werner"
+    },
+    {
+     "id": "name:florian-fricke-dblpbhhxdcfe",
+     "as_printed": "Florian Fricke"
+    },
+    {
+     "id": "name:michael-huebner-dblpfgxcjaa",
+     "as_printed": "Michael Huebner"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:006",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Resource-Aware Just-in-Time OpenCL Compiler for Coarse-Grained FPGA Overlays",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:abhishek-jain-dblpbdcxibad",
+     "as_printed": "Abhishek Jain"
+    },
+    {
+     "id": "name:douglas-l-maskell-dblpgdxgggd",
+     "as_printed": "Douglas L. Maskell"
+    },
+    {
+     "id": "name:suhaib-a-fahmy-dblpidxcgga",
+     "as_printed": "Suhaib A. Fahmy"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:007",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Scalable, Low-Overhead Finite-State Machine Overlay for Rapid FPGA Application Development",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:david-wilson-dblpcdxhjeye",
+     "as_printed": "David Wilson"
+    },
+    {
+     "id": "name:greg-stitt-dblpbfxbggh",
+     "as_printed": "Greg Stitt"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:008",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Out-of-order dataflow scheduling for FPGA Overlays",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:siddhartha-dblpbfdxagei",
+     "as_printed": "Siddhartha"
+    },
+    {
+     "id": "name:nachiket-kapre-dblpehxfbag",
+     "as_printed": "Nachiket Kapre"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:009",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "GRVI Phalanx On Xilinx Virtex UltraScale+: A 1,680-core, 26 MB RISC-V Parallel Processor Overlay",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jan-gray-dblpbdbxeiga",
+     "as_printed": "Jan Gray"
+    }
+   ]
+  },
+  {
+   "id": "olaf2017:010",
+   "edition": 3,
+   "year": 2017,
+   "kind": "paper",
+   "title": "TinBiNN: Tiny Binarized Neural Network Overlay in Less Than 5,000 4-LUTs",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:joe-edwards-dblpbebxjcca",
+     "as_printed": "Joe Edwards"
+    },
+    {
+     "id": "name:joel-vandergriendt-dblpcdixacgi",
+     "as_printed": "Joel Vandergriendt"
+    },
+    {
+     "id": "name:aaron-severance-dblpbfxjcea",
+     "as_printed": "Aaron Severance"
+    },
+    {
+     "id": "name:abdullah-raouf-dblpcdixadee",
+     "as_printed": "Abdullah Raouf"
+    },
+    {
+     "id": "name:tom-watzka-dblpcdixaeda",
+     "as_printed": "Tom Watzka"
+    },
+    {
+     "id": "name:satwant-singh-dblpgfxeacg",
+     "as_printed": "Satwant Singh"
+    },
+    {
+     "id": "name:guy-lemieux-dblpjdxgded",
+     "as_printed": "Guy Lemieux"
+    }
+   ]
+  }
+ ]
+}
