@@ -1,0 +1,291 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "human3d",
+  "short": "Human Pose, Motion, Activities and Shape in 3D",
+  "name": "Workshop on Human Pose, Motion, Activities and Shape in 3D",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/human3d/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "June 18-22, 2018",
+   "place": "Salt Lake City, UT, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W17",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:akshay-rangesh-dblpbhjxdibb",
+   "name": "Akshay Rangesh",
+   "aliases": [],
+   "dblp": [
+    "179/3811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-balkis-dblpcdaxcaeh",
+   "name": "Ali Balkis",
+   "aliases": [],
+   "dblp": [
+    "230/2047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cengiz-oztireli-dblphaxgcbi",
+   "name": "Cengiz Öztireli",
+   "aliases": [],
+   "dblp": [
+    "70/6218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:endri-dibra-dblpbfjxbcce",
+   "name": "Endri Dibra",
+   "aliases": [],
+   "dblp": [
+    "159/1224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felix-kuhnke-dblpcadxdbaf",
+   "name": "Felix Kuhnke",
+   "aliases": [],
+   "dblp": [
+    "203/3105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-s-zelek-dblpibxhaab",
+   "name": "John S. Zelek",
+   "aliases": [],
+   "dblp": [
+    "81/7001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorn-ostermann-dblpoxjornostermann",
+   "name": "Jörn Ostermann",
+   "aliases": [],
+   "dblp": [
+    "o/JornOstermann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maren-awiszus-dblpccaxchgc",
+   "name": "Maren Awiszus",
+   "aliases": [],
+   "dblp": [
+    "220/2762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markus-h-gross-dblpgxmarkushgross",
+   "name": "Markus H. Gross",
+   "aliases": [],
+   "dblp": [
+    "g/MarkusHGross"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+   "name": "Mohan M. Trivedi",
+   "aliases": [],
+   "dblp": [
+    "t/MohanMTrivedi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nolan-lunscher-dblpcbdxebad",
+   "name": "Nolan Lunscher",
+   "aliases": [],
+   "dblp": [
+    "213/4103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silvan-melchior-dblpcdaxbjib",
+   "name": "Silvan Melchior",
+   "aliases": [],
+   "dblp": [
+    "230/1981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stella-grasshof-dblpbeaxbhif",
+   "name": "Stella Grasshof",
+   "aliases": [],
+   "dblp": [
+    "140/1785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-wolf-dblpeexeecdyba",
+   "name": "Thomas Wolf",
+   "aliases": [],
+   "dblp": [
+    "44/4423-10"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "human3d2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Monocular RGB Hand Pose Inference From Unsupervised Refinable Nets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:endri-dibra-dblpbfjxbcce",
+     "as_printed": "Endri Dibra"
+    },
+    {
+     "id": "name:silvan-melchior-dblpcdaxbjib",
+     "as_printed": "Silvan Melchior"
+    },
+    {
+     "id": "name:ali-balkis-dblpcdaxcaeh",
+     "as_printed": "Ali Balkis"
+    },
+    {
+     "id": "name:thomas-wolf-dblpeexeecdyba",
+     "as_printed": "Thomas Wolf"
+    },
+    {
+     "id": "name:cengiz-oztireli-dblphaxgcbi",
+     "as_printed": "Cengiz Öztireli"
+    },
+    {
+     "id": "name:markus-h-gross-dblpgxmarkushgross",
+     "as_printed": "Markus H. Gross"
+    }
+   ]
+  },
+  {
+   "id": "human3d2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Unsupervised Features for Facial Expression Intensity Estimation Over Time",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maren-awiszus-dblpccaxchgc",
+     "as_printed": "Maren Awiszus"
+    },
+    {
+     "id": "name:stella-grasshof-dblpbeaxbhif",
+     "as_printed": "Stella Grasshof"
+    },
+    {
+     "id": "name:felix-kuhnke-dblpcadxdbaf",
+     "as_printed": "Felix Kuhnke"
+    },
+    {
+     "id": "name:jorn-ostermann-dblpoxjornostermann",
+     "as_printed": "Jörn Ostermann"
+    }
+   ]
+  },
+  {
+   "id": "human3d2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Deep Learning Whole Body Point Cloud Scans From a Single Depth Map",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nolan-lunscher-dblpcbdxebad",
+     "as_printed": "Nolan Lunscher"
+    },
+    {
+     "id": "name:john-s-zelek-dblpibxhaab",
+     "as_printed": "John S. Zelek"
+    }
+   ]
+  },
+  {
+   "id": "human3d2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "HandyNet: A One-Stop Solution to Detect, Segment, Localize & Analyze Driver Hands",
+   "session": "",
+   "people": [
+    {
+     "id": "name:akshay-rangesh-dblpbhjxdibb",
+     "as_printed": "Akshay Rangesh"
+    },
+    {
+     "id": "name:mohan-m-trivedi-dblptxmohanmtrivedi",
+     "as_printed": "Mohan M. Trivedi"
+    }
+   ]
+  }
+ ]
+}

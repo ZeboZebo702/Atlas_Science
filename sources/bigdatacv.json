@@ -1,0 +1,655 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bigdatacv",
+  "short": "BDCV",
+  "name": "Workshop on Big Data Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/bigdatacv/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "June 23-28, 2013",
+   "place": "Portland, OR, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W9",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:a-n-rajagopalan-dblphdxdehd",
+   "name": "A. N. Rajagopalan",
+   "aliases": [],
+   "dblp": [
+    "73/3473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhinav-goel-dblpbcexcjbe",
+   "name": "Abhinav Goel",
+   "aliases": [],
+   "dblp": [
+    "124/2914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-r-mahoney-dblpbebxbchg",
+   "name": "Andrew R. Mahoney",
+   "aliases": [],
+   "dblp": [
+    "141/1276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-liu-dblpfixcghayf",
+   "name": "Bo Liu",
+   "aliases": [],
+   "dblp": [
+    "58/2670-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-v-jawahar-dblpjxcvjawahar",
+   "name": "C. V. Jawahar",
+   "aliases": [],
+   "dblp": [
+    "j/CVJawahar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ce-liu-dblpgbxdjdhyb",
+   "name": "Ce Liu",
+   "aliases": [],
+   "dblp": [
+    "61/3937-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chandra-kambhamettu-dblpehxehhd",
+   "name": "Chandra Kambhamettu",
+   "aliases": [],
+   "dblp": [
+    "47/4773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-zhang-dblpjexdabj",
+   "name": "Chao Zhang",
+   "aliases": [],
+   "dblp": [
+    "94/3019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-n-metaxas-dblpmxdnmetaxas",
+   "name": "Dimitris N. Metaxas",
+   "aliases": [],
+   "dblp": [
+    "m/DNMetaxas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:g-carleton-ray-dblpbebxbcih",
+   "name": "G. Carleton Ray",
+   "aliases": [],
+   "dblp": [
+    "141/1287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guodong-guo-dblpjcxefca",
+   "name": "Guodong Guo",
+   "aliases": [],
+   "dblp": [
+    "92/4520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guoyu-lu-dblpbcaxijgcyb",
+   "name": "Guoyu Lu",
+   "aliases": [],
+   "dblp": [
+    "120/8962-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-g-medioni-dblpacxdabg",
+   "name": "Gérard G. Medioni",
+   "aliases": [],
+   "dblp": [
+    "02/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hajo-eicken-dblpbcjxjbfh",
+   "name": "Hajo Eicken",
+   "aliases": [],
+   "dblp": [
+    "129/9157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-prokaj-dblpfcxfgah",
+   "name": "Jan Prokaj",
+   "aliases": [],
+   "dblp": [
+    "52/5607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-sun-dblpgixejec",
+   "name": "Jian Sun",
+   "aliases": [],
+   "dblp": [
+    "68/4942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jongmoo-choi-dblpgbxeehg",
+   "name": "Jongmoo Choi",
+   "aliases": [],
+   "dblp": [
+    "61/4476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kwan-yee-kenneth-wong-dblpwxkwanyeekennethwong",
+   "name": "Kwan-Yee Kenneth Wong",
+   "aliases": [],
+   "dblp": [
+    "w/KwanYeeKennethWong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-zhang-dblpzxleizhang",
+   "name": "Lei Zhang",
+   "aliases": [],
+   "dblp": [
+    "z/LeiZhang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lin-zhong-dblpchxcffcyc",
+   "name": "Lin Zhong",
+   "aliases": [],
+   "dblp": [
+    "27/2552-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-v-rohith-dblpiixbhgi",
+   "name": "M. V. Rohith",
+   "aliases": [],
+   "dblp": [
+    "88/1768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mayank-juneja-dblpbcxbaief",
+   "name": "Mayank Juneja",
+   "aliases": [],
+   "dblp": [
+    "12/10845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pratyush-sahay-dblpbcgxaijj",
+   "name": "Pratyush Sahay",
+   "aliases": [],
+   "dblp": [
+    "126/0899"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:q-m-jonathan-wu-dblpwxqmjonathanwu",
+   "name": "Q. M. Jonathan Wu",
+   "aliases": [],
+   "dblp": [
+    "w/QMJonathanWu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-sorensen-dblpbebxbchc",
+   "name": "Scott Sorensen",
+   "aliases": [],
+   "dblp": [
+    "141/1272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaoting-zhang-dblpfdxdije",
+   "name": "Shaoting Zhang",
+   "aliases": [],
+   "dblp": [
+    "53/3894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-rhein-dblpbebxbdac",
+   "name": "Stephen Rhein",
+   "aliases": [],
+   "dblp": [
+    "141/1302"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subrahmanyam-murala-dblpgbxbaiej",
+   "name": "Subrahmanyam Murala",
+   "aliases": [],
+   "dblp": [
+    "61/10849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-yu-dblpbjxcefdyc",
+   "name": "Xiang Yu",
+   "aliases": [],
+   "dblp": [
+    "19/2453-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-jing-wang-dblpaaxfgcf",
+   "name": "Xin-Jing Wang",
+   "aliases": [],
+   "dblp": [
+    "00/5625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuemei-zhao-dblpifxdgea",
+   "name": "Xuemei Zhao",
+   "aliases": [],
+   "dblp": [
+    "85/3640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhanghui-kuang-dblpfdxbhah",
+   "name": "Zhanghui Kuang",
+   "aliases": [],
+   "dblp": [
+    "53/1707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhengping-ji-dblpcexhcd",
+   "name": "Zhengping Ji",
+   "aliases": [],
+   "dblp": [
+    "24/723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bigdatacv2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Large Scale Medical Image Search via Unsupervised PCA Hashing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiang-yu-dblpbjxcefdyc",
+     "as_printed": "Xiang Yu"
+    },
+    {
+     "id": "name:shaoting-zhang-dblpfdxdije",
+     "as_printed": "Shaoting Zhang"
+    },
+    {
+     "id": "name:bo-liu-dblpfixcghayf",
+     "as_printed": "Bo Liu"
+    },
+    {
+     "id": "name:lin-zhong-dblpchxcffcyc",
+     "as_printed": "Lin Zhong"
+    },
+    {
+     "id": "name:dimitris-n-metaxas-dblpmxdnmetaxas",
+     "as_printed": "Dimitris N. Metaxas"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Big Data Scalability Issues in WAAS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-prokaj-dblpfcxfgah",
+     "as_printed": "Jan Prokaj"
+    },
+    {
+     "id": "name:xuemei-zhao-dblpifxdgea",
+     "as_printed": "Xuemei Zhao"
+    },
+    {
+     "id": "name:jongmoo-choi-dblpgbxeehg",
+     "as_printed": "Jongmoo Choi"
+    },
+    {
+     "id": "name:gerard-g-medioni-dblpacxdabg",
+     "as_printed": "Gérard G. Medioni"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Iterative Reconstruction of Large Scenes Using Heterogeneous Feature Tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:m-v-rohith-dblpiixbhgi",
+     "as_printed": "M. V. Rohith"
+    },
+    {
+     "id": "name:stephen-rhein-dblpbebxbdac",
+     "as_printed": "Stephen Rhein"
+    },
+    {
+     "id": "name:guoyu-lu-dblpbcaxijgcyb",
+     "as_printed": "Guoyu Lu"
+    },
+    {
+     "id": "name:scott-sorensen-dblpbebxbchc",
+     "as_printed": "Scott Sorensen"
+    },
+    {
+     "id": "name:andrew-r-mahoney-dblpbebxbchg",
+     "as_printed": "Andrew R. Mahoney"
+    },
+    {
+     "id": "name:hajo-eicken-dblpbcjxjbfh",
+     "as_printed": "Hajo Eicken"
+    },
+    {
+     "id": "name:g-carleton-ray-dblpbebxbcih",
+     "as_printed": "G. Carleton Ray"
+    },
+    {
+     "id": "name:chandra-kambhamettu-dblpehxehhd",
+     "as_printed": "Chandra Kambhamettu"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Learning Regularized, Query-Dependent Bilinear Similarities for Large Scale Image Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhanghui-kuang-dblpfdxbhah",
+     "as_printed": "Zhanghui Kuang"
+    },
+    {
+     "id": "name:jian-sun-dblpgixejec",
+     "as_printed": "Jian Sun"
+    },
+    {
+     "id": "name:kwan-yee-kenneth-wong-dblpwxkwanyeekennethwong",
+     "as_printed": "Kwan-Yee Kenneth Wong"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Lost But Found? Harnessing the Internet for Photometric Completion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pratyush-sahay-dblpbcgxaijj",
+     "as_printed": "Pratyush Sahay"
+    },
+    {
+     "id": "name:a-n-rajagopalan-dblphdxdehd",
+     "as_printed": "A. N. Rajagopalan"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Duplicate Discovery on 2 Billion Internet Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xin-jing-wang-dblpaaxfgcf",
+     "as_printed": "Xin-Jing Wang"
+    },
+    {
+     "id": "name:lei-zhang-dblpzxleizhang",
+     "as_printed": "Lei Zhang"
+    },
+    {
+     "id": "name:ce-liu-dblpgbxdjdhyb",
+     "as_printed": "Ce Liu"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Efficient Category Mining by Leveraging Instance Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhinav-goel-dblpbcexcjbe",
+     "as_printed": "Abhinav Goel"
+    },
+    {
+     "id": "name:mayank-juneja-dblpbcxbaief",
+     "as_printed": "Mayank Juneja"
+    },
+    {
+     "id": "name:c-v-jawahar-dblpjxcvjawahar",
+     "as_printed": "C. V. Jawahar"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Peak Valley Edge Patterns: A New Descriptor for Biomedical Image Indexing and Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:subrahmanyam-murala-dblpgbxbaiej",
+     "as_printed": "Subrahmanyam Murala"
+    },
+    {
+     "id": "name:q-m-jonathan-wu-dblpwxqmjonathanwu",
+     "as_printed": "Q. M. Jonathan Wu"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:008",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Decoupling Sparse Coding with Fusion of Fisher Vectors and Scalable SVMs for Large-Scale Visual Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhengping-ji-dblpcexhcd",
+     "as_printed": "Zhengping Ji"
+    }
+   ]
+  },
+  {
+   "id": "bigdatacv2013:009",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Exploiting Unlabeled Ages for Aging Pattern Analysis on a Large Database",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chao-zhang-dblpjexdabj",
+     "as_printed": "Chao Zhang"
+    },
+    {
+     "id": "name:guodong-guo-dblpjcxefca",
+     "as_printed": "Guodong Guo"
+    }
+   ]
+  }
+ ]
+}

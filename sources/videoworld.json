@@ -1,0 +1,91 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "videoworld",
+  "short": "Video World Models",
+  "name": "Workshop on Video World Models: Interaction, Memory, and Efficiency",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/videoworld/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "June 3-7, 2026",
+   "place": "Denver, CO, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2026_workshops/VideoWorldModel",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:nahid-alam-dblpdeixhbad",
+   "name": "Nahid Alam",
+   "aliases": [],
+   "dblp": [
+    "348/7103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sungho-kim",
+   "name": "Sungho Kim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuseong-cheon",
+   "name": "Yuseong Cheon",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "videoworld2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Causal Physics Steering in Video World Models via Concept Activation Vectors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nahid-alam-dblpdeixhbad",
+     "as_printed": "Nahid Alam"
+    }
+   ]
+  },
+  {
+   "id": "videoworld2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "CoDA: Cosmos-driven DCT-Adaptive Sparse Attention for Efficient Robotic Trajectory Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuseong-cheon",
+     "as_printed": "Yuseong Cheon"
+    },
+    {
+     "id": "name:sungho-kim",
+     "as_printed": "Sungho Kim"
+    }
+   ]
+  }
+ ]
+}

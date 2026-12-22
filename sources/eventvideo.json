@@ -1,0 +1,974 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "eventvideo",
+  "short": "Event Mining",
+  "name": "IEEE Workshop on Event Mining: Detection and Recognition of Events in Video",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/eventvideo/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2003,
+   "dates": "June 16-22, 2003",
+   "place": "Madison, WI, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2004,
+   "dates": "June 27 - July 2, 2004",
+   "place": "Washington, DC, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:chris-stauffer-dblpjexcbgj",
+   "name": "Chris Stauffer",
+   "aliases": [],
+   "dblp": [
+    "94/2169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ram-nevatia-dblpnxramakantnevatia",
+   "name": "Ram Nevatia",
+   "aliases": [],
+   "dblp": [
+    "n/RamakantNevatia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-murat-tekalp-dblpaaxfacj",
+   "name": "A. Murat Tekalp",
+   "aliases": [],
+   "dblp": [
+    "00/5029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-f-bobick-dblpbxaaronfbobick",
+   "name": "Aaron F. Bobick",
+   "aliases": [],
+   "dblp": [
+    "b/AaronFBobick"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmet-ekin-dblphexbgfb",
+   "name": "Ahmet Ekin",
+   "aliases": [],
+   "dblp": [
+    "74/1651"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aly-a-farag-dblpffxgeba",
+   "name": "Aly A. Farag",
+   "aliases": [],
+   "dblp": [
+    "55/6410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury",
+   "name": "Amit K. Roy-Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "c/AmitKRoyChowdhury"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayman-el-baz-dblphfxcgb",
+   "name": "Ayman El-Baz",
+   "aliases": [],
+   "dblp": [
+    "75/261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bir-bhanu-dblpbxbirbhanu",
+   "name": "Bir Bhanu",
+   "aliases": [],
+   "dblp": [
+    "b/BirBhanu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bob-bolles-dblpiexegcg",
+   "name": "Bob Bolles",
+   "aliases": [],
+   "dblp": [
+    "84/4626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-town-dblpcexhhh",
+   "name": "Christopher Town",
+   "aliases": [],
+   "dblp": [
+    "24/777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-dementhon-dblpfdxcjaj",
+   "name": "Daniel DeMenthon",
+   "aliases": [],
+   "dblp": [
+    "53/2909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-gatica-perez-dblpffxbdci",
+   "name": "Daniel Gatica-Perez",
+   "aliases": [],
+   "dblp": [
+    "55/1328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-s-doermann-dblpiixgjcb",
+   "name": "David S. Doermann",
+   "aliases": [],
+   "dblp": [
+    "88/6921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dong-zhang-dblpgixdcefyb",
+   "name": "Dong Zhang",
+   "aliases": [],
+   "dblp": [
+    "68/3245-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatih-porikli-dblppxfatihmuratporikli",
+   "name": "Fatih Porikli",
+   "aliases": [],
+   "dblp": [
+    "p/FatihMuratPorikli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgy-l-gimel-farb-dblpcgxchca",
+   "name": "Georgy L. Gimel'farb",
+   "aliases": [],
+   "dblp": [
+    "26/2720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-lathoud-dblpdhxgiab",
+   "name": "Guillaume Lathoud",
+   "aliases": [],
+   "dblp": [
+    "37/6801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hangzai-luo-dblpfixdgea",
+   "name": "Hangzai Luo",
+   "aliases": [],
+   "dblp": [
+    "58/3640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iain-mccowan-dblpjjxghhh",
+   "name": "Iain McCowan",
+   "aliases": [],
+   "dblp": [
+    "99/6777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-a-pushee-dblpcjxdhjd",
+   "name": "Ian A. Pushee",
+   "aliases": [],
+   "dblp": [
+    "29/3793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irfan-a-essa-dblpexirfanaessa",
+   "name": "Irfan A. Essa",
+   "aliases": [],
+   "dblp": [
+    "e/IrfanAEssa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-w-davis-dblphcxfghj",
+   "name": "James W. Davis",
+   "aliases": [],
+   "dblp": [
+    "72/5679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerry-r-hobbs-dblpjjxfgeg",
+   "name": "Jerry R. Hobbs",
+   "aliases": [],
+   "dblp": [
+    "99/5646"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianping-fan-dblpgjxcdga",
+   "name": "Jianping Fan",
+   "aliases": [],
+   "dblp": [
+    "69/2360"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joemon-m-jose-dblpiexfbac",
+   "name": "Joemon M. Jose",
+   "aliases": [],
+   "dblp": [
+    "84/5102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junghye-min-dblpjdxeie",
+   "name": "Junghye Min",
+   "aliases": [],
+   "dblp": [
+    "93/484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:larry-s-davis-dblpdxlarrysdavis",
+   "name": "Larry S. Davis",
+   "aliases": [],
+   "dblp": [
+    "d/LarrySDavis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-yu-dblphaxfjbd",
+   "name": "Li Yu",
+   "aliases": [],
+   "dblp": [
+    "70/5913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-baillie-dblphgxcbej",
+   "name": "Mark Baillie",
+   "aliases": [],
+   "dblp": [
+    "76/2149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nagia-m-ghanem-dblpihxefbb",
+   "name": "Nagia M. Ghanem",
+   "aliases": [],
+   "dblp": [
+    "87/4511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raffay-hamid-dblpdixfb",
+   "name": "Raffay Hamid",
+   "aliases": [],
+   "dblp": [
+    "38/51"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rama-chellappa-dblpcxramachellappa",
+   "name": "Rama Chellappa",
+   "aliases": [],
+   "dblp": [
+    "c/RamaChellappa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rangachar-kasturi-dblpkxrangacharkasturi",
+   "name": "Rangachar Kasturi",
+   "aliases": [],
+   "dblp": [
+    "k/RangacharKasturi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sadiye-guler-dblpiaxfbad",
+   "name": "Sadiye Guler",
+   "aliases": [],
+   "dblp": [
+    "80/5103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samy-bengio-dblpbxsamybengio",
+   "name": "Samy Bengio",
+   "aliases": [],
+   "dblp": [
+    "b/SamyBengio"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sohail-nadimi-dblpgexcfeh",
+   "name": "Sohail Nadimi",
+   "aliases": [],
+   "dblp": [
+    "64/2547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somboon-hongeng-dblpaaxdcbh",
+   "name": "Somboon Hongeng",
+   "aliases": [],
+   "dblp": [
+    "00/3217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tao-zhao-dblpgcxghhgyb",
+   "name": "Tao Zhao",
+   "aliases": [],
+   "dblp": [
+    "62/6776-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terrance-e-boult-dblpaixgefi",
+   "name": "Terrance E. Boult",
+   "aliases": [],
+   "dblp": [
+    "08/6458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tetsuji-haga-dblpfexdebd",
+   "name": "Tetsuji Haga",
+   "aliases": [],
+   "dblp": [
+    "54/3413"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vera-m-kettnaker-dblpfdxchij",
+   "name": "Vera M. Kettnaker",
+   "aliases": [],
+   "dblp": [
+    "53/2789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:winnie-h-liang-dblpbhixffbi",
+   "name": "Winnie H. Liang",
+   "aliases": [],
+   "dblp": [
+    "178/5518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-huang-dblphfxgedeybh",
+   "name": "Yan Huang",
+   "aliases": [],
+   "dblp": [
+    "75/6434-17"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yifan-shi-dblpjbxbchiyg",
+   "name": "Yifan Shi",
+   "aliases": [],
+   "dblp": [
+    "91/1278-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "eventvideo2003:000",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Time-dependent HMMs for visual intrusion detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vera-m-kettnaker-dblpfdxchij",
+     "as_printed": "Vera M. Kettnaker"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:001",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Estimating Tracking Sources and Sinks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chris-stauffer-dblpjexcbgj",
+     "as_printed": "Chris Stauffer"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:002",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Generic Event Detection in Sports Video using Cinematic Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ahmet-ekin-dblphexbgfb",
+     "as_printed": "Ahmet Ekin"
+    },
+    {
+     "id": "name:a-murat-tekalp-dblpaaxfacj",
+     "as_printed": "A. Murat Tekalp"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:003",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Principal Video Shot: Linking Low-Level Perceptional Features to Semantic Video Events",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jianping-fan-dblpgjxcdga",
+     "as_printed": "Jianping Fan"
+    },
+    {
+     "id": "name:hangzai-luo-dblpfixdgea",
+     "as_printed": "Hangzai Luo"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:004",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "ARGMode - Activity Recognition using Graphical Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raffay-hamid-dblpdixfb",
+     "as_printed": "Raffay Hamid"
+    },
+    {
+     "id": "name:yan-huang-dblphfxgedeybh",
+     "as_printed": "Yan Huang"
+    },
+    {
+     "id": "name:irfan-a-essa-dblpexirfanaessa",
+     "as_printed": "Irfan A. Essa"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:005",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Hierarchical Language-based Representation of Events in Video Streams",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ram-nevatia-dblpnxramakantnevatia",
+     "as_printed": "Ram Nevatia"
+    },
+    {
+     "id": "name:tao-zhao-dblpgcxghhgyb",
+     "as_printed": "Tao Zhao"
+    },
+    {
+     "id": "name:somboon-hongeng-dblpaaxdcbh",
+     "as_printed": "Somboon Hongeng"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:006",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "P-Net: A Representation for Partially-Sequenced, Multi-stream Activity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yifan-shi-dblpjbxbchiyg",
+     "as_printed": "Yifan Shi"
+    },
+    {
+     "id": "name:aaron-f-bobick-dblpbxaaronfbobick",
+     "as_printed": "Aaron F. Bobick"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:007",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "A Factorization Approach for Activity Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury",
+     "as_printed": "Amit K. Roy-Chowdhury"
+    },
+    {
+     "id": "name:rama-chellappa-dblpcxramachellappa",
+     "as_printed": "Rama Chellappa"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2003:008",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "A Video Event Detection and Mining Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sadiye-guler-dblpiaxfbad",
+     "as_printed": "Sadiye Guler"
+    },
+    {
+     "id": "name:winnie-h-liang-dblpbhixffbi",
+     "as_printed": "Winnie H. Liang"
+    },
+    {
+     "id": "name:ian-a-pushee-dblpcjxdhjd",
+     "as_printed": "Ian A. Pushee"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:000",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Physics-Based Cooperative Sensor Fusion for Moving Object Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sohail-nadimi-dblpgexcfeh",
+     "as_printed": "Sohail Nadimi"
+    },
+    {
+     "id": "name:bir-bhanu-dblpbxbirbhanu",
+     "as_printed": "Bir Bhanu"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:001",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Precise Image Segmentation by Iterative EM-Based Approximation of Empirical Grey Level Distributions with Linear Combinations of Gaussians",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aly-a-farag-dblpffxgeba",
+     "as_printed": "Aly A. Farag"
+    },
+    {
+     "id": "name:ayman-el-baz-dblphfxcgb",
+     "as_printed": "Ayman El-Baz"
+    },
+    {
+     "id": "name:georgy-l-gimel-farb-dblpcgxchca",
+     "as_printed": "Georgy L. Gimel'farb"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:002",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "An Audio-Based Sports Video Segmentation and Event Detection Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-baillie-dblphgxcbej",
+     "as_printed": "Mark Baillie"
+    },
+    {
+     "id": "name:joemon-m-jose-dblpiexfbac",
+     "as_printed": "Joemon M. Jose"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:003",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Sequential Reliable-Inference for Rapid Detection of Human Actions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:james-w-davis-dblphcxfghj",
+     "as_printed": "James W. Davis"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:004",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Representation and Recognition of Events in Surveillance Video Using Petri Nets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nagia-m-ghanem-dblpihxefbb",
+     "as_printed": "Nagia M. Ghanem"
+    },
+    {
+     "id": "name:daniel-dementhon-dblpfdxcjaj",
+     "as_printed": "Daniel DeMenthon"
+    },
+    {
+     "id": "name:david-s-doermann-dblpiixgjcb",
+     "as_printed": "David S. Doermann"
+    },
+    {
+     "id": "name:larry-s-davis-dblpdxlarrysdavis",
+     "as_printed": "Larry S. Davis"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:005",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Understanding Images of Graphical User Interfaces: A New Approach to Activity Recognition for Visual Surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-yu-dblphaxfjbd",
+     "as_printed": "Li Yu"
+    },
+    {
+     "id": "name:terrance-e-boult-dblpaixgefi",
+     "as_printed": "Terrance E. Boult"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:006",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Event Detection by Eigenvector Decomposition Using Object and Frame Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fatih-porikli-dblppxfatihmuratporikli",
+     "as_printed": "Fatih Porikli"
+    },
+    {
+     "id": "name:tetsuji-haga-dblpfexdebd",
+     "as_printed": "Tetsuji Haga"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:007",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Learning a Factorized Segmental Representation of Far-Field Tracking Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chris-stauffer-dblpjexcbgj",
+     "as_printed": "Chris Stauffer"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:008",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Ontology-Driven Bayesian Networks for Dynamic Scene Understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christopher-town-dblpcexhhh",
+     "as_printed": "Christopher Town"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:009",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Modeling Individual and Group Actions in Meetings: A Two-Layer HMM Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dong-zhang-dblpgixdcefyb",
+     "as_printed": "Dong Zhang"
+    },
+    {
+     "id": "name:daniel-gatica-perez-dblpffxbdci",
+     "as_printed": "Daniel Gatica-Perez"
+    },
+    {
+     "id": "name:samy-bengio-dblpbxsamybengio",
+     "as_printed": "Samy Bengio"
+    },
+    {
+     "id": "name:iain-mccowan-dblpjjxghhh",
+     "as_printed": "Iain McCowan"
+    },
+    {
+     "id": "name:guillaume-lathoud-dblpdhxgiab",
+     "as_printed": "Guillaume Lathoud"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:010",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Extraction and Temporal Segmentation of Multiple Motion Trajectories in Human Motion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:junghye-min-dblpjdxeie",
+     "as_printed": "Junghye Min"
+    },
+    {
+     "id": "name:rangachar-kasturi-dblpkxrangacharkasturi",
+     "as_printed": "Rangachar Kasturi"
+    }
+   ]
+  },
+  {
+   "id": "eventvideo2004:011",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "An Ontology for Video Event Representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ram-nevatia-dblpnxramakantnevatia",
+     "as_printed": "Ram Nevatia"
+    },
+    {
+     "id": "name:jerry-r-hobbs-dblpjjxfgeg",
+     "as_printed": "Jerry R. Hobbs"
+    },
+    {
+     "id": "name:bob-bolles-dblpiexegcg",
+     "as_printed": "Bob Bolles"
+    }
+   ]
+  }
+ ]
+}

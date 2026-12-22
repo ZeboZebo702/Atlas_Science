@@ -1,0 +1,805 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dl4vslam",
+  "short": "DL4VSLAM",
+  "name": "International Workshop on Deep Learning for Visual SLAM",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/dl4vslam/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "June 18-22, 2018",
+   "place": "Salt Lake City, UT, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W9",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:arun-c-s-kumar-dblpbiaxgddh",
+   "name": "Arun C. S. Kumar",
+   "aliases": [],
+   "dblp": [
+    "180/6337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mukta-prasad-dblpgjxigd",
+   "name": "Mukta Prasad",
+   "aliases": [],
+   "dblp": [
+    "69/863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+   "name": "Suchendra M. Bhandarkar",
+   "aliases": [],
+   "dblp": [
+    "b/SuchendraMBhandarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-markham-dblpidxhbgj",
+   "name": "Andrew Markham",
+   "aliases": [],
+   "dblp": [
+    "83/7169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-rabinovich-dblpibxebjd",
+   "name": "Andrew Rabinovich",
+   "aliases": [],
+   "dblp": [
+    "81/4193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bassam-abdallah-dblpcdaxcddj",
+   "name": "Bassam Abdallah",
+   "aliases": [],
+   "dblp": [
+    "230/2339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-yang-dblpegxjjjych",
+   "name": "Bo Yang",
+   "aliases": [],
+   "dblp": [
+    "46/999-27"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-witt-dblpcbhxcchd",
+   "name": "Christian Witt",
+   "aliases": [],
+   "dblp": [
+    "217/2273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-detone-dblpbicxbjbi",
+   "name": "Daniel DeTone",
+   "aliases": [],
+   "dblp": [
+    "182/1918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:devendra-singh-chaplot-dblpbgbxaadi",
+   "name": "Devendra Singh Chaplot",
+   "aliases": [],
+   "dblp": [
+    "161/0038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emilio-parisotto-dblpbggxgfhj",
+   "name": "Emilio Parisotto",
+   "aliases": [],
+   "dblp": [
+    "166/6579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ganesh-iyer-dblpjexhiif",
+   "name": "Ganesh Iyer",
+   "aliases": [],
+   "dblp": [
+    "94/7885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georg-arbeiter-dblpcbxjiai",
+   "name": "Georg Arbeiter",
+   "aliases": [],
+   "dblp": [
+    "21/9808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gunshi-gupta-dblpcbixffec",
+   "name": "Gunshi Gupta",
+   "aliases": [],
+   "dblp": [
+    "218/5542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongkai-wen-dblpffxhhad",
+   "name": "Hongkai Wen",
+   "aliases": [],
+   "dblp": [
+    "55/7703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-krishna-murthy-dblpbjcxhdje",
+   "name": "J. Krishna Murthy",
+   "aliases": [],
+   "dblp": [
+    "192/7394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-zhang-dblpahxdbeyfa",
+   "name": "Jian Zhang",
+   "aliases": [],
+   "dblp": [
+    "07/314-50"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-madhava-krishna-dblpjaxeiee",
+   "name": "K. Madhava Krishna",
+   "aliases": [],
+   "dblp": [
+    "90/4844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuya-iwami-dblpccfxfffj",
+   "name": "Kazuya Iwami",
+   "aliases": [],
+   "dblp": [
+    "225/5559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kihong-park-dblppxkihongpark",
+   "name": "Kihong Park",
+   "aliases": [],
+   "dblp": [
+    "p/KihongPark"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiyoharu-aizawa-dblphbxfecg",
+   "name": "Kiyoharu Aizawa",
+   "aliases": [],
+   "dblp": [
+    "71/5426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kwanghoon-sohn-dblpcbxcdhd",
+   "name": "Kwanghoon Sohn",
+   "aliases": [],
+   "dblp": [
+    "21/2373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lachlan-nicholson-dblpbigxidfg",
+   "name": "Lachlan Nicholson",
+   "aliases": [],
+   "dblp": [
+    "186/8356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liam-paull-dblpfexheic",
+   "name": "Liam Paull",
+   "aliases": [],
+   "dblp": [
+    "54/7482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-contreras-dblpdedxhbgdyb",
+   "name": "Luis Contreras",
+   "aliases": [],
+   "dblp": [
+    "343/7163-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masaya-kaneko-dblpbcexcdfg",
+   "name": "Masaya Kaneko",
+   "aliases": [],
+   "dblp": [
+    "124/2356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-milford-dblpabxeach",
+   "name": "Michael Milford",
+   "aliases": [],
+   "dblp": [
+    "01/4027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niki-trigoni-dblptxnikitrigoni",
+   "name": "Niki Trigoni",
+   "aliases": [],
+   "dblp": [
+    "t/NikiTrigoni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niko-sunderhauf-dblpfbxehbb",
+   "name": "Niko Sünderhauf",
+   "aliases": [],
+   "dblp": [
+    "51/4711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruslan-salakhutdinov-dblpgcxfiie",
+   "name": "Ruslan Salakhutdinov",
+   "aliases": [],
+   "dblp": [
+    "62/5884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
+   "name": "Senthil Kumar Yogamani",
+   "aliases": [],
+   "dblp": [
+    "141/1308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seungryong-kim-dblpbebxjjff",
+   "name": "Seungryong Kim",
+   "aliases": [],
+   "dblp": [
+    "141/9955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuyu-lin-dblpbjfxjicd",
+   "name": "Shuyu Lin",
+   "aliases": [],
+   "dblp": [
+    "195/9823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-milz-dblpfaxeeea",
+   "name": "Stefan Milz",
+   "aliases": [],
+   "dblp": [
+    "50/4440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sungil-choi-dblpcbexjacc",
+   "name": "Sungil Choi",
+   "aliases": [],
+   "dblp": [
+    "214/9022"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomasz-malisiewicz-dblpdfxbjac",
+   "name": "Tomasz Malisiewicz",
+   "aliases": [],
+   "dblp": [
+    "35/1902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toru-ogawa-dblpfixjeaf",
+   "name": "Toru Ogawa",
+   "aliases": [],
+   "dblp": [
+    "58/9405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshihiko-yamasaki-dblpibxiib",
+   "name": "Toshihiko Yamasaki",
+   "aliases": [],
+   "dblp": [
+    "81/881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walterio-w-mayol-cuevas-dblpgexdgaj",
+   "name": "Walterio W. Mayol-Cuevas",
+   "aliases": [],
+   "dblp": [
+    "64/3609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoxuan-lu-dblpbfexedbd",
+   "name": "Xiaoxuan Lu",
+   "aliases": [],
+   "dblp": [
+    "154/4313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zihang-lai-dblpcchxcded",
+   "name": "Zihang Lai",
+   "aliases": [],
+   "dblp": [
+    "227/2343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dl4vslam2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "SuperPoint: Self-Supervised Interest Point Detection and Description",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-detone-dblpbicxbjbi",
+     "as_printed": "Daniel DeTone"
+    },
+    {
+     "id": "name:tomasz-malisiewicz-dblpdfxbjac",
+     "as_printed": "Tomasz Malisiewicz"
+    },
+    {
+     "id": "name:andrew-rabinovich-dblpibxebjd",
+     "as_printed": "Andrew Rabinovich"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Global Pose Estimation With an Attention-Based Recurrent Network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emilio-parisotto-dblpbggxgfhj",
+     "as_printed": "Emilio Parisotto"
+    },
+    {
+     "id": "name:devendra-singh-chaplot-dblpbgbxaadi",
+     "as_printed": "Devendra Singh Chaplot"
+    },
+    {
+     "id": "name:jian-zhang-dblpahxdbeyfa",
+     "as_printed": "Jian Zhang"
+    },
+    {
+     "id": "name:ruslan-salakhutdinov-dblpgcxfiie",
+     "as_printed": "Ruslan Salakhutdinov"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Visual SLAM for Automated Driving: Exploring the Applications of Deep Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-milz-dblpfaxeeea",
+     "as_printed": "Stefan Milz"
+    },
+    {
+     "id": "name:georg-arbeiter-dblpcbxjiai",
+     "as_printed": "Georg Arbeiter"
+    },
+    {
+     "id": "name:christian-witt-dblpcbhxcchd",
+     "as_printed": "Christian Witt"
+    },
+    {
+     "id": "name:bassam-abdallah-dblpcdaxcddj",
+     "as_printed": "Bassam Abdallah"
+    },
+    {
+     "id": "name:senthil-kumar-yogamani-dblpbebxbdai",
+     "as_printed": "Senthil Kumar Yogamani"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Mask-SLAM: Robust Feature-Based Monocular SLAM by Masking Using Semantic Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masaya-kaneko-dblpbcexcdfg",
+     "as_printed": "Masaya Kaneko"
+    },
+    {
+     "id": "name:kazuya-iwami-dblpccfxfffj",
+     "as_printed": "Kazuya Iwami"
+    },
+    {
+     "id": "name:toru-ogawa-dblpfixjeaf",
+     "as_printed": "Toru Ogawa"
+    },
+    {
+     "id": "name:toshihiko-yamasaki-dblpibxiib",
+     "as_printed": "Toshihiko Yamasaki"
+    },
+    {
+     "id": "name:kiyoharu-aizawa-dblphbxfecg",
+     "as_printed": "Kiyoharu Aizawa"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Geometric Consistency for Self-Supervised End-to-End Visual Odometry",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ganesh-iyer-dblpjexhiif",
+     "as_printed": "Ganesh Iyer"
+    },
+    {
+     "id": "name:j-krishna-murthy-dblpbjcxhdje",
+     "as_printed": "J. Krishna Murthy"
+    },
+    {
+     "id": "name:gunshi-gupta-dblpcbixffec",
+     "as_printed": "Gunshi Gupta"
+    },
+    {
+     "id": "name:k-madhava-krishna-dblpjaxeiee",
+     "as_printed": "K. Madhava Krishna"
+    },
+    {
+     "id": "name:liam-paull-dblpfexheic",
+     "as_printed": "Liam Paull"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Learning Descriptor, Confidence, and Depth Estimation in Multi-View Stereo",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sungil-choi-dblpcbexjacc",
+     "as_printed": "Sungil Choi"
+    },
+    {
+     "id": "name:seungryong-kim-dblpbebxjjff",
+     "as_printed": "Seungryong Kim"
+    },
+    {
+     "id": "name:kihong-park-dblppxkihongpark",
+     "as_printed": "Kihong Park"
+    },
+    {
+     "id": "name:kwanghoon-sohn-dblpcbxcdhd",
+     "as_printed": "Kwanghoon Sohn"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "DepthNet: A Recurrent Neural Network Architecture for Monocular Depth Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arun-c-s-kumar-dblpbiaxgddh",
+     "as_printed": "Arun C. S. Kumar"
+    },
+    {
+     "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+     "as_printed": "Suchendra M. Bhandarkar"
+    },
+    {
+     "id": "name:mukta-prasad-dblpgjxigd",
+     "as_printed": "Mukta Prasad"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Towards CNN Map Representation and Compression for Camera Relocalisation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luis-contreras-dblpdedxhbgdyb",
+     "as_printed": "Luis Contreras"
+    },
+    {
+     "id": "name:walterio-w-mayol-cuevas-dblpgexdgaj",
+     "as_printed": "Walterio W. Mayol-Cuevas"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Monocular Depth Prediction Using Generative Adversarial Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arun-c-s-kumar-dblpbiaxgddh",
+     "as_printed": "Arun C. S. Kumar"
+    },
+    {
+     "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+     "as_printed": "Suchendra M. Bhandarkar"
+    },
+    {
+     "id": "name:mukta-prasad-dblpgjxigd",
+     "as_printed": "Mukta Prasad"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Learning 3D Scene Semantics and Structure From a Single Depth Image",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bo-yang-dblpegxjjjych",
+     "as_printed": "Bo Yang"
+    },
+    {
+     "id": "name:zihang-lai-dblpcchxcded",
+     "as_printed": "Zihang Lai"
+    },
+    {
+     "id": "name:xiaoxuan-lu-dblpbfexedbd",
+     "as_printed": "Xiaoxuan Lu"
+    },
+    {
+     "id": "name:shuyu-lin-dblpbjfxjicd",
+     "as_printed": "Shuyu Lin"
+    },
+    {
+     "id": "name:hongkai-wen-dblpffxhhad",
+     "as_printed": "Hongkai Wen"
+    },
+    {
+     "id": "name:andrew-markham-dblpidxhbgj",
+     "as_printed": "Andrew Markham"
+    },
+    {
+     "id": "name:niki-trigoni-dblptxnikitrigoni",
+     "as_printed": "Niki Trigoni"
+    }
+   ]
+  },
+  {
+   "id": "dl4vslam2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "QuadricSLAM: Dual Quadrics As SLAM Landmarks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lachlan-nicholson-dblpbigxidfg",
+     "as_printed": "Lachlan Nicholson"
+    },
+    {
+     "id": "name:michael-milford-dblpabxeach",
+     "as_printed": "Michael Milford"
+    },
+    {
+     "id": "name:niko-sunderhauf-dblpfbxehbb",
+     "as_printed": "Niko Sünderhauf"
+    }
+   ]
+  }
+ ]
+}

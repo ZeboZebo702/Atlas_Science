@@ -1,0 +1,689 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wslrw",
+  "short": "Weakly Supervised Learning",
+  "name": "Workshop on Weakly Supervised Learning for Real-World Computer Vision Applications",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/wslrw/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Weakly_Supervised_Learning_for_RealWorld_Computer_Vision_Applications",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:bernard-ghanem-dblpdhxcfbg",
+   "name": "Bernard Ghanem",
+   "aliases": [],
+   "dblp": [
+    "37/2516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mengmeng-xu-dblpcabxahcjyg",
+   "name": "Mengmeng Xu",
+   "aliases": [],
+   "dblp": [
+    "201/0729-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yancheng-bai-dblpfdxbagji",
+   "name": "Yancheng Bai",
+   "aliases": [],
+   "dblp": [
+    "53/10698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:boxiao-liu-dblpbiixcche",
+   "name": "Boxiao Liu",
+   "aliases": [],
+   "dblp": [
+    "188/2274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:corey-w-arnold-dblpfixjcae",
+   "name": "Corey W. Arnold",
+   "aliases": [],
+   "dblp": [
+    "58/9204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongrui-fan-dblpdfxcefg",
+   "name": "Dongrui Fan",
+   "aliases": [],
+   "dblp": [
+    "35/2456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fang-wan-dblpabxiefyb",
+   "name": "Fang Wan",
+   "aliases": [],
+   "dblp": [
+    "01/845-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farhad-kamangar-dblpkxfakamangar",
+   "name": "Farhad Kamangar",
+   "aliases": [],
+   "dblp": [
+    "k/FAKamangar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fariba-zohrizadeh-dblpbjbxbeid",
+   "name": "Fariba Zohrizadeh",
+   "aliases": [],
+   "dblp": [
+    "191/1483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:greg-olmschenk-dblpbfixfhhg",
+   "name": "Greg Olmschenk",
+   "aliases": [],
+   "dblp": [
+    "158/5776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haihang-you-dblpijxeeje",
+   "name": "Haihang You",
+   "aliases": [],
+   "dblp": [
+    "89/4494"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hajime-nada-dblpcbixgceg",
+   "name": "Hajime Nada",
+   "aliases": [],
+   "dblp": [
+    "218/6246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-tang-dblpahxfhfbybb",
+   "name": "Hao Tang",
+   "aliases": [],
+   "dblp": [
+    "07/5751-11"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hidetsugu-uchida-dblpbfixecei",
+   "name": "Hidetsugu Uchida",
+   "aliases": [],
+   "dblp": [
+    "158/4248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jennifer-polson-dblpcebxgdbf",
+   "name": "Jennifer Polson",
+   "aliases": [],
+   "dblp": [
+    "241/6315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiayun-li-dblpbcfxciae",
+   "name": "Jiayun Li",
+   "aliases": [],
+   "dblp": [
+    "125/2804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jin-chen-dblpadxfcih",
+   "name": "Jin Chen",
+   "aliases": [],
+   "dblp": [
+    "03/5287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keiji-yanai-dblpgaxceba",
+   "name": "Keiji Yanai",
+   "aliases": [],
+   "dblp": [
+    "60/2410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meng-zhang-dblpaexgjab",
+   "name": "Meng Zhang",
+   "aliases": [],
+   "dblp": [
+    "04/6901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohsen-kheirandishfard-dblpbjbxbffg",
+   "name": "Mohsen Kheirandishfard",
+   "aliases": [],
+   "dblp": [
+    "191/1556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nan-guo-dblpecxgbhyd",
+   "name": "Nan Guo",
+   "aliases": [],
+   "dblp": [
+    "42/617-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:narishige-abe-dblpbfdxafbh",
+   "name": "Narishige Abe",
+   "aliases": [],
+   "dblp": [
+    "153/0517"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rujie-liu-dblpbixbdfd",
+   "name": "Rujie Liu",
+   "aliases": [],
+   "dblp": [
+    "18/1353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sally-sisi-qu-dblpcfaxffce",
+   "name": "Sally Sisi Qu",
+   "aliases": [],
+   "dblp": [
+    "250/5524"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shipeng-yan-dblpgdxjcab",
+   "name": "Shipeng Yan",
+   "aliases": [],
+   "dblp": [
+    "63/9201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songyang-zhang-dblpbfcxjcciyb",
+   "name": "Songyang Zhang",
+   "aliases": [],
+   "dblp": [
+    "152/9228-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomoaki-matsunami-dblpaixbabdg",
+   "name": "Tomoaki Matsunami",
+   "aliases": [],
+   "dblp": [
+    "08/10136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wataru-shimoda-dblpbggxgahb",
+   "name": "Wataru Shimoda",
+   "aliases": [],
+   "dblp": [
+    "166/6071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenyuan-li-dblpejxdcdyb",
+   "name": "Wenyuan Li",
+   "aliases": [],
+   "dblp": [
+    "49/323-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-speier-dblpeixbabha",
+   "name": "William Speier",
+   "aliases": [],
+   "dblp": [
+    "48/10170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaochun-ye-dblpccxdbcj",
+   "name": "Xiaochun Ye",
+   "aliases": [],
+   "dblp": [
+    "22/3129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuming-he-dblpadxecda",
+   "name": "Xuming He",
+   "aliases": [],
+   "dblp": [
+    "03/4230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-gao-dblpegxdehjybh",
+   "name": "Yan Gao",
+   "aliases": [],
+   "dblp": [
+    "46/3479-17"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+   "name": "Zhigang Zhu",
+   "aliases": [],
+   "dblp": [
+    "13/3771-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zichen-wang-dblpbbixdfhe",
+   "name": "Zichen Wang",
+   "aliases": [],
+   "dblp": [
+    "118/3574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wslrw2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Semi-supervised learning based on generative adversarial network: a comparison between good GAN and bad GAN approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wenyuan-li-dblpejxdcdyb",
+     "as_printed": "Wenyuan Li"
+    },
+    {
+     "id": "name:zichen-wang-dblpbbixdfhe",
+     "as_printed": "Zichen Wang"
+    },
+    {
+     "id": "name:jiayun-li-dblpbcfxciae",
+     "as_printed": "Jiayun Li"
+    },
+    {
+     "id": "name:jennifer-polson-dblpcebxgdbf",
+     "as_printed": "Jennifer Polson"
+    },
+    {
+     "id": "name:william-speier-dblpeixbabha",
+     "as_printed": "William Speier"
+    },
+    {
+     "id": "name:corey-w-arnold-dblpfixjcae",
+     "as_printed": "Corey W. Arnold"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Utilizing the Instability in Weakly Supervised Object Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:boxiao-liu-dblpbiixcche",
+     "as_printed": "Boxiao Liu"
+    },
+    {
+     "id": "name:yan-gao-dblpegxdehjybh",
+     "as_printed": "Yan Gao"
+    },
+    {
+     "id": "name:nan-guo-dblpecxgbhyd",
+     "as_printed": "Nan Guo"
+    },
+    {
+     "id": "name:xiaochun-ye-dblpccxdbcj",
+     "as_printed": "Xiaochun Ye"
+    },
+    {
+     "id": "name:fang-wan-dblpabxiefyb",
+     "as_printed": "Fang Wan"
+    },
+    {
+     "id": "name:haihang-you-dblpijxeeje",
+     "as_printed": "Haihang You"
+    },
+    {
+     "id": "name:dongrui-fan-dblpdfxcefg",
+     "as_printed": "Dongrui Fan"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Dense Crowd Counting Convolutional Neural Networks with Minimal Data using Semi-Supervised Dual-Goal Generative Adversarial Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:greg-olmschenk-dblpbfixfhhg",
+     "as_printed": "Greg Olmschenk"
+    },
+    {
+     "id": "name:jin-chen-dblpadxfcih",
+     "as_printed": "Jin Chen"
+    },
+    {
+     "id": "name:hao-tang-dblpahxfhfbybb",
+     "as_printed": "Hao Tang"
+    },
+    {
+     "id": "name:zhigang-zhu-dblpbdxdhhbyb",
+     "as_printed": "Zhigang Zhu"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Self-supervised Difference Detection for Refinement CRF and Seed Interpolation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wataru-shimoda-dblpbggxgahb",
+     "as_printed": "Wataru Shimoda"
+    },
+    {
+     "id": "name:keiji-yanai-dblpgaxceba",
+     "as_printed": "Keiji Yanai"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Missing Labels in Object Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mengmeng-xu-dblpcabxahcjyg",
+     "as_printed": "Mengmeng Xu"
+    },
+    {
+     "id": "name:yancheng-bai-dblpfdxbagji",
+     "as_printed": "Yancheng Bai"
+    },
+    {
+     "id": "name:bernard-ghanem-dblpdhxcfbg",
+     "as_printed": "Bernard Ghanem"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Semantic Part RCNN for Real-World Pedestrian Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mengmeng-xu-dblpcabxahcjyg",
+     "as_printed": "Mengmeng Xu"
+    },
+    {
+     "id": "name:yancheng-bai-dblpfdxbagji",
+     "as_printed": "Yancheng Bai"
+    },
+    {
+     "id": "name:sally-sisi-qu-dblpcfaxffce",
+     "as_printed": "Sally Sisi Qu"
+    },
+    {
+     "id": "name:bernard-ghanem-dblpdhxcfbg",
+     "as_printed": "Bernard Ghanem"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Dual Attention Network with Semantic Embedding for Few-shot Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shipeng-yan-dblpgdxjcab",
+     "as_printed": "Shipeng Yan"
+    },
+    {
+     "id": "name:songyang-zhang-dblpbfcxjcciyb",
+     "as_printed": "Songyang Zhang"
+    },
+    {
+     "id": "name:xuming-he-dblpadxecda",
+     "as_printed": "Xuming He"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A pairwise learning strategy for video-based face recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:meng-zhang-dblpaexgjab",
+     "as_printed": "Meng Zhang"
+    },
+    {
+     "id": "name:rujie-liu-dblpbixbdfd",
+     "as_printed": "Rujie Liu"
+    },
+    {
+     "id": "name:hajime-nada-dblpcbixgceg",
+     "as_printed": "Hajime Nada"
+    },
+    {
+     "id": "name:hidetsugu-uchida-dblpbfixecei",
+     "as_printed": "Hidetsugu Uchida"
+    },
+    {
+     "id": "name:tomoaki-matsunami-dblpaixbabdg",
+     "as_printed": "Tomoaki Matsunami"
+    },
+    {
+     "id": "name:narishige-abe-dblpbfdxafbh",
+     "as_printed": "Narishige Abe"
+    }
+   ]
+  },
+  {
+   "id": "wslrw2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Class Subset Selection for Partial Domain Adaptation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fariba-zohrizadeh-dblpbjbxbeid",
+     "as_printed": "Fariba Zohrizadeh"
+    },
+    {
+     "id": "name:mohsen-kheirandishfard-dblpbjbxbffg",
+     "as_printed": "Mohsen Kheirandishfard"
+    },
+    {
+     "id": "name:farhad-kamangar-dblpkxfakamangar",
+     "as_printed": "Farhad Kamangar"
+    }
+   ]
+  }
+ ]
+}

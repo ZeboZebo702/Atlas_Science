@@ -1,0 +1,609 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "v3d",
+  "short": "3D Information from Video",
+  "name": "IEEE Workshop on Three Dimensional Information Extraction for Video Analysis and Mining",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/v3d/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2010,
+   "dates": "June 13-18, 2010",
+   "place": "San Francisco, CA, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:arturo-donate-dblpgjxgggj",
+   "name": "Arturo Donate",
+   "aliases": [],
+   "dblp": [
+    "69/6669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiuwen-liu-dblpijxdahhyb",
+   "name": "Xiuwen Liu",
+   "aliases": [],
+   "dblp": [
+    "89/3077-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-n-rajagopalan-dblphdxdehd",
+   "name": "A. N. Rajagopalan",
+   "aliases": [],
+   "dblp": [
+    "73/3473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+   "name": "Ahmed Nabil Belbachir",
+   "aliases": [],
+   "dblp": [
+    "95/6575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anastasios-i-mourikis-dblpaexfihc",
+   "name": "Anastasios I. Mourikis",
+   "aliases": [],
+   "dblp": [
+    "04/5872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bir-bhanu-dblpbxbirbhanu",
+   "name": "Bir Bhanu",
+   "aliases": [],
+   "dblp": [
+    "b/BirBhanu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chandramouli-paramanand-dblpidxgagf",
+   "name": "Chandramouli Paramanand",
+   "aliases": [],
+   "dblp": [
+    "83/6065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-mcallester-dblpmxdavidamcallester",
+   "name": "David A. McAllester",
+   "aliases": [],
+   "dblp": [
+    "m/DavidAMcAllester"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haibin-ling-dblpjdxdeii",
+   "name": "Haibin Ling",
+   "aliases": [],
+   "dblp": [
+    "93/3488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanzi-wang-dblpdixcihg",
+   "name": "Hanzi Wang",
+   "aliases": [],
+   "dblp": [
+    "38/2876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoang-trinh-dblpgixddda",
+   "name": "Hoang Trinh",
+   "aliases": [],
+   "dblp": [
+    "68/3330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huei-yung-lin-dblpjaxecca",
+   "name": "Huei-Yung Lin",
+   "aliases": [],
+   "dblp": [
+    "90/4220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:igor-kozintsev-dblpkxigorkozintsev",
+   "name": "Igor Kozintsev",
+   "aliases": [],
+   "dblp": [
+    "k/IgorKozintsev"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jamil-drareni-dblpdfxhjd",
+   "name": "Jamil Draréni",
+   "aliases": [],
+   "dblp": [
+    "35/793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-stevens-dblphcxfjaa",
+   "name": "Mark Stevens",
+   "aliases": [],
+   "dblp": [
+    "72/5900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nianhua-xie-dblpdcxchea",
+   "name": "Nianhua Xie",
+   "aliases": [],
+   "dblp": [
+    "32/2740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-martin-dblpbixbiej",
+   "name": "Nicolas Martin",
+   "aliases": [],
+   "dblp": [
+    "18/1849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oscar-nestares-dblpfbxehjh",
+   "name": "Oscar Nestares",
+   "aliases": [],
+   "dblp": [
+    "51/4797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songfan-yang-dblpjexjgaf",
+   "name": "Songfan Yang",
+   "aliases": [],
+   "dblp": [
+    "94/9605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-schraml-dblpbaxhdi",
+   "name": "Stephan Schraml",
+   "aliases": [],
+   "dblp": [
+    "10/738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-j-maybank-dblpmxstephenjmaybank",
+   "name": "Stephen J. Maybank",
+   "aliases": [],
+   "dblp": [
+    "m/StephenJMaybank"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-roy-dblpedxbggbyb",
+   "name": "Sébastien Roy",
+   "aliases": [],
+   "dblp": [
+    "43/1661-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weiming-hu-dblpebxgiceye",
+   "name": "Weiming Hu",
+   "aliases": [],
+   "dblp": [
+    "41/6824-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangyang-wang-dblpfexgfjg",
+   "name": "Xiangyang Wang",
+   "aliases": [],
+   "dblp": [
+    "54/6596"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoqin-zhang-dblpzxxiaoqinzhangyc",
+   "name": "Xiaoqin Zhang",
+   "aliases": [],
+   "dblp": [
+    "z/XiaoqinZhang-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoram-gat-dblpfjxciii",
+   "name": "Yoram Gat",
+   "aliases": [],
+   "dblp": [
+    "59/2888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-kong-dblpffxdgda",
+   "name": "Yu Kong",
+   "aliases": [],
+   "dblp": [
+    "55/3630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-zhong-dblpiexejgc",
+   "name": "Yu Zhong",
+   "aliases": [],
+   "dblp": [
+    "84/4962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-hua-xiao-dblpbaxiief",
+   "name": "Yu-Hua Xiao",
+   "aliases": [],
+   "dblp": [
+    "10/8845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "v3d2010:000",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Fusing image data with location and orientation sensor data streams for consumer video applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yoram-gat-dblpfjxciii",
+     "as_printed": "Yoram Gat"
+    },
+    {
+     "id": "name:igor-kozintsev-dblpkxigorkozintsev",
+     "as_printed": "Igor Kozintsev"
+    },
+    {
+     "id": "name:oscar-nestares-dblpfbxehjh",
+     "as_printed": "Oscar Nestares"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:001",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Structure and motion from road-driving stereo sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hoang-trinh-dblpgixddda",
+     "as_printed": "Hoang Trinh"
+    },
+    {
+     "id": "name:david-a-mcallester-dblpmxdavidamcallester",
+     "as_printed": "David A. McAllester"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:002",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "3D structure estimation from monocular video clips",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arturo-donate-dblpgjxgggj",
+     "as_printed": "Arturo Donate"
+    },
+    {
+     "id": "name:xiuwen-liu-dblpijxdahhyb",
+     "as_printed": "Xiuwen Liu"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:003",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Action recognition in spatiotemporal volume",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-zhong-dblpiexejgc",
+     "as_printed": "Yu Zhong"
+    },
+    {
+     "id": "name:mark-stevens-dblphcxfjaa",
+     "as_printed": "Mark Stevens"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:004",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Fast probabilisitic estimation of egomotion from image intensities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jamil-drareni-dblpdfxhjd",
+     "as_printed": "Jamil Draréni"
+    },
+    {
+     "id": "name:nicolas-martin-dblpbixbiej",
+     "as_printed": "Nicolas Martin"
+    },
+    {
+     "id": "name:sebastien-roy-dblpedxbggbyb",
+     "as_printed": "Sébastien Roy"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:005",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Unscented transformation for depth from motion-blur in videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chandramouli-paramanand-dblpidxgagf",
+     "as_printed": "Chandramouli Paramanand"
+    },
+    {
+     "id": "name:a-n-rajagopalan-dblphdxdehd",
+     "as_printed": "A. N. Rajagopalan"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:006",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "A swarm intelligence based searching strategy for articulated 3D human body tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaoqin-zhang-dblpzxxiaoqinzhangyc",
+     "as_printed": "Xiaoqin Zhang"
+    },
+    {
+     "id": "name:weiming-hu-dblpebxgiceye",
+     "as_printed": "Weiming Hu"
+    },
+    {
+     "id": "name:xiangyang-wang-dblpfexgfjg",
+     "as_printed": "Xiangyang Wang"
+    },
+    {
+     "id": "name:yu-kong-dblpffxdgda",
+     "as_printed": "Yu Kong"
+    },
+    {
+     "id": "name:nianhua-xie-dblpdcxchea",
+     "as_printed": "Nianhua Xie"
+    },
+    {
+     "id": "name:hanzi-wang-dblpdixcihg",
+     "as_printed": "Hanzi Wang"
+    },
+    {
+     "id": "name:haibin-ling-dblpjdxdeii",
+     "as_printed": "Haibin Ling"
+    },
+    {
+     "id": "name:stephen-j-maybank-dblpmxstephenjmaybank",
+     "as_printed": "Stephen J. Maybank"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:007",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "3-D scene representation with layered non-uniform global sampling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huei-yung-lin-dblpjaxecca",
+     "as_printed": "Huei-Yung Lin"
+    },
+    {
+     "id": "name:yu-hua-xiao-dblpbaxiief",
+     "as_printed": "Yu-Hua Xiao"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:008",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "A spatio-temporal clustering method using real-time motion analysis on event-based 3D vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephan-schraml-dblpbaxhdi",
+     "as_printed": "Stephan Schraml"
+    },
+    {
+     "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+     "as_printed": "Ahmed Nabil Belbachir"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:009",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Shot boundary detection in videos using robust three-dimensional tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arturo-donate-dblpgjxgggj",
+     "as_printed": "Arturo Donate"
+    },
+    {
+     "id": "name:xiuwen-liu-dblpijxdahhyb",
+     "as_printed": "Xiuwen Liu"
+    }
+   ]
+  },
+  {
+   "id": "v3d2010:010",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Error model for scene reconstruction from motion and stereo",
+   "session": "",
+   "people": [
+    {
+     "id": "name:songfan-yang-dblpjexjgaf",
+     "as_printed": "Songfan Yang"
+    },
+    {
+     "id": "name:bir-bhanu-dblpbxbirbhanu",
+     "as_printed": "Bir Bhanu"
+    },
+    {
+     "id": "name:anastasios-i-mourikis-dblpaexfihc",
+     "as_printed": "Anastasios I. Mourikis"
+    }
+   ]
+  }
+ ]
+}

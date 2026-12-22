@@ -1,0 +1,692 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "fgahi",
+  "short": "FGAHI",
+  "name": "International Workshop on Face and Gesture Analysis for Health Informatics",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/fgahi/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Face_and_Gesture_Analysis_for_Health_Informatics",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2023,
+   "dates": "June 17-24, 2023",
+   "place": "Vancouver, Canada",
+   "web": "https://openaccess.thecvf.com/CVPR2023_workshops/FGAHI",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ahmed-bilal-ashraf-dblpbjxgcci",
+   "name": "Ahmed Bilal Ashraf",
+   "aliases": [],
+   "dblp": [
+    "19/6228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ajmal-mian-dblpgdxiah",
+   "name": "Ajmal Mian",
+   "aliases": [],
+   "dblp": [
+    "63/807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-l-koerich-dblpdhxeddf",
+   "name": "Alessandro L. Koerich",
+   "aliases": [],
+   "dblp": [
+    "37/4335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-mihailidis-dblpjdxbggi",
+   "name": "Alex Mihailidis",
+   "aliases": [],
+   "dblp": [
+    "93/1668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aniket-bera-dblpjdxbbehg",
+   "name": "Aniket Bera",
+   "aliases": [],
+   "dblp": [
+    "93/11476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anindya-das-antar-dblpccjxbjdf",
+   "name": "Anindya Das Antar",
+   "aliases": [],
+   "dblp": [
+    "229/1935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankith-jain-rakesh-kumar-dblpcefxcjei",
+   "name": "Ankith Jain Rakesh Kumar",
+   "aliases": [],
+   "dblp": [
+    "245/2948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:azin-asgarian-dblpcafxdccg",
+   "name": "Azin Asgarian",
+   "aliases": [],
+   "dblp": [
+    "205/3226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:babak-taati-dblpdcxebbg",
+   "name": "Babak Taati",
+   "aliases": [],
+   "dblp": [
+    "32/4116"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bir-bhanu-dblpbxbirbhanu",
+   "name": "Bir Bhanu",
+   "aliases": [],
+   "dblp": [
+    "b/BirBhanu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-s-messinger-dblpeaxjfbe",
+   "name": "Daniel S. Messinger",
+   "aliases": [],
+   "dblp": [
+    "40/9514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dinesh-manocha-dblpmxdineshmanocha",
+   "name": "Dinesh Manocha",
+   "aliases": [],
+   "dblp": [
+    "m/DineshManocha"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-granger-dblpigxcdag",
+   "name": "Eric Granger",
+   "aliases": [],
+   "dblp": [
+    "86/2306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gang-ren-dblphfxdjdbye",
+   "name": "Gang Ren",
+   "aliases": [],
+   "dblp": [
+    "75/3931-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ghulam-mubashar-hassan-dblpfdxciae",
+   "name": "Ghulam Mubashar Hassan",
+   "aliases": [],
+   "dblp": [
+    "53/2804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+   "name": "Jeffrey F. Cohn",
+   "aliases": [],
+   "dblp": [
+    "54/1171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justine-cassell-dblpgbxbgde",
+   "name": "Justine Cassell",
+   "aliases": [],
+   "dblp": [
+    "61/1634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katherine-b-martin-dblpcfaxfeif",
+   "name": "Katherine B. Martin",
+   "aliases": [],
+   "dblp": [
+    "250/5485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-m-prkachin-dblpjhxhfgg",
+   "name": "Kenneth M. Prkachin",
+   "aliases": [],
+   "dblp": [
+    "97/7566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-erin-browne-dblpcdhxbdjc",
+   "name": "M. Erin Browne",
+   "aliases": [],
+   "dblp": [
+    "237/1392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-pedersoli-dblpibxefad",
+   "name": "Marco Pedersoli",
+   "aliases": [],
+   "dblp": [
+    "81/4503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:md-atiqur-rahman-ahad-dblpaexbbfi",
+   "name": "Md Atiqur Rahman Ahad",
+   "aliases": [],
+   "dblp": [
+    "04/1158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mitsunori-ogihara-dblpoxmitsunoriogihara",
+   "name": "Mitsunori Ogihara",
+   "aliases": [],
+   "dblp": [
+    "o/MitsunoriOgihara"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-haseeb-aslam-dblpcbgxeegj",
+   "name": "Muhammad Haseeb Aslam",
+   "aliases": [],
+   "dblp": [
+    "216/4469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-osama-zeeshan-dblpdabxdcaa",
+   "name": "Muhammad Osama Zeeshan",
+   "aliases": [],
+   "dblp": [
+    "301/3200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omar-peraza-dblpcfaxfffi",
+   "name": "Omar Peraza",
+   "aliases": [],
+   "dblp": [
+    "250/5558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omar-shahid-dblpcfaxffgi",
+   "name": "Omar Shahid",
+   "aliases": [],
+   "dblp": [
+    "250/5568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajkumar-theagarajan-dblpbjcxehhe",
+   "name": "Rajkumar Theagarajan",
+   "aliases": [],
+   "dblp": [
+    "192/4774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sania-zahan-dblpdbaxgbeg",
+   "name": "Sania Zahan",
+   "aliases": [],
+   "dblp": [
+    "310/6146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shun-zhao-dblpcdhxbeaf",
+   "name": "Shun Zhao",
+   "aliases": [],
+   "dblp": [
+    "237/1405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-bacon-dblpbdcxjifi",
+   "name": "Simon Bacon",
+   "aliases": [],
+   "dblp": [
+    "132/9858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syed-zulqarnain-gilani-dblpedxheah",
+   "name": "Syed Zulqarnain Gilani",
+   "aliases": [],
+   "dblp": [
+    "43/7407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanmay-randhavane-dblpbegxaajc",
+   "name": "Tanmay Randhavane",
+   "aliases": [],
+   "dblp": [
+    "146/0092"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-hadjistavropoulos-dblpcdhxbecc",
+   "name": "Thomas Hadjistavropoulos",
+   "aliases": [],
+   "dblp": [
+    "237/1422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-xiang-dblpidxcgigyb",
+   "name": "Xiang Xiang",
+   "aliases": [],
+   "dblp": [
+    "83/2686-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zakia-hammal-dblpfjxfcei",
+   "name": "Zakia Hammal",
+   "aliases": [],
+   "dblp": [
+    "59/5248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "fgahi2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Vision-based Action Understanding for Assistive Healthcare: A Short Review",
+   "session": "",
+   "people": [
+    {
+     "id": "name:md-atiqur-rahman-ahad-dblpaexbbfi",
+     "as_printed": "Md Atiqur Rahman Ahad"
+    },
+    {
+     "id": "name:anindya-das-antar-dblpccjxbjdf",
+     "as_printed": "Anindya Das Antar"
+    },
+    {
+     "id": "name:omar-shahid-dblpcfaxffgi",
+     "as_printed": "Omar Shahid"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "CLASSIFICATION OF FACIAL MICRO-EXPRESSIONS USING MOTION MAGNIFIED EMOTION AVATAR IMAGES",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ankith-jain-rakesh-kumar-dblpcefxcjei",
+     "as_printed": "Ankith Jain Rakesh Kumar"
+    },
+    {
+     "id": "name:rajkumar-theagarajan-dblpbjcxehhe",
+     "as_printed": "Rajkumar Theagarajan"
+    },
+    {
+     "id": "name:omar-peraza-dblpcfaxfffi",
+     "as_printed": "Omar Peraza"
+    },
+    {
+     "id": "name:bir-bhanu-dblpbxbirbhanu",
+     "as_printed": "Bir Bhanu"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Improving Socially-aware Multi-channel Human Emotion Prediction for Robot Navigation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aniket-bera-dblpjdxbbehg",
+     "as_printed": "Aniket Bera"
+    },
+    {
+     "id": "name:tanmay-randhavane-dblpbegxaajc",
+     "as_printed": "Tanmay Randhavane"
+    },
+    {
+     "id": "name:dinesh-manocha-dblpmxdineshmanocha",
+     "as_printed": "Dinesh Manocha"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Limitations and Biases in Facial Landmark Detection D An Empirical Study on Older Adults with Dementia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:azin-asgarian-dblpcafxdccg",
+     "as_printed": "Azin Asgarian"
+    },
+    {
+     "id": "name:shun-zhao-dblpcdhxbeaf",
+     "as_printed": "Shun Zhao"
+    },
+    {
+     "id": "name:ahmed-bilal-ashraf-dblpbjxgcci",
+     "as_printed": "Ahmed Bilal Ashraf"
+    },
+    {
+     "id": "name:m-erin-browne-dblpcdhxbdjc",
+     "as_printed": "M. Erin Browne"
+    },
+    {
+     "id": "name:kenneth-m-prkachin-dblpjhxhfgg",
+     "as_printed": "Kenneth M. Prkachin"
+    },
+    {
+     "id": "name:alex-mihailidis-dblpjdxbggi",
+     "as_printed": "Alex Mihailidis"
+    },
+    {
+     "id": "name:thomas-hadjistavropoulos-dblpcdhxbecc",
+     "as_printed": "Thomas Hadjistavropoulos"
+    },
+    {
+     "id": "name:babak-taati-dblpdcxebbg",
+     "as_printed": "Babak Taati"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Beyond Deep Feature Averaging: Sampling Videos Towards Practical Facial Pain Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiang-xiang-dblpidxcgigyb",
+     "as_printed": "Xiang Xiang"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Categorical Timeline Allocation and Alignment for Diagnostic Head Movement Tracking Feature Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mitsunori-ogihara-dblpoxmitsunoriogihara",
+     "as_printed": "Mitsunori Ogihara"
+    },
+    {
+     "id": "name:zakia-hammal-dblpfjxfcei",
+     "as_printed": "Zakia Hammal"
+    },
+    {
+     "id": "name:katherine-b-martin-dblpcfaxfeif",
+     "as_printed": "Katherine B. Martin"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn"
+    },
+    {
+     "id": "name:justine-cassell-dblpgbxbgde",
+     "as_printed": "Justine Cassell"
+    },
+    {
+     "id": "name:gang-ren-dblphfxdjdbye",
+     "as_printed": "Gang Ren"
+    },
+    {
+     "id": "name:daniel-s-messinger-dblpeaxjfbe",
+     "as_printed": "Daniel S. Messinger"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2023:000",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Human Gesture and Gait Analysis for Autism Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sania-zahan-dblpdbaxgbeg",
+     "as_printed": "Sania Zahan"
+    },
+    {
+     "id": "name:syed-zulqarnain-gilani-dblpedxheah",
+     "as_printed": "Syed Zulqarnain Gilani"
+    },
+    {
+     "id": "name:ghulam-mubashar-hassan-dblpfdxciae",
+     "as_printed": "Ghulam Mubashar Hassan"
+    },
+    {
+     "id": "name:ajmal-mian-dblpgdxiah",
+     "as_printed": "Ajmal Mian"
+    }
+   ]
+  },
+  {
+   "id": "fgahi2023:001",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Privileged Knowledge Distillation for Dimensional Emotion Recognition in the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:muhammad-haseeb-aslam-dblpcbgxeegj",
+     "as_printed": "Muhammad Haseeb Aslam"
+    },
+    {
+     "id": "name:muhammad-osama-zeeshan-dblpdabxdcaa",
+     "as_printed": "Muhammad Osama Zeeshan"
+    },
+    {
+     "id": "name:marco-pedersoli-dblpibxefad",
+     "as_printed": "Marco Pedersoli"
+    },
+    {
+     "id": "name:alessandro-l-koerich-dblpdhxeddf",
+     "as_printed": "Alessandro L. Koerich"
+    },
+    {
+     "id": "name:simon-bacon-dblpbdcxjifi",
+     "as_printed": "Simon Bacon"
+    },
+    {
+     "id": "name:eric-granger-dblpigxcdag",
+     "as_printed": "Eric Granger"
+    }
+   ]
+  }
+ ]
+}

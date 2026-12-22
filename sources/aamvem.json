@@ -1,0 +1,498 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "aamvem",
+  "short": "AAMVEM",
+  "name": "Workshop on Automated Analysis of Marine Video for Environmental Monitoring",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/aamvem/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "June 18-22, 2018",
+   "place": "Salt Lake City, UT, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W28",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_AAMVEM",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andrew-king-dblpbejxfjdj",
+   "name": "Andrew King",
+   "aliases": [],
+   "dblp": [
+    "149/5939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-m-hopkinson-dblpcdaxbjij",
+   "name": "Brian M. Hopkinson",
+   "aliases": [],
+   "dblp": [
+    "230/1989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:malte-pedersen-dblpbidxdgac",
+   "name": "Malte Pedersen",
+   "aliases": [],
+   "dblp": [
+    "183/3602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rikke-gade-dblpgaxbbedc",
+   "name": "Rikke Gade",
+   "aliases": [],
+   "dblp": [
+    "60/11432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+   "name": "Suchendra M. Bhandarkar",
+   "aliases": [],
+   "dblp": [
+    "b/SuchendraMBhandarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-b-moeslund-dblpbcxghib",
+   "name": "Thomas B. Moeslund",
+   "aliases": [],
+   "dblp": [
+    "12/6781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adarsh-jamadandi-dblpcfaxfffd",
+   "name": "Adarsh Jamadandi",
+   "aliases": [],
+   "dblp": [
+    "250/5553"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aviad-p-scheinin-dblpcdaxbjfj",
+   "name": "Aviad P. Scheinin",
+   "aliases": [],
+   "dblp": [
+    "230/1959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chien-hung-chen-dblpcexbcbb",
+   "name": "Chien-Hung Chen",
+   "aliases": [],
+   "dblp": [
+    "24/1211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chu-song-chen-dblpghxbaah",
+   "name": "Chu-Song Chen",
+   "aliases": [],
+   "dblp": [
+    "67/1007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-tchernov-dblpcdaxcbde",
+   "name": "Dan Tchernov",
+   "aliases": [],
+   "dblp": [
+    "230/2134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deborah-levy-dblpcdaxcaif",
+   "name": "Deborah Levy",
+   "aliases": [],
+   "dblp": [
+    "230/2085"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elad-osherov-dblpcbbxhcce",
+   "name": "Elad Osherov",
+   "aliases": [],
+   "dblp": [
+    "211/7224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eyal-bigal-dblpcdaxbjge",
+   "name": "Eyal Bigal",
+   "aliases": [],
+   "dblp": [
+    "230/1964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hagai-nativ-dblpcdaxbjej",
+   "name": "Hagai Nativ",
+   "aliases": [],
+   "dblp": [
+    "230/1949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joakim-bruslund-haurum-dblpcabxacjg",
+   "name": "Joakim Bruslund Haurum",
+   "aliases": [],
+   "dblp": [
+    "201/0296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keng-hao-liu-dblpghxbadeb",
+   "name": "Keng-Hao Liu",
+   "aliases": [],
+   "dblp": [
+    "67/10341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niels-madsen-dblpcdaxcbfe",
+   "name": "Niels Madsen",
+   "aliases": [],
+   "dblp": [
+    "230/2154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-bengtson-dblpcegxagag",
+   "name": "Stefan Bengtson",
+   "aliases": [],
+   "dblp": [
+    "246/0606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tali-treibitz-dblpffxeaf",
+   "name": "Tali Treibitz",
+   "aliases": [],
+   "dblp": [
+    "55/405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uma-mudenagudi-dblphfxfeji",
+   "name": "Uma Mudenagudi",
+   "aliases": [],
+   "dblp": [
+    "75/5498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-min-chou-dblpccaxddcc",
+   "name": "Yi-Min Chou",
+   "aliases": [],
+   "dblp": [
+    "220/3322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuval-belfer-dblpcdaxcdai",
+   "name": "Yuval Belfer",
+   "aliases": [],
+   "dblp": [
+    "230/2308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "aamvem2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Automated Analysis of Marine Video With Limited Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:deborah-levy-dblpcdaxcaif",
+     "as_printed": "Deborah Levy"
+    },
+    {
+     "id": "name:yuval-belfer-dblpcdaxcdai",
+     "as_printed": "Yuval Belfer"
+    },
+    {
+     "id": "name:elad-osherov-dblpcbbxhcce",
+     "as_printed": "Elad Osherov"
+    },
+    {
+     "id": "name:eyal-bigal-dblpcdaxbjge",
+     "as_printed": "Eyal Bigal"
+    },
+    {
+     "id": "name:aviad-p-scheinin-dblpcdaxbjfj",
+     "as_printed": "Aviad P. Scheinin"
+    },
+    {
+     "id": "name:hagai-nativ-dblpcdaxbjej",
+     "as_printed": "Hagai Nativ"
+    },
+    {
+     "id": "name:dan-tchernov-dblpcdaxcbde",
+     "as_printed": "Dan Tchernov"
+    },
+    {
+     "id": "name:tali-treibitz-dblpffxeaf",
+     "as_printed": "Tali Treibitz"
+    }
+   ]
+  },
+  {
+   "id": "aamvem2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Comparison of Deep Learning Methods for Semantic Segmentation of Coral Reef Survey Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-king-dblpbejxfjdj",
+     "as_printed": "Andrew King"
+    },
+    {
+     "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+     "as_printed": "Suchendra M. Bhandarkar"
+    },
+    {
+     "id": "name:brian-m-hopkinson-dblpcdaxbjij",
+     "as_printed": "Brian M. Hopkinson"
+    }
+   ]
+  },
+  {
+   "id": "aamvem2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Stingray Detection of Aerial Images Using Augmented Training Images Generated by a Conditional Generative Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yi-min-chou-dblpccaxddcc",
+     "as_printed": "Yi-Min Chou"
+    },
+    {
+     "id": "name:chien-hung-chen-dblpcexbcbb",
+     "as_printed": "Chien-Hung Chen"
+    },
+    {
+     "id": "name:keng-hao-liu-dblpghxbadeb",
+     "as_printed": "Keng-Hao Liu"
+    },
+    {
+     "id": "name:chu-song-chen-dblpghxbaah",
+     "as_printed": "Chu-Song Chen"
+    }
+   ]
+  },
+  {
+   "id": "aamvem2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Camera Calibration for Underwater 3D Reconstruction Based on Ray Tracing Using Snell's Law",
+   "session": "",
+   "people": [
+    {
+     "id": "name:malte-pedersen-dblpbidxdgac",
+     "as_printed": "Malte Pedersen"
+    },
+    {
+     "id": "name:stefan-bengtson-dblpcegxagag",
+     "as_printed": "Stefan Bengtson"
+    },
+    {
+     "id": "name:rikke-gade-dblpgaxbbedc",
+     "as_printed": "Rikke Gade"
+    },
+    {
+     "id": "name:niels-madsen-dblpcdaxcbfe",
+     "as_printed": "Niels Madsen"
+    },
+    {
+     "id": "name:thomas-b-moeslund-dblpbcxghib",
+     "as_printed": "Thomas B. Moeslund"
+    }
+   ]
+  },
+  {
+   "id": "aamvem2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Deep Learning for Semantic Segmentation of Coral Reef Images Using Multi-View Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-king-dblpbejxfjdj",
+     "as_printed": "Andrew King"
+    },
+    {
+     "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+     "as_printed": "Suchendra M. Bhandarkar"
+    },
+    {
+     "id": "name:brian-m-hopkinson-dblpcdaxbjij",
+     "as_printed": "Brian M. Hopkinson"
+    }
+   ]
+  },
+  {
+   "id": "aamvem2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Exemplar-based Underwater Image Enhancement Augmented by Wavelet Corrected Transforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adarsh-jamadandi-dblpcfaxfffd",
+     "as_printed": "Adarsh Jamadandi"
+    },
+    {
+     "id": "name:uma-mudenagudi-dblphfxfeji",
+     "as_printed": "Uma Mudenagudi"
+    }
+   ]
+  },
+  {
+   "id": "aamvem2019:002",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Detection of Marine Animals in a New Underwater Dataset with Varying Visibility",
+   "session": "",
+   "people": [
+    {
+     "id": "name:malte-pedersen-dblpbidxdgac",
+     "as_printed": "Malte Pedersen"
+    },
+    {
+     "id": "name:joakim-bruslund-haurum-dblpcabxacjg",
+     "as_printed": "Joakim Bruslund Haurum"
+    },
+    {
+     "id": "name:rikke-gade-dblpgaxbbedc",
+     "as_printed": "Rikke Gade"
+    },
+    {
+     "id": "name:thomas-b-moeslund-dblpbcxghib",
+     "as_printed": "Thomas B. Moeslund"
+    }
+   ]
+  }
+ ]
+}

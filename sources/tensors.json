@@ -1,0 +1,555 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "tensors",
+  "short": "Tensors in Image Processing",
+  "name": "IEEE Workshop on Tensors in Image Processing and Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/tensors/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2008,
+   "dates": "June 24-26, 2008",
+   "place": "Anchorage, AK, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:luc-florack-dblpeixbdah",
+   "name": "Luc Florack",
+   "aliases": [],
+   "dblp": [
+    "48/1307"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcos-martin-fernandez-dblpcjxbagd",
+   "name": "Marcos Martín-Fernández",
+   "aliases": [],
+   "dblp": [
+    "29/1063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santiago-aja-fernandez-dblpejxfjgf",
+   "name": "Santiago Aja-Fernández",
+   "aliases": [],
+   "dblp": [
+    "49/5965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-tristan-vega-dblpabxgedi",
+   "name": "Antonio Tristán-Vega",
+   "aliases": [],
+   "dblp": [
+    "01/6438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-peng-dblpadxfjfeyf",
+   "name": "Bo Peng",
+   "aliases": [],
+   "dblp": [
+    "03/5954-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlos-alberola-lopez-dblpaxcarlosalberolalopez",
+   "name": "Carlos Alberola-López",
+   "aliases": [],
+   "dblp": [
+    "a/CarlosAlberolaLopez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chang-ming-tsai-dblpgaxbaej",
+   "name": "Chang-Ming Tsai",
+   "aliases": [],
+   "dblp": [
+    "60/1049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-koppel-dblpedxfadc",
+   "name": "Dan Koppel",
+   "aliases": [],
+   "dblp": [
+    "43/5032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emma-munoz-moreno-dblpicxhchi",
+   "name": "Emma Muñoz-Moreno",
+   "aliases": [],
+   "dblp": [
+    "82/7278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gang-qian-dblpfexciag",
+   "name": "Gang Qian",
+   "aliases": [],
+   "dblp": [
+    "54/2806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gonzalo-vegas-sanchez-ferrero-dblphhxbhib",
+   "name": "Gonzalo Vegas-Sánchez-Ferrero",
+   "aliases": [],
+   "dblp": [
+    "77/1781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hans-burkhardt-dblpdbxceg",
+   "name": "Hans Burkhardt",
+   "aliases": [],
+   "dblp": [
+    "31/246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joachim-weickert-dblpwxjoachimweickert",
+   "name": "Joachim Weickert",
+   "aliases": [],
+   "dblp": [
+    "w/JoachimWeickert"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-astola-dblpfdxgegg",
+   "name": "Laura Astola",
+   "aliases": [],
+   "dblp": [
+    "53/6466"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucilio-cordero-grande-dblpbaxjehi",
+   "name": "Lucilio Cordero-Grande",
+   "aliases": [],
+   "dblp": [
+    "10/9478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-reisert-dblpibxbjhh",
+   "name": "Marco Reisert",
+   "aliases": [],
+   "dblp": [
+    "81/1977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martha-elizabeth-shenton-dblpgexgaef",
+   "name": "Martha Elizabeth Shenton",
+   "aliases": [],
+   "dblp": [
+    "64/6045"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-welk-dblpbbxfdah",
+   "name": "Martin Welk",
+   "aliases": [],
+   "dblp": [
+    "11/5307"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oleg-v-michailovich-dblphcxcbji",
+   "name": "Oleg V. Michailovich",
+   "aliases": [],
+   "dblp": [
+    "72/2198"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-casaseca-de-la-higuera-dblphaxbjfi",
+   "name": "Pablo Casaseca-de-la-Higuera",
+   "aliases": [],
+   "dblp": [
+    "70/1958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-f-sturm-dblpsxpeterfsturm",
+   "name": "Peter F. Sturm",
+   "aliases": [],
+   "dblp": [
+    "s/PeterFSturm"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastiano-barbieri-dblpdcxigbh",
+   "name": "Sebastiano Barbieri",
+   "aliases": [],
+   "dblp": [
+    "32/8617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-gasparini-dblpgcxcebf",
+   "name": "Simone Gasparini",
+   "aliases": [],
+   "dblp": [
+    "62/2415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sylvain-bouix-dblpaaxbjfe",
+   "name": "Sylvain Bouix",
+   "aliases": [],
+   "dblp": [
+    "00/1954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yogesh-rathi-dblpdhxdeie",
+   "name": "Yogesh Rathi",
+   "aliases": [],
+   "dblp": [
+    "37/3484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuan-fang-wang-dblpbdxgbcf",
+   "name": "Yuan-Fang Wang",
+   "aliases": [],
+   "dblp": [
+    "13/6125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "tensors2008:000",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Efficient Tensor Voting with 3D tensorial harmonics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-reisert-dblpibxbjhh",
+     "as_printed": "Marco Reisert"
+    },
+    {
+     "id": "name:hans-burkhardt-dblpdbxceg",
+     "as_printed": "Hans Burkhardt"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:001",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Orientation distribution estimation for Q-ball imaging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yogesh-rathi-dblpdhxdeie",
+     "as_printed": "Yogesh Rathi"
+    },
+    {
+     "id": "name:oleg-v-michailovich-dblphcxcbji",
+     "as_printed": "Oleg V. Michailovich"
+    },
+    {
+     "id": "name:sylvain-bouix-dblpaaxbjfe",
+     "as_printed": "Sylvain Bouix"
+    },
+    {
+     "id": "name:martha-elizabeth-shenton-dblpgexgaef",
+     "as_printed": "Martha Elizabeth Shenton"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:002",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Variational registration of tensor-valued images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastiano-barbieri-dblpdcxigbh",
+     "as_printed": "Sebastiano Barbieri"
+    },
+    {
+     "id": "name:martin-welk-dblpbbxfdah",
+     "as_printed": "Martin Welk"
+    },
+    {
+     "id": "name:joachim-weickert-dblpwxjoachimweickert",
+     "as_printed": "Joachim Weickert"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:003",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A methodology for quality assessment in tensor images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emma-munoz-moreno-dblpicxhchi",
+     "as_printed": "Emma Muñoz-Moreno"
+    },
+    {
+     "id": "name:santiago-aja-fernandez-dblpejxfjgf",
+     "as_printed": "Santiago Aja-Fernández"
+    },
+    {
+     "id": "name:marcos-martin-fernandez-dblpcjxbagd",
+     "as_printed": "Marcos Martín-Fernández"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:004",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A multi-resolution framework for diffusion tensor images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luc-florack-dblpeixbdah",
+     "as_printed": "Luc Florack"
+    },
+    {
+     "id": "name:laura-astola-dblpfdxgegg",
+     "as_printed": "Laura Astola"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:005",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Codomain scale space and regularization for high angular resolution diffusion imaging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luc-florack-dblpeixbdah",
+     "as_printed": "Luc Florack"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:006",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Strain Rate Tensor estimation in cine cardiac MRI based on elastic image registration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gonzalo-vegas-sanchez-ferrero-dblphhxbhib",
+     "as_printed": "Gonzalo Vegas-Sánchez-Ferrero"
+    },
+    {
+     "id": "name:antonio-tristan-vega-dblpabxgedi",
+     "as_printed": "Antonio Tristán-Vega"
+    },
+    {
+     "id": "name:lucilio-cordero-grande-dblpbaxjehi",
+     "as_printed": "Lucilio Cordero-Grande"
+    },
+    {
+     "id": "name:pablo-casaseca-de-la-higuera-dblphaxbjfi",
+     "as_printed": "Pablo Casaseca-de-la-Higuera"
+    },
+    {
+     "id": "name:santiago-aja-fernandez-dblpejxfjgf",
+     "as_printed": "Santiago Aja-Fernández"
+    },
+    {
+     "id": "name:marcos-martin-fernandez-dblpcjxbagd",
+     "as_printed": "Marcos Martín-Fernández"
+    },
+    {
+     "id": "name:carlos-alberola-lopez-dblpaxcarlosalberolalopez",
+     "as_printed": "Carlos Alberola-López"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:007",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Multi-view matching tensors from lines for general camera models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simone-gasparini-dblpgcxcebf",
+     "as_printed": "Simone Gasparini"
+    },
+    {
+     "id": "name:peter-f-sturm-dblpsxpeterfsturm",
+     "as_printed": "Peter F. Sturm"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:008",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Binocular dance pose recognition and body orientation estimation via multilinear analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bo-peng-dblpadxfjfeyf",
+     "as_printed": "Bo Peng"
+    },
+    {
+     "id": "name:gang-qian-dblpfexciag",
+     "as_printed": "Gang Qian"
+    }
+   ]
+  },
+  {
+   "id": "tensors2008:009",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Regularizing optical-flow computation using tensor theory and complex analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dan-koppel-dblpedxfadc",
+     "as_printed": "Dan Koppel"
+    },
+    {
+     "id": "name:chang-ming-tsai-dblpgaxbaej",
+     "as_printed": "Chang-Ming Tsai"
+    },
+    {
+     "id": "name:yuan-fang-wang-dblpbdxgbcf",
+     "as_printed": "Yuan-Fang Wang"
+    }
+   ]
+  }
+ ]
+}

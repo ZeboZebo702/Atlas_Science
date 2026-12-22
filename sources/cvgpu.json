@@ -1,0 +1,757 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cvgpu",
+  "short": "CVGPU",
+  "name": "Workshop on Computer Vision on GPU",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/cvgpu/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2008,
+   "dates": "June 24-26, 2008",
+   "place": "Anchorage, AK, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:gerard-g-medioni-dblpacxdabg",
+   "name": "Gérard G. Medioni",
+   "aliases": [],
+   "dblp": [
+    "02/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-ladikos-dblpgfxfjjh",
+   "name": "Alexander Ladikos",
+   "aliases": [],
+   "dblp": [
+    "65/5997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-shu-dblpccxdefh",
+   "name": "Bo Shu",
+   "aliases": [],
+   "dblp": [
+    "22/3457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-zach-dblpjdxeice",
+   "name": "Christopher Zach",
+   "aliases": [],
+   "dblp": [
+    "93/4824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-gallup-dblpcixffib",
+   "name": "David Gallup",
+   "aliases": [],
+   "dblp": [
+    "28/5581"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-debreuve-dblpfixcggd",
+   "name": "Eric Debreuve",
+   "aliases": [],
+   "dblp": [
+    "58/2663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerhard-roth-dblpdhxfagd",
+   "name": "Gerhard Roth",
+   "aliases": [],
+   "dblp": [
+    "37/5063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:horst-bischof-dblpgjxdhjd",
+   "name": "Horst Bischof",
+   "aliases": [],
+   "dblp": [
+    "69/3793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiqiong-chen-dblpccxgiid",
+   "name": "Huiqiong Chen",
+   "aliases": [],
+   "dblp": [
+    "22/6883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-michael-frahm-dblpbjxgabb",
+   "name": "Jan-Michael Frahm",
+   "aliases": [],
+   "dblp": [
+    "19/6011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joel-gibson-dblpbcexhbcg",
+   "name": "Joel Gibson",
+   "aliases": [],
+   "dblp": [
+    "124/7126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-pauwels-dblphbxiaf",
+   "name": "Karl Pauwels",
+   "aliases": [],
+   "dblp": [
+    "71/805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kelly-l-dempski-dblpjhxcdej",
+   "name": "Kelly L. Dempski",
+   "aliases": [],
+   "dblp": [
+    "97/2349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kris-woodbeck-dblpbhcxcbic",
+   "name": "Kris Woodbeck",
+   "aliases": [],
+   "dblp": [
+    "172/2182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-zhang-dblpijxfjjc",
+   "name": "Li Zhang",
+   "aliases": [],
+   "dblp": [
+    "89/5992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luc-van-gool-dblpgbxfabh",
+   "name": "Luc Van Gool",
+   "aliases": [],
+   "dblp": [
+    "61/5017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manoj-seshadrinathan-dblpcdxbegi",
+   "name": "Manoj Seshadrinathan",
+   "aliases": [],
+   "dblp": [
+    "23/1468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-m-van-hulle-dblpgexfdhh",
+   "name": "Marc M. Van Hulle",
+   "aliases": [],
+   "dblp": [
+    "64/5377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markus-unger-dblpfhxbehg",
+   "name": "Markus Unger",
+   "aliases": [],
+   "dblp": [
+    "57/1476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michel-barlaud-dblpbxmichelbarlaud",
+   "name": "Michel Barlaud",
+   "aliases": [],
+   "dblp": [
+    "b/MichelBarlaud"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nassir-navab-dblpnxnassirnavab",
+   "name": "Nassir Navab",
+   "aliases": [],
+   "dblp": [
+    "n/NassirNavab"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nico-cornelis-dblpajxdahb",
+   "name": "Nico Cornelis",
+   "aliases": [],
+   "dblp": [
+    "09/3071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oge-marques-dblpfaxfiac",
+   "name": "Oge Marques",
+   "aliases": [],
+   "dblp": [
+    "50/5802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+   "name": "P. J. Narayanan",
+   "aliases": [],
+   "dblp": [
+    "n/PJNarayanan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qian-yu-dblpbgxdhja",
+   "name": "Qian Yu",
+   "aliases": [],
+   "dblp": [
+    "16/3790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramakant-nevatia-dblpnxramakantnevatia",
+   "name": "Ramakant Nevatia",
+   "aliases": [],
+   "dblp": [
+    "n/RamakantNevatia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramani-duraiswami-dblpdxramaniduraiswami",
+   "name": "Ramani Duraiswami",
+   "aliases": [],
+   "dblp": [
+    "d/RamaniDuraiswami"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:selim-benhimane-dblphhxdagc",
+   "name": "Selim Benhimane",
+   "aliases": [],
+   "dblp": [
+    "77/3062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-pock-dblpeixgeah",
+   "name": "Thomas Pock",
+   "aliases": [],
+   "dblp": [
+    "48/6407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vibhav-vineet-dblpacxiagh",
+   "name": "Vibhav Vineet",
+   "aliases": [],
+   "dblp": [
+    "02/8067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-garcia-dblpeaxdfa",
+   "name": "Vincent Garcia",
+   "aliases": [],
+   "dblp": [
+    "40/350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xianjie-qiu-dblpdbxfefg",
+   "name": "Xianjie Qiu",
+   "aliases": [],
+   "dblp": [
+    "31/5456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuancheng-luo-dblphgxhhgg",
+   "name": "Yuancheng Luo",
+   "aliases": [],
+   "dblp": [
+    "76/7766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuping-lin-dblpicxejge",
+   "name": "Yuping Lin",
+   "aliases": [],
+   "dblp": [
+    "82/4964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaoqi-wang-dblpfcxdeah",
+   "name": "Zhaoqi Wang",
+   "aliases": [],
+   "dblp": [
+    "52/3407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cvgpu2008:000",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Fast scale invariant feature detection and matching on programmable graphics hardware",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nico-cornelis-dblpajxdahb",
+     "as_printed": "Nico Cornelis"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:001",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Canny edge detection on NVIDIA CUDA",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuancheng-luo-dblphgxhhgg",
+     "as_printed": "Yuancheng Luo"
+    },
+    {
+     "id": "name:ramani-duraiswami-dblpdxramaniduraiswami",
+     "as_printed": "Ramani Duraiswami"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:002",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Fast gain-adaptive KLT tracking on the GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christopher-zach-dblpjdxeice",
+     "as_printed": "Christopher Zach"
+    },
+    {
+     "id": "name:david-gallup-dblpcixffib",
+     "as_printed": "David Gallup"
+    },
+    {
+     "id": "name:jan-michael-frahm-dblpbjxgabb",
+     "as_printed": "Jan-Michael Frahm"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:003",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Realtime phase-based optical flow on the GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karl-pauwels-dblphbxiaf",
+     "as_printed": "Karl Pauwels"
+    },
+    {
+     "id": "name:marc-m-van-hulle-dblpgexfdhh",
+     "as_printed": "Marc M. Van Hulle"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:004",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Visual cortex on the GPU: Biologically inspired classifier and feature descriptor for rapid recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kris-woodbeck-dblpbhcxcbic",
+     "as_printed": "Kris Woodbeck"
+    },
+    {
+     "id": "name:gerhard-roth-dblpdhxfagd",
+     "as_printed": "Gerhard Roth"
+    },
+    {
+     "id": "name:huiqiong-chen-dblpccxgiid",
+     "as_printed": "Huiqiong Chen"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:005",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Stereo depth with a Unified Architecture GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joel-gibson-dblpbcexhbcg",
+     "as_printed": "Joel Gibson"
+    },
+    {
+     "id": "name:oge-marques-dblpfaxfiac",
+     "as_printed": "Oge Marques"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:006",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Hardware-based camera calibration and 3D modelling under circular motion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bo-shu-dblpccxdefh",
+     "as_printed": "Bo Shu"
+    },
+    {
+     "id": "name:xianjie-qiu-dblpdbxfefg",
+     "as_printed": "Xianjie Qiu"
+    },
+    {
+     "id": "name:zhaoqi-wang-dblpfcxdeah",
+     "as_printed": "Zhaoqi Wang"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:007",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Implementation of Advanced Encryption Standard for encryption and decryption of images and text on a GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manoj-seshadrinathan-dblpcdxbegi",
+     "as_printed": "Manoj Seshadrinathan"
+    },
+    {
+     "id": "name:kelly-l-dempski-dblpjhxcdej",
+     "as_printed": "Kelly L. Dempski"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:008",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "CUDA cuts: Fast graph cuts on the GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vibhav-vineet-dblpacxiagh",
+     "as_printed": "Vibhav Vineet"
+    },
+    {
+     "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+     "as_printed": "P. J. Narayanan"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:009",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A GPU-based implementation of motion detection from a moving platform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:qian-yu-dblpbgxdhja",
+     "as_printed": "Qian Yu"
+    },
+    {
+     "id": "name:gerard-g-medioni-dblpacxdabg",
+     "as_printed": "Gérard G. Medioni"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:010",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Efficient scan-window based object detection using GPGPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-zhang-dblpijxfjjc",
+     "as_printed": "Li Zhang"
+    },
+    {
+     "id": "name:ramakant-nevatia-dblpnxramakantnevatia",
+     "as_printed": "Ramakant Nevatia"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:011",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Efficient visual hull computation for real-time 3D reconstruction using CUDA",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-ladikos-dblpgfxfjjh",
+     "as_printed": "Alexander Ladikos"
+    },
+    {
+     "id": "name:selim-benhimane-dblphhxdagc",
+     "as_printed": "Selim Benhimane"
+    },
+    {
+     "id": "name:nassir-navab-dblpnxnassirnavab",
+     "as_printed": "Nassir Navab"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:012",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Fast and exact solution of Total Variation models on the GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-pock-dblpeixgeah",
+     "as_printed": "Thomas Pock"
+    },
+    {
+     "id": "name:markus-unger-dblpfhxbehg",
+     "as_printed": "Markus Unger"
+    },
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    },
+    {
+     "id": "name:horst-bischof-dblpgjxdhjd",
+     "as_printed": "Horst Bischof"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:013",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Fast k nearest neighbor search using GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-garcia-dblpeaxdfa",
+     "as_printed": "Vincent Garcia"
+    },
+    {
+     "id": "name:eric-debreuve-dblpfixcggd",
+     "as_printed": "Eric Debreuve"
+    },
+    {
+     "id": "name:michel-barlaud-dblpbxmichelbarlaud",
+     "as_printed": "Michel Barlaud"
+    }
+   ]
+  },
+  {
+   "id": "cvgpu2008:014",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Mutual information computation and maximization using GPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuping-lin-dblpicxejge",
+     "as_printed": "Yuping Lin"
+    },
+    {
+     "id": "name:gerard-g-medioni-dblpacxdabg",
+     "as_printed": "Gérard G. Medioni"
+    }
+   ]
+  }
+ ]
+}

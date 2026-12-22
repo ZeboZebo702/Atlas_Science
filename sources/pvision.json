@@ -1,0 +1,651 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "pvision",
+  "short": "Prompting in Vision",
+  "name": "Workshop on Prompting in Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/pvision/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 16-22, 2024",
+   "place": "Seattle, WA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2024_workshops/PV",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:agam-goyal-dblpbcexdiha",
+   "name": "Agam Goyal",
+   "aliases": [],
+   "dblp": [
+    "124/3870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnav-m-das-dblpcgdxhheh",
+   "name": "Arnav M. Das",
+   "aliases": [],
+   "dblp": [
+    "263/7747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-piwowarski-dblpbfxcbeg",
+   "name": "Benjamin Piwowarski",
+   "aliases": [],
+   "dblp": [
+    "15/2146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bharat-runwal-dblpdbhxgjec",
+   "name": "Bharat Runwal",
+   "aliases": [],
+   "dblp": [
+    "317/6942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-modolo-dblpbgaxicaf",
+   "name": "Davide Modolo",
+   "aliases": [],
+   "dblp": [
+    "160/8205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diganta-misra-dblpcdcxddee",
+   "name": "Diganta Misra",
+   "aliases": [],
+   "dblp": [
+    "232/3344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erdem-akagunduz-dblpcgxfacf",
+   "name": "Erdem Akagündüz",
+   "aliases": [],
+   "dblp": [
+    "26/5025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:folco-bertini-baldassini-dblpdghxadbc",
+   "name": "Folco Bertini Baldassini",
+   "aliases": [],
+   "dblp": [
+    "367/0312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gahyeon-kim-dblpcjfxaigf",
+   "name": "Gahyeon Kim",
+   "aliases": [],
+   "dblp": [
+    "295/0865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ghassan-alregib-dblpidxbgff",
+   "name": "Ghassan AlRegib",
+   "aliases": [],
+   "dblp": [
+    "83/1655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guosheng-hu-dblpjixhghg",
+   "name": "Guosheng Hu",
+   "aliases": [],
+   "dblp": [
+    "98/7676"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:han-zhang-dblpcgxebijyei",
+   "name": "Han Zhang",
+   "aliases": [],
+   "dblp": [
+    "26/4189-48"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-chen-dblpbhfxddceybac",
+   "name": "Hao Chen",
+   "aliases": [],
+   "dblp": [
+    "175/3324-102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ismail-ben-ayed-dblpgixeehi",
+   "name": "Ismail Ben Ayed",
+   "aliases": [],
+   "dblp": [
+    "68/4478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jindong-wang-dblpbjxcjgjyb",
+   "name": "Jindong Wang",
+   "aliases": [],
+   "dblp": [
+    "19/2969-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorge-quesada-dblpcabxheeh",
+   "name": "Jorge Quesada",
+   "aliases": [],
+   "dblp": [
+    "201/7447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaustav-kundu-dblpbcexchfa",
+   "name": "Kaustav Kundu",
+   "aliases": [],
+   "dblp": [
+    "124/2750"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laure-soulier-dblpaaxbbfbe",
+   "name": "Laure Soulier",
+   "aliases": [],
+   "dblp": [
+    "00/11514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marios-savvides-dblpbdxdhjd",
+   "name": "Marios Savvides",
+   "aliases": [],
+   "dblp": [
+    "13/3793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthieu-cord-dblpgixdbbh",
+   "name": "Matthieu Cord",
+   "aliases": [],
+   "dblp": [
+    "68/3117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maxime-zanella-dblpddexaidf",
+   "name": "Maxime Zanella",
+   "aliases": [],
+   "dblp": [
+    "334/0835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-alotaibi-dblpbdbxcgjd",
+   "name": "Mohammad Alotaibi",
+   "aliases": [],
+   "dblp": [
+    "131/2693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohit-prabhushankar-dblpbifxhedf",
+   "name": "Mohit Prabhushankar",
+   "aliases": [],
+   "dblp": [
+    "185/7435"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muawiz-chaudhary-dblpcggxjacb",
+   "name": "Muawiz Chaudhary",
+   "aliases": [],
+   "dblp": [
+    "266/9021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mustafa-shukor-dblpcijxhabe",
+   "name": "Mustafa Shukor",
+   "aliases": [],
+   "dblp": [
+    "289/7014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pin-yu-chen-dblpdjxijgj",
+   "name": "Pin-Yu Chen",
+   "aliases": [],
+   "dblp": [
+    "39/8969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ran-tao-dblpjjxjffybd",
+   "name": "Ran Tao",
+   "aliases": [],
+   "dblp": [
+    "99/955-13"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ritwick-chaudhry-dblpcbbxeabj",
+   "name": "Ritwick Chaudhry",
+   "aliases": [],
+   "dblp": [
+    "211/4019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seokju-lee-dblpbgaxcgha",
+   "name": "Seokju Lee",
+   "aliases": [],
+   "dblp": [
+    "160/2670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sohee-kim-dblpfdxddhd",
+   "name": "Sohee Kim",
+   "aliases": [],
+   "dblp": [
+    "53/3373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-ye-dblpajxfdjeye",
+   "name": "Wei Ye",
+   "aliases": [],
+   "dblp": [
+    "09/5394-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-li-dblpeaxbejbybag",
+   "name": "Xiang Li",
+   "aliases": [],
+   "dblp": [
+    "40/1491-106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yidong-wang-dblpfjxghfjyd",
+   "name": "Yidong Wang",
+   "aliases": [],
+   "dblp": [
+    "59/6759-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ovgu-ozdemir-dblpdffxjjja",
+   "name": "Övgü Özdemir",
+   "aliases": [],
+   "dblp": [
+    "355/9990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "pvision2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "What Makes Multimodal In-Context Learning Work?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:folco-bertini-baldassini-dblpdghxadbc",
+     "as_printed": "Folco Bertini Baldassini"
+    },
+    {
+     "id": "name:mustafa-shukor-dblpcijxhabe",
+     "as_printed": "Mustafa Shukor"
+    },
+    {
+     "id": "name:matthieu-cord-dblpgixdbbh",
+     "as_printed": "Matthieu Cord"
+    },
+    {
+     "id": "name:laure-soulier-dblpaaxbbfbe",
+     "as_printed": "Laure Soulier"
+    },
+    {
+     "id": "name:benjamin-piwowarski-dblpbfxcbeg",
+     "as_printed": "Benjamin Piwowarski"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Conv-Adapter: Exploring Parameter Efficient Transfer Learning for ConvNets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hao-chen-dblpbhfxddceybac",
+     "as_printed": "Hao Chen"
+    },
+    {
+     "id": "name:ran-tao-dblpjjxjffybd",
+     "as_printed": "Ran Tao"
+    },
+    {
+     "id": "name:han-zhang-dblpcgxebijyei",
+     "as_printed": "Han Zhang"
+    },
+    {
+     "id": "name:yidong-wang-dblpfjxghfjyd",
+     "as_printed": "Yidong Wang"
+    },
+    {
+     "id": "name:xiang-li-dblpeaxbejbybag",
+     "as_printed": "Xiang Li"
+    },
+    {
+     "id": "name:wei-ye-dblpajxfdjeye",
+     "as_printed": "Wei Ye"
+    },
+    {
+     "id": "name:jindong-wang-dblpbjxcjgjyb",
+     "as_printed": "Jindong Wang"
+    },
+    {
+     "id": "name:guosheng-hu-dblpjixhghg",
+     "as_printed": "Guosheng Hu"
+    },
+    {
+     "id": "name:marios-savvides-dblpbdxdhjd",
+     "as_printed": "Marios Savvides"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Enhancing Visual Question Answering through Question-Driven Image Captions as Prompts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ovgu-ozdemir-dblpdffxjjja",
+     "as_printed": "Övgü Özdemir"
+    },
+    {
+     "id": "name:erdem-akagunduz-dblpcgxfacf",
+     "as_printed": "Erdem Akagündüz"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "AAPL: Adding Attributes to Prompt Learning for Vision-Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gahyeon-kim-dblpcjfxaigf",
+     "as_printed": "Gahyeon Kim"
+    },
+    {
+     "id": "name:sohee-kim-dblpfdxddhd",
+     "as_printed": "Sohee Kim"
+    },
+    {
+     "id": "name:seokju-lee-dblpbgaxcgha",
+     "as_printed": "Seokju Lee"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Prompting Foundational Models for Omni-supervised Instance Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnav-m-das-dblpcgdxhheh",
+     "as_printed": "Arnav M. Das"
+    },
+    {
+     "id": "name:ritwick-chaudhry-dblpcbbxeabj",
+     "as_printed": "Ritwick Chaudhry"
+    },
+    {
+     "id": "name:kaustav-kundu-dblpbcexchfa",
+     "as_printed": "Kaustav Kundu"
+    },
+    {
+     "id": "name:davide-modolo-dblpbgaxicaf",
+     "as_printed": "Davide Modolo"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Low-Rank Few-Shot Adaptation of Vision-Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maxime-zanella-dblpddexaidf",
+     "as_printed": "Maxime Zanella"
+    },
+    {
+     "id": "name:ismail-ben-ayed-dblpgixeehi",
+     "as_printed": "Ismail Ben Ayed"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "PointPrompt: A Multi-modal Prompting Dataset for Segment Anything Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jorge-quesada-dblpcabxheeh",
+     "as_printed": "Jorge Quesada"
+    },
+    {
+     "id": "name:mohammad-alotaibi-dblpbdbxcgjd",
+     "as_printed": "Mohammad Alotaibi"
+    },
+    {
+     "id": "name:mohit-prabhushankar-dblpbifxhedf",
+     "as_printed": "Mohit Prabhushankar"
+    },
+    {
+     "id": "name:ghassan-alregib-dblpidxbgff",
+     "as_printed": "Ghassan AlRegib"
+    }
+   ]
+  },
+  {
+   "id": "pvision2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Uncovering the Hidden Cost of Model Compression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:diganta-misra-dblpcdcxddee",
+     "as_printed": "Diganta Misra"
+    },
+    {
+     "id": "name:muawiz-chaudhary-dblpcggxjacb",
+     "as_printed": "Muawiz Chaudhary"
+    },
+    {
+     "id": "name:agam-goyal-dblpbcexdiha",
+     "as_printed": "Agam Goyal"
+    },
+    {
+     "id": "name:bharat-runwal-dblpdbhxgjec",
+     "as_printed": "Bharat Runwal"
+    },
+    {
+     "id": "name:pin-yu-chen-dblpdjxijgj",
+     "as_printed": "Pin-Yu Chen"
+    }
+   ]
+  }
+ ]
+}

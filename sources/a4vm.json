@@ -1,0 +1,649 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "a4vm",
+  "short": "A4VM",
+  "name": "Workshop on Agentic AI for Visual Media",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/a4vm/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "June 3-7, 2026",
+   "place": "Denver, CO, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2026_workshops/A4VM",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:weixiong-sun-dblpedexjhgg",
+   "name": "Weixiong Sun",
+   "aliases": [],
+   "dblp": [
+    "434/9766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-htet-kyaw-dblpdiixbbfc",
+   "name": "Alexander Htet Kyaw",
+   "aliases": [],
+   "dblp": [
+    "388/1152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alona-strugatski-dblpbbhxdfie",
+   "name": "Alona Strugatski",
+   "aliases": [],
+   "dblp": [
+    "117/3584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andong-hua-dblpdgexabab",
+   "name": "Andong Hua",
+   "aliases": [],
+   "dblp": [
+    "364/0101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-yang-dblpceexcebh",
+   "name": "Anthony Yang",
+   "aliases": [],
+   "dblp": [
+    "244/2417"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balaji-vasan-srinivasan-dblpdbxebic",
+   "name": "Balaji Vasan Srinivasan",
+   "aliases": [],
+   "dblp": [
+    "31/4182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bingli-zhang-dblpecxbbede",
+   "name": "Bingli Zhang",
+   "aliases": [],
+   "dblp": [
+    "42/11434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-dong",
+   "name": "Chao Dong",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-dong-dblpbgxbchi",
+   "name": "Chao Dong",
+   "aliases": [],
+   "dblp": [
+    "16/1278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chenkai-gao",
+   "name": "Chenkai Gao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gedas-bertasius-dblpbffxjhid",
+   "name": "Gedas Bertasius",
+   "aliases": [],
+   "dblp": [
+    "155/9783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guozhong-zhang-dblpegxcgcb",
+   "name": "Guozhong Zhang",
+   "aliases": [],
+   "dblp": [
+    "46/2621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heather-yu-dblpfixbifi",
+   "name": "Heather Yu",
+   "aliases": [],
+   "dblp": [
+    "58/1858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hsiang-kao",
+   "name": "Hsiang Kao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaijie-chen-dblpbexhhcj",
+   "name": "Kaijie Chen",
+   "aliases": [],
+   "dblp": [
+    "14/7729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenan-tang-dblpdbexfhjb",
+   "name": "Kenan Tang",
+   "aliases": [],
+   "dblp": [
+    "314/5791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-roy-dblpebcxfhch",
+   "name": "Krishna Roy",
+   "aliases": [],
+   "dblp": [
+    "412/5727"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lenin-ravindranath-sivalingam-dblpccxeefd",
+   "name": "Lenin Ravindranath Sivalingam",
+   "aliases": [],
+   "dblp": [
+    "22/4453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-niethammer-dblpiixddae",
+   "name": "Marc Niethammer",
+   "aliases": [],
+   "dblp": [
+    "88/3304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ning-lyu-dblpcbcxhffe",
+   "name": "Ning Lyu",
+   "aliases": [],
+   "dblp": [
+    "212/7554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nurislam-tursynbek-dblpcahxjjfd",
+   "name": "Nurislam Tursynbek",
+   "aliases": [],
+   "dblp": [
+    "207/9953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:praveen-arunshankar-dblpedexiaac",
+   "name": "Praveen Arunshankar",
+   "aliases": [],
+   "dblp": [
+    "434/8002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sagi-eppel-dblpbeexhfji",
+   "name": "Sagi Eppel",
+   "aliases": [],
+   "dblp": [
+    "144/7598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sosmita-paul-dblpeefxehgd",
+   "name": "Sosmita Paul",
+   "aliases": [],
+   "dblp": [
+    "445/4763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srikrishna-karanam-dblpbgbxgbba",
+   "name": "Srikrishna Karanam",
+   "aliases": [],
+   "dblp": [
+    "161/6110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tripti-shukla-dblpdbgxfajg",
+   "name": "Tripti Shukla",
+   "aliases": [],
+   "dblp": [
+    "316/5096"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-yin",
+   "name": "Xiang Yin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-yin-dblpbixbacc",
+   "name": "Xiang Yin",
+   "aliases": [],
+   "dblp": [
+    "18/1022"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinyu-wang",
+   "name": "Xinyu Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-qin-dblpggxbaecayb",
+   "name": "Yao Qin",
+   "aliases": [],
+   "dblp": [
+    "66/10420-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yifan-wang",
+   "name": "Yifan Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhen-tian",
+   "name": "Zhen Tian",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhengda-da",
+   "name": "Zhengda Da",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiqiang-lao-dblpjbxhcb",
+   "name": "Zhiqiang Lao",
+   "aliases": [],
+   "dblp": [
+    "91/721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "a4vm2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sagi-eppel-dblpbeexhfji",
+     "as_printed": "Sagi Eppel"
+    },
+    {
+     "id": "name:alona-strugatski-dblpbbhxdfie",
+     "as_printed": "Alona Strugatski"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "StoryNodes: Human-AI Co-Creation for Multimodal Media Generation Using an Agentic Node-Based Interface",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-htet-kyaw-dblpdiixbbfc",
+     "as_printed": "Alexander Htet Kyaw"
+    },
+    {
+     "id": "name:lenin-ravindranath-sivalingam-dblpccxeefd",
+     "as_printed": "Lenin Ravindranath Sivalingam"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:002",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "MAP-VD: Cross Match-Guided Video Diffusion for AM Anomaly Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sosmita-paul-dblpeefxehgd",
+     "as_printed": "Sosmita Paul"
+    },
+    {
+     "id": "name:krishna-roy-dblpebcxfhch",
+     "as_printed": "Krishna Roy"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:003",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Test-time Conditional Text-to-Image Synthesis Using Diffusion Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tripti-shukla-dblpdbgxfajg",
+     "as_printed": "Tripti Shukla"
+    },
+    {
+     "id": "name:srikrishna-karanam-dblpbgbxgbba",
+     "as_printed": "Srikrishna Karanam"
+    },
+    {
+     "id": "name:balaji-vasan-srinivasan-dblpdbxebic",
+     "as_printed": "Balaji Vasan Srinivasan"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:004",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "From Task-Specific Models to Agentic Systems: Progress and Challenges of Agents in Image Restoration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:weixiong-sun-dblpedexjhgg",
+     "as_printed": "Weixiong Sun"
+    },
+    {
+     "id": "name:xiang-yin",
+     "as_printed": "Xiang Yin"
+    },
+    {
+     "id": "name:chao-dong",
+     "as_printed": "Chao Dong"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:005",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Can Nano Banana 2 Replace Traditional Image Restoration Models? An Evaluation of Its Performance on Image Restoration Tasks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:weixiong-sun-dblpedexjhgg",
+     "as_printed": "Weixiong Sun"
+    },
+    {
+     "id": "name:xiang-yin-dblpbixbacc",
+     "as_printed": "Xiang Yin"
+    },
+    {
+     "id": "name:chao-dong-dblpbgxbchi",
+     "as_printed": "Chao Dong"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:006",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Banana100: Breaking NR-IQA Metrics by 100 Iterative Image Replications with Nano Banana Pro",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenan-tang-dblpdbexfhjb",
+     "as_printed": "Kenan Tang"
+    },
+    {
+     "id": "name:praveen-arunshankar-dblpedexiaac",
+     "as_printed": "Praveen Arunshankar"
+    },
+    {
+     "id": "name:andong-hua-dblpdgexabab",
+     "as_printed": "Andong Hua"
+    },
+    {
+     "id": "name:anthony-yang-dblpceexcebh",
+     "as_printed": "Anthony Yang"
+    },
+    {
+     "id": "name:yao-qin-dblpggxbaecayb",
+     "as_printed": "Yao Qin"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:007",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "TeDiO: Temporal Diagonal Optimization for Training-Free Coherent Video Diffusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nurislam-tursynbek-dblpcahxjjfd",
+     "as_printed": "Nurislam Tursynbek"
+    },
+    {
+     "id": "name:zhiqiang-lao-dblpjbxhcb",
+     "as_printed": "Zhiqiang Lao"
+    },
+    {
+     "id": "name:heather-yu-dblpfixbifi",
+     "as_printed": "Heather Yu"
+    },
+    {
+     "id": "name:gedas-bertasius-dblpbffxjhid",
+     "as_printed": "Gedas Bertasius"
+    },
+    {
+     "id": "name:marc-niethammer-dblpiixddae",
+     "as_printed": "Marc Niethammer"
+    }
+   ]
+  },
+  {
+   "id": "a4vm2026:008",
+   "edition": 1,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Consensus Matrix: A Role-Specialized Multi-Agent Framework for Structured Collaborative Decision-Making in Agentic Visual Media Workflows",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bingli-zhang-dblpecxbbede",
+     "as_printed": "Bingli Zhang"
+    },
+    {
+     "id": "name:xinyu-wang",
+     "as_printed": "Xinyu Wang"
+    },
+    {
+     "id": "name:hsiang-kao",
+     "as_printed": "Hsiang Kao"
+    },
+    {
+     "id": "name:guozhong-zhang-dblpegxcgcb",
+     "as_printed": "Guozhong Zhang"
+    },
+    {
+     "id": "name:chenkai-gao",
+     "as_printed": "Chenkai Gao"
+    },
+    {
+     "id": "name:yifan-wang",
+     "as_printed": "Yifan Wang"
+    },
+    {
+     "id": "name:zhengda-da",
+     "as_printed": "Zhengda Da"
+    },
+    {
+     "id": "name:zhen-tian",
+     "as_printed": "Zhen Tian"
+    },
+    {
+     "id": "name:ning-lyu-dblpcbcxhffe",
+     "as_printed": "Ning Lyu"
+    },
+    {
+     "id": "name:kaijie-chen-dblpbexhhcj",
+     "as_printed": "Kaijie Chen"
+    }
+   ]
+  }
+ ]
+}

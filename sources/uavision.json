@@ -1,0 +1,587 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "uavision",
+  "short": "UAVision",
+  "name": "International Workshop on Computer Vision for UAVs",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/uavision/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_UAVision",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:arne-schumann-dblpbbjxiegb",
+   "name": "Arne Schumann",
+   "aliases": [],
+   "dblp": [
+    "119/8461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bedirhan-uzun-dblpcehxijdh",
+   "name": "Bedirhan Uzun",
+   "aliases": [],
+   "dblp": [
+    "247/8937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernard-ghanem-dblpdhxcfbg",
+   "name": "Bernard Ghanem",
+   "aliases": [],
+   "dblp": [
+    "37/2516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:burak-benligiray-dblpbbjxjfai",
+   "name": "Burak Benligiray",
+   "aliases": [],
+   "dblp": [
+    "119/9508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:burak-oguz-ozkalayci-dblpcfaxfejc",
+   "name": "Burak Oguz Özkalayci",
+   "aliases": [],
+   "dblp": [
+    "250/5492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cevahir-cigla-dblphgxdbea",
+   "name": "Cevahir Çigla",
+   "aliases": [],
+   "dblp": [
+    "76/3140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christos-kyrkou-dblpjfxjggd",
+   "name": "Christos Kyrkou",
+   "aliases": [],
+   "dblp": [
+    "95/9663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominik-l-michels-dblpbdbxdbeh",
+   "name": "Dominik L. Michels",
+   "aliases": [],
+   "dblp": [
+    "131/3147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:f-ozge-unel-dblpcfaxfgfh",
+   "name": "F. Ozge Unel",
+   "aliases": [],
+   "dblp": [
+    "250/5657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guohao-li-dblpcbbxhbhfyb",
+   "name": "Guohao Li",
+   "aliases": [],
+   "dblp": [
+    "211/7175-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hakan-cevikalp-dblpbexgcba",
+   "name": "Hakan Cevikalp",
+   "aliases": [],
+   "dblp": [
+    "14/6210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hasan-saribas-dblpccfxdcgd",
+   "name": "Hasan Saribas",
+   "aliases": [],
+   "dblp": [
+    "225/3263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huaiyang-huang-dblpcbgxighb",
+   "name": "Huaiyang Huang",
+   "aliases": [],
+   "dblp": [
+    "216/8671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianhao-jiao-dblpcahxccib",
+   "name": "Jianhao Jiao",
+   "aliases": [],
+   "dblp": [
+    "207/2281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-pan-dblpebxbbcc",
+   "name": "Jie Pan",
+   "aliases": [],
+   "dblp": [
+    "41/1122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jurgen-beyerer-dblpaaxfagj",
+   "name": "Jürgen Beyerer",
+   "aliases": [],
+   "dblp": [
+    "00/5069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lars-sommer-dblpbiaxdgfj",
+   "name": "Lars Sommer",
+   "aliases": [],
+   "dblp": [
+    "180/3659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-van-droogenbroeck-dblpidxehda",
+   "name": "Marc Van Droogenbroeck",
+   "aliases": [],
+   "dblp": [
+    "83/4730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-muller-dblpbgjxegigyb",
+   "name": "Matthias Müller",
+   "aliases": [],
+   "dblp": [
+    "169/4686-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-fonder-dblpcfaxfgfc",
+   "name": "Michael Fonder",
+   "aliases": [],
+   "dblp": [
+    "250/5652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ming-liu-dblpcaxcadjyb",
+   "name": "Ming Liu",
+   "aliases": [],
+   "dblp": [
+    "20/2039-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neil-smith-dblpcixbfba",
+   "name": "Neil Smith",
+   "aliases": [],
+   "dblp": [
+    "28/1510"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onur-eker-dblpbiaxhbeg",
+   "name": "Onur Eker",
+   "aliases": [],
+   "dblp": [
+    "180/7146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+   "name": "Rainer Stiefelhagen",
+   "aliases": [],
+   "dblp": [
+    "31/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-fan-dblpadxbiafyb",
+   "name": "Rui Fan",
+   "aliases": [],
+   "dblp": [
+    "03/1805-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaojie-shen-dblpahxjjgi",
+   "name": "Shaojie Shen",
+   "aliases": [],
+   "dblp": [
+    "07/9968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theocharis-theocharides-dblpfjxdjdd",
+   "name": "Theocharis Theocharides",
+   "aliases": [],
+   "dblp": [
+    "59/3933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-ringwald-dblpcfaxfeea",
+   "name": "Tobias Ringwald",
+   "aliases": [],
+   "dblp": [
+    "250/5440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-casser-dblpcafxcgeh",
+   "name": "Vincent Casser",
+   "aliases": [],
+   "dblp": [
+    "205/2647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yash-akhauri-dblpcebxjebe",
+   "name": "Yash Akhauri",
+   "aliases": [],
+   "dblp": [
+    "241/9414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "uavision2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Deep-Learning-Based Aerial Image Classification for Emergency Response Applications Using Unmanned Aerial Vehicles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christos-kyrkou-dblpjfxjggd",
+     "as_printed": "Christos Kyrkou"
+    },
+    {
+     "id": "name:theocharis-theocharides-dblpfjxdjdd",
+     "as_printed": "Theocharis Theocharides"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "HadaNets: Flexible Quantization Strategies for Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yash-akhauri-dblpcebxjebe",
+     "as_printed": "Yash Akhauri"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Real-Time Dense Stereo Embedded in a UAV for Road Inspection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rui-fan-dblpadxbiafyb",
+     "as_printed": "Rui Fan"
+    },
+    {
+     "id": "name:jianhao-jiao-dblpcahxccib",
+     "as_printed": "Jianhao Jiao"
+    },
+    {
+     "id": "name:jie-pan-dblpebxbbcc",
+     "as_printed": "Jie Pan"
+    },
+    {
+     "id": "name:huaiyang-huang-dblpcbgxighb",
+     "as_printed": "Huaiyang Huang"
+    },
+    {
+     "id": "name:shaojie-shen-dblpahxjjgi",
+     "as_printed": "Shaojie Shen"
+    },
+    {
+     "id": "name:ming-liu-dblpcaxcadjyb",
+     "as_printed": "Ming Liu"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "UAV-Net: A Fast Aerial Vehicle Detector for Mobile Platforms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tobias-ringwald-dblpcfaxfeea",
+     "as_printed": "Tobias Ringwald"
+    },
+    {
+     "id": "name:lars-sommer-dblpbiaxdgfj",
+     "as_printed": "Lars Sommer"
+    },
+    {
+     "id": "name:arne-schumann-dblpbbjxiegb",
+     "as_printed": "Arne Schumann"
+    },
+    {
+     "id": "name:jurgen-beyerer-dblpaaxfagj",
+     "as_printed": "Jürgen Beyerer"
+    },
+    {
+     "id": "name:rainer-stiefelhagen-dblpdbxegjj",
+     "as_printed": "Rainer Stiefelhagen"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Mid-Air: A Multi-Modal Dataset for Extremely Low Altitude Drone Flights",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-fonder-dblpcfaxfgfc",
+     "as_printed": "Michael Fonder"
+    },
+    {
+     "id": "name:marc-van-droogenbroeck-dblpidxehda",
+     "as_printed": "Marc Van Droogenbroeck"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Hybrid Method for Tracking of Objects by UAVs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hasan-saribas-dblpccfxdcgd",
+     "as_printed": "Hasan Saribas"
+    },
+    {
+     "id": "name:bedirhan-uzun-dblpcehxijdh",
+     "as_printed": "Bedirhan Uzun"
+    },
+    {
+     "id": "name:burak-benligiray-dblpbbjxjfai",
+     "as_printed": "Burak Benligiray"
+    },
+    {
+     "id": "name:onur-eker-dblpbiaxhbeg",
+     "as_printed": "Onur Eker"
+    },
+    {
+     "id": "name:hakan-cevikalp-dblpbexgcba",
+     "as_printed": "Hakan Cevikalp"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Learning a Controller Fusion Network by Online Trajectory Filtering for Vision-Based UAV Racing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthias-muller-dblpbgjxegigyb",
+     "as_printed": "Matthias Müller"
+    },
+    {
+     "id": "name:guohao-li-dblpcbbxhbhfyb",
+     "as_printed": "Guohao Li"
+    },
+    {
+     "id": "name:vincent-casser-dblpcafxcgeh",
+     "as_printed": "Vincent Casser"
+    },
+    {
+     "id": "name:neil-smith-dblpcixbfba",
+     "as_printed": "Neil Smith"
+    },
+    {
+     "id": "name:dominik-l-michels-dblpbdbxdbeh",
+     "as_printed": "Dominik L. Michels"
+    },
+    {
+     "id": "name:bernard-ghanem-dblpdhxcfbg",
+     "as_printed": "Bernard Ghanem"
+    }
+   ]
+  },
+  {
+   "id": "uavision2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "The Power of Tiling for Small Object Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:f-ozge-unel-dblpcfaxfgfh",
+     "as_printed": "F. Ozge Unel"
+    },
+    {
+     "id": "name:burak-oguz-ozkalayci-dblpcfaxfejc",
+     "as_printed": "Burak Oguz Özkalayci"
+    },
+    {
+     "id": "name:cevahir-cigla-dblphgxdbea",
+     "as_printed": "Cevahir Çigla"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,937 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mcv",
+  "short": "MCV",
+  "name": "IEEE Workshop on Medical Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/mcv/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "June 16-21, 2012",
+   "place": "Providence, RI, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aly-a-farag-dblpffxgeba",
+   "name": "Aly A. Farag",
+   "aliases": [],
+   "dblp": [
+    "55/6410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-desrosiers-dblpbfxebdh",
+   "name": "Christian Desrosiers",
+   "aliases": [],
+   "dblp": [
+    "15/4137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luc-duong-dblphdxbgcd",
+   "name": "Luc Duong",
+   "aliases": [],
+   "dblp": [
+    "73/1623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-seow-dblpbbhxibgf",
+   "name": "Albert Seow",
+   "aliases": [],
+   "dblp": [
+    "117/8165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aly-s-abdelrahim-dblpbbhxichc",
+   "name": "Aly S. Abdelrahim",
+   "aliases": [],
+   "dblp": [
+    "117/8272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anil-rao-dblpeaxdhfj",
+   "name": "Anil Rao",
+   "aliases": [],
+   "dblp": [
+    "40/3759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-m-j-bull-dblpagxbiag",
+   "name": "Anthony M. J. Bull",
+   "aliases": [],
+   "dblp": [
+    "06/1806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:austin-reiter-dblpacxbaaaf",
+   "name": "Austin Reiter",
+   "aliases": [],
+   "dblp": [
+    "02/10005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-tietjen-dblpjdxdihc",
+   "name": "Christian Tietjen",
+   "aliases": [],
+   "dblp": [
+    "93/3872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claire-r-donoghue-dblpbbgxeiha",
+   "name": "Claire R. Donoghue",
+   "aliases": [],
+   "dblp": [
+    "116/4870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cong-yao-dblpicxbbcab",
+   "name": "Cong Yao",
+   "aliases": [],
+   "dblp": [
+    "82/11201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-rueckert-dblpgjxcehi",
+   "name": "Daniel Rueckert",
+   "aliases": [],
+   "dblp": [
+    "69/2478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-dagan-feng-dblpfxdaviddaganfeng",
+   "name": "David Dagan Feng",
+   "aliases": [],
+   "dblp": [
+    "f/DavidDaganFeng"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-j-sahn-dblpcexbjad",
+   "name": "David J. Sahn",
+   "aliases": [],
+   "dblp": [
+    "24/1903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-liu-dblpajxbibeyb",
+   "name": "David Liu",
+   "aliases": [],
+   "dblp": [
+    "09/1814-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dijia-wu-dblpjbxhgfi",
+   "name": "Dijia Wu",
+   "aliases": [],
+   "dblp": [
+    "91/7658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-m-meisner-dblpbbhxibjf",
+   "name": "Eric M. Meisner",
+   "aliases": [],
+   "dblp": [
+    "117/8195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etienne-e-kerre-dblphdxfjae",
+   "name": "Etienne E. Kerre",
+   "aliases": [],
+   "dblp": [
+    "73/5904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:faten-m-hiri-dblpbbhxichb",
+   "name": "Faten M'hiri",
+   "aliases": [],
+   "dblp": [
+    "117/8271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fernando-vega-higuera-dblpjfxgdbe",
+   "name": "Fernando Vega Higuera",
+   "aliases": [],
+   "dblp": [
+    "95/6314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gareth-funka-lea-dblpjfxfdci",
+   "name": "Gareth Funka-Lea",
+   "aliases": [],
+   "dblp": [
+    "95/5328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerald-w-dryden-dblpaaxeej",
+   "name": "Gerald W. Dryden",
+   "aliases": [],
+   "dblp": [
+    "00/449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-d-hager-dblpbcxfibe",
+   "name": "Gregory D. Hager",
+   "aliases": [],
+   "dblp": [
+    "12/5814"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grzegorz-soza-dblpbaxcijg",
+   "name": "Grzegorz Soza",
+   "aliases": [],
+   "dblp": [
+    "10/2896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haluk-n-tokgozoglu-dblpbbhxibej",
+   "name": "Haluk N. Tokgozoglu",
+   "aliases": [],
+   "dblp": [
+    "117/8149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heng-huang-dblpadxcib",
+   "name": "Heng Huang",
+   "aliases": [],
+   "dblp": [
+    "03/281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hua-zhong-dblpgfxfgjyf",
+   "name": "Hua Zhong",
+   "aliases": [],
+   "dblp": [
+    "65/569-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-philippe-morin-dblpbbhxichh",
+   "name": "Jean-Philippe Morin",
+   "aliases": [],
+   "dblp": [
+    "117/8277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liwei-wang-dblpehxbhjiyj",
+   "name": "Liwei Wang",
+   "aliases": [],
+   "dblp": [
+    "47/1798-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-pizarro-dblpaaxghgi",
+   "name": "Luis Pizarro",
+   "aliases": [],
+   "dblp": [
+    "00/6768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marwa-ismail-dblpbbhxibif",
+   "name": "Marwa Ismail",
+   "aliases": [],
+   "dblp": [
+    "117/8185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-kazhdan-dblpgixghha",
+   "name": "Michael Kazhdan",
+   "aliases": [],
+   "dblp": [
+    "68/6770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-suhling-dblpfcxgcfg",
+   "name": "Michael Sühling",
+   "aliases": [],
+   "dblp": [
+    "52/6256"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mike-nachtegael-dblpdbxfej",
+   "name": "Mike Nachtegael",
+   "aliases": [],
+   "dblp": [
+    "31/549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moumen-t-el-melegy-dblpiixdgjf",
+   "name": "Moumen T. El-Melegy",
+   "aliases": [],
+   "dblp": [
+    "88/3695"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-k-allen-dblpaxpeterkallen",
+   "name": "Peter K. Allen",
+   "aliases": [],
+   "dblp": [
+    "a/PeterKAllen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quannan-li-dblpcgxgidc",
+   "name": "Quannan Li",
+   "aliases": [],
+   "dblp": [
+    "26/6832"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaohua-kevin-zhou-dblpfhxji",
+   "name": "Shaohua Kevin Zhou",
+   "aliases": [],
+   "dblp": [
+    "57/98"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shireen-y-elhabian-dblpcexcjbc",
+   "name": "Shireen Y. Elhabian",
+   "aliases": [],
+   "dblp": [
+    "24/2912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tao-zhao-dblpgcxghhg",
+   "name": "Tao Zhao",
+   "aliases": [],
+   "dblp": [
+    "62/6776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viktor-gal-dblpdexfaia",
+   "name": "Viktor Gál",
+   "aliases": [],
+   "dblp": [
+    "34/5080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weidong-cai-dblpcxweidongcai",
+   "name": "Weidong Cai",
+   "aliases": [],
+   "dblp": [
+    "c/WeidongCai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xubo-b-song-dblpcjxedac",
+   "name": "Xubo B. Song",
+   "aliases": [],
+   "dblp": [
+    "29/4302"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-song-dblpcexeehayb",
+   "name": "Yang Song",
+   "aliases": [],
+   "dblp": [
+    "24/4470-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yefeng-zheng-dblpeexgfba",
+   "name": "Yefeng Zheng",
+   "aliases": [],
+   "dblp": [
+    "44/6510"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-wang-dblpijxcdeb",
+   "name": "Yue Wang",
+   "aliases": [],
+   "dblp": [
+    "89/2341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhijun-zhang-dblpefxbfgb",
+   "name": "Zhijun Zhang",
+   "aliases": [],
+   "dblp": [
+    "45/1561"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhuowen-tu-dblptxztu",
+   "name": "Zhuowen Tu",
+   "aliases": [],
+   "dblp": [
+    "t/ZTu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mcv2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Object localization in medical images based on graphical model with contrast and interest-region terms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yang-song-dblpcexeehayb",
+     "as_printed": "Yang Song"
+    },
+    {
+     "id": "name:weidong-cai-dblpcxweidongcai",
+     "as_printed": "Weidong Cai"
+    },
+    {
+     "id": "name:heng-huang-dblpadxcib",
+     "as_printed": "Heng Huang"
+    },
+    {
+     "id": "name:yue-wang-dblpijxcdeb",
+     "as_printed": "Yue Wang"
+    },
+    {
+     "id": "name:david-dagan-feng-dblpfxdaviddaganfeng",
+     "as_printed": "David Dagan Feng"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Color-based hybrid reconstruction for endoscopy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:haluk-n-tokgozoglu-dblpbbhxibej",
+     "as_printed": "Haluk N. Tokgozoglu"
+    },
+    {
+     "id": "name:eric-m-meisner-dblpbbhxibjf",
+     "as_printed": "Eric M. Meisner"
+    },
+    {
+     "id": "name:michael-kazhdan-dblpgixghha",
+     "as_printed": "Michael Kazhdan"
+    },
+    {
+     "id": "name:gregory-d-hager-dblpbcxfibe",
+     "as_printed": "Gregory D. Hager"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Randomness and sparsity induced codebook learning with application to cancer image classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:quannan-li-dblpcgxgidc",
+     "as_printed": "Quannan Li"
+    },
+    {
+     "id": "name:cong-yao-dblpicxbbcab",
+     "as_printed": "Cong Yao"
+    },
+    {
+     "id": "name:liwei-wang-dblpehxbhjiyj",
+     "as_printed": "Liwei Wang"
+    },
+    {
+     "id": "name:zhuowen-tu-dblptxztu",
+     "as_printed": "Zhuowen Tu"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Segmentation and removal of pulmonary arteries, veins and left atrial appendage for visualizing coronary and bypass arteries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hua-zhong-dblpgfxfgjyf",
+     "as_printed": "Hua Zhong"
+    },
+    {
+     "id": "name:yefeng-zheng-dblpeexgfba",
+     "as_printed": "Yefeng Zheng"
+    },
+    {
+     "id": "name:gareth-funka-lea-dblpjfxfdci",
+     "as_printed": "Gareth Funka-Lea"
+    },
+    {
+     "id": "name:fernando-vega-higuera-dblpjfxgdbe",
+     "as_printed": "Fernando Vega Higuera"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Automatic detection of liver lesion from 3D computed tomography images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dijia-wu-dblpjbxhgfi",
+     "as_printed": "Dijia Wu"
+    },
+    {
+     "id": "name:david-liu-dblpajxbibeyb",
+     "as_printed": "David Liu"
+    },
+    {
+     "id": "name:michael-suhling-dblpfcxgcfg",
+     "as_printed": "Michael Sühling"
+    },
+    {
+     "id": "name:christian-tietjen-dblpjdxdihc",
+     "as_printed": "Christian Tietjen"
+    },
+    {
+     "id": "name:grzegorz-soza-dblpbaxcijg",
+     "as_printed": "Grzegorz Soza"
+    },
+    {
+     "id": "name:shaohua-kevin-zhou-dblpfhxji",
+     "as_printed": "Shaohua Kevin Zhou"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Learning features on robotic surgical tools",
+   "session": "",
+   "people": [
+    {
+     "id": "name:austin-reiter-dblpacxbaaaf",
+     "as_printed": "Austin Reiter"
+    },
+    {
+     "id": "name:peter-k-allen-dblpaxpeterkallen",
+     "as_printed": "Peter K. Allen"
+    },
+    {
+     "id": "name:tao-zhao-dblpgcxghhg",
+     "as_printed": "Tao Zhao"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Atlas-based segmentation of brain magnetic resonance imaging using random walks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jean-philippe-morin-dblpbbhxichh",
+     "as_printed": "Jean-Philippe Morin"
+    },
+    {
+     "id": "name:christian-desrosiers-dblpbfxebdh",
+     "as_printed": "Christian Desrosiers"
+    },
+    {
+     "id": "name:luc-duong-dblphdxbgcd",
+     "as_printed": "Luc Duong"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:007",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Fast and accurate global geodesic registrations using knee MRI from the Osteoarthritis Initiative",
+   "session": "",
+   "people": [
+    {
+     "id": "name:claire-r-donoghue-dblpbbgxeiha",
+     "as_printed": "Claire R. Donoghue"
+    },
+    {
+     "id": "name:anil-rao-dblpeaxdhfj",
+     "as_printed": "Anil Rao"
+    },
+    {
+     "id": "name:luis-pizarro-dblpaaxghgi",
+     "as_printed": "Luis Pizarro"
+    },
+    {
+     "id": "name:anthony-m-j-bull-dblpagxbiag",
+     "as_printed": "Anthony M. J. Bull"
+    },
+    {
+     "id": "name:daniel-rueckert-dblpgjxcehi",
+     "as_printed": "Daniel Rueckert"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:008",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Fully automated 3D colon segmentation for early detection of colorectal cancer based on convex formulation of the active contour model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marwa-ismail-dblpbbhxibif",
+     "as_printed": "Marwa Ismail"
+    },
+    {
+     "id": "name:shireen-y-elhabian-dblpcexcjbc",
+     "as_printed": "Shireen Y. Elhabian"
+    },
+    {
+     "id": "name:aly-a-farag-dblpffxgeba",
+     "as_printed": "Aly A. Farag"
+    },
+    {
+     "id": "name:gerald-w-dryden-dblpaaxeej",
+     "as_printed": "Gerald W. Dryden"
+    },
+    {
+     "id": "name:albert-seow-dblpbbhxibgf",
+     "as_printed": "Albert Seow"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:009",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Realistic 3D reconstruction of the human teeth using shape from shading with shape priors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aly-s-abdelrahim-dblpbbhxichc",
+     "as_printed": "Aly S. Abdelrahim"
+    },
+    {
+     "id": "name:moumen-t-el-melegy-dblpiixdgjf",
+     "as_printed": "Moumen T. El-Melegy"
+    },
+    {
+     "id": "name:aly-a-farag-dblpffxgeba",
+     "as_printed": "Aly A. Farag"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:010",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Combining Laplacian eigenmaps and vesselness filters for vessel segmentation in X-ray angiography",
+   "session": "",
+   "people": [
+    {
+     "id": "name:faten-m-hiri-dblpbbhxichb",
+     "as_printed": "Faten M'hiri"
+    },
+    {
+     "id": "name:luc-duong-dblphdxbgcd",
+     "as_printed": "Luc Duong"
+    },
+    {
+     "id": "name:christian-desrosiers-dblpbfxebdh",
+     "as_printed": "Christian Desrosiers"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:011",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Multiple kernel learning based modality classification for medical images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:viktor-gal-dblpdexfaia",
+     "as_printed": "Viktor Gál"
+    },
+    {
+     "id": "name:etienne-e-kerre-dblphdxfjae",
+     "as_printed": "Etienne E. Kerre"
+    },
+    {
+     "id": "name:mike-nachtegael-dblpdbxfej",
+     "as_printed": "Mike Nachtegael"
+    }
+   ]
+  },
+  {
+   "id": "mcv2012:012",
+   "edition": 1,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Temporally consistent diffeomorphic motion estimation with mutual information: Application to echocardiographic sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhijun-zhang-dblpefxbfgb",
+     "as_printed": "Zhijun Zhang"
+    },
+    {
+     "id": "name:david-j-sahn-dblpcexbjad",
+     "as_printed": "David J. Sahn"
+    },
+    {
+     "id": "name:xubo-b-song-dblpcjxedac",
+     "as_printed": "Xubo B. Song"
+    }
+   ]
+  }
+ ]
+}

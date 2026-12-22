@@ -1,0 +1,532 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bmtt",
+  "short": "BMTT (MOTChallenge)",
+  "name": "Workshop on Benchmarking Multi-Target Tracking (MOTChallenge; BMTT-PETS 2017)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/bmtt/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "July 21-26, 2017",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W34",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_BMTT",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:bodo-rosenhahn-dblpajxcjhd",
+   "name": "Bodo Rosenhahn",
+   "aliases": [],
+   "dblp": [
+    "09/2973"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-m-ferryman-dblpdhxgeaf",
+   "name": "James M. Ferryman",
+   "aliases": [],
+   "dblp": [
+    "37/6405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-luis-patino-dblpidxdjgg",
+   "name": "Jose Luis Patino",
+   "aliases": [],
+   "dblp": [
+    "83/3966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-henschel-dblpbfcxface",
+   "name": "Roberto Henschel",
+   "aliases": [],
+   "dblp": [
+    "152/5024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-sethi-dblpdcxeff",
+   "name": "Amit Sethi",
+   "aliases": [],
+   "dblp": [
+    "32/455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anurag-mittal-dblpfjxggbe",
+   "name": "Anurag Mittal",
+   "aliases": [],
+   "dblp": [
+    "59/6614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaurav-kumar-yadav-dblpidxbabcc",
+   "name": "Gaurav Kumar Yadav",
+   "aliases": [],
+   "dblp": [
+    "83/10122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-sheng-dblphfxbahiyb",
+   "name": "Hao Sheng",
+   "aliases": [],
+   "dblp": [
+    "75/1078-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:helmut-prendinger-dblphdxgibh",
+   "name": "Helmut Prendinger",
+   "aliases": [],
+   "dblp": [
+    "73/6817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hsueh-fu-shih-dblpcacxbidd",
+   "name": "Hsueh-Fu Shih",
+   "aliases": [],
+   "dblp": [
+    "202/1833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiahui-chen-dblpbccxfbaayb",
+   "name": "Jiahui Chen",
+   "aliases": [],
+   "dblp": [
+    "122/5100-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kotaro-nakayama-dblpdgxgced",
+   "name": "Kotaro Nakayama",
+   "aliases": [],
+   "dblp": [
+    "36/6243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kothapalli-vignesh-dblpcafxdjcj",
+   "name": "Kothapalli Vignesh",
+   "aliases": [],
+   "dblp": [
+    "205/3929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miquel-marti-dblpcacxcdbc",
+   "name": "Miquel Martí",
+   "aliases": [],
+   "dblp": [
+    "202/2312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammadamin-barekatain-dblpbgcxhiaj",
+   "name": "Mohammadamin Barekatain",
+   "aliases": [],
+   "dblp": [
+    "162/7809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-murray-dblpcacxbiee",
+   "name": "Samuel Murray",
+   "aliases": [],
+   "dblp": [
+    "202/1844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santhosh-k-ramakrishnan-dblpbjjxbjbd",
+   "name": "Santhosh K. Ramakrishnan",
+   "aliases": [],
+   "dblp": [
+    "199/1913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:swarna-kamlam-ravindran-dblpbfgxachg",
+   "name": "Swarna Kamlam Ravindran",
+   "aliases": [],
+   "dblp": [
+    "156/0276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tahir-nawaz-dblpfbxbagjiyb",
+   "name": "Tahir Nawaz",
+   "aliases": [],
+   "dblp": [
+    "51/10698-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timo-von-marcard-dblpbicxhjcb",
+   "name": "Timo von Marcard",
+   "aliases": [],
+   "dblp": [
+    "182/7921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-cane-dblpbhaxagja",
+   "name": "Tom Cane",
+   "aliases": [],
+   "dblp": [
+    "170/0690"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-zhang-dblpagxghifydc",
+   "name": "Yang Zhang",
+   "aliases": [],
+   "dblp": [
+    "06/6785-32"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yunzhe-zou-dblpcfaxffhj",
+   "name": "Yunzhe Zou",
+   "aliases": [],
+   "dblp": [
+    "250/5579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yutaka-matsuo-dblpmxymatsuo",
+   "name": "Yutaka Matsuo",
+   "aliases": [],
+   "dblp": [
+    "m/YMatsuo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhang-xiong-dblphhxgjcbyb",
+   "name": "Zhang Xiong",
+   "aliases": [],
+   "dblp": [
+    "77/6921-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bmtt2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "PETS 2017: Dataset and Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jose-luis-patino-dblpidxdjgg",
+     "as_printed": "Jose Luis Patino"
+    },
+    {
+     "id": "name:tahir-nawaz-dblpfbxbagjiyb",
+     "as_printed": "Tahir Nawaz"
+    },
+    {
+     "id": "name:tom-cane-dblpbhaxagja",
+     "as_printed": "Tom Cane"
+    },
+    {
+     "id": "name:james-m-ferryman-dblpdhxgeaf",
+     "as_printed": "James M. Ferryman"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "CoMaL Tracking: Tracking Points at the Object Boundaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:santhosh-k-ramakrishnan-dblpbjjxbjbd",
+     "as_printed": "Santhosh K. Ramakrishnan"
+    },
+    {
+     "id": "name:swarna-kamlam-ravindran-dblpbfgxachg",
+     "as_printed": "Swarna Kamlam Ravindran"
+    },
+    {
+     "id": "name:anurag-mittal-dblpfjxggbe",
+     "as_printed": "Anurag Mittal"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Enhancing Detection Model for Multiple Hypothesis Tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiahui-chen-dblpbccxfbaayb",
+     "as_printed": "Jiahui Chen"
+    },
+    {
+     "id": "name:hao-sheng-dblphfxbahiyb",
+     "as_printed": "Hao Sheng"
+    },
+    {
+     "id": "name:yang-zhang-dblpagxghifydc",
+     "as_printed": "Yang Zhang"
+    },
+    {
+     "id": "name:zhang-xiong-dblphhxgjcbyb",
+     "as_printed": "Zhang Xiong"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Okutama-Action: An Aerial View Video Dataset for Concurrent Human Action Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammadamin-barekatain-dblpbgcxhiaj",
+     "as_printed": "Mohammadamin Barekatain"
+    },
+    {
+     "id": "name:miquel-marti-dblpcacxcdbc",
+     "as_printed": "Miquel Martí"
+    },
+    {
+     "id": "name:hsueh-fu-shih-dblpcacxbidd",
+     "as_printed": "Hsueh-Fu Shih"
+    },
+    {
+     "id": "name:samuel-murray-dblpcacxbiee",
+     "as_printed": "Samuel Murray"
+    },
+    {
+     "id": "name:kotaro-nakayama-dblpdgxgced",
+     "as_printed": "Kotaro Nakayama"
+    },
+    {
+     "id": "name:yutaka-matsuo-dblpmxymatsuo",
+     "as_printed": "Yutaka Matsuo"
+    },
+    {
+     "id": "name:helmut-prendinger-dblphdxgibh",
+     "as_printed": "Helmut Prendinger"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Abnormal Event Detection on BMTT-PETS 2017 Surveillance Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kothapalli-vignesh-dblpcafxdjcj",
+     "as_printed": "Kothapalli Vignesh"
+    },
+    {
+     "id": "name:gaurav-kumar-yadav-dblpidxbabcc",
+     "as_printed": "Gaurav Kumar Yadav"
+    },
+    {
+     "id": "name:amit-sethi-dblpdcxeff",
+     "as_printed": "Amit Sethi"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Loitering Behaviour Detection of Boats at Sea",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jose-luis-patino-dblpidxdjgg",
+     "as_printed": "Jose Luis Patino"
+    },
+    {
+     "id": "name:james-m-ferryman-dblpdhxgeaf",
+     "as_printed": "James M. Ferryman"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Multiple People Tracking Using Body and Joint Detections",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roberto-henschel-dblpbfcxface",
+     "as_printed": "Roberto Henschel"
+    },
+    {
+     "id": "name:yunzhe-zou-dblpcfaxffhj",
+     "as_printed": "Yunzhe Zou"
+    },
+    {
+     "id": "name:bodo-rosenhahn-dblpajxcjhd",
+     "as_printed": "Bodo Rosenhahn"
+    }
+   ]
+  },
+  {
+   "id": "bmtt2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Simultaneous Identification and Tracking of Multiple People Using Video and IMUs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roberto-henschel-dblpbfcxface",
+     "as_printed": "Roberto Henschel"
+    },
+    {
+     "id": "name:timo-von-marcard-dblpbicxhjcb",
+     "as_printed": "Timo von Marcard"
+    },
+    {
+     "id": "name:bodo-rosenhahn-dblpajxcjhd",
+     "as_printed": "Bodo Rosenhahn"
+    }
+   ]
+  }
+ ]
+}

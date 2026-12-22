@@ -1,0 +1,471 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "emotionpromises",
+  "short": "Inferring Emotion",
+  "name": "Workshop on Challenges and Promises of Inferring Emotion from Images and Video",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/emotionpromises/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "June 13-19, 2020",
+   "place": "online (planned in Seattle, WA, USA)",
+   "web": "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w29",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amir-hossein-farzaneh-dblpcchxhcdg",
+   "name": "Amir Hossein Farzaneh",
+   "aliases": [],
+   "dblp": [
+    "227/7236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayoub-al-hamadi-dblpfbxgjec",
+   "name": "Ayoub Al-Hamadi",
+   "aliases": [],
+   "dblp": [
+    "51/6942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frerk-saxen-dblpbcfxbefb",
+   "name": "Frerk Saxen",
+   "aliases": [],
+   "dblp": [
+    "125/1451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haoliang-wang-dblphjxbgaa",
+   "name": "Haoliang Wang",
+   "aliases": [],
+   "dblp": [
+    "79/1600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jennifer-healey-dblpcdxgdjc",
+   "name": "Jennifer Healey",
+   "aliases": [],
+   "dblp": [
+    "23/6392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianfei-yang-dblpagxfifcyb",
+   "name": "Jianfei Yang",
+   "aliases": [],
+   "dblp": [
+    "06/5852-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-wang-dblphixcaccydg",
+   "name": "Kai Wang",
+   "aliases": [],
+   "dblp": [
+    "78/2022-36"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manasi-patwardhan-dblpbhhxhdbf",
+   "name": "Manasi Patwardhan",
+   "aliases": [],
+   "dblp": [
+    "177/7315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niranjan-pedanekar-dblpbdbxjdfe",
+   "name": "Niranjan Pedanekar",
+   "aliases": [],
+   "dblp": [
+    "131/9354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niyati-chhaya-dblpidxjjcd",
+   "name": "Niyati Chhaya",
+   "aliases": [],
+   "dblp": [
+    "83/9923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pengcheng-wang-dblpcixihea",
+   "name": "Pengcheng Wang",
+   "aliases": [],
+   "dblp": [
+    "28/8740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philipp-werner-dblpccxdidj",
+   "name": "Philipp Werner",
+   "aliases": [],
+   "dblp": [
+    "22/3839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shirish-karande-dblpbdgxidhh",
+   "name": "Shirish Karande",
+   "aliases": [],
+   "dblp": [
+    "136/8377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sijie-ji-dblpchbxhahb",
+   "name": "Sijie Ji",
+   "aliases": [],
+   "dblp": [
+    "271/7071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songfan-yang-dblpjexjgaf",
+   "name": "Songfan Yang",
+   "aliases": [],
+   "dblp": [
+    "94/9605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-pilli-dblpchbxhdag",
+   "name": "Stephen Pilli",
+   "aliases": [],
+   "dblp": [
+    "271/7306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiao-liu-dblpicxbdgeyea",
+   "name": "Xiao Liu",
+   "aliases": [],
+   "dblp": [
+    "82/1364-40"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaojiang-peng-dblpbddxgffg",
+   "name": "Xiaojiang Peng",
+   "aliases": [],
+   "dblp": [
+    "133/6556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaojun-qi-dblpdhxciccyb",
+   "name": "Xiaojun Qi",
+   "aliases": [],
+   "dblp": [
+    "37/2822-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-qiao-dblpqxyuqiaob",
+   "name": "Yu Qiao",
+   "aliases": [],
+   "dblp": [
+    "q/YuQiao1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhaoyang-zeng-dblpcahxbiih",
+   "name": "Zhaoyang Zeng",
+   "aliases": [],
+   "dblp": [
+    "207/1887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhilong-ji-dblpcgdxghhc",
+   "name": "Zhilong Ji",
+   "aliases": [],
+   "dblp": [
+    "263/6772"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhongqin-wu-dblpcccxfhcc",
+   "name": "Zhongqin Wu",
+   "aliases": [],
+   "dblp": [
+    "222/5722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zihao-wang-dblpbeixjgff",
+   "name": "Zihao Wang",
+   "aliases": [],
+   "dblp": [
+    "148/9655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "emotionpromises2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Challenges in Recognizing Spontaneous and Intentionally Expressed Reactions to Positive and Negative Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jennifer-healey-dblpcdxgdjc",
+     "as_printed": "Jennifer Healey"
+    },
+    {
+     "id": "name:haoliang-wang-dblphjxbgaa",
+     "as_printed": "Haoliang Wang"
+    },
+    {
+     "id": "name:niyati-chhaya-dblpidxjjcd",
+     "as_printed": "Niyati Chhaya"
+    }
+   ]
+  },
+  {
+   "id": "emotionpromises2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Discriminant Distribution-Agnostic Loss for Facial Expression Recognition in the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amir-hossein-farzaneh-dblpcchxhcdg",
+     "as_printed": "Amir Hossein Farzaneh"
+    },
+    {
+     "id": "name:xiaojun-qi-dblpdhxciccyb",
+     "as_printed": "Xiaojun Qi"
+    }
+   ]
+  },
+  {
+   "id": "emotionpromises2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Predicting Sentiments in Image Advertisements using Semantic Relations among Sentiment Labels",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-pilli-dblpchbxhdag",
+     "as_printed": "Stephen Pilli"
+    },
+    {
+     "id": "name:manasi-patwardhan-dblpbhhxhdbf",
+     "as_printed": "Manasi Patwardhan"
+    },
+    {
+     "id": "name:niranjan-pedanekar-dblpbdbxjdfe",
+     "as_printed": "Niranjan Pedanekar"
+    },
+    {
+     "id": "name:shirish-karande-dblpbdgxidhh",
+     "as_printed": "Shirish Karande"
+    }
+   ]
+  },
+  {
+   "id": "emotionpromises2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Facial Action Unit Recognition in the Wild with Multi-Task CNN Self-Training for the EmotioNet Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philipp-werner-dblpccxdidj",
+     "as_printed": "Philipp Werner"
+    },
+    {
+     "id": "name:frerk-saxen-dblpbcfxbefb",
+     "as_printed": "Frerk Saxen"
+    },
+    {
+     "id": "name:ayoub-al-hamadi-dblpfbxgjec",
+     "as_printed": "Ayoub Al-Hamadi"
+    }
+   ]
+  },
+  {
+   "id": "emotionpromises2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "TAL EmotioNet Challenge 2020 Rethinking the Model Chosen Problem in Multi-Task Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pengcheng-wang-dblpcixihea",
+     "as_printed": "Pengcheng Wang"
+    },
+    {
+     "id": "name:zihao-wang-dblpbeixjgff",
+     "as_printed": "Zihao Wang"
+    },
+    {
+     "id": "name:zhilong-ji-dblpcgdxghhc",
+     "as_printed": "Zhilong Ji"
+    },
+    {
+     "id": "name:xiao-liu-dblpicxbdgeyea",
+     "as_printed": "Xiao Liu"
+    },
+    {
+     "id": "name:songfan-yang-dblpjexjgaf",
+     "as_printed": "Songfan Yang"
+    },
+    {
+     "id": "name:zhongqin-wu-dblpcccxfhcc",
+     "as_printed": "Zhongqin Wu"
+    }
+   ]
+  },
+  {
+   "id": "emotionpromises2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Multiple Transfer Learning and Multi-label Balanced Training Strategies for Facial AU Detection In the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sijie-ji-dblpchbxhahb",
+     "as_printed": "Sijie Ji"
+    },
+    {
+     "id": "name:kai-wang-dblphixcaccydg",
+     "as_printed": "Kai Wang"
+    },
+    {
+     "id": "name:xiaojiang-peng-dblpbddxgffg",
+     "as_printed": "Xiaojiang Peng"
+    },
+    {
+     "id": "name:jianfei-yang-dblpagxfifcyb",
+     "as_printed": "Jianfei Yang"
+    },
+    {
+     "id": "name:zhaoyang-zeng-dblpcahxbiih",
+     "as_printed": "Zhaoyang Zeng"
+    },
+    {
+     "id": "name:yu-qiao-dblpqxyuqiaob",
+     "as_printed": "Yu Qiao"
+    }
+   ]
+  }
+ ]
+}

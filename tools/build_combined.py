@@ -48,8 +48,9 @@ def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
     Returns the positions and, for each galaxy, its centre and radius."""
     pos, size = {}, {}
     local = {}
+    mine, links = by_galaxy(people, edges, home, range(nconf))
     for c in range(nconf):
-        lc = one_galaxy(people, edges, home, c)
+        lc = one_galaxy(mine[c], links[c])
         if lc:
             local[c], size[c] = lc
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in local and hs[0] in local}
@@ -128,12 +129,24 @@ def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
     return pos, galaxies, links
 
 
-def one_galaxy(people, edges, home, c):
-    """Lay out one galaxy on its own: positions around (0, 0) and the radius, or None when it is empty."""
-    mine = {p: people[p] for p in people if home[p] == c}   # a dict keeps the order: same result every build
+def by_galaxy(people, edges, home, galaxies):
+    """The people and the co-author links of every galaxy of `galaxies`, sorted out in one pass over the data
+    (looking through all links again for each of 300 new workshops took 12 minutes on 2026-12-22)."""
+    mine = {c: {} for c in galaxies}
+    for p in people:                                        # a dict keeps the order: same result every build
+        if home[p] in mine:
+            mine[home[p]][p] = people[p]
+    links = {c: collections.Counter() for c in galaxies}
+    for (a, b), w in sorted(((k, w) for k, w in edges.items() if home.get(k[0]) in mine and home[k[0]] == home.get(k[1]))):
+        links[home[a]][a, b] = w
+    return mine, links
+
+
+def one_galaxy(mine, e):
+    """Lay out one galaxy on its own (its people and links, see by_galaxy): positions around (0, 0) and the
+    radius, or None when it is empty."""
     if not mine:
         return None
-    e = collections.Counter({k: w for k, w in sorted(edges.items()) if k[0] in mine and k[1] in mine})
     lp = layout(mine, e, {}, True)
     xs, ys = [v[0] for v in lp.values()], [v[1] for v in lp.values()]
     cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
@@ -656,8 +669,9 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
               for c in count if c in old_gal and c not in redo}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
     local = {}
+    mine, links = by_galaxy(people, edges, home, redo)
     for c in redo:
-        local[c] = one_galaxy(people, edges, home, c)
+        local[c] = one_galaxy(mine[c], links[c])
         if local[c] and members:
             local[c] = (local[c][0], max(local[c][1], 30 + MIN_STEP * math.sqrt(members.get(c, 0))))
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
@@ -823,7 +837,7 @@ def place_branches(branches, items, people, galaxies, ids, saved, kept_at):
             for it in mine:
                 if it["kind"] not in ("panel",) + ROLE_KINDS:
                     e.update(tuple(sorted((a, b))) for i, a in enumerate(it["uniq"]) for b in it["uniq"][i + 1:])
-            local, _ = one_galaxy({p: people[p] for p in who}, e, dict.fromkeys(who, w), w)
+            local, _ = one_galaxy({p: people[p] for p in who}, collections.Counter({k: n for k, n in sorted(e.items())}))
         todo.append(((h, ids[w]) not in kept_at, -r, ids[w], ids[h], w, h, r, local, o))
     for _, _, _, _, w, h, r, local, o in sorted(todo, key=lambda x: x[:4]):
         g = gal[h]

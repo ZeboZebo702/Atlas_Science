@@ -1,0 +1,702 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "lpcv",
+  "short": "LPCV",
+  "name": "Low-Power Computer Vision Challenge Workshop (Low-Power Image Recognition Challenge until 2019)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/lpcv/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 16-20, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_LowPower_Image_Recognition_Challenge",
+   "programme": true,
+   "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "June 13-19, 2020",
+   "place": "online (planned in Seattle, WA, USA)",
+   "web": "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w28",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:chien-yao-wang-dblpbgixgcfj",
+   "name": "Chien-Yao Wang",
+   "aliases": [],
+   "dblp": [
+    "168/6259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-yuan-mark-liao-dblpafxchfh",
+   "name": "Hong-Yuan Mark Liao",
+   "aliases": [],
+   "dblp": [
+    "05/2757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-wei-hsieh-dblpidxfhcc",
+   "name": "Jun-Wei Hsieh",
+   "aliases": [],
+   "dblp": [
+    "83/5722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ping-yang-chen-dblpcbbxdeca",
+   "name": "Ping-Yang Chen",
+   "aliases": [],
+   "dblp": [
+    "211/3420"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-goncharenko-dblpccixggfh",
+   "name": "Alexander Goncharenko",
+   "aliases": [],
+   "dblp": [
+    "228/6657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:allen-jasmin-farcas-dblpchbxhccj",
+   "name": "Allen-Jasmin Farcas",
+   "aliases": [],
+   "dblp": [
+    "271/7229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-calimera-dblpdgxcjb",
+   "name": "Andrea Calimera",
+   "aliases": [],
+   "dblp": [
+    "36/291"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrey-denisov-dblpcdcxdaid",
+   "name": "Andrey Denisov",
+   "aliases": [],
+   "dblp": [
+    "232/3083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-cipolletta-dblpcebxbbfc",
+   "name": "Antonio Cipolletta",
+   "aliases": [],
+   "dblp": [
+    "241/1152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-pramerdorfer-dblpbgfxbiej",
+   "name": "Christopher Pramerdorfer",
+   "aliases": [],
+   "dblp": [
+    "165/1849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:corey-d-c-heath-dblpbifxbdge",
+   "name": "Corey D. C. Heath",
+   "aliases": [],
+   "dblp": [
+    "185/1364"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evgeny-terentev-dblpcdcxddej",
+   "name": "Evgeny Terentev",
+   "aliases": [],
+   "dblp": [
+    "232/3349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-tosi-dblpcafxdjhf",
+   "name": "Fabio Tosi",
+   "aliases": [],
+   "dblp": [
+    "205/3975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filippo-aleotti-dblpccexcaag",
+   "name": "Filippo Aleotti",
+   "aliases": [],
+   "dblp": [
+    "224/2006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guihong-li-dblpbedxggej",
+   "name": "Guihong Li",
+   "aliases": [],
+   "dblp": [
+    "143/6649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hemanth-venkateswara-dblpbbjxhebi",
+   "name": "Hemanth Venkateswara",
+   "aliases": [],
+   "dblp": [
+    "119/7418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:i-hau-yeh-dblpcfexchac",
+   "name": "I-Hau Yeh",
+   "aliases": [],
+   "dblp": [
+    "254/2702"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kartikeya-bhardwaj-dblpbchxbdeh",
+   "name": "Kartikeya Bhardwaj",
+   "aliases": [],
+   "dblp": [
+    "127/1347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-kampel-dblpahxdiag",
+   "name": "Martin Kampel",
+   "aliases": [],
+   "dblp": [
+    "07/3806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-poggi-dblpbghxahcc",
+   "name": "Matteo Poggi",
+   "aliases": [],
+   "dblp": [
+    "167/0722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehdi-ghasemi-dblpdaxbaicgyd",
+   "name": "Mehdi Ghasemi",
+   "aliases": [],
+   "dblp": [
+    "30/10826-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mei-ling-shyu-dblpjdxgfjd",
+   "name": "Mei-Ling Shyu",
+   "aliases": [],
+   "dblp": [
+    "93/6593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-farhadi-dblpcahxgcci",
+   "name": "Mohammad Farhadi",
+   "aliases": [],
+   "dblp": [
+    "207/6228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radu-marculescu-dblpiixdeje",
+   "name": "Radu Marculescu",
+   "aliases": [],
+   "dblp": [
+    "88/3494"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-planinc-dblpidxjhgc",
+   "name": "Rainer Planinc",
+   "aliases": [],
+   "dblp": [
+    "83/9762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-ma-dblpifxfafiyeg",
+   "name": "Rui Ma",
+   "aliases": [],
+   "dblp": [
+    "85/5058-46"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sarma-b-k-vrudhula-dblpgaxceeh",
+   "name": "Sarma B. K. Vrudhula",
+   "aliases": [],
+   "dblp": [
+    "60/2447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergey-alyamkin-dblpccixgjbc",
+   "name": "Sergey Alyamkin",
+   "aliases": [],
+   "dblp": [
+    "228/6912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sethuraman-panchanathan-dblpdbxgfjb",
+   "name": "Sethuraman Panchanathan",
+   "aliases": [],
+   "dblp": [
+    "31/6591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shu-ching-chen-dblpcxshuchingchen",
+   "name": "Shu-Ching Chen",
+   "aliases": [],
+   "dblp": [
+    "c/ShuChingChen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-mattoccia-dblpafxgbeh",
+   "name": "Stefano Mattoccia",
+   "aliases": [],
+   "dblp": [
+    "05/6147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valentino-peluso-dblpbjbxgich",
+   "name": "Valentino Peluso",
+   "aliases": [],
+   "dblp": [
+    "191/6827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yezhou-yang-dblphixheff",
+   "name": "Yezhou Yang",
+   "aliases": [],
+   "dblp": [
+    "78/7455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yudong-tao-dblpbfgxcbad",
+   "name": "Yudong Tao",
+   "aliases": [],
+   "dblp": [
+    "156/2103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yueh-hua-wu-dblpcbbxhcbc",
+   "name": "Yueh-Hua Wu",
+   "aliases": [],
+   "dblp": [
+    "211/7212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "lpcv2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Are You Paying Attention? Classifying Attention in Pivotal Response Treatment Videos",
+   "session": "",
+   "people": [
+    {
+     "id": "name:corey-d-c-heath-dblpbifxbdge",
+     "as_printed": "Corey D. C. Heath"
+    },
+    {
+     "id": "name:hemanth-venkateswara-dblpbbjxhebi",
+     "as_printed": "Hemanth Venkateswara"
+    },
+    {
+     "id": "name:sethuraman-panchanathan-dblpdbxgfjb",
+     "as_printed": "Sethuraman Panchanathan"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Winning Solution on LPIRC-ll Competition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-goncharenko-dblpccixggfh",
+     "as_printed": "Alexander Goncharenko"
+    },
+    {
+     "id": "name:sergey-alyamkin-dblpccixgjbc",
+     "as_printed": "Sergey Alyamkin"
+    },
+    {
+     "id": "name:andrey-denisov-dblpcdcxdaid",
+     "as_printed": "Andrey Denisov"
+    },
+    {
+     "id": "name:evgeny-terentev-dblpcdcxddej",
+     "as_printed": "Evgeny Terentev"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "CSPNet: A New Backbone that can Enhance Learning Capability of CNN",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chien-yao-wang-dblpbgixgcfj",
+     "as_printed": "Chien-Yao Wang"
+    },
+    {
+     "id": "name:hong-yuan-mark-liao-dblpafxchfh",
+     "as_printed": "Hong-Yuan Mark Liao"
+    },
+    {
+     "id": "name:yueh-hua-wu-dblpcbbxhcbc",
+     "as_printed": "Yueh-Hua Wu"
+    },
+    {
+     "id": "name:ping-yang-chen-dblpcbbxdeca",
+     "as_printed": "Ping-Yang Chen"
+    },
+    {
+     "id": "name:jun-wei-hsieh-dblpidxfhcc",
+     "as_printed": "Jun-Wei Hsieh"
+    },
+    {
+     "id": "name:i-hau-yeh-dblpcfexchac",
+     "as_printed": "I-Hau Yeh"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Enabling monocular depth perception at the very edge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:valentino-peluso-dblpbjbxgich",
+     "as_printed": "Valentino Peluso"
+    },
+    {
+     "id": "name:antonio-cipolletta-dblpcebxbbfc",
+     "as_printed": "Antonio Cipolletta"
+    },
+    {
+     "id": "name:andrea-calimera-dblpdgxcjb",
+     "as_printed": "Andrea Calimera"
+    },
+    {
+     "id": "name:matteo-poggi-dblpbghxahcc",
+     "as_printed": "Matteo Poggi"
+    },
+    {
+     "id": "name:fabio-tosi-dblpcafxdjhf",
+     "as_printed": "Fabio Tosi"
+    },
+    {
+     "id": "name:filippo-aleotti-dblpccexcaag",
+     "as_printed": "Filippo Aleotti"
+    },
+    {
+     "id": "name:stefano-mattoccia-dblpafxgbeh",
+     "as_printed": "Stefano Mattoccia"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Effective Deep-Learning-Based Depth Data Analysis on Low-Power Hardware for Supporting Elderly Care",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christopher-pramerdorfer-dblpbgfxbiej",
+     "as_printed": "Christopher Pramerdorfer"
+    },
+    {
+     "id": "name:rainer-planinc-dblpidxjhgc",
+     "as_printed": "Rainer Planinc"
+    },
+    {
+     "id": "name:martin-kampel-dblpahxdiag",
+     "as_printed": "Martin Kampel"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Enabling Incremental Knowledge Transfer for Object Detection at the Edge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammad-farhadi-dblpcahxgcci",
+     "as_printed": "Mohammad Farhadi"
+    },
+    {
+     "id": "name:mehdi-ghasemi-dblpdaxbaicgyd",
+     "as_printed": "Mehdi Ghasemi"
+    },
+    {
+     "id": "name:sarma-b-k-vrudhula-dblpgaxceeh",
+     "as_printed": "Sarma B. K. Vrudhula"
+    },
+    {
+     "id": "name:yezhou-yang-dblphixheff",
+     "as_printed": "Yezhou Yang"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "A Hardware Prototype Targeting Distributed Deep Learning for On-device Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:allen-jasmin-farcas-dblpchbxhccj",
+     "as_printed": "Allen-Jasmin Farcas"
+    },
+    {
+     "id": "name:guihong-li-dblpbedxggej",
+     "as_printed": "Guihong Li"
+    },
+    {
+     "id": "name:kartikeya-bhardwaj-dblpbchxbdeh",
+     "as_printed": "Kartikeya Bhardwaj"
+    },
+    {
+     "id": "name:radu-marculescu-dblpiixdeje",
+     "as_printed": "Radu Marculescu"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Challenges in Energy-Efficient Deep Neural Network Training with FPGA",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yudong-tao-dblpbfgxcbad",
+     "as_printed": "Yudong Tao"
+    },
+    {
+     "id": "name:rui-ma-dblpifxfafiyeg",
+     "as_printed": "Rui Ma"
+    },
+    {
+     "id": "name:mei-ling-shyu-dblpjdxgfjd",
+     "as_printed": "Mei-Ling Shyu"
+    },
+    {
+     "id": "name:shu-ching-chen-dblpcxshuchingchen",
+     "as_printed": "Shu-Ching Chen"
+    }
+   ]
+  },
+  {
+   "id": "lpcv2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Recursive Hybrid Fusion Pyramid Network for Real-Time Small Object Detection on Embedded Devices",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ping-yang-chen-dblpcbbxdeca",
+     "as_printed": "Ping-Yang Chen"
+    },
+    {
+     "id": "name:jun-wei-hsieh-dblpidxfhcc",
+     "as_printed": "Jun-Wei Hsieh"
+    },
+    {
+     "id": "name:chien-yao-wang-dblpbgixgcfj",
+     "as_printed": "Chien-Yao Wang"
+    },
+    {
+     "id": "name:hong-yuan-mark-liao-dblpafxchfh",
+     "as_printed": "Hong-Yuan Mark Liao"
+    }
+   ]
+  }
+ ]
+}

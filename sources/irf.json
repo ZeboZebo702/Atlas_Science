@@ -1,0 +1,813 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "irf",
+  "short": "Image Registration and Fusion",
+  "name": "IEEE Workshop on Image Registration and Fusion",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
+  "site": "https://atlas-science.github.io/CVPR_atlas/irf/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2007,
+   "dates": "June 18-23, 2007",
+   "place": "Minneapolis, MN, USA",
+   "web": "https://dblp.org/db/conf/cvpr/",
+   "programme": true,
+   "host": "cvpr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:adeline-m-m-samson-dblpjexjfe",
+   "name": "Adeline M. M. Samson",
+   "aliases": [],
+   "dblp": [
+    "94/954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-j-sinusas-dblpjaxgdf",
+   "name": "Albert J. Sinusas",
+   "aliases": [],
+   "dblp": [
+    "90/635"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-d-leow-dblpgixdhec",
+   "name": "Alex D. Leow",
+   "aliases": [],
+   "dblp": [
+    "68/3742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alin-achim-dblpfhxhhf",
+   "name": "Alin Achim",
+   "aliases": [],
+   "dblp": [
+    "57/775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-f-koschan-dblpcaxdefe",
+   "name": "Andreas F. Koschan",
+   "aliases": [],
+   "dblp": [
+    "20/3454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonis-katartzis-dblpcbxcbeg",
+   "name": "Antonis Katartzis",
+   "aliases": [],
+   "dblp": [
+    "21/2146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:artur-loza-dblpfaxcfdj",
+   "name": "Artur Loza",
+   "aliases": [],
+   "dblp": [
+    "50/2539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avi-kelman-dblpdexjg",
+   "name": "Avi Kelman",
+   "aliases": [],
+   "dblp": [
+    "34/96"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cedric-nishan-canagarajah-dblpigxfgae",
+   "name": "Cedric Nishan Canagarajah",
+   "aliases": [],
+   "dblp": [
+    "86/5604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charles-v-stewart-dblpedxehb",
+   "name": "Charles V. Stewart",
+   "aliases": [],
+   "dblp": [
+    "43/471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-j-hawkes-dblpbexcdbh",
+   "name": "David J. Hawkes",
+   "aliases": [],
+   "dblp": [
+    "14/2317"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-r-bull-dblpaaxcac",
+   "name": "David R. Bull",
+   "aliases": [],
+   "dblp": [
+    "00/202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederic-j-p-richard-dblpecxfici",
+   "name": "Frédéric J. P. Richard",
+   "aliases": [],
+   "dblp": [
+    "42/5828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gady-agam-dblpaxgadyagam",
+   "name": "Gady Agam",
+   "aliases": [],
+   "dblp": [
+    "a/GadyAgam"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-g-medioni-dblpacxdabg",
+   "name": "Gérard G. Medioni",
+   "aliases": [],
+   "dblp": [
+    "02/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harishwaran-hariharan-dblpijxfadb",
+   "name": "Harishwaran Hariharan",
+   "aliases": [],
+   "dblp": [
+    "89/5031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-d-knowles-dblpjjxbee",
+   "name": "Henry D. Knowles",
+   "aliases": [],
+   "dblp": [
+    "99/144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:igor-yanovsky-dblpjdxeedi",
+   "name": "Igor Yanovsky",
+   "aliases": [],
+   "dblp": [
+    "93/4438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-alison-noble-dblpnxjalisonnoble",
+   "name": "J. Alison Noble",
+   "aliases": [],
+   "dblp": [
+    "n/JAlisonNoble"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacqueline-le-moigne-dblpccjxejii",
+   "name": "Jacqueline Le Moigne",
+   "aliases": [],
+   "dblp": [
+    "229/4988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-s-duncan-dblpjgxeeij",
+   "name": "James S. Duncan",
+   "aliases": [],
+   "dblp": [
+    "96/4489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luminita-a-vese-dblpgjxbcje",
+   "name": "Luminita A. Vese",
+   "aliases": [],
+   "dblp": [
+    "69/1294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-petrou-dblpiaxghfj",
+   "name": "Maria Petrou",
+   "aliases": [],
+   "dblp": [
+    "80/6759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-sofka-dblpedxdjgj",
+   "name": "Michal Sofka",
+   "aliases": [],
+   "dblp": [
+    "43/3969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mongi-a-abidi-dblpcbxcdfg",
+   "name": "Mongi A. Abidi",
+   "aliases": [],
+   "dblp": [
+    "21/2356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-d-cahill-dblpeixbghd",
+   "name": "Nathan D. Cahill",
+   "aliases": [],
+   "dblp": [
+    "48/1673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathan-s-netanyahu-dblpfaxdee",
+   "name": "Nathan S. Netanyahu",
+   "aliases": [],
+   "dblp": [
+    "50/344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nedeljko-cvejic-dblphbxgahj",
+   "name": "Nedeljko Cvejic",
+   "aliases": [],
+   "dblp": [
+    "71/6079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parastoo-sadeghi-dblpcixciih",
+   "name": "Parastoo Sadeghi",
+   "aliases": [],
+   "dblp": [
+    "28/2887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-m-thompson-dblptxpaulmthompson",
+   "name": "Paul M. Thompson",
+   "aliases": [],
+   "dblp": [
+    "t/PaulMThompson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quan-wang-dblpigxfhciyb",
+   "name": "Quan Wang",
+   "aliases": [],
+   "dblp": [
+    "86/5728-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramtin-shams-dblpiixfeii",
+   "name": "Ramtin Shams",
+   "aliases": [],
+   "dblp": [
+    "88/5488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rodney-a-kennedy-dblpfgxgcbh",
+   "name": "Rodney A. Kennedy",
+   "aliases": [],
+   "dblp": [
+    "56/6217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roger-d-eastman-dblpgdxgiad",
+   "name": "Roger D. Eastman",
+   "aliases": [],
+   "dblp": [
+    "63/6803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stanley-j-osher-dblpcexfdfj",
+   "name": "Stanley J. Osher",
+   "aliases": [],
+   "dblp": [
+    "24/5359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stavri-g-nikolov-dblpfgxfedi",
+   "name": "Stavri G. Nikolov",
+   "aliases": [],
+   "dblp": [
+    "56/5438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suneel-suresh-dblpihxfibb",
+   "name": "Suneel Suresh",
+   "aliases": [],
+   "dblp": [
+    "87/5811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suya-you-dblpjixdefb",
+   "name": "Suya You",
+   "aliases": [],
+   "dblp": [
+    "98/3451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xenophon-papademetris-dblpdcxbhae",
+   "name": "Xenophon Papademetris",
+   "aliases": [],
+   "dblp": [
+    "32/1704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yun-zhu-dblpaaxgdagyb",
+   "name": "Yun Zhu",
+   "aliases": [],
+   "dblp": [
+    "00/6306-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuping-lin-dblpicxejge",
+   "name": "Yuping Lin",
+   "aliases": [],
+   "dblp": [
+    "82/4964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "irf2007:000",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Metropolis-Hasting techniques for finite-element-based registration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frederic-j-p-richard-dblpecxfici",
+     "as_printed": "Frédéric J. P. Richard"
+    },
+    {
+     "id": "name:adeline-m-m-samson-dblpjexjfe",
+     "as_printed": "Adeline M. M. Samson"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:001",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Research issues in image registration for remote sensing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roger-d-eastman-dblpgdxgiad",
+     "as_printed": "Roger D. Eastman"
+    },
+    {
+     "id": "name:jacqueline-le-moigne-dblpccjxejii",
+     "as_printed": "Jacqueline Le Moigne"
+    },
+    {
+     "id": "name:nathan-s-netanyahu-dblpfaxdee",
+     "as_printed": "Nathan S. Netanyahu"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:002",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Fourier Methods for Nonparametric Image Registration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathan-d-cahill-dblpeixbghd",
+     "as_printed": "Nathan D. Cahill"
+    },
+    {
+     "id": "name:j-alison-noble-dblpnxjalisonnoble",
+     "as_printed": "J. Alison Noble"
+    },
+    {
+     "id": "name:david-j-hawkes-dblpbexcdbh",
+     "as_printed": "David J. Hawkes"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:003",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Gradient Intensity: A New Mutual Information-Based Registration Method",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ramtin-shams-dblpiixfeii",
+     "as_printed": "Ramtin Shams"
+    },
+    {
+     "id": "name:parastoo-sadeghi-dblpcixciih",
+     "as_printed": "Parastoo Sadeghi"
+    },
+    {
+     "id": "name:rodney-a-kennedy-dblpfgxgcbh",
+     "as_printed": "Rodney A. Kennedy"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:004",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Keypoint Descriptors for Matching Across Multiple Image Modalities and Non-linear Intensity Variations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:avi-kelman-dblpdexjg",
+     "as_printed": "Avi Kelman"
+    },
+    {
+     "id": "name:michal-sofka-dblpedxdjgj",
+     "as_printed": "Michal Sofka"
+    },
+    {
+     "id": "name:charles-v-stewart-dblpedxehb",
+     "as_printed": "Charles V. Stewart"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:005",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Local Shape Registration Using Boundary-Constrained Match of Skeletons",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yun-zhu-dblpaaxgdagyb",
+     "as_printed": "Yun Zhu"
+    },
+    {
+     "id": "name:xenophon-papademetris-dblpdcxbhae",
+     "as_printed": "Xenophon Papademetris"
+    },
+    {
+     "id": "name:albert-j-sinusas-dblpjaxgdf",
+     "as_printed": "Albert J. Sinusas"
+    },
+    {
+     "id": "name:james-s-duncan-dblpjgxeeij",
+     "as_printed": "James S. Duncan"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:006",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Map-Enhanced UAV Image Sequence Registration and Synchronization of Multiple Image Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuping-lin-dblpicxejge",
+     "as_printed": "Yuping Lin"
+    },
+    {
+     "id": "name:gerard-g-medioni-dblpacxdabg",
+     "as_printed": "Gérard G. Medioni"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:007",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Robust Bayesian Estimation and Normalized Convolution for Super-resolution Image Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonis-katartzis-dblpcbxcbeg",
+     "as_printed": "Antonis Katartzis"
+    },
+    {
+     "id": "name:maria-petrou-dblpiaxghfj",
+     "as_printed": "Maria Petrou"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:008",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Real-Time Image Matching Based on Multiple View Kernel Projection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:quan-wang-dblpigxfhciyb",
+     "as_printed": "Quan Wang"
+    },
+    {
+     "id": "name:suya-you-dblpjixdefb",
+     "as_printed": "Suya You"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:009",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Multiphase Segmentation of Deformation using Logarithmic Priors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:igor-yanovsky-dblpjdxeedi",
+     "as_printed": "Igor Yanovsky"
+    },
+    {
+     "id": "name:paul-m-thompson-dblptxpaulmthompson",
+     "as_printed": "Paul M. Thompson"
+    },
+    {
+     "id": "name:stanley-j-osher-dblpcexfdfj",
+     "as_printed": "Stanley J. Osher"
+    },
+    {
+     "id": "name:luminita-a-vese-dblpgjxbcje",
+     "as_printed": "Luminita A. Vese"
+    },
+    {
+     "id": "name:alex-d-leow-dblpgixdhec",
+     "as_printed": "Alex D. Leow"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:010",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Shape matching through particle dynamics warping",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gady-agam-dblpaxgadyagam",
+     "as_printed": "Gady Agam"
+    },
+    {
+     "id": "name:suneel-suresh-dblpihxfibb",
+     "as_printed": "Suneel Suresh"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:011",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "The Effect of Pixel-Level Fusion on Object Tracking in Multi-Sensor Surveillance Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nedeljko-cvejic-dblphbxgahj",
+     "as_printed": "Nedeljko Cvejic"
+    },
+    {
+     "id": "name:stavri-g-nikolov-dblpfgxfedi",
+     "as_printed": "Stavri G. Nikolov"
+    },
+    {
+     "id": "name:henry-d-knowles-dblpjjxbee",
+     "as_printed": "Henry D. Knowles"
+    },
+    {
+     "id": "name:artur-loza-dblpfaxcfdj",
+     "as_printed": "Artur Loza"
+    },
+    {
+     "id": "name:alin-achim-dblpfhxhhf",
+     "as_printed": "Alin Achim"
+    },
+    {
+     "id": "name:david-r-bull-dblpaaxcac",
+     "as_printed": "David R. Bull"
+    },
+    {
+     "id": "name:cedric-nishan-canagarajah-dblpigxfgae",
+     "as_printed": "Cedric Nishan Canagarajah"
+    }
+   ]
+  },
+  {
+   "id": "irf2007:012",
+   "edition": 1,
+   "year": 2007,
+   "kind": "paper",
+   "title": "An Adaptive Focal Connectivity Algorithm for Multifocus Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:harishwaran-hariharan-dblpijxfadb",
+     "as_printed": "Harishwaran Hariharan"
+    },
+    {
+     "id": "name:andreas-f-koschan-dblpcaxdefe",
+     "as_printed": "Andreas F. Koschan"
+    },
+    {
+     "id": "name:mongi-a-abidi-dblpcbxcdfg",
+     "as_printed": "Mongi A. Abidi"
+    }
+   ]
+  }
+ ]
+}
