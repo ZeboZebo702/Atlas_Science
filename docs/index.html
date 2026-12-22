@@ -523,7 +523,9 @@ function atlasBoot(A, API) {
   // workshops inside it (owner 2026-12-21: "SC at the top, like the other conferences").
   const galLabel = (g, sc) => {
     const ws = INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
-    const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45));
+    // (a long thin galaxy gets a name for its width, not for its length)
+    const wide = (reachOf(g, 0) + reachOf(g, Math.PI)) * 1.3, most = wide / (0.6 * Math.max(...lines.map(l => l.length)));
+    const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45, most * sc));
     const fs = px / sc, font = ws ? f => `500 ${f * 1.05}px IBM Plex Sans Condensed, Arial Narrow, sans-serif`
       : f => `700 ${f}px Instrument Sans, system-ui, sans-serif`;
     const y = g.y - reachOf(g, -Math.PI / 2) * 0.92 + fs;
@@ -537,8 +539,8 @@ function atlasBoot(A, API) {
     lowerAt = sc; lowered = new Map();
     const taken = [];
     GAL.filter(g => !INSIDE.has(g.c)).sort((a, b) => b.r - a.r).forEach(g => {
-      const L = galLabel(g, sc), w = Math.max(...L.lines.map(l => l.length)) * L.fs * 0.31, h = L.fs * (1.1 * L.lines.length + 1.1);
-      const top = L.y - L.fs, end = g.y + reachOf(g, Math.PI / 2) * 0.8 - h;
+      const L = galLabel(g, sc), w = Math.max(...L.lines.map(l => l.length)) * L.fs * 0.3, h = L.fs * (1.1 * L.lines.length + 1);
+      const top = L.y - L.fs, end = g.y + reachOf(g, Math.PI / 2);
       let y = top;
       while (y < end && taken.some(t => Math.abs(t.x - g.x) < t.w + w && y < t.y + t.h && t.y < y + h)) y += L.fs * 0.25;
       if (y >= end) y = top;
