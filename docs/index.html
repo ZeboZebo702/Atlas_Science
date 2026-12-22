@@ -146,7 +146,7 @@ td, th { text-align: left; padding: 3px 6px 3px 0; border-top: 1px solid var(--l
 th { color: var(--muted); font-weight: 600; font-size: 0.75rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: 0.7; vertical-align: 1px; }
-/* "Conferences" button: a pop-up list of the conferences joined in a combined atlas */
+/* "Events" button: a pop-up list of the conferences and workshops joined in a combined atlas */
 .confs { position: relative; }
 .confs > summary { list-style: none; }
 .confs > summary::-webkit-details-marker { display: none; }
@@ -233,11 +233,11 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <div class="pop" id="sup-pop"></div>
       </details>
       <details class="confs" id="w-confs" hidden>
-        <summary class="plain" id="confs-btn">Conferences</summary>
+        <summary class="plain" id="confs-btn">Events</summary>
         <div class="pop" id="confs-pop">
           <h3 id="confs-h"></h3>
           <div class="ctl">
-            <input type="search" id="confs-q" placeholder="Find a conference…" aria-label="Find a conference">
+            <input type="search" id="confs-q" placeholder="Find an event…" aria-label="Find an event">
             <button type="button" class="plain" data-cf="all">all</button>
           </div>
           <div id="confs-rows"></div>
@@ -254,7 +254,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
         <option value="group">group</option>
         <option value="first">first year</option>
         <option value="conf">confidence</option>
-        <option value="cfr" hidden>conference</option>
+        <option value="cfr" hidden>event</option>
       </select></label>
     <label>Bright
       <select id="hl">
@@ -276,7 +276,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       </div>
     </details>
     <label title="Count only the papers, posters and other joint works where the person is the first author (usually the one who did most of the work; some papers list their authors in the order of the alphabet)"><input type="checkbox" id="lead"> <span>first authors only</span></label>
-    <label id="w-bridges" hidden title="Bands between the galaxies of the ticked conferences: the number of people who took part in both"><input type="checkbox" id="bridges"> <span>bridges between conferences</span></label>
+    <label id="w-bridges" hidden title="Bands between the galaxies of the ticked events: the number of people who took part in both"><input type="checkbox" id="bridges"> <span>bridges between events</span></label>
     <button class="plain" id="back" aria-label="Back to the previous view" title="Back to the previous view" disabled>←</button>
     <button class="plain" id="home" aria-label="Start again: show everything" title="Start again: show everything">⌂</button>
   </div>
@@ -309,11 +309,11 @@ function atlasBoot(A, API) {
   const MULTI = CONFS.length > 1;
   const cOf = x => CONFS[x.c || 0];
   const Ed = M.edition_word || "workshop", Eds = Ed.charAt(0).toUpperCase() + Ed.slice(1) + "s";
-  const AT = MULTI ? "these conferences" : M.short;     // "at IWLS", or "at these conferences"
+  const AT = MULTI ? "these events" : M.short;     // "at IWLS", or "at these events"
   const T = {
     en: { title: MULTI ? M.name : `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
           big: "only the largest group", solo: "hide authors without co-authors",
-          group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "conference",
+          group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "event",
           stats: (a, s, ns) => `${a} people · ${ns.filter(x => x[0]).map(([n, w]) => `${n} ${w}`).join(" + ") || "0 papers"} · ${s} ${Ed}s · click a circle`,
           talksH: "Talks and panels", kTalks: "keynotes, invited talks, other talks, panels", nt: "Talks",
           chairH: "Chaired sessions", kSess: "sessions with a named chair",
@@ -329,7 +329,7 @@ function atlasBoot(A, API) {
           leadNote: "First author = the first name in the list of authors: usually the person who did most of the work (some papers list their authors in the order of the alphabet).",
           role: { moderator: "panel moderator", organizer: "organizer", chair: "session chair" },
           papersShort: "papers", talksShort: "talks",
-          partNote: "numbers: ticked conferences (all conferences)",
+          partNote: "numbers: ticked events (all events)",
           talksNote: M.talks_note,
           person: "author", participant: "participant", papers: MULTI ? "Papers" : `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
           sure: { high: "sure", medium: "check", low: "unsure" }, why: "How sure",
@@ -337,7 +337,7 @@ function atlasBoot(A, API) {
           intro: M.intro,
           gaps: M.gaps,
           kAuthors: "authors", kLeads: "first authors", topLead: "Most papers as first author", kPapers: "papers", kLinks: "co-author links", nums: "Numbers", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
-          top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
+          top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Event", inConf: "Took part in",
           missing: "programme not found yet", upcoming: "upcoming", upcomingH: "Upcoming", dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
           group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
@@ -1390,7 +1390,7 @@ function atlasBoot(A, API) {
       `<div class="eyebrow">Find reviewers</div><h2>Possible reviewers for ${nameList}</h2>` +
       `<p class="muted">People who write on similar topics (judged by the words of paper titles${many ? " of all these authors together" : ""}) and have no joint papers with ` +
       `${many ? "any of these authors" : names[0]}. ${nCo ? `${nCo} co-author${nCo > 1 ? "s were" : " was"} left out. ` : ""}People with many papers and recent papers come first; people with shared co-authors are lower in the list. ` +
-      `${allOn() ? "" : "Only the ticked conferences are searched: a possible reviewer must have papers there and is judged by these papers only (numbers: ticked conferences (all conferences)). "}This is a first version: please check every name before you invite anyone.</p>` +
+      `${allOn() ? "" : "Only the ticked events are searched: a possible reviewer must have papers there and is judged by these papers only (numbers: ticked events (all events)). "}This is a first version: please check every name before you invite anyone.</p>` +
       (noPap.length ? `<p class="muted">No papers in this atlas: ${noPap.map(a => esc(P[a].name)).join(", ")}.</p>` : "") +
       (top.length ? `<ul class="revlist">${top.map(r => `<li><div class="who"><a href="#" data-go="${r.j}">${esc(P[r.j].name)}</a>` +
         `<span class="score"><span class="bar" style="width:${Math.max(4, Math.round(48 * r.sim / best))}px"></span> topic match ${Math.round(100 * r.sim)}%</span></div>` +
@@ -1424,7 +1424,7 @@ function atlasBoot(A, API) {
   function overview() {
     const L = t(), S = A.workshops.filter(cfOn);
     const kpi = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
-    // All numbers below follow the conferences ticked in the Conferences list (all by default):
+    // All numbers below follow the conferences ticked in the Events list (all by default):
     // papers per person, co-authors, links, groups of people joined by chains of co-authors.
     // With "first authors only", a paper counts only for its first author.
     const lead = leadOn();
@@ -1442,7 +1442,7 @@ function atlasBoot(A, API) {
           WORK.slice(1).map(x => NKIND[x] ? kpi(NKIND[x], L.kinds[x][2]) : "").join("") + `${kpi(N.links, L.kLinks)}${kpi(N.groups, L.kGroups)}${kpi(N.largest, L.kBig)}` +
           `${kpi(withData + " / " + S.length, L.kSym)}` + (N.talks ? kpi(N.talks, L.kTalks) : "") + (N.sessions ? kpi(N.sessions, L.kSess) : "") + `</div>`;
       } else {
-        kpis = `<h3>${L.nums}${which}</h3><p class="muted">Loading the data of the ticked conferences…</p>`; tops = "";
+        kpis = `<h3>${L.nums}${which}</h3><p class="muted">Loading the data of the ticked events…</p>`; tops = "";
       }
     } else {
       const tP = new Int32Array(NP), tW = new Int32Array(NP), co = new Array(NP).fill(null), links = new Set();
@@ -1543,7 +1543,7 @@ function atlasBoot(A, API) {
       items = [...n.entries()].filter(([k]) => k < TOPIC_TOKENS.length).sort((a, b) => b[1] - a[1]).map(([k]) => [TOPIC_TOKENS[k], TOPICS[k].name])
         .concat([["--gx", "other topics"]]);
     }
-    else if (mode === "cfr") items = ABC.filter(x => SLOT.has(x)).map(x => [CONF_TOKENS[SLOT.get(x)], CONFS[x].short]).concat([["--fg", "several conferences"]]);
+    else if (mode === "cfr") items = ABC.filter(x => SLOT.has(x)).map(x => [CONF_TOKENS[SLOT.get(x)], CONFS[x].short]).concat([["--fg", "several events"]]);
     else items = GROUP_TOKENS.map((g, k) => [g, L.legendGroup[k]]).concat([["--gx", L.legendGroup[6]]]);
     document.getElementById("legend").innerHTML = items.map(([c, l]) => `<span style="--c: var(${c})">${esc(l)}</span>`).join("") +
       (mode === "cfr" && byTopic() ? `<span class="note">galaxy colour = mix of its topics</span>` : "");
@@ -1682,13 +1682,13 @@ function atlasBoot(A, API) {
       b.setAttribute("aria-pressed", on); b.textContent = on ? "shown alone" : "only this";
     });
     document.querySelector('#confs-pop .ctl [data-cf="all"]').setAttribute("aria-pressed", allOn());
-    document.getElementById("confs-h").textContent = allOn() ? `Conferences in this atlas: ${CONFS.length}, all shown`
-      : `Conferences in this atlas: ${CONFS.length}, shown: ${CF.size}`;
-    document.getElementById("confs-btn").textContent = allOn() ? `Conferences (${CONFS.length})` : `Conferences (${CF.size} of ${CONFS.length})`;
+    document.getElementById("confs-h").textContent = allOn() ? `Events in this atlas: ${CONFS.length}, all shown`
+      : `Events in this atlas: ${CONFS.length}, shown: ${CF.size}`;
+    document.getElementById("confs-btn").textContent = allOn() ? `Events (${CONFS.length})` : `Events (${CF.size} of ${CONFS.length})`;
     document.getElementById("w-confs").hidden = false;
     const several = SP && !tickedIn() ? SUM.several : P.filter(p => new Set(p.p.map(k => PP[k].c || 0).filter(c => CF.has(c))).size > 1).length;
-    document.getElementById("confs-foot").textContent = `Tick the conferences you want to see together. ${several} people took part in more than one ` +
-      (allOn() ? "" : "of the ticked ") + "conference" + (allOn() ? "" : "s") + "; choose “Colour: conference” to see them.";
+    document.getElementById("confs-foot").textContent = `Tick the events you want to see together. ${several} people took part in more than one ` +
+      (allOn() ? "" : "of the ticked ") + "event" + (allOn() ? "" : "s") + "; choose “Colour: event” to see them.";
   }
   // "Support": ways to support the atlas, when the settings list them (meta.support).
   if (M.support && M.support.length) {
@@ -1704,7 +1704,7 @@ function atlasBoot(A, API) {
     const rev = document.getElementById("w-rev"), q = document.getElementById("rev-q"), msg = document.getElementById("rev-msg");
     rev.addEventListener("toggle", () => {
       if (!rev.open) return;
-      if (SP && !tickedIn()) { msg.textContent = "Loading the data of the ticked conferences…"; API.need([...CF], { revOpen: true }); return; }
+      if (SP && !tickedIn()) { msg.textContent = "Loading the data of the ticked events…"; API.need([...CF], { revOpen: true }); return; }
       const dl = document.getElementById("rev-names");
       if (!dl.childElementCount) dl.innerHTML = P.map((p, i) => [i, p.name]).filter(([i]) => nWork[i])
         .sort((a, b) => a[1].localeCompare(b[1])).map(([, n]) => `<option value="${esc(n)}">`).join("");
@@ -1921,7 +1921,7 @@ function atlasBoot(A, API) {
       (who.length ? `<div class="links">${who.map(([i]) => NAMES ? `<button data-gid="${i}"><small>${NAMES[i][4]}</small>${esc(NAMES[i][1])}</button>`
         : `<button data-go="${i}"><small>${nItems[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
       (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "") +
-      (NAMES ? `<p class="muted">Paper titles are searched in the conferences loaded so far: come closer to a galaxy or tick a conference to load it.</p>` : "");
+      (NAMES ? `<p class="muted">Paper titles are searched in the events loaded so far: come closer to a galaxy or tick an event to load it.</p>` : "");
   });
   document.getElementById("y0").value = Y0; document.getElementById("y1").value = Y1;
   const repaint = () => { cfMemo = new Map(); paint(); };
