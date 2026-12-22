@@ -23,6 +23,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | DSD: Euromicro Conference on Digital System Design (1998-2026) | [site](https://atlas-science.github.io/DSD_atlas/) · [repository](https://github.com/ATLAS-science/DSD_atlas) |
 | SEAA: Euromicro Conference on Software Engineering and Advanced Applications (EUROMICRO Conference 1994-2004, SEAA 2005-2026) | [site](https://atlas-science.github.io/SEAA_atlas/) · [repository](https://github.com/ATLAS-science/SEAA_atlas) |
 | DSD/SEAA WiP: the Work in Progress session of DSD and SEAA (2012, 2015-2018, 2020, 2023-2026 so far) | [site](https://atlas-science.github.io/DSD_atlas/wip/) · [repository](https://github.com/ATLAS-science/DSD_atlas) (folder `wip/`) |
+| CVPR: IEEE/CVF Conference on Computer Vision and Pattern Recognition (1983-2026) | [site](https://atlas-science.github.io/CVPR_atlas/) · [repository](https://github.com/ATLAS-science/CVPR_atlas) |
 
 ## What you see
 
