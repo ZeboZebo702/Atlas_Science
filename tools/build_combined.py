@@ -579,6 +579,14 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
         if good:
             size = have
             start = ({h: old_gal[h] for h in group}, {w: (old_gal[w]["x"], old_gal[w]["y"]) for w in shared})
+        elif shared and not settle and all(h in old_gal and h not in redo and "own" in old_gal[h] for h in group):
+            # the same conferences, but a new common workshop (or one that grew): start from the old places, the new
+            # workshop between its conferences. Example: QCCC came to ICS and HPDC on 2026-12-22; from random places the
+            # group of SC, HPDC, ICS, ACSOS and SASO came out worse than it was: SC over HPDC, SASO over ACSOS
+            between = lambda hs: tuple(sum(old_gal[h][k] for h in hs) / len(hs) for k in "xy")       # noqa: E731
+            start = ({h: old_gal[h] for h in group},
+                     {w: (old_gal[w]["x"], old_gal[w]["y"]) if w in old_gal and [move(c) for c in hosts_in(old_gal[w])] == list(hs)
+                      else between(hs) for w, hs in shared.items()})
         stay = {w: (old_gal[w]["x"], old_gal[w]["y"]) for w in mine if good and w in old_gal and move(old_gal[w].get("in", -1)) == hosts[w][0]
                 and abs(old_gal[w]["r"] - placed[w]["r"]) < 0.05}
         for _ in range(40):
