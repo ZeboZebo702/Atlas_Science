@@ -1,0 +1,929 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dsfpga",
+  "short": "DS-FPGA",
+  "name": "Workshop on Domain-Specialized FPGAs",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ISFPGA_atlas",
+  "site": "https://atlas-science.github.io/ISFPGA_atlas/dsfpga/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "March 1, 2025",
+   "place": "Monterey, CA, USA",
+   "web": "https://sites.google.com/view/domain-spec-fpga-2025/",
+   "programme": true,
+   "host": "isfpga"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "February 22, 2026",
+   "place": "Seaside, CA, USA",
+   "web": "https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials",
+   "programme": true,
+   "host": "isfpga"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aman-arora-dblphfxjbcyb",
+   "name": "Aman Arora",
+   "aliases": [],
+   "dblp": [
+    "75/912-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:abhishek-kumar-jain-dblpbdcxibad",
+   "name": "Abhishek Kumar Jain",
+   "aliases": [],
+   "dblp": [
+    "132/8103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-schmidt-dblphfxghjf",
+   "name": "Andrew Schmidt",
+   "aliases": [],
+   "dblp": [
+    "75/6795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-lavin-dblpgjxjade",
+   "name": "Chris Lavin",
+   "aliases": [],
+   "dblp": [
+    "69/9034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xifan-tang-dblpbddxfjbe",
+   "name": "Xifan Tang",
+   "aliases": [],
+   "dblp": [
+    "133/5914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrea-guerrieri-dblpbjdxeedc",
+   "name": "Andrea Guerrieri",
+   "aliases": [],
+   "dblp": [
+    "193/4432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-putnam-dblpifxficc",
+   "name": "Andrew Putnam",
+   "aliases": [],
+   "dblp": [
+    "85/5822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-hawks-dblpchexdahg",
+   "name": "Ben Hawks",
+   "aliases": [],
+   "dblp": [
+    "274/3076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cong-hao-dblpbcjxcafj",
+   "name": "Cong Hao",
+   "aliases": [],
+   "dblp": [
+    "129/2059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:duc-hoang-dblpbgjxdaaf",
+   "name": "Duc Hoang",
+   "aliases": [],
+   "dblp": [
+    "169/3005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabriel-weisz-dblpdexbajch",
+   "name": "Gabriel Weisz",
+   "aliases": [],
+   "dblp": [
+    "34/10927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hossein-omidian-dblpbebxjcia",
+   "name": "Hossein Omidian",
+   "aliases": [],
+   "dblp": [
+    "141/9280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-hoe-dblpddxdjga",
+   "name": "James Hoe",
+   "aliases": [],
+   "dblp": [
+    "33/3960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jan-gray-dblpbdbxeiga",
+   "name": "Jan Gray",
+   "aliases": [],
+   "dblp": [
+    "131/4860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-timpe",
+   "name": "Jason Timpe",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-lockwood-dblpdbxbhbe",
+   "name": "John Lockwood",
+   "aliases": [],
+   "dblp": [
+    "31/1714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lana-josipovic-dblpcaaxcheg",
+   "name": "Lana Josipovic",
+   "aliases": [],
+   "dblp": [
+    "200/2746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:miaoxiang-yu-dblpddjxijif",
+   "name": "Miaoxiang Yu",
+   "aliases": [],
+   "dblp": [
+    "339/8985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nhan-tran-dblpfexfjef",
+   "name": "Nhan Tran",
+   "aliases": [],
+   "dblp": [
+    "54/5945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nick-brown-dblpbcdxgbbhyc",
+   "name": "Nick Brown",
+   "aliases": [],
+   "dblp": [
+    "123/6117-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philip-leong-dblpfexccc",
+   "name": "Philip Leong",
+   "aliases": [],
+   "dblp": [
+    "54/222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ryan-kastner-dblpbfxdcdb",
+   "name": "Ryan Kastner",
+   "aliases": [],
+   "dblp": [
+    "15/3231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srini-srinivasan-dblpahxdbbe",
+   "name": "Srini Srinivasan",
+   "aliases": [],
+   "dblp": [
+    "07/3114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srinivasan-venkatramanan-dblpcjxhigf",
+   "name": "Srinivasan Venkatramanan",
+   "aliases": [],
+   "dblp": [
+    "29/7865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:suhaib-fahmy-dblpidxcgga",
+   "name": "Suhaib Fahmy",
+   "aliases": [],
+   "dblp": [
+    "83/2660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:suhail-basalama-dblpcidxgjae",
+   "name": "Suhail Basalama",
+   "aliases": [],
+   "dblp": [
+    "283/6904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tao-wei-dblpgexfajjyb",
+   "name": "Tao Wei",
+   "aliases": [],
+   "dblp": [
+    "64/5099-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tinish-bhattacharya-dblpcahxdjdf",
+   "name": "Tinish Bhattacharya",
+   "aliases": [],
+   "dblp": [
+    "207/3935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tushar-garg-dblpjgxcgbh",
+   "name": "Tushar Garg",
+   "aliases": [],
+   "dblp": [
+    "96/2617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wei-he",
+   "name": "Wei He",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yatish-turakhia-dblpbcjxhfhh",
+   "name": "Yatish Turakhia",
+   "aliases": [],
+   "dblp": [
+    "129/7577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yiwei-yang",
+   "name": "Yiwei Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhenyu-xu-dblphgxjdeyh",
+   "name": "Zhenyu Xu",
+   "aliases": [],
+   "dblp": [
+    "76/934-7"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhiru-zhang-dblpibxecch",
+   "name": "Zhiru Zhang",
+   "aliases": [],
+   "dblp": [
+    "81/4227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dsfpga2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dsfpga2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:abhishek-kumar-jain-dblpbdcxibad",
+     "as_printed": "Abhishek Kumar Jain",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aman-arora-dblphfxjbcyb",
+     "as_printed": "Aman Arora",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cong-hao-dblpbcjxcafj",
+     "as_printed": "Cong Hao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-schmidt-dblphfxghjf",
+     "as_printed": "Andrew Schmidt",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Talks",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dsfpga2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "BYOL – Build Your Own Linter - Customized for FPGA PPA metrics",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:srinivasan-venkatramanan-dblpcjxhigf",
+     "as_printed": "Srinivasan Venkatramanan"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Deep Learning Optimized FPGA Architecture",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:aman-arora-dblphfxjbcyb",
+     "as_printed": "Aman Arora"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "A Novel FPGA Simulator Accelerating Reinforcement Learning Based Design of Power Converters",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:zhenyu-xu-dblphgxjdeyh",
+     "as_printed": "Zhenyu Xu"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "FPGA Cluster-Based Accelerators: Advancing Scientific Computing for Inverse Design",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:miaoxiang-yu-dblpddjxijif",
+     "as_printed": "Miaoxiang Yu"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Fast ML for Science benchmarks and architectural implications",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:ben-hawks-dblpchexdahg",
+     "as_printed": "Ben Hawks"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Stream-HLS: Towards Automatic Dataflow Acceleration",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:suhail-basalama-dblpcidxgjae",
+     "as_printed": "Suhail Basalama"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Seamless acceleration of Fortran intrinsics via AMD AI engines",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:nick-brown-dblpbcdxgbbhyc",
+     "as_printed": "Nick Brown"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "High-Order Field-Programmable Ising Arrays with In-Memory Computing",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:tinish-bhattacharya-dblpcahxdjdf",
+     "as_printed": "Tinish Bhattacharya"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:011",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "eFPGA++: Automate and Accelerate the Development of Domain Specific FPGAs",
+   "session": "Talks",
+   "people": [
+    {
+     "id": "name:xifan-tang-dblpbddxfjbe",
+     "as_printed": "Xifan Tang"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2025:012",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Expert presentations and panel",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dsfpga2025:013",
+   "edition": 1,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Experts' presentations and panel on domain-specialized FPGAs",
+   "session": "Expert presentations and panel",
+   "people": [
+    {
+     "id": "name:zhiru-zhang-dblpibxecch",
+     "as_printed": "Zhiru Zhang",
+     "role": "panelist"
+    },
+    {
+     "id": "name:philip-leong-dblpfexccc",
+     "as_printed": "Philip Leong",
+     "role": "panelist"
+    },
+    {
+     "id": "name:nhan-tran-dblpfexfjef",
+     "as_printed": "Nhan Tran",
+     "role": "panelist"
+    },
+    {
+     "id": "name:chris-lavin-dblpgjxjade",
+     "as_printed": "Chris Lavin",
+     "role": "panelist"
+    },
+    {
+     "id": "name:james-hoe-dblpddxdjga",
+     "as_printed": "James Hoe",
+     "role": "panelist"
+    },
+    {
+     "id": "name:ryan-kastner-dblpbfxdcdb",
+     "as_printed": "Ryan Kastner",
+     "role": "panelist"
+    },
+    {
+     "id": "name:gabriel-weisz-dblpdexbajch",
+     "as_printed": "Gabriel Weisz",
+     "role": "panelist"
+    },
+    {
+     "id": "name:xifan-tang-dblpbddxfjbe",
+     "as_printed": "Xifan Tang",
+     "role": "panelist"
+    },
+    {
+     "id": "name:suhaib-fahmy-dblpidxcgga",
+     "as_printed": "Suhaib Fahmy",
+     "role": "panelist"
+    },
+    {
+     "id": "name:tao-wei-dblpgexfajjyb",
+     "as_printed": "Tao Wei",
+     "role": "panelist"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dsfpga2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:aman-arora-dblphfxjbcyb",
+     "as_printed": "Aman Arora",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abhishek-kumar-jain-dblpbdcxibad",
+     "as_printed": "Abhishek Kumar Jain",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-schmidt-dblphfxghjf",
+     "as_printed": "Andrew Schmidt",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:002",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Presentations",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dsfpga2026:003",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Self-Implementing FPGA Modules: Seconds-Scale Compilation for the Agentic AI Era",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:chris-lavin-dblpgjxjade",
+     "as_printed": "Chris Lavin"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:004",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Position: The Need for Ultrafast Training",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:duc-hoang-dblpbgjxdaaf",
+     "as_printed": "Duc Hoang"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:005",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "From HLS-Produced Dataflow Circuits to Efficient FPGA Designs",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:lana-josipovic-dblpcaaxcheg",
+     "as_printed": "Lana Josipovic"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:006",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Long Distance FPGA Data Transfer Over NoC",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:hossein-omidian-dblpbebxjcia",
+     "as_printed": "Hossein Omidian"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:007",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Redefining the FPGA Design Experience: What if EDA runtimes were no longer a problem?",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:andrea-guerrieri-dblpbjdxeedc",
+     "as_printed": "Andrea Guerrieri"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:008",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "zettEngine: Revisiting LLM Inference as a CXL FPGA-Assisted Memory Systems Problem",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:yiwei-yang",
+     "as_printed": "Yiwei Yang"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:009",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Benchmarking StreamNTT with a Verilog-to-Routing Toolchain",
+   "session": "Presentations",
+   "people": [
+    {
+     "id": "name:wei-he",
+     "as_printed": "Wei He"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:010",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Panel talks",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dsfpga2026:011",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "The Datacenter is the Domain: Rethinking 'Domain-Specific' FPGAs for Hyperscale Infrastructure",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:andrew-putnam-dblpifxficc",
+     "as_printed": "Andrew Putnam"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:012",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "FPGA Debugging in the Cloud Era: A Ground Zero Perspective",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:tushar-garg-dblpjgxcgbh",
+     "as_printed": "Tushar Garg"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:013",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Algorithms in Logic for Ultra Low Latency Trading",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:john-lockwood-dblpdbxbhbe",
+     "as_printed": "John Lockwood"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:014",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Versal Edge: Architecture and Applications",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:srini-srinivasan-dblpahxdbbe",
+     "as_printed": "Srini Srinivasan"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:015",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Bioinformatics on FPGAs: Lessons Learned and Open Challenges",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:yatish-turakhia-dblpbcjxhfhh",
+     "as_printed": "Yatish Turakhia"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:016",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Heterogeneous Silicon for Electromagnetic Spectrum Operations",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:jason-timpe",
+     "as_printed": "Jason Timpe"
+    }
+   ]
+  },
+  {
+   "id": "dsfpga2026:017",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "RISC-V Composable Custom Extensions for FPGA Accelerators",
+   "session": "Panel talks",
+   "people": [
+    {
+     "id": "name:jan-gray-dblpbdbxeiga",
+     "as_printed": "Jan Gray"
+    }
+   ]
+  }
+ ]
+}

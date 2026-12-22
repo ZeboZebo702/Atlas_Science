@@ -357,11 +357,15 @@ def nest_galaxies(placed, hosts, ties, stay=None, new=(), seated=None):
     return out
 
 
-def crowded(hosts):
-    """Hosts with more than CROWD workshops inside them (events of two conferences not counted).
-    Example: HPDC, with some 30 workshops always held together with it."""
-    n = collections.Counter(h for w, (h, _) in hosts.items() if getattr(hosts[w], "also", None) is None)
-    return {h for h, k in n.items() if k > CROWD}
+def crowded(hosts, common=()):
+    """Hosts whose workshops get places of their own (see seat_workshops): those with more than CROWD workshops inside
+    them (events of two conferences not counted), and all conferences with common workshops (`common`): these are long
+    thin ovals, so a workshop put near the edge of a circle (see nest_galaxies) would lie outside them.
+    Examples: HPDC, with some 30 workshops always held together with it; ISFPGA, which shares SCCM with FPL and has
+    three small workshops."""
+    n = collections.Counter(h for w, (h, _) in hosts.items() if getattr(hosts[w], "also", None) is None and w not in common)
+    petal = {h for hs in common.values() for h in hs} if common else set()
+    return {h for h, k in n.items() if k > CROWD or h in petal}
 
 
 def petal_size(own_r, ws_r):
@@ -705,7 +709,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             local[c] = (at0, max(r0, 30 + MIN_STEP * math.sqrt(members.get(c, 0))))
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
-    common, many = common_workshops(hosts), crowded(hosts)
+    common = common_workshops(hosts)
+    many = crowded(hosts, common)
     # the galaxies that are laid like petals (see together.py): conferences with common workshops, and crowded hosts.
     # "own" in galaxies.json keeps the radius of the circle in which their people were laid out
     groups = components(common)
