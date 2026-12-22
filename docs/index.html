@@ -77,7 +77,12 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 470px); gap: 12px; min-height: 0; }
 .netwrap { position: relative; min-height: 0; min-width: 0; }
 #net { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; height: 100%; box-sizing: border-box; }
-.legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.75rem; color: var(--muted); pointer-events: none; }
+/* the list of colours opens and closes with a small button, so it does not cover the map */
+.legendbox { position: absolute; left: 10px; bottom: 8px; max-width: calc(100% - 20px); }
+.legendbox button { font: inherit; font-size: 0.75rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.legendbox button::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: conic-gradient(#ff7eb0, #ffa24d, #7be04d, #7aa2ff, #ff7eb0); }
+.legend[hidden] { display: none; }
+.legend { max-height: 45vh; overflow: auto; margin-bottom: 6px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: color-mix(in srgb, var(--surface) 88%, transparent); display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.75rem; color: var(--muted); }
 .legend span.note { font-style: italic; }
 .legend span.note::before { display: none; }
 .legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; background: var(--c); }
@@ -277,7 +282,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   <div class="main">
     <div class="netwrap">
       <div id="net" aria-label="Co-authorship graph"></div>
-      <div class="legend" id="legend"></div>
+      <div class="legendbox"><div class="legend" id="legend" hidden></div><button type="button" id="legendbtn" aria-expanded="false" aria-controls="legend" title="What the colours mean">Colours</button></div>
     </div>
     <aside id="card" aria-live="polite"></aside>
   </div>
@@ -467,28 +472,41 @@ function atlasBoot(A, API) {
   const isLead = i => k => !isTalk(k) && PP[k].a[0] === i;
   const allOn = () => CF.size === CONFS.length;
   const GAL = A.galaxies || null;              // the "universe" view: one galaxy per conference
-  // Branches: a workshop held with several conferences in different years has its galaxy in one of them and a
-  // branch, a small circle at the edge, in each of the others, with the people of the meetings held there.
-  // Example: ROSS lies in SC, with branches in HPDC (2015-19) and ICS (2011-14). A branch: c = the workshop,
-  // in = the conference, e = the numbers of the meetings. SPOTS: all galaxies, then all branches; the id of a
-  // galaxy is the number of its conference, the id of a branch comes after the last conference.
-  const NC = CONFS.length, BR = (GAL && A.branches || []).map((b, k) => Object.assign({ id: NC + k, br: true, eds: new Set(b.e) }, b));
-  const SPOTS = (GAL || []).map(g => Object.assign({ id: g.c }, g)).concat(BR);
-  const spotOn = g => CF.has(g.c) && (!g.br || CF.has(g.in));      // a branch is shown when both its workshop and its conference are ticked
-  // ... and a branch with nobody left in it (years, "first authors only") is not drawn: ROSS at ICS in 2020-2026
-  const spotDrawn = g => spotOn(g) && (!g.br || !partIn(g.c) || GN.get(g.id) > 0);
-  const BR_OF = new Map(); BR.forEach(b => (BR_OF.get(b.c) || BR_OF.set(b.c, []).get(b.c)).push(b));
-  // the spots of a paper: the galaxy of its conference and, for a meeting held with another conference, the branch there
-  const spotsOf = k => { const c = PP[k].c || 0, bs = BR_OF.get(c); return bs ? [c].concat(bs.filter(b => b.eds.has(PP[k].n) && spotOn(b)).map(b => b.id)) : [c]; };
-  const inSpot = (k, id) => id < NC ? (PP[k].c || 0) === id : spotsOf(k).includes(id);
-  // "SASO", "ROSS at ICS"
-  const plain = c => CONFS[c].short.replace(/ \(.*\)$/, "");
-  const spotName = id => id < NC ? CONFS[id].short : `${plain(BR[id - NC].c)} at ${plain(BR[id - NC].in)}`;
+  // The outline of a galaxy. Galaxies are not round: they are ovals ("shape": how far the edge reaches in even
+  // directions, 1 = the full radius). The same formula as edge() in tools/together.py.
+  const reachOf = (g, a) => {
+    let r = g.r;
+    if (g.shape) { const n = g.shape.length, k = ((a / (2 * Math.PI)) % 1 + 1) % 1 * n, i = Math.floor(k) % n, f = k - Math.floor(k);
+      r *= g.shape[i] * (1 - f) + g.shape[(i + 1) % n] * f; }
+    return r;
+  };
+  const within = (g, x, y, by = 1) => Math.hypot(x - g.x, y - g.y) <= reachOf(g, Math.atan2(y - g.y, x - g.x)) * by;
+  // the smallest box around the galaxies gs, each `by` times its size
+  const boxOf = (gs, by) => {
+    const b = { x0: Infinity, x1: -Infinity, y0: Infinity, y1: -Infinity };
+    gs.forEach(g => { for (let k = 0; k < 72; k++) {
+      const a = k * Math.PI / 36, r = reachOf(g, a) * by, x = g.x + r * Math.cos(a), y = g.y + r * Math.sin(a);
+      b.x0 = Math.min(b.x0, x); b.x1 = Math.max(b.x1, x); b.y0 = Math.min(b.y0, y); b.y1 = Math.max(b.y1, y);
+    } });
+    return b;
+  };
   // A workshop galaxy lies (partly) inside its host conference: it has a host ("in"), or its centre is in a bigger galaxy.
   // (A workshop held with the host only some years sticks out of it, its centre may be outside: WORKS out of HPDC.)
   // Its name is written in another, lighter font (IBM Plex Sans Condensed), smaller, and only once it is big enough to read on the screen
   // (it grows when one zooms in). Example: FlexScience inside HPDC.
-  const INSIDE = new Set((GAL || []).filter(g => g.in !== undefined || GAL.some(h => h.r > g.r && Math.hypot(g.x - h.x, g.y - h.y) <= h.r + 1)).map(g => g.c));
+  const INSIDE = new Set((GAL || []).filter(g => g.in !== undefined || GAL.some(h => h.r > g.r && within(h, g.x, g.y))).map(g => g.c));
+  // The conferences that have a workshop in common with another one (its galaxy has "ins": the other conferences it lies in).
+  const MEETS = new Set((GAL || []).filter(g => g.ins).flatMap(g => [g.in, ...g.ins]));
+  const bodies = new Map();
+  const bodyOf = (g, by = 1) => {
+    const key = g.c + "/" + by;
+    if (!bodies.has(key)) {
+      const p = new Path2D(), n = g.r > 1500 ? 720 : 180;
+      for (let k = 0; k < n; k++) { const a = k * 2 * Math.PI / n, r = reachOf(g, a) * by; p.lineTo(g.x + r * Math.cos(a), g.y + r * Math.sin(a)); }
+      p.closePath(); bodies.set(key, p);
+    }
+    return bodies.get(key);
+  };
   // A long name is written in two lines: "FlexScience (ScienceCloud)" -> "FlexScience" / "(ScienceCloud)"
   const twoLines = s => {
     if (s.length <= 12) return [s];
@@ -504,24 +522,43 @@ function atlasBoot(A, API) {
   // shown at all. Every name stands at the top of its galaxy, also the name of a conference with many
   // workshops inside it (owner 2026-12-21: "SC at the top, like the other conferences").
   const galLabel = (g, sc) => {
-    const ws = g.br || INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
-    const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45));
+    const ws = INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
+    // (a long thin galaxy gets a name for its width, not for its length)
+    const wide = (reachOf(g, 0) + reachOf(g, Math.PI)) * 1.3, most = wide / (0.6 * Math.max(...lines.map(l => l.length)));
+    const px = ws ? Math.min(14, g.r * sc * 0.3) : Math.max(9, Math.min(22, g.r * sc * 0.45, most * sc));
     const fs = px / sc, font = ws ? f => `500 ${f * 1.05}px IBM Plex Sans Condensed, Arial Narrow, sans-serif`
       : f => `700 ${f}px Instrument Sans, system-ui, sans-serif`;
-    return { lines, px, fs, ws, show: px >= 7, y: g.y - g.r * 0.92 + fs, font };
+    const y = g.y - reachOf(g, -Math.PI / 2) * 0.92 + fs;
+    return { lines, px, fs, ws, show: px >= 7, y: y + (ws ? 0 : lower(sc).get(g.c) || 0), font };
+  };
+  // Two conferences side by side: where the name of the smaller one would lie on the name of the bigger one, it goes
+  // down until it is free. Example: ACSOS and SASO from far away. Returns {conference: how far down} at the zoom sc.
+  let lowerAt = 0, lowered = new Map();
+  const lower = sc => {
+    if (sc === lowerAt) return lowered;
+    lowerAt = sc; lowered = new Map();
+    const taken = [];
+    GAL.filter(g => !INSIDE.has(g.c)).sort((a, b) => b.r - a.r).forEach(g => {
+      const L = galLabel(g, sc), w = Math.max(...L.lines.map(l => l.length)) * L.fs * 0.3, h = L.fs * (1.1 * L.lines.length + 1);
+      const top = L.y - L.fs, end = g.y + reachOf(g, Math.PI / 2);
+      let y = top;
+      while (y < end && taken.some(t => Math.abs(t.x - g.x) < t.w + w && y < t.y + t.h && t.y < y + h)) y += L.fs * 0.25;
+      if (y >= end) y = top;
+      if (y > top) lowered.set(g.c, y - top);
+      taken.push({ x: g.x, y, w, h });
+    });
+    return lowered;
   };
   // In the universe view a person who took part in several conferences is a circle in EVERY galaxy
   // where he or she has papers or talks: the circle at home (P[i]) and a copy in each other galaxy
-  // (P[i].cp: [conference, x, y]; P[i].bp: [branch, x, y] for the branches). Circles are numbered: 0..NP-1 the
-  // people at home, then the copies.
+  // (P[i].cp: [conference, x, y]). Circles are numbered: 0..NP-1 the people at home, then the copies.
   const NP = P.length, CP = [], cpAt = new Map();
-  const cpOf = p => (p.cp || []).concat(BR.length ? (p.bp || []).map(([k, x, y]) => [NC + k, x, y]) : []);
-  if (GAL) P.forEach((p, i) => cpOf(p).forEach(([c, x, y]) => { cpAt.set(i + "/" + c, NP + CP.length); CP.push([i, c, x, y]); }));
+  if (GAL) P.forEach((p, i) => (p.cp || []).forEach(([c, x, y]) => { cpAt.set(i + "/" + c, NP + CP.length); CP.push([i, c, x, y]); }));
   const own = v => v < NP ? v : CP[v - NP][0];                      // the person of a circle
-  const gOf = v => v < NP ? P[v].h : CP[v - NP][1];                 // its galaxy (or branch: see SPOTS)
+  const gOf = v => v < NP ? P[v].h : CP[v - NP][1];                 // its galaxy
   const nX = v => v < NP ? P[v].x : CP[v - NP][2], nY = v => v < NP ? P[v].y : CP[v - NP][3];
   const nodeIn = (i, c) => (P[i].h === c || !cpAt.has(i + "/" + c)) ? i : cpAt.get(i + "/" + c);
-  const nodesOf = i => [i].concat(cpOf(P[i]).map(([c]) => cpAt.get(i + "/" + c)));
+  const nodesOf = i => [i].concat((P[i].cp || []).map(([c]) => cpAt.get(i + "/" + c)));
   const NORD = [...Array(NP + CP.length).keys()].sort((u, v) => own(u) - own(v) || u - v);   // the most active first
   // A line between two circles a < b has the number key a * NV + b (numbers are much faster than "a-b" texts).
   const NV = NP + CP.length, pkey = (a, b) => a < b ? a * NV + b : b * NV + a, kA = k => Math.floor(k / NV), kB = k => k % NV;
@@ -532,7 +569,7 @@ function atlasBoot(A, API) {
     GN.clear();
     if (GAL && VIS) P.forEach((p, i) => {
       if (!VIS.showN[i]) return;
-      const cs = new Set(); p.p.forEach(k => { if (VIS.mine(k, i)) spotsOf(k).forEach(c => cs.add(c)); });
+      const cs = new Set(); p.p.forEach(k => { if (VIS.mine(k, i)) cs.add(PP[k].c || 0); });
       cs.forEach(c => GN.set(c, (GN.get(c) || 0) + 1));
     });
   };
@@ -574,21 +611,19 @@ function atlasBoot(A, API) {
     // the universe view: a circle in every galaxy where the person has something shown; with an author
     // (or the possible reviewers) chosen, everyone is one circle again, the chosen one with the copies
     const col = !GAL || focusSet !== null;
-    const cin = col ? null : P.map((p, i) => showN[i] ? new Set(p.p.filter(k => mine(k, i)).flatMap(spotsOf)) : null);
+    const cin = col ? null : P.map((p, i) => showN[i] ? new Set(p.p.filter(k => mine(k, i)).map(k => PP[k].c || 0)) : null);
     const at = (i, c) => col ? i : nodeIn(i, c);
     const showV = v => { const i = own(v); return showN[i] && (col ? v < NP : cin[i].has(gOf(v))); };
     const pair = new Map(), byPaper = new Set(), same = new Set();   // byPaper: pairs who wrote a paper together
     PP.forEach((p, k) => {
       if (!inRange[k] || !joins(k)) return;
-      (col ? [p.c || 0] : spotsOf(k)).forEach(c => {
-        const vs = p.a.map(i => at(i, c));
-        for (let x = 0; x < vs.length; x++) for (let z = x + 1; z < vs.length; z++) {
-          const a = Math.min(vs[x], vs[z]), b = Math.max(vs[x], vs[z]);
-          if (a === b || !showV(a) || !showV(b)) continue;
-          const key = a * NV + b; pair.set(key, (pair.get(key) || 0) + 1);
-          if (!isTalk(k)) byPaper.add(key);
-        }
-      });
+      const c = p.c || 0, vs = p.a.map(i => at(i, c));
+      for (let x = 0; x < vs.length; x++) for (let z = x + 1; z < vs.length; z++) {
+        const a = Math.min(vs[x], vs[z]), b = Math.max(vs[x], vs[z]);
+        if (a === b || !showV(a) || !showV(b)) continue;
+        const key = a * NV + b; pair.set(key, (pair.get(key) || 0) + 1);
+        if (!isTalk(k)) byPaper.add(key);
+      }
     });
     if (solo) {
       const has = new Set(); pair.forEach((w, k) => { has.add(own(kA(k))); has.add(own(kB(k))); });
@@ -596,7 +631,7 @@ function atlasBoot(A, API) {
     }
     // the chosen person's circles in other galaxies: a dashed line from the main circle to each
     if (GAL && col && focus !== null && showN[focus])
-      nodesOf(focus).slice(1).forEach(v => { if (P[focus].p.some(k => mine(k, focus) && inSpot(k, gOf(v)))) {
+      nodesOf(focus).slice(1).forEach(v => { if (P[focus].p.some(k => mine(k, focus) && (PP[k].c || 0) === gOf(v))) {
         const key = pkey(focus, v); pair.set(key, 1); same.add(key); } });
     return { showN, showV, col, mine, pair, byPaper, same, y0, y1, inRange };
   }
@@ -675,7 +710,7 @@ function atlasBoot(A, API) {
     if (!SP || !fitted || focus !== null || scaleNow() < NEAR * 0.6) return;
     const box = document.getElementById("net");
     const a = net.DOMtoCanvas({ x: 0, y: 0 }), b = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
-    SPOTS.forEach(g => { if (spotOn(g) && !partIn(g.c) && g.x + g.r > a.x && g.x - g.r < b.x && g.y + g.r > a.y && g.y - g.r < b.y) zoomWant.add(g.c); });
+    GAL.forEach(g => { if (CF.has(g.c) && !partIn(g.c) && g.x + g.r > a.x && g.x - g.r < b.x && g.y + g.r > a.y && g.y - g.r < b.y) zoomWant.add(g.c); });
     fetchMore();
   }
   const scaleNow = () => { try { return net.getScale(); } catch (e) { return 0; } };   // 0 before the map exists
@@ -728,14 +763,14 @@ function atlasBoot(A, API) {
     const row = { id: v, label: labelFor(i), x, y,
       title: `${nameWith(i)} · ${workCounts(i)}` +
         (nTalk[i] && (KON.has("talk") || KON.has("panel")) ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k), 2))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i), 3))} as first author` : "") +
-        (GAL && cpOf(p).length ? ` · ${spotName(gOf(v))} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
+        (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
       borderWidth: i === focus ? 3 : 1,
       color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
       font: { color: fg, face: "Instrument Sans, system-ui, sans-serif", strokeWidth: 3, strokeColor: surface,
               bold: i === focus ? { color: fg } : undefined } };
     // Bright circles get a fixed label size; their size follows the number of papers by hand.
     // the size: what the person has in this galaxy (all of it when everyone is one circle)
-    const n = p.p.filter(k => mine(k, i) && ((col && v < NP) || inSpot(k, gOf(v)))).length;
+    const n = p.p.filter(k => mine(k, i) && ((col && v < NP) || (PP[k].c || 0) === gOf(v))).length;
     if (on) { row.size = Math.min(20, 6 + 2.2 * Math.sqrt(n)); row.font.size = i === focus ? 17 : 14; }
     else if (hlBig(i)) Object.assign(row, hlLook(i));
     else row.value = n;
@@ -782,15 +817,15 @@ function atlasBoot(A, API) {
     dust = [];
     if (!LOD) return;
     const run = ++dustRun, { showV, pair } = VIS, edgeCol = look.edge;
-    const byG = new Map(SPOTS.map(g => [g.id, []]));
+    const byG = new Map(GAL.map(g => [g.c, []]));
     pair.forEach((w, key) => { const a = kA(key), b = kB(key);
       if (gOf(a) === gOf(b) && byG.has(gOf(a))) byG.get(gOf(a)).push(a, b); });
-    const todo = SPOTS.filter(g => !g.br || spotOn(g)).sort((a, b) => a.n - b.n);
+    const todo = GAL.slice().sort((a, b) => a.n - b.n);
     const one = () => {
       if (run !== dustRun || !todo.length) return;
       const g = todo.shift();
       if (!partIn(g.c)) {               // not loaded yet: the far picture the build made, in the colour of the galaxy
-        const far = g.br ? g.far : SP.parts[g.c] && SP.parts[g.c].far, col = confColor(g.c);
+        const far = SP.parts[g.c] && SP.parts[g.c].far, col = confColor(g.c);
         if (far) API.image(far.src).then(img => {
           if (run !== dustRun) return;
           const R = g.r * 1.05, cv = document.createElement("canvas"); cv.width = img.width; cv.height = img.height;
@@ -808,7 +843,7 @@ function atlasBoot(A, API) {
       const x = cv.getContext("2d");
       const X = v => (v - g.x + R) * k, Y = v => (v - g.y + R) * k;
       x.globalAlpha = 0.22; x.strokeStyle = edgeCol; x.lineWidth = Math.max(0.5, 2 * k);
-      const e = byG.get(g.id);
+      const e = byG.get(g.c);
       for (let s = 0; s < e.length; s += 6000) {          // many short paths draw faster than one huge path
         x.beginPath();
         for (let j = s; j < Math.min(e.length, s + 6000); j += 2) {
@@ -821,7 +856,7 @@ function atlasBoot(A, API) {
       let any = 0;
       for (let j = NORD.length - 1; j >= 0; j--) {      // the most active last, so they lie on top
         const v = NORD[j], i = own(v);
-        if (gOf(v) !== g.id || !showV(v)) continue;
+        if (gOf(v) !== g.c || !showV(v)) continue;
         x.fillStyle = bright(i) ? look.col(i) : look.faded;
         const r = dot * (nItems[i] > 20 ? 1.8 : nItems[i] > 5 ? 1.3 : 1);
         x.beginPath(); x.arc(X(nX(v)), Y(nY(v)), r, 0, 2 * Math.PI); x.fill(); any++;
@@ -896,7 +931,7 @@ function atlasBoot(A, API) {
         const pk = Math.min(gOf(a), gOf(b)) * 100000 + Math.max(gOf(a), gOf(b));
         (byPair.get(pk) || byPair.set(pk, []).get(pk)).push([w * 1000 + nItems[own(a)] + nItems[own(b)], a, b]); };
       if (VIS.col) pair.forEach((w, k) => { const a = kA(k), b = kB(k); if (gOf(a) !== gOf(b) && !VIS.same.has(k)) line(a, b, w); });
-      else CP.forEach(([i, c], k) => { if (c < NC && VIS.showV(NP + k) && VIS.showV(i)) line(i, NP + k, 1); });
+      else CP.forEach(([i], k) => { if (VIS.showV(NP + k) && VIS.showV(i)) line(i, NP + k, 1); });
       CROSS = Float32Array.from(cr);
       const top = [];
       byPair.forEach(l => l.sort((u, v) => v[0] - u[0]).slice(0, CROSS_TOP).forEach(([, a, b]) => top.push(nX(a), nY(a), nX(b), nY(b))));
@@ -936,9 +971,7 @@ function atlasBoot(A, API) {
     fitted = true;
     const gs = GAL ? GAL.filter(g => CF.has(g.c)) : [];
     if (!gs.length) return net.fit(opt);
-    const R = g => g.r * 1.15;
-    const x0 = Math.min(...gs.map(g => g.x - R(g))), x1 = Math.max(...gs.map(g => g.x + R(g)));
-    const y0 = Math.min(...gs.map(g => g.y - R(g))), y1 = Math.max(...gs.map(g => g.y + R(g)));
+    const { x0, x1, y0, y1 } = boxOf(gs, 1.12);
     const box = document.getElementById("net");
     const scale = 0.96 * Math.min(box.clientWidth / (x1 - x0), box.clientHeight / (y1 - y0));
     lastFit = { position: { x: (x0 + x1) / 2, y: (y0 + y1) / 2 }, scale, at: opt && opt.animation ? Date.now() : 0 };
@@ -988,8 +1021,8 @@ function atlasBoot(A, API) {
           if (!a || !b || !CF.has(ca) || !CF.has(cb) || w < 1) return;
           const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
           // from centre to centre, under the glow of the galaxies: the band shows best in the space between them
-          const x0 = a.x, y0 = a.y, x1 = b.x, y1 = b.y;
-          const g = ctx.createLinearGradient(x0 + ux * a.r, y0 + uy * a.r, x1 - ux * b.r, y1 - uy * b.r);
+          const x0 = a.x, y0 = a.y, x1 = b.x, y1 = b.y, ra = reachOf(a, Math.atan2(uy, ux)), rb = reachOf(b, Math.atan2(-uy, -ux));
+          const g = ctx.createLinearGradient(x0 + ux * ra, y0 + uy * ra, x1 - ux * rb, y1 - uy * rb);
           g.addColorStop(0, galColor(ca) + "66"); g.addColorStop(1, galColor(cb) + "66");
           ctx.globalAlpha = fade; ctx.strokeStyle = g;
           ctx.lineWidth = (0.8 + 1.5 * Math.log10(1 + w)) / scB;
@@ -1000,7 +1033,7 @@ function atlasBoot(A, API) {
         if (br && fade > 0) {
           const fs = (Math.min(innerWidth, innerHeight) < 700 ? 9 : 12) / scB;
           // the names of the galaxies (and their "... people" line) are taken first, so numbers do not cover them
-          const placed = SPOTS.filter(g => spotDrawn(g) && galLabel(g, scB).show).map(g => {
+          const placed = GAL.filter(g => CF.has(g.c) && galLabel(g, scB).show).map(g => {
             const L = galLabel(g, scB), w = Math.max(...L.lines.map(l => l.length));
             return [g.x, L.y - L.fs * 0.1 + (L.lines.length - 1) * L.fs * 0.5, w * L.fs * 0.4 + 30 / scB, L.fs * (0.8 + 0.5 * L.lines.length)];
           });
@@ -1015,9 +1048,9 @@ function atlasBoot(A, API) {
             const txt = `${w.toLocaleString("en")} ${w > 1 ? "people" : "person"} (${pairName})`, hw = ctx.measureText(txt).width / 2 + 3 / scB, hh = fs * 0.7;
             // in the gap between the two galaxies (its middle if possible), not inside a third galaxy
             // (there it would seem to belong to that one) and not on top of another number
-            const ux = dx / d, uy = dy / d, ax = a.x + ux * a.r, ay = a.y + uy * a.r, len = Math.max(0, d - a.r - b.r);
+            const ux = dx / d, uy = dy / d, ra = reachOf(a, Math.atan2(uy, ux)), rb = reachOf(b, Math.atan2(-uy, -ux)), ax = a.x + ux * ra, ay = a.y + uy * ra, len = Math.max(0, d - ra - rb);
             let at = null;
-            const clear = (x, y) => !GAL.some(g => g !== a && g !== b && CF.has(g.c) && Math.hypot(x - g.x, y - g.y) < g.r * 0.85)
+            const clear = (x, y) => !GAL.some(g => g !== a && g !== b && CF.has(g.c) && within(g, x, y, 0.85))
               && !placed.some(q => Math.abs(q[0] - x) < q[2] + hw && Math.abs(q[1] - y) < (q[3] || hh) + hh);
             // first in the gap between the two galaxies (its middle first), then anywhere on the band
             const cands = [];
@@ -1032,22 +1065,30 @@ function atlasBoot(A, API) {
         }
         ctx.restore();
       }
-      // a branch and the galaxy of its workshop: a thin dashed line joins them, from edge to edge (it is one and
-      // the same workshop); shown once the name of one of them can be read
-      BR.forEach(b => {
-        const g = GAL.find(x => x.c === b.c), sc = net.getScale();
-        if (!g || !spotDrawn(b) || focusSet || !(galLabel(g, sc).show || galLabel(b, sc).show)) return;
-        const d = Math.hypot(b.x - g.x, b.y - g.y) || 1, ux = (b.x - g.x) / d, uy = (b.y - g.y) / d;
-        ctx.save(); ctx.globalAlpha = 0.45; ctx.strokeStyle = galColor(b.c); ctx.lineWidth = 1.3 / sc; ctx.setLineDash([7 / sc, 6 / sc]);
-        ctx.beginPath(); ctx.moveTo(g.x + ux * g.r, g.y + uy * g.r); ctx.lineTo(b.x - ux * b.r, b.y - uy * b.r); ctx.stroke(); ctx.restore();
-      });
-      SPOTS.forEach(g => {
-        if (!spotDrawn(g)) return;
-        const r = g.r * 1.15, grd = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, r);
+      GAL.forEach(g => {
+        if (!CF.has(g.c)) return;
         const col = galColor(g.c);
+        // a conference with workshops held with other conferences too: its colour is even up to its edge and ends there,
+        // so one sees where two conferences meet and which workshops lie in both
+        if (MEETS.has(g.c)) {
+          ctx.save(); ctx.fillStyle = col + "24"; ctx.fill(bodyOf(g));
+          ctx.strokeStyle = col + "50"; ctx.lineWidth = 1.2 / net.getScale(); ctx.stroke(bodyOf(g)); ctx.restore();
+          return;
+        }
+        const r = g.r * 1.15, grd = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, r);
         grd.addColorStop(0, col + "2e"); grd.addColorStop(0.6, col + "14"); grd.addColorStop(1, col + "00");
-        ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(g.x, g.y, r, 0, 2 * Math.PI); ctx.fill();
+        // (the glow has the shape of the galaxy, and fades out in three steps just outside it)
+        ctx.fillStyle = grd; ctx.fill(bodyOf(g, 1.04));
+        ctx.fillStyle = col + "08"; [1, 1.05, 1.1].forEach(by => ctx.fill(bodyOf(g, by)));
       });
+      // A workshop held with several conferences is one circle partly inside each of them ("in" and "ins"): the colour of
+      // every one of these conferences reaches around it, so they cover each other there and nowhere else. Example:
+      // ROSS, held with SC, HPDC and ICS, lies where the three meet, and each of the three bulges out around it.
+      GAL.forEach(g => g.ins && CF.has(g.c) && [g.in, ...g.ins].forEach(h => {
+        if (!CF.has(h)) return;
+        ctx.save(); ctx.fillStyle = galColor(h) + "24"; ctx.strokeStyle = galColor(h) + "50"; ctx.lineWidth = 1.2 / net.getScale();
+        ctx.fill(bodyOf(g)); ctx.stroke(bodyOf(g)); ctx.restore();
+      }));
       // the far picture of the people: clear from far away, fading out when the real circles are there
       const sc = net.getScale(), al = sc < NEAR || focusSet ? 1 : capHit ? 0.5 : 0;
       // the view was moved by the page itself (no zoom event then): check which people are in view
@@ -1097,8 +1138,8 @@ function atlasBoot(A, API) {
     net.on("afterDrawing", ctx => {
       const sc = net.getScale(), a = Math.max(0, Math.min(1, (0.9 - sc) / 0.5));
       if (!a) return;
-      SPOTS.forEach(g => {
-        if (!spotDrawn(g)) return;
+      GAL.forEach(g => {
+        if (!CF.has(g.c)) return;
         // a small galaxy on a small screen gets a smaller name (and no number), so names do not overlap;
         // a workshop gets another font, smaller, shown once it can be read (see galLabel)
         const L = galLabel(g, sc);
@@ -1117,7 +1158,7 @@ function atlasBoot(A, API) {
         ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
         ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface");
         ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
-        const sub = `${(GN.has(g.id) ? GN.get(g.id) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people` + (g.br ? ` at ${plain(g.in)}` : "");
+        const sub = `${(GN.has(g.c) ? GN.get(g.c) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people`;
         if (L.px >= (L.ws ? 11 : 14)) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
         ctx.restore();
       });
@@ -1392,6 +1433,11 @@ function atlasBoot(A, API) {
     PP.forEach((p, k) => { if (cfOn(p)) n[kindOf(k)]++; });
     document.getElementById("stats").textContent = t().stats(shown, A.workshops.filter(s => s.has && cfOn(s)).length, line(n));
   }
+  document.getElementById("legendbtn").onclick = e => {
+    const box = document.getElementById("legend");
+    box.hidden = !box.hidden;
+    e.currentTarget.setAttribute("aria-expanded", String(!box.hidden));
+  };
   function legend(mode) {
     const L = t();
     let items;
@@ -1461,7 +1507,7 @@ function atlasBoot(A, API) {
     if (p.nodes.length) return choose(own(p.nodes[0]));
     // far away, a click on a galaxy flies into it
     if (LOD && focus === null && net.getScale() < NEAR) {
-      const q = p.pointer.canvas, g = SPOTS.find(g => spotDrawn(g) && Math.hypot(q.x - g.x, q.y - g.y) < g.r);
+      const q = p.pointer.canvas, g = GAL.find(g => CF.has(g.c) && within(g, q.x, q.y));
       if (g) { flyTo(g); return; }
     }
     clearFocus();
