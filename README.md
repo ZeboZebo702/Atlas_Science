@@ -24,6 +24,8 @@ one person can be followed **across conferences**, and co-author links can be se
 | SEAA: Euromicro Conference on Software Engineering and Advanced Applications (EUROMICRO Conference 1994-2004, SEAA 2005-2026) | [site](https://atlas-science.github.io/SEAA_atlas/) · [repository](https://github.com/ATLAS-science/SEAA_atlas) |
 | DSD/SEAA WiP: the Work in Progress session of DSD and SEAA (2012, 2015-2018, 2020, 2023-2026 so far) | [site](https://atlas-science.github.io/DSD_atlas/wip/) · [repository](https://github.com/ATLAS-science/DSD_atlas) (folder `wip/`) |
 | CVPR: IEEE/CVF Conference on Computer Vision and Pattern Recognition (1983-2026) | [site](https://atlas-science.github.io/CVPR_atlas/) · [repository](https://github.com/ATLAS-science/CVPR_atlas) |
+| 198 workshops held only with CVPR (2003-2026) | [list](https://github.com/ATLAS-science/CVPR_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/CVPR_atlas) (a folder for each) |
+| 114 workshops held with CVPR and also with other conferences (2003-2026) | [list](https://atlas-science.github.io/CV-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/CV-Workshops_atlas) (a folder for each) |
 
 ## What you see
 
@@ -114,7 +116,7 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/layout.json` | positions of the circles (kept between builds) |
 | `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places, except that conferences with common workshops are moved next to each other (`--settle` works these places out again, `--layout` lays out the whole universe again) |
 | `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
-| `docs/parts/` | the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.js` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.js` holds every name for the search box |
+| `docs/parts/` | the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.js` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.js` holds every name for the search box. The parts are written as tables (the field names once, then only the values), which makes the site 30% smaller; the page puts them together again |
 | `tools/fetch_sources.py`, `tools/build_combined.py`, `tools/together.py` | the scripts (`together.py`: places for conferences with common workshops); `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
 
 ## Private conference repositories

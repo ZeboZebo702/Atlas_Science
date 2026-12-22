@@ -340,7 +340,9 @@ def arrange(bodies, frame=1.6, starts=40):
     """New places for whole groups of galaxies on the map: a group moves and turns as one piece, a galaxy of its own only
     moves. No two come closer than their circles allow, everything moves as little as it can (big ones less), and
     the map stays about as wide as a screen (16 : 10).
-    bodies: name -> {"discs": [(x, y, r), ...], "turns": may it turn, "hold": how much it wants to stay}.
+    bodies: name -> {"discs": [(x, y, r), ...], "turns": may it turn, "hold": how much it wants to stay}; the bodies
+    with "new" have changed: when there is a place for them without moving anything else, only they move. Example:
+    CVPR grew when its 312 workshops came, and moved away from the others; they stayed where they were.
     Returns {name: (centre x, centre y, dx, dy, turn in radians)}: turn around the centre, then move by (dx, dy)."""
     names = sorted(bodies)
     n = len(names)
@@ -353,8 +355,10 @@ def arrange(bodies, frame=1.6, starts=40):
     keep = own[I] != own[J]
     I, J = I[keep], J[keep]
 
-    def cost(z):
-        Z = z.reshape(-1, n, 3)
+    new = np.array([bool(bodies[b].get("new")) for b in names])
+
+    def cost(z, free=1.0):
+        Z = z.reshape(-1, n, 3) * free
         a = (Z[..., 2] * turns)[:, own]
         X = (M + Z[..., :2])[:, own, 0] + D[:, 0] * np.cos(a) - D[:, 1] * np.sin(a)
         Y = (M + Z[..., :2])[:, own, 1] + D[:, 0] * np.sin(a) + D[:, 1] * np.cos(a)
@@ -370,6 +374,18 @@ def arrange(bodies, frame=1.6, starts=40):
             if seed:
                 z[i] = [rng.gauss(0, 3), rng.gauss(0, 3), rng.uniform(-math.pi, math.pi) if turns[i] else 0.0]
         return z.ravel()
-    best = min((least(cost, start(s), 150) for s in range(starts)), key=lambda m: m.fun)
-    z = least(cost, best.x, 1500).x.reshape(n, 3)
+    z = None
+    if new.any() and not new.all():
+        only = new[None, :, None].astype(float)
+        best = min((least(lambda z: cost(z, only), start(s), 150) for s in range(starts)), key=lambda m: m.fun)
+        z = least(lambda z: cost(z, only), best.x, 1500).x.reshape(n, 3) * only[0]
+        a = (z[:, 2] * turns)[own]
+        X = (M + z[:, :2])[own, 0] + D[:, 0] * np.cos(a) - D[:, 1] * np.sin(a)
+        Y = (M + z[:, :2])[own, 1] + D[:, 0] * np.sin(a) + D[:, 1] * np.cos(a)
+        moved = new[own[I]] | new[own[J]]
+        if (D[I, 2] + D[J, 2] - np.hypot(X[I] - X[J], Y[I] - Y[J]))[moved].max(initial=0) > 0.15:
+            z = None                                                        # no room: everything makes room, as below
+    if z is None:
+        best = min((least(cost, start(s), 150) for s in range(starts)), key=lambda m: m.fun)
+        z = least(cost, best.x, 1500).x.reshape(n, 3)
     return {b: tuple(float(v) for v in (*mid[b], z[i, 0] * UNIT, z[i, 1] * UNIT, z[i, 2] * turns[i])) for i, b in enumerate(names)}
