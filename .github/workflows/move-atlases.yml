@@ -1,0 +1,67 @@
+# One-time job: moves conference atlas repositories from ZeboZebo702 to the organization ATLAS-science.
+# Atlas_Science itself is never moved. Only the names in .github/move/repos.txt are accepted.
+# mode "check" changes nothing: it only shows whether both tokens work.
+# mode "move" moves the named repositories; mode "redirects" writes the pages that lead from the old
+# site addresses to the new ones (repository zebozebo702.github.io), for the named repositories.
+# Secrets: ATLAS_MOVE or ATLAS_MOVE_TOKEN (classic, scope repo, short-lived), ATLAS_ADMIN_TOKEN (fine-grained, owner ATLAS-science).
+name: move-atlases
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, move, redirects]
+        default: check
+      repos:
+        description: "Repository names separated by spaces, or ALL"
+        default: ""
+
+permissions: {}
+concurrency: move-atlases
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.ATLAS_MOVE_TOKEN || secrets.ATLAS_MOVE }}
+      REPOS: ${{ inputs.repos }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, sparse-checkout: .github}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pyyaml
+      - name: Check the tokens
+        env:
+          ADMIN: ${{ secrets.ATLAS_ADMIN_TOKEN }}
+        run: |
+          [ -n "$GH_TOKEN" ] || { echo "::error::The secret ATLAS_MOVE is missing"; exit 1; }
+          gh api -i user | tr -d '\r' | grep -i '^x-oauth-scopes:' | grep -qw repo || { echo "::error::ATLAS_MOVE has no scope repo"; exit 1; }
+          role=$(gh api user/memberships/orgs/ATLAS-science --jq .role 2>/dev/null || echo unknown); echo "role in ATLAS-science: $role"
+          GH_TOKEN="$ADMIN" gh api orgs/ATLAS-science/repos --jq length >/dev/null && echo "ATLAS_ADMIN_TOKEN reads the organization" || echo "::warning::ATLAS_ADMIN_TOKEN does not read the organization"
+      - name: Move
+        if: inputs.mode == 'move'
+        run: |
+          [ "$REPOS" = ALL ] && REPOS=$(cat .github/move/repos.txt)
+          bash .github/move/move.sh $REPOS
+      - name: Redirect pages
+        if: inputs.mode == 'redirects'
+        run: |
+          set -euo pipefail
+          here=$PWD/.github/move site=ZeboZebo702/zebozebo702.github.io
+          [ "$REPOS" = ALL ] && REPOS=$(cat "$here/repos.txt")
+          args=()
+          for r in $REPOS; do
+            grep -qxF "$r" "$here/repos.txt" || { echo "$r: refused"; exit 1; }
+            [ "$(gh api "repos/ATLAS-science/$r" --jq .owner.login)" = ATLAS-science ] || { echo "$r: not moved yet"; exit 1; }
+            subs=$(gh api "repos/ATLAS-science/$r/git/trees/main?recursive=1" --jq '[.tree[].path | select(test("^docs/.+/index.html$")) | ltrimstr("docs/") | rtrimstr("/index.html")] | join(",")')
+            args+=("$r:$subs")
+          done
+          gh api "repos/$site" >/dev/null 2>&1 || { gh api user/repos -f name=zebozebo702.github.io -F auto_init=true -f description="Leads from the old addresses of the atlases to the new ones" >/dev/null; sleep 4; }
+          git clone -q "https://x-access-token:$GH_TOKEN@github.com/$site" /tmp/site
+          python3 "$here/make_redirects.py" /tmp/site "${args[@]}"
+          cd /tmp/site && git add -A
+          git diff --cached --quiet || { git -c user.name=atlas-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Old atlas addresses lead to ATLAS-science"; git push -q origin HEAD:main; }
+          gh api "repos/$site/pages" >/dev/null 2>&1 || gh api -X POST "repos/$site/pages" -f 'source[branch]=main' -f 'source[path]=/' >/dev/null
+          find . -name index.html | wc -l
