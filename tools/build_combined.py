@@ -178,11 +178,14 @@ PART = 0.75
 # ICS (2026-12-22): FTAC is packed; WOCC, Arch4Health, QCCC and MCCSys were held there once in 3 or more times and
 # stick out. ROSS (2011-14), WOLFHPC (2011) and HMEM (2020, 2022) lie in SC, but met with ICS too: their room is
 # kept here. ICS is big enough for all of them: it did not have to grow.
+# SASO (2026-12-22): PerAda, FoCAS, SCW and DSS were held there half of their years or more, DDDAS and DSPL once in
+# 5 and 6 times; all stick out. The sizes were tried out like those of ICAC.
 RESERVE = {"hpdc": {"vtdc": 630, "ftxs": 580, "ross": 440, "works": 280},
            "sc": {"drbsd": 1030, "supercompcloud": 780, "wolfhpc": 720, "ipdrm": 630, "interactivehpc": 390,
                   "riscvhpc": 370, "supercheck": 350, "whpc": 300, "hmem": 250, "opensuco": 250, "vhpc": 150},
            "icac": {"ecas": 500, "mucs": 500, "feedback": 450, "amgcc": 430, "vtdc": 360, "dss": 290, "soar": 190},
-           "ics": {"ross": 330, "wocc": 300, "arch4health": 260, "qccc": 260, "mccsys": 250, "wolfhpc": 200, "hmem": 130}}
+           "ics": {"ross": 330, "wocc": 300, "arch4health": 260, "qccc": 260, "mccsys": 250, "wolfhpc": 200, "hmem": 130},
+           "saso": {"perada": 500, "scw": 490, "focas": 490, "dddas": 470, "dspl": 320, "dss": 240}}
 
 
 def apart(a, b):
