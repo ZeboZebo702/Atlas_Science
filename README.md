@@ -75,14 +75,14 @@ one person can be followed **across conferences**, and co-author links can be se
   "First author of 5 of 12 papers".
 - The meetings of each conference are folded lists under the numbers (one per conference, and one for the
   upcoming meetings); a list opens with a click.
-- "Colour: conference" with **up to 8 ticked conferences**: each ticked conference has its own colour (its galaxy
+- "Colour: event" with **up to 8 ticked conferences**: each ticked conference has its own colour (its galaxy
   and its people), and the legend lists exactly them; people of several ticked conferences are drawn in the text colour.
 - With **more than 8 ticked**, the colours are those of **topics** (12 topics, listed in
   [`data/topics.yaml`](data/topics.yaml) with the words that find them in a paper title): a person has the colour
   of his or her main topic, a galaxy the mix of the colours of its topics in the shares of its papers (FPL: mostly
   the FPGA colour, a quarter of "architecture"). Grey: no topic found. Hovering over a person shows the topics:
   "Topics: Computer arithmetic 60% · FPGA and reconfigurable computing 40%".
-- The **Conferences** list (top right) chooses which conferences are shown: tick one, several (for example
+- The **Events** list (top right) chooses which conferences and workshops are shown: tick one, several (for example
   IWLS + ARITH) or all; "only this" and "all" are one click. The list has a search box, so it stays usable
   with many conferences.
 
