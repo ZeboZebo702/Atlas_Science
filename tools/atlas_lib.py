@@ -3,36 +3,61 @@
 Words used here:
 - *programme file*: one text file per workshop in data/programs/, copied by
   hand from the programme page of that workshop (see data/programs/README.md).
-- *item*: one line of a programme: a paper, a poster, a keynote, an invited talk,
-  another talk, a panel, or a session with its chair(s).
+- *item*: one line of a programme: a paper, an industry paper, a demonstration, a poster, a
+  journal paper, a keynote, an invited talk, another talk, a panel, or a session with its chair(s).
 - *person*: one real human. Workshop papers are often not in dblp, so a
   person is found by the name. The build joins spellings of one name ("R. Brayton",
   "Robert K. Brayton") and the file data/people.yaml holds our own checked
   decisions on top of that.
 """
 import json
+import os
 import pathlib
 import re
 import unicodedata
 
 import yaml
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+# A workshop that is always held inside a conference has no repository of its own: it lives in a
+# sub-folder of that conference's repository, for example ulsi/ in the ISMVL atlas, with its data in
+# ulsi/data/ and its page in docs/ulsi/. Run the tools with ATLAS_SUB=ulsi to build it.
+SUB = os.environ.get("ATLAS_SUB", "").strip("/")
+ROOT = REPO / SUB if SUB else REPO
+DOCS = REPO / "docs" / SUB if SUB else REPO / "docs"
 DATA = ROOT / "data"
 PROGRAMS = DATA / "programs"
 CONFIDENCE = ("high", "medium", "low")
-# Kinds of items. "paper" is a paper of the workshop. "poster" is a work shown as a poster
-# (a poster session, interactive presentations, late breaking results, a PhD forum): like a
-# paper it is joint work and joins its authors with lines, but it is counted apart.
+# Kinds of items. The first group is joint work: it joins its authors with lines, and every kind is
+# counted apart.
+#   paper    a research paper of the conference
+#   industry a paper of the industry part of the conference ("Industry Track", "Industrial Session")
+#   demo     a demonstration ("System Demonstrations", "Live Demonstration: ...")
+#   poster   a poster (a poster session, interactive presentations, late breaking results, a PhD forum)
+#   journal  a paper of a journal that was presented at the conference (TRETS at FPL, TACL at ACL): it is
+#            counted here only, never also as a paper of the conference
 # The talks are items of the programme that are not papers: they count separately and never
 # change the paper numbers. "session" is not a talk: it only records who chaired it.
-WORK_KINDS = ("paper", "poster")
+WORK_KINDS = ("paper", "industry", "demo", "poster", "journal")
 TALK_KINDS = ("keynote", "invited", "talk", "panel")
 ROLE_KINDS = ("session",)
 KINDS = WORK_KINDS + TALK_KINDS + ROLE_KINDS
-# A paper in a session with one of these words in its title is a poster
+# A line without "@" is a paper, unless the title of its session (or its own title) says what it is.
+# Only wordings that leave no doubt are here; what one conference calls its sessions is written in
+# data/atlas.yaml (field "kinds", see kind_rules).
 # ("Poster Session 2", "IP3 Interactive Presentations", "Late Breaking Results", "PhD Forum").
 POSTER_SESSION = re.compile(r"poster|interactive presentation|late[- ]breaking|\bph\.?\s?d\.?\s?forum|\bphdf\b", re.I)
+SESSION_KIND = (
+    ("demo", re.compile(r"^(session \w+: )?((system|live|tool|software|research) )?(demos?|demonstrations?)( (session|track|papers|night))?( \d+)?$", re.I)),
+    ("industry", re.compile(r"\bindustry (track|papers|session)\b|\bindustrial (track|papers|session)\b", re.I)),
+    ("journal", re.compile(r"\bjournal[- ](track|first)\b", re.I)),
+    ("poster", POSTER_SESSION),
+)
+TITLE_KIND = (
+    ("demo", re.compile(r"^\W*(\w+ ){0,3}demo( abstract| paper)?\W*:|^\W*(live )?demonstration\W*:|^\W*live demonstration\b|\((live )?demo(nstration)?( abstract| paper| presentation)?\)\W*$", re.I)),
+    ("poster", re.compile(r"\(poster( only| paper| abstract)?\)\W*$", re.I)),
+    ("journal", re.compile(r"\(journal[- ]first( paper| abstract)?\)\W*$", re.I)),
+)
 PARTICLES = {"de", "da", "di", "van", "von", "der", "den", "del", "la", "le", "du", "dos"}
 SUFFIXES = {"jr", "junior"}
 
@@ -110,6 +135,40 @@ def slug(text, n=40):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", fold(text)))[:n].strip("-")
 
 
+def kind_rules():
+    """What this conference calls its kinds of papers: field "kinds" of data/atlas.yaml. Regular expressions
+    (any case) that are looked for in the title of the session, or after "title:" in the title of the paper.
+
+        kinds:
+          industry: ["Designers' Forum", "^9.5 INDUSTRIAL"]
+          demo: ["title: - a demo$"]
+          paper: ["Industry 4.0"]                  # a plain paper, whatever the words of the session say
+    """
+    rules = load_yaml(DATA / "atlas.yaml", {}).get("kinds") or {}
+    out = []
+    for kind, words in rules.items():
+        if kind not in WORK_KINDS:
+            raise SystemExit(f"data/atlas.yaml: kinds: '{kind}' is not one of {', '.join(WORK_KINDS)}")
+        for x in words:
+            own = x.startswith("title:")
+            out.append((kind, own, re.compile(x[6:].strip() if own else x, re.I)))
+    return out
+
+
+def work_kind(title, session, rules):
+    """The kind of a line without "@": by data/atlas.yaml, then its own title, then the title of its session."""
+    for kind, own, words in rules:
+        if words.search(title if own else session):
+            return kind
+    for kind, words in TITLE_KIND:
+        if words.search(title):
+            return kind
+    for kind, words in SESSION_KIND:
+        if words.search(session):
+            return kind
+    return "paper"
+
+
 def parse_program(path):
     """Read one programme file. Returns a list of items (dicts).
 
@@ -117,21 +176,32 @@ def parse_program(path):
         # comment
         @session Session title | Chair One; Chair Two     (chairs may be empty)
         Paper title | Author One; Author Two              (a paper of the workshop)
-        @keynote Title | Speaker                          (also @poster, @invited, @talk, @panel)
+        @keynote Title | Speaker                          (also @invited, @talk, @panel)
+        @poster Title | Authors                           (also @industry, @demo, @journal)
+        @track industry Industry Track                    (the papers below are of this kind; the name of the
+                                                           track is shown with each of them)
+        @track                                            (back to the main part of the conference)
     A role in square brackets: "Qiang Xu [moderator]". A fuller name in braces
     when the printed one would be mixed up with another person: "C. Liu {C. L. Liu}".
     Papers and talks after a "@session" line belong to that session until the
-    next "@session" line. A paper in a poster session (see POSTER_SESSION) is a poster.
+    next "@session" line. A line without "@" is a paper, or what its track, its session or its
+    own title says it is (work_kind).
     """
-    items, session = [], ""
+    items, session, track, rules = [], "", None, kind_rules()
     for no, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
-        kind = "paper"
+        kind = ""
         if line.startswith("@"):
             kind, _, line = line[1:].partition(" ")
-        if kind not in KINDS:
+        if kind == "track":
+            what, _, name = line.strip().partition(" ")
+            if what and (what not in WORK_KINDS or not name.strip()):
+                raise ValueError(f"{path.name}:{no}: write '@track <{'|'.join(WORK_KINDS)}> <name of the track>'")
+            track = (what, name.strip()) if what else None
+            continue
+        if kind and kind not in KINDS:
             raise ValueError(f"{path.name}:{no}: unknown kind '@{kind}'")
         if "|" not in line:
             raise ValueError(f"{path.name}:{no}: no '|' between title and people")
@@ -152,10 +222,12 @@ def parse_program(path):
             authors.append({"name": name, **({"role": role} if role else {}), **({"as": real} if real else {})})
         if kind == "session":
             session = title
-        elif kind == "paper" and POSTER_SESSION.search(session):
-            kind = "poster"
+        in_track = track and kind in ("",) + WORK_KINDS
+        if not kind:
+            kind = track[0] if track else work_kind(title, session, rules)
         items.append({"kind": kind, "title": title, "authors": authors,
-                      "session": "" if kind == "session" else session, "line": no})
+                      "session": "" if kind == "session" else session, "line": no,
+                      **({"track": track[1]} if in_track else {})})
     return items
 
 
