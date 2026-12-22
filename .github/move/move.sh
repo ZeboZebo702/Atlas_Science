@@ -21,7 +21,9 @@ for r in "$@"; do
   [ -n "$ok" ] || { echo "$r: transfer not finished"; failed=1; continue; }
   gh api "repos/$to/$r/pages" >/dev/null 2>&1 || gh api -X POST "repos/$to/$r/pages" -f 'source[branch]=main' -f 'source[path]=/docs' >/dev/null || { echo "$r: Pages NOT on"; failed=1; }
   d="$work/$r"
-  git clone -q --depth 1 "https://x-access-token:$GH_TOKEN@github.com/$to/$r" "$d" || { failed=1; continue; }
+  # main by name: some repositories have another default branch. Just after a transfer GitHub may answer 403 for a while.
+  ok=; for _ in 1 2 3 4 5 6; do git clone -q --depth 1 -b main "https://x-access-token:$GH_TOKEN@github.com/$to/$r" "$d" && { ok=1; break; }; rm -rf "$d"; sleep 10; done
+  [ -n "$ok" ] || { echo "$r: moved, but NOT cloned: addresses not changed"; failed=1; continue; }
   if (cd "$d" && "$here/rewrite.sh"); then
     if git -C "$d" diff --cached --quiet; then echo "$r: addresses are new already"; else
       git -C "$d" -c user.name=atlas-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "New home of the atlas: the ATLAS-science organization" &&
