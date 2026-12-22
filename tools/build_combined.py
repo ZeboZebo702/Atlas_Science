@@ -41,8 +41,8 @@ import numpy as np
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
 from build_atlas import OTHER_WORK, Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
-from together import (FINE, GAP as BETWEEN, IN_MIN, arrange, components, core_shape, edge, holds, off_edge, oval, part_inside,
-                      petals, spread, stretched)
+from together import (FINE, GAP as BETWEEN, IN_MIN, arrange, components, core_shape, edge, free_shape, holds, off_edge, oval,
+                      part_inside, petals, spread, stretched)
 
 
 def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
@@ -162,12 +162,13 @@ def one_galaxy(mine, e):
     return local, max(math.hypot(x, y) for x, y in local.values()) + 30
 
 
-def inside(c, hosts):
+def inside(c, hosts, common=None):
     """The note a hosted workshop galaxy carries in atlas.js: in = host galaxy, share = how much is inside;
-    ins = the other conferences it was held with, when it lies partly inside several (see common_workshops)."""
+    ins = the other conferences it was held with, when it lies partly inside several (see common_workshops). `common`: what common_workshops gave for these hosts, when it is known:
+    asked for thousands of times, it is not worked out again."""
     if c not in hosts:
         return {}
-    also, more = getattr(hosts[c], "also", None), common_workshops(hosts).get(c, [])[1:]
+    also, more = getattr(hosts[c], "also", None), (common_workshops(hosts) if common is None else common).get(c, [])[1:]
     return {"in": hosts[c][0], "share": round(hosts[c][1], 3), **({"in2": also} if also is not None else {}),
             **({"ins": more} if more else {})}
 
@@ -198,6 +199,7 @@ CROWD = 3          # a host with more workshops than this inside it packs them (
 OVAL = 0.62        # an oval has about this share of the area of the full circle in which its people were laid out
 MIDDLE = 0.72      # ... which is at most this share as long and as wide as the host
 FILL = 0.55        # workshops inside a host cover about this share of the ring around the middle
+EVEN = 0.6         # how evenly the people of a conference with a "free" outline are spread (0 = as laid out, 1 = fully)
 # A workshop held with a crowded host at least this share of its years is packed inside it like one held with it
 # always (SNTA: 6 of 7 times with HPDC); below it, it sticks out of the edge by the years held elsewhere.
 PART = 0.75
@@ -624,8 +626,11 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
                 q = g["r"] * wide * math.sqrt(1 - u * u) * 1.12
                 discs.append((g["x"] + u * g["r"] * math.cos(t), g["y"] + u * g["r"] * math.sin(t), q + BETWEEN))
             discs += [(*seated[w], placed[w]["r"] + BETWEEN) for w in sorted(seated) if hosts[w][0] == h and hosts[w][1] < PART]
-        bodies[f"petals {k}"] = {"discs": discs, "turns": True, "hold": 4e-5 * sum(weight(h) for h in group),
-                                  "new": not settle and group in fresh}
+        # (a group with a new conference need not stay near its old place: it goes where the map stays about as wide as
+        # a screen. Example: CVPR with NeurIPS, 2026-12-22; held at its place, the two made the map twice as high as wide)
+        far = not settle and any(h not in old_gal for h in group)
+        bodies[f"petals {k}"] = {"discs": discs, "turns": True, "hold": 4e-5 * sum(weight(h) for h in group) * (0.01 if far else 1),
+                                  "new": not settle and group in fresh, "far": far}
         member[f"petals {k}"] = sorted(group)
     for c in sorted(c for c in placed if c not in hosts and not any(c in g for g in groups)):
         two = next((sorted(p) for p in pairs if c in p), [c])
@@ -677,9 +682,9 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     for c in sorted(members or ()):
         count.setdefault(c, 0)
     moved = [p for p in people if old_home.get(p) != home[p] or p not in saved["pos"]]
-    moved_in = collections.Counter(home[p] for p in moved)
+    moved_in, is_moved = collections.Counter(home[p] for p in moved), set(moved)
     redo = sorted(c for c in count if c not in old_gal or moved_in[c] > REDO_SHARE * count[c])
-    pos = {p: saved["pos"][p] for p in people if p not in moved and home[p] not in redo}
+    pos = {p: saved["pos"][p] for p in people if p not in is_moved and home[p] not in redo}
     placed = {c: {"c": c, "x": old_gal[c]["x"], "y": old_gal[c]["y"], "r": old_gal[c]["r"]}
               for c in count if c in old_gal and c not in redo}
     tie = collections.Counter({(a, b): w for a, b, w in ties})
@@ -748,6 +753,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         if c in own:
             placed[c]["own"] = round(own[c], 1)
             placed[c].pop("shape", None)
+            placed[c].pop("free", None)
     for w in hosts:
         placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
     # the shape of every galaxy follows its inner part, the biggest group of co-authors; it is kept ("core" in
@@ -768,6 +774,14 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             if p in spot:
                 found[clubs[c].find(p)].append(spot[p])
         core[c] = core_shape(max(found.values(), key=lambda v: (len(v), sorted(v))) if found else [])
+    # a conference that came after 2026-12-22 and has no common workshops: round, oval or with several bulges ("free")
+    free_form = {c: old_gal[c]["free"] for c in count if c not in redo and "free" in old_gal[c] and c not in petal}
+    for c in redo:
+        if c not in hosts and c not in petal and (c not in old_gal or "free" in old_gal[c]):
+            club = collections.defaultdict(list)
+            for p in lives[c]:
+                club[clubs[c].find(p)].append(local[c][0][p])
+            free_form[c] = free_shape(max(club.values(), key=lambda v: (len(v), sorted(v))) if club else [])
     seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle)
     for c in placed:
         if c in petal:
@@ -788,6 +802,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             and abs(old_gal[hosts[w][0]]["r"] - size[hosts[w][0]]) < 0.05 and old_gal[w]["share"] == round(hosts[w][1], 3)}
     for w, (x, y) in nest_galaxies(placed, hosts, [(a, b, n) for (a, b), n in sorted(tie.items())], stay, new, seated).items():
         placed[w]["x"], placed[w]["y"] = x, y
+    lies_in = {w: hosts_in(inside(w, hosts, common)) for w in sorted(hosts)}
     for c in placed:
         placed[c]["core"] = core[c]
         if c in common:         # a common workshop lies across the line where two of its conferences meet
@@ -798,7 +813,9 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             placed[c]["turn"], placed[c]["shape"] = core[c][0], [round(float(v), 3) for v in oval(core[c], FINE)]
         else:
             placed[c]["shape"], placed[c]["turn"] = stretched(
-                core[c], placed[c], [placed[w] for w in sorted(hosts) if c in hosts_in(inside(w, hosts))])
+                core[c], placed[c], [placed[w] for w in lies_in if c in lies_in[w]], free_form.get(c))
+            if c in free_form:
+                placed[c]["free"] = free_form[c]
     # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
     shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])
              for c in placed if c in old_gal and c not in redo}
@@ -827,8 +844,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
     # (always in the same order of fields, so that a build without changes gives the same files)
-    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "turn", "shape")
-    full = {c: {**placed[c], "n": count[c], **inside(c, hosts)} for c in order}
+    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "free", "turn", "shape")
+    full = {c: {**placed[c], "n": count[c], **inside(c, hosts, common)} for c in order}
     galaxies = [{k: full[c][k] for k in fields if k in full[c]} for c in order]
     return pos, galaxies
 
@@ -867,6 +884,14 @@ def squeeze_hosts(pos, home, galaxies):
         if "in" not in g and mine:
             c = heart([(z.real, z.imag) for z in spot.values()])
             spot = {p: (z - c) / (1 - c.conjugate() * z) for p, z in spot.items()}
+            if "free" in g:
+                # spread more evenly: halfway between the distance from the centre and the distance the person would
+                # have if all stood equally close together (then half of the area holds half of the people)
+                order = sorted(spot, key=lambda p: (abs(spot[p]), p))
+                for n, p in enumerate(order):
+                    d = abs(spot[p])
+                    if d > 1e-9:
+                        spot[p] *= (1 - EVEN + EVEN * math.sqrt((n + 0.5) / len(order)) / d)
         k = 1.0
         if ins[g["c"]] > CROWD and "own" in g:
             # how far in do the workshops inside come? (24 points round each of them)
@@ -936,9 +961,11 @@ def pull_lonely(pos, copies, home, galaxies):
             if d < 1:
                 continue
             step, nx, ny = usual / 2, x, y
+            # (only the workshops that the way to the middle comes near to: NeurIPS has 255 of them)
+            shops = [w for w in inner[c] if abs((w["x"] - x) * dy - (w["y"] - y) * dx) / d < w["r"] + 16]
             for _ in range(int(d / step)):
                 nx, ny = nx + dx / d * step, ny + dy / d * step
-                if any(math.hypot(nx - w["x"], ny - w["y"]) < w["r"] + 15 for w in inner[c]):
+                if any(math.hypot(nx - w["x"], ny - w["y"]) < w["r"] + 15 for w in shops):
                     continue
                 m = nearest(nx, ny, k, 2 * usual)
                 if 0.5 * usual <= m <= 2 * usual and holds(g, nx, ny):
@@ -1431,10 +1458,22 @@ def join_people(confs, decisions):
 
     how = {}
 
+    def first_names(r):
+        """The first names written in full in all spellings of the person r: {("alan",), ("alan", "j")}."""
+        full = {tuple(name_parts(x)[0]) for n in members[r] for x in [info[n]["name"]] + info[n]["aliases"]}
+        return {g for g in full if g and len(g[0]) > 1}
+
     def join(a, b, why):
         if not can_join(a, b, checked=why == "checked"):
             return False
         ra, rb = uf.find(a), uf.find(b)
+        if why in ("same name", "initials", "middle name"):
+            # a short spelling must not bring two people together. Example: "A. Mishchenko" (IWSBP) is Alan Mishchenko;
+            # Artem Mishchenko, who spoke at a workshop of NeurIPS, fits "A. Mishchenko" too, but is not Alan
+            # (Iris Bahar and R. Iris Bahar have a full first name in common: one person)
+            fa, fb = first_names(ra), first_names(rb)
+            if fa and fb and not any(given_compatible(x, y) or {w for w in x if len(w) > 1} & set(y) for x in fa for y in fb):
+                return False
         uf.join(ra, rb)
         r = uf.find(ra)
         members[r] = members.pop(ra, set()) | members.pop(rb, set()) | members.get(r, set())
@@ -1672,7 +1711,7 @@ def main():
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
-        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
+        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "free", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)

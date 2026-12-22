@@ -1,0 +1,1372 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "aiplans",
+  "short": "AIPLANS",
+  "name": "Advances in Programming Languages and Neurosymbolic Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/aiplans/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21831",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aiplans",
+   "name": "AIPLANS",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eirini-v-pandi",
+   "name": "Eirini V. Pandi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+   "name": "Jürgen Schmidhuber",
+   "aliases": [],
+   "dblp": [
+    "s/JurgenSchmidhuber"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mayank-singh",
+   "name": "Mayank Singh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mrinal-anand-dblpcjdxjiib",
+   "name": "Mrinal Anand",
+   "aliases": [],
+   "dblp": [
+    "293/9881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+   "name": "Josh Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "t/JoshuaBTenenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:osbert-bastani-dblpcbxbbchf",
+   "name": "Osbert Bastani",
+   "aliases": [],
+   "dblp": [
+    "21/11275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xujie-si-dblpbecxieej",
+   "name": "Xujie Si",
+   "aliases": [],
+   "dblp": [
+    "142/8449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhay-garg-dblpddbxeici",
+   "name": "Abhay Garg",
+   "aliases": [],
+   "dblp": [
+    "331/4828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anand-sriraman-dblpbigxiabe",
+   "name": "Anand Sriraman",
+   "aliases": [],
+   "dblp": [
+    "186/8014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-passerini-dblpaaxgbig",
+   "name": "Andrea Passerini",
+   "aliases": [],
+   "dblp": [
+    "00/6186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-gordon-dblpabxcfha",
+   "name": "Andrew Gordon",
+   "aliases": [],
+   "dblp": [
+    "01/2570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armando-solar-lezama-dblpjfxgjbj",
+   "name": "Armando Solar-Lezama",
+   "aliases": [],
+   "dblp": [
+    "95/6919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:binghong-chen-dblpbjcxcacc",
+   "name": "Binghong Chen",
+   "aliases": [],
+   "dblp": [
+    "192/2022"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charles-sutton-dblpfjxfihj",
+   "name": "Charles Sutton",
+   "aliases": [],
+   "dblp": [
+    "59/5879"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chenxi-yang-dblpgbxibhf",
+   "name": "Chenxi Yang",
+   "aliases": [],
+   "dblp": [
+    "61/8175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristina-cornelio-dblpbdhxddea",
+   "name": "Cristina Cornelio",
+   "aliases": [],
+   "dblp": [
+    "137/3340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-duvenaud-dblpigxjdia",
+   "name": "David Duvenaud",
+   "aliases": [],
+   "dblp": [
+    "86/9380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:earl-barr-dblpehxbaii",
+   "name": "Earl Barr",
+   "aliases": [],
+   "dblp": [
+    "47/1088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:favyen-bastani-dblpedxjjjb",
+   "name": "Favyen Bastani",
+   "aliases": [],
+   "dblp": [
+    "43/9991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giovanni-de-toni-dblpcghxdahi",
+   "name": "Giovanni De Toni",
+   "aliases": [],
+   "dblp": [
+    "267/3078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giri-krishnan-dblpdgjxfcah",
+   "name": "Giri Krishnan",
+   "aliases": [],
+   "dblp": [
+    "369/5207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gwonsoo-che-dblpcfexbhce",
+   "name": "Gwonsoo Che",
+   "aliases": [],
+   "dblp": [
+    "254/1724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hugo-paquet-dblpbgcxfahi",
+   "name": "Hugo Paquet",
+   "aliases": [],
+   "dblp": [
+    "162/5078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:imanol-schlag-dblpcbdxebee",
+   "name": "Imanol Schlag",
+   "aliases": [],
+   "dblp": [
+    "213/4144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiani-huang-dblpcddxibcj",
+   "name": "Jiani Huang",
+   "aliases": [],
+   "dblp": [
+    "233/8129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-pilault-dblpceixiafd",
+   "name": "Jonathan Pilault",
+   "aliases": [],
+   "dblp": [
+    "248/8053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordi-armengol-estape-dblpcgdxchaa",
+   "name": "Jordi Armengol-Estapé",
+   "aliases": [],
+   "dblp": [
+    "263/2700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juan-munoz",
+   "name": "Juan Munoz",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karan-samel-dblpccdxdcai",
+   "name": "Karan Samel",
+   "aliases": [],
+   "dblp": [
+    "223/3208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuki-irie-dblpbeixjggh",
+   "name": "Kazuki Irie",
+   "aliases": [],
+   "dblp": [
+    "148/9667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:le-song-dblpjexdeib",
+   "name": "Le Song",
+   "aliases": [],
+   "dblp": [
+    "94/3481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mayur-naik-dblpjcxghje",
+   "name": "Mayur Naik",
+   "aliases": [],
+   "dblp": [
+    "92/6794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-o-boyle-dblpahxfcb",
+   "name": "Michael O'Boyle",
+   "aliases": [],
+   "dblp": [
+    "07/521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naweed-a-khan",
+   "name": "Naweed A Khan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ndivhuwo-makondo-dblpbhdxhfde",
+   "name": "Ndivhuwo Makondo",
+   "aliases": [],
+   "dblp": [
+    "173/7534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nilesh-jain-dblpbdexgded",
+   "name": "Nilesh Jain",
+   "aliases": [],
+   "dblp": [
+    "134/6343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravishankar-iyer-dblpixravishankarkiyer",
+   "name": "Ravishankar Iyer",
+   "aliases": [],
+   "dblp": [
+    "i/RavishankarKIyer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ria-das-dblpcdjxcghd",
+   "name": "Ria Das",
+   "aliases": [],
+   "dblp": [
+    "239/2673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-csordas-dblpbggxehhd",
+   "name": "Róbert Csordás",
+   "aliases": [],
+   "dblp": [
+    "166/4773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shirish-karande-dblpbdgxidhh",
+   "name": "Shirish Karande",
+   "aliases": [],
+   "dblp": [
+    "136/8377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-zdancewic",
+   "name": "Stephan Zdancewic",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-mell-dblpcfhxejia",
+   "name": "Stephen Mell",
+   "aliases": [],
+   "dblp": [
+    "257/4980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:swarat-chaudhuri-dblpdhxgbaa",
+   "name": "Swarat Chaudhuri",
+   "aliases": [],
+   "dblp": [
+    "37/6100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thabang-lebese-dblpcigxiefi",
+   "name": "Thabang Lebese",
+   "aliases": [],
+   "dblp": [
+    "286/8458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-scholak-dblpchhxajfh",
+   "name": "Torsten Scholak",
+   "aliases": [],
+   "dblp": [
+    "277/0957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yash-akhauri-dblpcebxjebe",
+   "name": "Yash Akhauri",
+   "aliases": [],
+   "dblp": [
+    "241/9414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zenna-tavares-dblpccjxifee",
+   "name": "Zenna Tavares",
+   "aliases": [],
+   "dblp": [
+    "229/8544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziyang-li-dblpjaxbajdjyc",
+   "name": "Ziyang Li",
+   "aliases": [],
+   "dblp": [
+    "90/10939-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-rush-dblpghxjabc",
+   "name": "Alexander Rush",
+   "aliases": [],
+   "dblp": [
+    "67/9012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:breandan-considine-dblpcccxbhid",
+   "name": "Breandan Considine",
+   "aliases": [],
+   "dblp": [
+    "222/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chin-wei-huang-dblpihxhedb",
+   "name": "Chin-Wei Huang",
+   "aliases": [],
+   "dblp": [
+    "87/7431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-selsam-dblpbeexhidb",
+   "name": "Daniel Selsam",
+   "aliases": [],
+   "dblp": [
+    "144/7831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-tarlow-dblphjxfihd",
+   "name": "Daniel Tarlow",
+   "aliases": [],
+   "dblp": [
+    "79/5873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-yu-tung-hui-dblpcfixaegf",
+   "name": "David Yu-Tung Hui",
+   "aliases": [],
+   "dblp": [
+    "258/0465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:disha-shrivastava-dblpcadxjbaa",
+   "name": "Disha Shrivastava",
+   "aliases": [],
+   "dblp": [
+    "203/9100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gail-weiss-dblpcbaxceah",
+   "name": "Gail Weiss",
+   "aliases": [],
+   "dblp": [
+    "210/2407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+   "name": "Guy Van den Broeck",
+   "aliases": [],
+   "dblp": [
+    "96/7521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-zocca-dblpcefxgbbi",
+   "name": "Marco Zocca",
+   "aliases": [],
+   "dblp": [
+    "245/6118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prakash-panangaden-dblppxppanangaden",
+   "name": "Prakash Panangaden",
+   "aliases": [],
+   "dblp": [
+    "p/PPanangaden"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ryan-adams-dblpdcxjaj",
+   "name": "Ryan Adams",
+   "aliases": [],
+   "dblp": [
+    "32/909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shawn-tan-dblpbhfxiifa",
+   "name": "Shawn Tan",
+   "aliases": [],
+   "dblp": [
+    "175/8850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "aiplans2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Dependent Types for Machine Learning in Dex - David Duvenaud - University of Toronto",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-duvenaud-dblpigxjdia",
+     "as_printed": "David Duvenaud"
+    },
+    {
+     "id": "name:aiplans",
+     "as_printed": "AIPLANS"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Meta-Learning an Inference Algorithm for Probabilistic Programs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aiplans",
+     "as_printed": "AIPLANS"
+    },
+    {
+     "id": "name:gwonsoo-che-dblpcfexbhce",
+     "as_printed": "Gwonsoo Che"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "LazyPPL: laziness and types in non-parametric probabilistic programs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aiplans",
+     "as_printed": "AIPLANS"
+    },
+    {
+     "id": "name:hugo-paquet-dblpbgcxfahi",
+     "as_printed": "Hugo Paquet"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Learning Rules with Stratified Negation in Differentiable ILP",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aiplans",
+     "as_printed": "AIPLANS"
+    },
+    {
+     "id": "name:giri-krishnan-dblpdgjxfcah",
+     "as_printed": "Giri Krishnan"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Learning Adaptive Control Flow in Transformers for Improved Systematic Generalization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-csordas-dblpbggxehhd",
+     "as_printed": "Róbert Csordás"
+    },
+    {
+     "id": "name:kazuki-irie-dblpbeixjggh",
+     "as_printed": "Kazuki Irie"
+    },
+    {
+     "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+     "as_printed": "Jürgen Schmidhuber"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Type Inference as Optimization - Eirene V. Pandi",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aiplans",
+     "as_printed": "AIPLANS"
+    },
+    {
+     "id": "name:eirini-v-pandi",
+     "as_printed": "Eirini V. Pandi"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Type Inference as Optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eirini-v-pandi",
+     "as_printed": "Eirini V. Pandi"
+    },
+    {
+     "id": "name:earl-barr-dblpehxbaii",
+     "as_printed": "Earl Barr"
+    },
+    {
+     "id": "name:andrew-gordon-dblpabxcfha",
+     "as_printed": "Andrew Gordon"
+    },
+    {
+     "id": "name:charles-sutton-dblpfjxfihj",
+     "as_printed": "Charles Sutton"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Are Transformers All That Karel Needs?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhay-garg-dblpddbxeici",
+     "as_printed": "Abhay Garg"
+    },
+    {
+     "id": "name:anand-sriraman-dblpbigxiabe",
+     "as_printed": "Anand Sriraman"
+    },
+    {
+     "id": "name:shirish-karande-dblpbdgxidhh",
+     "as_printed": "Shirish Karande"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Towards Neural Functional Program Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:torsten-scholak-dblpchhxajfh",
+     "as_printed": "Torsten Scholak"
+    },
+    {
+     "id": "name:jonathan-pilault-dblpceixiafd",
+     "as_printed": "Jonathan Pilault"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Safe Neurosymbolic Learning with Differentiable Symbolic Execution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chenxi-yang-dblpgbxibhf",
+     "as_printed": "Chenxi Yang"
+    },
+    {
+     "id": "name:swarat-chaudhuri-dblpdhxgbaa",
+     "as_printed": "Swarat Chaudhuri"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "AutoCoder: Leveraging Transformers for Automatic Code Synthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mrinal-anand-dblpcjdxjiib",
+     "as_printed": "Mrinal Anand"
+    },
+    {
+     "id": "name:mayank-singh",
+     "as_printed": "Mayank Singh"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "AutumnSynth: Synthesis of Reactive Programs with Structured Latent State",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ria-das-dblpcdjxcghd",
+     "as_printed": "Ria Das"
+    },
+    {
+     "id": "name:zenna-tavares-dblpccjxifee",
+     "as_printed": "Zenna Tavares"
+    },
+    {
+     "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Josh Tenenbaum"
+    },
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Learning compositional programs with arguments and sampling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:giovanni-de-toni-dblpcghxdahi",
+     "as_printed": "Giovanni De Toni"
+    },
+    {
+     "id": "name:andrea-passerini-dblpaaxgbig",
+     "as_printed": "Andrea Passerini"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Adversarial Robustness of Program Synthesis Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mrinal-anand-dblpcjdxjiib",
+     "as_printed": "Mrinal Anand"
+    },
+    {
+     "id": "name:mayank-singh",
+     "as_printed": "Mayank Singh"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Learning C to x86 Translation: An Experiment in Neural Compilation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jordi-armengol-estape-dblpcgdxchaa",
+     "as_printed": "Jordi Armengol-Estapé"
+    },
+    {
+     "id": "name:michael-o-boyle-dblpahxfcb",
+     "as_printed": "Michael O'Boyle"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Synthesizing Video Trajectory Queries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-mell-dblpcfhxejia",
+     "as_printed": "Stephen Mell"
+    },
+    {
+     "id": "name:favyen-bastani-dblpedxjjjb",
+     "as_printed": "Favyen Bastani"
+    },
+    {
+     "id": "name:stephan-zdancewic",
+     "as_printed": "Stephan Zdancewic"
+    },
+    {
+     "id": "name:osbert-bastani-dblpcbxbbchf",
+     "as_printed": "Osbert Bastani"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Augmenting Classic Algorithms with Neural Components for Strong Generalisation on Ambiguous and High-Dimensional Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:imanol-schlag-dblpcbdxebee",
+     "as_printed": "Imanol Schlag"
+    },
+    {
+     "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+     "as_printed": "Jürgen Schmidhuber"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Scallop: From Probabilistic Deductive Databases to Scalable Differentiable Reasoning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiani-huang-dblpcddxibcj",
+     "as_printed": "Jiani Huang"
+    },
+    {
+     "id": "name:ziyang-li-dblpjaxbajdjyc",
+     "as_printed": "Ziyang Li"
+    },
+    {
+     "id": "name:binghong-chen-dblpbjcxcacc",
+     "as_printed": "Binghong Chen"
+    },
+    {
+     "id": "name:karan-samel-dblpccdxdcai",
+     "as_printed": "Karan Samel"
+    },
+    {
+     "id": "name:mayur-naik-dblpjcxghje",
+     "as_printed": "Mayur Naik"
+    },
+    {
+     "id": "name:le-song-dblpjexdeib",
+     "as_printed": "Le Song"
+    },
+    {
+     "id": "name:xujie-si-dblpbecxieej",
+     "as_printed": "Xujie Si"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Proof Extraction for Logical Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thabang-lebese-dblpcigxiefi",
+     "as_printed": "Thabang Lebese"
+    },
+    {
+     "id": "name:ndivhuwo-makondo-dblpbhdxhfde",
+     "as_printed": "Ndivhuwo Makondo"
+    },
+    {
+     "id": "name:cristina-cornelio-dblpbdhxddea",
+     "as_printed": "Cristina Cornelio"
+    },
+    {
+     "id": "name:naweed-a-khan",
+     "as_printed": "Naweed A Khan"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:019",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Genetic Programming Approach To Zero-Shot Neural Architecture Ranking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yash-akhauri-dblpcebxjebe",
+     "as_printed": "Yash Akhauri"
+    },
+    {
+     "id": "name:juan-munoz",
+     "as_printed": "Juan Munoz"
+    },
+    {
+     "id": "name:ravishankar-iyer-dblpixravishankarkiyer",
+     "as_printed": "Ravishankar Iyer"
+    },
+    {
+     "id": "name:nilesh-jain-dblpbdexgded",
+     "as_printed": "Nilesh Jain"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:020",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aiplans2021:021",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Thinking like Transformers - Gail Weiss - Technion - Israel Institute of Technology",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:gail-weiss-dblpcbaxceah",
+     "as_printed": "Gail Weiss"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:022",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "When Gödel discovered Automatic Differentiation - Marie Kerjean - Centre national de la recherche scientifique",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aiplans",
+     "as_printed": "AIPLANS"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:023",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Building machines that learn and think like people by learning to write programs: progress, open problems, and next steps - Josh Tenenbaum - Massachusetts Institute of Technology",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Josh Tenenbaum"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:024",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Microsoft Research",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-selsam-dblpbeexhidb",
+     "as_printed": "Daniel Selsam"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:025",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Randomized Automatic Differentiation - Ryan Adams - Princeton University",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ryan-adams-dblpdcxjaj",
+     "as_printed": "Ryan Adams"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:026",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Differential Inference: A Criminally Underused Tool. - Alexander Rush - Cornell University",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alexander-rush-dblpghxjabc",
+     "as_printed": "Alexander Rush"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:027",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Staged compilation of tensor expressions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marco-zocca-dblpcefxgbbi",
+     "as_printed": "Marco Zocca"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:028",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "PAC Synthesis of Machine Learning Programs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:osbert-bastani-dblpcbxbbchf",
+     "as_printed": "Osbert Bastani"
+    }
+   ]
+  },
+  {
+   "id": "aiplans2021:029",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aiplans2021:030",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:breandan-considine-dblpcccxbhid",
+     "as_printed": "Breandan Considine",
+     "role": "organizer"
+    },
+    {
+     "id": "name:disha-shrivastava-dblpcadxjbaa",
+     "as_printed": "Disha Shrivastava",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-yu-tung-hui-dblpcfixaegf",
+     "as_printed": "David Yu-Tung Hui",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chin-wei-huang-dblpihxhedb",
+     "as_printed": "Chin-Wei Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shawn-tan-dblpbhfxiifa",
+     "as_printed": "Shawn Tan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xujie-si-dblpbecxieej",
+     "as_printed": "Xujie Si",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prakash-panangaden-dblppxppanangaden",
+     "as_printed": "Prakash Panangaden",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck",
+     "role": "organizer"
+    },
+    {
+     "id": "name:daniel-tarlow-dblphjxfihd",
+     "as_printed": "Daniel Tarlow",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

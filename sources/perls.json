@@ -1,0 +1,840 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "perls",
+  "short": "PERLS",
+  "name": "Political Economy of Reinforcement Learning Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/perls/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21864",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aaron-snoswell",
+   "name": "Aaron Snoswell",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-nitzberg-dblpggxbggb",
+   "name": "Mark Nitzberg",
+   "aliases": [],
+   "dblp": [
+    "66/1661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:caleb-scoville-dblpdcbxbacj",
+   "name": "Caleb Scoville",
+   "aliases": [],
+   "dblp": [
+    "321/1029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-boettiger-dblpbfdxbijh",
+   "name": "Carl Boettiger",
+   "aliases": [],
+   "dblp": [
+    "153/1897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koen-holtman-dblpfjxecef",
+   "name": "Koen Holtman",
+   "aliases": [],
+   "dblp": [
+    "59/4245"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:melissa-chapman-dblpdcfxdhca",
+   "name": "Melissa Chapman",
+   "aliases": [],
+   "dblp": [
+    "325/3720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-eschenbaum-dblpeddxcdei",
+   "name": "Nicolas Eschenbaum",
+   "aliases": [],
+   "dblp": [
+    "433/2348"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philipp-zahn-dblpbefxaefh",
+   "name": "Philipp Zahn",
+   "aliases": [],
+   "dblp": [
+    "145/0457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sirui-song-dblpbeixgjhe",
+   "name": "Sirui Song",
+   "aliases": [],
+   "dblp": [
+    "148/6974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xue-liu-dblplxxueliu",
+   "name": "Xue (Steve) Liu",
+   "aliases": [],
+   "dblp": [
+    "l/XueLiu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-hu-dblpedxegif",
+   "name": "Yang Hu",
+   "aliases": [],
+   "dblp": [
+    "43/4685"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-yu-dblpegxcbib",
+   "name": "Yang Yu",
+   "aliases": [],
+   "dblp": [
+    "46/2181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhui-zhu-dblpdahxdbhf",
+   "name": "Zhui Zhu",
+   "aliases": [],
+   "dblp": [
+    "307/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-dennis-dblpbijxajfdyb",
+   "name": "Michael Dennis",
+   "aliases": [],
+   "dblp": [
+    "189/0953-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stuart-j-russell-dblprxsjrussell",
+   "name": "Stuart J Russell",
+   "aliases": [],
+   "dblp": [
+    "r/SJRussell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-gilbert-dblpehxijad",
+   "name": "Thomas Gilbert",
+   "aliases": [],
+   "dblp": [
+    "47/8903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ayse-yasar",
+   "name": "Ayse Yasar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:finale-doshi-velez-dblpgexhafg",
+   "name": "Finale Doshi-Velez",
+   "aliases": [],
+   "dblp": [
+    "64/7056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frank-pasquale-dblpbcgxfbjj",
+   "name": "Frank Pasquale",
+   "aliases": [],
+   "dblp": [
+    "126/5199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jake-goldenfein-dblpcbdxddhf",
+   "name": "Jake Goldenfein",
+   "aliases": [],
+   "dblp": [
+    "213/3375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mireille-hildebrandt-dblpcbxbbddf",
+   "name": "Mireille Hildebrandt",
+   "aliases": [],
+   "dblp": [
+    "21/11335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rachel-thomas-dblpddgxjjdh",
+   "name": "Rachel Thomas",
+   "aliases": [],
+   "dblp": [
+    "336/9937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-chong-dblpjjxhggb",
+   "name": "Andrew Chong",
+   "aliases": [],
+   "dblp": [
+    "99/7661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:evi-micha-dblpcaexdabb",
+   "name": "Evi Micha",
+   "aliases": [],
+   "dblp": [
+    "204/3011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ivana-dusparic-dblphhxhcd",
+   "name": "Ivana Dusparic",
+   "aliases": [],
+   "dblp": [
+    "77/723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jessica-forde-dblpcdjxiejg",
+   "name": "Jessica Forde",
+   "aliases": [],
+   "dblp": [
+    "239/8496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-stray-dblpbfdxhhdb",
+   "name": "Jonathan Stray",
+   "aliases": [],
+   "dblp": [
+    "153/7731"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mason-kortz-dblpcaxhcig",
+   "name": "Mason Kortz",
+   "aliases": [],
+   "dblp": [
+    "20/7286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-littman-dblplxmllittman",
+   "name": "Michael Littman",
+   "aliases": [],
+   "dblp": [
+    "l/MLLittman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:natasha-jaques-dblpbefxhhdc",
+   "name": "Natasha Jaques",
+   "aliases": [],
+   "dblp": [
+    "145/7732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:salome-viljoen-dblpcfexbhib",
+   "name": "Salome Viljoen",
+   "aliases": [],
+   "dblp": [
+    "254/1781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tom-o-zick",
+   "name": "Tom O Zick",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "perls2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Audience Q+A for plenary presentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-nitzberg-dblpggxbggb",
+     "as_printed": "Mark Nitzberg"
+    },
+    {
+     "id": "name:aaron-snoswell",
+     "as_printed": "Aaron Snoswell"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Robust Algorithmic Collusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicolas-eschenbaum-dblpeddxcdei",
+     "as_printed": "Nicolas Eschenbaum"
+    },
+    {
+     "id": "name:philipp-zahn-dblpbefxaefh",
+     "as_printed": "Philipp Zahn"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Power and Accountability in RL-driven Environmental Policy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:melissa-chapman-dblpdcfxdhca",
+     "as_printed": "Melissa Chapman"
+    },
+    {
+     "id": "name:caleb-scoville-dblpdcbxbacj",
+     "as_printed": "Caleb Scoville"
+    },
+    {
+     "id": "name:carl-boettiger-dblpbfdxbijh",
+     "as_printed": "Carl Boettiger"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Calculus of Consent via MARL: Legitimating the Collaborative Governance Supplying Public Goods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yang-hu-dblpedxegif",
+     "as_printed": "Yang Hu"
+    },
+    {
+     "id": "name:zhui-zhu-dblpdahxdbhf",
+     "as_printed": "Zhui Zhu"
+    },
+    {
+     "id": "name:sirui-song-dblpbeixgjhe",
+     "as_printed": "Sirui Song"
+    },
+    {
+     "id": "name:xue-liu-dblplxxueliu",
+     "as_printed": "Xue (Steve) Liu"
+    },
+    {
+     "id": "name:yang-yu-dblpegxcbib",
+     "as_printed": "Yang Yu"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Demanding and Designing Aligned Cognitive Architectures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:koen-holtman-dblpfjxecef",
+     "as_printed": "Koen Holtman"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "perls2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Culturing PERLS",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mark-nitzberg-dblpggxbggb",
+     "as_printed": "Mark Nitzberg"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "V&S / Theme and speaker introductions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-dennis-dblpbijxajfdyb",
+     "as_printed": "Michael Dennis"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "V&S / RL Fictions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stuart-j-russell-dblprxsjrussell",
+     "as_printed": "Stuart J Russell"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "V&S / Assumptions of Making Things Computable",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mireille-hildebrandt-dblpcbxbbddf",
+     "as_printed": "Mireille Hildebrandt"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "LAF / Theme and speaker introductions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aaron-snoswell",
+     "as_printed": "Aaron Snoswell"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "LAF / \"Legitimacy\" in the Computational Elicitation of Preferences in Mechanism Design",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jake-goldenfein-dblpcbdxddhf",
+     "as_printed": "Jake Goldenfein"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "LAF / The Role of Explanation in RL Legitimacy, Accountability, and Feedback",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:finale-doshi-velez-dblpgexhafg",
+     "as_printed": "Finale Doshi-Velez"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "LAF / Evaluating Reinforcement Learners",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-littman-dblplxmllittman",
+     "as_printed": "Michael Littman"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "TD / Theme and speaker introductions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-gilbert-dblpehxijad",
+     "as_printed": "Thomas Gilbert"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "TD / Antimonopoly as a Tool for Democratization?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ayse-yasar",
+     "as_printed": "Ayse Yasar"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "TD / Reinforcement of What? Shaping the Digitization of Judgement by Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:frank-pasquale-dblpbcgxfbjj",
+     "as_printed": "Frank Pasquale"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "TD / Metrics are Tricky",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rachel-thomas-dblpddgxjjdh",
+     "as_printed": "Rachel Thomas"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Deciding What's Fair: Challenges of Applying Reinforcement Learning in Online Marketplaces",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-chong-dblpjjxhggb",
+     "as_printed": "Andrew Chong"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:019",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "V&S / Panel discussion",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-dennis-dblpbijxajfdyb",
+     "as_printed": "Michael Dennis"
+    },
+    {
+     "id": "name:stuart-j-russell-dblprxsjrussell",
+     "as_printed": "Stuart J Russell"
+    },
+    {
+     "id": "name:mireille-hildebrandt-dblpcbxbbddf",
+     "as_printed": "Mireille Hildebrandt"
+    },
+    {
+     "id": "name:salome-viljoen-dblpcfexbhib",
+     "as_printed": "Salome Viljoen"
+    },
+    {
+     "id": "name:natasha-jaques-dblpbefxhhdc",
+     "as_printed": "Natasha Jaques"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:020",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "LAF / Panel discussion",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aaron-snoswell",
+     "as_printed": "Aaron Snoswell"
+    },
+    {
+     "id": "name:jake-goldenfein-dblpcbdxddhf",
+     "as_printed": "Jake Goldenfein"
+    },
+    {
+     "id": "name:finale-doshi-velez-dblpgexhafg",
+     "as_printed": "Finale Doshi-Velez"
+    },
+    {
+     "id": "name:evi-micha-dblpcaexdabb",
+     "as_printed": "Evi Micha"
+    },
+    {
+     "id": "name:ivana-dusparic-dblphhxhcd",
+     "as_printed": "Ivana Dusparic"
+    },
+    {
+     "id": "name:jonathan-stray-dblpbfdxhhdb",
+     "as_printed": "Jonathan Stray"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:021",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "TD / Panel Discussion",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-gilbert-dblpehxijad",
+     "as_printed": "Thomas Gilbert"
+    },
+    {
+     "id": "name:ayse-yasar",
+     "as_printed": "Ayse Yasar"
+    },
+    {
+     "id": "name:rachel-thomas-dblpddgxjjdh",
+     "as_printed": "Rachel Thomas"
+    },
+    {
+     "id": "name:mason-kortz-dblpcaxhcig",
+     "as_printed": "Mason Kortz"
+    },
+    {
+     "id": "name:frank-pasquale-dblpbcgxfbjj",
+     "as_printed": "Frank Pasquale"
+    },
+    {
+     "id": "name:jessica-forde-dblpcdjxiejg",
+     "as_printed": "Jessica Forde"
+    }
+   ]
+  },
+  {
+   "id": "perls2021:022",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "perls2021:023",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thomas-gilbert-dblpehxijad",
+     "as_printed": "Thomas Gilbert",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stuart-j-russell-dblprxsjrussell",
+     "as_printed": "Stuart J Russell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tom-o-zick",
+     "as_printed": "Tom O Zick",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aaron-snoswell",
+     "as_printed": "Aaron Snoswell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-dennis-dblpbijxajfdyb",
+     "as_printed": "Michael Dennis",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

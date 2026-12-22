@@ -1,0 +1,720 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "barl",
+  "short": "BARL",
+  "name": "Biological and Artificial Reinforcement Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/barl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "December 8-14, 2019",
+   "place": "Vancouver, Canada",
+   "web": "https://neurips.cc/Conferences/2019/Schedule?showEvent=13157",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16109",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:doina-precup-dblppxdoinaprecup",
+   "name": "Doina Precup",
+   "aliases": [],
+   "dblp": [
+    "p/DoinaPrecup"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:blake-richards-dblphaxbaifa",
+   "name": "Blake Richards",
+   "aliases": [],
+   "dblp": [
+    "70/10850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feryal-behbahani-dblpbicxeeci",
+   "name": "Feryal Behbahani",
+   "aliases": [],
+   "dblp": [
+    "182/4428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-chua-dblpdacxehbh",
+   "name": "Raymond Chua",
+   "aliases": [],
+   "dblp": [
+    "302/4717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-ponte-costa-dblpcbaxcfbc",
+   "name": "Rui Ponte Costa",
+   "aliases": [],
+   "dblp": [
+    "210/2512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yael-niv-dblpajxgbch",
+   "name": "Yael Niv",
+   "aliases": [],
+   "dblp": [
+    "09/6127"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ida-momennejad-dblpcgxbbcdc",
+   "name": "Ida Momennejad",
+   "aliases": [],
+   "dblp": [
+    "26/11232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julie-j-lee-dblpcbfxjdjd",
+   "name": "Julie J Lee",
+   "aliases": [],
+   "dblp": [
+    "215/9393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brendon-matusch-dblpcibxifge",
+   "name": "Brendon Matusch",
+   "aliases": [],
+   "dblp": [
+    "281/8564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danijar-hafner-dblpbiexiaii",
+   "name": "Danijar Hafner",
+   "aliases": [],
+   "dblp": [
+    "184/8088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jimmy-ba-dblphixjbbh",
+   "name": "Jimmy Ba",
+   "aliases": [],
+   "dblp": [
+    "78/9117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-bellemare-dblpdixefcf",
+   "name": "Marc Bellemare",
+   "aliases": [],
+   "dblp": [
+    "38/4525"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marlos-c-machado-dblpcbxbajej",
+   "name": "Marlos C. Machado",
+   "aliases": [],
+   "dblp": [
+    "21/10949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ming-bo-cai-dblpbgdxccdg",
+   "name": "Ming Bo Cai",
+   "aliases": [],
+   "dblp": [
+    "163/2236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingyu-song-dblpjjxjfef",
+   "name": "Mingyu Song",
+   "aliases": [],
+   "dblp": [
+    "99/9545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-samuel-castro-dblpafxfeff",
+   "name": "Pablo Samuel Castro",
+   "aliases": [],
+   "dblp": [
+    "05/5455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rishabh-agarwal-dblpcbaxgefd",
+   "name": "Rishabh Agarwal",
+   "aliases": [],
+   "dblp": [
+    "210/6453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:catherine-hartley-dblpcejxgifg",
+   "name": "Catherine Hartley",
+   "aliases": [],
+   "dblp": [
+    "249/6856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:claudia-clopath-dblpdhxgdii",
+   "name": "Claudia Clopath",
+   "aliases": [],
+   "dblp": [
+    "37/6388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-konidaris-dblpfgxghgc",
+   "name": "George Konidaris",
+   "aliases": [],
+   "dblp": [
+    "56/6762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ishita-dasgupta",
+   "name": "Ishita Dasgupta",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kimberly-stachenfeld-dblpebdxgcgj",
+   "name": "Kimberly Stachenfeld",
+   "aliases": [],
+   "dblp": [
+    "413/6269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sara-zannone-dblpcehxaijd",
+   "name": "Sara Zannone",
+   "aliases": [],
+   "dblp": [
+    "247/0893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shakir-mohamed-dblpadxgagd",
+   "name": "Shakir Mohamed",
+   "aliases": [],
+   "dblp": [
+    "03/6063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:grace-lindsay-dblpdffxagdb",
+   "name": "Grace Lindsay",
+   "aliases": [],
+   "dblp": [
+    "355/0631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-dayan-dblpccxfcc",
+   "name": "Peter Dayan",
+   "aliases": [],
+   "dblp": [
+    "22/522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "barl2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "barl2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:raymond-chua-dblpdacxehbh",
+     "as_printed": "Raymond Chua",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sara-zannone-dblpcehxaijd",
+     "as_printed": "Sara Zannone",
+     "role": "organizer"
+    },
+    {
+     "id": "name:feryal-behbahani-dblpbicxeeci",
+     "as_printed": "Feryal Behbahani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rui-ponte-costa-dblpcbaxcfbc",
+     "as_printed": "Rui Ponte Costa",
+     "role": "organizer"
+    },
+    {
+     "id": "name:claudia-clopath-dblpdhxgdii",
+     "as_printed": "Claudia Clopath",
+     "role": "organizer"
+    },
+    {
+     "id": "name:blake-richards-dblphaxbaifa",
+     "as_printed": "Blake Richards",
+     "role": "organizer"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Organizers Opening Remarks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raymond-chua-dblpdacxehbh",
+     "as_printed": "Raymond Chua"
+    },
+    {
+     "id": "name:feryal-behbahani-dblpbicxeeci",
+     "as_printed": "Feryal Behbahani"
+    },
+    {
+     "id": "name:julie-j-lee-dblpcbfxjdjd",
+     "as_printed": "Julie J Lee"
+    },
+    {
+     "id": "name:ida-momennejad-dblpcgxbbcdc",
+     "as_printed": "Ida Momennejad"
+    },
+    {
+     "id": "name:rui-ponte-costa-dblpcbaxcfbc",
+     "as_printed": "Rui Ponte Costa"
+    },
+    {
+     "id": "name:blake-richards-dblphaxbaifa",
+     "as_printed": "Blake Richards"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Learning multi-dimensional rules with probabilistic feedback via value-based serial hypothesis testing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mingyu-song-dblpjjxjfef",
+     "as_printed": "Mingyu Song"
+    },
+    {
+     "id": "name:ming-bo-cai-dblpbgdxccdg",
+     "as_printed": "Ming Bo Cai"
+    },
+    {
+     "id": "name:yael-niv-dblpajxgbch",
+     "as_printed": "Yael Niv"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Evaluating Agents Without Rewards",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brendon-matusch-dblpcibxifge",
+     "as_printed": "Brendon Matusch"
+    },
+    {
+     "id": "name:danijar-hafner-dblpbiexiaii",
+     "as_printed": "Danijar Hafner"
+    },
+    {
+     "id": "name:jimmy-ba-dblphixjbbh",
+     "as_printed": "Jimmy Ba"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Contrastive Behavioral Similarity Embeddings for Generalization in Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rishabh-agarwal-dblpcbaxgefd",
+     "as_printed": "Rishabh Agarwal"
+    },
+    {
+     "id": "name:marlos-c-machado-dblpcbxbajej",
+     "as_printed": "Marlos C. Machado"
+    },
+    {
+     "id": "name:pablo-samuel-castro-dblpafxfeff",
+     "as_printed": "Pablo Samuel Castro"
+    },
+    {
+     "id": "name:marc-bellemare-dblpdixefcf",
+     "as_printed": "Marc Bellemare"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "barl2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Pain and Machine Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shakir-mohamed-dblpadxgagd",
+     "as_printed": "Shakir Mohamed"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Continual learning with different timescales",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:claudia-clopath-dblpdhxgdii",
+     "as_printed": "Claudia Clopath"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:007",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Kim Stachenfeld : Structure Learning and the Hippocampal-Entorhinal Circuit",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kimberly-stachenfeld-dblpebdxgcgj",
+     "as_printed": "Kimberly Stachenfeld"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:008",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Signal to Symbol (via Skills)",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:george-konidaris-dblpfgxghgc",
+     "as_printed": "George Konidaris"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:009",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Embedding structure in data: Progress and challenges for the meta-learning approach",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ishita-dasgupta",
+     "as_printed": "Ishita Dasgupta"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:010",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Developmental tuning of action selection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:catherine-hartley-dblpcejxgifg",
+     "as_printed": "Catherine Hartley"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:011",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Latent causes, prediction errors and the organization of memory",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yael-niv-dblpajxgbch",
+     "as_printed": "Yael Niv"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:012",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel Discussions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:grace-lindsay-dblpdffxagdb",
+     "as_printed": "Grace Lindsay"
+    },
+    {
+     "id": "name:george-konidaris-dblpfgxghgc",
+     "as_printed": "George Konidaris"
+    },
+    {
+     "id": "name:shakir-mohamed-dblpadxgagd",
+     "as_printed": "Shakir Mohamed"
+    },
+    {
+     "id": "name:kimberly-stachenfeld-dblpebdxgcgj",
+     "as_printed": "Kimberly Stachenfeld"
+    },
+    {
+     "id": "name:peter-dayan-dblpccxfcc",
+     "as_printed": "Peter Dayan"
+    },
+    {
+     "id": "name:yael-niv-dblpajxgbch",
+     "as_printed": "Yael Niv"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup"
+    },
+    {
+     "id": "name:catherine-hartley-dblpcejxgifg",
+     "as_printed": "Catherine Hartley"
+    },
+    {
+     "id": "name:ishita-dasgupta",
+     "as_printed": "Ishita Dasgupta"
+    }
+   ]
+  },
+  {
+   "id": "barl2020:013",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "barl2020:014",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:raymond-chua-dblpdacxehbh",
+     "as_printed": "Raymond Chua",
+     "role": "organizer"
+    },
+    {
+     "id": "name:feryal-behbahani-dblpbicxeeci",
+     "as_printed": "Feryal Behbahani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julie-j-lee-dblpcbfxjdjd",
+     "as_printed": "Julie J Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sara-zannone-dblpcehxaijd",
+     "as_printed": "Sara Zannone",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rui-ponte-costa-dblpcbaxcfbc",
+     "as_printed": "Rui Ponte Costa",
+     "role": "organizer"
+    },
+    {
+     "id": "name:blake-richards-dblphaxbaifa",
+     "as_printed": "Blake Richards",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ida-momennejad-dblpcgxbbcdc",
+     "as_printed": "Ida Momennejad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "rwrl",
+  "short": "RWRL",
+  "name": "The Challenges of Real World Reinforcement Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/rwrl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16157",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:anca-dragan-dblpdbxjjgj",
+   "name": "Anca Dragan",
+   "aliases": [],
+   "dblp": [
+    "31/9969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:angela-schoellig-dblpaixbbfaf",
+   "name": "Angela Schoellig",
+   "aliases": [],
+   "dblp": [
+    "08/11505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anusha-nagabandi-dblpbdexdgag",
+   "name": "Anusha Nagabandi",
+   "aliases": [],
+   "dblp": [
+    "134/3606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aviv-tamar-dblpejxbagcc",
+   "name": "Aviv Tamar",
+   "aliases": [],
+   "dblp": [
+    "49/10622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-mankowitz-dblpbgexgcch",
+   "name": "Daniel Mankowitz",
+   "aliases": [],
+   "dblp": [
+    "164/6227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:doina-precup-dblppxdoinaprecup",
+   "name": "Doina Precup",
+   "aliases": [],
+   "dblp": [
+    "p/DoinaPrecup"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emma-brunskill-dblpchxbchh",
+   "name": "Emma Brunskill",
+   "aliases": [],
+   "dblp": [
+    "27/1277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabriel-dulac-arnold-dblpfixjefh",
+   "name": "Gabriel Dulac-Arnold",
+   "aliases": [],
+   "dblp": [
+    "58/9457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jost-tobias-springenberg-dblpbbgxgfbh",
+   "name": "Jost Tobias Springenberg",
+   "aliases": [],
+   "dblp": [
+    "116/6517"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:omer-gottesman-dblpcbhxeddi",
+   "name": "Omer Gottesman",
+   "aliases": [],
+   "dblp": [
+    "217/4338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shie-mannor-dblpcaxbggj",
+   "name": "Shie Mannor",
+   "aliases": [],
+   "dblp": [
+    "20/1669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-dietterich-dblpdjexhbdg",
+   "name": "Thomas Dietterich",
+   "aliases": [],
+   "dblp": [
+    "394/7136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:timothy-a-mann-dblpcbhxddcc",
+   "name": "Timothy A Mann",
+   "aliases": [],
+   "dblp": [
+    "217/3322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:franziska-meier-dblpidxbidg",
+   "name": "Franziska Meier",
+   "aliases": [],
+   "dblp": [
+    "83/1836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "rwrl2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rwrl2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aviv-tamar-dblpejxbagcc",
+     "as_printed": "Aviv Tamar"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:emma-brunskill-dblpchxbchh",
+     "as_printed": "Emma Brunskill"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jost-tobias-springenberg-dblpbbgxgfbh",
+     "as_printed": "Jost Tobias Springenberg"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Tom Diettrich",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-dietterich-dblpdjexhbdg",
+     "as_printed": "Thomas Dietterich"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:angela-schoellig-dblpaixbbfaf",
+     "as_printed": "Angela Schoellig"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anca-dragan-dblpdbxjjgj",
+     "as_printed": "Anca Dragan"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Mini-panel discussion 1 - Bridging the gap between theory and practice",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aviv-tamar-dblpejxbagcc",
+     "as_printed": "Aviv Tamar"
+    },
+    {
+     "id": "name:emma-brunskill-dblpchxbchh",
+     "as_printed": "Emma Brunskill"
+    },
+    {
+     "id": "name:jost-tobias-springenberg-dblpbbgxgfbh",
+     "as_printed": "Jost Tobias Springenberg"
+    },
+    {
+     "id": "name:omer-gottesman-dblpcbhxeddi",
+     "as_printed": "Omer Gottesman"
+    },
+    {
+     "id": "name:daniel-mankowitz-dblpbgexgcch",
+     "as_printed": "Daniel Mankowitz"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Mini-panel discussion 2 - Real World RL: An industry perspective",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:franziska-meier-dblpidxbidg",
+     "as_printed": "Franziska Meier"
+    },
+    {
+     "id": "name:gabriel-dulac-arnold-dblpfixjefh",
+     "as_printed": "Gabriel Dulac-Arnold"
+    },
+    {
+     "id": "name:shie-mannor-dblpcaxbggj",
+     "as_printed": "Shie Mannor"
+    },
+    {
+     "id": "name:timothy-a-mann-dblpcbhxddcc",
+     "as_printed": "Timothy A Mann"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Mini-panel discussion 3 - Prioritizing Real World RL Challenges",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    },
+    {
+     "id": "name:thomas-dietterich-dblpdjexhbdg",
+     "as_printed": "Thomas Dietterich"
+    },
+    {
+     "id": "name:angela-schoellig-dblpaixbbfaf",
+     "as_printed": "Angela Schoellig"
+    },
+    {
+     "id": "name:anca-dragan-dblpdbxjjgj",
+     "as_printed": "Anca Dragan"
+    },
+    {
+     "id": "name:anusha-nagabandi-dblpbdexdgag",
+     "as_printed": "Anusha Nagabandi"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup"
+    }
+   ]
+  },
+  {
+   "id": "rwrl2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rwrl2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:daniel-mankowitz-dblpbgexgcch",
+     "as_printed": "Daniel Mankowitz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gabriel-dulac-arnold-dblpfixjefh",
+     "as_printed": "Gabriel Dulac-Arnold",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shie-mannor-dblpcaxbggj",
+     "as_printed": "Shie Mannor",
+     "role": "organizer"
+    },
+    {
+     "id": "name:omer-gottesman-dblpcbhxeddi",
+     "as_printed": "Omer Gottesman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anusha-nagabandi-dblpbdexdgag",
+     "as_printed": "Anusha Nagabandi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup",
+     "role": "organizer"
+    },
+    {
+     "id": "name:timothy-a-mann-dblpcbhxddcc",
+     "as_printed": "Timothy A Mann",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

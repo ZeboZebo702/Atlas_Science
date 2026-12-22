@@ -29,6 +29,8 @@ PETAL = 0.5        # a conference with common workshops is about this wide, comp
 SLIM = 0.36        # ... and not thinner than this
 BOW = 0.13         # a straight side of an outline is bent outwards by this share of its length
 CURVE = 20         # an outline is made smooth by averaging it with itself turned by up to this many degrees
+BULGE = 0.72       # the outline of a conference without common workshops comes in to at least this share of its radius ...
+ROUND = 0.93       # ... and is a circle when it would come in to no less than this
 SLIT = 110         # the gap between two conferences with a common workshop
 AWAY = 900         # ... and between two others of the same group
 GAP = 140          # empty space between two conferences without common workshops (besides the glow)
@@ -73,6 +75,34 @@ def core_shape(pts):
     return [round(math.degrees(a) % 360, 1), round(float(wide), 3), round(min(EGG, 0.05 + 0.2 * abs(lean)), 3)]
 
 
+def free_shape(pts):
+    """The outline of a new conference without common workshops (the owner's rule of 2026-12-22: the map looks best when
+    some galaxies are round, some oval, some roundish with several bulges). It follows the people of its biggest group
+    `pts` [(x, y)]: how far they reach in each direction, made smooth. A group that reaches equally far everywhere
+    gives a circle, a long one an oval, one with several lumps a round shape with several bulges.
+    Returns how far it reaches in STEPS even directions, 1 = the furthest."""
+    P = np.array(sorted(pts), dtype=float)
+    if len(P) < 50:                         # too few people to see a shape
+        return [1.0] * STEPS
+    P = P - np.median(P, 0)
+    d, a = np.hypot(P[:, 0], P[:, 1]), np.arctan2(P[:, 1], P[:, 0])
+    t = 2 * math.pi * np.arange(STEPS) / STEPS
+    far = np.empty(STEPS)
+    for k in range(STEPS):                  # the people within 20 degrees of this direction; without the far ends
+        near = np.abs((a - t[k] + math.pi) % (2 * math.pi) - math.pi) < math.radians(20)
+        far[k] = np.quantile(d[near], 0.85) if near.sum() > 4 else np.nan
+    far = np.where(np.isnan(far), np.nanmedian(far), far)
+    wave = np.fft.rfft(far)
+    wave[1] = 0                             # (only a shift)
+    wave[5:] = 0                            # up to four bulges, no small dents
+    far = np.fft.irfft(wave, STEPS)
+    far = far / far.max()
+    if far.min() > ROUND:
+        return [1.0] * STEPS
+    deep = min(2 * (1 - far.min()), 1 - BULGE)      # drawn twice as deep, to be seen from afar, but not too deep
+    return [round(float(1 - (1 - v) * deep / (1 - far.min())), 3) for v in far]
+
+
 def oval(core, steps=STEPS):
     """The outline of an egg `core` (see core_shape): how far it reaches in `steps` even directions, 1 = the furthest."""
     a, wide, egg = math.radians(core[0]), core[1], core[2]
@@ -115,10 +145,10 @@ def curved(P):
     return np.stack([reach * np.cos(a) - slope * np.sin(a), reach * np.sin(a) + slope * np.cos(a)], 1)
 
 
-def stretched(core, g, shops):
-    """The outline of the galaxy g with the inner part `core`, reaching its full radius towards each workshop of
+def stretched(core, g, shops, free=None):
+    """The outline of the galaxy g with the inner part `core` (or with the outline `free`, see free_shape), reaching its full radius towards each workshop of
     `shops`: like a drop, never with a dent. Returns (the outline, the direction in degrees)."""
-    far, tips = oval(core), []
+    far, tips = oval(core) if free is None else np.array(free, dtype=float), []
     for w in shops:
         dx, dy = w["x"] - g["x"], w["y"] - g["y"]
         a, half = math.atan2(dy, dx), math.asin(min(1.0, w["r"] / max(math.hypot(dx, dy), 1e-9))) + 0.03
@@ -343,6 +373,7 @@ def arrange(bodies, frame=1.6, starts=40):
     bodies: name -> {"discs": [(x, y, r), ...], "turns": may it turn, "hold": how much it wants to stay}; the bodies
     with "new" have changed: when there is a place for them without moving anything else, only they move. Example:
     CVPR grew when its 312 workshops came, and moved away from the others; they stayed where they were.
+    A body with "far" looks for its place on the whole map, not only near where it is now (a group with a new conference).
     Returns {name: (centre x, centre y, dx, dy, turn in radians)}: turn around the centre, then move by (dx, dy)."""
     names = sorted(bodies)
     n = len(names)
@@ -356,6 +387,8 @@ def arrange(bodies, frame=1.6, starts=40):
     I, J = I[keep], J[keep]
 
     new = np.array([bool(bodies[b].get("new")) for b in names])
+    # how far from its place a body starts to look for a better one
+    reach = [float(max(np.ptp(M[:, 0]), np.ptp(M[:, 1]))) / 2 if bodies[b].get("far") else 3 for b in names]
 
     def cost(z, free=1.0):
         Z = z.reshape(-1, n, 3) * free
@@ -372,7 +405,7 @@ def arrange(bodies, frame=1.6, starts=40):
         rng, z = random.Random(seed), np.zeros((n, 3))
         for i in range(n):
             if seed:
-                z[i] = [rng.gauss(0, 3), rng.gauss(0, 3), rng.uniform(-math.pi, math.pi) if turns[i] else 0.0]
+                z[i] = [rng.gauss(0, reach[i]), rng.gauss(0, reach[i]), rng.uniform(-math.pi, math.pi) if turns[i] else 0.0]
         return z.ravel()
     z = None
     if new.any() and not new.all():

@@ -1,0 +1,959 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "kr2ml",
+  "short": "KR2ML",
+  "name": "Knowledge Representation and Reasoning Meets Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/kr2ml/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "December 8-14, 2019",
+   "place": "Vancouver, Canada",
+   "web": "https://neurips.cc/Conferences/2019/Schedule?showEvent=13169",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16122",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:feiyang-niu-dblpchjxdcfe",
+   "name": "Feiyang Niu",
+   "aliases": [],
+   "dblp": [
+    "279/3254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:govindarajan-thattai-dblpghxjceh",
+   "name": "Govindarajan Thattai",
+   "aliases": [],
+   "dblp": [
+    "67/9247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-stoica-dblpbcxdef",
+   "name": "George Stoica",
+   "aliases": [],
+   "dblp": [
+    "12/345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kartik-talamadupula-dblpjjxcejh",
+   "name": "Kartik Talamadupula",
+   "aliases": [],
+   "dblp": [
+    "99/2497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:veronika-thost-dblpbdcxdihe",
+   "name": "Veronika Thost",
+   "aliases": [],
+   "dblp": [
+    "132/3874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:agnieszka-dobrowolska-dblpdbfxdccb",
+   "name": "Agnieszka Dobrowolska",
+   "aliases": [],
+   "dblp": [
+    "315/3221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-rader",
+   "name": "Alexander Rader",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chenwei-zhang-dblpbddxdcah",
+   "name": "Chenwei Zhang",
+   "aliases": [],
+   "dblp": [
+    "133/3207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christian-muise-dblphaxbigc",
+   "name": "Christian Muise",
+   "aliases": [],
+   "dblp": [
+    "70/1862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christopher-re-dblprxchristopherre",
+   "name": "Christopher Ré",
+   "aliases": [],
+   "dblp": [
+    "r/ChristopherRe"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-kahneman-dblpdfjxfifa",
+   "name": "Daniel Kahneman",
+   "aliases": [],
+   "dblp": [
+    "359/5850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:francesca-rossi",
+   "name": "Francesca Rossi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gary-marcus-dblpbgexfjbj",
+   "name": "Gary Marcus",
+   "aliases": [],
+   "dblp": [
+    "164/5919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:heng-ji-dblpgbxceaiyb",
+   "name": "Heng Ji",
+   "aliases": [],
+   "dblp": [
+    "61/2408-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:henry-kautz-dblpedhxijce",
+   "name": "Henry Kautz",
+   "aliases": [],
+   "dblp": [
+    "437/8924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hongyu-ren-dblpdaxbaiif",
+   "name": "Hongyu Ren",
+   "aliases": [],
+   "dblp": [
+    "30/10885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiajun-wu",
+   "name": "Jiajun Wu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+   "name": "Josh Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "t/JoshuaBTenenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jun-yan",
+   "name": "Jun Yan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jupinder-parmar-dblpchixcfbd",
+   "name": "Jupinder Parmar",
+   "aliases": [],
+   "dblp": [
+    "278/2513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leon-illanes-dblpbddxbjbi",
+   "name": "León Illanes",
+   "aliases": [],
+   "dblp": [
+    "133/1918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lu-zhang",
+   "name": "Lu Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luca-biggio-dblpchjxcddd",
+   "name": "Luca Biggio",
+   "aliases": [],
+   "dblp": [
+    "279/2333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luis-lamb-dblplxlclamb",
+   "name": "Luis Lamb",
+   "aliases": [],
+   "dblp": [
+    "l/LCLamb"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maayan-shvo-dblpcbhxjhcc",
+   "name": "Maayan Shvo",
+   "aliases": [],
+   "dblp": [
+    "217/9722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:neev-parikh-dblpcjdxjfed",
+   "name": "Neev Parikh",
+   "aliases": [],
+   "dblp": [
+    "293/9543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oren-etzioni-dblpexoetzioni",
+   "name": "Oren Etzioni",
+   "aliases": [],
+   "dblp": [
+    "e/OEtzioni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:osama-rama",
+   "name": "Osama Rama",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pashootan-vaezipoor-dblpfaxbacgd",
+   "name": "Pashootan Vaezipoor",
+   "aliases": [],
+   "dblp": [
+    "50/10263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:phillip-christoffersen",
+   "name": "Phillip Christoffersen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sameer-singh-dblpbdxdfgiyb",
+   "name": "Sameer Singh",
+   "aliases": [],
+   "dblp": [
+    "13/3568-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sheila-mcilraith-dblpggxdccb",
+   "name": "Sheila McIlraith",
+   "aliases": [],
+   "dblp": [
+    "66/3221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srivamshi-pittala-dblpbhaxhdjj",
+   "name": "Srivamshi Pittala",
+   "aliases": [],
+   "dblp": [
+    "170/7399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:subbarao-kambhampati-dblpkxskambhampati",
+   "name": "Subbarao Kambhampati",
+   "aliases": [],
+   "dblp": [
+    "k/SKambhampati"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tara-safavi-dblpbjcxbfif",
+   "name": "Tara Safavi",
+   "aliases": [],
+   "dblp": [
+    "192/1585"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:victor-kolev-dblpchjxddhi",
+   "name": "Victor Kolev",
+   "aliases": [],
+   "dblp": [
+    "279/3378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:victoria-lin-dblpcbfxfcge",
+   "name": "Victoria Lin",
+   "aliases": [],
+   "dblp": [
+    "215/5264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vivek-srikumar-dblpdhxee",
+   "name": "Vivek Srikumar",
+   "aliases": [],
+   "dblp": [
+    "37/44"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiang-ren",
+   "name": "Xiang Ren",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "kr2ml2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "kr2ml2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:veronika-thost-dblpbdcxdihe",
+     "as_printed": "Veronika Thost",
+     "role": "organizer"
+    },
+    {
+     "id": "name:christian-muise-dblphaxbigc",
+     "as_printed": "Christian Muise",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kartik-talamadupula-dblpjjxcejh",
+     "as_printed": "Kartik Talamadupula",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sameer-singh-dblpbdxdfgiyb",
+     "as_printed": "Sameer Singh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:christopher-re-dblprxchristopherre",
+     "as_printed": "Christopher Ré",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Talk",
+   "session": "",
+   "people": [
+    {
+     "id": "name:feiyang-niu-dblpchjxdcfe",
+     "as_printed": "Feiyang Niu"
+    },
+    {
+     "id": "name:govindarajan-thattai-dblpghxjceh",
+     "as_printed": "Govindarajan Thattai"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "kr2ml2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Contributed Talk #2-v2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:leon-illanes-dblpbddxbjbi",
+     "as_printed": "León Illanes"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hongyu-ren-dblpdaxbaiif",
+     "as_printed": "Hongyu Ren"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:xiang-ren",
+     "as_printed": "Xiang Ren"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:srivamshi-pittala-dblpbhaxhdjj",
+     "as_printed": "Srivamshi Pittala"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lu-zhang",
+     "as_printed": "Lu Zhang"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:007",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:osama-rama",
+     "as_printed": "Osama Rama"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:008",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sheila-mcilraith-dblpggxdccb",
+     "as_printed": "Sheila McIlraith"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:009",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:neev-parikh-dblpcjdxjfed",
+     "as_printed": "Neev Parikh"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:010",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:phillip-christoffersen",
+     "as_printed": "Phillip Christoffersen"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:011",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tara-safavi-dblpbjcxbfif",
+     "as_printed": "Tara Safavi"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:012",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jun-yan",
+     "as_printed": "Jun Yan"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:013",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alexander-rader",
+     "as_printed": "Alexander Rader"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:014",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:luca-biggio-dblpchjxcddd",
+     "as_printed": "Luca Biggio"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:015",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jupinder-parmar-dblpchixcfbd",
+     "as_printed": "Jupinder Parmar"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:016",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:george-stoica-dblpbcxdef",
+     "as_printed": "George Stoica"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:017",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:george-stoica-dblpbcxdef",
+     "as_printed": "George Stoica"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:018",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:victor-kolev-dblpchjxddhi",
+     "as_printed": "Victor Kolev"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:019",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pashootan-vaezipoor-dblpfaxbacgd",
+     "as_printed": "Pashootan Vaezipoor"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:020",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:agnieszka-dobrowolska-dblpdbfxdccb",
+     "as_printed": "Agnieszka Dobrowolska"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:021",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:maayan-shvo-dblpcbhxjhcc",
+     "as_printed": "Maayan Shvo"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:022",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel #1",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio"
+    },
+    {
+     "id": "name:daniel-kahneman-dblpdfjxfifa",
+     "as_printed": "Daniel Kahneman"
+    },
+    {
+     "id": "name:henry-kautz-dblpedhxijce",
+     "as_printed": "Henry Kautz"
+    },
+    {
+     "id": "name:luis-lamb-dblplxlclamb",
+     "as_printed": "Luis Lamb"
+    },
+    {
+     "id": "name:gary-marcus-dblpbgexfjbj",
+     "as_printed": "Gary Marcus"
+    },
+    {
+     "id": "name:francesca-rossi",
+     "as_printed": "Francesca Rossi"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:023",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel #2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:oren-etzioni-dblpexoetzioni",
+     "as_printed": "Oren Etzioni"
+    },
+    {
+     "id": "name:heng-ji-dblpgbxceaiyb",
+     "as_printed": "Heng Ji"
+    },
+    {
+     "id": "name:subbarao-kambhampati-dblpkxskambhampati",
+     "as_printed": "Subbarao Kambhampati"
+    },
+    {
+     "id": "name:victoria-lin-dblpcbfxfcge",
+     "as_printed": "Victoria Lin"
+    },
+    {
+     "id": "name:jiajun-wu",
+     "as_printed": "Jiajun Wu"
+    }
+   ]
+  },
+  {
+   "id": "kr2ml2020:024",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "kr2ml2020:025",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:veronika-thost-dblpbdcxdihe",
+     "as_printed": "Veronika Thost",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kartik-talamadupula-dblpjjxcejh",
+     "as_printed": "Kartik Talamadupula",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vivek-srikumar-dblpdhxee",
+     "as_printed": "Vivek Srikumar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chenwei-zhang-dblpbddxdcah",
+     "as_printed": "Chenwei Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Josh Tenenbaum",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

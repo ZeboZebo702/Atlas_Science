@@ -1,0 +1,792 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "metacog",
+  "short": "Metacognition",
+  "name": "Metacognition in the Age of AI: Challenges and Opportunities",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/metacog/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21845",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:francesca-rossi-dblprxfrancescarossi",
+   "name": "Francesca Rossi",
+   "aliases": [],
+   "dblp": [
+    "r/FrancescaRossi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ingmar-posner-dblpfjxfec",
+   "name": "Ingmar Posner",
+   "aliases": [],
+   "dblp": [
+    "59/542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steve-fleming-dblpeacxajhc",
+   "name": "Steve Fleming",
+   "aliases": [],
+   "dblp": [
+    "402/0972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hakwan-lau",
+   "name": "Hakwan Lau",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taylor-webb-dblpbidxgbee",
+   "name": "Taylor Webb",
+   "aliases": [],
+   "dblp": [
+    "183/6144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:falk-lieder-dblpbcgxbhbe",
+   "name": "Falk Lieder",
+   "aliases": [],
+   "dblp": [
+    "126/1714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felipe-de-brigard-dblpbeaxffcd",
+   "name": "Felipe De Brigard",
+   "aliases": [],
+   "dblp": [
+    "140/5523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-pearson-dblpcgxeffh",
+   "name": "John Pearson",
+   "aliases": [],
+   "dblp": [
+    "26/4557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-o-neill-dblpdcxgbhi",
+   "name": "Kevin O'Neill",
+   "aliases": [],
+   "dblp": [
+    "32/6178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-henne-dblpcejxgjhh",
+   "name": "Paul Henne",
+   "aliases": [],
+   "dblp": [
+    "249/6977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruiqi-he-dblpdbaxbhgc",
+   "name": "Ruiqi He",
+   "aliases": [],
+   "dblp": [
+    "310/1762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rylan-schaeffer-dblpciaxbdeb",
+   "name": "Rylan Schaeffer",
+   "aliases": [],
+   "dblp": [
+    "280/1341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yash-raj-jain-dblpcejxgjce",
+   "name": "Yash Raj Jain",
+   "aliases": [],
+   "dblp": [
+    "249/6924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-scholkopf-dblpjhxbbj",
+   "name": "Bernhard Schölkopf",
+   "aliases": [],
+   "dblp": [
+    "97/119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+   "name": "Jürgen Schmidhuber",
+   "aliases": [],
+   "dblp": [
+    "s/JurgenSchmidhuber"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lior-horesh-dblpbexbadie",
+   "name": "Lior Horesh",
+   "aliases": [],
+   "dblp": [
+    "14/10384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marianna-ganapini",
+   "name": "Marianna Ganapini",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:megan-peters-dblpecfxjche",
+   "name": "Megan Peters",
+   "aliases": [],
+   "dblp": [
+    "425/9274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oiwi-parker-jones-dblpcaexcdig",
+   "name": "Oiwi Parker Jones",
+   "aliases": [],
+   "dblp": [
+    "204/2386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rohan-paul-dblpjcxhdje",
+   "name": "Rohan Paul",
+   "aliases": [],
+   "dblp": [
+    "92/7394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:susan-l-epstein-dblphjxedfd",
+   "name": "Susan L Epstein",
+   "aliases": [],
+   "dblp": [
+    "79/4353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrea-loreggia-dblpbchxhddc",
+   "name": "Andrea Loreggia",
+   "aliases": [],
+   "dblp": [
+    "127/7332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:biplav-srivastava-dblpddxeebb",
+   "name": "Biplav Srivastava",
+   "aliases": [],
+   "dblp": [
+    "33/4411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ezgi-korkmaz-dblpdaaxhida",
+   "name": "Ezgi Korkmaz",
+   "aliases": [],
+   "dblp": [
+    "300/7830"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frederic-becker-dblpcggxbdcf",
+   "name": "Frederic Becker",
+   "aliases": [],
+   "dblp": [
+    "266/1325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiangying-zhou-dblpdjxbiaa",
+   "name": "Jiangying Zhou",
+   "aliases": [],
+   "dblp": [
+    "39/1800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lucina-uddin",
+   "name": "Lucina Uddin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nick-roy-dblpbjixfeij",
+   "name": "Nick Roy",
+   "aliases": [],
+   "dblp": [
+    "198/5489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pierluca-d-oro-dblpceixidcg",
+   "name": "Pierluca D'Oro",
+   "aliases": [],
+   "dblp": [
+    "248/8326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:simona-ghetti-dblpbfcxbcbg",
+   "name": "Simona Ghetti",
+   "aliases": [],
+   "dblp": [
+    "152/1216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "metacog2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Introduction to the Workshop on Metacognition in the Age of AI: Challenges and Opportunities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ingmar-posner-dblpfjxfec",
+     "as_printed": "Ingmar Posner"
+    },
+    {
+     "id": "name:steve-fleming-dblpeacxajhc",
+     "as_printed": "Steve Fleming"
+    },
+    {
+     "id": "name:francesca-rossi-dblprxfrancescarossi",
+     "as_printed": "Francesca Rossi"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Performance-Optimized Neural Networks as an Explanatory Framework for Decision Confidence",
+   "session": "",
+   "people": [
+    {
+     "id": "name:taylor-webb-dblpbidxgbee",
+     "as_printed": "Taylor Webb"
+    },
+    {
+     "id": "name:hakwan-lau",
+     "as_printed": "Hakwan Lau"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "An Algorithmic Theory of Metacognition in Minds and Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rylan-schaeffer-dblpciaxbdeb",
+     "as_printed": "Rylan Schaeffer"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Have I done enough planning or should I plan more?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ruiqi-he-dblpdbaxbhgc",
+     "as_printed": "Ruiqi He"
+    },
+    {
+     "id": "name:yash-raj-jain-dblpcejxgjce",
+     "as_printed": "Yash Raj Jain"
+    },
+    {
+     "id": "name:falk-lieder-dblpbcgxbhbe",
+     "as_printed": "Falk Lieder"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Measuring and Modeling Confidence in Human Causal Judgment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-o-neill-dblpdcxgbhi",
+     "as_printed": "Kevin O'Neill"
+    },
+    {
+     "id": "name:paul-henne-dblpcejxgjhh",
+     "as_printed": "Paul Henne"
+    },
+    {
+     "id": "name:john-pearson-dblpcgxeffh",
+     "as_printed": "John Pearson"
+    },
+    {
+     "id": "name:felipe-de-brigard-dblpbeaxffcd",
+     "as_printed": "Felipe De Brigard"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "metacog2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "How does a brain compute confidence?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:megan-peters-dblpecfxjche",
+     "as_printed": "Megan Peters"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Credit Assignment & Meta-Learning in a Single Lifelong Trial",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+     "as_printed": "Jürgen Schmidhuber"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Freespace Supports Metacognition for Navigation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:susan-l-epstein-dblphjxedfd",
+     "as_printed": "Susan L Epstein"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Desiderata and ML Research Programme for Higher-Level Cognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Causal World Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bernhard-scholkopf-dblpjhxbbj",
+     "as_printed": "Bernhard Schölkopf"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Promoting Metacognitive Learning through Systematic Reflection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:frederic-becker-dblpcggxbdcf",
+     "as_printed": "Frederic Becker"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Meta Dynamic Programming",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pierluca-d-oro-dblpceixidcg",
+     "as_printed": "Pierluca D'Oro"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Non-Robust Feature Mapping in Deep Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ezgi-korkmaz-dblpdaaxhida",
+     "as_printed": "Ezgi Korkmaz"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Thinking Fast and Slow in AI: The Role of Metacognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marianna-ganapini",
+     "as_printed": "Marianna Ganapini"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Panel Discussion 1",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:megan-peters-dblpecfxjche",
+     "as_printed": "Megan Peters"
+    },
+    {
+     "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+     "as_printed": "Jürgen Schmidhuber"
+    },
+    {
+     "id": "name:simona-ghetti-dblpbfcxbcbg",
+     "as_printed": "Simona Ghetti"
+    },
+    {
+     "id": "name:nick-roy-dblpbjixfeij",
+     "as_printed": "Nick Roy"
+    },
+    {
+     "id": "name:oiwi-parker-jones-dblpcaexcdig",
+     "as_printed": "Oiwi Parker Jones"
+    },
+    {
+     "id": "name:ingmar-posner-dblpfjxfec",
+     "as_printed": "Ingmar Posner"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Panel Discussion 2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:susan-l-epstein-dblphjxedfd",
+     "as_printed": "Susan L Epstein"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio"
+    },
+    {
+     "id": "name:lucina-uddin",
+     "as_printed": "Lucina Uddin"
+    },
+    {
+     "id": "name:rohan-paul-dblpjcxhdje",
+     "as_printed": "Rohan Paul"
+    },
+    {
+     "id": "name:steve-fleming-dblpeacxajhc",
+     "as_printed": "Steve Fleming"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Panel Discussion 3",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:taylor-webb-dblpbidxgbee",
+     "as_printed": "Taylor Webb"
+    },
+    {
+     "id": "name:hakwan-lau",
+     "as_printed": "Hakwan Lau"
+    },
+    {
+     "id": "name:bernhard-scholkopf-dblpjhxbbj",
+     "as_printed": "Bernhard Schölkopf"
+    },
+    {
+     "id": "name:jiangying-zhou-dblpdjxbiaa",
+     "as_printed": "Jiangying Zhou"
+    },
+    {
+     "id": "name:lior-horesh-dblpbexbadie",
+     "as_printed": "Lior Horesh"
+    },
+    {
+     "id": "name:francesca-rossi-dblprxfrancescarossi",
+     "as_printed": "Francesca Rossi"
+    }
+   ]
+  },
+  {
+   "id": "metacog2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "metacog2021:019",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ingmar-posner-dblpfjxfec",
+     "as_printed": "Ingmar Posner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francesca-rossi-dblprxfrancescarossi",
+     "as_printed": "Francesca Rossi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lior-horesh-dblpbexbadie",
+     "as_printed": "Lior Horesh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:steve-fleming-dblpeacxajhc",
+     "as_printed": "Steve Fleming",
+     "role": "organizer"
+    },
+    {
+     "id": "name:oiwi-parker-jones-dblpcaexcdig",
+     "as_printed": "Oiwi Parker Jones",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rohan-paul-dblpjcxhdje",
+     "as_printed": "Rohan Paul",
+     "role": "organizer"
+    },
+    {
+     "id": "name:biplav-srivastava-dblpddxeebb",
+     "as_printed": "Biplav Srivastava",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrea-loreggia-dblpbchxhddc",
+     "as_printed": "Andrea Loreggia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marianna-ganapini",
+     "as_printed": "Marianna Ganapini",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

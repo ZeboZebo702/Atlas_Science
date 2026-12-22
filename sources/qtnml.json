@@ -1,0 +1,2657 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "qtnml",
+  "short": "QTNML",
+  "name": "Workshop on Quantum Tensor Networks in Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/qtnml/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16127",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2021,
+   "dates": "December 6-14, 2021",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2021/workshop/21838",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:xiao-yang-liu-dblpbcfxjiej",
+   "name": "Xiao-Yang Liu",
+   "aliases": [],
+   "dblp": [
+    "125/9849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qibin-zhao-dblpbdxbbjd",
+   "name": "Qibin Zhao",
+   "aliases": [],
+   "dblp": [
+    "13/1193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-rabusseau-dblpbedxhdch",
+   "name": "Guillaume Rabusseau",
+   "aliases": [],
+   "dblp": [
+    "143/7327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anwar-walid-dblphfxgeeg",
+   "name": "Anwar Walid",
+   "aliases": [],
+   "dblp": [
+    "75/6446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danilo-mandic-dblpebxgaac",
+   "name": "Danilo Mandic",
+   "aliases": [],
+   "dblp": [
+    "41/6002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yao-lei-xu-dblpchexgjdb",
+   "name": "Yao Lei Xu",
+   "aliases": [],
+   "dblp": [
+    "274/6931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anuj-mahajan-dblpjjxdiaa",
+   "name": "Anuj Mahajan",
+   "aliases": [],
+   "dblp": [
+    "99/3800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-li-dblpggxbjaybd",
+   "name": "Chao Li",
+   "aliases": [],
+   "dblp": [
+    "66/190-13"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-miller",
+   "name": "Jacob Miller",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kriton-konstantinidis-dblpcffxifdd",
+   "name": "Kriton Konstantinidis",
+   "aliases": [],
+   "dblp": [
+    "255/8533"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miaoyan-wang-dblpbjcxbdcb",
+   "name": "Miaoyan Wang",
+   "aliases": [],
+   "dblp": [
+    "192/1321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shimon-whiteson-dblpecxcfei",
+   "name": "Shimon Whiteson",
+   "aliases": [],
+   "dblp": [
+    "42/2548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tai-xiang-jiang-dblpcafxieaa",
+   "name": "Tai-Xiang Jiang",
+   "aliases": [],
+   "dblp": [
+    "205/8400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ting-zhu-huang-dblpacxfchg",
+   "name": "Ting-Zhu Huang",
+   "aliases": [],
+   "dblp": [
+    "02/5276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaneet-aggarwal-dblpjbxgfga",
+   "name": "Vaneet Aggarwal",
+   "aliases": [],
+   "dblp": [
+    "91/6560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-le-zhao",
+   "name": "Xi-Le Zhao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zubin-jacob-dblpcigxajjf",
+   "name": "Zubin Jacob",
+   "aliases": [],
+   "dblp": [
+    "286/0995"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anima-anandkumar-dblpcfxbfcj",
+   "name": "Anima Anandkumar",
+   "aliases": [
+    "Animashree Anandkumar"
+   ],
+   "dblp": [
+    "25/1529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-kossaifi-dblpbffxghgg",
+   "name": "Jean Kossaifi",
+   "aliases": [],
+   "dblp": [
+    "155/6766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khadijeh-najafi-dblpdbhxfhag",
+   "name": "Khadijeh Najafi",
+   "aliases": [],
+   "dblp": [
+    "317/5706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandesh-adhikary-dblpcdhxjjeb",
+   "name": "Sandesh Adhikary",
+   "aliases": [],
+   "dblp": [
+    "237/9941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abigail-mcclain-gomez-dblpebfxhicf",
+   "name": "Abigail McClain Gomez",
+   "aliases": [],
+   "dblp": [
+    "415/7825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:animesh-garg-dblpbcdxfhci",
+   "name": "Animesh Garg",
+   "aliases": [],
+   "dblp": [
+    "123/5728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beheshteh-rakhshan-dblpcgaxgjbe",
+   "name": "Beheshteh Rakhshan",
+   "aliases": [],
+   "dblp": [
+    "260/6914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bertrand-le-saux-dblpegxeabj",
+   "name": "Bertrand Le Saux",
+   "aliases": [],
+   "dblp": [
+    "46/4019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:byron-boots-dblpchxbiad",
+   "name": "Byron Boots",
+   "aliases": [],
+   "dblp": [
+    "27/1803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cai-fu-dblphexgida",
+   "name": "Cai Fu",
+   "aliases": [],
+   "dblp": [
+    "74/6830"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chanwoo-lee-dblpcbixaige",
+   "name": "Chanwoo Lee",
+   "aliases": [],
+   "dblp": [
+    "218/0864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dheeraj-peddireddy-dblpcgbxjfig",
+   "name": "Dheeraj Peddireddy",
+   "aliases": [],
+   "dblp": [
+    "261/9586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-qian-dblpfexehgyf",
+   "name": "Feng Qian",
+   "aliases": [],
+   "dblp": [
+    "54/476-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fergus-barratt-dblpdbfxeaia",
+   "name": "Fergus Barratt",
+   "aliases": [],
+   "dblp": [
+    "315/4080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-pollmann-dblpahxfibb",
+   "name": "Frank Pollmann",
+   "aliases": [],
+   "dblp": [
+    "07/5811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gang-su-dblpgjxffjh",
+   "name": "Gang Su",
+   "aliases": [],
+   "dblp": [
+    "69/5597"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geoffrey-roeder-dblpbjixbdej",
+   "name": "Geoffrey Roeder",
+   "aliases": [],
+   "dblp": [
+    "198/1349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guangmin-hu-dblpagxbadb",
+   "name": "Guangmin Hu",
+   "aliases": [],
+   "dblp": [
+    "06/1031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haifeng-zheng-dblpjjxdjic",
+   "name": "Haifeng Zheng",
+   "aliases": [],
+   "dblp": [
+    "99/3982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huck-yang-dblpcdaxeabc",
+   "name": "Huck Yang",
+   "aliases": [],
+   "dblp": [
+    "230/4012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-miller-dblpbiixdeaiyd",
+   "name": "Jacob Miller",
+   "aliases": [],
+   "dblp": [
+    "188/3408-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-dborin-dblpdbfxedhj",
+   "name": "James Dborin",
+   "aliases": [],
+   "dblp": [
+    "315/4379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jia-yang-dblpccxggh",
+   "name": "Jia Yang",
+   "aliases": [],
+   "dblp": [
+    "22/667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-li-wang",
+   "name": "Jian-Li Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiaxin-hu-dblpceaxaeidyb",
+   "name": "Jiaxin Hu",
+   "aliases": [],
+   "dblp": [
+    "240/0483-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-qi-dblpbddxeafbyc",
+   "name": "Jun Qi",
+   "aliases": [],
+   "dblp": [
+    "133/4051-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-deng-dblpjgxhffyd",
+   "name": "Lei Deng",
+   "aliases": [],
+   "dblp": [
+    "96/755-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-mao-dblpabxidfj",
+   "name": "Lei Mao",
+   "aliases": [],
+   "dblp": [
+    "01/8359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lewis-wright-dblpdbfxebbf",
+   "name": "Lewis Wright",
+   "aliases": [],
+   "dblp": [
+    "315/4115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ng-dblpnxmichaelkng",
+   "name": "Michael Ng",
+   "aliases": [],
+   "dblp": [
+    "n/MichaelKNg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikayel-samvelyan-dblpbhaxabab",
+   "name": "Mikayel Samvelyan",
+   "aliases": [],
+   "dblp": [
+    "170/0101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-ali-javidian-dblpcbhxdfaf",
+   "name": "Mohammad Ali Javidian",
+   "aliases": [],
+   "dblp": [
+    "217/3505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-kuijpers-dblpdfaxagch",
+   "name": "Olivier Kuijpers",
+   "aliases": [],
+   "dblp": [
+    "350/0627"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pascal-van-der-vaart-dblpdaexifab",
+   "name": "Pascal van der Vaart",
+   "aliases": [],
+   "dblp": [
+    "304/8501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pin-yu-chen-dblpdjxijgj",
+   "name": "Pin-Yu Chen",
+   "aliases": [],
+   "dblp": [
+    "39/8969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sofia-vallecorsa-dblpbicxffec",
+   "name": "SOFIA VALLECORSA",
+   "aliases": [],
+   "dblp": [
+    "182/5542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-peterhansl-dblpdfaxaeid",
+   "name": "Sebastian Peterhansl",
+   "aliases": [],
+   "dblp": [
+    "350/0483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sheng-hsuan-lin-dblpcibxgdgj",
+   "name": "Sheng-Hsuan Lin",
+   "aliases": [],
+   "dblp": [
+    "281/6369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengli-pan-dblpbcgxfgdgyb",
+   "name": "Shengli Pan",
+   "aliases": [],
+   "dblp": [
+    "126/5636-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengxi-li-dblpbehxfefd",
+   "name": "Shengxi Li",
+   "aliases": [],
+   "dblp": [
+    "147/5453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shi-ju-ran-dblpcbhxdgef",
+   "name": "Shi-Ju Ran",
+   "aliases": [],
+   "dblp": [
+    "217/3645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddarth-srinivasan-dblpcbhxcbde",
+   "name": "Siddarth Srinivasan",
+   "aliases": [],
+   "dblp": [
+    "217/2134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:songjie-liao-dblpcedxgfci",
+   "name": "Songjie Liao",
+   "aliases": [],
+   "dblp": [
+    "243/6528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:su-yeon-chang-dblpcffxhdha",
+   "name": "Su Yeon Chang",
+   "aliases": [],
+   "dblp": [
+    "255/7370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:susanne-yelin",
+   "name": "Susanne Yelin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tao-zhang-dblpbfxehhhyeg",
+   "name": "Tao Zhang",
+   "aliases": [],
+   "dblp": [
+    "15/4777-46"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshihisa-tanaka-dblpdjixbjfa",
+   "name": "Toshihisa Tanaka",
+   "aliases": [],
+   "dblp": [
+    "398/1950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viktor-makoviichuk",
+   "name": "Viktor Makoviichuk",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vipul-bansal-dblpdexcjej",
+   "name": "Vipul Bansal",
+   "aliases": [],
+   "dblp": [
+    "34/2949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weiqin-tong-dblphgxfbjg",
+   "name": "Weiqin Tong",
+   "aliases": [],
+   "dblp": [
+    "76/5196"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-jun-li-dblphfxfjci",
+   "name": "Wen-Jun Li",
+   "aliases": [],
+   "dblp": [
+    "75/5928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuyang-zhao-dblpbbgxbfae",
+   "name": "Xuyang ZHAO",
+   "aliases": [],
+   "dblp": [
+    "116/1504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-wang-dblpfjxccchyid",
+   "name": "Yan Wang",
+   "aliases": [],
+   "dblp": [
+    "59/2227-83"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-bang-zheng-dblpcdcxcdca",
+   "name": "Yu-Bang Zheng",
+   "aliases": [],
+   "dblp": [
+    "232/2320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuke-zhu-dblpbddxbhhc",
+   "name": "Yuke Zhu",
+   "aliases": [],
+   "dblp": [
+    "133/1772"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zeliang-zhang-dblpcbjxjdidyb",
+   "name": "Zeliang Zhang",
+   "aliases": [],
+   "dblp": [
+    "219/9383-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zerui-tao-dblpcjgxefch",
+   "name": "Zerui Tao",
+   "aliases": [],
+   "dblp": [
+    "296/4527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhangbo-liu-dblpcixbaijg",
+   "name": "Zhangbo Liu",
+   "aliases": [],
+   "dblp": [
+    "28/10896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-zhi-sun-dblpcdixaddf",
+   "name": "Zheng-Zhi Sun",
+   "aliases": [],
+   "dblp": [
+    "238/0335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiyuan-wang",
+   "name": "Zhiyuan Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-huang-dblpaexfgbg",
+   "name": "hao huang",
+   "aliases": [],
+   "dblp": [
+    "04/5616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nadav-cohen",
+   "name": "Nadav Cohen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ivan-oseledets-dblpfgxhbhf",
+   "name": "Ivan Oseledets",
+   "aliases": [],
+   "dblp": [
+    "56/7175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:glen-evenbly-dblpcebxhcdc",
+   "name": "Glen Evenbly",
+   "aliases": [],
+   "dblp": [
+    "241/7232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jacob-biamonte",
+   "name": "Jacob Biamonte",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jens-eisert-dblpdjxhcff",
+   "name": "Jens Eisert",
+   "aliases": [],
+   "dblp": [
+    "39/7255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-ganahl-dblpcebxhbbf",
+   "name": "Martin Ganahl",
+   "aliases": [],
+   "dblp": [
+    "241/7115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-springer-dblpbfjxcada",
+   "name": "Paul Springer",
+   "aliases": [],
+   "dblp": [
+    "159/2030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-goessmann",
+   "name": "Alex Goeßmann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrzej-cichocki-dblpcxandrzejcichocki",
+   "name": "Andrzej Cichocki",
+   "aliases": [],
+   "dblp": [
+    "c/AndrzejCichocki"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cesar-f-caiafa-dblpjhxcdeh",
+   "name": "Cesar F Caiafa",
+   "aliases": [],
+   "dblp": [
+    "97/2347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chao-li",
+   "name": "Chao Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frank-verstraete-dblpbixddfc",
+   "name": "Frank Verstraete",
+   "aliases": [],
+   "dblp": [
+    "18/3352"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giacomo-torlai-dblpbicxbjjd",
+   "name": "Giacomo Torlai",
+   "aliases": [],
+   "dblp": [
+    "182/1993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hong-hao-dblphcxbgda",
+   "name": "Hong Hao",
+   "aliases": [],
+   "dblp": [
+    "72/1630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hui-gao",
+   "name": "Hui Gao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jinhui-wang-dblpbjxdgdg",
+   "name": "Jinhui Wang",
+   "aliases": [],
+   "dblp": [
+    "19/3636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:masashi-sugiyama-dblpdfxbcci",
+   "name": "Masashi Sugiyama",
+   "aliases": [],
+   "dblp": [
+    "35/1228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-pu-liang-dblpcahxjhej",
+   "name": "Paul Pu Liang",
+   "aliases": [],
+   "dblp": [
+    "207/9749"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philip-blagoveschensky-dblpcgaxcgff",
+   "name": "Philip Blagoveschensky",
+   "aliases": [],
+   "dblp": [
+    "260/2655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rose-yu-dblpbgexhdbe",
+   "name": "Rose Yu",
+   "aliases": [],
+   "dblp": [
+    "164/7314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefan-leichenauer-dblpcebxhbhb",
+   "name": "Stefan Leichenauer",
+   "aliases": [],
+   "dblp": [
+    "241/7171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefanos-kourtis-dblpcafxdcdh",
+   "name": "Stefanos Kourtis",
+   "aliases": [],
+   "dblp": [
+    "205/3237"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tomotoshi-nishino",
+   "name": "Tomotoshi Nishino",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yitong-yao-dblpdaaxgfhc",
+   "name": "YITONG YAO",
+   "aliases": [],
+   "dblp": [
+    "300/6572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yen-chi-chen-dblpbcxici",
+   "name": "Yen-Chi Chen",
+   "aliases": [],
+   "dblp": [
+    "12/828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yiming-fang-dblpbcxeabf",
+   "name": "Yiming Fang",
+   "aliases": [],
+   "dblp": [
+    "12/4015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yufei-ding",
+   "name": "Yufei Ding",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yunpu-ma-dblpbjjxibed",
+   "name": "Yunpu Ma",
+   "aliases": [],
+   "dblp": [
+    "199/8143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "qtnml2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "qtnml2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Tensor Networks as a Data Structure in Probabilistic Modeling and for Learning Dynamical Laws from Data",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jens-eisert-dblpdjxhcff",
+     "as_printed": "Jens Eisert"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Expressiveness in Deep Learning via Tensor Networks and Quantum Entanglement",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nadav-cohen",
+     "as_printed": "Nadav Cohen"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Tensor Networks and Counting Problems on the Lattice",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:frank-verstraete-dblpbixddfc",
+     "as_printed": "Frank Verstraete"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Quantum in ML and ML in Quantum",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ivan-oseledets-dblpfgxhbhf",
+     "as_printed": "Ivan Oseledets"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Presentation of TensorLy",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anima-anandkumar-dblpcfxbfcj",
+     "as_printed": "Animashree Anandkumar"
+    },
+    {
+     "id": "name:jean-kossaifi-dblpbffxghgg",
+     "as_printed": "Jean Kossaifi"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "A Century of the Tensor Network Formulation from the Ising Model",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tomotoshi-nishino",
+     "as_printed": "Tomotoshi Nishino"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "cuTensor: High-Performance CUDA Tensor Primitives",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:paul-springer-dblpbfjxcada",
+     "as_printed": "Paul Springer"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "TensorNetwork: A Python Package for Tensor Network Computations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:martin-ganahl-dblpcebxhbbf",
+     "as_printed": "Martin Ganahl"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Tensor Network Models for Structured Data",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Getting Started with Tensor Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:glen-evenbly-dblpcebxhcdc",
+     "as_printed": "Glen Evenbly"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Tensor Methods for Efficient and Interpretable Spatiotemporal Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rose-yu-dblpbgexhdbe",
+     "as_printed": "Rose Yu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Learning Quantum Channels with Tensor Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:giacomo-torlai-dblpbicxbjjd",
+     "as_printed": "Giacomo Torlai"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Multi-Graph Tensor Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yao-lei-xu-dblpchexgjdb",
+     "as_printed": "Yao Lei Xu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "High Performance Single-Site Finite DMRG on GPUs by Hao Hong",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hong-hao-dblphcxbgda",
+     "as_printed": "Hong Hao"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Variational Quantum Circuit Model for Knowledge Graph Embeddings",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yunpu-ma-dblpbjjxibed",
+     "as_printed": "Yunpu Ma"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Hybrid quantum-classical classifier based on tensor network and variational quantum circuit by Samuel",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yen-chi-chen-dblpbcxici",
+     "as_printed": "Yen-Chi Chen"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "A Neural Matching Model based on Quantum Interference and Quantum Many-body System",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hui-gao",
+     "as_printed": "Hui Gao"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Tensor network approaches for data-driven identification of non-linear dynamical laws",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alex-goessmann",
+     "as_printed": "Alex Goeßmann"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Anomaly Detections with Tensor Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jinhui-wang-dblpbjxdgdg",
+     "as_printed": "Jinhui Wang"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "High-order Learning Model via Fractional Tensor Network Decomposition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chao-li",
+     "as_printed": "Chao Li"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Limitations of gradient-based Born Machine over tensornetworks on learning quantum nonlocality",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:khadijeh-najafi-dblpdbhxfhag",
+     "as_printed": "Khadijeh Najafi"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Deep convolutional tensor network",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:philip-blagoveschensky-dblpcgaxcgff",
+     "as_printed": "Philip Blagoveschensky"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Quantum Tensor Networks for Variational Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yiming-fang-dblpbcxeabf",
+     "as_printed": "Yiming Fang"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:024",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Quantum Tensor Networks, Stochastic Processes, and Weighted Automata",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sandesh-adhikary-dblpcdhxjjeb",
+     "as_printed": "Sandesh Adhikary"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:025",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Modeling Natural Language via Quantum Many-body Wave Function and Tensor Network,",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yitong-yao-dblpdaaxgfhc",
+     "as_printed": "YITONG YAO"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:026",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel Discussion 1: Theoretical, Algorithmic and Physical",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jacob-biamonte",
+     "as_printed": "Jacob Biamonte"
+    },
+    {
+     "id": "name:ivan-oseledets-dblpfgxhbhf",
+     "as_printed": "Ivan Oseledets"
+    },
+    {
+     "id": "name:jens-eisert-dblpdjxhcff",
+     "as_printed": "Jens Eisert"
+    },
+    {
+     "id": "name:nadav-cohen",
+     "as_printed": "Nadav Cohen"
+    },
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:027",
+   "edition": 1,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel Discussion 2: Software and High Performance Implementation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:glen-evenbly-dblpcebxhcdc",
+     "as_printed": "Glen Evenbly"
+    },
+    {
+     "id": "name:martin-ganahl-dblpcebxhbbf",
+     "as_printed": "Martin Ganahl"
+    },
+    {
+     "id": "name:paul-springer-dblpbfjxcada",
+     "as_printed": "Paul Springer"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2020:028",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "qtnml2020:029",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jacob-biamonte",
+     "as_printed": "Jacob Biamonte",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cesar-f-caiafa-dblpjhxcdeh",
+     "as_printed": "Cesar F Caiafa",
+     "role": "organizer"
+    },
+    {
+     "id": "name:paul-pu-liang-dblpcahxjhej",
+     "as_printed": "Paul Pu Liang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nadav-cohen",
+     "as_printed": "Nadav Cohen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-leichenauer-dblpcebxhbhb",
+     "as_printed": "Stefan Leichenauer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:000",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "High Performance Computation for Tensor Networks Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anwar-walid-dblphfxgeeg",
+     "as_printed": "Anwar Walid"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:001",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Model based multi-agent reinforcement learning with tensor decompositions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pascal-van-der-vaart-dblpdaexifab",
+     "as_printed": "Pascal van der Vaart"
+    },
+    {
+     "id": "name:anuj-mahajan-dblpjjxdiaa",
+     "as_printed": "Anuj Mahajan"
+    },
+    {
+     "id": "name:shimon-whiteson-dblpecxcfei",
+     "as_printed": "Shimon Whiteson"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:002",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Improvements to gradient descent methods for quantum tensor network machine learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fergus-barratt-dblpdbfxeaia",
+     "as_printed": "Fergus Barratt"
+    },
+    {
+     "id": "name:james-dborin-dblpdbfxedhj",
+     "as_printed": "James Dborin"
+    },
+    {
+     "id": "name:lewis-wright-dblpdbfxebbf",
+     "as_printed": "Lewis Wright"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:003",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Tensor Rings for Learning Circular Hidden Markov Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammad-ali-javidian-dblpcbhxdfaf",
+     "as_printed": "Mohammad Ali Javidian"
+    },
+    {
+     "id": "name:vaneet-aggarwal-dblpjbxgfga",
+     "as_printed": "Vaneet Aggarwal"
+    },
+    {
+     "id": "name:zubin-jacob-dblpcigxajjf",
+     "as_printed": "Zubin Jacob"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:004",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "ContracTN: A Tensor Network Library Designed for Machine Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacob-miller",
+     "as_printed": "Jacob Miller"
+    },
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:005",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Tensor Ring Parametrized Variational Quantum Circuits for Large Scale Quantum Machine Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dheeraj-peddireddy-dblpcgbxjfig",
+     "as_printed": "Dheeraj Peddireddy"
+    },
+    {
+     "id": "name:vipul-bansal-dblpdexcjej",
+     "as_printed": "Vipul Bansal"
+    },
+    {
+     "id": "name:zubin-jacob-dblpcigxajjf",
+     "as_printed": "Zubin Jacob"
+    },
+    {
+     "id": "name:vaneet-aggarwal-dblpjbxgfga",
+     "as_printed": "Vaneet Aggarwal"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:006",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Nonparametric tensor estimation with unknown permutations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chanwoo-lee-dblpcbixaige",
+     "as_printed": "Chanwoo Lee"
+    },
+    {
+     "id": "name:miaoyan-wang-dblpbjcxbdcb",
+     "as_printed": "Miaoyan Wang"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:007",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Bayesian Tensor Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kriton-konstantinidis-dblpcffxifdd",
+     "as_printed": "Kriton Konstantinidis"
+    },
+    {
+     "id": "name:yao-lei-xu-dblpchexgjdb",
+     "as_printed": "Yao Lei Xu"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao"
+    },
+    {
+     "id": "name:danilo-mandic-dblpebxgaac",
+     "as_printed": "Danilo Mandic"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:008",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Tensorized Spectral Attention Mechanism for Efficient Natural Language Processing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yao-lei-xu-dblpchexgjdb",
+     "as_printed": "Yao Lei Xu"
+    },
+    {
+     "id": "name:kriton-konstantinidis-dblpcffxifdd",
+     "as_printed": "Kriton Konstantinidis"
+    },
+    {
+     "id": "name:shengxi-li-dblpbehxfefd",
+     "as_printed": "Shengxi Li"
+    },
+    {
+     "id": "name:danilo-mandic-dblpebxgaac",
+     "as_printed": "Danilo Mandic"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:009",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Rademacher Random Projections with Tensor Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:beheshteh-rakhshan-dblpcgaxgjbe",
+     "as_printed": "Beheshteh Rakhshan"
+    },
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:010",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Reinforcement Learning in Factored Action Spaces using Tensor Decompositions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anuj-mahajan-dblpjjxdiaa",
+     "as_printed": "Anuj Mahajan"
+    },
+    {
+     "id": "name:mikayel-samvelyan-dblpbhaxabab",
+     "as_printed": "Mikayel Samvelyan"
+    },
+    {
+     "id": "name:lei-mao-dblpabxidfj",
+     "as_printed": "Lei Mao"
+    },
+    {
+     "id": "name:viktor-makoviichuk",
+     "as_printed": "Viktor Makoviichuk"
+    },
+    {
+     "id": "name:animesh-garg-dblpbcdxfhci",
+     "as_printed": "Animesh Garg"
+    },
+    {
+     "id": "name:jean-kossaifi-dblpbffxghgg",
+     "as_printed": "Jean Kossaifi"
+    },
+    {
+     "id": "name:shimon-whiteson-dblpecxcfei",
+     "as_printed": "Shimon Whiteson"
+    },
+    {
+     "id": "name:yuke-zhu-dblpbddxbhhc",
+     "as_printed": "Yuke Zhu"
+    },
+    {
+     "id": "name:anima-anandkumar-dblpcfxbfcj",
+     "as_printed": "Anima Anandkumar"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:011",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Towards a Trace-Preserving Tensor Network Representation of Quantum Channels",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddarth-srinivasan-dblpcbhxcbde",
+     "as_printed": "Siddarth Srinivasan"
+    },
+    {
+     "id": "name:sandesh-adhikary-dblpcdhxjjeb",
+     "as_printed": "Sandesh Adhikary"
+    },
+    {
+     "id": "name:jacob-miller",
+     "as_printed": "Jacob Miller"
+    },
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau"
+    },
+    {
+     "id": "name:byron-boots-dblpchxbiad",
+     "as_printed": "Byron Boots"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:012",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Distributive Pre-training of Generative Modeling Using Matrix Product States",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sheng-hsuan-lin-dblpcibxgdgj",
+     "as_printed": "Sheng-Hsuan Lin"
+    },
+    {
+     "id": "name:olivier-kuijpers-dblpdfaxagch",
+     "as_printed": "Olivier Kuijpers"
+    },
+    {
+     "id": "name:sebastian-peterhansl-dblpdfaxaeid",
+     "as_printed": "Sebastian Peterhansl"
+    },
+    {
+     "id": "name:frank-pollmann-dblpahxfibb",
+     "as_printed": "Frank Pollmann"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:013",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Discussion Pannel",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao"
+    },
+    {
+     "id": "name:chao-li-dblpggxbjaybd",
+     "as_printed": "Chao Li"
+    },
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:014",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Low-Rank Tensor Completion via Coupled Framelet Transform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jian-li-wang",
+     "as_printed": "Jian-Li Wang"
+    },
+    {
+     "id": "name:ting-zhu-huang-dblpacxfchg",
+     "as_printed": "Ting-Zhu Huang"
+    },
+    {
+     "id": "name:xi-le-zhao",
+     "as_printed": "Xi-Le Zhao"
+    },
+    {
+     "id": "name:tai-xiang-jiang-dblpcafxieaa",
+     "as_printed": "Tai-Xiang Jiang"
+    },
+    {
+     "id": "name:michael-ng-dblpnxmichaelkng",
+     "as_printed": "Michael Ng"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:015",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Matrix product state for quantum-inspired feature extraction and compressed sensing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wen-jun-li-dblphfxfjci",
+     "as_printed": "Wen-Jun Li"
+    },
+    {
+     "id": "name:zheng-zhi-sun-dblpcdixaddf",
+     "as_printed": "Zheng-Zhi Sun"
+    },
+    {
+     "id": "name:shi-ju-ran-dblpcbhxdgef",
+     "as_printed": "Shi-Ju Ran"
+    },
+    {
+     "id": "name:gang-su-dblpgjxffjh",
+     "as_printed": "Gang Su"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:016",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Bayesian Latent Factor Model for Higher-order Data: an Extended Abstract",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zerui-tao-dblpcjgxefch",
+     "as_printed": "Zerui Tao"
+    },
+    {
+     "id": "name:xuyang-zhao-dblpbbgxbfae",
+     "as_printed": "Xuyang ZHAO"
+    },
+    {
+     "id": "name:toshihisa-tanaka-dblpdjixbjfa",
+     "as_printed": "Toshihisa Tanaka"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:017",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Is Rank Minimization of the Essence to Learn Tensor Network Structure?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chao-li-dblpggxbjaybd",
+     "as_printed": "Chao Li"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:018",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Born Machines for Periodic and Open XY Quantum Spin Chains",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abigail-mcclain-gomez-dblpebfxhicf",
+     "as_printed": "Abigail McClain Gomez"
+    },
+    {
+     "id": "name:susanne-yelin",
+     "as_printed": "Susanne Yelin"
+    },
+    {
+     "id": "name:khadijeh-najafi-dblpdbhxfhag",
+     "as_printed": "Khadijeh Najafi"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:019",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Probabilistic Graphical Models and Tensor Networks: A Hybrid Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacob-miller-dblpbiixdeaiyd",
+     "as_printed": "Jacob Miller"
+    },
+    {
+     "id": "name:geoffrey-roeder-dblpbjixbdej",
+     "as_printed": "Geoffrey Roeder"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:020",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "QTN-VQC: An End-to-End Learning Framework for Quantum Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jun-qi-dblpbddxeafbyc",
+     "as_printed": "Jun Qi"
+    },
+    {
+     "id": "name:huck-yang-dblpcdaxeabc",
+     "as_printed": "Huck Yang"
+    },
+    {
+     "id": "name:pin-yu-chen-dblpdjxijgj",
+     "as_printed": "Pin-Yu Chen"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:021",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Multiway Spherical Clustering via Degree-Corrected Tensor Block Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiaxin-hu-dblpceaxaeidyb",
+     "as_printed": "Jiaxin Hu"
+    },
+    {
+     "id": "name:miaoyan-wang-dblpbjcxbdcb",
+     "as_printed": "Miaoyan Wang"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:022",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Graph-Tensor Singular Value Decomposition for Data Recovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lei-deng-dblpjgxhffyd",
+     "as_printed": "Lei Deng"
+    },
+    {
+     "id": "name:haifeng-zheng-dblpjjxdjic",
+     "as_printed": "Haifeng Zheng"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:023",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "DTAE: Deep Tensor Autoencoder for 3-D Seismic Data Interpolation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:feng-qian-dblpfexehgyf",
+     "as_printed": "Feng Qian"
+    },
+    {
+     "id": "name:zhangbo-liu-dblpcixbaijg",
+     "as_printed": "Zhangbo Liu"
+    },
+    {
+     "id": "name:yan-wang-dblpfjxccchyid",
+     "as_printed": "Yan Wang"
+    },
+    {
+     "id": "name:songjie-liao-dblpcedxgfci",
+     "as_printed": "Songjie Liao"
+    },
+    {
+     "id": "name:shengli-pan-dblpbcgxfgdgyb",
+     "as_printed": "Shengli Pan"
+    },
+    {
+     "id": "name:guangmin-hu-dblpagxbadb",
+     "as_printed": "Guangmin Hu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:024",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "High Performance Hierarchical Tucker Tensor Learning Using GPU Tensor Cores",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hao-huang-dblpaexfgbg",
+     "as_printed": "hao huang"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    },
+    {
+     "id": "name:weiqin-tong-dblphgxfbjg",
+     "as_printed": "Weiqin Tong"
+    },
+    {
+     "id": "name:tao-zhang-dblpbfxehhhyeg",
+     "as_printed": "Tao Zhang"
+    },
+    {
+     "id": "name:anwar-walid-dblphfxgeeg",
+     "as_printed": "Anwar Walid"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:025",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Fully-Connected Tensor Network Decomposition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-bang-zheng-dblpcdcxcdca",
+     "as_printed": "Yu-Bang Zheng"
+    },
+    {
+     "id": "name:ting-zhu-huang-dblpacxfchg",
+     "as_printed": "Ting-Zhu Huang"
+    },
+    {
+     "id": "name:xi-le-zhao",
+     "as_printed": "Xi-Le Zhao"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao"
+    },
+    {
+     "id": "name:tai-xiang-jiang-dblpcafxieaa",
+     "as_printed": "Tai-Xiang Jiang"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:026",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Codee: A Tensor Embedding Scheme for Binary Code Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jia-yang-dblpccxggh",
+     "as_printed": "Jia Yang"
+    },
+    {
+     "id": "name:cai-fu-dblphexgida",
+     "as_printed": "Cai Fu"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:027",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Deep variational reinforcement learning by optimizing Hamiltonian equation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zeliang-zhang-dblpcbjxjdidyb",
+     "as_printed": "Zeliang Zhang"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:028",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Quantum Machine Learning for Earth Observation Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:su-yeon-chang-dblpcffxhdha",
+     "as_printed": "Su Yeon Chang"
+    },
+    {
+     "id": "name:bertrand-le-saux-dblpegxeabj",
+     "as_printed": "Bertrand Le Saux"
+    },
+    {
+     "id": "name:sofia-vallecorsa-dblpbicxffec",
+     "as_printed": "SOFIA VALLECORSA"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:029",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Spectral Tensor Layer for Model-Parallel Deep Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhiyuan-wang",
+     "as_printed": "Zhiyuan Wang"
+    },
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:030",
+   "edition": 2,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "qtnml2021:031",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Efficient Quantum Optimization via Multi-Basis Encodings and Tensor Rings",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anima-anandkumar-dblpcfxbfcj",
+     "as_printed": "Anima Anandkumar"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:032",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anwar-walid-dblphfxgeeg",
+     "as_printed": "Anwar Walid"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:033",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Multi-graph Tensor Networks: Big Data Analytics on Irregular Domains",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danilo-mandic-dblpebxgaac",
+     "as_printed": "Danilo Mandic"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:034",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Danilo P. Mandic",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danilo-mandic-dblpebxgaac",
+     "as_printed": "Danilo Mandic"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:035",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Implicit Regularization in Quantum Tensor Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nadav-cohen",
+     "as_printed": "Nadav Cohen"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:036",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nadav-cohen",
+     "as_printed": "Nadav Cohen"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:037",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefanos-kourtis-dblpcafxdcdh",
+     "as_printed": "Stefanos Kourtis"
+    }
+   ]
+  },
+  {
+   "id": "qtnml2021:038",
+   "edition": 2,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "qtnml2021:039",
+   "edition": 2,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xiao-yang-liu-dblpbcfxjiej",
+     "as_printed": "Xiao-Yang Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:qibin-zhao-dblpbdxbbjd",
+     "as_printed": "Qibin Zhao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ivan-oseledets-dblpfgxhbhf",
+     "as_printed": "Ivan Oseledets",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yufei-ding",
+     "as_printed": "Yufei Ding",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guillaume-rabusseau-dblpbedxhdch",
+     "as_printed": "Guillaume Rabusseau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jean-kossaifi-dblpbffxghgg",
+     "as_printed": "Jean Kossaifi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:khadijeh-najafi-dblpdbhxfhag",
+     "as_printed": "Khadijeh Najafi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anwar-walid-dblphfxgeeg",
+     "as_printed": "Anwar Walid",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrzej-cichocki-dblpcxandrzejcichocki",
+     "as_printed": "Andrzej Cichocki",
+     "role": "organizer"
+    },
+    {
+     "id": "name:masashi-sugiyama-dblpdfxbcci",
+     "as_printed": "Masashi Sugiyama",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "internlp",
+  "short": "InterNLP",
+  "name": "Workshop on Interactive Learning for Natural Language Processing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/internlp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "November 28 - December 9, 2022",
+   "place": "New Orleans, LA, USA, and online",
+   "web": "https://neurips.cc/virtual/2022/workshop/50000",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:karthik-narasimhan-dblpbehxadcc",
+   "name": "Karthik Narasimhan",
+   "aliases": [],
+   "dblp": [
+    "147/0322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiante-brantley-dblpcafxchga",
+   "name": "Kianté Brantley",
+   "aliases": [],
+   "dblp": [
+    "205/2760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bodhisattwa-prasad-majumder-dblpbdixgbhh",
+   "name": "Bodhisattwa Prasad Majumder",
+   "aliases": [],
+   "dblp": [
+    "138/6177"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-bauckhage-dblpeexcfga",
+   "name": "Christian Bauckhage",
+   "aliases": [],
+   "dblp": [
+    "44/2560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannaneh-hajishirzi-dblpfcxbcjg",
+   "name": "Hannaneh Hajishirzi",
+   "aliases": [],
+   "dblp": [
+    "52/1296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:howard-chen-dblpagxcagbyd",
+   "name": "Howard Chen",
+   "aliases": [],
+   "dblp": [
+    "06/2061-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jack-hessel-dblpbdcxfcfa",
+   "name": "Jack Hessel",
+   "aliases": [],
+   "dblp": [
+    "132/5250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-yang-dblpbhhxajdeyc",
+   "name": "John Yang",
+   "aliases": [],
+   "dblp": [
+    "177/0934-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julian-j-mcauley-dblpcjxdeid",
+   "name": "Julian J. McAuley",
+   "aliases": [],
+   "dblp": [
+    "29/3483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prithviraj-ammanabrolu-dblpcacxcdfb",
+   "name": "Prithviraj Ammanabrolu",
+   "aliases": [],
+   "dblp": [
+    "202/2351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafet-sifa-dblpbccxhjhc",
+   "name": "Rafet Sifa",
+   "aliases": [],
+   "dblp": [
+    "122/7972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajkumar-ramamurthy-dblpbjjxcbib",
+   "name": "Rajkumar Ramamurthy",
+   "aliases": [],
+   "dblp": [
+    "199/2181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shunyu-yao-dblpbfgxbadiyg",
+   "name": "Shunyu Yao",
+   "aliases": [],
+   "dblp": [
+    "156/1038-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yejin-choi-dblpijxfhjyb",
+   "name": "Yejin Choi",
+   "aliases": [],
+   "dblp": [
+    "89/579-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zexue-he-dblpcbfxegii",
+   "name": "Zexue He",
+   "aliases": [],
+   "dblp": [
+    "215/4688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aida-nematzadeh-dblpbfdxjffg",
+   "name": "Aida Nematzadeh",
+   "aliases": [],
+   "dblp": [
+    "153/9556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alane-suhr-dblpcadxjdag",
+   "name": "Alane Suhr",
+   "aliases": [],
+   "dblp": [
+    "203/9306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anca-dragan",
+   "name": "Anca Dragan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-weld-dblpwxdanielsweld",
+   "name": "Daniel Weld",
+   "aliases": [],
+   "dblp": [
+    "w/DanielSWeld"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:edwin-simpson-dblphjxhfie",
+   "name": "Edwin Simpson",
+   "aliases": [],
+   "dblp": [
+    "79/7584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ji-ung-lee",
+   "name": "Ji Ung Lee",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-langford-dblphhxeeii",
+   "name": "John Langford",
+   "aliases": [],
+   "dblp": [
+    "77/4488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:khanh-nguyen-dblpfdxghjb",
+   "name": "Khanh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "53/6791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qian-yang",
+   "name": "Qian Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shijie-chen-dblpahxcjdc",
+   "name": "Shijie Chen",
+   "aliases": [],
+   "dblp": [
+    "07/2932"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:soham-dan-dblpbibxjeei",
+   "name": "Soham Dan",
+   "aliases": [],
+   "dblp": [
+    "181/9448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoav-artzi-dblpdcxbaeij",
+   "name": "Yoav Artzi",
+   "aliases": [],
+   "dblp": [
+    "32/10489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "internlp2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Is Reinforcement Learning (Not) for Natural Language Processing?: Benchmarks, Baselines, and Building Blocks for Natural Language Policy Optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rajkumar-ramamurthy-dblpbjjxcbib",
+     "as_printed": "Rajkumar Ramamurthy"
+    },
+    {
+     "id": "name:prithviraj-ammanabrolu-dblpcacxcdfb",
+     "as_printed": "Prithviraj Ammanabrolu"
+    },
+    {
+     "id": "name:kiante-brantley-dblpcafxchga",
+     "as_printed": "Kianté Brantley"
+    },
+    {
+     "id": "name:jack-hessel-dblpbdcxfcfa",
+     "as_printed": "Jack Hessel"
+    },
+    {
+     "id": "name:rafet-sifa-dblpbccxhjhc",
+     "as_printed": "Rafet Sifa"
+    },
+    {
+     "id": "name:christian-bauckhage-dblpeexcfga",
+     "as_printed": "Christian Bauckhage"
+    },
+    {
+     "id": "name:hannaneh-hajishirzi-dblpfcxbcjg",
+     "as_printed": "Hannaneh Hajishirzi"
+    },
+    {
+     "id": "name:yejin-choi-dblpijxfhjyb",
+     "as_printed": "Yejin Choi"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shunyu-yao-dblpbfgxbadiyg",
+     "as_printed": "Shunyu Yao"
+    },
+    {
+     "id": "name:howard-chen-dblpagxcagbyd",
+     "as_printed": "Howard Chen"
+    },
+    {
+     "id": "name:john-yang-dblpbhhxajdeyc",
+     "as_printed": "John Yang"
+    },
+    {
+     "id": "name:karthik-narasimhan-dblpbehxadcc",
+     "as_printed": "Karthik Narasimhan"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "InterFair: Debiasing with Natural Language Feedback for Fair Interpretable Predictions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bodhisattwa-prasad-majumder-dblpbdixgbhh",
+     "as_printed": "Bodhisattwa Prasad Majumder"
+    },
+    {
+     "id": "name:zexue-he-dblpcbfxegii",
+     "as_printed": "Zexue He"
+    },
+    {
+     "id": "name:julian-j-mcauley-dblpcjxdeid",
+     "as_printed": "Julian J. McAuley"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "internlp2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Semantic Supervision for few-shot generalization and personalization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:karthik-narasimhan-dblpbehxadcc",
+     "as_printed": "Karthik Narasimhan"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:john-langford-dblphhxeeii",
+     "as_printed": "John Langford"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Dan Weld: From Advice Taking to Active Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-weld-dblpwxdanielsweld",
+     "as_printed": "Daniel Weld"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:qian-yang",
+     "as_printed": "Qian Yang"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Error Detection for Interactive Text-to-SQL Semantic Parsing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shijie-chen-dblpahxcjdc",
+     "as_printed": "Shijie Chen"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Learning human preferences from language",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anca-dragan",
+     "as_printed": "Anca Dragan"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "On Evaluating Neural Representations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aida-nematzadeh-dblpbfdxjffg",
+     "as_printed": "Aida Nematzadeh"
+    }
+   ]
+  },
+  {
+   "id": "internlp2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "internlp2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kiante-brantley-dblpcafxchga",
+     "as_printed": "Kianté Brantley",
+     "role": "organizer"
+    },
+    {
+     "id": "name:soham-dan-dblpbibxjeei",
+     "as_printed": "Soham Dan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ji-ung-lee",
+     "as_printed": "Ji Ung Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:khanh-nguyen-dblpfdxghjb",
+     "as_printed": "Khanh Nguyen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:edwin-simpson-dblphjxhfie",
+     "as_printed": "Edwin Simpson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alane-suhr-dblpcadxjdag",
+     "as_printed": "Alane Suhr",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoav-artzi-dblpdcxbaeij",
+     "as_printed": "Yoav Artzi",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

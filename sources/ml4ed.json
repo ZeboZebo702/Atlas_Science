@@ -1,0 +1,955 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ml4ed",
+  "short": "ML4ED",
+  "name": "Advances and Opportunities: Machine Learning for Education",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/ml4ed/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "December 5-10, 2016",
+   "place": "Barcelona, Spain",
+   "web": "https://neurips.cc/Conferences/2016/Schedule?showEvent=6241",
+   "programme": true,
+   "host": "neurips"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16104",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:kumar-garg-dblpdcbxdgec",
+   "name": "Kumar Garg",
+   "aliases": [],
+   "dblp": [
+    "321/3642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chase-thomas",
+   "name": "Chase Thomas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-jarratt",
+   "name": "Daniel Jarratt",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jim-larimore",
+   "name": "Jim Larimore",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-gabrieli",
+   "name": "John Gabrieli",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-j-mak",
+   "name": "Jonathan J Mak",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katherine-binney",
+   "name": "Katherine Binney",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michelle-park-dblpcbjxjafh",
+   "name": "Michelle Park",
+   "aliases": [],
+   "dblp": [
+    "219/9057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nishchal-shukla-dblpcebxeddb",
+   "name": "Nishchal Shukla",
+   "aliases": [],
+   "dblp": [
+    "241/4331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paola-martinez-dblpcdhxfhbb",
+   "name": "Paola Martinez",
+   "aliases": [],
+   "dblp": [
+    "237/5711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:perpetual-baffour-dblpdfbxdhbd",
+   "name": "Perpetual Baffour",
+   "aliases": [],
+   "dblp": [
+    "351/3713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sam-ching",
+   "name": "Sam Ching",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-price",
+   "name": "Thomas Price",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiffany-barnes-dblphaxfh",
+   "name": "Tiffany Barnes",
+   "aliases": [],
+   "dblp": [
+    "70/57"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zachary-hancock",
+   "name": "Zachary Hancock",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neil-heffernan",
+   "name": "Neil Heffernan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aigner-picou",
+   "name": "Aigner Picou",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ajoy-vase",
+   "name": "Ajoy Vase",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alina-von-davier-dblpjixbabea",
+   "name": "Alina von Davier",
+   "aliases": [],
+   "dblp": [
+    "98/10140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-lan-dblpbchxgfad",
+   "name": "Andrew Lan",
+   "aliases": [],
+   "dblp": [
+    "127/6503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bryan-richardson-dblpbjbxcjeb",
+   "name": "Bryan Richardson",
+   "aliases": [],
+   "dblp": [
+    "191/2941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:burr-settles-dblpgcxdjad",
+   "name": "Burr Settles",
+   "aliases": [],
+   "dblp": [
+    "62/3903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:candace-marie-thille",
+   "name": "Candace Marie Thille",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carolyn-rose",
+   "name": "Carolyn Rosé",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christoph-studer-dblpfbxdeah",
+   "name": "Christoph Studer",
+   "aliases": [],
+   "dblp": [
+    "51/3407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emma-brunskill-dblpchxbchh",
+   "name": "Emma Brunskill",
+   "aliases": [],
+   "dblp": [
+    "27/1277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:heejae-lim",
+   "name": "Heejae Lim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jacob-whitehill-dblpbhxcidd",
+   "name": "Jacob Whitehill",
+   "aliases": [],
+   "dblp": [
+    "17/2833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeremy-roschelle-dblpdjxbjji",
+   "name": "Jeremy Roschelle",
+   "aliases": [],
+   "dblp": [
+    "39/1998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiquan-ngiam-dblphcxihib",
+   "name": "Jiquan Ngiam",
+   "aliases": [],
+   "dblp": [
+    "72/8781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-whitmer-dblpbedxdgbi",
+   "name": "John Whitmer",
+   "aliases": [],
+   "dblp": [
+    "143/3618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joon-suh-choi-dblpdbfxdhcb",
+   "name": "Joon Suh Choi",
+   "aliases": [],
+   "dblp": [
+    "315/3721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kathi-fisler-dblpaexeiad",
+   "name": "Kathi Fisler",
+   "aliases": [],
+   "dblp": [
+    "04/4803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kayla-meyers",
+   "name": "Kayla Meyers",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ken-koedinger-dblpjdxdheb",
+   "name": "Ken Koedinger",
+   "aliases": [],
+   "dblp": [
+    "93/3741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:osonde-a-osoba-dblpaaxifid",
+   "name": "Osonde A. Osoba",
+   "aliases": [],
+   "dblp": [
+    "00/8583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:phillip-grimaldi-dblpcbixjbih",
+   "name": "Phillip Grimaldi",
+   "aliases": [],
+   "dblp": [
+    "218/9187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:richard-baraniuk-dblpdcxciae",
+   "name": "Richard Baraniuk",
+   "aliases": [],
+   "dblp": [
+    "32/2804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:richard-tang-dblpbeexfgjh",
+   "name": "Richard Tang",
+   "aliases": [],
+   "dblp": [
+    "144/5697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ryan-s-baker-dblpbxryanbaker",
+   "name": "Ryan S. Baker",
+   "aliases": [],
+   "dblp": [
+    "b/RyanBaker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:scott-crossley-dblpedhxadij",
+   "name": "Scott Crossley",
+   "aliases": [],
+   "dblp": [
+    "437/0389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steve-ritter",
+   "name": "Steve Ritter",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zachary-pardos-dblpefxgbea",
+   "name": "Zachary Pardos",
+   "aliases": [],
+   "dblp": [
+    "45/6140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ml4ed2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ml4ed2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:richard-baraniuk-dblpdcxciae",
+     "as_printed": "Richard Baraniuk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jiquan-ngiam-dblphcxihib",
+     "as_printed": "Jiquan Ngiam",
+     "role": "organizer"
+    },
+    {
+     "id": "name:christoph-studer-dblpfbxdeah",
+     "as_printed": "Christoph Studer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:phillip-grimaldi-dblpcbixjbih",
+     "as_printed": "Phillip Grimaldi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-lan-dblpbchxgfad",
+     "as_printed": "Andrew Lan",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Discussion on how young technologists can contribute to learning engineering",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kumar-garg-dblpdcbxdgec",
+     "as_printed": "Kumar Garg"
+    },
+    {
+     "id": "name:michelle-park-dblpcbjxjafh",
+     "as_printed": "Michelle Park"
+    },
+    {
+     "id": "name:katherine-binney",
+     "as_printed": "Katherine Binney"
+    },
+    {
+     "id": "name:jonathan-j-mak",
+     "as_printed": "Jonathan J Mak"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ImageNets for the Whole Child",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-jarratt",
+     "as_printed": "Daniel Jarratt"
+    },
+    {
+     "id": "name:paola-martinez-dblpcdhxfhbb",
+     "as_printed": "Paola Martinez"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ImageNets for Math Errors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nishchal-shukla-dblpcebxeddb",
+     "as_printed": "Nishchal Shukla"
+    },
+    {
+     "id": "name:sam-ching",
+     "as_printed": "Sam Ching"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ImageNets for Teaching CS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tiffany-barnes-dblphaxfh",
+     "as_printed": "Tiffany Barnes"
+    },
+    {
+     "id": "name:thomas-price",
+     "as_printed": "Thomas Price"
+    },
+    {
+     "id": "name:jim-larimore",
+     "as_printed": "Jim Larimore"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ImageNets for Math Handwriting Recognition: Aida Calculus Dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zachary-hancock",
+     "as_printed": "Zachary Hancock"
+    },
+    {
+     "id": "name:chase-thomas",
+     "as_printed": "Chase Thomas"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ImageNets for Reading",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-gabrieli",
+     "as_printed": "John Gabrieli"
+    },
+    {
+     "id": "name:perpetual-baffour-dblpdfbxdhbd",
+     "as_printed": "Perpetual Baffour"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ml4ed2020:007",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Professor of Human-Computer Interaction at Carnegie Mellon University, The power of intelligent conversation systems in collaborative learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:carolyn-rose",
+     "as_printed": "Carolyn Rosé"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:008",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Assistant Professor of Computer Science at Worcester Polytechnic Institute, Using machine learning to create scientific instruments for classroom observation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jacob-whitehill-dblpbhxcidd",
+     "as_printed": "Jacob Whitehill"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:009",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "PhD Candidate at Georgia State University on research on ARTE",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:joon-suh-choi-dblpdbfxdhcb",
+     "as_printed": "Joon Suh Choi"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:010",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Associate Professor, Graduate School of Education, University of California, Berkeley, \"Neural course embedding for recommendation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zachary-pardos-dblpefxgbea",
+     "as_printed": "Zachary Pardos"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:011",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Chief of Assessment, Duolingo, Machine learning and next generation assessments",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alina-von-davier-dblpjixbabea",
+     "as_printed": "Alina von Davier"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:012",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Remarks from Burr Settles, Research Director, DuoLingo",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:burr-settles-dblpgcxdjad",
+     "as_printed": "Burr Settles"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:013",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Remarks from Candace Marie Thille, Director of Learning Sciences, Amazon.com",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:candace-marie-thille",
+     "as_printed": "Candace Marie Thille"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:014",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Ryan Baker, Assistant Professor of Economics and Education at the University of Pennsylvania, Predicting students’ affect and motivation through meta-cognitive data",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ryan-s-baker-dblpbxryanbaker",
+     "as_printed": "Ryan S. Baker"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:015",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Remarks from Bryan Richardson, Senior Program Officer, the Bill & Melinda Gates Foundation’s K-12 program",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bryan-richardson-dblpbjbxcjeb",
+     "as_printed": "Bryan Richardson"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:016",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion on effective partnerships to leverage machine learning and improve education",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kumar-garg-dblpdcbxdgec",
+     "as_printed": "Kumar Garg"
+    },
+    {
+     "id": "name:steve-ritter",
+     "as_printed": "Steve Ritter"
+    },
+    {
+     "id": "name:heejae-lim",
+     "as_printed": "Heejae Lim"
+    },
+    {
+     "id": "name:jeremy-roschelle-dblpdjxbjji",
+     "as_printed": "Jeremy Roschelle"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:017",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion on ImageNets for education",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kumar-garg-dblpdcbxdgec",
+     "as_printed": "Kumar Garg"
+    },
+    {
+     "id": "name:john-whitmer-dblpbedxdgbi",
+     "as_printed": "John Whitmer"
+    },
+    {
+     "id": "name:aigner-picou",
+     "as_printed": "Aigner Picou"
+    },
+    {
+     "id": "name:scott-crossley-dblpedhxadij",
+     "as_printed": "Scott Crossley"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:018",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion of talent pipeline into education research and the learning engineering field",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kumar-garg-dblpdcbxdgec",
+     "as_printed": "Kumar Garg"
+    },
+    {
+     "id": "name:richard-tang-dblpbeexfgjh",
+     "as_printed": "Richard Tang"
+    },
+    {
+     "id": "name:ajoy-vase",
+     "as_printed": "Ajoy Vase"
+    },
+    {
+     "id": "name:ken-koedinger-dblpjdxdheb",
+     "as_printed": "Ken Koedinger"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:019",
+   "edition": 2,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Panel discussion on minimizing bias in machine learning in education",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:neil-heffernan",
+     "as_printed": "Neil Heffernan"
+    },
+    {
+     "id": "name:osonde-a-osoba-dblpaaxifid",
+     "as_printed": "Osonde A. Osoba"
+    },
+    {
+     "id": "name:emma-brunskill-dblpchxbchh",
+     "as_printed": "Emma Brunskill"
+    },
+    {
+     "id": "name:kathi-fisler-dblpaexeiad",
+     "as_printed": "Kathi Fisler"
+    }
+   ]
+  },
+  {
+   "id": "ml4ed2020:020",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ml4ed2020:021",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kumar-garg-dblpdcbxdgec",
+     "as_printed": "Kumar Garg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:neil-heffernan",
+     "as_printed": "Neil Heffernan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kayla-meyers",
+     "as_printed": "Kayla Meyers",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

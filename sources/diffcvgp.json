@@ -1,0 +1,990 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "diffcvgp",
+  "short": "DiffCVGP",
+  "name": "Differentiable Computer Vision, Graphics, and Physics in Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NeurIPS_atlas",
+  "site": "https://atlas-science.github.io/NeurIPS_atlas/diffcvgp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "December 6-12, 2020",
+   "place": "online",
+   "web": "https://neurips.cc/virtual/2020/workshop/16115",
+   "programme": true,
+   "host": "neurips"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:anshul-gupta-dblpejxdeaj",
+   "name": "Anshul Gupta",
+   "aliases": [],
+   "dblp": [
+    "49/3409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aratrik-chattopadhyay-dblpchjxdefi",
+   "name": "Aratrik Chattopadhyay",
+   "aliases": [],
+   "dblp": [
+    "279/3458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-millard",
+   "name": "David Millard",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-heiden-dblpbjjxjegf",
+   "name": "Eric Heiden",
+   "aliases": [],
+   "dblp": [
+    "199/9465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joydeep-medhi-dblpchjxdece",
+   "name": "Joydeep Medhi",
+   "aliases": [],
+   "dblp": [
+    "279/3424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vikram-gupta-dblpgfxgcbf",
+   "name": "Vikram Gupta",
+   "aliases": [],
+   "dblp": [
+    "65/6215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-tagliasacchi-dblpegxffbe",
+   "name": "Andrea Tagliasacchi",
+   "aliases": [],
+   "dblp": [
+    "46/5514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:augustin-harter-dblpchixhigd",
+   "name": "Augustin Harter",
+   "aliases": [],
+   "dblp": [
+    "278/7863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bethany-lusch-dblpbhcxbaeb",
+   "name": "Bethany Lusch",
+   "aliases": [],
+   "dblp": [
+    "172/1041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:camillo-taylor",
+   "name": "Camillo Taylor",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cinjon-resnick-dblpbjjxbjdf",
+   "name": "Cinjon Resnick",
+   "aliases": [],
+   "dblp": [
+    "199/1935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dan-biderman-dblpcffxhaai",
+   "name": "Dan Biderman",
+   "aliases": [],
+   "dblp": [
+    "255/7008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-ajisafe-dblpchhxbcaf",
+   "name": "Daniel Ajisafe",
+   "aliases": [],
+   "dblp": [
+    "277/1205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:derek-nowrouzezahrai-dblpdaxeccf",
+   "name": "Derek Nowrouzezahrai",
+   "aliases": [],
+   "dblp": [
+    "30/4225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dmitriy-rivkin-dblpchjxbbhe",
+   "name": "Dmitriy Rivkin",
+   "aliases": [],
+   "dblp": [
+    "279/1174"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:florian-shkurti-dblpcbxbaddd",
+   "name": "Florian Shkurti",
+   "aliases": [],
+   "dblp": [
+    "21/10333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:georgia-gkioxari-dblpbdfxeijf",
+   "name": "Georgia Gkioxari",
+   "aliases": [],
+   "dblp": [
+    "135/4895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jian-shi-dblphixecgg",
+   "name": "Jian Shi",
+   "aliases": [],
+   "dblp": [
+    "78/4266"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:johanna-hansen-dblpcafxdaji",
+   "name": "Johanna Hansen",
+   "aliases": [],
+   "dblp": [
+    "205/3098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-mccabe-dblpcadxcfcd",
+   "name": "John McCabe",
+   "aliases": [],
+   "dblp": [
+    "203/2523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+   "name": "Josh Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "t/JoshuaBTenenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jung-hee-kim-dblpcfxcfadyb",
+   "name": "Jung Hee Kim",
+   "aliases": [],
+   "dblp": [
+    "25/2503-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:juno-hwang-dblpchjxgehc",
+   "name": "Juno Hwang",
+   "aliases": [],
+   "dblp": [
+    "279/6472"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kelsey-allen-dblpbfdxjfci",
+   "name": "Kelsey Allen",
+   "aliases": [],
+   "dblp": [
+    "153/9528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:krishna-murthy-jatavallabhula-dblpbjcxhdje",
+   "name": "Krishna Murthy Jatavallabhula",
+   "aliases": [],
+   "dblp": [
+    "192/7394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kun-wang",
+   "name": "Kun Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:liam-paull-dblpfexheic",
+   "name": "Liam Paull",
+   "aliases": [],
+   "dblp": [
+    "54/7482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ming-lin",
+   "name": "Ming Lin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nils-thuerey-dblpecxehi",
+   "name": "Nils Thuerey",
+   "aliases": [],
+   "dblp": [
+    "42/478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nisarg-shah-dblpjfxjfaiyb",
+   "name": "Nisarg Shah",
+   "aliases": [],
+   "dblp": [
+    "95/9508-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paula-gradu-dblpchaxabce",
+   "name": "Paula Gradu",
+   "aliases": [],
+   "dblp": [
+    "270/0124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-battaglia-dblpebxdeaa",
+   "name": "Peter Battaglia",
+   "aliases": [],
+   "dblp": [
+    "41/3400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-quinn-dblpbfhxiehd",
+   "name": "Peter Quinn",
+   "aliases": [],
+   "dblp": [
+    "157/8473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rahul-venkatesh-dblpchhxjgba",
+   "name": "Rahul Venkatesh",
+   "aliases": [],
+   "dblp": [
+    "277/9610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanja-fidler-dblpaixggah",
+   "name": "Sanja Fidler",
+   "aliases": [],
+   "dblp": [
+    "08/6607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sebastian-lunz-dblpccaxfgje",
+   "name": "Sebastian Lunz",
+   "aliases": [],
+   "dblp": [
+    "220/5694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seokju-lee",
+   "name": "Seokju Lee",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shuran-song-dblpbcdxeedd",
+   "name": "Shuran Song",
+   "aliases": [],
+   "dblp": [
+    "123/4433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:victoria-dean-dblpchaxaehd",
+   "name": "Victoria Dean",
+   "aliases": [],
+   "dblp": [
+    "270/0473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuanming-hu-dblpcaexebba",
+   "name": "Yuanming Hu",
+   "aliases": [],
+   "dblp": [
+    "204/4110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zijun-cui-dblpcggxeghf",
+   "name": "Zijun Cui",
+   "aliases": [],
+   "dblp": [
+    "266/4675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "diffcvgp2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Sparse-input neural network augmentations for differentiable simulators",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-heiden-dblpbjjxjegf",
+     "as_printed": "Eric Heiden"
+    },
+    {
+     "id": "name:david-millard",
+     "as_printed": "David Millard"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "End-to-end differentiable 6DoF object pose estimation with local and global constraints",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anshul-gupta-dblpejxdeaj",
+     "as_printed": "Anshul Gupta"
+    },
+    {
+     "id": "name:joydeep-medhi-dblpchjxdece",
+     "as_printed": "Joydeep Medhi"
+    },
+    {
+     "id": "name:aratrik-chattopadhyay-dblpchjxdefi",
+     "as_printed": "Aratrik Chattopadhyay"
+    },
+    {
+     "id": "name:vikram-gupta-dblpgfxgcbf",
+     "as_printed": "Vikram Gupta"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "diffcvgp2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sanja-fidler-dblpaixggah",
+     "as_printed": "Sanja Fidler"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrea-tagliasacchi-dblpegxffbe",
+     "as_printed": "Andrea Tagliasacchi"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:peter-battaglia-dblpebxdeaa",
+     "as_printed": "Peter Battaglia"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Camillo Jose Taylor",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:camillo-taylor",
+     "as_printed": "Camillo Taylor"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "phiflow - A differentiable PDE solving framework for deep learning via physical simulations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nils-thuerey-dblpecxehi",
+     "as_printed": "Nils Thuerey"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Differentiable HDR image synthesis using multi-exposure images",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jung-hee-kim-dblpcfxcfadyb",
+     "as_printed": "Jung Hee Kim"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "DELUCA - Differentiable control library - environments, methods, and benchmarking",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:paula-gradu-dblpchaxabce",
+     "as_printed": "Paula Gradu"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Blendshape-augmented facial action units detection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zijun-cui-dblpcggxeghf",
+     "as_printed": "Zijun Cui"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Inverse articulated-body dynamics from video via variational sequential Monte-Carlo",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dan-biderman-dblpcffxhaai",
+     "as_printed": "Dan Biderman"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bethany-lusch-dblpbhcxbaeb",
+     "as_printed": "Bethany Lusch"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yuanming-hu-dblpcaexebba",
+     "as_printed": "Yuanming Hu"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:georgia-gkioxari-dblpbdfxeijf",
+     "as_printed": "Georgia Gkioxari"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ming-lin",
+     "as_printed": "Ming Lin"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Using differentiable physics for self-supervised assimilation of chaotic dynamical systems",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:john-mccabe-dblpcadxcfcd",
+     "as_printed": "John McCabe"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Learned equivariant rendering without transformation supervision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cinjon-resnick-dblpbjjxbjdf",
+     "as_printed": "Cinjon Resnick"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Differentiable data augmentation with Kornia",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jian-shi-dblphixecgg",
+     "as_printed": "Jian Shi"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Semantic adversarial robustness with differentiable ray-tracing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rahul-venkatesh-dblpchhxjgba",
+     "as_printed": "Rahul Venkatesh"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Inverse graphics GAN",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sebastian-lunz-dblpccaxfgje",
+     "as_printed": "Sebastian Lunz"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Instance-wise depth and motion learning from monocular videos",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:seokju-lee",
+     "as_printed": "Seokju Lee"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "System level differentiable simulation of radio access networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dmitriy-rivkin-dblpchjxbbhe",
+     "as_printed": "Dmitriy Rivkin"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Solving physics puzzles by reasoning about paths",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:augustin-harter-dblpchixhigd",
+     "as_printed": "Augustin Harter"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:024",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Tractable loss function and color image generation of multinary restricted Boltzmann machine",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:juno-hwang-dblpchjxgehc",
+     "as_printed": "Juno Hwang"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:025",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Differentiable path tracing by regularizing discontinuities",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:peter-quinn-dblpbfhxiehd",
+     "as_printed": "Peter Quinn"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:026",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Spring-Rod system identification via differentiable physics engine",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kun-wang",
+     "as_printed": "Kun Wang"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:027",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "MSR-Net: Multi-scale relighting network for one-to-one relighting",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nisarg-shah-dblpjfxjfaiyb",
+     "as_printed": "Nisarg Shah"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:028",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Towards end-to-end training of proposal-based 3D human pose estimation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-ajisafe-dblpchhxbcaf",
+     "as_printed": "Daniel Ajisafe"
+    }
+   ]
+  },
+  {
+   "id": "diffcvgp2020:029",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "diffcvgp2020:030",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krishna-murthy-jatavallabhula-dblpbjcxhdje",
+     "as_printed": "Krishna Murthy Jatavallabhula",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kelsey-allen-dblpbfdxjfci",
+     "as_printed": "Kelsey Allen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:victoria-dean-dblpchaxaehd",
+     "as_printed": "Victoria Dean",
+     "role": "organizer"
+    },
+    {
+     "id": "name:johanna-hansen-dblpcafxdaji",
+     "as_printed": "Johanna Hansen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shuran-song-dblpbcdxeedd",
+     "as_printed": "Shuran Song",
+     "role": "organizer"
+    },
+    {
+     "id": "name:florian-shkurti-dblpcbxbaddd",
+     "as_printed": "Florian Shkurti",
+     "role": "organizer"
+    },
+    {
+     "id": "name:liam-paull-dblpfexheic",
+     "as_printed": "Liam Paull",
+     "role": "organizer"
+    },
+    {
+     "id": "name:derek-nowrouzezahrai-dblpdaxeccf",
+     "as_printed": "Derek Nowrouzezahrai",
+     "role": "organizer"
+    },
+    {
+     "id": "name:josh-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Josh Tenenbaum",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
