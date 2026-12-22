@@ -1,9 +1,9 @@
 # Makes new atlas repositories, so the owner does not have to do it by hand for every conference or workshop.
 # Run it from the Actions tab (or by Claude): "new-atlas" -> Run workflow -> names, separated by spaces.
-# For every name it makes a PUBLIC repository of ZeboZebo702 with a main branch, a start page docs/index.html,
+# For every name it makes a PUBLIC repository of the organization ATLAS-science with a main branch, a start page docs/index.html,
 # and switches GitHub Pages on (branch main, folder /docs). A repository that exists already is only checked
 # (Pages switched on when it is off). Nothing is ever deleted.
-# Needs the secret ATLAS_ADMIN_TOKEN: a fine-grained token of ZeboZebo702 with "All repositories" and the
+# Needs the secret ATLAS_ADMIN_TOKEN: a fine-grained token with the owner ATLAS-science, "All repositories" and the
 # permissions Administration, Contents and Pages (read and write).
 name: new-atlas
 
@@ -26,7 +26,7 @@ jobs:
           REPOS: ${{ inputs.repos }}
         run: |
           set -u
-          owner=ZeboZebo702
+          owner=ATLAS-science
           [ -n "$GH_TOKEN" ] || { echo "The secret ATLAS_ADMIN_TOKEN is missing"; exit 1; }
           page=$(printf '<!DOCTYPE html>\n<title>Authors atlas</title>\n<p>This atlas is being built.</p>\n' | base64 -w0)
           failed=0
@@ -35,7 +35,7 @@ jobs:
             if gh api "repos/$owner/$r" >/dev/null 2>&1; then
               echo "$r: exists"
             else
-              gh api user/repos -f name="$r" -F private=false -F auto_init=true \
+              gh api "orgs/$owner/repos" -f name="$r" -F private=false -F auto_init=true \
                 -f description="Authors atlas: who wrote with whom" >/dev/null && echo "$r: made" || { echo "$r: NOT made"; failed=1; continue; }
               sleep 3
             fi
@@ -49,6 +49,6 @@ jobs:
               gh api -X POST "repos/$owner/$r/pages" -f "source[branch]=main" -f "source[path]=/docs" >/dev/null \
                 && echo "$r: Pages on" || { echo "$r: Pages NOT on"; failed=1; }
             fi
-            echo "https://zebozebo702.github.io/$r/"
+            echo "https://atlas-science.github.io/$r/"
           done
           exit $failed

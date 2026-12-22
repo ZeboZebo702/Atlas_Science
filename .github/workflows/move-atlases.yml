@@ -40,6 +40,10 @@ jobs:
           gh api -i user | tr -d '\r' | grep -i '^x-oauth-scopes:' | grep -qw repo || { echo "::error::ATLAS_MOVE has no scope repo"; exit 1; }
           role=$(gh api user/memberships/orgs/ATLAS-science --jq .role 2>/dev/null || echo unknown); echo "role in ATLAS-science: $role"
           GH_TOKEN="$ADMIN" gh api orgs/ATLAS-science/repos --jq length >/dev/null && echo "ATLAS_ADMIN_TOKEN reads the organization" || echo "::warning::ATLAS_ADMIN_TOKEN does not read the organization"
+          # writes that change nothing: the same description again, and the same Pages site built again
+          d=$(gh api repos/ATLAS-science/WOCC_atlas --jq '.description // ""')
+          GH_TOKEN="$ADMIN" gh api -X PATCH repos/ATLAS-science/WOCC_atlas -f description="$d" >/dev/null && echo "ATLAS_ADMIN_TOKEN: Administration works" || echo "::warning::ATLAS_ADMIN_TOKEN: Administration does NOT work"
+          GH_TOKEN="$ADMIN" gh api -X POST repos/ATLAS-science/WOCC_atlas/pages/builds >/dev/null && echo "ATLAS_ADMIN_TOKEN: Pages works" || echo "::warning::ATLAS_ADMIN_TOKEN: Pages does NOT work"
       - name: Move
         if: inputs.mode == 'move'
         run: |

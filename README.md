@@ -8,21 +8,21 @@ one person can be followed **across conferences**, and co-author links can be se
 
 | Conference | Its own atlas |
 |---|---|
-| IWLS: International Workshop on Logic & Synthesis (1987-2026) | [site](https://zebozebo702.github.io/IWLS_ATLAS/) · [repository](https://github.com/ZeboZebo702/IWLS_ATLAS) |
-| IWSBP: International Workshop on Boolean Problems (1994-2026) | [site](https://zebozebo702.github.io/IWSBP_Atlas/) · [repository](https://github.com/ZeboZebo702/IWSBP_Atlas) |
-| ARITH: IEEE Symposium on Computer Arithmetic (1969-2026) | [site](https://zebozebo702.github.io/ARITH_Atlas/) · [repository](https://github.com/ZeboZebo702/ARITH_Atlas) |
-| DATE: Design, Automation and Test in Europe (1998-2026) | [site](https://zebozebo702.github.io/DATE_atlas/) · [repository](https://github.com/ZeboZebo702/DATE_atlas) |
-| DAC: Design Automation Conference (1964-2026) | [site](https://zebozebo702.github.io/DAC_atlas/) · [repository](https://github.com/ZeboZebo702/DAC_atlas) |
-| ICCAD: IEEE/ACM International Conference on Computer-Aided Design (1988-2025) | [site](https://zebozebo702.github.io/ICCAD_atlas/) · [repository](https://github.com/ZeboZebo702/ICCAD_atlas) |
-| ASP-DAC: Asia and South Pacific Design Automation Conference (1995-2026) | [site](https://zebozebo702.github.io/ASP-DAC_atlas/) · [repository](https://github.com/ZeboZebo702/ASP-DAC_atlas) |
-| FPL: International Conference on Field-Programmable Logic and Applications (1992-2026) | [site](https://zebozebo702.github.io/FPL_atlas/) · [repository](https://github.com/ZeboZebo702/FPL_atlas) |
-| RM: Reed-Muller Workshop (1993-2025) | [site](https://zebozebo702.github.io/RM_Atlas/) · [repository](https://github.com/ZeboZebo702/RM_Atlas) |
-| ISMVL: IEEE International Symposium on Multiple-Valued Logic (1971-2026) | [site](https://zebozebo702.github.io/ISMVL_atlas/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) |
-| ULSIWS: International Workshop on Post-Binary ULSI Systems (1992-2026, held inside ISMVL) | [site](https://zebozebo702.github.io/ISMVL_atlas/ulsi/) · [repository](https://github.com/ZeboZebo702/ISMVL_atlas) (folder `ulsi/`) |
-| ISCAS: IEEE International Symposium on Circuits and Systems (1988-2026) | [site](https://zebozebo702.github.io/ISCAS_atlas/) · [repository](https://github.com/ZeboZebo702/ISCAS_atlas) |
-| DSD: Euromicro Conference on Digital System Design (1998-2026) | [site](https://zebozebo702.github.io/DSD_atlas/) · [repository](https://github.com/ZeboZebo702/DSD_atlas) |
-| SEAA: Euromicro Conference on Software Engineering and Advanced Applications (EUROMICRO Conference 1994-2004, SEAA 2005-2026) | [site](https://zebozebo702.github.io/SEAA_atlas/) · [repository](https://github.com/ZeboZebo702/SEAA_atlas) |
-| DSD/SEAA WiP: the Work in Progress session of DSD and SEAA (2012, 2015-2018, 2020, 2023-2026 so far) | [site](https://zebozebo702.github.io/DSD_atlas/wip/) · [repository](https://github.com/ZeboZebo702/DSD_atlas) (folder `wip/`) |
+| IWLS: International Workshop on Logic & Synthesis (1987-2026) | [site](https://atlas-science.github.io/IWLS_ATLAS/) · [repository](https://github.com/ATLAS-science/IWLS_ATLAS) |
+| IWSBP: International Workshop on Boolean Problems (1994-2026) | [site](https://atlas-science.github.io/IWSBP_Atlas/) · [repository](https://github.com/ATLAS-science/IWSBP_Atlas) |
+| ARITH: IEEE Symposium on Computer Arithmetic (1969-2026) | [site](https://atlas-science.github.io/ARITH_Atlas/) · [repository](https://github.com/ATLAS-science/ARITH_Atlas) |
+| DATE: Design, Automation and Test in Europe (1998-2026) | [site](https://atlas-science.github.io/DATE_atlas/) · [repository](https://github.com/ATLAS-science/DATE_atlas) |
+| DAC: Design Automation Conference (1964-2026) | [site](https://atlas-science.github.io/DAC_atlas/) · [repository](https://github.com/ATLAS-science/DAC_atlas) |
+| ICCAD: IEEE/ACM International Conference on Computer-Aided Design (1988-2025) | [site](https://atlas-science.github.io/ICCAD_atlas/) · [repository](https://github.com/ATLAS-science/ICCAD_atlas) |
+| ASP-DAC: Asia and South Pacific Design Automation Conference (1995-2026) | [site](https://atlas-science.github.io/ASP-DAC_atlas/) · [repository](https://github.com/ATLAS-science/ASP-DAC_atlas) |
+| FPL: International Conference on Field-Programmable Logic and Applications (1992-2026) | [site](https://atlas-science.github.io/FPL_atlas/) · [repository](https://github.com/ATLAS-science/FPL_atlas) |
+| RM: Reed-Muller Workshop (1993-2025) | [site](https://atlas-science.github.io/RM_Atlas/) · [repository](https://github.com/ATLAS-science/RM_Atlas) |
+| ISMVL: IEEE International Symposium on Multiple-Valued Logic (1971-2026) | [site](https://atlas-science.github.io/ISMVL_atlas/) · [repository](https://github.com/ATLAS-science/ISMVL_atlas) |
+| ULSIWS: International Workshop on Post-Binary ULSI Systems (1992-2026, held inside ISMVL) | [site](https://atlas-science.github.io/ISMVL_atlas/ulsi/) · [repository](https://github.com/ATLAS-science/ISMVL_atlas) (folder `ulsi/`) |
+| ISCAS: IEEE International Symposium on Circuits and Systems (1988-2026) | [site](https://atlas-science.github.io/ISCAS_atlas/) · [repository](https://github.com/ATLAS-science/ISCAS_atlas) |
+| DSD: Euromicro Conference on Digital System Design (1998-2026) | [site](https://atlas-science.github.io/DSD_atlas/) · [repository](https://github.com/ATLAS-science/DSD_atlas) |
+| SEAA: Euromicro Conference on Software Engineering and Advanced Applications (EUROMICRO Conference 1994-2004, SEAA 2005-2026) | [site](https://atlas-science.github.io/SEAA_atlas/) · [repository](https://github.com/ATLAS-science/SEAA_atlas) |
+| DSD/SEAA WiP: the Work in Progress session of DSD and SEAA (2012, 2015-2018, 2020, 2023-2026 so far) | [site](https://atlas-science.github.io/DSD_atlas/wip/) · [repository](https://github.com/ATLAS-science/DSD_atlas) (folder `wip/`) |
 
 ## What you see
 
