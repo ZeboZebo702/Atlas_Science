@@ -34,6 +34,9 @@ one person can be followed **across conferences**, and co-author links can be se
 | DS-FPGA: Workshop on Domain-Specialized FPGAs (2025-2026, held inside ISFPGA) | [site](https://atlas-science.github.io/ISFPGA_atlas/dsfpga/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | OLAF: International Workshop on Overlay Architectures for FPGAs (2013-2017, twice with ISFPGA) | [site](https://atlas-science.github.io/OLAF_atlas/) · [repository](https://github.com/ATLAS-science/OLAF_atlas) |
 | SCCM: Workshop on Security for Custom Computing Machines (2019-2025, with ISFPGA, FPL and FCCM) | [site](https://atlas-science.github.io/SCCM_atlas/) · [repository](https://github.com/ATLAS-science/SCCM_atlas) |
+| MICRO: IEEE/ACM International Symposium on Microarchitecture (Annual Workshop on Microprogramming until 1990; 1972-2026) | [site](https://atlas-science.github.io/MICRO_atlas/) · [repository](https://github.com/ATLAS-science/MICRO_atlas) |
+| 29 workshops held only with MICRO (2006-2026) | [list](https://github.com/ATLAS-science/MICRO_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/MICRO_atlas) (a folder for each) |
+| 9 workshops held with MICRO and also with ISCA, HPCA, ASPLOS, ISPASS or ICS: [HASP](https://atlas-science.github.io/HASP_atlas/), [DOSSA](https://atlas-science.github.io/DOSSA_atlas/), [HiPChips](https://atlas-science.github.io/HiPChips_atlas/), [PACS](https://atlas-science.github.io/PACS_atlas/), [DISCC](https://atlas-science.github.io/DISCC_atlas/), [CARRV](https://atlas-science.github.io/CARRV_atlas/), [FastPath](https://atlas-science.github.io/FastPath_atlas/), [CBP](https://atlas-science.github.io/CBP_atlas/), [Ramulator & DRAM Bender](https://atlas-science.github.io/Ramulator_atlas/) | a repository for each |
 
 ## What you see
 

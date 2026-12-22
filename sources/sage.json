@@ -1,0 +1,192 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sage",
+  "short": "SAGE",
+  "name": "Workshop on System and Architecture for Generative AI on the Edge/Mobile Platforms",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/sage/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "October 28, 2023",
+   "place": "Toronto, ON, Canada",
+   "web": "https://sites.google.com/view/sage2023/",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amir-yazdanbakhsh-dblpeexihef",
+   "name": "Amir Yazdanbakhsh",
+   "aliases": [],
+   "dblp": [
+    "44/8745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hongil-yoon-dblpdexfbhi",
+   "name": "Hongil Yoon",
+   "aliases": [],
+   "dblp": [
+    "34/5178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jae-w-lee-dblpcbxegif",
+   "name": "Jae W. Lee",
+   "aliases": [],
+   "dblp": [
+    "21/4685"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tianqi-chen-dblpjexiacdyb",
+   "name": "Tianqi Chen",
+   "aliases": [],
+   "dblp": [
+    "94/8023-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vijay-janapa-reddi-dblpiixcgba",
+   "name": "Vijay Janapa Reddi",
+   "aliases": [],
+   "dblp": [
+    "88/2610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vikas-chandra-dblpfhxfbgd",
+   "name": "Vikas Chandra",
+   "aliases": [],
+   "dblp": [
+    "57/5163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yingyan-celine-lin-dblpbcaxgjib",
+   "name": "Yingyan Celine Lin",
+   "aliases": [],
+   "dblp": [
+    "120/6981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sage2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sage2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hongil-yoon-dblpdexfbhi",
+     "as_printed": "Hongil Yoon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amir-yazdanbakhsh-dblpeexihef",
+     "as_printed": "Amir Yazdanbakhsh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yingyan-celine-lin-dblpbcaxgjib",
+     "as_printed": "Yingyan Celine Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jae-w-lee-dblpcbxegif",
+     "as_printed": "Jae W. Lee",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "sage2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sage2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Efficient Generative AI for the Metaverse",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vikas-chandra-dblpfhxfbgd",
+     "as_printed": "Vikas Chandra"
+    }
+   ]
+  },
+  {
+   "id": "sage2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Abstractions for Machine Learning Compilation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tianqi-chen-dblpjexiacdyb",
+     "as_printed": "Tianqi Chen"
+    }
+   ]
+  }
+ ]
+}

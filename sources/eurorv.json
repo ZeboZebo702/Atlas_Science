@@ -1,0 +1,827 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "eurorv",
+  "short": "Euro-RV",
+  "name": "European Workshop on Hardware-software Co-Design for Future RISC-V Architectures",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/eurorv/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "October 31, 2026",
+   "place": "Athens, Greece",
+   "web": "https://euro-rv.github.io/",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andrew-beggs-dblpciixcjjg",
+   "name": "Andrew Beggs",
+   "aliases": [],
+   "dblp": [
+    "288/2996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baha-eddine-ouni",
+   "name": "Baha Eddine Ouni",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-shaw-dblpcicxdhfe",
+   "name": "Carl Shaw",
+   "aliases": [],
+   "dblp": [
+    "282/3754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hadi-sadeghi-taheri",
+   "name": "Hadi Sadeghi Taheri",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harry-van-haaren",
+   "name": "Harry van Haaren",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioan-hadade-dblpbegxdacf",
+   "name": "Ioan Hadade",
+   "aliases": [],
+   "dblp": [
+    "146/3025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-marsden-dblpbdaxahea",
+   "name": "Olivier Marsden",
+   "aliases": [],
+   "dblp": [
+    "130/0740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subhomoy-bhattacharyya-dblpcdexaagi",
+   "name": "Subhomoy Bhattacharyya",
+   "aliases": [],
+   "dblp": [
+    "234/0068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timon-evenblij-dblpcfixfiga",
+   "name": "Timon Evenblij",
+   "aliases": [],
+   "dblp": [
+    "258/5860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uras-tos-dblpfbxbajca",
+   "name": "Uras Tos",
+   "aliases": [],
+   "dblp": [
+    "51/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arindam-mallik-dblphaxciif",
+   "name": "Arindam Mallik",
+   "aliases": [],
+   "dblp": [
+    "70/2885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:babak-falsafi-dblpfxbabakfalsafi",
+   "name": "Babak Falsafi",
+   "aliases": [],
+   "dblp": [
+    "f/BabakFalsafi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bing-guo",
+   "name": "Bing Guo",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carlos-pena-dblpigxiidg",
+   "name": "Carlos Peña",
+   "aliases": [],
+   "dblp": [
+    "86/8836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dimitris-gizopoulos-dblphjxbgjb",
+   "name": "Dimitris Gizopoulos",
+   "aliases": [],
+   "dblp": [
+    "79/1691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dionisios-n-pnevmatikatos-dblpaexdgjg",
+   "name": "Dionisios N. Pnevmatikatos",
+   "aliases": [],
+   "dblp": [
+    "04/3696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:georgios-goumas-dblphexdceg",
+   "name": "Georgios Goumas",
+   "aliases": [],
+   "dblp": [
+    "74/3246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:iasonas-georgakas-dblpebexecaj",
+   "name": "Iasonas Georgakas",
+   "aliases": [],
+   "dblp": [
+    "414/4209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiapeng-guan-dblpdhfxejaj",
+   "name": "Jiapeng Guan",
+   "aliases": [],
+   "dblp": [
+    "375/4909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jie-zhang-dblpiexgiijyei",
+   "name": "Jie Zhang",
+   "aliases": [],
+   "dblp": [
+    "84/6889-48"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jing-li-dblplxjinglicb",
+   "name": "Jing Li",
+   "aliases": [],
+   "dblp": [
+    "l/JingLi21"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julian-pavon-dblpcffxfaja",
+   "name": "Julian Pavon",
+   "aliases": [],
+   "dblp": [
+    "255/5090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kalliopi-tzimi-dblpefcxagih",
+   "name": "Kalliopi Tzimi",
+   "aliases": [],
+   "dblp": [
+    "452/0687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:konstantinos-tovletoglou-dblpcaaxieej",
+   "name": "Konstantinos Tovletoglou",
+   "aliases": [],
+   "dblp": [
+    "200/8449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manu-perumkunnil-dblpbeexegaa",
+   "name": "Manu Perumkunnil",
+   "aliases": [],
+   "dblp": [
+    "144/4600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:negin-mahani-dblpcbxbbahb",
+   "name": "Negin Mahani",
+   "aliases": [],
+   "dblp": [
+    "21/11071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikolaos-dimou-dblpcdexbeib",
+   "name": "Nikolaos Dimou",
+   "aliases": [],
+   "dblp": [
+    "234/1481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nitesh-narayana-gs-dblpdgbxbdfg",
+   "name": "Nitesh Narayana GS",
+   "aliases": [],
+   "dblp": [
+    "361/1356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:osman-unsal-dblphjxbiaj",
+   "name": "Osman Unsal",
+   "aliases": [],
+   "dblp": [
+    "79/1809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pablo-balbi",
+   "name": "Pablo Balbi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:renshuang-jiang-dblpdifxbbhj",
+   "name": "Renshuang Jiang",
+   "aliases": [],
+   "dblp": [
+    "385/1179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sam-ainsworth-dblpbibxafej",
+   "name": "Sam Ainsworth",
+   "aliases": [],
+   "dblp": [
+    "181/0549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shvan-haji-karim",
+   "name": "Shvan Haji Karim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sotiris-totomis-dblpedhxjgfg",
+   "name": "Sotiris Totomis",
+   "aliases": [],
+   "dblp": [
+    "437/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sourav-sengupta",
+   "name": "Sourav Sengupta",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tinglue-wang-dblpeacxcdih",
+   "name": "Tinglue Wang",
+   "aliases": [],
+   "dblp": [
+    "402/2387"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vassilis-papaefstathiou-dblpjbxebcb",
+   "name": "Vassilis Papaefstathiou",
+   "aliases": [],
+   "dblp": [
+    "91/4121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vinay-kumar-baapanapalli-yadaiah-dblpefaxdbci",
+   "name": "Vinay Kumar Baapanapalli Yadaiah",
+   "aliases": [],
+   "dblp": [
+    "450/3128"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xin-si-dblpcbgxdgig",
+   "name": "Xin Si",
+   "aliases": [],
+   "dblp": [
+    "216/3686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhe-jiang-dblpfaxegcjye",
+   "name": "Zhe Jiang",
+   "aliases": [],
+   "dblp": [
+    "50/4629-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhenghui-guo-dblpdjbxbhbb",
+   "name": "Zhenghui Guo",
+   "aliases": [],
+   "dblp": [
+    "391/1711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "eurorv2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "eurorv2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:julian-pavon-dblpcffxfaja",
+     "as_printed": "Julian Pavon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nitesh-narayana-gs-dblpdgbxbdfg",
+     "as_printed": "Nitesh Narayana GS",
+     "role": "organizer"
+    },
+    {
+     "id": "name:negin-mahani-dblpcbxbbahb",
+     "as_printed": "Negin Mahani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sourav-sengupta",
+     "as_printed": "Sourav Sengupta",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arindam-mallik-dblphaxciif",
+     "as_printed": "Arindam Mallik",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pablo-balbi",
+     "as_printed": "Pablo Balbi",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:002",
+   "edition": 1,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "eurorv2026:003",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Opening remarks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dimitris-gizopoulos-dblphjxbgjb",
+     "as_printed": "Dimitris Gizopoulos"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:004",
+   "edition": 1,
+   "year": 2026,
+   "kind": "keynote",
+   "title": "Towards efficient, virtualized, multi tenant reconfigurable accelerator deployment",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dionisios-n-pnevmatikatos-dblpaexdgjg",
+     "as_printed": "Dionisios N. Pnevmatikatos"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:005",
+   "edition": 1,
+   "year": 2026,
+   "kind": "demo",
+   "title": "Pre-silicon GPP development on emulators and simulators",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:carl-shaw-dblpcicxdhfe",
+     "as_printed": "Carl Shaw"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:006",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "SystemCXL: Enabling CXL Architecture Exploration with Functional and Timing Models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shvan-haji-karim",
+     "as_printed": "Shvan Haji Karim"
+    },
+    {
+     "id": "name:konstantinos-tovletoglou-dblpcaaxieej",
+     "as_printed": "Konstantinos Tovletoglou"
+    },
+    {
+     "id": "name:kalliopi-tzimi-dblpefcxagih",
+     "as_printed": "Kalliopi Tzimi"
+    },
+    {
+     "id": "name:vinay-kumar-baapanapalli-yadaiah-dblpefaxdbci",
+     "as_printed": "Vinay Kumar Baapanapalli Yadaiah"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:007",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "When Long Vectors Are Not Enough: RVV Lessons from Atmospheric Physics Kernels",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:carlos-pena-dblpigxiidg",
+     "as_printed": "Carlos Peña"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:008",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Making Heterogeneous Parallel Error Detection Practical in RISC-V Systems: Lessons from MEEK and PEEK",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tinglue-wang-dblpeacxcdih",
+     "as_printed": "Tinglue Wang"
+    },
+    {
+     "id": "name:zhenghui-guo-dblpdjbxbhbb",
+     "as_printed": "Zhenghui Guo"
+    },
+    {
+     "id": "name:bing-guo",
+     "as_printed": "Bing Guo"
+    },
+    {
+     "id": "name:jiapeng-guan-dblpdhfxejaj",
+     "as_printed": "Jiapeng Guan"
+    },
+    {
+     "id": "name:renshuang-jiang-dblpdifxbbhj",
+     "as_printed": "Renshuang Jiang"
+    },
+    {
+     "id": "name:jie-zhang-dblpiexgiijyei",
+     "as_printed": "Jie Zhang"
+    },
+    {
+     "id": "name:jing-li-dblplxjinglicb",
+     "as_printed": "Jing Li"
+    },
+    {
+     "id": "name:xin-si-dblpcbgxdgig",
+     "as_printed": "Xin Si"
+    },
+    {
+     "id": "name:sam-ainsworth-dblpbibxafej",
+     "as_printed": "Sam Ainsworth"
+    },
+    {
+     "id": "name:zhe-jiang-dblpfaxegcjye",
+     "as_printed": "Zhe Jiang"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:009",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Lockstep RTL Co-Simulation for a Linux-capable RISC-V SoC: An Environment for ISS Evaluation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:iasonas-georgakas-dblpebexecaj",
+     "as_printed": "Iasonas Georgakas"
+    },
+    {
+     "id": "name:nikolaos-dimou-dblpcdexbeib",
+     "as_printed": "Nikolaos Dimou"
+    },
+    {
+     "id": "name:sotiris-totomis-dblpedhxjgfg",
+     "as_printed": "Sotiris Totomis"
+    },
+    {
+     "id": "name:vassilis-papaefstathiou-dblpjbxebcb",
+     "as_printed": "Vassilis Papaefstathiou"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:010",
+   "edition": 1,
+   "year": 2026,
+   "kind": "demo",
+   "title": "TURBO: Tuning Utilities for Risc-V Benchmarking and Optimization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:harry-van-haaren",
+     "as_printed": "Harry van Haaren"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:011",
+   "edition": 1,
+   "year": 2026,
+   "kind": "demo",
+   "title": "How Well Does Your Code Run On Hardware That Doesn't Exist (Yet)?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-beggs-dblpciixcjjg",
+     "as_printed": "Andrew Beggs"
+    },
+    {
+     "id": "name:ioan-hadade-dblpbegxdacf",
+     "as_printed": "Ioan Hadade"
+    },
+    {
+     "id": "name:olivier-marsden-dblpbdaxahea",
+     "as_printed": "Olivier Marsden"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:012",
+   "edition": 1,
+   "year": 2026,
+   "kind": "demo",
+   "title": "Automated Cross-Layer Analysis for AI and HPC Architectural Simulation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:baha-eddine-ouni",
+     "as_printed": "Baha Eddine Ouni"
+    },
+    {
+     "id": "name:subhomoy-bhattacharyya-dblpcdexaagi",
+     "as_printed": "Subhomoy Bhattacharyya"
+    },
+    {
+     "id": "name:uras-tos-dblpfbxbajca",
+     "as_printed": "Uras Tos"
+    },
+    {
+     "id": "name:timon-evenblij-dblpcfixfiga",
+     "as_printed": "Timon Evenblij"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:013",
+   "edition": 1,
+   "year": 2026,
+   "kind": "panel",
+   "title": "Panel discussion",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:osman-unsal-dblphjxbiaj",
+     "as_printed": "Osman Unsal",
+     "role": "moderator"
+    },
+    {
+     "id": "name:babak-falsafi-dblpfxbabakfalsafi",
+     "as_printed": "Babak Falsafi",
+     "role": "panelist"
+    },
+    {
+     "id": "name:georgios-goumas-dblphexdceg",
+     "as_printed": "Georgios Goumas",
+     "role": "panelist"
+    },
+    {
+     "id": "name:manu-perumkunnil-dblpbeexegaa",
+     "as_printed": "Manu Perumkunnil",
+     "role": "panelist"
+    }
+   ]
+  },
+  {
+   "id": "eurorv2026:014",
+   "edition": 1,
+   "year": 2026,
+   "kind": "poster",
+   "title": "Semi-Automated Workload Abstraction with a Static Analyzer",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hadi-sadeghi-taheri",
+     "as_printed": "Hadi Sadeghi Taheri"
+    }
+   ]
+  }
+ ]
+}

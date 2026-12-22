@@ -1,0 +1,815 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "roboarch",
+  "short": "RoboARCH",
+  "name": "Workshop on Robotics Acceleration with Computing Hardware",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/roboarch/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "October 28, 2023",
+   "place": "Toronto, ON, Canada",
+   "web": "https://sites.google.com/bu.edu/roboarch2023",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 2,
+   "year": 2024,
+   "dates": "November 3, 2024",
+   "place": "Austin, TX, USA",
+   "web": "https://sites.google.com/bu.edu/roboarch2024",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sabrina-m-neuman-dblpbixbbegi",
+   "name": "Sabrina M. Neuman",
+   "aliases": [],
+   "dblp": [
+    "18/11468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-plancher-dblpcbaxjigh",
+   "name": "Brian Plancher",
+   "aliases": [],
+   "dblp": [
+    "210/9867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abin-binoy-george",
+   "name": "Abin Binoy George",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zishen-wan-dblpcejxiaeh",
+   "name": "Zishen Wan",
+   "aliases": [],
+   "dblp": [
+    "249/8047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alp-eren-yilmaz-dblpecgxcbcb",
+   "name": "Alp Eren Yilmaz",
+   "aliases": [],
+   "dblp": [
+    "426/2121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arijit-raychowdhury-dblpgaxeeea",
+   "name": "Arijit Raychowdhury",
+   "aliases": [],
+   "dblp": [
+    "60/4440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-batten-dblpcaxegab",
+   "name": "Christopher Batten",
+   "aliases": [],
+   "dblp": [
+    "20/4601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:derin-ozturk-dblpdejxfici",
+   "name": "Derin Ozturk",
+   "aliases": [],
+   "dblp": [
+    "349/5828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinyeol-kim-dblpdgjxbjge",
+   "name": "Jinyeol Kim",
+   "aliases": [],
+   "dblp": [
+    "369/1964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jongwon-oh-dblpdhaxbcgh",
+   "name": "Jongwon Oh",
+   "aliases": [],
+   "dblp": [
+    "370/1267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-ting-dblpbddxbdgc",
+   "name": "Justin Ting",
+   "aliases": [],
+   "dblp": [
+    "133/1362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lillian-pentecost-dblpbhexebih",
+   "name": "Lillian Pentecost",
+   "aliases": [],
+   "dblp": [
+    "174/4187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohamed-ibrahim-dblpcfcxiafh",
+   "name": "Mohamed Ibrahim",
+   "aliases": [],
+   "dblp": [
+    "252/8057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-cebry-dblpbgjxdchi",
+   "name": "Nick Cebry",
+   "aliases": [],
+   "dblp": [
+    "169/3278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raehyeong-kim-dblpdhaxbegd",
+   "name": "Raehyeong Kim",
+   "aliases": [],
+   "dblp": [
+    "370/1463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seung-eun-lee-dblpccxeiegyb",
+   "name": "Seung Eun Lee",
+   "aliases": [],
+   "dblp": [
+    "22/4846-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-bourgeat-dblpbefxbgfc",
+   "name": "Thomas Bourgeat",
+   "aliases": [],
+   "dblp": [
+    "145/1652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tushar-krishna-dblpfaxcecb",
+   "name": "Tushar Krishna",
+   "aliases": [],
+   "dblp": [
+    "50/2421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-zhao-dblpfaxcaicybd",
+   "name": "Yang Zhao",
+   "aliases": [],
+   "dblp": [
+    "50/2082-13"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuhang-du-dblpejxjibj",
+   "name": "Yuhang Du",
+   "aliases": [],
+   "dblp": [
+    "49/9819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radhika-ghosal-dblpcbexjica",
+   "name": "Radhika Ghosal",
+   "aliases": [],
+   "dblp": [
+    "214/9820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vijay-janapa-reddi-dblpiixcgba",
+   "name": "Vijay Janapa Reddi",
+   "aliases": [],
+   "dblp": [
+    "88/2610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vivienne-sze-dblpejxdcaj",
+   "name": "Vivienne Sze",
+   "aliases": [],
+   "dblp": [
+    "49/3209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuhao-zhu-dblphcxidbeyb",
+   "name": "Yuhao Zhu",
+   "aliases": [],
+   "dblp": [
+    "72/8314-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bradley-denby-dblpccaxfdfh",
+   "name": "Bradley Denby",
+   "aliases": [],
+   "dblp": [
+    "220/5357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deval-shah-dblpcbhxajjh",
+   "name": "Deval Shah",
+   "aliases": [],
+   "dblp": [
+    "217/0997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dima-nikiforov-dblpdejxfafj",
+   "name": "Dima Nikiforov",
+   "aliases": [],
+   "dblp": [
+    "349/5059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohammad-bakhshalipour-dblpcbcxbgfi",
+   "name": "Mohammad Bakhshalipour",
+   "aliases": [],
+   "dblp": [
+    "212/1658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:phillip-b-gibbons-dblpgxphillipbgibbons",
+   "name": "Phillip B. Gibbons",
+   "aliases": [],
+   "dblp": [
+    "g/PhillipBGibbons"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:r-iris-bahar-dblpgixdici",
+   "name": "R. Iris Bahar",
+   "aliases": [],
+   "dblp": [
+    "68/3828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seah-kim-dblpchgxdeha",
+   "name": "Seah Kim",
+   "aliases": [],
+   "dblp": [
+    "276/3470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xuan-zhang-dblpdgxdbyb",
+   "name": "Xuan Zhang",
+   "aliases": [],
+   "dblp": [
+    "36/31-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "roboarch2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "roboarch2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sabrina-m-neuman-dblpbixbbegi",
+     "as_printed": "Sabrina M. Neuman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brian-plancher-dblpcbaxjigh",
+     "as_printed": "Brian Plancher",
+     "role": "organizer"
+    },
+    {
+     "id": "name:radhika-ghosal-dblpcbexjica",
+     "as_printed": "Radhika Ghosal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "roboarch2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vivienne-sze-dblpejxdcaj",
+     "as_printed": "Vivienne Sze"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:phillip-b-gibbons-dblpgxphillipbgibbons",
+     "as_printed": "Phillip B. Gibbons"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yuhao-zhu-dblphcxidbeyb",
+     "as_printed": "Yuhao Zhu"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2023:006",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Senior Student Showcase: Talks from Rising Stars in Robotics+Architecture",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:deval-shah-dblpcbhxajjh",
+     "as_printed": "Deval Shah"
+    },
+    {
+     "id": "name:mohammad-bakhshalipour-dblpcbcxbgfi",
+     "as_printed": "Mohammad Bakhshalipour"
+    },
+    {
+     "id": "name:bradley-denby-dblpccaxfdfh",
+     "as_printed": "Bradley Denby"
+    },
+    {
+     "id": "name:dima-nikiforov-dblpdejxfafj",
+     "as_printed": "Dima Nikiforov"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:000",
+   "edition": 2,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "roboarch2024:001",
+   "edition": 2,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sabrina-m-neuman-dblpbixbbegi",
+     "as_printed": "Sabrina M. Neuman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brian-plancher-dblpcbaxjigh",
+     "as_printed": "Brian Plancher",
+     "role": "organizer"
+    },
+    {
+     "id": "name:radhika-ghosal-dblpcbexjica",
+     "as_printed": "Radhika Ghosal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abin-binoy-george",
+     "as_printed": "Abin Binoy George",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vijay-janapa-reddi-dblpiixcgba",
+     "as_printed": "Vijay Janapa Reddi",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:002",
+   "edition": 2,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "roboarch2024:003",
+   "edition": 2,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Efficient Mapping via Algorithm-Hardware Co-Design",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vivienne-sze-dblpejxdcaj",
+     "as_printed": "Vivienne Sze"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:004",
+   "edition": 2,
+   "year": 2024,
+   "kind": "invited",
+   "title": "In-Sensor AI Computing for Efficient Real-Time Machine Perception",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:xuan-zhang-dblpdgxdbyb",
+     "as_printed": "Xuan Zhang"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:005",
+   "edition": 2,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Using Causal Information to Enable More Efficient Robot Operation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:r-iris-bahar-dblpgixdici",
+     "as_printed": "R. Iris Bahar"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:006",
+   "edition": 2,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Intelligence in Robotic Computing: Domain-Specific System Design for Resilient and Efficient Autonomous Machines",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zishen-wan-dblpcejxiaeh",
+     "as_printed": "Zishen Wan"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:007",
+   "edition": 2,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Algorithm-Hardware Co-Design of SLAM with SuperNoVA",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:seah-kim-dblpchgxdeha",
+     "as_printed": "Seah Kim"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:008",
+   "edition": 2,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Co-Design of Mechanical & Computer Hardware for Robots",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:abin-binoy-george",
+     "as_printed": "Abin Binoy George"
+    },
+    {
+     "id": "name:sabrina-m-neuman-dblpbixbbegi",
+     "as_printed": "Sabrina M. Neuman"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:009",
+   "edition": 2,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Approximate Vector Operation Accelerator for Vision-Language Models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:raehyeong-kim-dblpdhaxbegd",
+     "as_printed": "Raehyeong Kim"
+    },
+    {
+     "id": "name:jongwon-oh-dblpdhaxbcgh",
+     "as_printed": "Jongwon Oh"
+    },
+    {
+     "id": "name:jinyeol-kim-dblpdgjxbjge",
+     "as_printed": "Jinyeol Kim"
+    },
+    {
+     "id": "name:seung-eun-lee-dblpccxeiegyb",
+     "as_printed": "Seung Eun Lee"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:010",
+   "edition": 2,
+   "year": 2024,
+   "kind": "poster",
+   "title": "The Case for Insect-Scale RoboArch",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:derin-ozturk-dblpdejxfici",
+     "as_printed": "Derin Ozturk"
+    },
+    {
+     "id": "name:nick-cebry-dblpbgjxdchi",
+     "as_printed": "Nick Cebry"
+    },
+    {
+     "id": "name:christopher-batten-dblpcaxegab",
+     "as_printed": "Christopher Batten"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:011",
+   "edition": 2,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Towards Future-Proof Accelerators for Learning-Based Model Predictive Control",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:justin-ting-dblpbddxbdgc",
+     "as_printed": "Justin Ting"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:012",
+   "edition": 2,
+   "year": 2024,
+   "kind": "poster",
+   "title": "An Efficient Computing Approach for Integrated Task and Motion Planning in Cooperative Embodied AI Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zishen-wan-dblpcejxiaeh",
+     "as_printed": "Zishen Wan"
+    },
+    {
+     "id": "name:yuhang-du-dblpejxjibj",
+     "as_printed": "Yuhang Du"
+    },
+    {
+     "id": "name:mohamed-ibrahim-dblpcfcxiafh",
+     "as_printed": "Mohamed Ibrahim"
+    },
+    {
+     "id": "name:yang-zhao-dblpfaxcaicybd",
+     "as_printed": "Yang Zhao"
+    },
+    {
+     "id": "name:tushar-krishna-dblpfaxcecb",
+     "as_printed": "Tushar Krishna"
+    },
+    {
+     "id": "name:arijit-raychowdhury-dblpgaxeeea",
+     "as_printed": "Arijit Raychowdhury"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:013",
+   "edition": 2,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Accelerating Rigid Body Dynamics through Variable Fixed-Precision with Provable Error-Bounds",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alp-eren-yilmaz-dblpecgxcbcb",
+     "as_printed": "Alp Eren Yilmaz"
+    },
+    {
+     "id": "name:lillian-pentecost-dblpbhexebih",
+     "as_printed": "Lillian Pentecost"
+    },
+    {
+     "id": "name:thomas-bourgeat-dblpbefxbgfc",
+     "as_printed": "Thomas Bourgeat"
+    },
+    {
+     "id": "name:brian-plancher-dblpcbaxjigh",
+     "as_printed": "Brian Plancher"
+    },
+    {
+     "id": "name:sabrina-m-neuman-dblpbixbbegi",
+     "as_printed": "Sabrina M. Neuman"
+    }
+   ]
+  },
+  {
+   "id": "roboarch2024:014",
+   "edition": 2,
+   "year": 2024,
+   "kind": "invited",
+   "title": "The Vulnerability-Adaptive Protection Paradigm Toward Reliable Autonomous Machines",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yuhao-zhu-dblphcxidbeyb",
+     "as_printed": "Yuhao Zhu"
+    }
+   ]
+  }
+ ]
+}

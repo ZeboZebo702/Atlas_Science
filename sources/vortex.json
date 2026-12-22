@@ -1,0 +1,909 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "vortex",
+  "short": "Vortex",
+  "name": "Vortex Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MICRO_atlas",
+  "site": "https://atlas-science.github.io/MICRO_atlas/vortex/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "November 2-6, 2024",
+   "place": "Austin, TX, USA",
+   "web": "https://vortex.cc.gatech.edu/micro2024/",
+   "programme": true,
+   "host": "micro"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "October 31 - November 4, 2026",
+   "place": "Athens, Greece",
+   "web": "https://vortexgpgpu.github.io/micro2026.html",
+   "programme": true,
+   "host": "micro"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:blaise-tine-dblpcahxfdhd",
+   "name": "Blaise Tine",
+   "aliases": [],
+   "dblp": [
+    "207/5373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyesoon-kim-dblpihxfhed",
+   "name": "Hyesoon Kim",
+   "aliases": [],
+   "dblp": [
+    "87/5743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shinnung-jeong-dblpcfjxdhdc",
+   "name": "Shinnung Jeong",
+   "aliases": [],
+   "dblp": [
+    "259/3732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexis-maras-dblpdidxhhai",
+   "name": "Alexis Maras",
+   "aliases": [],
+   "dblp": [
+    "383/7708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengxuan-wang-dblpbfcxggbj",
+   "name": "Chengxuan Wang",
+   "aliases": [],
+   "dblp": [
+    "152/6619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chulhyung-park-dblpeehxdajj",
+   "name": "Chulhyung Park",
+   "aliases": [],
+   "dblp": [
+    "447/3099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgos-triantafyllou",
+   "name": "Giorgos Triantafyllou",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-iliakis-dblpccixdich",
+   "name": "Konstantinos Iliakis",
+   "aliases": [],
+   "dblp": [
+    "228/3827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikhil-rout-dblpecexaaih",
+   "name": "Nikhil Rout",
+   "aliases": [],
+   "dblp": [
+    "424/0087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-eleftherios-eleftherakis-dblpdidxdjjc",
+   "name": "Panagiotis-Eleftherios Eleftherakis",
+   "aliases": [],
+   "dblp": [
+    "383/3992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sotirios-xydis-dblpbjxbdch",
+   "name": "Sotirios Xydis",
+   "aliases": [],
+   "dblp": [
+    "19/1327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanggon-kim",
+   "name": "Yanggon Kim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-young-dblpbjixiggb",
+   "name": "Jeffrey Young",
+   "aliases": [],
+   "dblp": [
+    "198/8661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adrian-evans-dblpbfxeibh",
+   "name": "Adrian Evans",
+   "aliases": [],
+   "dblp": [
+    "15/4817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anastasios-papadopoulos-dblpgexjigg",
+   "name": "Anastasios Papadopoulos",
+   "aliases": [],
+   "dblp": [
+    "64/9866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-chrysafopoulos",
+   "name": "Andreas Chrysafopoulos",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chihyo-ahn-dblpdicxdfff",
+   "name": "Chihyo Ahn",
+   "aliases": [],
+   "dblp": [
+    "382/3555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cesar-fuguet-dblpbicxdjie",
+   "name": "César Fuguet",
+   "aliases": [],
+   "dblp": [
+    "182/3984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:davy-million-dblpdhixadhg",
+   "name": "Davy Million",
+   "aliases": [],
+   "dblp": [
+    "378/0376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eric-rufart-dblpeeaxjbij",
+   "name": "Eric Rufart",
+   "aliases": [],
+   "dblp": [
+    "440/9189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frederic-petrot-dblpebxbaah",
+   "name": "Frédéric Pétrot",
+   "aliases": [],
+   "dblp": [
+    "41/1007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guillermo-vidal",
+   "name": "Guillermo Vidal",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jaewon-lee-dblpebxcdha",
+   "name": "Jaewon Lee",
+   "aliases": [],
+   "dblp": [
+    "41/2370"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jannis-wolf-dblpdgaxgdch",
+   "name": "Jannis Wolf",
+   "aliases": [],
+   "dblp": [
+    "360/6327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-balkind-dblpbfhxcibc",
+   "name": "Jonathan Balkind",
+   "aliases": [],
+   "dblp": [
+    "157/2812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josue-pedrajas",
+   "name": "Josue Pedrajas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonidas-kosmidis-dblpbbixaibi",
+   "name": "Leonidas Kosmidis",
+   "aliases": [],
+   "dblp": [
+    "118/0818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:liam-cooper-dblpcgfxbgcc",
+   "name": "Liam Cooper",
+   "aliases": [],
+   "dblp": [
+    "265/1622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-sole-i-bonet",
+   "name": "Marc Solé i Bonet",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-schulz-dblpahxgffj",
+   "name": "Martin Schulz",
+   "aliases": [],
+   "dblp": [
+    "07/6559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-troiber-dblpebexdhhf",
+   "name": "Martin Troiber",
+   "aliases": [],
+   "dblp": [
+    "414/3775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:masaaki-kondo-dblphfxgghe",
+   "name": "Masaaki Kondo",
+   "aliases": [],
+   "dblp": [
+    "75/6674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matina-maria-trompouki-dblpbhjxdaij",
+   "name": "Matina Maria Trompouki",
+   "aliases": [],
+   "dblp": [
+    "179/3089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matt-sinclair-dblpcehxhbaf",
+   "name": "Matt Sinclair",
+   "aliases": [],
+   "dblp": [
+    "247/7105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikolaos-bellas-dblpabxfidd",
+   "name": "Nikolaos Bellas",
+   "aliases": [],
+   "dblp": [
+    "01/5833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pau-adell-raventos",
+   "name": "Pau Adell Raventos",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pau-lopez-castillon-dblpdjgxfhdd",
+   "name": "Pau Lopez Castillon",
+   "aliases": [],
+   "dblp": [
+    "396/5733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seonjin-na-dblpcjaxjddh",
+   "name": "Seonjin Na",
+   "aliases": [],
+   "dblp": [
+    "290/9337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shivaram-venkataraman-dblpgfxifgj",
+   "name": "Shivaram Venkataraman",
+   "aliases": [],
+   "dblp": [
+    "65/8569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xavier-carrichio-hernandez",
+   "name": "Xavier Carrichio Hernández",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuan-he",
+   "name": "Yuan He",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yusuke-kuragaki",
+   "name": "Yusuke Kuragaki",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "vortex2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vortex2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeffrey-young-dblpbjixiggb",
+     "as_printed": "Jeffrey Young",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jaewon-lee-dblpebxcdha",
+     "as_printed": "Jaewon Lee",
+     "role": "organizer"
+    },
+    {
+     "id": "name:seonjin-na-dblpcjaxjddh",
+     "as_printed": "Seonjin Na",
+     "role": "organizer"
+    },
+    {
+     "id": "name:liam-cooper-dblpcgfxbgcc",
+     "as_printed": "Liam Cooper",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chihyo-ahn-dblpdicxdfff",
+     "as_printed": "Chihyo Ahn",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "vortex2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vortex2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Preliminary Integration of Vortex within the OpenPiton Platform",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:davy-million-dblpdhixadhg",
+     "as_printed": "Davy Million"
+    },
+    {
+     "id": "name:cesar-fuguet-dblpbicxdjie",
+     "as_printed": "César Fuguet"
+    },
+    {
+     "id": "name:adrian-evans-dblpbfxeibh",
+     "as_printed": "Adrian Evans"
+    },
+    {
+     "id": "name:jonathan-balkind-dblpbfhxcibc",
+     "as_printed": "Jonathan Balkind"
+    },
+    {
+     "id": "name:frederic-petrot-dblpebxbaah",
+     "as_printed": "Frédéric Pétrot"
+    }
+   ]
+  },
+  {
+   "id": "vortex2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Prototyping Mechanisms to Co-design Power Management and Performance in Accelerator-Rich Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:matt-sinclair-dblpcehxhbaf",
+     "as_printed": "Matt Sinclair"
+    },
+    {
+     "id": "name:shivaram-venkataraman-dblpgfxifgj",
+     "as_printed": "Shivaram Venkataraman"
+    }
+   ]
+  },
+  {
+   "id": "vortex2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Analysis of the RISC-V Vector Extension for Vulkan Graphics Kernels on the Vortex GPU",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-troiber-dblpebexdhhf",
+     "as_printed": "Martin Troiber"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    },
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    },
+    {
+     "id": "name:martin-schulz-dblpahxgffj",
+     "as_printed": "Martin Schulz"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vortex2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeffrey-young-dblpbjixiggb",
+     "as_printed": "Jeffrey Young",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shinnung-jeong-dblpcfjxdhdc",
+     "as_printed": "Shinnung Jeong",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:002",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vortex2026:003",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Intro and GPU background (tutorial)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:004",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Vortex Microarchitecture and Software Stack (tutorial)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:005",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "VOLT Compiler Pipeline (tutorial)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shinnung-jeong-dblpcfjxdhdc",
+     "as_printed": "Shinnung Jeong"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:006",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "TinyGPT on Vortex: End-to-End Transformer Inference on an FPGA-Based Open-Source GPGPU",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anastasios-papadopoulos-dblpgexjigg",
+     "as_printed": "Anastasios Papadopoulos"
+    },
+    {
+     "id": "name:andreas-chrysafopoulos",
+     "as_printed": "Andreas Chrysafopoulos"
+    },
+    {
+     "id": "name:nikolaos-bellas-dblpabxfidd",
+     "as_printed": "Nikolaos Bellas"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:007",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "A Safety-Critical Ecosystem Around the Vortex GPU Infrastructure",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:marc-sole-i-bonet",
+     "as_printed": "Marc Solé i Bonet"
+    },
+    {
+     "id": "name:jannis-wolf-dblpdgaxgdch",
+     "as_printed": "Jannis Wolf"
+    },
+    {
+     "id": "name:eric-rufart-dblpeeaxjbij",
+     "as_printed": "Eric Rufart"
+    },
+    {
+     "id": "name:josue-pedrajas",
+     "as_printed": "Josue Pedrajas"
+    },
+    {
+     "id": "name:xavier-carrichio-hernandez",
+     "as_printed": "Xavier Carrichio Hernández"
+    },
+    {
+     "id": "name:pau-adell-raventos",
+     "as_printed": "Pau Adell Raventos"
+    },
+    {
+     "id": "name:pau-lopez-castillon-dblpdjgxfhdd",
+     "as_printed": "Pau Lopez Castillon"
+    },
+    {
+     "id": "name:guillermo-vidal",
+     "as_printed": "Guillermo Vidal"
+    },
+    {
+     "id": "name:matina-maria-trompouki-dblpbhjxdaij",
+     "as_printed": "Matina Maria Trompouki"
+    },
+    {
+     "id": "name:leonidas-kosmidis-dblpbbixaibi",
+     "as_printed": "Leonidas Kosmidis"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:008",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "SIMT Cores near Memory: Caching Outlives Proximity",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yuan-he",
+     "as_printed": "Yuan He"
+    },
+    {
+     "id": "name:yusuke-kuragaki",
+     "as_printed": "Yusuke Kuragaki"
+    },
+    {
+     "id": "name:masaaki-kondo-dblphfxgghe",
+     "as_printed": "Masaaki Kondo"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:009",
+   "edition": 2,
+   "year": 2026,
+   "kind": "poster",
+   "title": "OuterWeaver: Co-Design of Tensor Core and Microarchitectural Adaptations for Unstructured Sparsity in RISC-V GPUs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:giorgos-triantafyllou",
+     "as_printed": "Giorgos Triantafyllou"
+    },
+    {
+     "id": "name:panagiotis-eleftherios-eleftherakis-dblpdidxdjjc",
+     "as_printed": "Panagiotis-Eleftherios Eleftherakis"
+    },
+    {
+     "id": "name:alexis-maras-dblpdidxhhai",
+     "as_printed": "Alexis Maras"
+    },
+    {
+     "id": "name:konstantinos-iliakis-dblpccixdich",
+     "as_printed": "Konstantinos Iliakis"
+    },
+    {
+     "id": "name:yanggon-kim",
+     "as_printed": "Yanggon Kim"
+    },
+    {
+     "id": "name:chengxuan-wang-dblpbfcxggbj",
+     "as_printed": "Chengxuan Wang"
+    },
+    {
+     "id": "name:nikhil-rout-dblpecexaaih",
+     "as_printed": "Nikhil Rout"
+    },
+    {
+     "id": "name:blaise-tine-dblpcahxfdhd",
+     "as_printed": "Blaise Tine"
+    },
+    {
+     "id": "name:sotirios-xydis-dblpbjxbdch",
+     "as_printed": "Sotirios Xydis"
+    }
+   ]
+  },
+  {
+   "id": "vortex2026:010",
+   "edition": 2,
+   "year": 2026,
+   "kind": "poster",
+   "title": "DTCU: A Cluster-Level Disaggregated Tensor Unit on Vortex",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chulhyung-park-dblpeehxdajj",
+     "as_printed": "Chulhyung Park"
+    },
+    {
+     "id": "name:shinnung-jeong-dblpcfjxdhdc",
+     "as_printed": "Shinnung Jeong"
+    },
+    {
+     "id": "name:hyesoon-kim-dblpihxfhed",
+     "as_printed": "Hyesoon Kim"
+    }
+   ]
+  }
+ ]
+}
