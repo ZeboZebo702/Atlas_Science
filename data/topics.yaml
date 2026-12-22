@@ -4,7 +4,7 @@
 # its topics (in the shares of its papers); a person by the colour of his or her main topic.
 # Words (separated by commas) are regular expressions, matched at the start of a word, case ignored
 # ("verif" finds verify, verification, verifying).
-# The colour of a topic is set by its place in this list (1-11) in docs/index.html (--t1 ... --t11).
+# The colour of a topic is set by its place in this list (1-12) in docs/index.html (--t1 ... --t12).
 topics:
   - id: logic
     name: Logic synthesis and Boolean functions
@@ -57,7 +57,7 @@ topics:
       software, mapping, design space exploration, platform, distributed, cloud, edge computing, storage, flash, ssd, tasks?\b,
       virtual machine, decod, microcode, heterogeneous
   - id: ml
-    name: Machine learning and AI hardware
+    name: Machine learning and AI
     words: >-
       neural, deep learning, machine learning, learning, dnns?\b, cnns?\b, transformers?\b, llms?\b, large language,
       inference, training, reinforcement, gnns?\b, ai\b, artificial intelligence, attention, generative, diffusion
@@ -80,3 +80,14 @@ topics:
     words: >-
       secur, trojan, pufs?\b, physically unclonable, side-channel, side channel, crypt, attack, obfuscat, watermark,
       privacy, aes\b, rsa\b, fault injection, logic locking, locking, counterfeit, tamper, homomorphic, post-quantum, trust
+  - id: vision
+    name: Computer vision, images and video
+    words: >-
+      images?\b, imaging, imagery, photo, videos?\b, visual, vision, cameras?\b, pixel, views?\b, multi-?view, stereo, monocular,
+      depth, 3d\b, objects?\b, scenes?\b, segmentation, recognition, recogniz, detection, tracking, trackers?\b, poses?\b, faces?\b, facial,
+      hands?\b, humans?\b, persons?\b, pedestrian, people, bod(y|ies)\b, gestures?\b, gait, gaze, eyes?\b, iris\b, fingerprint, actions?\b,
+      motion, optical flow, shapes?\b, surfaces?\b, textures?\b, colou?rs?\b, shading, illumination, lighting, reflectance, contours?\b, edges?\b,
+      point clouds?\b, splatting, radiance, nerfs?\b, rendering, avatar, super-resolution, denois, deblur, dehaz, inpaint, restoration,
+      text-to-image, text-to-video, captioning, saliency, salient, keypoints?\b, descriptors?\b, matching, correspondence, epipolar,
+      homograph, rgb, lidar, hyperspectral, stylization, multimodal, multi-modal, grounding, open-vocabulary, few-shot, zero-shot,
+      domain adaptation, autonomous driving, retrieval
