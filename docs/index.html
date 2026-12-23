@@ -2071,7 +2071,7 @@ function atlasBoot(A, API) {
 <script>
 // The loader. A small atlas comes in one file (atlas.js holds everybody): the page is set up once.
 // A big universe comes in parts: atlas.js is only the index (conferences, galaxies, start numbers), and the
-// people and papers of a conference come in parts/<id>.js when they are needed: when you come close to its
+// people and papers of a conference come in parts/<id>.json.gz when they are needed: when you come close to its
 // galaxy, choose a person, change an option or tick a conference. Then the page is set up again with all
 // parts loaded so far, and keeps what you see (view, ticks, options, chosen person).
 (function () {
@@ -2101,6 +2101,88 @@ function atlasBoot(A, API) {
     s.onload = () => ok(); s.onerror = () => bad(new Error("could not load " + src));
     document.head.appendChild(s);
   });
+  // the parts are packed (gzip, about 4 times smaller; pack() in build_combined.py). New browsers unpack them by themselves.
+  async function unzip(b) {
+    if (window.DecompressionStream) return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+    return new TextDecoder().decode(inflate(b));
+  }
+  // the same by hand, for phones older than about 2023 (iPhone before iOS 16.4): RFC 1951 and 1952
+  function inflate(b) {
+    const n = b.length, out = new Uint8Array(b[n - 4] | b[n - 3] << 8 | b[n - 2] << 16 | b[n - 1] << 24 >>> 0);
+    let at = 10, bit = 0, hold = 0, o = 0;
+    const flags = b[3];
+    if (flags & 4) at += 2 + (b[at] | b[at + 1] << 8);
+    for (const f of [8, 16]) if (flags & f) { while (b[at]) at++; at++; }
+    if (flags & 2) at += 2;
+    const bits = k => {
+      while (bit < k) { hold |= b[at++] << bit; bit += 8; }
+      const v = hold & (1 << k) - 1; hold >>>= k; bit -= k; return v;
+    };
+    const table = lens => {                                   // how many codes of each length, and the symbols in order
+      const count = new Uint16Array(16), start = new Uint16Array(16), syms = new Uint16Array(lens.length);
+      lens.forEach(l => { count[l]++; }); count[0] = 0;
+      for (let i = 1; i < 16; i++) start[i] = start[i - 1] + count[i - 1];
+      lens.forEach((l, i) => { if (l) syms[start[l]++] = i; });
+      return { count, syms };
+    };
+    const symbol = t => {
+      let code = 0, first = 0, index = 0;
+      for (let l = 1; l < 16; l++) {
+        if (!bit) { hold = b[at++]; bit = 8; }
+        code |= hold & 1; hold >>>= 1; bit--;
+        const c = t.count[l];
+        if (code - c < first) return t.syms[index + code - first];
+        index += c; first = first + c << 1; code <<= 1;
+      }
+      throw new Error("a packed file is damaged");
+    };
+    const LEN = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258];
+    const LX = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0];
+    const DIST = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577];
+    const DX = DIST.map((_, i) => i < 2 ? 0 : (i >> 1) - 1);
+    const fixed = [table(Array.from({ length: 288 }, (_, i) => i < 144 ? 8 : i < 256 ? 9 : i < 280 ? 7 : 8)), table(new Array(30).fill(5))];
+    for (let last = 0; !last;) {
+      last = bits(1);
+      const kind = bits(2);
+      if (kind === 0) {
+        hold = bit = 0;
+        const len = b[at] | b[at + 1] << 8; at += 4;
+        out.set(b.subarray(at, at + len), o); at += len; o += len;
+        continue;
+      }
+      if (kind === 3) throw new Error("a packed file is damaged");
+      let [lit, dist] = fixed;
+      if (kind === 2) {
+        const nl = bits(5) + 257, nd = bits(5) + 1, nc = bits(4) + 4, cl = new Array(19).fill(0), lens = [];
+        for (let i = 0; i < nc; i++) cl[[16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15][i]] = bits(3);
+        const t = table(cl);
+        while (lens.length < nl + nd) {
+          const s = symbol(t);
+          if (s < 16) { lens.push(s); continue; }
+          const v = s === 16 ? lens[lens.length - 1] : 0;
+          for (let k = s === 16 ? 3 + bits(2) : s === 17 ? 3 + bits(3) : 11 + bits(7); k; k--) lens.push(v);
+        }
+        lit = table(lens.slice(0, nl)); dist = table(lens.slice(nl));
+      }
+      for (;;) {
+        const s = symbol(lit);
+        if (s < 256) { out[o++] = s; continue; }
+        if (s === 256) break;
+        const len = LEN[s - 257] + bits(LX[s - 257]), d = symbol(dist), from = o - DIST[d] - bits(DX[d]);
+        for (let i = 0; i < len; i++) out[o++] = out[from + i];
+      }
+    }
+    return out;
+  }
+  // a file of parts/: packed JSON (.json.gz), or a script (.js) as it was until December 2026
+  const load = async src => {
+    if (!src.includes(".json.gz")) return script(src);
+    const r = await fetch(src);
+    if (!r.ok) throw new Error("could not load " + src);
+    const b = new Uint8Array(await r.arrayBuffer());
+    const d = JSON.parse(b[0] === 31 && b[1] === 139 ? await unzip(b) : new TextDecoder().decode(b));     // a server may unpack it on the way
+    if (Array.isArray(d)) window.ATLAS_NAMES(d); else window.ATLAS_PART(d);
+  };
   const images = new Map();
   const image = src => {
     if (!images.has(src)) images.set(src, new Promise((ok, bad) => { const im = new Image(); im.onload = () => ok(im); im.onerror = bad; im.src = src; }));
@@ -2140,7 +2222,7 @@ function atlasBoot(A, API) {
     first: true,
     image,
     namesNow: () => names,
-    names() { if (!namesP) namesP = script(SP.names).then(() => names); return namesP; },
+    names() { if (!namesP) namesP = load(SP.names).then(() => names); return namesP; },
     // load the parts of these conferences (if not here yet), then set the page up again;
     // over: what to change after that (a = the id of a person to choose, rev = find reviewers, revOpen)
     // show one person: load the people pack with this person, the co-authors and all their joint papers
@@ -2158,7 +2240,7 @@ function atlasBoot(A, API) {
         const miss = todo.filter(c => !parts.has(c));
         if (!miss.length && !over) return;
         app.loading(miss.filter(c => typeof c === "number"));
-        try { await Promise.all(miss.map(c => script(src(c)))); }
+        try { await Promise.all(miss.map(c => load(src(c)))); }
         catch (e) { console.error(e); }
         const st = app.state();
         if (over && over.g !== undefined) {         // a person by number: the id is in the pack just loaded
