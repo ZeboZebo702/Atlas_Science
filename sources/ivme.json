@@ -1,0 +1,1010 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ivme",
+  "short": "IVME",
+  "name": "Workshop on Interpreters, Virtual Machines and Emulators",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/ivme/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2003,
+   "dates": "June 12, 2003",
+   "place": "San Diego, CA, USA",
+   "web": "https://dblp.org/db/conf/ivme/",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2004,
+   "dates": "June 7, 2004",
+   "place": "Washington, DC, USA",
+   "web": "https://dblp.org/db/conf/ivme/",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:david-gregg-dblpgxdavidgregg",
+   "name": "David Gregg",
+   "aliases": [],
+   "dblp": [
+    "g/DavidGregg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-franz-dblpfxmichaelfranz",
+   "name": "Michael Franz",
+   "aliases": [],
+   "dblp": [
+    "f/MichaelFranz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ning-wang-dblpegxcaaf",
+   "name": "Ning Wang",
+   "aliases": [],
+   "dblp": [
+    "46/2005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-anton-ertl-dblpbfxece",
+   "name": "M. Anton Ertl",
+   "aliases": [],
+   "dblp": [
+    "15/424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-megacz-dblpefxgghc",
+   "name": "Adam Megacz",
+   "aliases": [],
+   "dblp": [
+    "45/6672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-gal-dblpeexcbcb",
+   "name": "Andreas Gal",
+   "aliases": [],
+   "dblp": [
+    "44/2121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-beatty-dblpfjxdefc",
+   "name": "Andrew Beatty",
+   "aliases": [],
+   "dblp": [
+    "59/3452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-vitale-dblpedxbfdh",
+   "name": "Benjamin Vitale",
+   "aliases": [],
+   "dblp": [
+    "43/1537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernd-mathiske-dblpggxeige",
+   "name": "Bernd Mathiske",
+   "aliases": [],
+   "dblp": [
+    "66/4864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhaktha-keshavachar-dblpdccxeahh",
+   "name": "Bhaktha Keshavachar",
+   "aliases": [],
+   "dblp": [
+    "322/4077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-alliet-dblpdccxdgcj",
+   "name": "Brian Alliet",
+   "aliases": [],
+   "dblp": [
+    "322/3629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-davis-dblpaexcif",
+   "name": "Brian Davis",
+   "aliases": [],
+   "dblp": [
+    "04/285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chapman-flack-dblpihxejgf",
+   "name": "Chapman Flack",
+   "aliases": [],
+   "dblp": [
+    "87/4965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-grothoff-dblpgxchristiangrothoff",
+   "name": "Christian Grothoff",
+   "aliases": [],
+   "dblp": [
+    "g/ChristianGrothoff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dean-m-deaver-dblpejxhhii",
+   "name": "Dean M. Deaver",
+   "aliases": [],
+   "dblp": [
+    "49/7788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepak-chandra-dblpcixegcg",
+   "name": "Deepak Chandra",
+   "aliases": [],
+   "dblp": [
+    "28/4626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:derek-bruening-dblpgjxfcfa",
+   "name": "Derek Bruening",
+   "aliases": [],
+   "dblp": [
+    "69/5250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fermin-reig-dblpcfxcbfi",
+   "name": "Fermín Reig",
+   "aliases": [],
+   "dblp": [
+    "25/2158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gansha-wu-dblpbixbhde",
+   "name": "Gansha Wu",
+   "aliases": [],
+   "dblp": [
+    "18/1734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-t-sullivan-dblpcaxgeie",
+   "name": "Gregory T. Sullivan",
+   "aliases": [],
+   "dblp": [
+    "20/6484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guei-yuan-lueh-dblpbexggcj",
+   "name": "Guei-Yuan Lueh",
+   "aliases": [],
+   "dblp": [
+    "14/6629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanbing-liu-dblpjgxgdfd",
+   "name": "Hanbing Liu",
+   "aliases": [],
+   "dblp": [
+    "96/6353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroshi-yamauchi-dblpghxbdhd",
+   "name": "Hiroshi Yamauchi",
+   "aliases": [],
+   "dblp": [
+    "67/1373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iris-baron-dblpdccxdeid",
+   "name": "Iris Baron",
+   "aliases": [],
+   "dblp": [
+    "322/3483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-strother-moore-dblpmxjstrothermoore",
+   "name": "J Strother Moore",
+   "aliases": [],
+   "dblp": [
+    "m/JStrotherMoore"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-vitek-dblpvxjanvitek",
+   "name": "Jan Vitek",
+   "aliases": [],
+   "dblp": [
+    "v/JanVitek"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-baker-dblpgjxcddf",
+   "name": "Jason Baker",
+   "aliases": [],
+   "dblp": [
+    "69/2335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-domer-dblpbhfxhage",
+   "name": "Jason Domer",
+   "aliases": [],
+   "dblp": [
+    "175/7064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffery-von-ronne-dblpgjxfefa",
+   "name": "Jeffery von Ronne",
+   "aliases": [],
+   "dblp": [
+    "69/5450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinzhan-peng-dblpfexgbgg",
+   "name": "Jinzhan Peng",
+   "aliases": [],
+   "dblp": [
+    "54/6166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-waldron-dblpaexegdj",
+   "name": "John Waldron",
+   "aliases": [],
+   "dblp": [
+    "04/4639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-whaley-dblpcjxdfji",
+   "name": "John Whaley",
+   "aliases": [],
+   "dblp": [
+    "29/3598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-casey-dblpfjxjij",
+   "name": "Kevin Casey",
+   "aliases": [],
+   "dblp": [
+    "59/989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krzysztof-palacz-dblpejxfefi",
+   "name": "Krzysztof Palacz",
+   "aliases": [],
+   "dblp": [
+    "49/5458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-feeley-dblpfxmarcfeeley",
+   "name": "Marc Feeley",
+   "aliases": [],
+   "dblp": [
+    "f/MarcFeeley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-latendresse-dblphbxgied",
+   "name": "Mario Latendresse",
+   "aliases": [],
+   "dblp": [
+    "71/6843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:murthi-nanja-dblphixbdfg",
+   "name": "Murthi Nanja",
+   "aliases": [],
+   "dblp": [
+    "78/1356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norman-ramsey-dblprxnormanramsey",
+   "name": "Norman Ramsey",
+   "aliases": [],
+   "dblp": [
+    "r/NormanRamsey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saman-p-amarasinghe-dblpaxspamarasinghe",
+   "name": "Saman P. Amarasinghe",
+   "aliases": [],
+   "dblp": [
+    "a/SPAmarasinghe"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suresh-srinivas-dblpchxdbff",
+   "name": "Suresh Srinivas",
+   "aliases": [],
+   "dblp": [
+    "27/3155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tarek-s-abdelrahman-dblpaxtareksabdelrahman",
+   "name": "Tarek S. Abdelrahman",
+   "aliases": [],
+   "dblp": [
+    "a/TarekSAbdelrahman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-garnett-dblpicxfihd",
+   "name": "Timothy Garnett",
+   "aliases": [],
+   "dblp": [
+    "82/5873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vance-morrison-dblpddxihid",
+   "name": "Vance Morrison",
+   "aliases": [],
+   "dblp": [
+    "33/8783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-haldar-dblpdhxcbib",
+   "name": "Vivek Haldar",
+   "aliases": [],
+   "dblp": [
+    "37/2181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etienne-m-gagnon-dblpgxetiennemgagnon",
+   "name": "Etienne M. Gagnon",
+   "aliases": [],
+   "dblp": [
+    "g/EtienneMGagnon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ivme2003:000",
+   "edition": 1,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ivme2003:001",
+   "edition": 1,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:david-gregg-dblpgxdavidgregg",
+     "as_printed": "David Gregg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:m-anton-ertl-dblpbfxece",
+     "as_printed": "M. Anton Ertl",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:002",
+   "edition": 1,
+   "year": 2003,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ivme2003:003",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Embedding an interpreted language using higher-order functions and types",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:norman-ramsey-dblprxnormanramsey",
+     "as_printed": "Norman Ramsey"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:004",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Executable JVM model for analytical reasoning: a study",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hanbing-liu-dblpjgxgdfd",
+     "as_printed": "Hanbing Liu"
+    },
+    {
+     "id": "name:j-strother-moore-dblpmxjstrothermoore",
+     "as_printed": "J Strother Moore"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:005",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "A portable Virtual Machine target for Proof-Carrying Code",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:michael-franz-dblpfxmichaelfranz",
+     "as_printed": "Michael Franz"
+    },
+    {
+     "id": "name:deepak-chandra-dblpcixegcg",
+     "as_printed": "Deepak Chandra"
+    },
+    {
+     "id": "name:andreas-gal-dblpeexcbcb",
+     "as_printed": "Andreas Gal"
+    },
+    {
+     "id": "name:vivek-haldar-dblpdhxcbib",
+     "as_printed": "Vivek Haldar"
+    },
+    {
+     "id": "name:fermin-reig-dblpcfxcbfi",
+     "as_printed": "Fermín Reig"
+    },
+    {
+     "id": "name:ning-wang-dblpegxcaaf",
+     "as_printed": "Ning Wang"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:006",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Generation of fast interpreters for Huffman compressed bytecode",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:mario-latendresse-dblphbxgied",
+     "as_printed": "Mario Latendresse"
+    },
+    {
+     "id": "name:marc-feeley-dblpfxmarcfeeley",
+     "as_printed": "Marc Feeley"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:007",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "The case for virtual register machines",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:brian-davis-dblpaexcif",
+     "as_printed": "Brian Davis"
+    },
+    {
+     "id": "name:andrew-beatty-dblpfjxdefc",
+     "as_printed": "Andrew Beatty"
+    },
+    {
+     "id": "name:kevin-casey-dblpfjxjij",
+     "as_printed": "Kevin Casey"
+    },
+    {
+     "id": "name:david-gregg-dblpgxdavidgregg",
+     "as_printed": "David Gregg"
+    },
+    {
+     "id": "name:john-waldron-dblpaexegdj",
+     "as_printed": "John Waldron"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:008",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Dynamic native optimization of interpreters",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:gregory-t-sullivan-dblpcaxgeie",
+     "as_printed": "Gregory T. Sullivan"
+    },
+    {
+     "id": "name:derek-bruening-dblpgjxfcfa",
+     "as_printed": "Derek Bruening"
+    },
+    {
+     "id": "name:iris-baron-dblpdccxdeid",
+     "as_printed": "Iris Baron"
+    },
+    {
+     "id": "name:timothy-garnett-dblpicxfihd",
+     "as_printed": "Timothy Garnett"
+    },
+    {
+     "id": "name:saman-p-amarasinghe-dblpaxspamarasinghe",
+     "as_printed": "Saman P. Amarasinghe"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:009",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Joeq: a virtual machine and compiler infrastructure",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:john-whaley-dblpcjxdfji",
+     "as_printed": "John Whaley"
+    }
+   ]
+  },
+  {
+   "id": "ivme2003:010",
+   "edition": 1,
+   "year": 2003,
+   "kind": "paper",
+   "title": "Engineering a customizable intermediate representation",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:krzysztof-palacz-dblpejxfefi",
+     "as_printed": "Krzysztof Palacz"
+    },
+    {
+     "id": "name:jason-baker-dblpgjxcddf",
+     "as_printed": "Jason Baker"
+    },
+    {
+     "id": "name:chapman-flack-dblpihxejgf",
+     "as_printed": "Chapman Flack"
+    },
+    {
+     "id": "name:christian-grothoff-dblpgxchristiangrothoff",
+     "as_printed": "Christian Grothoff"
+    },
+    {
+     "id": "name:hiroshi-yamauchi-dblpghxbdhd",
+     "as_printed": "Hiroshi Yamauchi"
+    },
+    {
+     "id": "name:jan-vitek-dblpvxjanvitek",
+     "as_printed": "Jan Vitek"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:000",
+   "edition": 2,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ivme2004:001",
+   "edition": 2,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-franz-dblpfxmichaelfranz",
+     "as_printed": "Michael Franz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:etienne-m-gagnon-dblpgxetiennemgagnon",
+     "as_printed": "Etienne M. Gagnon",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:002",
+   "edition": 2,
+   "year": 2004,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ivme2004:003",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Real-life JVM design for mobile devices",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:bernd-mathiske-dblpggxeige",
+     "as_printed": "Bernd Mathiske"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:004",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Combining stack caching with dynamic superinstructions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:m-anton-ertl-dblpbfxece",
+     "as_printed": "M. Anton Ertl"
+    },
+    {
+     "id": "name:david-gregg-dblpgxdavidgregg",
+     "as_printed": "David Gregg"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:005",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Code sharing among states for stack-caching interpreter",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jinzhan-peng-dblpfexgbgg",
+     "as_printed": "Jinzhan Peng"
+    },
+    {
+     "id": "name:gansha-wu-dblpbixbhde",
+     "as_printed": "Gansha Wu"
+    },
+    {
+     "id": "name:guei-yuan-lueh-dblpbexggcj",
+     "as_printed": "Guei-Yuan Lueh"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:006",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Interpreting programs in static single assignment form",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jeffery-von-ronne-dblpgjxfefa",
+     "as_printed": "Jeffery von Ronne"
+    },
+    {
+     "id": "name:ning-wang-dblpegxcaaf",
+     "as_printed": "Ning Wang"
+    },
+    {
+     "id": "name:michael-franz-dblpfxmichaelfranz",
+     "as_printed": "Michael Franz"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:007",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Experiences with interpretation vs. translation in transmeta's code morphing software",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:dean-m-deaver-dblpejxhhii",
+     "as_printed": "Dean M. Deaver"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:008",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Complete translation of unsafe native code to safe bytecode",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:brian-alliet-dblpdccxdgcj",
+     "as_printed": "Brian Alliet"
+    },
+    {
+     "id": "name:adam-megacz-dblpefxgghc",
+     "as_printed": "Adam Megacz"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:009",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Catenation and specialization for Tcl virtual machine performance",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:benjamin-vitale-dblpedxbfdh",
+     "as_printed": "Benjamin Vitale"
+    },
+    {
+     "id": "name:tarek-s-abdelrahman-dblpaxtareksabdelrahman",
+     "as_printed": "Tarek S. Abdelrahman"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:010",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Comparative performance analysis of mobile runtimes on Intel XScale® technology",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jason-domer-dblpbhfxhage",
+     "as_printed": "Jason Domer"
+    },
+    {
+     "id": "name:murthi-nanja-dblphixbdfg",
+     "as_printed": "Murthi Nanja"
+    },
+    {
+     "id": "name:suresh-srinivas-dblpchxdbff",
+     "as_printed": "Suresh Srinivas"
+    },
+    {
+     "id": "name:bhaktha-keshavachar-dblpdccxeahh",
+     "as_printed": "Bhaktha Keshavachar"
+    }
+   ]
+  },
+  {
+   "id": "ivme2004:011",
+   "edition": 2,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Performance issues and resolutions for the .NET runtime virtual machine",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:vance-morrison-dblpddxihid",
+     "as_printed": "Vance Morrison"
+    }
+   ]
+  }
+ ]
+}

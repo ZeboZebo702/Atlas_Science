@@ -1,0 +1,3584 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "scala",
+  "short": "Scala",
+  "name": "ACM SIGPLAN Scala Symposium",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/Scala_atlas",
+  "site": "https://atlas-science.github.io/Scala_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "July 2, 2013",
+   "place": "Montpellier, France",
+   "web": "https://dblp.org/db/conf/ecoop/",
+   "programme": true,
+   "host": "ecoop"
+  },
+  {
+   "n": 2,
+   "year": 2014,
+   "dates": "July 28-29, 2014",
+   "place": "Uppsala, Sweden",
+   "web": "https://dblp.org/db/conf/ecoop/",
+   "programme": true,
+   "host": "ecoop"
+  },
+  {
+   "n": 3,
+   "year": 2015,
+   "dates": "June 15-17, 2015",
+   "place": "Portland, OR, USA",
+   "web": "https://dblp.org/db/conf/pldi/",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 4,
+   "year": 2016,
+   "dates": "October 30-November 4, 2016",
+   "place": "Amsterdam, Netherlands",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "splash"
+  },
+  {
+   "n": 5,
+   "year": 2017,
+   "dates": "October 22-23, 2017",
+   "place": "Vancouver, Canada",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "splash"
+  },
+  {
+   "n": 6,
+   "year": 2018,
+   "dates": "September 28, 2018",
+   "place": "St. Louis, MO, USA",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "icfp"
+  },
+  {
+   "n": 7,
+   "year": 2019,
+   "dates": "July 17, 2019",
+   "place": "London, UK",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "ecoop"
+  },
+  {
+   "n": 8,
+   "year": 2020,
+   "dates": "November 2020",
+   "place": "online",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "splash"
+  },
+  {
+   "n": 9,
+   "year": 2021,
+   "dates": "October 17, 2021",
+   "place": "Chicago, IL, USA",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "splash"
+  },
+  {
+   "n": 10,
+   "year": 2022,
+   "dates": "June 6, 2022",
+   "place": "Berlin, Germany",
+   "web": "https://dblp.org/db/conf/scala/",
+   "programme": true,
+   "host": "ecoop"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:martin-odersky-dblpoxmartinodersky",
+   "name": "Martin Odersky",
+   "aliases": [],
+   "dblp": [
+    "o/MartinOdersky"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viktor-kuncak-dblpkxviktorkuncak",
+   "name": "Viktor Kuncak",
+   "aliases": [],
+   "dblp": [
+    "k/ViktorKuncak"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philipp-haller-dblpjexfhig",
+   "name": "Philipp Haller",
+   "aliases": [],
+   "dblp": [
+    "94/5786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ondrej-lhotak-dblpafxegj",
+   "name": "Ondrej Lhoták",
+   "aliases": [],
+   "dblp": [
+    "05/469"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-doeraene-dblpbgdxaahi",
+   "name": "Sébastien Doeraene",
+   "aliases": [],
+   "dblp": [
+    "163/0078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-stucki-dblpbghxfihg",
+   "name": "Nicolas Stucki",
+   "aliases": [],
+   "dblp": [
+    "167/5876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiark-rompf-dblpbjxhdhd",
+   "name": "Tiark Rompf",
+   "aliases": [],
+   "dblp": [
+    "19/7373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aggelos-biboudis-dblpbdgxbabg",
+   "name": "Aggelos Biboudis",
+   "aliases": [],
+   "dblp": [
+    "136/1016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manohar-jonnalagedda-dblpfexiged",
+   "name": "Manohar Jonnalagedda",
+   "aliases": [],
+   "dblp": [
+    "54/8643"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleksandar-prokopec-dblpifxjjja",
+   "name": "Aleksandar Prokopec",
+   "aliases": [],
+   "dblp": [
+    "85/9990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleksander-boruch-gruszecki-dblpcefxgdeg",
+   "name": "Aleksander Boruch-Gruszecki",
+   "aliases": [],
+   "dblp": [
+    "245/6346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fengyun-liu-dblpbjixegdd",
+   "name": "Fengyun Liu",
+   "aliases": [],
+   "dblp": [
+    "198/4633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-martres-dblpbhhxjaid",
+   "name": "Guillaume Martres",
+   "aliases": [],
+   "dblp": [
+    "177/9083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lionel-parreaux-dblpbibxfhif",
+   "name": "Lionel Parreaux",
+   "aliases": [],
+   "dblp": [
+    "181/5785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-g-giarrusso-dblpggxjffa",
+   "name": "Paolo G. Giarrusso",
+   "aliases": [],
+   "dblp": [
+    "66/9550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:regis-blanc-dblpdhxiiid",
+   "name": "Régis Blanc",
+   "aliases": [],
+   "dblp": [
+    "37/8883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guido-salvaneschi-dblpbexhjbf",
+   "name": "Guido Salvaneschi",
+   "aliases": [],
+   "dblp": [
+    "14/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-immanuel-brachthauser-dblpbfcxfibg",
+   "name": "Jonathan Immanuel Brachthäuser",
+   "aliases": [],
+   "dblp": [
+    "152/5816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandro-stucki-dblpbehxidhf",
+   "name": "Sandro Stucki",
+   "aliases": [],
+   "dblp": [
+    "147/8375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vlad-ureche-dblpjdxjeeh",
+   "name": "Vlad Ureche",
+   "aliases": [],
+   "dblp": [
+    "93/9447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-m-sloane-dblpsxanthonymsloane",
+   "name": "Anthony M. Sloane",
+   "aliases": [],
+   "dblp": [
+    "s/AnthonyMSloane"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:coen-de-roover-dblphdxfggg",
+   "name": "Coen De Roover",
+   "aliases": [],
+   "dblp": [
+    "73/5666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etienne-kneuss-dblpbcxihda",
+   "name": "Etienne Kneuss",
+   "aliases": [],
+   "dblp": [
+    "12/8730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eugene-burmako-dblpbdgxajeh",
+   "name": "Eugene Burmako",
+   "aliases": [],
+   "dblp": [
+    "136/0947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franck-cassez-dblpjjxgcc",
+   "name": "Franck Cassez",
+   "aliases": [],
+   "dblp": [
+    "99/622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gilles-duboscq-dblpbcaxfbbj",
+   "name": "Gilles Duboscq",
+   "aliases": [],
+   "dblp": [
+    "120/5119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jamie-willis-dblpcdbxfbdi",
+   "name": "Jamie Willis",
+   "aliases": [],
+   "dblp": [
+    "231/5138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-eichberg-dblpggxdibi",
+   "name": "Michael Eichberg",
+   "aliases": [],
+   "dblp": [
+    "66/3818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mira-mezini-dblpmxmiramezini",
+   "name": "Mira Mezini",
+   "aliases": [],
+   "dblp": [
+    "m/MiraMezini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-wu-dblpcdxhifg",
+   "name": "Nicolas Wu",
+   "aliases": [],
+   "dblp": [
+    "23/7856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippe-suter-dblpcbxhhcj",
+   "name": "Philippe Suter",
+   "aliases": [],
+   "dblp": [
+    "21/7729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-wurthinger-dblpgdxfgec",
+   "name": "Thomas Würthinger",
+   "aliases": [],
+   "dblp": [
+    "63/5642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nada-amin-dblpiixbbcaj",
+   "name": "Nada Amin",
+   "aliases": [],
+   "dblp": [
+    "88/11209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathaniel-nystrom-dblpfexcdcc",
+   "name": "Nathaniel Nystrom",
+   "aliases": [],
+   "dblp": [
+    "54/2322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-erdweg-dblpgjxjbha",
+   "name": "Sebastian Erdweg",
+   "aliases": [],
+   "dblp": [
+    "69/9170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sukyoung-ryu-dblpadxchga",
+   "name": "Sukyoung Ryu",
+   "aliases": [],
+   "dblp": [
+    "03/2760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abel-nieto-dblpcafxcijg",
+   "name": "Abel Nieto",
+   "aliases": [],
+   "dblp": [
+    "205/2896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adelbert-chang-dblpbdhxgggj",
+   "name": "Adelbert Chang",
+   "aliases": [],
+   "dblp": [
+    "137/6669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alceste-scalas-dblpbgxhfhh",
+   "name": "Alceste Scalas",
+   "aliases": [],
+   "dblp": [
+    "16/7577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-jeffery-dblpcefxgdga",
+   "name": "Alex Jeffery",
+   "aliases": [],
+   "dblp": [
+    "245/6360"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-merritt-dblpjexjhch",
+   "name": "Alexander Merritt",
+   "aliases": [],
+   "dblp": [
+    "94/9727"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-shaikhha-dblpbedxgbig",
+   "name": "Amir Shaikhha",
+   "aliases": [],
+   "dblp": [
+    "143/6186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-van-delft-dblpdhxdfga",
+   "name": "André van Delft",
+   "aliases": [],
+   "dblp": [
+    "37/3560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-e-koch-dblpkxchristophkoch",
+   "name": "Christoph E. Koch",
+   "aliases": [],
+   "dblp": [
+    "k/ChristophKoch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-hoger-dblpadxbbaff",
+   "name": "Christoph Höger",
+   "aliases": [],
+   "dblp": [
+    "03/11055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-luth-dblplxcluth",
+   "name": "Christoph Lüth",
+   "aliases": [],
+   "dblp": [
+    "l/CLuth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-metrailler-dblpbgexbech",
+   "name": "Christopher Métrailler",
+   "aliases": [],
+   "dblp": [
+    "164/1427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cedric-bastin-dblpbgcxbjad",
+   "name": "Cédric Bastin",
+   "aliases": [],
+   "dblp": [
+    "162/1903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-kroni-dblpbibxedaa",
+   "name": "Daniel Kröni",
+   "aliases": [],
+   "dblp": [
+    "181/4300"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-a-a-pelsmaeker-dblpceexegef",
+   "name": "Daniël A. A. Pelsmaeker",
+   "aliases": [],
+   "dblp": [
+    "244/4645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dario-di-nucci-dblpbgfxigdj",
+   "name": "Dario Di Nucci",
+   "aliases": [],
+   "dblp": [
+    "165/8639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-leopoldseder-dblpbgjxgiha",
+   "name": "David Leopoldseder",
+   "aliases": [],
+   "dblp": [
+    "169/6870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:denys-shabalin-dblpcdbxfbee",
+   "name": "Denys Shabalin",
+   "aliases": [],
+   "dblp": [
+    "231/5144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dmitry-petrashko-dblpbgbxiadf",
+   "name": "Dmitry Petrashko",
+   "aliases": [],
+   "dblp": [
+    "161/8035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:doug-simon-dblpjbxdhbh",
+   "name": "Doug Simon",
+   "aliases": [],
+   "dblp": [
+    "91/3717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edward-lee-dblpjjxefgfyb",
+   "name": "Edward Lee",
+   "aliases": [],
+   "dblp": [
+    "99/4565-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eelco-visser-dblpaaxfhaf",
+   "name": "Eelco Visser",
+   "aliases": [],
+   "dblp": [
+    "00/5705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ekaterina-verbitskaia-dblpbibxjhag",
+   "name": "Ekaterina Verbitskaia",
+   "aliases": [],
+   "dblp": [
+    "181/9706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elias-benussi-dblpcecxefaa",
+   "name": "Elias Benussi",
+   "aliases": [],
+   "dblp": [
+    "242/4500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enze-xing-dblpdahxeiha",
+   "name": "Enze Xing",
+   "aliases": [],
+   "dblp": [
+    "307/4870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-beguet-dblpbgcxbjah",
+   "name": "Eric Béguet",
+   "aliases": [],
+   "dblp": [
+    "162/1907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eva-darulova-dblphfxbadcc",
+   "name": "Eva Darulova",
+   "aliases": [],
+   "dblp": [
+    "75/10322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evgenii-kotelnikov-dblpdjxbbagd",
+   "name": "Evgenii Kotelnikov",
+   "aliases": [],
+   "dblp": [
+    "39/11063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farhad-mehta-dblpdgxfbad",
+   "name": "Farhad Mehta",
+   "aliases": [],
+   "dblp": [
+    "36/5103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georg-ofenbeck-dblpbgxhbie",
+   "name": "Georg Ofenbeck",
+   "aliases": [],
+   "dblp": [
+    "16/7184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georg-stefan-schmid-dblpbjixegeb",
+   "name": "Georg Stefan Schmid",
+   "aliases": [],
+   "dblp": [
+    "198/4641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-k-thiruvathukal-dblpjhxgchj",
+   "name": "George K. Thiruvathukal",
+   "aliases": [],
+   "dblp": [
+    "97/6279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanspeter-mossenbock-dblpmxhmossenbock",
+   "name": "Hanspeter Mössenböck",
+   "aliases": [],
+   "dblp": [
+    "m/HMossenbock"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hubert-plociniczak-dblphhxibhi",
+   "name": "Hubert Plociniczak",
+   "aliases": [],
+   "dblp": [
+    "77/8178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ifaz-kabir-dblpcacxcchg",
+   "name": "Ifaz Kabir",
+   "aliases": [],
+   "dblp": [
+    "202/2276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilya-kirillov-dblpcdbxfbec",
+   "name": "Ilya Kirillov",
+   "aliases": [],
+   "dblp": [
+    "231/5142"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilya-nozkin-dblpcdbxfbdc",
+   "name": "Ilya Nozkin",
+   "aliases": [],
+   "dblp": [
+    "231/5132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ingo-maier-dblpiaxhdhd",
+   "name": "Ingo Maier",
+   "aliases": [],
+   "dblp": [
+    "80/7373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-kuraj-dblpbcjxbcic",
+   "name": "Ivan Kuraj",
+   "aliases": [],
+   "dblp": [
+    "129/1282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-donham-dblpgixgbgf",
+   "name": "Jacob Donham",
+   "aliases": [],
+   "dblp": [
+    "68/6165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaemin-hong-dblpcbfxgabb",
+   "name": "Jaemin Hong",
+   "aliases": [],
+   "dblp": [
+    "215/6011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jens-nicolay-dblpicxbaeae",
+   "name": "Jens Nicolay",
+   "aliases": [],
+   "dblp": [
+    "82/10404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiansen-he-dblpbgcxbijd",
+   "name": "Jiansen He",
+   "aliases": [],
+   "dblp": [
+    "162/1893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jihyeok-park-dblpbeexecec",
+   "name": "Jihyeok Park",
+   "aliases": [],
+   "dblp": [
+    "144/4242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-o-sullivan-dblpfaxbdbd",
+   "name": "John O'Sullivan",
+   "aliases": [],
+   "dblp": [
+    "50/1313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-de-bleser-dblpcdhxigfc",
+   "name": "Jonas De Bleser",
+   "aliases": [],
+   "dblp": [
+    "237/8652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josh-milthorpe-dblpjgxbccb",
+   "name": "Josh Milthorpe",
+   "aliases": [],
+   "dblp": [
+    "96/1221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantin-laufer-dblplxklaufer",
+   "name": "Konstantin Läufer",
+   "aliases": [],
+   "dblp": [
+    "l/KLaufer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koushik-sen-dblpaexebi",
+   "name": "Koushik Sen",
+   "aliases": [],
+   "dblp": [
+    "04/418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lars-kroll-dblpbidxfbbi",
+   "name": "Lars Kroll",
+   "aliases": [],
+   "dblp": [
+    "183/5118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leo-osvald-dblpbbgxfacj",
+   "name": "Leo Osvald",
+   "aliases": [],
+   "dblp": [
+    "116/5029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-stadler-dblpdgxiacg",
+   "name": "Lukas Stadler",
+   "aliases": [],
+   "dblp": [
+    "36/8026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-wegmann-dblpbgfxfefg",
+   "name": "Lukas Wegmann",
+   "aliases": [],
+   "dblp": [
+    "165/5456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-weiel-dblpbgcxbjbg",
+   "name": "Manuel Weiel",
+   "aliases": [],
+   "dblp": [
+    "162/1916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markus-hauck-dblpbjixeggd",
+   "name": "Markus Hauck",
+   "aliases": [],
+   "dblp": [
+    "198/4663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markus-puschel-dblpdhxgdff",
+   "name": "Markus Püschel",
+   "aliases": [],
+   "dblp": [
+    "37/6355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-ring-dblpbdcxajga",
+   "name": "Martin Ring",
+   "aliases": [],
+   "dblp": [
+    "132/0960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-zuber-dblpbfdxbcgj",
+   "name": "Martin Zuber",
+   "aliases": [],
+   "dblp": [
+    "153/1269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikael-mayer-dblpddxibgg",
+   "name": "Mikaël Mayer",
+   "aliases": [],
+   "dblp": [
+    "33/8166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mirko-stocker-dblpegxbaii",
+   "name": "Mirko Stocker",
+   "aliases": [],
+   "dblp": [
+    "46/1088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammadreza-ashouri-dblpbhhxjdbg",
+   "name": "Mohammadreza Ashouri",
+   "aliases": [],
+   "dblp": [
+    "177/9316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nguyen-cao-pham-dblpdahxegae",
+   "name": "Nguyen Cao Pham",
+   "aliases": [],
+   "dblp": [
+    "307/4604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-voirol-dblpbgexbecj",
+   "name": "Nicolas Voirol",
+   "aliases": [],
+   "dblp": [
+    "164/1429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nobuko-yoshida-dblpcjxdgfa",
+   "name": "Nobuko Yoshida",
+   "aliases": [],
+   "dblp": [
+    "29/3650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-blanvillain-dblpbefxhijc",
+   "name": "Olivier Blanvillain",
+   "aliases": [],
+   "dblp": [
+    "145/7892"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-tardieu-dblpjdxfhdc",
+   "name": "Olivier Tardieu",
+   "aliases": [],
+   "dblp": [
+    "93/5732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olof-karlsson-dblpcdbxfbda",
+   "name": "Olof Karlsson",
+   "aliases": [],
+   "dblp": [
+    "231/5130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paris-carbone-dblpjaxhhae",
+   "name": "Paris Carbone",
+   "aliases": [],
+   "dblp": [
+    "90/7704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-eugster-dblpbexeeed",
+   "name": "Patrick Eugster",
+   "aliases": [],
+   "dblp": [
+    "14/4443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-premont-dblpbgexbeci",
+   "name": "Patrick Prémont",
+   "aliases": [],
+   "dblp": [
+    "164/1428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-sommerlad-dblpjjxcchg",
+   "name": "Peter Sommerlad",
+   "aliases": [],
+   "dblp": [
+    "99/2276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-van-roy-dblprxpvroy",
+   "name": "Peter Van Roy",
+   "aliases": [],
+   "dblp": [
+    "r/PVRoy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-w-trinder-dblpihxejfd",
+   "name": "Philip W. Trinder",
+   "aliases": [],
+   "dblp": [
+    "87/4953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-wadler-dblpwxphilipwadler",
+   "name": "Philip Wadler",
+   "aliases": [],
+   "dblp": [
+    "w/PhilipWadler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philipp-schuster-dblpbiaxhbdc",
+   "name": "Philipp Schuster",
+   "aliases": [],
+   "dblp": [
+    "180/7132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-andre-mudry-dblpfgxdbdb",
+   "name": "Pierre-André Mudry",
+   "aliases": [],
+   "dblp": [
+    "56/3131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quentin-stievenart-dblpbgexfjjj",
+   "name": "Quentin Stiévenart",
+   "aliases": [],
+   "dblp": [
+    "164/5999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raphael-schweizer-dblpbibxecjc",
+   "name": "Raphael Schweizer",
+   "aliases": [],
+   "dblp": [
+    "181/4292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravichandhran-madhavan-dblpjbxbabaj",
+   "name": "Ravichandhran Madhavan",
+   "aliases": [],
+   "dblp": [
+    "91/10109"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reynold-xin-dblpehxhcfi",
+   "name": "Reynold Xin",
+   "aliases": [],
+   "dblp": [
+    "47/7258"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:savvas-savvides-dblpbfaxfigi",
+   "name": "Savvas Savvides",
+   "aliases": [],
+   "dblp": [
+    "150/5868"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-buckley-dblpbfaxdiif",
+   "name": "Scott Buckley",
+   "aliases": [],
+   "dblp": [
+    "150/3885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seif-haridi-dblphxseifharidi",
+   "name": "Seif Haridi",
+   "aliases": [],
+   "dblp": [
+    "h/SeifHaridi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:semyon-v-grigorev-dblpbibxjjad",
+   "name": "Semyon V. Grigorev",
+   "aliases": [],
+   "dblp": [
+    "181/9903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shadaj-laddad-dblpciaxidba",
+   "name": "Shadaj Laddad",
+   "aliases": [],
+   "dblp": [
+    "280/8310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-geries-dblpbjixegbg",
+   "name": "Simon Geries",
+   "aliases": [],
+   "dblp": [
+    "198/4616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-smith-dblpgcxeiec",
+   "name": "Thomas Smith",
+   "aliases": [],
+   "dblp": [
+    "62/4842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-van-der-lippe-dblpbjixegfe",
+   "name": "Tim van der Lippe",
+   "aliases": [],
+   "dblp": [
+    "198/4654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-schlatter-dblpdjxeaed",
+   "name": "Tobias Schlatter",
+   "aliases": [],
+   "dblp": [
+    "39/4043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tongfei-chen-dblpbdhxjgda",
+   "name": "Tongfei Chen",
+   "aliases": [],
+   "dblp": [
+    "137/9630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfgang-de-meuter-dblpbixcjhb",
+   "name": "Wolfgang De Meuter",
+   "aliases": [],
+   "dblp": [
+    "18/2971"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yaoyu-zhao-dblpccbxaiaj",
+   "name": "Yaoyu Zhao",
+   "aliases": [],
+   "dblp": [
+    "221/0809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yichen-xu-dblpbhhxghadyi",
+   "name": "Yichen Xu",
+   "aliases": [],
+   "dblp": [
+    "177/6703-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heather-miller-dblpebxbabch",
+   "name": "Heather Miller",
+   "aliases": [],
+   "dblp": [
+    "41/10127"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bruno-c-d-s-oliveira-dblpcaxhhjg",
+   "name": "Bruno C. d. S. Oliveira",
+   "aliases": [],
+   "dblp": [
+    "20/7796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julien-richard-foy-dblpbdgxajcj",
+   "name": "Julien Richard-Foy",
+   "aliases": [],
+   "dblp": [
+    "136/0929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "scala2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "An overview of the Leon verification system: verification by translation to recursive functions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:regis-blanc-dblpdhxiiid",
+     "as_printed": "Régis Blanc"
+    },
+    {
+     "id": "name:viktor-kuncak-dblpkxviktorkuncak",
+     "as_printed": "Viktor Kuncak"
+    },
+    {
+     "id": "name:etienne-kneuss-dblpbcxihda",
+     "as_printed": "Etienne Kneuss"
+    },
+    {
+     "id": "name:philippe-suter-dblpcbxhhcj",
+     "as_printed": "Philippe Suter"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "CafeSat: a modern SAT solver for Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:regis-blanc-dblpdhxiiid",
+     "as_printed": "Régis Blanc"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Scala macros: let our powers combine!: on how rich syntax and static types work with metaprogramming",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:eugene-burmako-dblpbdgxajeh",
+     "as_printed": "Eugene Burmako"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A new concurrency model for Scala based on a declarative dataflow core",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sebastien-doeraene-dblpbgdxaahi",
+     "as_printed": "Sébastien Doeraene"
+    },
+    {
+     "id": "name:peter-van-roy-dblprxpvroy",
+     "as_printed": "Peter Van Roy"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Open GADTs and declaration-site variance: a problem statement",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:paolo-g-giarrusso-dblpggxjffa",
+     "as_printed": "Paolo G. Giarrusso"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Towards a tight integration of a functional web client language into Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:christoph-hoger-dblpadxbbaff",
+     "as_printed": "Christoph Höger"
+    },
+    {
+     "id": "name:martin-zuber-dblpbfdxbcgj",
+     "as_printed": "Martin Zuber"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Parsing graphs: applying parser combinators to graph traversals",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:daniel-kroni-dblpbibxedaa",
+     "as_printed": "Daniel Kröni"
+    },
+    {
+     "id": "name:raphael-schweizer-dblpbibxecjc",
+     "as_printed": "Raphael Schweizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:008",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Scalad: an interactive type-level debugger",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hubert-plociniczak-dblphhxibhi",
+     "as_printed": "Hubert Plociniczak"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:009",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "An experimental study of the influence of dynamic compiler optimizations on Scala performance",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:lukas-stadler-dblpdgxiacg",
+     "as_printed": "Lukas Stadler"
+    },
+    {
+     "id": "name:gilles-duboscq-dblpbcaxfbbj",
+     "as_printed": "Gilles Duboscq"
+    },
+    {
+     "id": "name:hanspeter-mossenbock-dblpmxhmossenbock",
+     "as_printed": "Hanspeter Mössenböck"
+    },
+    {
+     "id": "name:thomas-wurthinger-dblpgdxfgec",
+     "as_printed": "Thomas Würthinger"
+    },
+    {
+     "id": "name:doug-simon-dblpjbxdhbh",
+     "as_printed": "Doug Simon"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:010",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Bridging islands of specialized code using macros and reified types",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nicolas-stucki-dblpbghxfihg",
+     "as_printed": "Nicolas Stucki"
+    },
+    {
+     "id": "name:vlad-ureche-dblpjdxjeeh",
+     "as_printed": "Vlad Ureche"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:011",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "What are the Odds?: probabilistic programming in Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sandro-stucki-dblpbehxidhf",
+     "as_printed": "Sandro Stucki"
+    },
+    {
+     "id": "name:nada-amin-dblpiixbbcaj",
+     "as_printed": "Nada Amin"
+    },
+    {
+     "id": "name:manohar-jonnalagedda-dblpfexiged",
+     "as_printed": "Manohar Jonnalagedda"
+    },
+    {
+     "id": "name:tiark-rompf-dblpbjxhdhd",
+     "as_printed": "Tiark Rompf"
+    }
+   ]
+  },
+  {
+   "id": "scala2013:012",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Dataflow constructs for a language extension based on the algebra of communicating processes",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:andre-van-delft-dblpdhxdfga",
+     "as_printed": "André van Delft"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:000",
+   "edition": 2,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2014:001",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:heather-miller-dblpebxbabch",
+     "as_printed": "Heather Miller",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:002",
+   "edition": 2,
+   "year": 2014,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2014:003",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "ScalaDyno: making name resolution and type checking fault-tolerant",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:cedric-bastin-dblpbgcxbjad",
+     "as_printed": "Cédric Bastin"
+    },
+    {
+     "id": "name:vlad-ureche-dblpjdxjeeh",
+     "as_printed": "Vlad Ureche"
+    },
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:004",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Accelerating parser combinators with macros",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:eric-beguet-dblpbgcxbjah",
+     "as_printed": "Eric Béguet"
+    },
+    {
+     "id": "name:manohar-jonnalagedda-dblpfexiged",
+     "as_printed": "Manohar Jonnalagedda"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:005",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "MorphScala: safe class morphing with macros",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:aggelos-biboudis-dblpbdgxbabg",
+     "as_printed": "Aggelos Biboudis"
+    },
+    {
+     "id": "name:eugene-burmako-dblpbdgxajeh",
+     "as_printed": "Eugene Burmako"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:006",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Typecasting actors: from Akka to TAkka",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jiansen-he-dblpbgcxbijd",
+     "as_printed": "Jiansen He"
+    },
+    {
+     "id": "name:philip-wadler-dblpwxphilipwadler",
+     "as_printed": "Philip Wadler"
+    },
+    {
+     "id": "name:philip-w-trinder-dblpihxejfd",
+     "as_printed": "Philip W. Trinder"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:007",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Type-directed language extension for effectful computations",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:evgenii-kotelnikov-dblpdjxbbagd",
+     "as_printed": "Evgenii Kotelnikov"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:008",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "SciFe: Scala framework for efficient enumeration of data structures with invariants",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ivan-kuraj-dblpbcjxbcic",
+     "as_printed": "Ivan Kuraj"
+    },
+    {
+     "id": "name:viktor-kuncak-dblpkxviktorkuncak",
+     "as_printed": "Viktor Kuncak"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:009",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Containers and aggregates, mutators and isolates for reactive programming",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:aleksandar-prokopec-dblpifxjjja",
+     "as_printed": "Aleksandar Prokopec"
+    },
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller"
+    },
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:010",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Real-time collaborative Scala development with Clide",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:martin-ring-dblpbdcxajga",
+     "as_printed": "Martin Ring"
+    },
+    {
+     "id": "name:christoph-luth-dblplxcluth",
+     "as_printed": "Christoph Lüth"
+    }
+   ]
+  },
+  {
+   "id": "scala2014:011",
+   "edition": 2,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Towards virtual traits in Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:manuel-weiel-dblpbgcxbjbg",
+     "as_printed": "Manuel Weiel"
+    },
+    {
+     "id": "name:ingo-maier-dblpiaxhdhd",
+     "as_printed": "Ingo Maier"
+    },
+    {
+     "id": "name:sebastian-erdweg-dblpgjxjbha",
+     "as_printed": "Sebastian Erdweg"
+    },
+    {
+     "id": "name:michael-eichberg-dblpggxdibi",
+     "as_printed": "Michael Eichberg"
+    },
+    {
+     "id": "name:mira-mezini-dblpmxmiramezini",
+     "as_printed": "Mira Mezini"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:000",
+   "edition": 3,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2015:001",
+   "edition": 3,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:heather-miller-dblpebxbabch",
+     "as_printed": "Heather Miller",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:002",
+   "edition": 3,
+   "year": 2015,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2015:003",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "SnapQueue: lock-free queue with constant time snapshots",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:aleksandar-prokopec-dblpifxjjja",
+     "as_printed": "Aleksandar Prokopec"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:004",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Distributed programming in Scala with APGAS",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:philippe-suter-dblpcbxhhcj",
+     "as_printed": "Philippe Suter"
+    },
+    {
+     "id": "name:olivier-tardieu-dblpjdxfhdc",
+     "as_printed": "Olivier Tardieu"
+    },
+    {
+     "id": "name:josh-milthorpe-dblpjgxbccb",
+     "as_printed": "Josh Milthorpe"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:005",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Counter-example complete verification for higher-order functions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nicolas-voirol-dblpbgexbecj",
+     "as_printed": "Nicolas Voirol"
+    },
+    {
+     "id": "name:etienne-kneuss-dblpbcxihda",
+     "as_printed": "Etienne Kneuss"
+    },
+    {
+     "id": "name:viktor-kuncak-dblpkxviktorkuncak",
+     "as_printed": "Viktor Kuncak"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:006",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Referential integrity with Scala types",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:patrick-premont-dblpbgexbeci",
+     "as_printed": "Patrick Prémont"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:007",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Sound reasoning about integral data types with a reusable SMT solver interface",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:regis-blanc-dblpdhxiiid",
+     "as_printed": "Régis Blanc"
+    },
+    {
+     "id": "name:viktor-kuncak-dblpkxviktorkuncak",
+     "as_printed": "Viktor Kuncak"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:008",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Fold-based fusion as a library: a generative programming pearl",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:manohar-jonnalagedda-dblpfexiged",
+     "as_printed": "Manohar Jonnalagedda"
+    },
+    {
+     "id": "name:sandro-stucki-dblpbehxidhf",
+     "as_printed": "Sandro Stucki"
+    }
+   ]
+  },
+  {
+   "id": "scala2015:009",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "ESPeciaL: an embedded systems programming language",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:christopher-metrailler-dblpbgexbech",
+     "as_printed": "Christopher Métrailler"
+    },
+    {
+     "id": "name:pierre-andre-mudry-dblpfgxdbdb",
+     "as_printed": "Pierre-André Mudry"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:000",
+   "edition": 4,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2016:001",
+   "edition": 4,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:aggelos-biboudis-dblpbdgxbabg",
+     "as_printed": "Aggelos Biboudis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:manohar-jonnalagedda-dblpfexiged",
+     "as_printed": "Manohar Jonnalagedda",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sandro-stucki-dblpbehxidhf",
+     "as_printed": "Sandro Stucki",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vlad-ureche-dblpjdxjeeh",
+     "as_printed": "Vlad Ureche",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:002",
+   "edition": 4,
+   "year": 2016,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2016:003",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Scala library for testing student assignments on concurrent programming",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:mikael-mayer-dblpddxibgg",
+     "as_printed": "Mikaël Mayer"
+    },
+    {
+     "id": "name:ravichandhran-madhavan-dblpjbxbabaj",
+     "as_printed": "Ravichandhran Madhavan"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:004",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Reactive Async: expressive deterministic concurrency",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller"
+    },
+    {
+     "id": "name:simon-geries-dblpbjixegbg",
+     "as_printed": "Simon Geries"
+    },
+    {
+     "id": "name:michael-eichberg-dblpggxdibi",
+     "as_printed": "Michael Eichberg"
+    },
+    {
+     "id": "name:guido-salvaneschi-dblpbexhjbf",
+     "as_printed": "Guido Salvaneschi"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:005",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "RandIR: differential testing for embedded compilers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:georg-ofenbeck-dblpbgxhbie",
+     "as_printed": "Georg Ofenbeck"
+    },
+    {
+     "id": "name:tiark-rompf-dblpbjxhdhd",
+     "as_printed": "Tiark Rompf"
+    },
+    {
+     "id": "name:markus-puschel-dblpdhxgdff",
+     "as_printed": "Markus Püschel"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:006",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "SMT-based checking of predicate-qualified types for Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:georg-stefan-schmid-dblpbjixegeb",
+     "as_printed": "Georg Stefan Schmid"
+    },
+    {
+     "id": "name:viktor-kuncak-dblpkxviktorkuncak",
+     "as_printed": "Viktor Kuncak"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:007",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Reflections on LMS: exploring front-end alternatives",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:tiark-rompf-dblpbjxhdhd",
+     "as_printed": "Tiark Rompf"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:008",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Implementing higher-kinded types in Dotty",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    },
+    {
+     "id": "name:guillaume-martres-dblpbhhxjaid",
+     "as_printed": "Guillaume Martres"
+    },
+    {
+     "id": "name:dmitry-petrashko-dblpbgbxiadf",
+     "as_printed": "Dmitry Petrashko"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:009",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A generic algorithm for checking exhaustivity of pattern matching (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:fengyun-liu-dblpbjixegdd",
+     "as_printed": "Fengyun Liu"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:010",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A scalable infrastructure for teaching concepts of programming languages in Scala with WebLab: an experience report",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:tim-van-der-lippe-dblpbjixegfe",
+     "as_printed": "Tim van der Lippe"
+    },
+    {
+     "id": "name:thomas-smith-dblpgcxeiec",
+     "as_printed": "Thomas Smith"
+    },
+    {
+     "id": "name:daniel-a-a-pelsmaeker-dblpceexegef",
+     "as_printed": "Daniël A. A. Pelsmaeker"
+    },
+    {
+     "id": "name:eelco-visser-dblpaaxfhaf",
+     "as_printed": "Eelco Visser"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:011",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "SecureScala: Scala embedding of secure computations",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:markus-hauck-dblpbjixeggd",
+     "as_printed": "Markus Hauck"
+    },
+    {
+     "id": "name:savvas-savvides-dblpbfaxfigi",
+     "as_printed": "Savvas Savvides"
+    },
+    {
+     "id": "name:patrick-eugster-dblpbexeeed",
+     "as_printed": "Patrick Eugster"
+    },
+    {
+     "id": "name:mira-mezini-dblpmxmiramezini",
+     "as_printed": "Mira Mezini"
+    },
+    {
+     "id": "name:guido-salvaneschi-dblpbexhjbf",
+     "as_printed": "Guido Salvaneschi"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:012",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Semantics-driven interoperability between Scala.js and JavaScript",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sebastien-doeraene-dblpbgdxaahi",
+     "as_printed": "Sébastien Doeraene"
+    },
+    {
+     "id": "name:tobias-schlatter-dblpdjxeaed",
+     "as_printed": "Tobias Schlatter"
+    },
+    {
+     "id": "name:nicolas-stucki-dblpbghxfihg",
+     "as_printed": "Nicolas Stucki"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:013",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Scaps: type-directed API search for Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:lukas-wegmann-dblpbgfxfefg",
+     "as_printed": "Lukas Wegmann"
+    },
+    {
+     "id": "name:farhad-mehta-dblpdgxfbad",
+     "as_printed": "Farhad Mehta"
+    },
+    {
+     "id": "name:peter-sommerlad-dblpjjxcchg",
+     "as_printed": "Peter Sommerlad"
+    },
+    {
+     "id": "name:mirko-stocker-dblpegxbaii",
+     "as_printed": "Mirko Stocker"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:014",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Building a modular static analysis framework in Scala (tool paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:quentin-stievenart-dblpbgexfjjj",
+     "as_printed": "Quentin Stiévenart"
+    },
+    {
+     "id": "name:jens-nicolay-dblpicxbaeae",
+     "as_printed": "Jens Nicolay"
+    },
+    {
+     "id": "name:wolfgang-de-meuter-dblpbixcjhb",
+     "as_printed": "Wolfgang De Meuter"
+    },
+    {
+     "id": "name:coen-de-roover-dblphdxfggg",
+     "as_printed": "Coen De Roover"
+    }
+   ]
+  },
+  {
+   "id": "scala2016:015",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The sbt-rats parser generator plugin for Scala (tool paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:anthony-m-sloane-dblpsxanthonymsloane",
+     "as_printed": "Anthony M. Sloane"
+    },
+    {
+     "id": "name:franck-cassez-dblpjjxgcc",
+     "as_printed": "Franck Cassez"
+    },
+    {
+     "id": "name:scott-buckley-dblpbfaxdiif",
+     "as_printed": "Scott Buckley"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:000",
+   "edition": 5,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2017:001",
+   "edition": 5,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:heather-miller-dblpebxbabch",
+     "as_printed": "Heather Miller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ondrej-lhotak-dblpafxegj",
+     "as_printed": "Ondrej Lhoták",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:002",
+   "edition": 5,
+   "year": 2017,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2017:003",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Spark and Scala (keynote)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:reynold-xin-dblpehxhcfi",
+     "as_printed": "Reynold Xin"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:004",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Towards algorithmic typing for DOT (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:abel-nieto-dblpcafxcijg",
+     "as_printed": "Abel Nieto"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:005",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "The limitations of type classes as subtyped implicits (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:adelbert-chang-dblpbdhxgggj",
+     "as_printed": "Adelbert Chang"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:006",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Rust-like borrowing with 2nd-class values (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:leo-osvald-dblpbbgxfacj",
+     "as_printed": "Leo Osvald"
+    },
+    {
+     "id": "name:tiark-rompf-dblpbjxhdhd",
+     "as_printed": "Tiark Rompf"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:007",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Scala framework for supercompilation",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nathaniel-nystrom-dblpfexcdcc",
+     "as_printed": "Nathaniel Nystrom"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:008",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Making collection operations optimal with aggressive JIT compilation",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:aleksandar-prokopec-dblpifxjjja",
+     "as_printed": "Aleksandar Prokopec"
+    },
+    {
+     "id": "name:david-leopoldseder-dblpbgjxgiha",
+     "as_printed": "David Leopoldseder"
+    },
+    {
+     "id": "name:gilles-duboscq-dblpbcaxfbbj",
+     "as_printed": "Gilles Duboscq"
+    },
+    {
+     "id": "name:thomas-wurthinger-dblpgdxfgec",
+     "as_printed": "Thomas Würthinger"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:009",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Interactive development using the Dotty compiler (tool paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:guillaume-martres-dblpbhhxjaid",
+     "as_printed": "Guillaume Martres"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:010",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Typesafe abstractions for tensor operations (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:tongfei-chen-dblpbdhxjgda",
+     "as_printed": "Tongfei Chen"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:011",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "ScalaSMT: satisfiability modulo theory in Scala (tool paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:franck-cassez-dblpjjxgcc",
+     "as_printed": "Franck Cassez"
+    },
+    {
+     "id": "name:anthony-m-sloane-dblpsxanthonymsloane",
+     "as_printed": "Anthony M. Sloane"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:012",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Squid: type-safe, hygienic, and reusable quasiquotes",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:lionel-parreaux-dblpbibxfhif",
+     "as_printed": "Lionel Parreaux"
+    },
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha"
+    },
+    {
+     "id": "name:christoph-e-koch-dblpkxchristophkoch",
+     "as_printed": "Christoph E. Koch"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:013",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Effekt: extensible algebraic effects in Scala (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jonathan-immanuel-brachthauser-dblpbfcxfibg",
+     "as_printed": "Jonathan Immanuel Brachthäuser"
+    },
+    {
+     "id": "name:philipp-schuster-dblpbiaxhbdc",
+     "as_printed": "Philipp Schuster"
+    }
+   ]
+  },
+  {
+   "id": "scala2017:014",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Kompics Scala: narrowing the gap between algorithmic specification and executable code (short paper)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:lars-kroll-dblpbidxfbbi",
+     "as_printed": "Lars Kroll"
+    },
+    {
+     "id": "name:paris-carbone-dblpjaxhhae",
+     "as_printed": "Paris Carbone"
+    },
+    {
+     "id": "name:seif-haridi-dblphxseifharidi",
+     "as_printed": "Seif Haridi"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:000",
+   "edition": 6,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2018:001",
+   "edition": 6,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sebastian-erdweg-dblpgjxjbha",
+     "as_printed": "Sebastian Erdweg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bruno-c-d-s-oliveira-dblpcaxhhjg",
+     "as_printed": "Bruno C. d. S. Oliveira",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:002",
+   "edition": 6,
+   "year": 2018,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2018:003",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Cross-platform language design in Scala.js (keynote)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sebastien-doeraene-dblpbgdxaahi",
+     "as_printed": "Sébastien Doeraene"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:004",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A domain-specific language for microservices",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jacob-donham-dblpgixgbgf",
+     "as_printed": "Jacob Donham"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:005",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Parser combinators for context-free path querying",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ekaterina-verbitskaia-dblpbibxjhag",
+     "as_printed": "Ekaterina Verbitskaia"
+    },
+    {
+     "id": "name:ilya-kirillov-dblpcdbxfbec",
+     "as_printed": "Ilya Kirillov"
+    },
+    {
+     "id": "name:ilya-nozkin-dblpcdbxfbdc",
+     "as_printed": "Ilya Nozkin"
+    },
+    {
+     "id": "name:semyon-v-grigorev-dblpbibxjjad",
+     "as_printed": "Semyon V. Grigorev"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:006",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Garnishing parsec with parsley",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jamie-willis-dblpcdbxfbdi",
+     "as_printed": "Jamie Willis"
+    },
+    {
+     "id": "name:nicolas-wu-dblpcdxhifg",
+     "as_printed": "Nicolas Wu"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:007",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Path dependent types with path-equality",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jaemin-hong-dblpcbfxgabb",
+     "as_printed": "Jaemin Hong"
+    },
+    {
+     "id": "name:jihyeok-park-dblpbeexecec",
+     "as_printed": "Jihyeok Park"
+    },
+    {
+     "id": "name:sukyoung-ryu-dblpadxchga",
+     "as_printed": "Sukyoung Ryu"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:008",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "κDOT: scaling DOT with mutation and constructors",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ifaz-kabir-dblpcacxcchg",
+     "as_printed": "Ifaz Kabir"
+    },
+    {
+     "id": "name:ondrej-lhotak-dblpafxegj",
+     "as_printed": "Ondrej Lhoták"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:009",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Initialization patterns in Dotty",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:fengyun-liu-dblpbjixegdd",
+     "as_printed": "Fengyun Liu"
+    },
+    {
+     "id": "name:aggelos-biboudis-dblpbdgxbabg",
+     "as_printed": "Aggelos Biboudis"
+    },
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:010",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Truly abstract interfaces for algebraic data types: the extractor typing problem",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nicolas-stucki-dblpbghxfihg",
+     "as_printed": "Nicolas Stucki"
+    },
+    {
+     "id": "name:paolo-g-giarrusso-dblpggxjffa",
+     "as_printed": "Paolo G. Giarrusso"
+    },
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:011",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Interflow: interprocedural flow-sensitive type inference and method duplication",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:denys-shabalin-dblpcdbxfbee",
+     "as_printed": "Denys Shabalin"
+    },
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    }
+   ]
+  },
+  {
+   "id": "scala2018:012",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Extending Scala with records: design, implementation, and evaluation",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:olof-karlsson-dblpcdbxfbda",
+     "as_printed": "Olof Karlsson"
+    },
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller"
+    }
+   ]
+  },
+  {
+   "id": "scala2019:000",
+   "edition": 7,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2019:001",
+   "edition": 7,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jonathan-immanuel-brachthauser-dblpbfcxfibg",
+     "as_printed": "Jonathan Immanuel Brachthäuser",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sukyoung-ryu-dblpadxchga",
+     "as_printed": "Sukyoung Ryu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nathaniel-nystrom-dblpfexcdcc",
+     "as_printed": "Nathaniel Nystrom",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2019:002",
+   "edition": 7,
+   "year": 2019,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2019:003",
+   "edition": 7,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Dependent object types with implicit functions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:alex-jeffery-dblpcefxgdga",
+     "as_printed": "Alex Jeffery"
+    }
+   ]
+  },
+  {
+   "id": "scala2019:004",
+   "edition": 7,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Towards improved GADT reasoning in Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:lionel-parreaux-dblpbibxfhif",
+     "as_printed": "Lionel Parreaux"
+    },
+    {
+     "id": "name:aleksander-boruch-gruszecki-dblpcefxgdeg",
+     "as_printed": "Aleksander Boruch-Gruszecki"
+    },
+    {
+     "id": "name:paolo-g-giarrusso-dblpggxjffa",
+     "as_printed": "Paolo G. Giarrusso"
+    }
+   ]
+  },
+  {
+   "id": "scala2019:005",
+   "edition": 7,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Tests as maintainable assets via auto-generated spies: a case study involving the scala collections library's iterator trait",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:konstantin-laufer-dblplxklaufer",
+     "as_printed": "Konstantin Läufer"
+    },
+    {
+     "id": "name:john-o-sullivan-dblpfaxbdbd",
+     "as_printed": "John O'Sullivan"
+    },
+    {
+     "id": "name:george-k-thiruvathukal-dblpjhxgchj",
+     "as_printed": "George K. Thiruvathukal"
+    }
+   ]
+  },
+  {
+   "id": "scala2019:006",
+   "edition": 7,
+   "year": 2019,
+   "kind": "paper",
+   "title": "SoCRATES: Scala radar for test smells",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jonas-de-bleser-dblpcdhxigfc",
+     "as_printed": "Jonas De Bleser"
+    },
+    {
+     "id": "name:dario-di-nucci-dblpbgfxigdj",
+     "as_printed": "Dario Di Nucci"
+    },
+    {
+     "id": "name:coen-de-roover-dblphdxfggg",
+     "as_printed": "Coen De Roover"
+    }
+   ]
+  },
+  {
+   "id": "scala2019:007",
+   "edition": 7,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Effpi: verified message-passing programs in Dotty",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:alceste-scalas-dblpbgxhfhh",
+     "as_printed": "Alceste Scalas"
+    },
+    {
+     "id": "name:nobuko-yoshida-dblpcjxdgfa",
+     "as_printed": "Nobuko Yoshida"
+    },
+    {
+     "id": "name:elias-benussi-dblpcecxefaa",
+     "as_printed": "Elias Benussi"
+    }
+   ]
+  },
+  {
+   "id": "scala2020:000",
+   "edition": 8,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2020:001",
+   "edition": 8,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:guido-salvaneschi-dblpbexhjbf",
+     "as_printed": "Guido Salvaneschi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nada-amin-dblpiixbbcaj",
+     "as_printed": "Nada Amin",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2020:002",
+   "edition": 8,
+   "year": 2020,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2020:003",
+   "edition": 8,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Towards a sound approximating compiler for numerical kernels (keynote)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:eva-darulova-dblphfxbadcc",
+     "as_printed": "Eva Darulova"
+    }
+   ]
+  },
+  {
+   "id": "scala2020:004",
+   "edition": 8,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ScalaPy: seamless Python interoperability for cross-platform Scala programs",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:shadaj-laddad-dblpciaxidba",
+     "as_printed": "Shadaj Laddad"
+    },
+    {
+     "id": "name:koushik-sen-dblpaexebi",
+     "as_printed": "Koushik Sen"
+    }
+   ]
+  },
+  {
+   "id": "scala2020:005",
+   "edition": 8,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Semantics-preserving inlining for metaprogramming",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nicolas-stucki-dblpbghxfihg",
+     "as_printed": "Nicolas Stucki"
+    },
+    {
+     "id": "name:aggelos-biboudis-dblpbdgxbabg",
+     "as_printed": "Aggelos Biboudis"
+    },
+    {
+     "id": "name:sebastien-doeraene-dblpbgdxaahi",
+     "as_printed": "Sébastien Doeraene"
+    },
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    }
+   ]
+  },
+  {
+   "id": "scala2020:006",
+   "edition": 8,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Kaizen: a scalable concolic fuzzing tool for Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:mohammadreza-ashouri-dblpbhhxjdbg",
+     "as_printed": "Mohammadreza Ashouri"
+    }
+   ]
+  },
+  {
+   "id": "scala2020:007",
+   "edition": 8,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ONNX-Scala: typeful, functional deep learning / Dotty meets an open AI standard (open-source talk)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:alexander-merritt-dblpjexjhch",
+     "as_printed": "Alexander Merritt"
+    }
+   ]
+  },
+  {
+   "id": "scala2021:000",
+   "edition": 9,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2021:001",
+   "edition": 9,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:julien-richard-foy-dblpbdgxajcj",
+     "as_printed": "Julien Richard-Foy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sebastien-doeraene-dblpbgdxaahi",
+     "as_printed": "Sébastien Doeraene",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "scala2021:002",
+   "edition": 9,
+   "year": 2021,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2021:003",
+   "edition": 9,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Safer exceptions for Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:martin-odersky-dblpoxmartinodersky",
+     "as_printed": "Martin Odersky"
+    },
+    {
+     "id": "name:aleksander-boruch-gruszecki-dblpcefxgdeg",
+     "as_printed": "Aleksander Boruch-Gruszecki"
+    },
+    {
+     "id": "name:jonathan-immanuel-brachthauser-dblpbfcxfibg",
+     "as_printed": "Jonathan Immanuel Brachthäuser"
+    },
+    {
+     "id": "name:edward-lee-dblpjjxefgfyb",
+     "as_printed": "Edward Lee"
+    },
+    {
+     "id": "name:ondrej-lhotak-dblpafxegj",
+     "as_printed": "Ondrej Lhoták"
+    }
+   ]
+  },
+  {
+   "id": "scala2021:004",
+   "edition": 9,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Pathless Scala: a calculus for the rest of Scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:guillaume-martres-dblpbhhxjaid",
+     "as_printed": "Guillaume Martres"
+    }
+   ]
+  },
+  {
+   "id": "scala2021:005",
+   "edition": 9,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Implementing path-dependent GADT reasoning for Scala 3",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:yichen-xu-dblpbhhxghadyi",
+     "as_printed": "Yichen Xu"
+    },
+    {
+     "id": "name:aleksander-boruch-gruszecki-dblpcefxgdeg",
+     "as_printed": "Aleksander Boruch-Gruszecki"
+    },
+    {
+     "id": "name:lionel-parreaux-dblpbibxfhif",
+     "as_printed": "Lionel Parreaux"
+    }
+   ]
+  },
+  {
+   "id": "scala2021:006",
+   "edition": 9,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Safe object initialization, abstractly",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:fengyun-liu-dblpbjixegdd",
+     "as_printed": "Fengyun Liu"
+    },
+    {
+     "id": "name:ondrej-lhotak-dblpafxegj",
+     "as_printed": "Ondrej Lhoták"
+    },
+    {
+     "id": "name:enze-xing-dblpdahxeiha",
+     "as_printed": "Enze Xing"
+    },
+    {
+     "id": "name:nguyen-cao-pham-dblpdahxegae",
+     "as_printed": "Nguyen Cao Pham"
+    }
+   ]
+  },
+  {
+   "id": "scala2022:000",
+   "edition": 10,
+   "year": 2022,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "scala2022:001",
+   "edition": 10,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Type-safe regular expressions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:olivier-blanvillain-dblpbefxhijc",
+     "as_printed": "Olivier Blanvillain"
+    }
+   ]
+  },
+  {
+   "id": "scala2022:002",
+   "edition": 10,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Design patterns for parser combinators in scala",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jamie-willis-dblpcdbxfbdi",
+     "as_printed": "Jamie Willis"
+    },
+    {
+     "id": "name:nicolas-wu-dblpcdxhifg",
+     "as_printed": "Nicolas Wu"
+    }
+   ]
+  },
+  {
+   "id": "scala2022:003",
+   "edition": 10,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Enhancing closures in scala 3 with spores3",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller"
+    }
+   ]
+  },
+  {
+   "id": "scala2022:004",
+   "edition": 10,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Explicit nulls with unsafe nulls",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:yaoyu-zhao-dblpccbxaiaj",
+     "as_printed": "Yaoyu Zhao"
+    },
+    {
+     "id": "name:ondrej-lhotak-dblpafxegj",
+     "as_printed": "Ondrej Lhoták"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2588 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "deepspec",
+  "short": "DeepSpec",
+  "name": "DeepSpec Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/deepspec/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "June 22, 2017",
+   "place": "Barcelona, Spain",
+   "web": "https://pldi17.sigplan.org/track/dsw-2017-papers",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2018,
+   "dates": "June 18-22, 2018",
+   "place": "Philadelphia, PA, USA",
+   "web": "https://pldi18.sigplan.org/track/deepspec-2018-papers",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 3,
+   "year": 2019,
+   "dates": "June 22-23, 2019",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://pldi19.sigplan.org/home/deepspec-2019",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 4,
+   "year": 2020,
+   "dates": "June 15-16, 2020",
+   "place": "London, UK (held online)",
+   "web": "https://pldi20.sigplan.org/home/rems-deepspec-2020",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:adam-chlipala-dblpfcxhjg",
+   "name": "Adam Chlipala",
+   "aliases": [],
+   "dblp": [
+    "52/796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-w-appel-dblpaxawappel",
+   "name": "Andrew W. Appel",
+   "aliases": [],
+   "dblp": [
+    "a/AWAppel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lennart-beringer-dblpbxlberinger",
+   "name": "Lennart Beringer",
+   "aliases": [],
+   "dblp": [
+    "b/LBeringer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-sewell-dblphexbif",
+   "name": "Peter Sewell",
+   "aliases": [],
+   "dblp": [
+    "74/185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhong-shao-dblpdjjxajefyb",
+   "name": "Zhong Shao",
+   "aliases": [],
+   "dblp": [
+    "399/0945-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christopher-pulte-dblpbhdxjfab",
+   "name": "Christopher Pulte",
+   "aliases": [],
+   "dblp": [
+    "173/9501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chung-kil-hur-dblphfxdcih",
+   "name": "Chung-Kil Hur",
+   "aliases": [],
+   "dblp": [
+    "75/3287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jean-pichon-pharabod-dblpbgaxhhda",
+   "name": "Jean Pichon-Pharabod",
+   "aliases": [],
+   "dblp": [
+    "160/7730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joonwon-choi-dblpcafxhagd",
+   "name": "Joonwon Choi",
+   "aliases": [],
+   "dblp": [
+    "205/7063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shaked-flur-dblpbbixaajf",
+   "name": "Shaked Flur",
+   "aliases": [],
+   "dblp": [
+    "118/0095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steve-zdancewic-dblpjjxdedh",
+   "name": "Steve Zdancewic",
+   "aliases": [],
+   "dblp": [
+    "99/3437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alasdair-armstrong-dblpifxbagha",
+   "name": "Alasdair Armstrong",
+   "aliases": [],
+   "dblp": [
+    "85/10670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andres-erbsen-dblpcccxecce",
+   "name": "Andres Erbsen",
+   "aliases": [],
+   "dblp": [
+    "222/4224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-c-pierce-dblppxbenjamincpierce",
+   "name": "Benjamin C. Pierce",
+   "aliases": [],
+   "dblp": [
+    "p/BenjaminCPierce"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brian-campbell-dblpfixebhbyb",
+   "name": "Brian Campbell",
+   "aliases": [],
+   "dblp": [
+    "58/4171-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ian-stark-dblpaixddjf",
+   "name": "Ian Stark",
+   "aliases": [],
+   "dblp": [
+    "08/3395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jon-french-dblpfdxceig",
+   "name": "Jon French",
+   "aliases": [],
+   "dblp": [
+    "53/2486"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kathryn-e-gray-dblpedxgeba",
+   "name": "Kathryn E. Gray",
+   "aliases": [],
+   "dblp": [
+    "43/6410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonidas-lampropoulos-dblpbcaxhgjg",
+   "name": "Leonidas Lampropoulos",
+   "aliases": [],
+   "dblp": [
+    "120/7696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:neel-krishnaswami-dblpjcxbjad",
+   "name": "Neel Krishnaswami",
+   "aliases": [],
+   "dblp": [
+    "92/1903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:petar-maksimovic-dblpdjxfjejyb",
+   "name": "Petar Maksimović",
+   "aliases": [],
+   "dblp": [
+    "39/5949-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philippa-gardner-dblpgxphilippagardner",
+   "name": "Philippa Gardner",
+   "aliases": [],
+   "dblp": [
+    "g/PhilippaGardner"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-m-norton-dblpcddxabgj",
+   "name": "Robert M. Norton",
+   "aliases": [],
+   "dblp": [
+    "233/0169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-gruetter-dblpbhhxiafa",
+   "name": "Samuel Gruetter",
+   "aliases": [],
+   "dblp": [
+    "177/8050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephanie-weirich-dblpwxstephanieweirich",
+   "name": "Stephanie Weirich",
+   "aliases": [],
+   "dblp": [
+    "w/StephanieWeirich"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-bauereiss-dblpjfxiecj",
+   "name": "Thomas Bauereiss",
+   "aliases": [],
+   "dblp": [
+    "95/8429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:william-mansky-dblpcjxidcb",
+   "name": "William Mansky",
+   "aliases": [],
+   "dblp": [
+    "29/8321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yannick-zakowski-dblpcafxedfi",
+   "name": "Yannick Zakowski",
+   "aliases": [],
+   "dblp": [
+    "205/4358"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alastair-reid-dblprxalastairreid",
+   "name": "Alastair Reid",
+   "aliases": [],
+   "dblp": [
+    "r/AlastairReid"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aleksey-nogin-dblpdhxciea",
+   "name": "Aleksey Nogin",
+   "aliases": [],
+   "dblp": [
+    "37/2840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexandre-joannou-dblpbijxbhgc",
+   "name": "Alexandre Joannou",
+   "aliases": [],
+   "dblp": [
+    "189/1762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ali-sezgin-dblpijxdgjg",
+   "name": "Ali Sezgin",
+   "aliases": [],
+   "dblp": [
+    "89/3696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amit-levy-dblpgixiiib",
+   "name": "Amit Levy",
+   "aliases": [],
+   "dblp": [
+    "68/8881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-rossberg-dblpjaxdecf",
+   "name": "Andreas Rossberg",
+   "aliases": [],
+   "dblp": [
+    "90/3425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anthony-fox-dblpdgxbggb",
+   "name": "Anthony Fox",
+   "aliases": [],
+   "dblp": [
+    "36/1661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anton-podkopaev-dblpbgbxedhb",
+   "name": "Anton Podkopaev",
+   "aliases": [],
+   "dblp": [
+    "161/4371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-laurie-dblpbexcdgd",
+   "name": "Ben Laurie",
+   "aliases": [],
+   "dblp": [
+    "14/2363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-simner-dblpcacxijeg",
+   "name": "Ben Simner",
+   "aliases": [],
+   "dblp": [
+    "202/8946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christine-rizkallah-dblpfaxjigb",
+   "name": "Christine Rizkallah",
+   "aliases": [],
+   "dblp": [
+    "50/9861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:clement-pit-claudel-dblpbffxibee",
+   "name": "Clément Pit-Claudel",
+   "aliases": [],
+   "dblp": [
+    "155/8144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:conrad-watt-dblpbgfxciab",
+   "name": "Conrad Watt",
+   "aliases": [],
+   "dblp": [
+    "165/2801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:craig-disselkoen-dblpbjjxeiif",
+   "name": "Craig Disselkoen",
+   "aliases": [],
+   "dblp": [
+    "199/4885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daan-leijen-dblplxdaanleijen",
+   "name": "Daan Leijen",
+   "aliases": [],
+   "dblp": [
+    "l/DaanLeijen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deian-stefan-dblpjbxgbbi",
+   "name": "Deian Stefan",
+   "aliases": [],
+   "dblp": [
+    "91/6118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dominic-rizzo-dblpajxfafd",
+   "name": "Dominic Rizzo",
+   "aliases": [],
+   "dblp": [
+    "09/5053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dominique-devriese-dblphexidab",
+   "name": "Dominique Devriese",
+   "aliases": [],
+   "dblp": [
+    "74/8301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:francesco-zappa-nardelli-dblpzxfrancescozappanardelli",
+   "name": "Francesco Zappa Nardelli",
+   "aliases": [],
+   "dblp": [
+    "z/FrancescoZappaNardelli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:georgy-lukyanov-dblpcbfxdehi",
+   "name": "Georgy Lukyanov",
+   "aliases": [],
+   "dblp": [
+    "215/3478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gordon-stewart-dblpdfxbhecyb",
+   "name": "Gordon Stewart",
+   "aliases": [],
+   "dblp": [
+    "35/1742-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guillaume-barbier-dblpbdbxdahg",
+   "name": "Guillaume Barbier",
+   "aliases": [],
+   "dblp": [
+    "131/3076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-mckinna-dblpdbxdcgf",
+   "name": "James McKinna",
+   "aliases": [],
+   "dblp": [
+    "31/3265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeehoon-kang-dblpbdaxjagf",
+   "name": "Jeehoon Kang",
+   "aliases": [],
+   "dblp": [
+    "130/9065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ji-yong-shin-dblpahxhagd",
+   "name": "Ji-Yong Shin",
+   "aliases": [],
+   "dblp": [
+    "07/7063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jieung-kim-dblpgexbaehf",
+   "name": "Jieung Kim",
+   "aliases": [],
+   "dblp": [
+    "64/10475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-renner-dblpccfxeibj",
+   "name": "John Renner",
+   "aliases": [],
+   "dblp": [
+    "225/4819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joseph-tassarotti-dblpahxbbfbf",
+   "name": "Joseph Tassarotti",
+   "aliases": [],
+   "dblp": [
+    "07/11515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jose-fragoso-santos-dblpbcbxfffc",
+   "name": "José Fragoso Santos",
+   "aliases": [],
+   "dblp": [
+    "121/5552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:justus-matthiesen-dblpbgbxjbdj",
+   "name": "Justus Matthiesen",
+   "aliases": [],
+   "dblp": [
+    "161/9139"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeremie-koenig-dblpbfdxcgfg",
+   "name": "Jérémie Koenig",
+   "aliases": [],
+   "dblp": [
+    "153/2656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kayvan-memarian-dblpcixbaiba",
+   "name": "Kayvan Memarian",
+   "aliases": [],
+   "dblp": [
+    "28/10810"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyndylan-nienhuis-dblpbgaxhhdc",
+   "name": "Kyndylan Nienhuis",
+   "aliases": [],
+   "dblp": [
+    "160/7732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luc-maranget-dblpejxejhc",
+   "name": "Luc Maranget",
+   "aliases": [],
+   "dblp": [
+    "49/4972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:magnus-o-myreen-dblpjcxcjff",
+   "name": "Magnus O. Myreen",
+   "aliases": [],
+   "dblp": [
+    "92/2955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-wassell-dblpcddxabbe",
+   "name": "Mark Wassell",
+   "aliases": [],
+   "dblp": [
+    "233/0114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-bodin-dblpgexbacgd",
+   "name": "Martin Bodin",
+   "aliases": [],
+   "dblp": [
+    "64/10263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-naylor-dblpiaxcgicyc",
+   "name": "Matthew Naylor",
+   "aliases": [],
+   "dblp": [
+    "80/2682-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mengqi-liu-dblpcdjxfegh",
+   "name": "Mengqi Liu",
+   "aliases": [],
+   "dblp": [
+    "239/5467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-roe-dblpcbxfiha",
+   "name": "Michael Roe",
+   "aliases": [],
+   "dblp": [
+    "21/5870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-tautschnig-dblpbixbdcd",
+   "name": "Michael Tautschnig",
+   "aliases": [],
+   "dblp": [
+    "18/1323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mooly-sagiv-dblpsxssagiv",
+   "name": "Mooly Sagiv",
+   "aliases": [],
+   "dblp": [
+    "s/SSagiv"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:muralidaran-vijayaraghavan-dblpghxdaig",
+   "name": "Muralidaran Vijayaraghavan",
+   "aliases": [],
+   "dblp": [
+    "67/3086"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:natalie-popescu-dblpccfxefdf",
+   "name": "Natalie Popescu",
+   "aliases": [],
+   "dblp": [
+    "225/4535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ohad-kammar-dblpcbxbaaca",
+   "name": "Ohad Kammar",
+   "aliases": [],
+   "dblp": [
+    "21/10020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-g-neumann-dblpnxpetergneumann",
+   "name": "Peter G. Neumann",
+   "aliases": [],
+   "dblp": [
+    "n/PeterGNeumann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prashanth-mundkur-dblpagxbaihc",
+   "name": "Prashanth Mundkur",
+   "aliases": [],
+   "dblp": [
+    "06/10872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qinxiang-cao-dblpbebxbabh",
+   "name": "Qinxiang Cao",
+   "aliases": [],
+   "dblp": [
+    "141/1017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rishiyur-s-nikhil-dblpjbxdeg",
+   "name": "Rishiyur S. Nikhil",
+   "aliases": [],
+   "dblp": [
+    "91/346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-n-m-watson-dblphaxcbbi",
+   "name": "Robert N. M. Watson",
+   "aliases": [],
+   "dblp": [
+    "70/2118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:russell-o-connor-dblpfjxghdd",
+   "name": "Russell O'Connor",
+   "aliases": [],
+   "dblp": [
+    "59/6733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sacha-elie-ayoun-dblpcfgxfahe",
+   "name": "Sacha-Élie Ayoun",
+   "aliases": [],
+   "dblp": [
+    "256/5074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shengyi-wang-dblpihxhefa",
+   "name": "Shengyi Wang",
+   "aliases": [],
+   "dblp": [
+    "87/7450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shu-yu-guo-dblpaexgjhf",
+   "name": "Shu-yu Guo",
+   "aliases": [],
+   "dblp": [
+    "04/6975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:simon-w-moore-dblpmxsimonwmoore",
+   "name": "Simon W. Moore",
+   "aliases": [],
+   "dblp": [
+    "m/SimonWMoore"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stella-lau-dblpceexidcj",
+   "name": "Stella Lau",
+   "aliases": [],
+   "dblp": [
+    "244/8329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-dolan-dblpbcfxhffe",
+   "name": "Stephen Dolan",
+   "aliases": [],
+   "dblp": [
+    "125/7554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steven-keuchel-dblpbdexjaji",
+   "name": "Steven Keuchel",
+   "aliases": [],
+   "dblp": [
+    "134/9098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sung-hwan-lee-dblpigxehhgyb",
+   "name": "Sung-Hwan Lee",
+   "aliases": [],
+   "dblp": [
+    "86/4776-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sunjay-cauligi-dblpcaixhdaj",
+   "name": "Sunjay Cauligi",
+   "aliases": [],
+   "dblp": [
+    "208/7309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:susmit-sarkar-dblpjjxdgf",
+   "name": "Susmit Sarkar",
+   "aliases": [],
+   "dblp": [
+    "99/365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tal-garfinkel-dblpffxbedj",
+   "name": "Tal Garfinkel",
+   "aliases": [],
+   "dblp": [
+    "55/1439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-sewell-dblpjixbfjd",
+   "name": "Thomas Sewell",
+   "aliases": [],
+   "dblp": [
+    "98/1593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:victor-b-f-gomes-dblpbdjxagaf",
+   "name": "Victor B. F. Gomes",
+   "aliases": [],
+   "dblp": [
+    "139/0605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:will-deacon-dblpbhdxjeeb",
+   "name": "Will Deacon",
+   "aliases": [],
+   "dblp": [
+    "173/9441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wolf-honore-dblpcdaxhihj",
+   "name": "Wolf Honore",
+   "aliases": [],
+   "dblp": [
+    "230/7879"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiaojia-rao-dblpdafxjage",
+   "name": "Xiaojia Rao",
+   "aliases": [],
+   "dblp": [
+    "305/9064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yann-regis-gianas-dblpeexedii",
+   "name": "Yann Régis-Gianas",
+   "aliases": [],
+   "dblp": [
+    "44/4388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yatin-manerkar-dblpbhdxjibh",
+   "name": "Yatin Manerkar",
+   "aliases": [],
+   "dblp": [
+    "173/9817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuting-wang-dblpajxicgjyb",
+   "name": "Yuting Wang",
+   "aliases": [],
+   "dblp": [
+    "09/8269-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zoe-paraskevopoulou-dblpbghxbfjj",
+   "name": "Zoe Paraskevopoulou",
+   "aliases": [],
+   "dblp": [
+    "167/1599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "deepspec2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:lennart-beringer-dblpbxlberinger",
+     "as_printed": "Lennart Beringer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Building Faith in Experts: Applying Formal Verification to Cryptography",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dominic-rizzo-dblpajxfafd",
+     "as_printed": "Dominic Rizzo"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Correct-by-Construction Generation of Fast Code for Elliptic Curves",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Introduction to verification using the VST",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lennart-beringer-dblpbxlberinger",
+     "as_printed": "Lennart Beringer"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Using formal tools to develop high-assurance software for autonomous ground vehicles",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:aleksey-nogin-dblpdhxciea",
+     "as_printed": "Aleksey Nogin"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Verifying concurrent C programs with the Verified Software Toolchain",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-w-appel-dblpaxawappel",
+     "as_printed": "Andrew W. Appel"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Challenges in Analysing Virtualisation Stacks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-tautschnig-dblpbixbdcd",
+     "as_printed": "Michael Tautschnig"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "CertiKOS: A Breakthrough toward Hacker-Resistant Operating Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zhong-shao-dblpdjjxajefyb",
+     "as_printed": "Zhong Shao"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:000",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2018:001",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:stephanie-weirich-dblpwxstephanieweirich",
+     "as_printed": "Stephanie Weirich",
+     "role": "organizer"
+    },
+    {
+     "id": "name:steve-zdancewic-dblpjjxdedh",
+     "as_printed": "Steve Zdancewic",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:002",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2018:003",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "The Science of Deep Specification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-w-appel-dblpaxawappel",
+     "as_printed": "Andrew W. Appel"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:004",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "CakeML: from functions to machine code with proof all the way",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:magnus-o-myreen-dblpjcxcjff",
+     "as_printed": "Magnus O. Myreen"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:005",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Vellvm - Modular Semantics via Interaction Trees",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:steve-zdancewic-dblpjjxdedh",
+     "as_printed": "Steve Zdancewic"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:006",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Crellvm",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chung-kil-hur-dblphfxdcih",
+     "as_printed": "Chung-Kil Hur"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:007",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Verifiable C, a logic and system for proving C programs correct",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:qinxiang-cao-dblpbebxbabh",
+     "as_printed": "Qinxiang Cao"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:008",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Progress Report on the DeepSpec Web Server",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:benjamin-c-pierce-dblppxbenjamincpierce",
+     "as_printed": "Benjamin C. Pierce"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:009",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "QuickChick: Random Testing in Coq",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:leonidas-lampropoulos-dblpbcaxhgjg",
+     "as_printed": "Leonidas Lampropoulos"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:010",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Real-Time CertiKOS: A Step Toward Resource Adaptive Certified OS Kernels",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zhong-shao-dblpdjjxajefyb",
+     "as_printed": "Zhong Shao"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:011",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Verification Around the Hardware-Software Interface: Instruction Set, Processors, and Side Channels",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:012",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Using Kami in the field - experiences integrating Kami into SiFive's Chisel/Scala-based design flow",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:muralidaran-vijayaraghavan-dblpghxdaig",
+     "as_printed": "Muralidaran Vijayaraghavan"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:013",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Modularity for Decidability: Implementing and Semi-Automatically Verifying Distributed Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mooly-sagiv-dblpsxssagiv",
+     "as_printed": "Mooly Sagiv"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:014",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Automation for High-Assurance Cryptography, for Primitives and Protocols",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andres-erbsen-dblpcccxecce",
+     "as_printed": "Andres Erbsen"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:015",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Towards a formal semantics for GHC Core",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stephanie-weirich-dblpwxstephanieweirich",
+     "as_printed": "Stephanie Weirich"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:016",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Debugging Debug Information and Beyond",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:francesco-zappa-nardelli-dblpzxfrancescozappanardelli",
+     "as_printed": "Francesco Zappa Nardelli"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:017",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Multicore and Multithreaded Linking for Concurrent CertiKOS",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jieung-kim-dblpgexbaehf",
+     "as_printed": "Jieung Kim"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:018",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Verifying seL4 towards Concurrency",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-sewell-dblpjixbfjd",
+     "as_printed": "Thomas Sewell"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:019",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Specifying and Verifying Concurrent Programs with Ghost State",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:william-mansky-dblpcjxidcb",
+     "as_printed": "William Mansky"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:020",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Simplicity for Smart Contracts",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:russell-o-connor-dblpfjxghdd",
+     "as_printed": "Russell O'Connor"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:021",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Machine-Verified Machine Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gordon-stewart-dblpdfxbhecyb",
+     "as_printed": "Gordon Stewart"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:022",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Verification of Union-Find in C",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shengyi-wang-dblpihxhefa",
+     "as_printed": "Shengyi Wang"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:023",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Narcissus: Deriving Correct-By-Construction Decoders and Encoders from Binary Formats",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:clement-pit-claudel-dblpbffxibee",
+     "as_printed": "Clément Pit-Claudel"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:024",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "LLVM's IR and Call-By-Push-Value Lambda Calculus",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yannick-zakowski-dblpcafxedfi",
+     "as_printed": "Yannick Zakowski"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:025",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "A Formal Equational Theory for Call-By-Push-Value",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:christine-rizkallah-dblpfaxjigb",
+     "as_printed": "Christine Rizkallah"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:026",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Serializability for Distributed Protocols",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:joonwon-choi-dblpcafxhagd",
+     "as_printed": "Joonwon Choi"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2018:027",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "A Quick Hack to ask any SMT Solver if my Coq Goal is True",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samuel-gruetter-dblpbhhxiafa",
+     "as_printed": "Samuel Gruetter"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:000",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2019:001",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zhong-shao-dblpdjjxajefyb",
+     "as_printed": "Zhong Shao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lennart-beringer-dblpbxlberinger",
+     "as_printed": "Lennart Beringer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:002",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2019:003",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Overview of the DeepSpec Expedition and its Capstone Application",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:benjamin-c-pierce-dblppxbenjamincpierce",
+     "as_printed": "Benjamin C. Pierce"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:004",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Project Updates from Participating Sites",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-w-appel-dblpaxawappel",
+     "as_printed": "Andrew W. Appel"
+    },
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    },
+    {
+     "id": "name:zhong-shao-dblpdjjxajefyb",
+     "as_printed": "Zhong Shao"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:005",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Closure Conversion is Safe for Space",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zoe-paraskevopoulou-dblpbghxbfjj",
+     "as_printed": "Zoe Paraskevopoulou"
+    },
+    {
+     "id": "name:andrew-w-appel-dblpaxawappel",
+     "as_printed": "Andrew W. Appel"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:006",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Fast, Verified Partial Evaluation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:007",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Stack-Aware CompCert",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yuting-wang-dblpajxicgjyb",
+     "as_printed": "Yuting Wang"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:008",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Abstraction, Subsumption, and Linking in VST",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lennart-beringer-dblpbxlberinger",
+     "as_printed": "Lennart Beringer"
+    },
+    {
+     "id": "name:andrew-w-appel-dblpaxawappel",
+     "as_printed": "Andrew W. Appel"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:009",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Compositional Verification of Preemptive OS Kernels with Temporal and Spatial Isolation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mengqi-liu-dblpcdjxfegh",
+     "as_printed": "Mengqi Liu"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:010",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Modular Correctness Proofs at the Hardware-Software Interface",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:joonwon-choi-dblpcafxhagd",
+     "as_printed": "Joonwon Choi"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:011",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Interaction Trees: Representing Recursive and Impure Programs in Coq",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:steve-zdancewic-dblpjjxdedh",
+     "as_printed": "Steve Zdancewic"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:012",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Connecting Separation Logic with First-Order Reasoning on Memory",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:william-mansky-dblpcjxidcb",
+     "as_printed": "William Mansky"
+    },
+    {
+     "id": "name:wolf-honore-dblpcdaxhihj",
+     "as_printed": "Wolf Honore"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:013",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Typed Programming with Algebraic Effects (in terms of ambient values, functions, and control)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daan-leijen-dblplxdaanleijen",
+     "as_printed": "Daan Leijen"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:014",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Implementation and Verification of Modular Effectful Systems in Coq using FreeSpec",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yann-regis-gianas-dblpeexedii",
+     "as_printed": "Yann Régis-Gianas"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:015",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Names, Places, and Things: Generic Traversals over Generic Syntax with Binding",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:james-mckinna-dblpdbxdcgf",
+     "as_printed": "James McKinna"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:016",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Development of the RISC-V ISA Formal Specification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rishiyur-s-nikhil-dblpjbxdeg",
+     "as_printed": "Rishiyur S. Nikhil"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:017",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Automated Formal Memory Consistency Verification of Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yatin-manerkar-dblpbhdxjibh",
+     "as_printed": "Yatin Manerkar"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:018",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Project Oak: Control Data in Distributed Systems, Verify All The Things",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ben-laurie-dblpbexcdgd",
+     "as_printed": "Ben Laurie"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:019",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Refinement-Based Game Semantics for CompCert",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jeremie-koenig-dblpbfdxcgfg",
+     "as_printed": "Jérémie Koenig"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:020",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Coinductive Reasoning about Interaction Trees",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chung-kil-hur-dblphfxdcih",
+     "as_printed": "Chung-Kil Hur"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2019:021",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Coverage Guided, Property Based Testing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:leonidas-lampropoulos-dblpbcaxhgjg",
+     "as_printed": "Leonidas Lampropoulos"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:000",
+   "edition": 4,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2020:001",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:lennart-beringer-dblpbxlberinger",
+     "as_printed": "Lennart Beringer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peter-sewell-dblphexbif",
+     "as_printed": "Peter Sewell",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:002",
+   "edition": 4,
+   "year": 2020,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deepspec2020:003",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Verifying Crash-Safe, Concurrent Systems with Perennial",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:joseph-tassarotti-dblpahxbbfbf",
+     "as_printed": "Joseph Tassarotti"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:004",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Compositional Atomic Distributed Object Specifications for Distributed System Verification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ji-yong-shin-dblpahxhagd",
+     "as_printed": "Ji-Yong Shin"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:005",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Sail: ISA semantics, symbolic execution, and axiomatic concurrency for ARMv8-A and RISC-V",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alasdair-armstrong-dblpifxbagha",
+     "as_printed": "Alasdair Armstrong"
+    },
+    {
+     "id": "name:thomas-bauereiss-dblpjfxiecj",
+     "as_printed": "Thomas Bauereiss"
+    },
+    {
+     "id": "name:brian-campbell-dblpfixebhbyb",
+     "as_printed": "Brian Campbell"
+    },
+    {
+     "id": "name:alastair-reid-dblprxalastairreid",
+     "as_printed": "Alastair Reid"
+    },
+    {
+     "id": "name:kathryn-e-gray-dblpedxgeba",
+     "as_printed": "Kathryn E. Gray"
+    },
+    {
+     "id": "name:robert-m-norton-dblpcddxabgj",
+     "as_printed": "Robert M. Norton"
+    },
+    {
+     "id": "name:prashanth-mundkur-dblpagxbaihc",
+     "as_printed": "Prashanth Mundkur"
+    },
+    {
+     "id": "name:mark-wassell-dblpcddxabbe",
+     "as_printed": "Mark Wassell"
+    },
+    {
+     "id": "name:jon-french-dblpfdxceig",
+     "as_printed": "Jon French"
+    },
+    {
+     "id": "name:christopher-pulte-dblpbhdxjfab",
+     "as_printed": "Christopher Pulte"
+    },
+    {
+     "id": "name:shaked-flur-dblpbbixaajf",
+     "as_printed": "Shaked Flur"
+    },
+    {
+     "id": "name:ian-stark-dblpaixddjf",
+     "as_printed": "Ian Stark"
+    },
+    {
+     "id": "name:neel-krishnaswami-dblpjcxbjad",
+     "as_printed": "Neel Krishnaswami"
+    },
+    {
+     "id": "name:peter-sewell-dblphexbif",
+     "as_printed": "Peter Sewell"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:006",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "ARMv8 and RISC-V relaxed memory concurrency",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shaked-flur-dblpbbixaajf",
+     "as_printed": "Shaked Flur"
+    },
+    {
+     "id": "name:christopher-pulte-dblpbhdxjfab",
+     "as_printed": "Christopher Pulte"
+    },
+    {
+     "id": "name:luc-maranget-dblpejxejhc",
+     "as_printed": "Luc Maranget"
+    },
+    {
+     "id": "name:will-deacon-dblpbhdxjeeb",
+     "as_printed": "Will Deacon"
+    },
+    {
+     "id": "name:susmit-sarkar-dblpjjxdgf",
+     "as_printed": "Susmit Sarkar"
+    },
+    {
+     "id": "name:ben-simner-dblpcacxijeg",
+     "as_printed": "Ben Simner"
+    },
+    {
+     "id": "name:jean-pichon-pharabod-dblpbgaxhhda",
+     "as_printed": "Jean Pichon-Pharabod"
+    },
+    {
+     "id": "name:jeehoon-kang-dblpbdaxjagf",
+     "as_printed": "Jeehoon Kang"
+    },
+    {
+     "id": "name:sung-hwan-lee-dblpigxehhgyb",
+     "as_printed": "Sung-Hwan Lee"
+    },
+    {
+     "id": "name:chung-kil-hur-dblphfxdcih",
+     "as_printed": "Chung-Kil Hur"
+    },
+    {
+     "id": "name:alasdair-armstrong-dblpifxbagha",
+     "as_printed": "Alasdair Armstrong"
+    },
+    {
+     "id": "name:ohad-kammar-dblpcbxbaaca",
+     "as_printed": "Ohad Kammar"
+    },
+    {
+     "id": "name:jon-french-dblpfdxceig",
+     "as_printed": "Jon French"
+    },
+    {
+     "id": "name:kathryn-e-gray-dblpedxgeba",
+     "as_printed": "Kathryn E. Gray"
+    },
+    {
+     "id": "name:ali-sezgin-dblpijxdgjg",
+     "as_printed": "Ali Sezgin"
+    },
+    {
+     "id": "name:peter-sewell-dblphexbif",
+     "as_printed": "Peter Sewell"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:007",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Cerberus: executable reference semantics and memory object models for ISO and de facto C",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kayvan-memarian-dblpcixbaiba",
+     "as_printed": "Kayvan Memarian"
+    },
+    {
+     "id": "name:victor-b-f-gomes-dblpbdjxagaf",
+     "as_printed": "Victor B. F. Gomes"
+    },
+    {
+     "id": "name:stella-lau-dblpceexidcj",
+     "as_printed": "Stella Lau"
+    },
+    {
+     "id": "name:jean-pichon-pharabod-dblpbgaxhhda",
+     "as_printed": "Jean Pichon-Pharabod"
+    },
+    {
+     "id": "name:justus-matthiesen-dblpbgbxjbdj",
+     "as_printed": "Justus Matthiesen"
+    },
+    {
+     "id": "name:peter-sewell-dblphexbif",
+     "as_printed": "Peter Sewell"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:008",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Verified Software Toolchain: a powerful and practical tool",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-w-appel-dblpaxawappel",
+     "as_printed": "Andrew W. Appel"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:009",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Rigorous modelling and proof for system security engineering: verifying whole-ISA security properties of CHERI-{MIPS,RISC-V,ARM}",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-bauereiss-dblpjfxiecj",
+     "as_printed": "Thomas Bauereiss"
+    },
+    {
+     "id": "name:kyndylan-nienhuis-dblpbgaxhhdc",
+     "as_printed": "Kyndylan Nienhuis"
+    },
+    {
+     "id": "name:alexandre-joannou-dblpbijxbhgc",
+     "as_printed": "Alexandre Joannou"
+    },
+    {
+     "id": "name:anthony-fox-dblpdgxbggb",
+     "as_printed": "Anthony Fox"
+    },
+    {
+     "id": "name:michael-roe-dblpcbxfiha",
+     "as_printed": "Michael Roe"
+    },
+    {
+     "id": "name:brian-campbell-dblpfixebhbyb",
+     "as_printed": "Brian Campbell"
+    },
+    {
+     "id": "name:matthew-naylor-dblpiaxcgicyc",
+     "as_printed": "Matthew Naylor"
+    },
+    {
+     "id": "name:robert-m-norton-dblpcddxabgj",
+     "as_printed": "Robert M. Norton"
+    },
+    {
+     "id": "name:simon-w-moore-dblpmxsimonwmoore",
+     "as_printed": "Simon W. Moore"
+    },
+    {
+     "id": "name:peter-g-neumann-dblpnxpetergneumann",
+     "as_printed": "Peter G. Neumann"
+    },
+    {
+     "id": "name:ian-stark-dblpaixddjf",
+     "as_printed": "Ian Stark"
+    },
+    {
+     "id": "name:robert-n-m-watson-dblphaxcbbi",
+     "as_printed": "Robert N. M. Watson"
+    },
+    {
+     "id": "name:peter-sewell-dblphexbif",
+     "as_printed": "Peter Sewell"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:010",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Katamaran: semi-automated verification of ISA specifications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:steven-keuchel-dblpbdexjaji",
+     "as_printed": "Steven Keuchel"
+    },
+    {
+     "id": "name:georgy-lukyanov-dblpcbfxdehi",
+     "as_printed": "Georgy Lukyanov"
+    },
+    {
+     "id": "name:dominique-devriese-dblphexidab",
+     "as_printed": "Dominique Devriese"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:011",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Gillian: a Multi-language Platform for Program Correctness and Incorrectness",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philippa-gardner-dblpgxphilippagardner",
+     "as_printed": "Philippa Gardner"
+    },
+    {
+     "id": "name:jose-fragoso-santos-dblpbcbxfffc",
+     "as_printed": "José Fragoso Santos"
+    },
+    {
+     "id": "name:petar-maksimovic-dblpdjxfjejyb",
+     "as_printed": "Petar Maksimović"
+    },
+    {
+     "id": "name:sacha-elie-ayoun-dblpcfgxfahe",
+     "as_printed": "Sacha-Élie Ayoun"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:012",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "WebAssembly: sequential and concurrent semantics",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:conrad-watt-dblpbgfxciab",
+     "as_printed": "Conrad Watt"
+    },
+    {
+     "id": "name:guillaume-barbier-dblpbdbxdahg",
+     "as_printed": "Guillaume Barbier"
+    },
+    {
+     "id": "name:martin-bodin-dblpgexbacgd",
+     "as_printed": "Martin Bodin"
+    },
+    {
+     "id": "name:sunjay-cauligi-dblpcaixhdaj",
+     "as_printed": "Sunjay Cauligi"
+    },
+    {
+     "id": "name:craig-disselkoen-dblpbjjxeiif",
+     "as_printed": "Craig Disselkoen"
+    },
+    {
+     "id": "name:stephen-dolan-dblpbcfxhffe",
+     "as_printed": "Stephen Dolan"
+    },
+    {
+     "id": "name:shaked-flur-dblpbbixaajf",
+     "as_printed": "Shaked Flur"
+    },
+    {
+     "id": "name:philippa-gardner-dblpgxphilippagardner",
+     "as_printed": "Philippa Gardner"
+    },
+    {
+     "id": "name:tal-garfinkel-dblpffxbedj",
+     "as_printed": "Tal Garfinkel"
+    },
+    {
+     "id": "name:shu-yu-guo-dblpaexgjhf",
+     "as_printed": "Shu-yu Guo"
+    },
+    {
+     "id": "name:neel-krishnaswami-dblpjcxbjad",
+     "as_printed": "Neel Krishnaswami"
+    },
+    {
+     "id": "name:amit-levy-dblpgixiiib",
+     "as_printed": "Amit Levy"
+    },
+    {
+     "id": "name:petar-maksimovic-dblpdjxfjejyb",
+     "as_printed": "Petar Maksimović"
+    },
+    {
+     "id": "name:jean-pichon-pharabod-dblpbgaxhhda",
+     "as_printed": "Jean Pichon-Pharabod"
+    },
+    {
+     "id": "name:anton-podkopaev-dblpbgbxedhb",
+     "as_printed": "Anton Podkopaev"
+    },
+    {
+     "id": "name:natalie-popescu-dblpccfxefdf",
+     "as_printed": "Natalie Popescu"
+    },
+    {
+     "id": "name:christopher-pulte-dblpbhdxjfab",
+     "as_printed": "Christopher Pulte"
+    },
+    {
+     "id": "name:john-renner-dblpccfxeibj",
+     "as_printed": "John Renner"
+    },
+    {
+     "id": "name:andreas-rossberg-dblpjaxdecf",
+     "as_printed": "Andreas Rossberg"
+    },
+    {
+     "id": "name:deian-stefan-dblpjbxgbbi",
+     "as_printed": "Deian Stefan"
+    },
+    {
+     "id": "name:xiaojia-rao-dblpdafxjage",
+     "as_printed": "Xiaojia Rao"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:013",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Representing recursive and impure programs in Coq: from a toy assembly language to a modular formal semantics for LLVM IR",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yannick-zakowski-dblpcafxedfi",
+     "as_printed": "Yannick Zakowski"
+    }
+   ]
+  },
+  {
+   "id": "deepspec2020:014",
+   "edition": 4,
+   "year": 2020,
+   "kind": "talk",
+   "title": "The Verified IoT Lightbulb: Connecting Hardware and Software in a Simple Embedded System",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    },
+    {
+     "id": "name:andres-erbsen-dblpcccxecce",
+     "as_printed": "Andres Erbsen"
+    },
+    {
+     "id": "name:samuel-gruetter-dblpbhhxiafa",
+     "as_printed": "Samuel Gruetter"
+    },
+    {
+     "id": "name:joonwon-choi-dblpcafxhagd",
+     "as_printed": "Joonwon Choi"
+    }
+   ]
+  }
+ ]
+}

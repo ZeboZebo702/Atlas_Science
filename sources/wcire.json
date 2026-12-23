@@ -1,0 +1,261 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wcire",
+  "short": "WCIRE",
+  "name": "Workshop on Compiler Infrastructures for Research and Education",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/wcire/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "June 23, 2017",
+   "place": "Barcelona, Spain",
+   "web": "https://pldi17.sigplan.org/track/WCIRE-2017-2-papers",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:louis-noel-pouchet-dblpebxfbcj",
+   "name": "Louis-Noël Pouchet",
+   "aliases": [],
+   "dblp": [
+    "41/5129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:milind-kulkarni-dblpehxbaad",
+   "name": "Milind Kulkarni",
+   "aliases": [],
+   "dblp": [
+    "47/1003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-p-midkiff-dblpjfxcedi",
+   "name": "Samuel P. Midkiff",
+   "aliases": [],
+   "dblp": [
+    "95/2438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chandan-reddy-dblpibxgcfcyb",
+   "name": "Chandan Reddy",
+   "aliases": [],
+   "dblp": [
+    "81/6252-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eelco-visser-dblpaaxfhaf",
+   "name": "Eelco Visser",
+   "aliases": [],
+   "dblp": [
+    "00/5705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oleksandr-zinenko-dblpbfhxciad",
+   "name": "Oleksandr Zinenko",
+   "aliases": [],
+   "dblp": [
+    "157/2803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oscar-rodriguez",
+   "name": "Oscar Rodriguez",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rudolf-eigenmann-dblpexrudolfeigenmann",
+   "name": "Rudolf Eigenmann",
+   "aliases": [],
+   "dblp": [
+    "e/RudolfEigenmann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wcire2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wcire2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rudolf-eigenmann-dblpexrudolfeigenmann",
+     "as_printed": "Rudolf Eigenmann",
+     "role": "organizer"
+    },
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:samuel-p-midkiff-dblpjfxcedi",
+     "as_printed": "Samuel P. Midkiff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:louis-noel-pouchet-dblpebxfbcj",
+     "as_printed": "Louis-Noël Pouchet",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wcire2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wcire2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "The ROSE Compiler Framework",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:louis-noel-pouchet-dblpebxfbcj",
+     "as_printed": "Louis-Noël Pouchet"
+    }
+   ]
+  },
+  {
+   "id": "wcire2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "The Spoofax Language Workbench",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eelco-visser-dblpaaxfhaf",
+     "as_printed": "Eelco Visser"
+    }
+   ]
+  },
+  {
+   "id": "wcire2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Peeking into a polyhedral compiler through the Periscop toolkit",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:oleksandr-zinenko-dblpbfhxciad",
+     "as_printed": "Oleksandr Zinenko"
+    }
+   ]
+  },
+  {
+   "id": "wcire2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "JetBrains Meta Programming System (MPS)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:oscar-rodriguez",
+     "as_printed": "Oscar Rodriguez"
+    }
+   ]
+  },
+  {
+   "id": "wcire2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Polyhedral Compilation and Accelerator Programming with PENCIL and PPCG",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chandan-reddy-dblpibxgcfcyb",
+     "as_printed": "Chandan Reddy"
+    }
+   ]
+  },
+  {
+   "id": "wcire2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "panel",
+   "title": "Open Discussion: Building Infrastructure for Research and Education",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni"
+    },
+    {
+     "id": "name:samuel-p-midkiff-dblpjfxcedi",
+     "as_printed": "Samuel P. Midkiff"
+    },
+    {
+     "id": "name:louis-noel-pouchet-dblpebxfbcj",
+     "as_printed": "Louis-Noël Pouchet"
+    }
+   ]
+  }
+ ]
+}

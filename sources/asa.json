@@ -1,0 +1,505 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "asa",
+  "short": "ASA",
+  "name": "Workshop on AI and Static Analysis",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/asa/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "June 14, 2022",
+   "place": "San Diego, CA, USA",
+   "web": "https://pldi22.sigplan.org/home/asa-2022",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2023,
+   "dates": "June 17, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://pldi23.sigplan.org/home/asa-2023",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:michael-pradel-dblpcfxcbii",
+   "name": "Michael Pradel",
+   "aliases": [],
+   "dblp": [
+    "25/2188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roshanak-zilouchian-moghaddam-dblpigxjbe",
+   "name": "Roshanak Zilouchian Moghaddam",
+   "aliases": [],
+   "dblp": [
+    "86/914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:satish-chandra-dblpcxsatishchandra",
+   "name": "Satish Chandra",
+   "aliases": [],
+   "dblp": [
+    "c/SatishChandra"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:baishakhi-ray-dblphexbjgj",
+   "name": "Baishakhi Ray",
+   "aliases": [],
+   "dblp": [
+    "74/1969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charles-sutton-dblpfjxfihj",
+   "name": "Charles Sutton",
+   "aliases": [],
+   "dblp": [
+    "59/5879"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:elizabeth-dinella-dblpcbexiaca",
+   "name": "Elizabeth Dinella",
+   "aliases": [],
+   "dblp": [
+    "214/8020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emery-d-berger-dblpjixeeih",
+   "name": "Emery D. Berger",
+   "aliases": [],
+   "dblp": [
+    "98/4487"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kihong-heo-dblpbhxbbfbf",
+   "name": "Kihong Heo",
+   "aliases": [],
+   "dblp": [
+    "17/11515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koushik-sen-dblpaexebi",
+   "name": "Koushik Sen",
+   "aliases": [],
+   "dblp": [
+    "04/418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:miltiadis-allamanis-dblpbcbxejed",
+   "name": "Miltiadis Allamanis",
+   "aliases": [],
+   "dblp": [
+    "121/4943"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mukund-raghothaman-dblpadxbafei",
+   "name": "Mukund Raghothaman",
+   "aliases": [],
+   "dblp": [
+    "03/10548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nadia-polikarpova-dblpbdxheij",
+   "name": "Nadia Polikarpova",
+   "aliases": [],
+   "dblp": [
+    "13/7489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raj-barik-dblpicxdcie",
+   "name": "Raj Barik",
+   "aliases": [],
+   "dblp": [
+    "82/3284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:swarat-chaudhuri-dblpdhxgbaa",
+   "name": "Swarat Chaudhuri",
+   "aliases": [],
+   "dblp": [
+    "37/6100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:willem-visser-dblpfexfabj",
+   "name": "Willem Visser",
+   "aliases": [],
+   "dblp": [
+    "54/5019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yaniv-david-dblpbefxbade",
+   "name": "Yaniv David",
+   "aliases": [],
+   "dblp": [
+    "145/1034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "asa2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "asa2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:satish-chandra-dblpcxsatishchandra",
+     "as_printed": "Satish Chandra",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roshanak-zilouchian-moghaddam-dblpigxjbe",
+     "as_printed": "Roshanak Zilouchian Moghaddam",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "asa2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "asa2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Black Box Static Analyses with Deep Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:miltiadis-allamanis-dblpbcbxejed",
+     "as_printed": "Miltiadis Allamanis"
+    }
+   ]
+  },
+  {
+   "id": "asa2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Balancing the use of ML and Program Analysis for Bug finding",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:willem-visser-dblpfexfabj",
+     "as_printed": "Willem Visser"
+    }
+   ]
+  },
+  {
+   "id": "asa2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Thinking Like a Developer? Comparing the Attention of Humans with Neural Models of Code",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-pradel-dblpcfxcbii",
+     "as_printed": "Michael Pradel"
+    }
+   ]
+  },
+  {
+   "id": "asa2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Program Synthesis, Program Semantics, and Large Language Models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:charles-sutton-dblpfjxfihj",
+     "as_printed": "Charles Sutton"
+    }
+   ]
+  },
+  {
+   "id": "asa2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Automated Software Testing: Bridging The Gap With Deep Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:elizabeth-dinella-dblpcbexiaca",
+     "as_printed": "Elizabeth Dinella"
+    }
+   ]
+  },
+  {
+   "id": "asa2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Precise Program Reasoning using Probabilistic Methods",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mukund-raghothaman-dblpadxbafei",
+     "as_printed": "Mukund Raghothaman"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:000",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "asa2023:001",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:satish-chandra-dblpcxsatishchandra",
+     "as_printed": "Satish Chandra",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-pradel-dblpcfxcbii",
+     "as_printed": "Michael Pradel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roshanak-zilouchian-moghaddam-dblpigxjbe",
+     "as_printed": "Roshanak Zilouchian Moghaddam",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:002",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "asa2023:003",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "How Programmers Interact with AI Assistants",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:004",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "A Cambrian Explosion for Software Development Tools",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:emery-d-berger-dblpjixeeih",
+     "as_printed": "Emery D. Berger"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:005",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Towards Code-Aware AI Models for Code",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:baishakhi-ray-dblphexbjgj",
+     "as_printed": "Baishakhi Ray"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:006",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Differentiable Symbolic Execution",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:swarat-chaudhuri-dblpdhxgbaa",
+     "as_printed": "Swarat Chaudhuri"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:007",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Program Analysis at Uber Scale",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:raj-barik-dblpicxdcie",
+     "as_printed": "Raj Barik"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:008",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Why can't we all just get along? Training SA and AI tools to communicate",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yaniv-david-dblpbefxbade",
+     "as_printed": "Yaniv David"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:009",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "AI-based Program Analysis via Relevance and Similarity",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kihong-heo-dblpbhxbbfbf",
+     "as_printed": "Kihong Heo"
+    }
+   ]
+  },
+  {
+   "id": "asa2023:010",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "ItyFuzz: Snapshot-Based Fuzzer for Onchain Smart Contract Auditing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:koushik-sen-dblpaexebi",
+     "as_printed": "Koushik Sen"
+    }
+   ]
+  }
+ ]
+}

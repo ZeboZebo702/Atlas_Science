@@ -1,0 +1,3602 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "egraphs",
+  "short": "EGRAPHS",
+  "name": "EGRAPHS Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/egraphs/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "June 14, 2022",
+   "place": "San Diego, CA, USA",
+   "web": "https://pldi22.sigplan.org/home/egraphs-2022",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2023,
+   "dates": "June 18, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://pldi23.sigplan.org/home/egraphs-2023",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 3,
+   "year": 2024,
+   "dates": "June 24, 2024",
+   "place": "Copenhagen, Denmark",
+   "web": "https://pldi24.sigplan.org/home/egraphs-2024",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 4,
+   "year": 2025,
+   "dates": "June 17, 2025",
+   "place": "Seoul, South Korea",
+   "web": "https://pldi25.sigplan.org/home/egraphs-2025",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 5,
+   "year": 2026,
+   "dates": "June 15, 2026",
+   "place": "Boulder, CO, USA",
+   "web": "https://pldi26.sigplan.org/home/egraphs-2026",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:max-willsey-dblpbjexcieg",
+   "name": "Max Willsey",
+   "aliases": [],
+   "dblp": [
+    "194/2846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-coward-dblpchdxgacg",
+   "name": "Samuel Coward",
+   "aliases": [],
+   "dblp": [
+    "273/6026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philip-zucker-dblpcijxgdeh",
+   "name": "Philip Zucker",
+   "aliases": [],
+   "dblp": [
+    "289/6347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:theo-drane-dblpcdxbajfe",
+   "name": "Theo Drane",
+   "aliases": [],
+   "dblp": [
+    "23/10954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-aiken-dblpaxaaiken",
+   "name": "Alex Aiken",
+   "aliases": [],
+   "dblp": [
+    "a/AAiken"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-a-constantinides-dblpdixbjgg",
+   "name": "George A. Constantinides",
+   "aliases": [],
+   "dblp": [
+    "38/1966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rupanshu-soi-dblpcifxfgfg",
+   "name": "Rupanshu Soi",
+   "aliases": [],
+   "dblp": [
+    "285/5656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-koehler-dblpajxbcibyf",
+   "name": "Thomas Koehler",
+   "aliases": [],
+   "dblp": [
+    "09/1281-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andres-goens-dblpbeexegdb",
+   "name": "Andrés Goens",
+   "aliases": [],
+   "dblp": [
+    "144/4631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:armando-solar-lezama-dblpjfxgjbj",
+   "name": "Armando Solar-Lezama",
+   "aliases": [],
+   "dblp": [
+    "95/6919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cong-hao-dblpbcjxcafj",
+   "name": "Cong Hao",
+   "aliases": [],
+   "dblp": [
+    "129/2059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hiromi-ishii-dblpbghxgedh",
+   "name": "Hiromi Ishii",
+   "aliases": [],
+   "dblp": [
+    "167/6437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ilya-sergey-dblphhxjhha",
+   "name": "Ilya Sergey",
+   "aliases": [],
+   "dblp": [
+    "77/9770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-koppel-dblpcadxiaij",
+   "name": "James Koppel",
+   "aliases": [],
+   "dblp": [
+    "203/8089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jianyi-cheng-dblpbjaxhhif",
+   "name": "Jianyi Cheng",
+   "aliases": [],
+   "dblp": [
+    "190/7785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joseph-m-hellerstein-dblphxjosephmhellerstein",
+   "name": "Joseph M. Hellerstein",
+   "aliases": [],
+   "dblp": [
+    "h/JosephMHellerstein"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marcel-ullrich-dblpbdjxbcei",
+   "name": "Marcel Ullrich",
+   "aliases": [],
+   "dblp": [
+    "139/1248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michel-steuwer-dblpdfxbabab",
+   "name": "Michel Steuwer",
+   "aliases": [],
+   "dblp": [
+    "35/10101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nadia-polikarpova-dblpbdxheij",
+   "name": "Nadia Polikarpova",
+   "aliases": [],
+   "dblp": [
+    "13/7489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oliver-flatt-dblpcgcxdjii",
+   "name": "Oliver Flatt",
+   "aliases": [],
+   "dblp": [
+    "262/3988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qiantan-hong-dblpdiaxjibb",
+   "name": "Qiantan Hong",
+   "aliases": [],
+   "dblp": [
+    "380/9811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sebastian-hack-dblpjgxjc",
+   "name": "Sebastian Hack",
+   "aliases": [],
+   "dblp": [
+    "96/92"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shadaj-laddad-dblpciaxidba",
+   "name": "Shadaj Laddad",
+   "aliases": [],
+   "dblp": [
+    "280/8310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tyler-hou-dblpdejxhgjj",
+   "name": "Tyler Hou",
+   "aliases": [],
+   "dblp": [
+    "349/7699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yihong-zhang-dblpchexgfafye",
+   "name": "Yihong Zhang",
+   "aliases": [],
+   "dblp": [
+    "274/6505-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yisu-remy-wang-dblpbifxjjge",
+   "name": "Yisu Remy Wang",
+   "aliases": [],
+   "dblp": [
+    "185/9964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zachary-tatlock-dblpcexciii",
+   "name": "Zachary Tatlock",
+   "aliases": [],
+   "dblp": [
+    "24/2888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aarti-gupta-dblpbixcccj",
+   "name": "Aarti Gupta",
+   "aliases": [],
+   "dblp": [
+    "18/2229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aditya-giridharan-dblpdjaxddfg",
+   "name": "Aditya Giridharan",
+   "aliases": [],
+   "dblp": [
+    "390/3356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adrian-lehmann-dblpdcaxffjd",
+   "name": "Adrian Lehmann",
+   "aliases": [],
+   "dblp": [
+    "320/5593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:akash-pardeshi-dblpebjxhehe",
+   "name": "Akash Pardeshi",
+   "aliases": [],
+   "dblp": [
+    "419/7474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alejandro-luque-cerpa-dblpdbbxdhid",
+   "name": "Alejandro Luque Cerpa",
+   "aliases": [],
+   "dblp": [
+    "311/3783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aleksei-tiurin-dblpdiaxgcbd",
+   "name": "Aleksei Tiurin",
+   "aliases": [],
+   "dblp": [
+    "380/6213"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alessandro-cheli-dblpcifxeicf",
+   "name": "Alessandro Cheli",
+   "aliases": [],
+   "dblp": [
+    "285/4825"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-treff-dblpcbixhfdh",
+   "name": "Alexander Treff",
+   "aliases": [],
+   "dblp": [
+    "218/7537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexandra-silva-dblpjcxbdhiyb",
+   "name": "Alexandra Silva",
+   "aliases": [],
+   "dblp": [
+    "92/1378-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexandre-lopoukhine-dblpdgaxgghh",
+   "name": "Alexandre Lopoukhine",
+   "aliases": [],
+   "dblp": [
+    "360/6677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:altan-haan-dblpcghxjfic",
+   "name": "Altan Haan",
+   "aliases": [],
+   "dblp": [
+    "267/9582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alvin-cheung-dblpbgxejbf",
+   "name": "Alvin Cheung",
+   "aliases": [],
+   "dblp": [
+    "16/4915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amar-shah",
+   "name": "Amar Shah",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anders-agren-thune-dblpdhcxjhaf",
+   "name": "Anders Ågren Thuné",
+   "aliases": [],
+   "dblp": [
+    "372/9705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andy-wanna-dblpdgexadfi",
+   "name": "Andy Wanna",
+   "aliases": [],
+   "dblp": [
+    "364/0358"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arie-gurfinkel-dblpeexdfdc",
+   "name": "Arie Gurfinkel",
+   "aliases": [],
+   "dblp": [
+    "44/3532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:avery-laird-dblpcbixffei",
+   "name": "Avery Laird",
+   "aliases": [],
+   "dblp": [
+    "218/5548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bangtian-liu-dblpbgfxefeg",
+   "name": "Bangtian Liu",
+   "aliases": [],
+   "dblp": [
+    "165/4546"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:barak-hirshberg-dblpdjjxicia",
+   "name": "Barak Hirshberg",
+   "aliases": [],
+   "dblp": [
+    "399/8280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-caldwell-dblpbhgxcfac",
+   "name": "Ben Caldwell",
+   "aliases": [],
+   "dblp": [
+    "176/2502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-delaware-dblpaixdehi",
+   "name": "Benjamin Delaware",
+   "aliases": [],
+   "dblp": [
+    "08/3478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-driscoll-dblpcifxfghb",
+   "name": "Benjamin Driscoll",
+   "aliases": [],
+   "dblp": [
+    "285/5671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benoit-baudry-dblpfhxddca",
+   "name": "Benoit Baudry",
+   "aliases": [],
+   "dblp": [
+    "57/3320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bjorn-de-sutter-dblpiaxfbbb",
+   "name": "Bjorn De Sutter",
+   "aliases": [],
+   "dblp": [
+    "80/5111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bryan-parno-dblpejxgdce",
+   "name": "Bryan Parno",
+   "aliases": [],
+   "dblp": [
+    "49/6324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:camille-bossut-dblpdiaxjhci",
+   "name": "Camille Bossut",
+   "aliases": [],
+   "dblp": [
+    "380/9728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chamika-sudusinghe-dblpcjhxebeh",
+   "name": "Chamika Sudusinghe",
+   "aliases": [],
+   "dblp": [
+    "297/4147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charith-mendis-dblpbgdxdbhf",
+   "name": "Charith Mendis",
+   "aliases": [],
+   "dblp": [
+    "163/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cheng-zhang",
+   "name": "Cheng Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-barrett-dblphhxdabe",
+   "name": "Chris Barrett",
+   "aliases": [],
+   "dblp": [
+    "77/3014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-fallin-dblpfgxjccg",
+   "name": "Chris Fallin",
+   "aliases": [],
+   "dblp": [
+    "56/9226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cole-kurashige-dblpdjaxdfai",
+   "name": "Cole Kurashige",
+   "aliases": [],
+   "dblp": [
+    "390/3508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cole-vick-dblpcgcxdifb",
+   "name": "Cole Vick",
+   "aliases": [],
+   "dblp": [
+    "262/3851"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:conor-power-dblpdcxhhii",
+   "name": "Conor Power",
+   "aliases": [],
+   "dblp": [
+    "32/7788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:damitha-lenadora-dblpcghxjcdh",
+   "name": "Damitha Lenadora",
+   "aliases": [],
+   "dblp": [
+    "267/9237"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dan-ghica-dblpcehxijcj",
+   "name": "Dan Ghica",
+   "aliases": [],
+   "dblp": [
+    "247/8929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:devansh-jain-dblpdahxjddcyb",
+   "name": "Devansh Jain",
+   "aliases": [],
+   "dblp": [
+    "307/9332-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ecenur-ustun-dblpcbexjibh",
+   "name": "Ecenur Ustun",
+   "aliases": [],
+   "dblp": [
+    "214/9817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:edsko-de-vries-dblpbgxejii",
+   "name": "Edsko de Vries",
+   "aliases": [],
+   "dblp": [
+    "16/4988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eli-rosenthal-dblpcaaxigag",
+   "name": "Eli Rosenthal",
+   "aliases": [],
+   "dblp": [
+    "200/8606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emiliano-morini-dblpbcbxfeah",
+   "name": "Emiliano Morini",
+   "aliases": [],
+   "dblp": [
+    "121/5407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emmanuel-anaya-gonzalez-dblpdhixbgcc",
+   "name": "Emmanuel Anaya Gonzalez",
+   "aliases": [],
+   "dblp": [
+    "378/1622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:erik-magnusson",
+   "name": "Erik Magnusson",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eytan-singher-dblpchexcaii",
+   "name": "Eytan Singher",
+   "aliases": [],
+   "dblp": [
+    "274/2088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-zakhour-dblpdfexbegb",
+   "name": "George Zakhour",
+   "aliases": [],
+   "dblp": [
+    "354/1461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giovanni-de-micheli-dblpdxgdemicheli",
+   "name": "Giovanni De Micheli",
+   "aliases": [],
+   "dblp": [
+    "d/GDeMicheli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guido-salvaneschi-dblpbexhjbf",
+   "name": "Guido Salvaneschi",
+   "aliases": [],
+   "dblp": [
+    "14/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haichen-dong-dblpdexeide",
+   "name": "Haichen Dong",
+   "aliases": [],
+   "dblp": [
+    "34/4834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hari-govind-v-k-dblpcaexcfdf",
+   "name": "Hari Govind V. K.",
+   "aliases": [],
+   "dblp": [
+    "204/2535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:henrich-lauko-dblpbhixcijh",
+   "name": "Henrich Lauko",
+   "aliases": [],
+   "dblp": [
+    "178/2897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hila-peleg-dblpbdaxjjde",
+   "name": "Hila Peleg",
+   "aliases": [],
+   "dblp": [
+    "130/9934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ian-briggs-dblpbfgxbjfd",
+   "name": "Ian Briggs",
+   "aliases": [],
+   "dblp": [
+    "156/1953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:isabel-garcia-contreras-dblpbifxbaee",
+   "name": "Isabel Garcia-Contreras",
+   "aliases": [],
+   "dblp": [
+    "185/1044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ivan-ivanov",
+   "name": "Ivan Ivanov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jake-vossen-dblpcjbxdfhb",
+   "name": "Jake Vossen",
+   "aliases": [],
+   "dblp": [
+    "291/3571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jan-hueckelheim",
+   "name": "Jan Hueckelheim",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:javier-cabrera-arteaga-dblpcfaxccfe",
+   "name": "Javier Cabrera Arteaga",
+   "aliases": [],
+   "dblp": [
+    "250/2254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jedidiah-mcclurg-dblpbcexcjga",
+   "name": "Jedidiah McClurg",
+   "aliases": [],
+   "dblp": [
+    "124/2960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiaqi-yin-dblpcbfxeaff",
+   "name": "Jiaqi Yin",
+   "aliases": [],
+   "dblp": [
+    "215/4055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:johannes-borgstrom-dblpdixcaaf",
+   "name": "Johannes Borgström",
+   "aliases": [],
+   "dblp": [
+    "38/2005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-hogberg-dblpdiexcdei",
+   "name": "John Högberg",
+   "aliases": [],
+   "dblp": [
+    "384/2348"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-reppy-dblprxjohnhreppy",
+   "name": "John Reppy",
+   "aliases": [],
+   "dblp": [
+    "r/JohnHReppy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jordan-schmerge-dblpcjbxcgdf",
+   "name": "Jordan Schmerge",
+   "aliases": [],
+   "dblp": [
+    "291/2635"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-pollock-dblpccaxhghb",
+   "name": "Josh Pollock",
+   "aliases": [],
+   "dblp": [
+    "220/7671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jules-merckx-dblpeaaxhajj",
+   "name": "Jules Merckx",
+   "aliases": [],
+   "dblp": [
+    "400/7099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julien-de-castelnau-dblpebaxddge",
+   "name": "Julien de Castelnau",
+   "aliases": [],
+   "dblp": [
+    "410/3364"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kavi-gupta-dblpcefxeiac",
+   "name": "Kavi Gupta",
+   "aliases": [],
+   "dblp": [
+    "245/4802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ke-wang",
+   "name": "Ke Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kiran-gopinathan-dblpcbixhgje",
+   "name": "Kiran Gopinathan",
+   "aliases": [],
+   "dblp": [
+    "218/7694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lars-henrik-eriksson-dblpfexebga",
+   "name": "Lars-Henrik Eriksson",
+   "aliases": [],
+   "dblp": [
+    "54/4160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:loke-gustafsson",
+   "name": "Loke Gustafsson",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lukas-korencik-dblpciexhbfb",
+   "name": "Lukáš Korenčik",
+   "aliases": [],
+   "dblp": [
+    "284/7151"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maddy-bowers-dblpdiixacbj",
+   "name": "Maddy Bowers",
+   "aliases": [],
+   "dblp": [
+    "388/0219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-gourjon-dblpcgfxiich",
+   "name": "Marc Gourjon",
+   "aliases": [],
+   "dblp": [
+    "265/8827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-frigo-dblpebjxhbid",
+   "name": "Marco Frigo",
+   "aliases": [],
+   "dblp": [
+    "419/7183"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marcus-rossel-dblpdhhxhfah",
+   "name": "Marcus Rossel",
+   "aliases": [],
+   "dblp": [
+    "377/7507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marijn-heule-dblphxmarijnheule",
+   "name": "Marijn Heule",
+   "aliases": [],
+   "dblp": [
+    "h/MarijnHeule"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-monperrus-dblpgcxfcjc",
+   "name": "Martin Monperrus",
+   "aliases": [],
+   "dblp": [
+    "62/5292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maryam-mehri-dehnavi-dblpbdcxiijb",
+   "name": "Maryam Mehri Dehnavi",
+   "aliases": [],
+   "dblp": [
+    "132/8891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-sottile-dblpeecxifbj",
+   "name": "Matthew Sottile",
+   "aliases": [],
+   "dblp": [
+    "442/8519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maximilian-orlt-dblpcgfxjbdi",
+   "name": "Maximilian Orlt",
+   "aliases": [],
+   "dblp": [
+    "265/9138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-schifferer-dblpeejxhcag",
+   "name": "Michael Schifferer",
+   "aliases": [],
+   "dblp": [
+    "449/7206"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mihir-tandon-dblpebcxicch",
+   "name": "Mihir Tandon",
+   "aliases": [],
+   "dblp": [
+    "412/8227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mike-he-dblpbgaxfdjh",
+   "name": "Mike He",
+   "aliases": [],
+   "dblp": [
+    "160/5397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mingfei-yu-dblpciaxadjb",
+   "name": "Mingfei Yu",
+   "aliases": [],
+   "dblp": [
+    "280/0391"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicholas-fitzgerald-dblpifxjgig",
+   "name": "Nicholas Fitzgerald",
+   "aliases": [],
+   "dblp": [
+    "85/9686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicole-heinimann",
+   "name": "Nicole Heinimann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:niklas-heim-dblpceixhejc",
+   "name": "Niklas Heim",
+   "aliases": [],
+   "dblp": [
+    "248/7492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikolaj-bjorner-dblpfbxjbc",
+   "name": "Nikolaj Bjørner",
+   "aliases": [],
+   "dblp": [
+    "51/912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oren-hecht-dblpdeexfggd",
+   "name": "Oren Hecht",
+   "aliases": [],
+   "dblp": [
+    "344/5663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pajam-pauls-dblpebbxffec",
+   "name": "Pajam Pauls",
+   "aliases": [],
+   "dblp": [
+    "411/5542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pascal-weisenburger-dblpbiixbjef",
+   "name": "Pascal Weisenburger",
+   "aliases": [],
+   "dblp": [
+    "188/1945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-hovland-dblphjxdbed",
+   "name": "Paul Hovland",
+   "aliases": [],
+   "dblp": [
+    "79/3143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-zhang-dblpfgxfdei",
+   "name": "Paul Zhang",
+   "aliases": [],
+   "dblp": [
+    "56/5348"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pavel-panchekha-dblpbdcxbhji",
+   "name": "Pavel Panchekha",
+   "aliases": [],
+   "dblp": [
+    "132/1798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-goodman-dblpbhjxagid",
+   "name": "Peter Goodman",
+   "aliases": [],
+   "dblp": [
+    "179/0683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qirun-zhang-dblpbixifcd",
+   "name": "Qirun Zhang",
+   "aliases": [],
+   "dblp": [
+    "18/8523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rafael-barbalho-dblpdfexjbej",
+   "name": "Rafael Barbalho",
+   "aliases": [],
+   "dblp": [
+    "354/9149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rebecca-swords-dblpbbixdegc",
+   "name": "Rebecca Swords",
+   "aliases": [],
+   "dblp": [
+    "118/3462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:remi-delmas-dblpiexghdj",
+   "name": "Remi Delmas",
+   "aliases": [],
+   "dblp": [
+    "84/6739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-dickerson-dblpcfixafed",
+   "name": "Robert Dickerson",
+   "aliases": [],
+   "dblp": [
+    "258/0543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-rand-dblpffxbadfj",
+   "name": "Robert Rand",
+   "aliases": [],
+   "dblp": [
+    "55/10359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rudi-schneider-dblpebcxfgia",
+   "name": "Rudi Schneider",
+   "aliases": [],
+   "dblp": [
+    "412/5680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:runji-wang-dblpcfgxjfjc",
+   "name": "Runji Wang",
+   "aliases": [],
+   "dblp": [
+    "256/9592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ruyi-ji-dblpcbdxicie",
+   "name": "Ruyi Ji",
+   "aliases": [],
+   "dblp": [
+    "213/8284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saatvik-lochan",
+   "name": "Saatvik Lochan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sabrina-reis-dblpdbcxehjb",
+   "name": "Sabrina Reis",
+   "aliases": [],
+   "dblp": [
+    "312/4791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-thomas-dblpcgixhfab",
+   "name": "Samuel Thomas",
+   "aliases": [],
+   "dblp": [
+    "268/7501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saul-shanabrook-dblpcdexegji",
+   "name": "Saul Shanabrook",
+   "aliases": [],
+   "dblp": [
+    "234/4698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shachar-itzhaky-dblpgcxigdg",
+   "name": "Shachar Itzhaky",
+   "aliases": [],
+   "dblp": [
+    "62/8636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sharad-malik-dblphjxgjde",
+   "name": "Sharad Malik",
+   "aliases": [],
+   "dblp": [
+    "79/6934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sharon-shoham-dblpjcxbci",
+   "name": "Sharon Shoham",
+   "aliases": [],
+   "dblp": [
+    "92/128"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siddharth-bhat-dblpcaixbjae",
+   "name": "Siddharth Bhat",
+   "aliases": [],
+   "dblp": [
+    "208/1904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siyuan-brant-qian-dblpdgcxfhii",
+   "name": "Siyuan Brant Qian",
+   "aliases": [],
+   "dblp": [
+    "362/5788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sofia-brookie",
+   "name": "Sofia Brookie",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:spencer-king-dblpebhxfiah",
+   "name": "Spencer King",
+   "aliases": [],
+   "dblp": [
+    "417/5807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tarik-rosin-dblpeejxghih",
+   "name": "Tarik Rosin",
+   "aliases": [],
+   "dblp": [
+    "449/6787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:taro-shimizu-dblpbbixahfg",
+   "name": "Taro Shimizu",
+   "aliases": [],
+   "dblp": [
+    "118/0756"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tjark-weber-dblpfgxdjde",
+   "name": "Tjark Weber",
+   "aliases": [],
+   "dblp": [
+    "56/3934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tobias-grosser-dblpjbxjcdb",
+   "name": "Tobias Grosser",
+   "aliases": [],
+   "dblp": [
+    "91/9231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tobias-wrigstad-dblphixedfb",
+   "name": "Tobias Wrigstad",
+   "aliases": [],
+   "dblp": [
+    "78/4351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:toshiki-teramura-dblpeajxjegb",
+   "name": "Toshiki Teramura",
+   "aliases": [],
+   "dblp": [
+    "409/9461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vimarsh-sathia-dblpdaexicdc",
+   "name": "Vimarsh Sathia",
+   "aliases": [],
+   "dblp": [
+    "304/8232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wentao-peng-dblpdhfxccjd",
+   "name": "Wentao Peng",
+   "aliases": [],
+   "dblp": [
+    "375/2293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:william-s-moses-dblpbidxgfbf",
+   "name": "William S. Moses",
+   "aliases": [],
+   "dblp": [
+    "183/6515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yihong-zhang",
+   "name": "Yihong Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yihong-zhang-dblpchexgfaf",
+   "name": "Yihong Zhang",
+   "aliases": [],
+   "dblp": [
+    "274/6505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yingfei-xiong-dblpicxcghd",
+   "name": "Yingfei Xiong",
+   "aliases": [],
+   "dblp": [
+    "82/2673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yotam-m-y-feldman-dblpbjdxahhi",
+   "name": "Yotam M. Y. Feldman",
+   "aliases": [],
+   "dblp": [
+    "193/0778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zheng-guo-dblpfbxbjgeyd",
+   "name": "Zheng Guo",
+   "aliases": [],
+   "dblp": [
+    "51/1964-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhiru-zhang-dblpibxecch",
+   "name": "Zhiru Zhang",
+   "aliases": [],
+   "dblp": [
+    "81/4227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ziyi-yang-dblpcbhxichh",
+   "name": "Ziyi Yang",
+   "aliases": [],
+   "dblp": [
+    "217/8277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "egraphs2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zachary-tatlock-dblpcexciii",
+     "as_printed": "Zachary Tatlock",
+     "role": "organizer"
+    },
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Sketch-Guided Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-koehler-dblpajxbcibyf",
+     "as_printed": "Thomas Koehler"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Synthesizing Mathematical Identities with E-graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ian-briggs-dblpbfgxbjfd",
+     "as_printed": "Ian Briggs"
+    },
+    {
+     "id": "name:pavel-panchekha-dblpbdcxbhji",
+     "as_printed": "Pavel Panchekha"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Logging an Egg: Datalog on E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philip-zucker-dblpcijxgdeh",
+     "as_printed": "Philip Zucker"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Chasing an egg",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yihong-zhang",
+     "as_printed": "Yihong Zhang"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "ECTAs: E-Graphs Better (at Encoding)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:james-koppel-dblpcadxiaij",
+     "as_printed": "James Koppel"
+    },
+    {
+     "id": "name:zheng-guo-dblpfbxbjgeyd",
+     "as_printed": "Zheng Guo"
+    },
+    {
+     "id": "name:edsko-de-vries-dblpbgxejii",
+     "as_printed": "Edsko de Vries"
+    },
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama"
+    },
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "E-Graphs, VSAs, and Tree Automata: a Rosetta Stone",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yisu-remy-wang-dblpbifxjjge",
+     "as_printed": "Yisu Remy Wang"
+    },
+    {
+     "id": "name:james-koppel-dblpcadxiaij",
+     "as_printed": "James Koppel"
+    },
+    {
+     "id": "name:altan-haan-dblpcghxjfic",
+     "as_printed": "Altan Haan"
+    },
+    {
+     "id": "name:josh-pollock-dblpccaxhghb",
+     "as_printed": "Josh Pollock"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Equality Saturation as a Tactic for Proof Assistants",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andres-goens-dblpbeexegdb",
+     "as_printed": "Andrés Goens"
+    },
+    {
+     "id": "name:siddharth-bhat-dblpcaixbjae",
+     "as_printed": "Siddharth Bhat"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Towards Optimising Certified Programs by Proof Rewriting",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kiran-gopinathan-dblpcbixhgje",
+     "as_printed": "Kiran Gopinathan"
+    },
+    {
+     "id": "name:ilya-sergey-dblphhxjhha",
+     "as_printed": "Ilya Sergey"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Quiche: A Python Implementation of E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rebecca-swords-dblpbbixdegc",
+     "as_printed": "Rebecca Swords"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Optimizing Large Integer Multiplier on FPGAs Using Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ecenur-ustun-dblpcbexjibh",
+     "as_printed": "Ecenur Ustun"
+    },
+    {
+     "id": "name:jiaqi-yin-dblpcbfxeaff",
+     "as_printed": "Jiaqi Yin"
+    },
+    {
+     "id": "name:zhiru-zhang-dblpibxecch",
+     "as_printed": "Zhiru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:013",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Wasm-mutate: Fuzzing WebAssembly Compilers with E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:javier-cabrera-arteaga-dblpcfaxccfe",
+     "as_printed": "Javier Cabrera Arteaga"
+    },
+    {
+     "id": "name:nicholas-fitzgerald-dblpifxjgig",
+     "as_printed": "Nicholas Fitzgerald"
+    },
+    {
+     "id": "name:martin-monperrus-dblpgcxfcjc",
+     "as_printed": "Martin Monperrus"
+    },
+    {
+     "id": "name:benoit-baudry-dblpfhxddca",
+     "as_printed": "Benoit Baudry"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:014",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "QuEgg: Automatic Optimization of Quantum Circuits Using Equality Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:spencer-king-dblpebhxfiah",
+     "as_printed": "Spencer King"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:015",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "On the Optimization of Equivalent Concurrent Computations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:henrich-lauko-dblpbhixcijh",
+     "as_printed": "Henrich Lauko"
+    },
+    {
+     "id": "name:lukas-korencik-dblpciexhbfb",
+     "as_printed": "Lukáš Korenčik"
+    },
+    {
+     "id": "name:peter-goodman-dblpbhjxagid",
+     "as_printed": "Peter Goodman"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:016",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Abstract Interpretation on E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    },
+    {
+     "id": "name:george-a-constantinides-dblpdixbjgg",
+     "as_printed": "George A. Constantinides"
+    },
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:017",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Colored E-Graph: Supporting Multiple Equivalence Relations with Resource Sharing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eytan-singher-dblpchexcaii",
+     "as_printed": "Eytan Singher"
+    },
+    {
+     "id": "name:shachar-itzhaky-dblpgcxigdg",
+     "as_printed": "Shachar Itzhaky"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2022:018",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Toward a Unified Framework for Program Optimization, Bug-Finding, and Repair",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jordan-schmerge-dblpcjbxcgdf",
+     "as_printed": "Jordan Schmerge"
+    },
+    {
+     "id": "name:jake-vossen-dblpcjbxdfhb",
+     "as_printed": "Jake Vossen"
+    },
+    {
+     "id": "name:jedidiah-mcclurg-dblpbcexcjga",
+     "as_printed": "Jedidiah McClurg"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:000",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2023:001",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:zachary-tatlock-dblpcexciii",
+     "as_printed": "Zachary Tatlock",
+     "role": "organizer"
+    },
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:002",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2023:003",
+   "edition": 2,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "ægraphs: Acyclic E-graphs for Efficient Optimization in a Production Compiler",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chris-fallin-dblpfgxjccg",
+     "as_printed": "Chris Fallin"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:004",
+   "edition": 2,
+   "year": 2023,
+   "kind": "keynote",
+   "title": "Building an SQL Optimizer with Egg",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:runji-wang-dblpcfgxjfjc",
+     "as_printed": "Runji Wang"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:005",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Automating Constraint-Aware Datapath Optimization using E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    },
+    {
+     "id": "name:george-a-constantinides-dblpdixbjgg",
+     "as_printed": "George A. Constantinides"
+    },
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:006",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "egglog In Practice: Automatically Improving Floating-point Error",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:oliver-flatt-dblpcgcxdjii",
+     "as_printed": "Oliver Flatt"
+    },
+    {
+     "id": "name:yihong-zhang-dblpchexgfafye",
+     "as_printed": "Yihong Zhang"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:007",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Optimizing Stateful Dataflow with Local Rewrites",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shadaj-laddad-dblpciaxidba",
+     "as_printed": "Shadaj Laddad"
+    },
+    {
+     "id": "name:conor-power-dblpdcxhhii",
+     "as_printed": "Conor Power"
+    },
+    {
+     "id": "name:tyler-hou-dblpdejxhgjj",
+     "as_printed": "Tyler Hou"
+    },
+    {
+     "id": "name:alvin-cheung-dblpbgxejbf",
+     "as_printed": "Alvin Cheung"
+    },
+    {
+     "id": "name:joseph-m-hellerstein-dblphxjosephmhellerstein",
+     "as_printed": "Joseph M. Hellerstein"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:008",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Egg-smol Python: A Pythonic Library for E-graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:saul-shanabrook-dblpcdexegji",
+     "as_printed": "Saul Shanabrook"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:009",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "KestRel: Relational Verification using E-Graphs for Program Alignment",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:robert-dickerson-dblpcfixafed",
+     "as_printed": "Robert Dickerson"
+    },
+    {
+     "id": "name:benjamin-delaware-dblpaixdehi",
+     "as_printed": "Benjamin Delaware"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:010",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Partially Complete Quantifier Elimination",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:isabel-garcia-contreras-dblpbifxbaee",
+     "as_printed": "Isabel Garcia-Contreras"
+    },
+    {
+     "id": "name:hari-govind-v-k-dblpcaexcfdf",
+     "as_printed": "Hari Govind V. K."
+    },
+    {
+     "id": "name:sharon-shoham-dblpjcxbci",
+     "as_printed": "Sharon Shoham"
+    },
+    {
+     "id": "name:arie-gurfinkel-dblpeexdfdc",
+     "as_printed": "Arie Gurfinkel"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:011",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Ensuring the termination of equality saturation for terminating term rewriting systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yihong-zhang-dblpchexgfafye",
+     "as_printed": "Yihong Zhang"
+    },
+    {
+     "id": "name:oliver-flatt-dblpcgcxdjii",
+     "as_printed": "Oliver Flatt"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:012",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Optimizing Beta-Reduction in E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:emmanuel-anaya-gonzalez-dblpdhixbgcc",
+     "as_printed": "Emmanuel Anaya Gonzalez"
+    },
+    {
+     "id": "name:cole-kurashige-dblpdjaxdfai",
+     "as_printed": "Cole Kurashige"
+    },
+    {
+     "id": "name:aditya-giridharan-dblpdjaxddfg",
+     "as_printed": "Aditya Giridharan"
+    },
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:013",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Improving Term Extraction with Acyclic Constraints",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mike-he-dblpbgaxfdjh",
+     "as_printed": "Mike He"
+    },
+    {
+     "id": "name:haichen-dong-dblpdexeide",
+     "as_printed": "Haichen Dong"
+    },
+    {
+     "id": "name:sharad-malik-dblphjxgjde",
+     "as_printed": "Sharad Malik"
+    },
+    {
+     "id": "name:aarti-gupta-dblpbixcccj",
+     "as_printed": "Aarti Gupta"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2023:014",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "E-graph Extraction Using ZDDs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eli-rosenthal-dblpcaaxigag",
+     "as_printed": "Eli Rosenthal"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:000",
+   "edition": 3,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2024:001",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:002",
+   "edition": 3,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2024:003",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "E-graphs and Automated Reasoning: Looking back to look forward",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philip-zucker-dblpcijxgdeh",
+     "as_printed": "Philip Zucker"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:004",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Equivalence Hypergraphs: E-Graphs for Monoidal Theories",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:aleksei-tiurin-dblpdiaxgcbd",
+     "as_printed": "Aleksei Tiurin"
+    },
+    {
+     "id": "name:chris-barrett-dblphhxdabe",
+     "as_printed": "Chris Barrett"
+    },
+    {
+     "id": "name:dan-ghica-dblpcehxijcj",
+     "as_printed": "Dan Ghica"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:005",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Slotted E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rudi-schneider-dblpebcxfgia",
+     "as_printed": "Rudi Schneider"
+    },
+    {
+     "id": "name:thomas-koehler-dblpajxbcibyf",
+     "as_printed": "Thomas Koehler"
+    },
+    {
+     "id": "name:michel-steuwer-dblpdfxbabab",
+     "as_printed": "Michel Steuwer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:006",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Towards Relational Contextual Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tyler-hou-dblpdejxhgjj",
+     "as_printed": "Tyler Hou"
+    },
+    {
+     "id": "name:shadaj-laddad-dblpciaxidba",
+     "as_printed": "Shadaj Laddad"
+    },
+    {
+     "id": "name:joseph-m-hellerstein-dblphxjosephmhellerstein",
+     "as_printed": "Joseph M. Hellerstein"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:007",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Performant Dynamically Typed E-Graphs in Pure Julia",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alessandro-cheli-dblpcifxeicf",
+     "as_printed": "Alessandro Cheli"
+    },
+    {
+     "id": "name:niklas-heim-dblpceixhejc",
+     "as_printed": "Niklas Heim"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:008",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "EGSTRA: E-Graph-Based Strategy for Test Suite Reduction and Abstraction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sabrina-reis-dblpdbcxehjb",
+     "as_printed": "Sabrina Reis"
+    },
+    {
+     "id": "name:matthew-sottile-dblpeecxifbj",
+     "as_printed": "Matthew Sottile"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:009",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Powered by Less: Low Power Circuit Synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    },
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane"
+    },
+    {
+     "id": "name:emiliano-morini-dblpbcbxfeah",
+     "as_printed": "Emiliano Morini"
+    },
+    {
+     "id": "name:george-a-constantinides-dblpdixbjgg",
+     "as_printed": "George A. Constantinides"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:010",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Algorithm-Aware Hardware Optimization using E-Graph Rewriting: how should we marry software and hardware?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jianyi-cheng-dblpbjaxhhif",
+     "as_printed": "Jianyi Cheng"
+    },
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    },
+    {
+     "id": "name:rafael-barbalho-dblpdfexjbej",
+     "as_printed": "Rafael Barbalho"
+    },
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:011",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Loop Saturation for Scalable High-Level Synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:camille-bossut-dblpdiaxjhci",
+     "as_printed": "Camille Bossut"
+    },
+    {
+     "id": "name:qirun-zhang-dblpbixifcd",
+     "as_printed": "Qirun Zhang"
+    },
+    {
+     "id": "name:cong-hao-dblpbcjxcafj",
+     "as_printed": "Cong Hao"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:012",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "SpEQ: Translation of Sparse Codes using Equivalences",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:avery-laird-dblpcbixffei",
+     "as_printed": "Avery Laird"
+    },
+    {
+     "id": "name:bangtian-liu-dblpbgfxefeg",
+     "as_printed": "Bangtian Liu"
+    },
+    {
+     "id": "name:nikolaj-bjorner-dblpfbxjbc",
+     "as_printed": "Nikolaj Bjørner"
+    },
+    {
+     "id": "name:maryam-mehri-dehnavi-dblpbdcxiijb",
+     "as_printed": "Maryam Mehri Dehnavi"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:013",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Automated Proof Generation for Associative and Distributive Rewriting with E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adrian-lehmann-dblpdcaxffjd",
+     "as_printed": "Adrian Lehmann"
+    },
+    {
+     "id": "name:ben-caldwell-dblpbhgxcfac",
+     "as_printed": "Ben Caldwell"
+    },
+    {
+     "id": "name:john-reppy-dblprxjohnhreppy",
+     "as_printed": "John Reppy"
+    },
+    {
+     "id": "name:robert-rand-dblpffxbadfj",
+     "as_printed": "Robert Rand"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:014",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "superVer: Verifying Probabilistic Independence of Systems of Expressions using Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexander-treff-dblpcbixhfdh",
+     "as_printed": "Alexander Treff"
+    },
+    {
+     "id": "name:pajam-pauls-dblpebbxffec",
+     "as_printed": "Pajam Pauls"
+    },
+    {
+     "id": "name:maximilian-orlt-dblpcgfxjbdi",
+     "as_printed": "Maximilian Orlt"
+    },
+    {
+     "id": "name:marc-gourjon-dblpcgfxiich",
+     "as_printed": "Marc Gourjon"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:015",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Bridging Syntax and Semantics of Lean Expressions in E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:marcus-rossel-dblpdhhxhfah",
+     "as_printed": "Marcus Rossel"
+    },
+    {
+     "id": "name:andres-goens-dblpbeexegdb",
+     "as_printed": "Andrés Goens"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2024:016",
+   "edition": 3,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Disequalities in E-Graphs: An Experiment",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:george-zakhour-dblpdfexbegb",
+     "as_printed": "George Zakhour"
+    },
+    {
+     "id": "name:pascal-weisenburger-dblpbiixbjef",
+     "as_printed": "Pascal Weisenburger"
+    },
+    {
+     "id": "name:guido-salvaneschi-dblpbexhjbf",
+     "as_printed": "Guido Salvaneschi"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:000",
+   "edition": 4,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2025:001",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:002",
+   "edition": 4,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2025:003",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Cut Tracing with E-Graphs for Boolean FHE Circuit Synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:julien-de-castelnau-dblpebaxddge",
+     "as_printed": "Julien de Castelnau"
+    },
+    {
+     "id": "name:mingfei-yu-dblpciaxadjb",
+     "as_printed": "Mingfei Yu"
+    },
+    {
+     "id": "name:giovanni-de-micheli-dblpdxgdemicheli",
+     "as_printed": "Giovanni De Micheli"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:004",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Optimizing Optimizations: Case Study on Detecting Specific Types of Mathematical Optimization Constraints with E-Graphs in JijModeling",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hiromi-ishii-dblpbghxgedh",
+     "as_printed": "Hiromi Ishii"
+    },
+    {
+     "id": "name:taro-shimizu-dblpbbixahfg",
+     "as_printed": "Taro Shimizu"
+    },
+    {
+     "id": "name:toshiki-teramura-dblpeajxjegb",
+     "as_printed": "Toshiki Teramura"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:005",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Using Equality Saturation and Stochastic Mutations for Molecular Dynamics Code Optimization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:oren-hecht-dblpdeexfggd",
+     "as_printed": "Oren Hecht"
+    },
+    {
+     "id": "name:yotam-m-y-feldman-dblpbjdxahhi",
+     "as_printed": "Yotam M. Y. Feldman"
+    },
+    {
+     "id": "name:barak-hirshberg-dblpdjjxicia",
+     "as_printed": "Barak Hirshberg"
+    },
+    {
+     "id": "name:hila-peleg-dblpbdaxjjde",
+     "as_printed": "Hila Peleg"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:006",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "eqsat: An Equality Saturation Dialect for Non-destructive Rewriting",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jules-merckx-dblpeaaxhajj",
+     "as_printed": "Jules Merckx"
+    },
+    {
+     "id": "name:alexandre-lopoukhine-dblpdgaxgghh",
+     "as_printed": "Alexandre Lopoukhine"
+    },
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    },
+    {
+     "id": "name:jianyi-cheng-dblpbjaxhhif",
+     "as_printed": "Jianyi Cheng"
+    },
+    {
+     "id": "name:bjorn-de-sutter-dblpiaxfbbb",
+     "as_printed": "Bjorn De Sutter"
+    },
+    {
+     "id": "name:tobias-grosser-dblpjbxjcdb",
+     "as_printed": "Tobias Grosser"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:007",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Hatching Theory Instantiations with Yardbird",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cole-vick-dblpcgcxdifb",
+     "as_printed": "Cole Vick"
+    },
+    {
+     "id": "name:samuel-thomas-dblpcgixhfab",
+     "as_printed": "Samuel Thomas"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:008",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Automated High-Level Synthesis Design Modularization via E-Graph Anti-Unification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andy-wanna-dblpdgexadfi",
+     "as_printed": "Andy Wanna"
+    },
+    {
+     "id": "name:cong-hao-dblpbcjxcafj",
+     "as_printed": "Cong Hao"
+    },
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:009",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Destructive E-Graph Rewrites",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:paul-zhang-dblpfgxfdei",
+     "as_printed": "Paul Zhang"
+    },
+    {
+     "id": "name:yisu-remy-wang-dblpbifxjjge",
+     "as_printed": "Yisu Remy Wang"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:010",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Incremental Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rupanshu-soi-dblpcifxfgfg",
+     "as_printed": "Rupanshu Soi"
+    },
+    {
+     "id": "name:benjamin-driscoll-dblpcifxfghb",
+     "as_printed": "Benjamin Driscoll"
+    },
+    {
+     "id": "name:ke-wang",
+     "as_printed": "Ke Wang"
+    },
+    {
+     "id": "name:alex-aiken-dblpaxaaiken",
+     "as_printed": "Alex Aiken"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:011",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Oatlog: A performant ahead-of-time compiled e-graph engine",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:loke-gustafsson",
+     "as_printed": "Loke Gustafsson"
+    },
+    {
+     "id": "name:erik-magnusson",
+     "as_printed": "Erik Magnusson"
+    },
+    {
+     "id": "name:alejandro-luque-cerpa-dblpdbbxdhid",
+     "as_printed": "Alejandro Luque Cerpa"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:012",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Equality Saturation Guided by Large Language Models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:wentao-peng-dblpdhfxccjd",
+     "as_printed": "Wentao Peng"
+    },
+    {
+     "id": "name:ruyi-ji-dblpcbdxicie",
+     "as_printed": "Ruyi Ji"
+    },
+    {
+     "id": "name:yingfei-xiong-dblpicxcghd",
+     "as_printed": "Yingfei Xiong"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:013",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Machine Learning Guided Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nicole-heinimann",
+     "as_printed": "Nicole Heinimann"
+    },
+    {
+     "id": "name:thomas-koehler-dblpajxbcibyf",
+     "as_printed": "Thomas Koehler"
+    },
+    {
+     "id": "name:michel-steuwer-dblpdfxbabab",
+     "as_printed": "Michel Steuwer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2025:014",
+   "edition": 4,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Omelets Need Onions: E-graphs Modulo Theories via Bottom Up E-Matching",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philip-zucker-dblpcijxgdeh",
+     "as_printed": "Philip Zucker"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:000",
+   "edition": 5,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2026:001",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:002",
+   "edition": 5,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "egraphs2026:003",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "From Rewriting to Fixpoints: Solving Recursive Equations with E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    },
+    {
+     "id": "name:cheng-zhang",
+     "as_printed": "Cheng Zhang"
+    },
+    {
+     "id": "name:philip-zucker-dblpcijxgdeh",
+     "as_printed": "Philip Zucker"
+    },
+    {
+     "id": "name:alexandra-silva-dblpjcxbdhiyb",
+     "as_printed": "Alexandra Silva"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:004",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Lifting E-Graphs: A Function Isn't a Constant",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philip-zucker-dblpcijxgdeh",
+     "as_printed": "Philip Zucker"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:005",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Predicate E-Graphs with Symbolic Conditional Rewriting",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anders-agren-thune-dblpdhcxjhaf",
+     "as_printed": "Anders Ågren Thuné"
+    },
+    {
+     "id": "name:johannes-borgstrom-dblpdixcaaf",
+     "as_printed": "Johannes Borgström"
+    },
+    {
+     "id": "name:lars-henrik-eriksson-dblpfexebga",
+     "as_printed": "Lars-Henrik Eriksson"
+    },
+    {
+     "id": "name:john-hogberg-dblpdiexcdei",
+     "as_printed": "John Högberg"
+    },
+    {
+     "id": "name:tjark-weber-dblpfgxdjde",
+     "as_printed": "Tjark Weber"
+    },
+    {
+     "id": "name:tobias-wrigstad-dblphixedfb",
+     "as_printed": "Tobias Wrigstad"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:006",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "A Semi-Persistent E-Graph with Native AC Canonization and Leapfrog AC Matching",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:remi-delmas-dblpiexghdj",
+     "as_printed": "Remi Delmas"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:007",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Associativity and Commutativity in Equality Saturation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tarik-rosin-dblpeejxghih",
+     "as_printed": "Tarik Rosin"
+    },
+    {
+     "id": "name:marcel-ullrich-dblpbdjxbcei",
+     "as_printed": "Marcel Ullrich"
+    },
+    {
+     "id": "name:sebastian-hack-dblpjgxjc",
+     "as_printed": "Sebastian Hack"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:008",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Augmenting Rewrite Rule Sets via Knuth-Bendix Completion",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-schifferer-dblpeejxhcag",
+     "as_printed": "Michael Schifferer"
+    },
+    {
+     "id": "name:marcel-ullrich-dblpbdjxbcei",
+     "as_printed": "Marcel Ullrich"
+    },
+    {
+     "id": "name:sebastian-hack-dblpjgxjc",
+     "as_printed": "Sebastian Hack"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:009",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "E-graphs modulo theories",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sofia-brookie",
+     "as_printed": "Sofia Brookie"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:010",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Rewrite System Showdown: Stochastic Search vs. EqSat",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:qiantan-hong-dblpdiaxjibb",
+     "as_printed": "Qiantan Hong"
+    },
+    {
+     "id": "name:rupanshu-soi-dblpcifxfgfg",
+     "as_printed": "Rupanshu Soi"
+    },
+    {
+     "id": "name:yihong-zhang-dblpchexgfaf",
+     "as_printed": "Yihong Zhang"
+    },
+    {
+     "id": "name:alex-aiken-dblpaxaaiken",
+     "as_printed": "Alex Aiken"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:011",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "A Joint Approach to Instruction Scheduling and Algebraic Rewriting with E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:qiantan-hong-dblpdiaxjibb",
+     "as_printed": "Qiantan Hong"
+    },
+    {
+     "id": "name:rupanshu-soi-dblpcifxfgfg",
+     "as_printed": "Rupanshu Soi"
+    },
+    {
+     "id": "name:alex-aiken-dblpaxaaiken",
+     "as_printed": "Alex Aiken"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:012",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Answer Set Programming for Egg Extraction and More",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ziyi-yang-dblpcbhxichh",
+     "as_printed": "Ziyi Yang"
+    },
+    {
+     "id": "name:ilya-sergey-dblphhxjhha",
+     "as_printed": "Ilya Sergey"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:013",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "CERES: Making Equality Saturation Memory-Scalable",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:akash-pardeshi-dblpebjxhehe",
+     "as_printed": "Akash Pardeshi"
+    },
+    {
+     "id": "name:devansh-jain-dblpdahxjddcyb",
+     "as_printed": "Devansh Jain"
+    },
+    {
+     "id": "name:saatvik-lochan",
+     "as_printed": "Saatvik Lochan"
+    },
+    {
+     "id": "name:mihir-tandon-dblpebcxicch",
+     "as_printed": "Mihir Tandon"
+    },
+    {
+     "id": "name:marco-frigo-dblpebjxhbid",
+     "as_printed": "Marco Frigo"
+    },
+    {
+     "id": "name:chamika-sudusinghe-dblpcjhxebeh",
+     "as_printed": "Chamika Sudusinghe"
+    },
+    {
+     "id": "name:damitha-lenadora-dblpcghxjcdh",
+     "as_printed": "Damitha Lenadora"
+    },
+    {
+     "id": "name:charith-mendis-dblpbgdxdbhf",
+     "as_printed": "Charith Mendis"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:014",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Relational E-matching in an SMT solver",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amar-shah",
+     "as_printed": "Amar Shah"
+    },
+    {
+     "id": "name:marijn-heule-dblphxmarijnheule",
+     "as_printed": "Marijn Heule"
+    },
+    {
+     "id": "name:bryan-parno-dblpejxgdce",
+     "as_printed": "Bryan Parno"
+    },
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:015",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "E-Stitch: Top-Down Library Learning for E-Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kavi-gupta-dblpcefxeiac",
+     "as_printed": "Kavi Gupta"
+    },
+    {
+     "id": "name:maddy-bowers-dblpdiixacbj",
+     "as_printed": "Maddy Bowers"
+    },
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:016",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Optimizing Optimizations, Declaratively: Optimizing the Higher-Order Functions in Mathematical Optimization with egglog",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hiromi-ishii-dblpbghxgedh",
+     "as_printed": "Hiromi Ishii"
+    }
+   ]
+  },
+  {
+   "id": "egraphs2026:017",
+   "edition": 5,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Poseidon: Profile-Guided Numerical Rewriting at Full-Application Scale",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:siyuan-brant-qian-dblpdgcxfhii",
+     "as_printed": "Siyuan Brant Qian"
+    },
+    {
+     "id": "name:vimarsh-sathia-dblpdaexicdc",
+     "as_printed": "Vimarsh Sathia"
+    },
+    {
+     "id": "name:ivan-ivanov",
+     "as_printed": "Ivan Ivanov"
+    },
+    {
+     "id": "name:jan-hueckelheim",
+     "as_printed": "Jan Hueckelheim"
+    },
+    {
+     "id": "name:paul-hovland-dblphjxdbed",
+     "as_printed": "Paul Hovland"
+    },
+    {
+     "id": "name:william-s-moses-dblpbidxgfbf",
+     "as_printed": "William S. Moses"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sparse",
+  "short": "Sparse",
+  "name": "Workshop on Sparse Computation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/sparse/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 25, 2024",
+   "place": "Copenhagen, Denmark",
+   "web": "https://pldi24.sigplan.org/home/sparse-2024",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2025,
+   "dates": "June 16, 2025",
+   "place": "Seoul, South Korea",
+   "web": "https://pldi25.sigplan.org/home/sparse-2025",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amir-shaikhha-dblpbedxgbig",
+   "name": "Amir Shaikhha",
+   "aliases": [],
+   "dblp": [
+    "143/6186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saman-amarasinghe-dblpebaxbefa",
+   "name": "Saman Amarasinghe",
+   "aliases": [],
+   "dblp": [
+    "410/1450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+   "name": "Fredrik Kjolstad",
+   "aliases": [],
+   "dblp": [
+    "60/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gilbert-louis-bernstein-dblpbdcxdjah",
+   "name": "Gilbert Louis Bernstein",
+   "aliases": [],
+   "dblp": [
+    "132/3907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:willow-ahrens-dblpdcjxfejh",
+   "name": "Willow Ahrens",
+   "aliases": [],
+   "dblp": [
+    "329/5497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:avery-laird-dblpcbixffei",
+   "name": "Avery Laird",
+   "aliases": [],
+   "dblp": [
+    "218/5548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charith-mendis-dblpbgdxdbhf",
+   "name": "Charith Mendis",
+   "aliases": [],
+   "dblp": [
+    "163/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emilien-bauer-dblpdfixgfhb",
+   "name": "Emilien Bauer",
+   "aliases": [],
+   "dblp": [
+    "358/6571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guohao-dai-dblpbehxbeha",
+   "name": "Guohao Dai",
+   "aliases": [],
+   "dblp": [
+    "147/1470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hameer-abbasi-dblpbgexfhaf",
+   "name": "Hameer Abbasi",
+   "aliases": [],
+   "dblp": [
+    "164/5705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haozhe-zhang",
+   "name": "Haozhe Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jaeyeon-won-dblpbjjxcidd",
+   "name": "Jaeyeon Won",
+   "aliases": [],
+   "dblp": [
+    "199/2833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiajia-li-dblpijxjadcyb",
+   "name": "Jiajia Li",
+   "aliases": [],
+   "dblp": [
+    "89/9032-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kazem-cheshmi-dblpbdjxidbi",
+   "name": "Kazem Cheshmi",
+   "aliases": [],
+   "dblp": [
+    "139/8318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luo-mai-dblpibxbaeha",
+   "name": "Luo Mai",
+   "aliases": [],
+   "dblp": [
+    "81/10470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mateusz-sokol-dblpdccxiifd",
+   "name": "Mateusz Sokol",
+   "aliases": [],
+   "dblp": [
+    "322/8853"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthias-boehm-dblphfxiih",
+   "name": "Matthias Boehm",
+   "aliases": [],
+   "dblp": [
+    "75/887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:max-willsey-dblpbjexcieg",
+   "name": "Max Willsey",
+   "aliases": [],
+   "dblp": [
+    "194/2846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:meisam-tarabkhah-dblpdjhxghjf",
+   "name": "Meisam Tarabkhah",
+   "aliases": [],
+   "dblp": [
+    "397/6795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:olivia-hsu-dblpcjixdffh",
+   "name": "Olivia Hsu",
+   "aliases": [],
+   "dblp": [
+    "298/3557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-h-j-kelly-dblpgaxhdc",
+   "name": "Paul H. J. Kelly",
+   "aliases": [],
+   "dblp": [
+    "60/732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rohan-yadav-dblpcedxbgge",
+   "name": "Rohan Yadav",
+   "aliases": [],
+   "dblp": [
+    "243/1664"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shoaib-kamil-dblpfhxdfcd",
+   "name": "Shoaib Kamil",
+   "aliases": [],
+   "dblp": [
+    "57/3523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tobias-grosser-dblpjbxjcdb",
+   "name": "Tobias Grosser",
+   "aliases": [],
+   "dblp": [
+    "91/9231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladimir-gladshtein-dblpdhcxdfcg",
+   "name": "Vladimir Gladshtein",
+   "aliases": [],
+   "dblp": [
+    "372/3526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sparse2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sparse2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gilbert-louis-bernstein-dblpbdcxdjah",
+     "as_printed": "Gilbert Louis Bernstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sparse2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Practical Considerations for Embracing Sparse Computation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shoaib-kamil-dblpfhxdfcd",
+     "as_printed": "Shoaib Kamil"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "When Are We Done Optimizing?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gilbert-louis-bernstein-dblpbdcxdjah",
+     "as_printed": "Gilbert Louis Bernstein"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "panel",
+   "title": "What are we doing?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe"
+    },
+    {
+     "id": "name:gilbert-louis-bernstein-dblpbdcxdjah",
+     "as_printed": "Gilbert Louis Bernstein"
+    },
+    {
+     "id": "name:shoaib-kamil-dblpfhxdfcd",
+     "as_printed": "Shoaib Kamil"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Exploiting Sparsity and Redundancy",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:matthias-boehm-dblphfxiih",
+     "as_printed": "Matthias Boehm"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Recent Advances in Incremental View Maintenance",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:haozhe-zhang",
+     "as_printed": "Haozhe Zhang"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Hybrid Relational Tensor Processing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Mapping Sparse Applications to Accelerated Computing Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:olivia-hsu-dblpcjixdffh",
+     "as_printed": "Olivia Hsu"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:010",
+   "edition": 1,
+   "year": 2024,
+   "kind": "panel",
+   "title": "Databases and Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha"
+    },
+    {
+     "id": "name:olivia-hsu-dblpcjixdffh",
+     "as_printed": "Olivia Hsu"
+    },
+    {
+     "id": "name:haozhe-zhang",
+     "as_printed": "Haozhe Zhang"
+    },
+    {
+     "id": "name:matthias-boehm-dblphfxiih",
+     "as_printed": "Matthias Boehm"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:011",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Equality Saturation and Joins",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:012",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "SpEQ: Translation of Sparse Codes using Equivalences",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:avery-laird-dblpcbixffei",
+     "as_printed": "Avery Laird"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:013",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Design DSLs with xDSL",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tobias-grosser-dblpjbxjcdb",
+     "as_printed": "Tobias Grosser"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:014",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Compiling Control Flow in Sparse and Structured Array Programs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:willow-ahrens-dblpdcjxfejh",
+     "as_printed": "Willow Ahrens"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:015",
+   "edition": 1,
+   "year": 2024,
+   "kind": "panel",
+   "title": "Compilation Frameworks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey"
+    },
+    {
+     "id": "name:avery-laird-dblpcbixffei",
+     "as_printed": "Avery Laird"
+    },
+    {
+     "id": "name:tobias-grosser-dblpjbxjcdb",
+     "as_printed": "Tobias Grosser"
+    },
+    {
+     "id": "name:willow-ahrens-dblpdcjxfejh",
+     "as_printed": "Willow Ahrens"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:016",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Offloading-Efficient Sparse AI Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:luo-mai-dblpibxbaeha",
+     "as_printed": "Luo Mai"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:017",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Continuous Arrays",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jaeyeon-won-dblpbjjxcidd",
+     "as_printed": "Jaeyeon Won"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:018",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Mapping the landscape of locality optimisation: compact metadata and amortisation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:paul-h-j-kelly-dblpgaxhdc",
+     "as_printed": "Paul H. J. Kelly"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:019",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Four Languages for Portability",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad"
+    }
+   ]
+  },
+  {
+   "id": "sparse2024:020",
+   "edition": 1,
+   "year": 2024,
+   "kind": "panel",
+   "title": "Applications and Languages",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:luo-mai-dblpibxbaeha",
+     "as_printed": "Luo Mai"
+    },
+    {
+     "id": "name:jaeyeon-won-dblpbjjxcidd",
+     "as_printed": "Jaeyeon Won"
+    },
+    {
+     "id": "name:paul-h-j-kelly-dblpgaxhdc",
+     "as_printed": "Paul H. J. Kelly"
+    },
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:000",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sparse2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gilbert-louis-bernstein-dblpbdcxdjah",
+     "as_printed": "Gilbert Louis Bernstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sparse2025:003",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:004",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Intelligent Auto-Tuning for High-Performance Sparse Tensor Algebra",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jiajia-li-dblpijxjadcyb",
+     "as_printed": "Jiajia Li"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:005",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Loop Fusion in Matrix Multiplications with Sparse Dependence",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kazem-cheshmi-dblpbdjxidbi",
+     "as_printed": "Kazem Cheshmi"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:006",
+   "edition": 2,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Panel 1",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe"
+    },
+    {
+     "id": "name:kazem-cheshmi-dblpbdjxidbi",
+     "as_printed": "Kazem Cheshmi"
+    },
+    {
+     "id": "name:jiajia-li-dblpijxjadcyb",
+     "as_printed": "Jiajia Li"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:007",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Optimizations and abstractions for sparse machine learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:charith-mendis-dblpbgdxdbhf",
+     "as_printed": "Charith Mendis"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:008",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Distributed Sparse Computing with Legate Sparse",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rohan-yadav-dblpcedxbgge",
+     "as_printed": "Rohan Yadav"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:009",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Optimizing Recursive Sparse Computations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:010",
+   "edition": 2,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Panel 2",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:charith-mendis-dblpbgdxdbhf",
+     "as_printed": "Charith Mendis"
+    },
+    {
+     "id": "name:rohan-yadav-dblpcedxbgge",
+     "as_printed": "Rohan Yadav"
+    },
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:011",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "PyData/Sparse & Finch: extending sparse computing in the Python ecosystem",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hameer-abbasi-dblpbgexfhaf",
+     "as_printed": "Hameer Abbasi"
+    },
+    {
+     "id": "name:mateusz-sokol-dblpdccxiifd",
+     "as_printed": "Mateusz Sokol"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:012",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Compiling and Compressing Structured Tensors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:emilien-bauer-dblpdfixgfhb",
+     "as_printed": "Emilien Bauer"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:013",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Sparsity-Aware Autoscheduling for Numpy with Finch and Galley",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:willow-ahrens-dblpdcjxfejh",
+     "as_printed": "Willow Ahrens"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:014",
+   "edition": 2,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Panel 3",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hameer-abbasi-dblpbgexfhaf",
+     "as_printed": "Hameer Abbasi"
+    },
+    {
+     "id": "name:emilien-bauer-dblpdfixgfhb",
+     "as_printed": "Emilien Bauer"
+    },
+    {
+     "id": "name:willow-ahrens-dblpdcjxfejh",
+     "as_printed": "Willow Ahrens"
+    },
+    {
+     "id": "name:mateusz-sokol-dblpdccxiifd",
+     "as_printed": "Mateusz Sokol"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:015",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Hyperreal Specifications for Continuous Sparse Data Computations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vladimir-gladshtein-dblpdhcxdfcg",
+     "as_printed": "Vladimir Gladshtein"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:016",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Quantum Simulation with Sparse Tensors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:meisam-tarabkhah-dblpdjhxghjf",
+     "as_printed": "Meisam Tarabkhah"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:017",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Sparse Computing Drives Energy-Efficient Computation for Artificial Intelligence",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:guohao-dai-dblpbehxbeha",
+     "as_printed": "Guohao Dai"
+    }
+   ]
+  },
+  {
+   "id": "sparse2025:018",
+   "edition": 2,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Panel 4",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:meisam-tarabkhah-dblpdjhxghjf",
+     "as_printed": "Meisam Tarabkhah"
+    },
+    {
+     "id": "name:vladimir-gladshtein-dblpdhcxdfcg",
+     "as_printed": "Vladimir Gladshtein"
+    },
+    {
+     "id": "name:guohao-dai-dblpbehxbeha",
+     "as_printed": "Guohao Dai"
+    }
+   ]
+  }
+ ]
+}

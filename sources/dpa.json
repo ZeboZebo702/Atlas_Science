@@ -1,0 +1,602 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dpa",
+  "short": "DPA",
+  "name": "Workshop on Declarative Program Analysis",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/DPA_atlas",
+  "site": "https://atlas-science.github.io/DPA_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "July 18, 2018",
+   "place": "Amsterdam, Netherlands",
+   "web": "https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers",
+   "programme": true,
+   "host": "ecoop"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "June 23, 2019",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://pldi19.sigplan.org/home/dpa-2019",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:max-schafer-dblpjbxfae",
+   "name": "Max Schäfer",
+   "aliases": [],
+   "dblp": [
+    "91/504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:neville-grech-dblpgcxjbbg",
+   "name": "Neville Grech",
+   "aliases": [],
+   "dblp": [
+    "62/9116"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:magnus-madsen-dblpedxbaaic",
+   "name": "Magnus Madsen",
+   "aliases": [],
+   "dblp": [
+    "43/10082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manuel-v-hermenegildo-dblphxmanuelvhermenegildo",
+   "name": "Manuel V. Hermenegildo",
+   "aliases": [],
+   "dblp": [
+    "h/ManuelVHermenegildo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christoph-reichenbach-dblpjixefch",
+   "name": "Christoph Reichenbach",
+   "aliases": [],
+   "dblp": [
+    "98/4527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabor-bergmann-dblphgxehcg",
+   "name": "Gábor Bergmann",
+   "aliases": [],
+   "dblp": [
+    "76/4726"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:markus-voelter-dblphdxheb",
+   "name": "Markus Voelter",
+   "aliases": [],
+   "dblp": [
+    "73/741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-arntzenius-dblpbiexiddj",
+   "name": "Michael Arntzenius",
+   "aliases": [],
+   "dblp": [
+    "184/8339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mistral-contrastin-dblpbhdxihhe",
+   "name": "Mistral Contrastin",
+   "aliases": [],
+   "dblp": [
+    "173/8774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mukund-raghothaman-dblpadxbafei",
+   "name": "Mukund Raghothaman",
+   "aliases": [],
+   "dblp": [
+    "03/10548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pavle-subotic-dblpbcexijha",
+   "name": "Pavle Subotic",
+   "aliases": [],
+   "dblp": [
+    "124/8970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rei-thiessen-dblpcabxeiff",
+   "name": "Rei Thiessen",
+   "aliases": [],
+   "dblp": [
+    "201/4855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sandeep-dasgupta-dblpfgxbbeji",
+   "name": "Sandeep Dasgupta",
+   "aliases": [],
+   "dblp": [
+    "56/11498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sebastian-erdweg-dblpgjxjbha",
+   "name": "Sebastian Erdweg",
+   "aliases": [],
+   "dblp": [
+    "69/9170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tamas-szabo-dblpffxgjgi",
+   "name": "Tamás Szabó",
+   "aliases": [],
+   "dblp": [
+    "55/6968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-gilray-dblpbcgxejie",
+   "name": "Thomas Gilray",
+   "aliases": [],
+   "dblp": [
+    "126/4984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vineeth-kashyap-dblpcjxjgji",
+   "name": "Vineeth Kashyap",
+   "aliases": [],
+   "dblp": [
+    "29/9698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yannis-smaragdakis-dblpsxysmaragdakis",
+   "name": "Yannis Smaragdakis",
+   "aliases": [],
+   "dblp": [
+    "s/YSmaragdakis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dpa2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dpa2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:neville-grech-dblpgcxjbbg",
+     "as_printed": "Neville Grech",
+     "role": "organizer"
+    },
+    {
+     "id": "name:magnus-madsen-dblpedxbaaic",
+     "as_printed": "Magnus Madsen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:max-schafer-dblpjbxfae",
+     "as_printed": "Max Schäfer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dpa2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Program Analysis with Flix",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:magnus-madsen-dblpedxbaaic",
+     "as_printed": "Magnus Madsen"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "IncAL - Incrementalizing Lattice-Based Program Analyses",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tamas-szabo-dblpffxgjgi",
+     "as_printed": "Tamás Szabó"
+    },
+    {
+     "id": "name:gabor-bergmann-dblphgxehcg",
+     "as_printed": "Gábor Bergmann"
+    },
+    {
+     "id": "name:sebastian-erdweg-dblpgjxjbha",
+     "as_printed": "Sebastian Erdweg"
+    },
+    {
+     "id": "name:markus-voelter-dblphdxheb",
+     "as_printed": "Markus Voelter"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Simple encoding of lattices in Datalog",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rei-thiessen-dblpcabxeiff",
+     "as_printed": "Rei Thiessen"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "MadMax: Surviving Out-of-Gas Conditions in Ethereum Smart Contracts",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:neville-grech-dblpgcxjbbg",
+     "as_printed": "Neville Grech"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Declarative Static Analysis and Zombies (ok, Soundness)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yannis-smaragdakis-dblpsxysmaragdakis",
+     "as_printed": "Yannis Smaragdakis"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Scalable Logic Defined Static Analysis with Soufflé",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pavle-subotic-dblpbcexijha",
+     "as_printed": "Pavle Subotic"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Horn Clause-based Program Analysis with CiaoPP",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:manuel-v-hermenegildo-dblphxmanuelvhermenegildo",
+     "as_printed": "Manuel V. Hermenegildo"
+    }
+   ]
+  },
+  {
+   "id": "dpa2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "QL + LGTM = Declarative Program Analysis for the Masses",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-schafer-dblpjbxfae",
+     "as_printed": "Max Schäfer"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dpa2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:neville-grech-dblpgcxjbbg",
+     "as_printed": "Neville Grech",
+     "role": "organizer"
+    },
+    {
+     "id": "name:magnus-madsen-dblpedxbaaic",
+     "as_printed": "Magnus Madsen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:max-schafer-dblpjbxfae",
+     "as_printed": "Max Schäfer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:002",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dpa2019:003",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "The K Framework",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sandeep-dasgupta-dblpfgxbbeji",
+     "as_printed": "Sandeep Dasgupta"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:004",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "MetaDL and Beyond: Custom Program Analyses in Datalog",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:christoph-reichenbach-dblpjixefch",
+     "as_printed": "Christoph Reichenbach"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:005",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Datafun: A higher-order functional Datalog",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-arntzenius-dblpbiexiddj",
+     "as_printed": "Michael Arntzenius"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:006",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Fast and Precise Disassembly using Datalog",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vineeth-kashyap-dblpcjxjgji",
+     "as_printed": "Vineeth Kashyap"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:007",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Gigahorse: Thorough Smart Contract Decompilation and Security Analyses",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:neville-grech-dblpgcxjbbg",
+     "as_printed": "Neville Grech"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:008",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Now You See Me, Now You Don't: Querying with Hybrid Temporal Logic",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mistral-contrastin-dblpbhdxihhe",
+     "as_printed": "Mistral Contrastin"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:009",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Assertion-based Guidance of Top-down Horn Clause-based Analysis in CiaoPP",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:manuel-v-hermenegildo-dblphxmanuelvhermenegildo",
+     "as_printed": "Manuel V. Hermenegildo"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:010",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Tunable abstract abstract machines",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-gilray-dblpbcgxejie",
+     "as_printed": "Thomas Gilray"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:011",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Precise Program Reasoning using Probabilistic Methods",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mukund-raghothaman-dblpadxbafei",
+     "as_printed": "Mukund Raghothaman"
+    }
+   ]
+  },
+  {
+   "id": "dpa2019:012",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Variant analysis with QL",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-schafer-dblpjbxfae",
+     "as_printed": "Max Schäfer"
+    }
+   ]
+  }
+ ]
+}

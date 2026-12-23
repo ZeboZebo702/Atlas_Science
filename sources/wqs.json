@@ -1,0 +1,1378 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wqs",
+  "short": "WQS",
+  "name": "Workshop on Quantum Software",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/wqs/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 24, 2024",
+   "place": "Copenhagen, Denmark",
+   "web": "https://pldi24.sigplan.org/home/wqs-2024",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2025,
+   "dates": "June 17, 2025",
+   "place": "Seoul, South Korea",
+   "web": "https://pldi25.sigplan.org/home/wqs-2025",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alessandra-di-pierro-dblppxalessandradipierro",
+   "name": "Alessandra Di Pierro",
+   "aliases": [],
+   "dblp": [
+    "p/AlessandraDiPierro"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicola-assolini-dblpdagxfjff",
+   "name": "Nicola Assolini",
+   "aliases": [],
+   "dblp": [
+    "306/5955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carsten-blank-dblpdacxhhga",
+   "name": "Carsten Blank",
+   "aliases": [],
+   "dblp": [
+    "302/7760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mingsheng-ying-dblpbdxgfcf",
+   "name": "Mingsheng Ying",
+   "aliases": [],
+   "dblp": [
+    "13/6525"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alfons-laarman-dblpafxhjbd",
+   "name": "Alfons Laarman",
+   "aliases": [],
+   "dblp": [
+    "05/7913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lia-yeh-dblpcjcxiagg",
+   "name": "Lia Yeh",
+   "aliases": [],
+   "dblp": [
+    "292/8066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raphael-seidel-dblpdaexefee",
+   "name": "Raphael Seidel",
+   "aliases": [],
+   "dblp": [
+    "304/4544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:razin-a-shaikh-dblpcdexdgii",
+   "name": "Razin A. Shaikh",
+   "aliases": [],
+   "dblp": [
+    "234/3688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adenilton-j-da-silva-dblpadxighc",
+   "name": "Adenilton J. da Silva",
+   "aliases": [],
+   "dblp": [
+    "03/8672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alejandro-villoria-dblpdfjxbehb",
+   "name": "Alejandro Villoria",
+   "aliases": [],
+   "dblp": [
+    "359/1471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aleks-kissinger-dblphcxhcga",
+   "name": "Aleks Kissinger",
+   "aliases": [],
+   "dblp": [
+    "72/7260"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-koziell-pipe-dblpechxjgid",
+   "name": "Alexander Koziell-Pipe",
+   "aliases": [],
+   "dblp": [
+    "427/9683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amr-sabry-dblpgfxgjde",
+   "name": "Amr Sabry",
+   "aliases": [],
+   "dblp": [
+    "65/6934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrea-pasquale",
+   "name": "Andrea Pasquale",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bettina-heim-dblpicxiadd",
+   "name": "Bettina Heim",
+   "aliases": [],
+   "dblp": [
+    "82/8033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carlos-a-batista-dblpdgcxiabc",
+   "name": "Carlos A. Batista",
+   "aliases": [],
+   "dblp": [
+    "362/8012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:connor-lenihan-dblpdiixdehj",
+   "name": "Connor Lenihan",
+   "aliases": [],
+   "dblp": [
+    "388/3479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:damian-rovara-dblpdhixgffb",
+   "name": "Damian Rovara",
+   "aliases": [],
+   "dblp": [
+    "378/6551"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-liu-dblpecxghig",
+   "name": "David Liu",
+   "aliases": [],
+   "dblp": [
+    "42/6786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:edoardo-pedicillo-dblpdfhxagag",
+   "name": "Edoardo Pedicillo",
+   "aliases": [],
+   "dblp": [
+    "357/0606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fang-yi-lo-dblpceexejeg",
+   "name": "Fang-Yi Lo",
+   "aliases": [],
+   "dblp": [
+    "244/4946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabriel-joseph-pontolillo-dblpdcexafdb",
+   "name": "Gabriel Joseph Pontolillo",
+   "aliases": [],
+   "dblp": [
+    "324/0531"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-booth",
+   "name": "George Booth",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haoyuan-zhang-dblpbfixehbd",
+   "name": "Haoyuan Zhang",
+   "aliases": [],
+   "dblp": [
+    "158/4713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haytham-mcdowall-rose",
+   "name": "Haytham McDowall-Rose",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:henning-basold-dblpbedxhehe",
+   "name": "Henning Basold",
+   "aliases": [],
+   "dblp": [
+    "143/7474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:isabella-mastroeni-dblpcfxfjee",
+   "name": "Isabella Mastroeni",
+   "aliases": [],
+   "dblp": [
+    "25/5944"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:israel-f-araujo-dblpchbxicab",
+   "name": "Israel F. Araujo",
+   "aliases": [],
+   "dblp": [
+    "271/8201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jianjun-zhao-dblphbxgjeiyb",
+   "name": "Jianjun Zhao",
+   "aliases": [],
+   "dblp": [
+    "71/6948-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jingyi-mei-dblpcidxfche",
+   "name": "Jingyi Mei",
+   "aliases": [],
+   "dblp": [
+    "283/5274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jose-a-de-carvalho-dblpdiixdccd",
+   "name": "José A. de Carvalho",
+   "aliases": [],
+   "dblp": [
+    "388/3223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:junjie-luo",
+   "name": "Junjie Luo",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leanghok-hour-dblpdgjxaiga",
+   "name": "Leanghok Hour",
+   "aliases": [],
+   "dblp": [
+    "369/0860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:li-zhou-dblpfexeaybd",
+   "name": "Li Zhou",
+   "aliases": [],
+   "dblp": [
+    "54/40-13"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lukas-burgholzer-dblpcebxedfc",
+   "name": "Lukas Burgholzer",
+   "aliases": [],
+   "dblp": [
+    "241/4352"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manfred-hauswirth-dblphxmanfredhauswirth",
+   "name": "Manfred Hauswirth",
+   "aliases": [],
+   "dblp": [
+    "h/ManfredHauswirth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-elsman-dblpjhxcagb",
+   "name": "Martin Elsman",
+   "aliases": [],
+   "dblp": [
+    "97/2061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matic-petric-dblpdgixghec",
+   "name": "Matic Petrič",
+   "aliases": [],
+   "dblp": [
+    "368/6742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohammad-reza-mousavi-dblpmxmohammadrezamousavi",
+   "name": "Mohammad Reza Mousavi",
+   "aliases": [],
+   "dblp": [
+    "m/MohammadRezaMousavi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:myeongseong-go-dblpdgixghfj",
+   "name": "Myeongseong Go",
+   "aliases": [],
+   "dblp": [
+    "368/6759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathan-shammah-dblpchexdajh",
+   "name": "Nathan Shammah",
+   "aliases": [],
+   "dblp": [
+    "274/3097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nengkun-yu-dblpjdxjici",
+   "name": "Nengkun Yu",
+   "aliases": [],
+   "dblp": [
+    "93/9828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:niklas-steinmann-dblpdgixghga",
+   "name": "Niklas Steinmann",
+   "aliases": [],
+   "dblp": [
+    "368/6760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikolay-tcholtchev-dblpibxhfjb",
+   "name": "Nikolay Tcholtchev",
+   "aliases": [],
+   "dblp": [
+    "81/7591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nils-quetschlich-dblpbicxbagf",
+   "name": "Nils Quetschlich",
+   "aliases": [],
+   "dblp": [
+    "182/1065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pawel-sobocinski-dblpegxgaj",
+   "name": "Pawel Sobocinski",
+   "aliases": [],
+   "dblp": [
+    "46/609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qifan-huang-dblpdabxijdb",
+   "name": "Qifan Huang",
+   "aliases": [],
+   "dblp": [
+    "301/8931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rene-zander-dblpdgixgija",
+   "name": "René Zander",
+   "aliases": [],
+   "dblp": [
+    "368/6890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-wille-dblpjixbhee",
+   "name": "Robert Wille",
+   "aliases": [],
+   "dblp": [
+    "98/1744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samson-abramsky-dblpaxsamsonabramsky",
+   "name": "Samson Abramsky",
+   "aliases": [],
+   "dblp": [
+    "a/SamsonAbramsky"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:scott-wesley-dblpcjhxfgae",
+   "name": "Scott Wesley",
+   "aliases": [],
+   "dblp": [
+    "297/5604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sinan-pehlivanoglu-dblpcjjxfijc",
+   "name": "Sinan Pehlivanoglu",
+   "aliases": [],
+   "dblp": [
+    "299/5892"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-carrazza-dblpbehxibaf",
+   "name": "Stefano Carrazza",
+   "aliases": [],
+   "dblp": [
+    "147/8105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-gogioso-dblpbegxahaf",
+   "name": "Stefano Gogioso",
+   "aliases": [],
+   "dblp": [
+    "146/0705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tiago-m-l-de-veras-dblpcbhxbgbj",
+   "name": "Tiago M. L. de Veras",
+   "aliases": [],
+   "dblp": [
+    "217/1619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wang-fang-dblpeaaxhgdgyb",
+   "name": "Wang Fang",
+   "aliases": [],
+   "dblp": [
+    "400/7636-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yo-ga-chen-dblpdjbxcbca",
+   "name": "Yo-Ga Chen",
+   "aliases": [],
+   "dblp": [
+    "391/2120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:youngsun-han-dblpghxedag",
+   "name": "Youngsun Han",
+   "aliases": [],
+   "dblp": [
+    "67/4306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yu-fang-chen-dblphgxbiif",
+   "name": "Yu-Fang Chen",
+   "aliases": [],
+   "dblp": [
+    "76/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yunong-shi-dblpcdgxfjac",
+   "name": "Yunong Shi",
+   "aliases": [],
+   "dblp": [
+    "236/5902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wqs2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wqs2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alessandra-di-pierro-dblppxalessandradipierro",
+     "as_printed": "Alessandra Di Pierro",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mingsheng-ying-dblpbdxgfcf",
+     "as_printed": "Mingsheng Ying",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicola-assolini-dblpdagxfjff",
+     "as_printed": "Nicola Assolini",
+     "role": "organizer"
+    },
+    {
+     "id": "name:carsten-blank-dblpdacxhhga",
+     "as_printed": "Carsten Blank",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wqs2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "From ZX to first order logic: a survey of string diagrammatic calculi",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pawel-sobocinski-dblpegxgaj",
+     "as_printed": "Pawel Sobocinski"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Fock, the rules (... or how to ZX-calculus for continuous variable quantum computation)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:razin-a-shaikh-dblpcdexdgii",
+     "as_printed": "Razin A. Shaikh"
+    },
+    {
+     "id": "name:lia-yeh-dblpcjcxiagg",
+     "as_printed": "Lia Yeh"
+    },
+    {
+     "id": "name:stefano-gogioso-dblpbegxahaf",
+     "as_printed": "Stefano Gogioso"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Quantum application development for multi-processor systems using CUDA-Q",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bettina-heim-dblpicxiadd",
+     "as_printed": "Bettina Heim"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Supporting End-Users in Realizing Quantum Computing Applications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:damian-rovara-dblpdhixgffb",
+     "as_printed": "Damian Rovara"
+    },
+    {
+     "id": "name:nils-quetschlich-dblpbicxbagf",
+     "as_printed": "Nils Quetschlich"
+    },
+    {
+     "id": "name:lukas-burgholzer-dblpcebxedfc",
+     "as_printed": "Lukas Burgholzer"
+    },
+    {
+     "id": "name:robert-wille-dblpjixbhee",
+     "as_printed": "Robert Wille"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Dataflow-Based Optimization for QIR Programs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:junjie-luo",
+     "as_printed": "Junjie Luo"
+    },
+    {
+     "id": "name:haoyuan-zhang-dblpbfixehbd",
+     "as_printed": "Haoyuan Zhang"
+    },
+    {
+     "id": "name:jianjun-zhao-dblphbxgjeiyb",
+     "as_printed": "Jianjun Zhao"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Towards an open-source framework to perform quantum calibration and characterization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrea-pasquale",
+     "as_printed": "Andrea Pasquale"
+    },
+    {
+     "id": "name:edoardo-pedicillo-dblpdfhxagag",
+     "as_printed": "Edoardo Pedicillo"
+    },
+    {
+     "id": "name:stefano-carrazza-dblpbehxibaf",
+     "as_printed": "Stefano Carrazza"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Quantum program analysis: Verification and Testing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nengkun-yu-dblpjdxjici",
+     "as_printed": "Nengkun Yu"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:010",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "A Static Analysis for High-Level Quantum Programming Languages",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nicola-assolini-dblpdagxfjff",
+     "as_printed": "Nicola Assolini"
+    },
+    {
+     "id": "name:alessandra-di-pierro-dblppxalessandradipierro",
+     "as_printed": "Alessandra Di Pierro"
+    },
+    {
+     "id": "name:isabella-mastroeni-dblpcfxfjee",
+     "as_printed": "Isabella Mastroeni"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:011",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Efficient Formal Verification of Quantum Error Correcting Programs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:qifan-huang-dblpdabxijdb",
+     "as_printed": "Qifan Huang"
+    },
+    {
+     "id": "name:li-zhou-dblpfexeaybd",
+     "as_printed": "Li Zhou"
+    },
+    {
+     "id": "name:wang-fang-dblpeaaxhgdgyb",
+     "as_printed": "Wang Fang"
+    },
+    {
+     "id": "name:mingsheng-ying-dblpbdxgfcf",
+     "as_printed": "Mingsheng Ying"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:012",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Verifying Quantum Circuits in GAP",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:scott-wesley-dblpcjhxfgae",
+     "as_printed": "Scott Wesley"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:013",
+   "edition": 1,
+   "year": 2024,
+   "kind": "keynote",
+   "title": "Mitiq, a toolbox for quantum error mitigation and error suppression",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nathan-shammah-dblpchexdajh",
+     "as_printed": "Nathan Shammah"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:014",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Quantum Backtracking in Qrisp Applied to Sudoku Problems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:raphael-seidel-dblpdaexefee",
+     "as_printed": "Raphael Seidel"
+    },
+    {
+     "id": "name:rene-zander-dblpdgixgija",
+     "as_printed": "René Zander"
+    },
+    {
+     "id": "name:matic-petric-dblpdgixghec",
+     "as_printed": "Matic Petrič"
+    },
+    {
+     "id": "name:niklas-steinmann-dblpdgixghga",
+     "as_printed": "Niklas Steinmann"
+    },
+    {
+     "id": "name:david-liu-dblpecxghig",
+     "as_printed": "David Liu"
+    },
+    {
+     "id": "name:nikolay-tcholtchev-dblpibxhfjb",
+     "as_printed": "Nikolay Tcholtchev"
+    },
+    {
+     "id": "name:manfred-hauswirth-dblphxmanfredhauswirth",
+     "as_printed": "Manfred Hauswirth"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:015",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Classical Shadows for Property-Based Testing of Quantum Programs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gabriel-joseph-pontolillo-dblpdcexafdb",
+     "as_printed": "Gabriel Joseph Pontolillo"
+    },
+    {
+     "id": "name:connor-lenihan-dblpdiixdehj",
+     "as_printed": "Connor Lenihan"
+    },
+    {
+     "id": "name:mohammad-reza-mousavi-dblpmxmohammadrezamousavi",
+     "as_printed": "Mohammad Reza Mousavi"
+    },
+    {
+     "id": "name:george-booth",
+     "as_printed": "George Booth"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:016",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Hybrid Quantum-Classical Machine Learning with String Diagrams",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexander-koziell-pipe-dblpechxjgid",
+     "as_printed": "Alexander Koziell-Pipe"
+    },
+    {
+     "id": "name:aleks-kissinger-dblphcxhcga",
+     "as_printed": "Aleks Kissinger"
+    }
+   ]
+  },
+  {
+   "id": "wqs2024:017",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Classical Simulation of Quantum Circuits with Partial Interference Effects",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sinan-pehlivanoglu-dblpcjjxfijc",
+     "as_printed": "Sinan Pehlivanoglu"
+    },
+    {
+     "id": "name:amr-sabry-dblpgfxgjde",
+     "as_printed": "Amr Sabry"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:000",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wqs2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:carsten-blank-dblpdacxhhga",
+     "as_printed": "Carsten Blank",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alessandra-di-pierro-dblppxalessandradipierro",
+     "as_printed": "Alessandra Di Pierro",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mingsheng-ying-dblpbdxgfcf",
+     "as_printed": "Mingsheng Ying",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicola-assolini-dblpdagxfjff",
+     "as_printed": "Nicola Assolini",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wqs2025:003",
+   "edition": 2,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "The quantum monad: structuring quantum advantage",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:samson-abramsky-dblpaxsamsonabramsky",
+     "as_printed": "Samson Abramsky"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:004",
+   "edition": 2,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "Breaking Good: Quantum Abstractions in the Wild - From High-Level Applications to Hardware-Adaptive Compilation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yunong-shi-dblpcdgxfjac",
+     "as_printed": "Yunong Shi"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:005",
+   "edition": 2,
+   "year": 2025,
+   "kind": "keynote",
+   "title": "Scalable Quantum Compilation With Jasp",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:raphael-seidel-dblpdaexefee",
+     "as_printed": "Raphael Seidel"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:006",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Tucker iterative quantum state preparation and Q-Alchemy SaaS",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:carsten-blank-dblpdacxhhga",
+     "as_printed": "Carsten Blank"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:007",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "From Fermions to Qubits: A ZX-Calculus Perspective",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:haytham-mcdowall-rose",
+     "as_printed": "Haytham McDowall-Rose"
+    },
+    {
+     "id": "name:razin-a-shaikh-dblpcdexdgii",
+     "as_printed": "Razin A. Shaikh"
+    },
+    {
+     "id": "name:lia-yeh-dblpcjcxiagg",
+     "as_printed": "Lia Yeh"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:008",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "A Semantics for Quantum Loops",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nicola-assolini-dblpdagxfjff",
+     "as_printed": "Nicola Assolini"
+    },
+    {
+     "id": "name:alessandra-di-pierro-dblppxalessandradipierro",
+     "as_printed": "Alessandra Di Pierro"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:009",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Deriving a Kronecker-Free Functional Quantum Simulator",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-elsman-dblpjhxcagb",
+     "as_printed": "Martin Elsman"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:010",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Quantum Circuit Compilation with #SAT",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jingyi-mei-dblpcidxfche",
+     "as_printed": "Jingyi Mei"
+    },
+    {
+     "id": "name:alfons-laarman-dblpafxhjbd",
+     "as_printed": "Alfons Laarman"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:011",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Optimization and Synthesis of Quantum Circuits with Global Gates",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alejandro-villoria-dblpdfjxbehb",
+     "as_printed": "Alejandro Villoria"
+    },
+    {
+     "id": "name:henning-basold-dblpbedxhehe",
+     "as_printed": "Henning Basold"
+    },
+    {
+     "id": "name:alfons-laarman-dblpafxhjbd",
+     "as_printed": "Alfons Laarman"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:012",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Quantum Multiplexer Simplification for State Preparation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jose-a-de-carvalho-dblpdiixdccd",
+     "as_printed": "José A. de Carvalho"
+    },
+    {
+     "id": "name:carlos-a-batista-dblpdgcxiabc",
+     "as_printed": "Carlos A. Batista"
+    },
+    {
+     "id": "name:tiago-m-l-de-veras-dblpcbhxbgbj",
+     "as_printed": "Tiago M. L. de Veras"
+    },
+    {
+     "id": "name:israel-f-araujo-dblpchbxicab",
+     "as_printed": "Israel F. Araujo"
+    },
+    {
+     "id": "name:adenilton-j-da-silva-dblpadxighc",
+     "as_printed": "Adenilton J. da Silva"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:013",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Automating Quantum Hoare Logic with Automata (Work-In-Progress)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fang-yi-lo-dblpceexejeg",
+     "as_printed": "Fang-Yi Lo"
+    },
+    {
+     "id": "name:yo-ga-chen-dblpdjbxcbca",
+     "as_printed": "Yo-Ga Chen"
+    },
+    {
+     "id": "name:yu-fang-chen-dblphgxbiif",
+     "as_printed": "Yu-Fang Chen"
+    }
+   ]
+  },
+  {
+   "id": "wqs2025:014",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Noise-Aware Calibration-Based Adaptive Gate Folding for Linear Zero-Noise Extrapolation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:leanghok-hour-dblpdgjxaiga",
+     "as_printed": "Leanghok Hour"
+    },
+    {
+     "id": "name:myeongseong-go-dblpdgixghfj",
+     "as_printed": "Myeongseong Go"
+    },
+    {
+     "id": "name:youngsun-han-dblpghxedag",
+     "as_printed": "Youngsun Han"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ctsta",
+  "short": "CTSTA",
+  "name": "Workshop on Compiler Techniques for Sparse Tensor Algebra",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/ctsta/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "June 18, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://pldi23.sigplan.org/home/ctsta-2023",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+   "name": "Fredrik Kjolstad",
+   "aliases": [],
+   "dblp": [
+    "60/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saman-amarasinghe-dblpebaxbefa",
+   "name": "Saman Amarasinghe",
+   "aliases": [],
+   "dblp": [
+    "410/1450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aart-bik-dblphgxffci",
+   "name": "Aart Bik",
+   "aliases": [],
+   "dblp": [
+    "76/5528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amir-shaikhha-dblpbedxgbig",
+   "name": "Amir Shaikhha",
+   "aliases": [],
+   "dblp": [
+    "143/6186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gokcen-kestor-dblpjbxjgjb",
+   "name": "Gokcen Kestor",
+   "aliases": [],
+   "dblp": [
+    "91/9691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jaeyeon-won-dblpbjjxcidd",
+   "name": "Jaeyeon Won",
+   "aliases": [],
+   "dblp": [
+    "199/2833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kirshanthan-sundararajah-dblpbjixceja",
+   "name": "Kirshanthan Sundararajah",
+   "aliases": [],
+   "dblp": [
+    "198/2490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mary-hall-dblphxmarywhall",
+   "name": "Mary Hall",
+   "aliases": [],
+   "dblp": [
+    "h/MaryWHall"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maryam-mehri-dehnavi-dblpbdcxiijb",
+   "name": "Maryam Mehri Dehnavi",
+   "aliases": [],
+   "dblp": [
+    "132/8891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michelle-strout-dblpagxcj",
+   "name": "Michelle Strout",
+   "aliases": [],
+   "dblp": [
+    "06/29"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nandeeka-nayak-dblpcjixifhg",
+   "name": "Nandeeka Nayak",
+   "aliases": [],
+   "dblp": [
+    "298/8576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:olivia-hsu-dblpcjixdffh",
+   "name": "Olivia Hsu",
+   "aliases": [],
+   "dblp": [
+    "298/3557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peiming-liu-dblpcdixfeaf",
+   "name": "Peiming Liu",
+   "aliases": [],
+   "dblp": [
+    "238/5405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raghavendra-kanakagiri-dblpceixgech",
+   "name": "Raghavendra Kanakagiri",
+   "aliases": [],
+   "dblp": [
+    "248/6427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shiwei-liu",
+   "name": "Shiwei Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zihao-ye-dblpbcgxafahyb",
+   "name": "Zihao Ye",
+   "aliases": [],
+   "dblp": [
+    "126/0507-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ctsta2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ctsta2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michelle-strout-dblpagxcj",
+     "as_printed": "Michelle Strout",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ctsta2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Software and Hardware for Sparse ML",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Integrating Data Layout into Compilers and Code Generators",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mary-hall-dblphxmarywhall",
+     "as_printed": "Mary Hall"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Tackling the challenges of high-performance graph analytics at compiler level",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gokcen-kestor-dblpjbxjgjb",
+     "as_printed": "Gokcen Kestor"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:006",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Challenges and Opportunities for Sparse Compilers in LLM",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zihao-ye-dblpbcgxafahyb",
+     "as_printed": "Zihao Ye"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:007",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "The Sparse Abstract Machine",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:olivia-hsu-dblpcjixdffh",
+     "as_printed": "Olivia Hsu"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:008",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nandeeka-nayak-dblpcjixifhg",
+     "as_printed": "Nandeeka Nayak"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:009",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Accelerating Sparse Matrix Computations with Code Specialization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:maryam-mehri-dehnavi-dblpbdcxiijb",
+     "as_printed": "Maryam Mehri Dehnavi"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:010",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "A General Distributed Framework for Contraction of a Sparse Tensor with a Tensor Network",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:raghavendra-kanakagiri-dblpceixgech",
+     "as_printed": "Raghavendra Kanakagiri"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:011",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Automatic Differentiation for Sparse Tensors",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amir-shaikhha-dblpbedxgbig",
+     "as_printed": "Amir Shaikhha"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:012",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Compiler Support for Structured Data",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:013",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Learning workload-aware cost model for sparse tensor program",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jaeyeon-won-dblpbjjxcidd",
+     "as_printed": "Jaeyeon Won"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:014",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Autoscheduling for Sparse Tensor Contraction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kirshanthan-sundararajah-dblpbjixceja",
+     "as_printed": "Kirshanthan Sundararajah"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:015",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Fantastic Sparse Masks and Where to Find Them",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shiwei-liu",
+     "as_printed": "Shiwei Liu"
+    }
+   ]
+  },
+  {
+   "id": "ctsta2023:016",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Moving the MLIR Sparse Compilation Pipeline into Production",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:aart-bik-dblphgxffci",
+     "as_printed": "Aart Bik"
+    },
+    {
+     "id": "name:peiming-liu-dblpcdixfeaf",
+     "as_printed": "Peiming Liu"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3872 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "plmw",
+  "short": "PLMW",
+  "name": "Programming Languages Mentoring Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLMW_atlas",
+  "site": "https://atlas-science.github.io/PLMW_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "June 14, 2016",
+   "place": "Santa Barbara, CA, USA",
+   "web": "https://pldi16.sigplan.org/track/PLMW-PLDI-2016",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2017,
+   "dates": "June 18, 2017",
+   "place": "Barcelona, Spain",
+   "web": "https://pldi17.sigplan.org/track/PLMW-PLDI-2017",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 3,
+   "year": 2018,
+   "dates": "June 19, 2018",
+   "place": "Philadelphia, PA, USA",
+   "web": "https://pldi18.sigplan.org/track/PLMW-PLDI-2018",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 4,
+   "year": 2019,
+   "dates": "June 23, 2019",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://pldi19.sigplan.org/home/PLMW-PLDI-2019",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 5,
+   "year": 2020,
+   "dates": "June 15-16, 2020",
+   "place": "London, UK (held online)",
+   "web": "https://pldi20.sigplan.org/home/PLMW-PLDI-2020",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 6,
+   "year": 2021,
+   "dates": "June 21-22, 2021",
+   "place": "Montreal, Canada (held online)",
+   "web": "https://pldi21.sigplan.org/home/PLMW-PLDI-2021",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 7,
+   "year": 2022,
+   "dates": "June 13-14, 2022",
+   "place": "San Diego, CA, USA",
+   "web": "https://pldi22.sigplan.org/track/PLMW-PLDI-2022",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 8,
+   "year": 2023,
+   "dates": "June 18, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://pldi23.sigplan.org/home/PLMW-PLDI-2023",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 9,
+   "year": 2024,
+   "dates": "June 24-25, 2024",
+   "place": "Copenhagen, Denmark",
+   "web": "https://pldi24.sigplan.org/track/PLMW-PLDI-2024",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 10,
+   "year": 2025,
+   "dates": "June 17, 2025",
+   "place": "Seoul, South Korea",
+   "web": "https://pldi25.sigplan.org/home/PLMW-pldi-2025",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 11,
+   "year": 2026,
+   "dates": "June 16, 2026",
+   "place": "Boulder, CO, USA",
+   "web": "https://pldi26.sigplan.org/home/PLMW-PLDI-2026",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+   "name": "Kathryn S. McKinley",
+   "aliases": [],
+   "dblp": [
+    "m/KSMcKinley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-carbin-dblpahxdbbj",
+   "name": "Michael Carbin",
+   "aliases": [],
+   "dblp": [
+    "07/3119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:milind-kulkarni-dblpehxbaad",
+   "name": "Milind Kulkarni",
+   "aliases": [],
+   "dblp": [
+    "47/1003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:is-l-dillig-dblpifxdgii",
+   "name": "Işıl Dillig",
+   "aliases": [
+    "Isil Dillig"
+   ],
+   "dblp": [
+    "85/3688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-wiedermann-dblpeexbabj",
+   "name": "Ben Wiedermann",
+   "aliases": [],
+   "dblp": [
+    "44/1019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jean-yang-dblpcjxbjjayb",
+   "name": "Jean Yang",
+   "aliases": [],
+   "dblp": [
+    "29/1990-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mary-w-hall-dblphxmarywhall",
+   "name": "Mary W. Hall",
+   "aliases": [
+    "Mary Hall"
+   ],
+   "dblp": [
+    "h/MaryWHall"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nadia-polikarpova-dblpbdxheij",
+   "name": "Nadia Polikarpova",
+   "aliases": [],
+   "dblp": [
+    "13/7489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:umang-mathur-dblpbdhxhidf",
+   "name": "Umang Mathur",
+   "aliases": [],
+   "dblp": [
+    "137/7835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adrian-sampson-dblpcfxebgb",
+   "name": "Adrian Sampson",
+   "aliases": [],
+   "dblp": [
+    "25/4161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anitha-gollamudi-dblpbihxjhgb",
+   "name": "Anitha Gollamudi",
+   "aliases": [],
+   "dblp": [
+    "187/9761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hila-peleg-dblpbdaxjjde",
+   "name": "Hila Peleg",
+   "aliases": [],
+   "dblp": [
+    "130/9934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-mars-dblpeixghjg",
+   "name": "Jason Mars",
+   "aliases": [],
+   "dblp": [
+    "48/6796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:limin-jia-dblpijxbgbyb",
+   "name": "Limin Jia",
+   "aliases": [],
+   "dblp": [
+    "89/161-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ranjit-jhala-dblpehxecee",
+   "name": "Ranjit Jhala",
+   "aliases": [],
+   "dblp": [
+    "47/4244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-chong-dblpbdxchje",
+   "name": "Stephen Chong",
+   "aliases": [],
+   "dblp": [
+    "13/2794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sukyoung-ryu-dblpadxchga",
+   "name": "Sukyoung Ryu",
+   "aliases": [],
+   "dblp": [
+    "03/2760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tamara-rezk-dblpecxghaf",
+   "name": "Tamara Rezk",
+   "aliases": [],
+   "dblp": [
+    "42/6705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adam-chlipala-dblpfcxhjg",
+   "name": "Adam Chlipala",
+   "aliases": [],
+   "dblp": [
+    "52/796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alastair-f-donaldson-dblpbbxfjdd",
+   "name": "Alastair F. Donaldson",
+   "aliases": [],
+   "dblp": [
+    "11/5933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-aiken-dblpaxaaiken",
+   "name": "Alex Aiken",
+   "aliases": [],
+   "dblp": [
+    "a/AAiken"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexa-vanhattum-dblpcghxchcc",
+   "name": "Alexa VanHattum",
+   "aliases": [],
+   "dblp": [
+    "267/2722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alvin-cheung-dblpbgxejbf",
+   "name": "Alvin Cheung",
+   "aliases": [],
+   "dblp": [
+    "16/4915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amal-ahmed-dblpaxamalahmed",
+   "name": "Amal Ahmed",
+   "aliases": [],
+   "dblp": [
+    "a/AmalAhmed"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-c-myers-dblpmxandrewcmyers",
+   "name": "Andrew C. Myers",
+   "aliases": [],
+   "dblp": [
+    "m/AndrewCMyers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:armando-solar-lezama-dblpjfxgjbj",
+   "name": "Armando Solar-Lezama",
+   "aliases": [],
+   "dblp": [
+    "95/6919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cindy-rubio-gonzalez-dblpgjxejf",
+   "name": "Cindy Rubio-González",
+   "aliases": [],
+   "dblp": [
+    "69/495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deian-stefan-dblpjbxgbbi",
+   "name": "Deian Stefan",
+   "aliases": [],
+   "dblp": [
+    "91/6118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:devin-coughlin-dblpbjxhcej",
+   "name": "Devin Coughlin",
+   "aliases": [],
+   "dblp": [
+    "19/7249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emery-d-berger-dblpjixeeih",
+   "name": "Emery D. Berger",
+   "aliases": [],
+   "dblp": [
+    "98/4487"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+   "name": "Fredrik Kjolstad",
+   "aliases": [],
+   "dblp": [
+    "60/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jingbo-wang",
+   "name": "Jingbo Wang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kathleen-fisher-dblpidxfjig",
+   "name": "Kathleen Fisher",
+   "aliases": [],
+   "dblp": [
+    "83/5986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-c-rinard-dblprxmartincrinard",
+   "name": "Martin C. Rinard",
+   "aliases": [],
+   "dblp": [
+    "r/MartinCRinard"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-might-dblpfhxcbci",
+   "name": "Matthew Might",
+   "aliases": [],
+   "dblp": [
+    "57/2128"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthias-felleisen-dblpfxmfelleisen",
+   "name": "Matthias Felleisen",
+   "aliases": [],
+   "dblp": [
+    "f/MFelleisen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-hicks-dblphxmichaelwhicks",
+   "name": "Michael Hicks",
+   "aliases": [],
+   "dblp": [
+    "h/MichaelWHicks"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michelle-mills-strout-dblpagxcj",
+   "name": "Michelle Mills Strout",
+   "aliases": [],
+   "dblp": [
+    "06/29"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:milijana-surbatovich-dblpbjixdddc",
+   "name": "Milijana Surbatovich",
+   "aliases": [],
+   "dblp": [
+    "198/3332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-muller-dblpmxpmullerb",
+   "name": "Peter Müller",
+   "aliases": [],
+   "dblp": [
+    "m/PMuller1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rachit-nigam-dblpcaaxfdgc",
+   "name": "Rachit Nigam",
+   "aliases": [],
+   "dblp": [
+    "200/5362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roopsha-samanta-dblphixheef",
+   "name": "Roopsha Samanta",
+   "aliases": [],
+   "dblp": [
+    "78/7445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sarah-e-chasins-dblphgxbadcc",
+   "name": "Sarah E. Chasins",
+   "aliases": [],
+   "dblp": [
+    "76/10322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-n-freund-dblpjdxcagf",
+   "name": "Stephen N. Freund",
+   "aliases": [],
+   "dblp": [
+    "93/2065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-reps-dblprxtwreps",
+   "name": "Thomas Reps",
+   "aliases": [],
+   "dblp": [
+    "r/TWReps"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zachary-tatlock-dblpcexciii",
+   "name": "Zachary Tatlock",
+   "aliases": [],
+   "dblp": [
+    "24/2888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:or-e-zikelic-dblpbfaxijgi",
+   "name": "Đorđe Žikelić",
+   "aliases": [],
+   "dblp": [
+    "150/8968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexandra-silva-dblpjcxbdhiyb",
+   "name": "Alexandra Silva",
+   "aliases": [],
+   "dblp": [
+    "92/1378-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreea-costea-dblpbdjxcfda",
+   "name": "Andreea Costea",
+   "aliases": [],
+   "dblp": [
+    "139/2530"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ankush-desai-dblpbjxjigc",
+   "name": "Ankush Desai",
+   "aliases": [],
+   "dblp": [
+    "19/9862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aslan-askarov-dblpcexcbjh",
+   "name": "Aslan Askarov",
+   "aliases": [],
+   "dblp": [
+    "24/2197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aws-albarghouthi-dblpjaxicjf",
+   "name": "Aws Albarghouthi",
+   "aliases": [],
+   "dblp": [
+    "90/8295"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-g-zorn-dblpzxbgzorn",
+   "name": "Benjamin G. Zorn",
+   "aliases": [],
+   "dblp": [
+    "z/BGZorn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bor-yuh-evan-chang-dblpgixgacj",
+   "name": "Bor-Yuh Evan Chang",
+   "aliases": [],
+   "dblp": [
+    "68/6029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brandon-lucia-dblpbixgiab",
+   "name": "Brandon Lucia",
+   "aliases": [],
+   "dblp": [
+    "18/6801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:byron-cook-dblpdgxbbd",
+   "name": "Byron Cook",
+   "aliases": [],
+   "dblp": [
+    "36/113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:calvin-lin-dblpgfxbacg",
+   "name": "Calvin Lin",
+   "aliases": [],
+   "dblp": [
+    "65/1026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:caroline-trippel-dblpbgcxjjjj",
+   "name": "Caroline Trippel",
+   "aliases": [],
+   "dblp": [
+    "162/9999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chandrakana-nandi-dblpbfhxicea",
+   "name": "Chandrakana Nandi",
+   "aliases": [],
+   "dblp": [
+    "157/8240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charles-yuan-dblpdadxbbac",
+   "name": "Charles Yuan",
+   "aliases": [],
+   "dblp": [
+    "303/1102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-casinghino-dblpjbxhhjb",
+   "name": "Chris Casinghino",
+   "aliases": [],
+   "dblp": [
+    "91/7791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-hawblitzel-dblpccxdafd",
+   "name": "Chris Hawblitzel",
+   "aliases": [],
+   "dblp": [
+    "22/3053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:conrad-watt-dblpbgfxciab",
+   "name": "Conrad Watt",
+   "aliases": [],
+   "dblp": [
+    "165/2801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danfeng-zhang-dblpcdxdhbj",
+   "name": "Danfeng Zhang",
+   "aliases": [],
+   "dblp": [
+    "23/3719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-grove-dblpgfxcieg",
+   "name": "David Grove",
+   "aliases": [],
+   "dblp": [
+    "65/2846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-pichardie-dblpdhxghci",
+   "name": "David Pichardie",
+   "aliases": [],
+   "dblp": [
+    "37/6728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-tarditi-dblpjbxgdgf",
+   "name": "David Tarditi",
+   "aliases": [],
+   "dblp": [
+    "91/6365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:deepak-garg-dblpefxghigyb",
+   "name": "Deepak Garg",
+   "aliases": [],
+   "dblp": [
+    "45/6786-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:derek-dreyer-dblpdxderekdreyer",
+   "name": "Derek Dreyer",
+   "aliases": [],
+   "dblp": [
+    "d/DerekDreyer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emma-tosch-dblpcaxjhjj",
+   "name": "Emma Tosch",
+   "aliases": [],
+   "dblp": [
+    "20/9799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eran-yahav-dblpfexfbdd",
+   "name": "Eran Yahav",
+   "aliases": [],
+   "dblp": [
+    "54/5133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ethan-cecchetti-dblpbhhxccef",
+   "name": "Ethan Cecchetti",
+   "aliases": [],
+   "dblp": [
+    "177/2245"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eva-darulova-dblphfxbadcc",
+   "name": "Eva Darulova",
+   "aliases": [],
+   "dblp": [
+    "75/10322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:farnaz-behrang-dblpbdbxeiec",
+   "name": "Farnaz Behrang",
+   "aliases": [],
+   "dblp": [
+    "131/4842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frank-piessens-dblpifxggeh",
+   "name": "Frank Piessens",
+   "aliases": [],
+   "dblp": [
+    "85/6647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fraser-brown-dblpbhhxifja",
+   "name": "Fraser Brown",
+   "aliases": [],
+   "dblp": [
+    "177/8590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gagandeep-singh",
+   "name": "Gagandeep Singh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gilles-barthe-dblpbxgbarthe",
+   "name": "Gilles Barthe",
+   "aliases": [],
+   "dblp": [
+    "b/GBarthe"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hannah-gommerstadt-dblpbhdxjeec",
+   "name": "Hannah Gommerstadt",
+   "aliases": [],
+   "dblp": [
+    "173/9442"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ilya-sergey-dblphhxjhha",
+   "name": "Ilya Sergey",
+   "aliases": [],
+   "dblp": [
+    "77/9770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-bornholt-dblpbecxdcai",
+   "name": "James Bornholt",
+   "aliases": [],
+   "dblp": [
+    "142/3208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jana-hofmann-dblpcegxfgdb",
+   "name": "Jana Hofmann",
+   "aliases": [],
+   "dblp": [
+    "246/5631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeffrey-s-foster-dblpbixcafa",
+   "name": "Jeffrey S. Foster",
+   "aliases": [],
+   "dblp": [
+    "18/2050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jennifer-b-sartor-dblpfdxbih",
+   "name": "Jennifer B. Sartor",
+   "aliases": [],
+   "dblp": [
+    "53/187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jennifer-paykin-dblpdjxjdhg",
+   "name": "Jennifer Paykin",
+   "aliases": [],
+   "dblp": [
+    "39/9376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jens-palsberg-dblppxjpalsberg",
+   "name": "Jens Palsberg",
+   "aliases": [],
+   "dblp": [
+    "p/JPalsberg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-davis-dblphfxchfd",
+   "name": "John Davis",
+   "aliases": [],
+   "dblp": [
+    "75/2753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-regehr-dblprxjohnregehr",
+   "name": "John Regehr",
+   "aliases": [],
+   "dblp": [
+    "r/JohnRegehr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:justin-hsu-dblpdfxbajge",
+   "name": "Justin Hsu",
+   "aliases": [],
+   "dblp": [
+    "35/10964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lindsey-kuper-dblpbdjxcfdj",
+   "name": "Lindsey Kuper",
+   "aliases": [],
+   "dblp": [
+    "139/2539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lingjia-tang-dblpdfxbege",
+   "name": "Lingjia Tang",
+   "aliases": [],
+   "dblp": [
+    "35/1464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lisa-hsu-dblpadxbbchi",
+   "name": "Lisa Hsu",
+   "aliases": [],
+   "dblp": [
+    "03/11278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:loris-d-antoni-dblpifxhha",
+   "name": "Loris D'Antoni",
+   "aliases": [],
+   "dblp": [
+    "85/770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lucas-bang-dblpbdaxbhae",
+   "name": "Lucas Bang",
+   "aliases": [],
+   "dblp": [
+    "130/1704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:madan-musuvathi-dblpjfxgfhi",
+   "name": "Madan Musuvathi",
+   "aliases": [],
+   "dblp": [
+    "95/6578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mae-milano-dblpdcbxageh",
+   "name": "Mae Milano",
+   "aliases": [],
+   "dblp": [
+    "321/0647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manu-sridharan-dblpidxcffj",
+   "name": "Manu Sridharan",
+   "aliases": [],
+   "dblp": [
+    "83/2559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-guarnieri-dblpbbixgeej",
+   "name": "Marco Guarnieri",
+   "aliases": [],
+   "dblp": [
+    "118/6449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-patrignani-dblpebxjhcj",
+   "name": "Marco Patrignani",
+   "aliases": [],
+   "dblp": [
+    "41/9729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-vassena-dblpbifxgchc",
+   "name": "Marco Vassena",
+   "aliases": [],
+   "dblp": [
+    "185/6272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-huschenbett-dblpgdxjgih",
+   "name": "Martin Huschenbett",
+   "aliases": [],
+   "dblp": [
+    "63/9687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:max-willsey-dblpbjexcieg",
+   "name": "Max Willsey",
+   "aliases": [],
+   "dblp": [
+    "194/2846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:md-e-haque-dblpcgexciab",
+   "name": "Md E. Haque",
+   "aliases": [],
+   "dblp": [
+    "264/2801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-greenberg-dblpagxedih",
+   "name": "Michael Greenberg",
+   "aliases": [],
+   "dblp": [
+    "06/4387"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mikhail-barash-dblpggxbbaae",
+   "name": "Mikhail Barash",
+   "aliases": [],
+   "dblp": [
+    "66/11004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nate-foster-dblpbfxdcfd",
+   "name": "Nate Foster",
+   "aliases": [],
+   "dblp": [
+    "15/3253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikhil-swamy-dblpbbxffgi",
+   "name": "Nikhil Swamy",
+   "aliases": [],
+   "dblp": [
+    "11/5568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:niki-vazou-dblpafxbaecj",
+   "name": "Niki Vazou",
+   "aliases": [],
+   "dblp": [
+    "05/10429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ningning-xie-dblpcbhxeheh",
+   "name": "Ningning Xie",
+   "aliases": [],
+   "dblp": [
+    "217/4747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pavel-panchekha-dblpbdcxbhji",
+   "name": "Pavel Panchekha",
+   "aliases": [],
+   "dblp": [
+    "132/1798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-w-o-hearn-dblpoxpeterwohearn",
+   "name": "Peter W. O'Hearn",
+   "aliases": [],
+   "dblp": [
+    "o/PeterWOHearn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philippa-gardner-dblpgxphilippagardner",
+   "name": "Philippa Gardner",
+   "aliases": [],
+   "dblp": [
+    "g/PhilippaGardner"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:qirun-zhang-dblpbixifcd",
+   "name": "Qirun Zhang",
+   "aliases": [],
+   "dblp": [
+    "18/8523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ravi-chugh-dblpfexebie",
+   "name": "Ravi Chugh",
+   "aliases": [],
+   "dblp": [
+    "54/4184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sam-blackshear-dblpigxiaai",
+   "name": "Sam Blackshear",
+   "aliases": [],
+   "dblp": [
+    "86/8008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saman-amarasinghe-dblpebaxbefa",
+   "name": "Saman Amarasinghe",
+   "aliases": [],
+   "dblp": [
+    "410/1450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:santosh-nagarakatte-dblpfhxbhdf",
+   "name": "Santosh Nagarakatte",
+   "aliases": [],
+   "dblp": [
+    "57/1735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sara-achour-dblpbfcxfief",
+   "name": "Sara Achour",
+   "aliases": [],
+   "dblp": [
+    "152/5845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sasa-misailovic-dblpaaxehde",
+   "name": "Sasa Misailovic",
+   "aliases": [],
+   "dblp": [
+    "00/4734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shan-lu-dblpdbxfjbgyb",
+   "name": "Shan Lu",
+   "aliases": [],
+   "dblp": [
+    "31/5916-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shan-shan-huang-dblpeaxdafg",
+   "name": "Shan Shan Huang",
+   "aliases": [],
+   "dblp": [
+    "40/3056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shoaib-kamil-dblpfhxdfcd",
+   "name": "Shoaib Kamil",
+   "aliases": [],
+   "dblp": [
+    "57/3523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:soham-chakraborty-dblpijxgcec",
+   "name": "Soham Chakraborty",
+   "aliases": [],
+   "dblp": [
+    "89/6242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephanie-weirich-dblpwxstephanieweirich",
+   "name": "Stephanie Weirich",
+   "aliases": [],
+   "dblp": [
+    "w/StephanieWeirich"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-m-blackburn-dblpbxstephenmblackburn",
+   "name": "Stephen M. Blackburn",
+   "aliases": [],
+   "dblp": [
+    "b/StephenMBlackburn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steven-holtzen-dblpbjaxifac",
+   "name": "Steven Holtzen",
+   "aliases": [],
+   "dblp": [
+    "190/8502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sunjay-cauligi-dblpcaixhdaj",
+   "name": "Sunjay Cauligi",
+   "aliases": [],
+   "dblp": [
+    "208/7309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:talia-ringer-dblpbihxijgi",
+   "name": "Talia Ringer",
+   "aliases": [],
+   "dblp": [
+    "187/8968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:todd-mytkowicz-dblpajxbchg",
+   "name": "Todd Mytkowicz",
+   "aliases": [],
+   "dblp": [
+    "09/1276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yizhou-zhang-dblpbcaxcheayb",
+   "name": "Yizhou Zhang",
+   "aliases": [],
+   "dblp": [
+    "120/2740-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yulia-startsev-dblpdfjxcdjd",
+   "name": "Yulia Startsev",
+   "aliases": [],
+   "dblp": [
+    "359/2393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ziyang-li-dblpjaxbajdjyc",
+   "name": "Ziyang Li",
+   "aliases": [],
+   "dblp": [
+    "90/10939-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "plmw2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mary-w-hall-dblphxmarywhall",
+     "as_printed": "Mary W. Hall",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ben-wiedermann-dblpeexbabj",
+     "as_printed": "Ben Wiedermann",
+     "role": "organizer"
+    },
+    {
+     "id": "name:md-e-haque-dblpcgexciab",
+     "as_printed": "Md E. Haque",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jason-mars-dblpeixghjg",
+     "as_printed": "Jason Mars",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+     "as_printed": "Kathryn S. McKinley",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "keynote",
+   "title": "Love, Marriage, and Happiness",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:matthias-felleisen-dblpfxmfelleisen",
+     "as_printed": "Matthias Felleisen"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Research is a Social Process",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+     "as_printed": "Kathryn S. McKinley"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Fighting Software Inefficiency Through Automated Bug Detection",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shan-lu-dblpdbxfjbgyb",
+     "as_printed": "Shan Lu"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "The Truth, the Whole Truth, and Nothing but the Truth: A Pragmatic Guide to Assessing Empirical Evaluations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stephen-m-blackburn-dblpbxstephenmblackburn",
+     "as_printed": "Stephen M. Blackburn"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Approximate Computing: it's better than good, it's good enough!",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-carbin-dblpahxdbbj",
+     "as_printed": "Michael Carbin"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Professional Communication",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:matthew-might-dblpfhxcbci",
+     "as_printed": "Matthew Might"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "The Secrets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jason-mars-dblpeixghjg",
+     "as_printed": "Jason Mars"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Getting People to Listen",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mary-w-hall-dblphxmarywhall",
+     "as_printed": "Mary W. Hall"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:011",
+   "edition": 1,
+   "year": 2016,
+   "kind": "panel",
+   "title": "Career Paths",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mary-w-hall-dblphxmarywhall",
+     "as_printed": "Mary W. Hall"
+    },
+    {
+     "id": "name:john-davis-dblphfxchfd",
+     "as_printed": "John Davis"
+    },
+    {
+     "id": "name:shan-shan-huang-dblpeaxdafg",
+     "as_printed": "Shan Shan Huang"
+    },
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:012",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "What's Next for Program Synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:013",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Programming-language Runtime Systems in Datacenters",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lingjia-tang-dblpdfxbege",
+     "as_printed": "Lingjia Tang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:014",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Programming with Estimates",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:james-bornholt-dblpbecxdcai",
+     "as_printed": "James Bornholt"
+    }
+   ]
+  },
+  {
+   "id": "plmw2016:015",
+   "edition": 1,
+   "year": 2016,
+   "kind": "panel",
+   "title": "What I Wish I Knew When I Started Grad School",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ben-wiedermann-dblpeexbabj",
+     "as_printed": "Ben Wiedermann"
+    },
+    {
+     "id": "name:sam-blackshear-dblpigxiaai",
+     "as_printed": "Sam Blackshear"
+    },
+    {
+     "id": "name:alvin-cheung-dblpbgxejbf",
+     "as_printed": "Alvin Cheung"
+    },
+    {
+     "id": "name:ravi-chugh-dblpfexebie",
+     "as_printed": "Ravi Chugh"
+    },
+    {
+     "id": "name:cindy-rubio-gonzalez-dblpgjxejf",
+     "as_printed": "Cindy Rubio-González"
+    },
+    {
+     "id": "name:jean-yang-dblpcjxbjjayb",
+     "as_printed": "Jean Yang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:000",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2017:001",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-carbin-dblpahxdbbj",
+     "as_printed": "Michael Carbin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stephen-chong-dblpbdxchje",
+     "as_printed": "Stephen Chong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:is-l-dillig-dblpifxdgii",
+     "as_printed": "Isil Dillig",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ben-wiedermann-dblpeexbabj",
+     "as_printed": "Ben Wiedermann",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:002",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2017:003",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Hot, Classic, and Unrecognized Problems in Programming Languages",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+     "as_printed": "Kathryn S. McKinley"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:004",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "What is research and how to do it? Thinking globally and acting locally.",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-hicks-dblphxmichaelwhicks",
+     "as_printed": "Michael Hicks"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:005",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Program synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:006",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Preventing Information Flow by Construction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jean-yang-dblpcjxbjjayb",
+     "as_printed": "Jean Yang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:007",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Giving good talks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ben-wiedermann-dblpeexbabj",
+     "as_printed": "Ben Wiedermann"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:008",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Formal methods research: The what, the why and the how",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:roopsha-samanta-dblphixheef",
+     "as_printed": "Roopsha Samanta"
+    }
+   ]
+  },
+  {
+   "id": "plmw2017:009",
+   "edition": 2,
+   "year": 2017,
+   "kind": "panel",
+   "title": "Career paths in Computer Science",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stephen-n-freund-dblpjdxcagf",
+     "as_printed": "Stephen N. Freund"
+    },
+    {
+     "id": "name:martin-huschenbett-dblpgdxjgih",
+     "as_printed": "Martin Huschenbett"
+    },
+    {
+     "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+     "as_printed": "Kathryn S. McKinley"
+    },
+    {
+     "id": "name:roopsha-samanta-dblphixheef",
+     "as_printed": "Roopsha Samanta"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:000",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2018:001",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-carbin-dblpahxdbbj",
+     "as_printed": "Michael Carbin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michelle-mills-strout-dblpagxcj",
+     "as_printed": "Michelle Mills Strout",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:002",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2018:003",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "What Programming Language Researchers Do and How to Become One",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+     "as_printed": "Kathryn S. McKinley"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:004",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Intermittent Computing Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:brandon-lucia-dblpbixgiab",
+     "as_printed": "Brandon Lucia"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:005",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Crossing the Divide: Becoming a (Programming Languages) Researcher",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alex-aiken-dblpaxaaiken",
+     "as_printed": "Alex Aiken"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:006",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Program verification using abductive reasoning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:is-l-dillig-dblpifxdgii",
+     "as_printed": "Işıl Dillig"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:007",
+   "edition": 3,
+   "year": 2018,
+   "kind": "panel",
+   "title": "Charting your Path",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sara-achour-dblpbfcxfief",
+     "as_printed": "Sara Achour"
+    },
+    {
+     "id": "name:shoaib-kamil-dblpfhxdfcd",
+     "as_printed": "Shoaib Kamil"
+    },
+    {
+     "id": "name:jennifer-b-sartor-dblpfdxbih",
+     "as_printed": "Jennifer B. Sartor"
+    },
+    {
+     "id": "name:zachary-tatlock-dblpcexciii",
+     "as_printed": "Zachary Tatlock"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:008",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Evaluating Evaluations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni"
+    }
+   ]
+  },
+  {
+   "id": "plmw2018:009",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "The Importance of Communication",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-carbin-dblpahxdbbj",
+     "as_printed": "Michael Carbin"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:000",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2019:001",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:calvin-lin-dblpgfxbacg",
+     "as_printed": "Calvin Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michelle-mills-strout-dblpagxcj",
+     "as_printed": "Michelle Mills Strout",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:002",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2019:003",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "What I wish I knew my first few years of grad school",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jason-mars-dblpeixghjg",
+     "as_printed": "Jason Mars"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:004",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "How to be a great researcher",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mary-w-hall-dblphxmarywhall",
+     "as_printed": "Mary Hall"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:005",
+   "edition": 4,
+   "year": 2019,
+   "kind": "panel",
+   "title": "Charting Your Path",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lisa-hsu-dblpadxbbchi",
+     "as_printed": "Lisa Hsu"
+    },
+    {
+     "id": "name:adrian-sampson-dblpcfxebgb",
+     "as_printed": "Adrian Sampson"
+    },
+    {
+     "id": "name:caroline-trippel-dblpbgcxjjjj",
+     "as_printed": "Caroline Trippel"
+    },
+    {
+     "id": "name:benjamin-g-zorn-dblpzxbgzorn",
+     "as_printed": "Benjamin G. Zorn"
+    },
+    {
+     "id": "name:emma-tosch-dblpcaxjhjj",
+     "as_printed": "Emma Tosch"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:006",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Designing Languages for Designing Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adrian-sampson-dblpcfxebgb",
+     "as_printed": "Adrian Sampson"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:007",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Func2vec: Path-Based Function Embedding",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cindy-rubio-gonzalez-dblpgjxejf",
+     "as_printed": "Cindy Rubio-González"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:008",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Hacks to Compensate for Lack of Novelty in Programming Languages Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alastair-f-donaldson-dblpbbxfjdd",
+     "as_printed": "Alastair F. Donaldson"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:009",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Career Options in Academia, Industry, and Government",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kathleen-fisher-dblpidxfjig",
+     "as_printed": "Kathleen Fisher"
+    }
+   ]
+  },
+  {
+   "id": "plmw2019:010",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "A week in the life of an MSR Researcher",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:todd-mytkowicz-dblpajxbchg",
+     "as_printed": "Todd Mytkowicz"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:000",
+   "edition": 5,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2020:001",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:stephen-chong-dblpbdxchje",
+     "as_printed": "Stephen Chong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adrian-sampson-dblpcfxebgb",
+     "as_printed": "Adrian Sampson",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:002",
+   "edition": 5,
+   "year": 2020,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2020:003",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Neural Methods for Programming Language Processing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eran-yahav-dblpfexfbdd",
+     "as_printed": "Eran Yahav"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:004",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Hacks to Compensate for Lack of Novelty in Programming Languages Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alastair-f-donaldson-dblpbbxfjdd",
+     "as_printed": "Alastair F. Donaldson"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:005",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "How to design talks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ranjit-jhala-dblpehxecee",
+     "as_printed": "Ranjit Jhala"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:006",
+   "edition": 5,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Charting your Path",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexandra-silva-dblpjcxbdhiyb",
+     "as_printed": "Alexandra Silva"
+    },
+    {
+     "id": "name:stephen-n-freund-dblpjdxcagf",
+     "as_printed": "Stephen N. Freund"
+    },
+    {
+     "id": "name:madan-musuvathi-dblpjfxgfhi",
+     "as_printed": "Madan Musuvathi"
+    },
+    {
+     "id": "name:loris-d-antoni-dblpifxhha",
+     "as_printed": "Loris D'Antoni"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:007",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Research: It Takes a Village",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-carbin-dblpahxdbbj",
+     "as_printed": "Michael Carbin"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:008",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Compositional Compiler Correctness",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amal-ahmed-dblpaxamalahmed",
+     "as_printed": "Amal Ahmed"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:009",
+   "edition": 5,
+   "year": 2020,
+   "kind": "talk",
+   "title": "How to Have Real-World Impact: Five Easy Pieces",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:emery-d-berger-dblpjixeeih",
+     "as_printed": "Emery D. Berger"
+    }
+   ]
+  },
+  {
+   "id": "plmw2020:010",
+   "edition": 5,
+   "year": 2020,
+   "kind": "panel",
+   "title": "Surviving Grad School",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad"
+    },
+    {
+     "id": "name:jean-yang-dblpcjxbjjayb",
+     "as_printed": "Jean Yang"
+    },
+    {
+     "id": "name:chandrakana-nandi-dblpbfhxicea",
+     "as_printed": "Chandrakana Nandi"
+    },
+    {
+     "id": "name:eva-darulova-dblphfxbadcc",
+     "as_printed": "Eva Darulova"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:000",
+   "edition": 6,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2021:001",
+   "edition": 6,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:stephen-chong-dblpbdxchje",
+     "as_printed": "Stephen Chong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hila-peleg-dblpbdaxjjde",
+     "as_printed": "Hila Peleg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tamara-rezk-dblpecxghaf",
+     "as_printed": "Tamara Rezk",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:002",
+   "edition": 6,
+   "year": 2021,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2021:003",
+   "edition": 6,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Grad School: A Survival Guide",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:matthew-might-dblpfhxcbci",
+     "as_printed": "Matthew Might"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:004",
+   "edition": 6,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Grad School",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zachary-tatlock-dblpcexciii",
+     "as_printed": "Zachary Tatlock"
+    },
+    {
+     "id": "name:sarah-e-chasins-dblphgxbadcc",
+     "as_printed": "Sarah E. Chasins"
+    },
+    {
+     "id": "name:andreea-costea-dblpbdjxcfda",
+     "as_printed": "Andreea Costea"
+    },
+    {
+     "id": "name:marco-patrignani-dblpebxjhcj",
+     "as_printed": "Marco Patrignani"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:005",
+   "edition": 6,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Reasoning Under Uncertainty in SMT Solving, Research, and Life",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lindsey-kuper-dblpbdjxcfdj",
+     "as_printed": "Lindsey Kuper"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:006",
+   "edition": 6,
+   "year": 2021,
+   "kind": "talk",
+   "title": "An Overview of the Stoke Project",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alex-aiken-dblpaxaaiken",
+     "as_printed": "Alex Aiken"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:007",
+   "edition": 6,
+   "year": 2021,
+   "kind": "talk",
+   "title": "How to give talks that people can follow",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:derek-dreyer-dblpdxderekdreyer",
+     "as_printed": "Derek Dreyer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:008",
+   "edition": 6,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Advising and Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ranjit-jhala-dblpehxecee",
+     "as_printed": "Ranjit Jhala"
+    },
+    {
+     "id": "name:is-l-dillig-dblpifxdgii",
+     "as_printed": "Işıl Dillig"
+    },
+    {
+     "id": "name:matthias-felleisen-dblpfxmfelleisen",
+     "as_printed": "Matthias Felleisen"
+    },
+    {
+     "id": "name:frank-piessens-dblpifxggeh",
+     "as_printed": "Frank Piessens"
+    },
+    {
+     "id": "name:stephanie-weirich-dblpwxstephanieweirich",
+     "as_printed": "Stephanie Weirich"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:009",
+   "edition": 6,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Tips on Writing a Research Paper",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-reps-dblprxtwreps",
+     "as_printed": "Thomas Reps"
+    }
+   ]
+  },
+  {
+   "id": "plmw2021:010",
+   "edition": 6,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Career Paths",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jean-yang-dblpcjxbjjayb",
+     "as_printed": "Jean Yang"
+    },
+    {
+     "id": "name:kathleen-fisher-dblpidxfjig",
+     "as_printed": "Kathleen Fisher"
+    },
+    {
+     "id": "name:hannah-gommerstadt-dblpbhdxjeec",
+     "as_printed": "Hannah Gommerstadt"
+    },
+    {
+     "id": "name:peter-w-o-hearn-dblpoxpeterwohearn",
+     "as_printed": "Peter W. O'Hearn"
+    },
+    {
+     "id": "name:jennifer-paykin-dblpdjxjdhg",
+     "as_printed": "Jennifer Paykin"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:000",
+   "edition": 7,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2022:001",
+   "edition": 7,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:deepak-garg-dblpefxghigyb",
+     "as_printed": "Deepak Garg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:limin-jia-dblpijxbgbyb",
+     "as_printed": "Limin Jia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tamara-rezk-dblpecxghaf",
+     "as_printed": "Tamara Rezk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:deian-stefan-dblpjbxgbbi",
+     "as_printed": "Deian Stefan",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:002",
+   "edition": 7,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2022:003",
+   "edition": 7,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Verified Trustworthy Software Specification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philippa-gardner-dblpgxphilippagardner",
+     "as_printed": "Philippa Gardner"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:004",
+   "edition": 7,
+   "year": 2022,
+   "kind": "panel",
+   "title": "Surviving Grad School",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sunjay-cauligi-dblpcaixhdaj",
+     "as_printed": "Sunjay Cauligi"
+    },
+    {
+     "id": "name:ethan-cecchetti-dblpbhhxccef",
+     "as_printed": "Ethan Cecchetti"
+    },
+    {
+     "id": "name:niki-vazou-dblpafxbaecj",
+     "as_printed": "Niki Vazou"
+    },
+    {
+     "id": "name:ningning-xie-dblpcbhxeheh",
+     "as_printed": "Ningning Xie"
+    },
+    {
+     "id": "name:tamara-rezk-dblpecxghaf",
+     "as_printed": "Tamara Rezk"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:005",
+   "edition": 7,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Your Research and Everyone Else",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-c-rinard-dblprxmartincrinard",
+     "as_printed": "Martin C. Rinard"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:006",
+   "edition": 7,
+   "year": 2022,
+   "kind": "talk",
+   "title": "How to Write a Technical Paper",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-hicks-dblphxmichaelwhicks",
+     "as_printed": "Michael Hicks"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:007",
+   "edition": 7,
+   "year": 2022,
+   "kind": "talk",
+   "title": "A Research Mindset",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kathryn-s-mckinley-dblpmxksmckinley",
+     "as_printed": "Kathryn S. McKinley"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:008",
+   "edition": 7,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Whose Life Are You Making Better",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:john-regehr-dblprxjohnregehr",
+     "as_printed": "John Regehr"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:009",
+   "edition": 7,
+   "year": 2022,
+   "kind": "panel",
+   "title": "Post-graduate Career Paths",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-greenberg-dblpagxedih",
+     "as_printed": "Michael Greenberg"
+    },
+    {
+     "id": "name:chris-hawblitzel-dblpccxdafd",
+     "as_printed": "Chris Hawblitzel"
+    },
+    {
+     "id": "name:hila-peleg-dblpbdaxjjde",
+     "as_printed": "Hila Peleg"
+    },
+    {
+     "id": "name:sukyoung-ryu-dblpadxchga",
+     "as_printed": "Sukyoung Ryu"
+    },
+    {
+     "id": "name:deian-stefan-dblpjbxgbbi",
+     "as_printed": "Deian Stefan"
+    }
+   ]
+  },
+  {
+   "id": "plmw2022:010",
+   "edition": 7,
+   "year": 2022,
+   "kind": "panel",
+   "title": "Hot Topics in PL",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-carbin-dblpahxdbbj",
+     "as_printed": "Michael Carbin"
+    },
+    {
+     "id": "name:andrew-c-myers-dblpmxandrewcmyers",
+     "as_printed": "Andrew C. Myers"
+    },
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova"
+    },
+    {
+     "id": "name:limin-jia-dblpijxbgbyb",
+     "as_printed": "Limin Jia"
+    },
+    {
+     "id": "name:nikhil-swamy-dblpbbxffgi",
+     "as_printed": "Nikhil Swamy"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:000",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2023:001",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:bor-yuh-evan-chang-dblpgixgacj",
+     "as_printed": "Bor-Yuh Evan Chang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anitha-gollamudi-dblpbihxjhgb",
+     "as_printed": "Anitha Gollamudi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-guarnieri-dblpbbixgeej",
+     "as_printed": "Marco Guarnieri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:limin-jia-dblpijxbgbyb",
+     "as_printed": "Limin Jia",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:002",
+   "edition": 8,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2023:003",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "How to conduct impactful research?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:emery-d-berger-dblpjixeeih",
+     "as_printed": "Emery D. Berger"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:004",
+   "edition": 8,
+   "year": 2023,
+   "kind": "panel",
+   "title": "Career paths",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chris-casinghino-dblpjbxhhjb",
+     "as_printed": "Chris Casinghino"
+    },
+    {
+     "id": "name:david-grove-dblpgfxcieg",
+     "as_printed": "David Grove"
+    },
+    {
+     "id": "name:talia-ringer-dblpbihxijgi",
+     "as_printed": "Talia Ringer"
+    },
+    {
+     "id": "name:lucas-bang-dblpbdaxbhae",
+     "as_printed": "Lucas Bang"
+    },
+    {
+     "id": "name:devin-coughlin-dblpbjxhcej",
+     "as_printed": "Devin Coughlin"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:005",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "From Bug Detection to Mitigation and Elimination: The Role of Tools and Language Design in Memory Safety",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:devin-coughlin-dblpbjxhcej",
+     "as_printed": "Devin Coughlin"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:006",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "PL Meets ML - A Probabilistic Perspective",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:steven-holtzen-dblpbjaxifac",
+     "as_printed": "Steven Holtzen"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:007",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "How to conduct cross-cutting research?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alvin-cheung-dblpbgxejbf",
+     "as_printed": "Alvin Cheung"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:008",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Big Ideas in Program Synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nadia-polikarpova-dblpbdxheij",
+     "as_printed": "Nadia Polikarpova"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:009",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Compiler Verification: A Look Back, A Look Forward",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amal-ahmed-dblpaxamalahmed",
+     "as_printed": "Amal Ahmed"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:010",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Research area overview talk IV - Security",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:danfeng-zhang-dblpcdxdhbj",
+     "as_printed": "Danfeng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:011",
+   "edition": 8,
+   "year": 2023,
+   "kind": "talk",
+   "title": "How to Design Talks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ranjit-jhala-dblpehxecee",
+     "as_printed": "Ranjit Jhala"
+    }
+   ]
+  },
+  {
+   "id": "plmw2023:012",
+   "edition": 8,
+   "year": 2023,
+   "kind": "panel",
+   "title": "How to excel in graduate school",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:fraser-brown-dblpbhhxifja",
+     "as_printed": "Fraser Brown"
+    },
+    {
+     "id": "name:ankush-desai-dblpbjxjigc",
+     "as_printed": "Ankush Desai"
+    },
+    {
+     "id": "name:jeffrey-s-foster-dblpbixcafa",
+     "as_printed": "Jeffrey S. Foster"
+    },
+    {
+     "id": "name:milijana-surbatovich-dblpbjixdddc",
+     "as_printed": "Milijana Surbatovich"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:000",
+   "edition": 9,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2024:001",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:anitha-gollamudi-dblpbihxjhgb",
+     "as_printed": "Anitha Gollamudi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:umang-mathur-dblpbdhxhidf",
+     "as_printed": "Umang Mathur",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alexa-vanhattum-dblpcghxchcc",
+     "as_printed": "Alexa VanHattum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-vassena-dblpbifxgchc",
+     "as_printed": "Marco Vassena",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:002",
+   "edition": 9,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2024:003",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Thoughts on the interplay between corporate, government, and university R&D",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:byron-cook-dblpdgxbbd",
+     "as_printed": "Byron Cook"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:004",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Letting users do the undecidable: lessons from program synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hila-peleg-dblpbdaxjjde",
+     "as_printed": "Hila Peleg"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:005",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "A Tale of Shared Memory Concurrency in Programming Languages",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:soham-chakraborty-dblpijxgcec",
+     "as_printed": "Soham Chakraborty"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:006",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "How to read a PL-security paper",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:aslan-askarov-dblpcexcbjh",
+     "as_printed": "Aslan Askarov"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:007",
+   "edition": 9,
+   "year": 2024,
+   "kind": "panel",
+   "title": "PL and Beyond",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jens-palsberg-dblppxjpalsberg",
+     "as_printed": "Jens Palsberg"
+    },
+    {
+     "id": "name:saman-amarasinghe-dblpebaxbefa",
+     "as_printed": "Saman Amarasinghe"
+    },
+    {
+     "id": "name:sukyoung-ryu-dblpadxchga",
+     "as_printed": "Sukyoung Ryu"
+    },
+    {
+     "id": "name:martin-c-rinard-dblprxmartincrinard",
+     "as_printed": "Martin C. Rinard"
+    },
+    {
+     "id": "name:nate-foster-dblpbfxdcfd",
+     "as_printed": "Nate Foster"
+    },
+    {
+     "id": "name:umang-mathur-dblpbdhxhidf",
+     "as_printed": "Umang Mathur"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:008",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "DrFix: Automated Data Race Fixing using Program Analysis and Generative AI",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:farnaz-behrang-dblpbdbxeiec",
+     "as_printed": "Farnaz Behrang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:009",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "A Tour of Program Optimization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-willsey-dblpbjexcieg",
+     "as_printed": "Max Willsey"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:010",
+   "edition": 9,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Uncertainty and my scientific journey",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:aws-albarghouthi-dblpjaxicjf",
+     "as_printed": "Aws Albarghouthi"
+    }
+   ]
+  },
+  {
+   "id": "plmw2024:011",
+   "edition": 9,
+   "year": 2024,
+   "kind": "panel",
+   "title": "Career Paths in PL",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexa-vanhattum-dblpcghxchcc",
+     "as_printed": "Alexa VanHattum"
+    },
+    {
+     "id": "name:is-l-dillig-dblpifxdgii",
+     "as_printed": "Işıl Dillig"
+    },
+    {
+     "id": "name:conrad-watt-dblpbgfxciab",
+     "as_printed": "Conrad Watt"
+    },
+    {
+     "id": "name:gilles-barthe-dblpbxgbarthe",
+     "as_printed": "Gilles Barthe"
+    },
+    {
+     "id": "name:david-pichardie-dblpdhxghci",
+     "as_printed": "David Pichardie"
+    },
+    {
+     "id": "name:manu-sridharan-dblpidxcffj",
+     "as_printed": "Manu Sridharan"
+    },
+    {
+     "id": "name:anitha-gollamudi-dblpbihxjhgb",
+     "as_printed": "Anitha Gollamudi"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:000",
+   "edition": 10,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2025:001",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:umang-mathur-dblpbdhxhidf",
+     "as_printed": "Umang Mathur",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jingbo-wang",
+     "as_printed": "Jingbo Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:or-e-zikelic-dblpbfaxijgi",
+     "as_printed": "Đorđe Žikelić",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:002",
+   "edition": 10,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2025:003",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Research on Different Time Horizons (and an Example with Machine-Checked Proofs)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:004",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Graduate School Revisited: An Assistant Professor's Perspective",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:qirun-zhang-dblpbixifcd",
+     "as_printed": "Qirun Zhang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:005",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "From Formal Verification to Correctly Rounded Math Libraries",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:santosh-nagarakatte-dblpfhxbhdf",
+     "as_printed": "Santosh Nagarakatte"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:006",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Regularizing the Irregular",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:milind-kulkarni-dblpehxbaad",
+     "as_printed": "Milind Kulkarni"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:007",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Language Design Where Paradigms Meet",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yizhou-zhang-dblpbcaxcheayb",
+     "as_printed": "Yizhou Zhang"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:008",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Standardizing JavaScript: Call for PL researchers",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mikhail-barash-dblpggxbbaae",
+     "as_printed": "Mikhail Barash"
+    },
+    {
+     "id": "name:yulia-startsev-dblpdfjxcdjd",
+     "as_printed": "Yulia Startsev"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:009",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Usable PL: Human-Computer Interaction for PL Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sarah-e-chasins-dblphgxbadcc",
+     "as_printed": "Sarah E. Chasins"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:010",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Nomads and Anvil makers",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rachit-nigam-dblpcaaxfdgc",
+     "as_printed": "Rachit Nigam"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:011",
+   "edition": 10,
+   "year": 2025,
+   "kind": "panel",
+   "title": "PL and beyond",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:is-l-dillig-dblpifxdgii",
+     "as_printed": "Işıl Dillig"
+    },
+    {
+     "id": "name:andrew-c-myers-dblpmxandrewcmyers",
+     "as_printed": "Andrew C. Myers"
+    },
+    {
+     "id": "name:ilya-sergey-dblphhxjhha",
+     "as_printed": "Ilya Sergey"
+    },
+    {
+     "id": "name:rachit-nigam-dblpcaaxfdgc",
+     "as_printed": "Rachit Nigam"
+    },
+    {
+     "id": "name:pavel-panchekha-dblpbdcxbhji",
+     "as_printed": "Pavel Panchekha"
+    },
+    {
+     "id": "name:david-tarditi-dblpjbxgdgf",
+     "as_printed": "David Tarditi"
+    }
+   ]
+  },
+  {
+   "id": "plmw2025:012",
+   "edition": 10,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Programming Languages for Distributed and Concurrent Systems: an Area Overview",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mae-milano-dblpdcbxageh",
+     "as_printed": "Mae Milano"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:000",
+   "edition": 11,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2026:001",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jingbo-wang",
+     "as_printed": "Jingbo Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ziyang-li-dblpjaxbajdjyc",
+     "as_printed": "Ziyang Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:or-e-zikelic-dblpbfaxijgi",
+     "as_printed": "Đorđe Žikelić",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:002",
+   "edition": 11,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plmw2026:003",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Roses are Blue, Violets are Red; With Future AI, is Research Dead?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-reps-dblprxtwreps",
+     "as_printed": "Thomas Reps"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:004",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Automata Theory: The Gift That Keeps Giving",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:umang-mathur-dblpbdhxhidf",
+     "as_printed": "Umang Mathur"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:005",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "You and Your PhD",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:peter-muller-dblpmxpmullerb",
+     "as_printed": "Peter Müller"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:006",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "SIGPLAN CARES",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sukyoung-ryu-dblpadxchga",
+     "as_printed": "Sukyoung Ryu"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:007",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "How to Read a PL Paper (while Also Doing Other Things Too)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:justin-hsu-dblpdfxbajge",
+     "as_printed": "Justin Hsu"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:008",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "How to Give a Research Talk",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:charles-yuan-dblpdadxbbac",
+     "as_printed": "Charles Yuan"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:009",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Correct Compilation for Asynchronous Dataflow Architectures",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:milijana-surbatovich-dblpbjixdddc",
+     "as_printed": "Milijana Surbatovich"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:010",
+   "edition": 11,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Tales of Breaking and Fixing Software",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sasa-misailovic-dblpaaxehde",
+     "as_printed": "Sasa Misailovic"
+    }
+   ]
+  },
+  {
+   "id": "plmw2026:011",
+   "edition": 11,
+   "year": 2026,
+   "kind": "panel",
+   "title": "Research Taste: From Core PL to New Frontiers",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:peter-muller-dblpmxpmullerb",
+     "as_printed": "Peter Müller"
+    },
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    },
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad"
+    },
+    {
+     "id": "name:gagandeep-singh",
+     "as_printed": "Gagandeep Singh"
+    },
+    {
+     "id": "name:jana-hofmann-dblpcegxfgdb",
+     "as_printed": "Jana Hofmann"
+    }
+   ]
+  }
+ ]
+}
