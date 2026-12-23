@@ -338,7 +338,9 @@ function atlasBoot(A, API) {
           gaps: M.gaps,
           kAuthors: "authors", kLeads: "first authors", topLead: "Most papers as first author", kPapers: "papers", kLinks: "co-author links", nums: "Numbers", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
           top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Event", inConf: "Took part in",
-          missing: "programme not found yet", upcomingH: "Upcoming", now: "on now", planned: d => `to be held: ${d}`,
+          missing: "programme not found yet", upcomingH: "Upcoming", upcomingT: d => `start in the next ${d} days`, callH: "Last call", callT: m => `papers are due in the next ${m} months`,
+          callNote: d => `Dates from the sites of the events, read there on ${d}. A deadline can move: look at the site before you submit.`,
+          due: "Papers due", left: n => n ? `${n} day${n === 1 ? "" : "s"} left` : "last day", now: "on now", planned: d => `to be held: ${d}`,
           noneSoon: (d, x) => `Nothing starts in the next ${d} days. Next: ${x}.`, dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
           group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
@@ -1481,21 +1483,62 @@ function atlasBoot(A, API) {
         `${kpi(gsize.size, L.kGroups)}${kpi(big, L.kBig)}${kpi(withData + " / " + S.length, L.kSym)}` +
         (nK.talk + nK.panel ? kpi(nK.talk + nK.panel, !KON.has("panel") ? L.kTalks.replace(/, panels$/, "") : KON.has("talk") ? L.kTalks : "panels") : "") + (nK.session ? kpi(nK.session, L.kSess) : "") + `</div>`;
     }
-    // The meetings: one folded list per conference, and one for the meetings still to come.
-    // Nothing is listed until a list is opened (a click on its line).
+    document.getElementById("card").innerHTML =
+      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (HAS_TALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
+      kpis + tops +
+      `<h3>${L.sym}${which}</h3><div id="meetings">${meetingLists()}</div>`;
+  }
+  // The meetings: one folded list per conference, then "Upcoming" and "Last call".
+  // Nothing is listed until a list is opened (a click on its line).
+  function meetingLists() {
+    const L = t(), S = meetings(), now = Date.now();
     const cats = (MULTI ? ABC.filter(x => CF.has(x)) : [0]).map(x => {
       const ws = S.filter(s => (s.c || 0) === x && !isAhead(s)), ys = ws.map(s => s.year);
       const np = ws.reduce((n, s) => n + (s.papers || 0), 0), c = CONFS[x], ew = c.edition_word || Ed;
       return `<details class="cat" data-cat="${x}"><summary><b>${esc(c.short)}</b> <span class="muted">${MULTI ? esc(c.name) + " · " : ""}` +
         `${ws.length} ${ew}${ws.length === 1 ? "" : "s"}${ys.length ? ` · ${Math.min(...ys)}–${Math.max(...ys)}` : ""} · ${np.toLocaleString("en")} papers</span></summary><div></div></details>`;
     }).join("");
-    const upc = S.filter(isUpcoming).length, ahead = S.some(isAhead);
-    document.getElementById("card").innerHTML =
-      `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (HAS_TALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
-      kpis + tops +
-      `<h3>${L.sym}${which}</h3>` + cats +
-      (upc || ahead ? `<details class="cat" data-cat="up"><summary><b>${L.upcomingH}</b> <span class="muted">(${upc})</span></summary><div></div></details>` : "");
+    const list = (id, name, n, what) => `<details class="cat" data-cat="${id}"><summary><b>${name}</b> <span class="muted">(${n}) · ${what}</span></summary><div></div></details>`;
+    const up = S.filter(isUpcoming).length, call = S.filter(s => isLastCall(s, now)).length;
+    return cats + (up || S.some(isAhead) ? list("up", L.upcomingH, up, L.upcomingT(SOON)) : "") + (call ? list("call", L.callH, call, L.callT(CALL_MONTHS)) : "");
   }
+  // The meetings of the ticked conferences: those of the atlas, and the coming ones of calls.json (dates, place, deadlines).
+  // That file is one for all atlases and lies beside the joint atlas; the page works without it.
+  const JOINT = "https://zebozebo702.github.io/Atlas_Science/";
+  function meetings() {
+    const S = A.workshops.filter(cfOn), at = new Map(CONFS.map((c, x) => [MULTI ? c.id : M.id, x]));
+    const all = new Map(S.map(s => [(s.c || 0) + "/" + s.year, s]));
+    (window.ATLAS_CALLS || []).forEach(m => {
+      const c = at.get(m.id), k = c + "/" + m.year, s = all.get(k);
+      if (c === undefined || !cfOn({ c })) return;
+      if (!s) all.set(k, { c, n: "", papers: 0, has: false, ...m });
+      else if (!s.has) all.set(k, { ...s, ...m, place: m.place || s.place, dates: m.dates || s.dates, span: undefined });
+      else all.set(k, { ...m, ...s });
+    });
+    return [...all.values()];
+  }
+  if (!window.ATLAS_CALLS) {
+    window.ATLAS_CALLS = [];
+    fetch((MULTI ? "" : JOINT) + "calls.json").then(r => r.json()).then(d => {
+      window.ATLAS_CALLS = d.meetings;
+      const box = document.getElementById("meetings");       // the start card is on the screen: its lists again
+      if (box && !box.querySelector("details[open]")) box.innerHTML = window.ATLAS_MEETINGS();
+    }).catch(() => { /* no file, no "Last call" */ });
+  }
+  window.ATLAS_MEETINGS = meetingLists;                      // (the page may have been set up again since then)
+  // "Last call": the paper deadline is at most so many months away. If the abstract must be registered first, its day counts.
+  const CALL_MONTHS = 2;
+  // the end of the day "2027-01-18": "AoE" (anywhere on Earth) is UTC-12, "UTC+8" is Beijing; with no zone, the visitor's own
+  function endOf(day, zone) {
+    const [y, m, d] = day.split("-").map(Number), h = zone === "AoE" ? -12 : zone ? +zone.slice(3) : null;
+    return h === null ? +new Date(y, m - 1, d + 1) : Date.UTC(y, m - 1, d + 1) - h * 3600000;
+  }
+  const dueOf = s => s.paper ? endOf(s.abstract || s.paper, s.zone) : 0;
+  function isLastCall(s, now) {
+    const d = new Date(now), end = dueOf(s);
+    return end > now && end <= +new Date(d.getFullYear(), d.getMonth() + CALL_MONTHS, d.getDate() + 1);
+  }
+  const dayText = (day, month = "long") => { const [y, m, d] = day.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("en-US", { year: "numeric", month, day: "numeric" }); };
   // The days of a meeting, read from its text. Days are numbers like 20270517, so they compare as they are.
   //   "May 17-19, 2027", "June 28 - July 1, 2026", "Oct. 25-27, 1978", "24-26 August 2016"  -> first day, last day
   //   "June 2025" or no text at all  -> no first day (0); it is over when that month or that year is over
@@ -1522,7 +1565,17 @@ function atlasBoot(A, API) {
   const byStart = (a, b) => (daysOf(a)[0] || daysOf(a)[1]) - (daysOf(b)[0] || daysOf(b)[1]) || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0);
   // the rows of one folded list of meetings, made when the list is opened
   function catRows(cat) {
-    const L = t(), S = A.workshops.filter(cfOn);
+    const L = t(), S = meetings();
+    const link = (s, x) => s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${esc(x)}</a>` : esc(x);
+    if (cat === "call") {
+      const now = Date.now(), cs = S.filter(s => isLastCall(s, now)).sort((a, b) => dueOf(a) - dueOf(b) || byStart(a, b));
+      const due = (what, day) => `${what}<b style="white-space:nowrap">${dayText(day, "short")}</b>`;
+      return `<table><tr><th>${L.cn}</th><th>${L.due}</th></tr>` +
+        cs.map(s => `<tr><td>${link(s, `${cOf(s).short.split(" (")[0]} ${s.year}`)}<br><span class="muted">${[s.place, s.dates].filter(Boolean).map(esc).join("<br>")}</span></td>` +
+          `<td>${s.abstract ? `${due("abstract ", s.abstract)}<br>` : ""}${due("paper ", s.paper)}<br>` +
+          `<span class="muted">${esc([L.left(Math.floor((dueOf(s) - now) / 86400000)), s.zone, s.note].filter(Boolean).join(" · "))}</span></td></tr>`).join("") + `</table>` +
+        `<p class="muted">${L.callNote(dayText(cs.map(s => s.checked).sort()[0]))}</p>`;
+    }
     if (cat === "up") {
       const up = S.filter(isUpcoming).sort(byStart), next = S.filter(isAhead).sort(byStart)[0];
       if (!up.length) return next ? `<p class="muted">${esc(L.noneSoon(SOON, `${cOf(next).short}, ${next.dates || next.year}`))}</p>` : "";
