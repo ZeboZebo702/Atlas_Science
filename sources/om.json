@@ -1,0 +1,645 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "om",
+  "short": "OM",
+  "name": "Workshop on Optimization of Middleware and Distributed Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/om/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2001,
+   "dates": "June 18, 2001",
+   "place": "Snowbird, UT, USA",
+   "web": "https://dblp.org/db/conf/pldi/",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:douglas-c-schmidt-dblpsxdouglascschmidt",
+   "name": "Douglas C. Schmidt",
+   "aliases": [],
+   "dblp": [
+    "s/DouglasCSchmidt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlos-o-ryan-dblpiexdaba",
+   "name": "Carlos O'Ryan",
+   "aliases": [],
+   "dblp": [
+    "84/3010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ron-cytron-dblpcxrcytron",
+   "name": "Ron Cytron",
+   "aliases": [],
+   "dblp": [
+    "c/RCytron"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abdul-rahim-shareef-dblpgcxgfaj",
+   "name": "Abdul-Rahim Shareef",
+   "aliases": [],
+   "dblp": [
+    "62/6509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-ensink-dblpcbxciae",
+   "name": "Brian Ensink",
+   "aliases": [],
+   "dblp": [
+    "21/2804"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:craig-rodrigues-dblpcjxdhhb",
+   "name": "Craig Rodrigues",
+   "aliases": [],
+   "dblp": [
+    "29/3771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-m-yellin-dblpfdxdccd",
+   "name": "Daniel M. Yellin",
+   "aliases": [],
+   "dblp": [
+    "53/3223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darrell-brunsch-dblpijxdeeb",
+   "name": "Darrell Brunsch",
+   "aliases": [],
+   "dblp": [
+    "89/3441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-karr-dblpfgxdddd",
+   "name": "David A. Karr",
+   "aliases": [],
+   "dblp": [
+    "56/3333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:doug-kimelman-dblpjcxgfbe",
+   "name": "Doug Kimelman",
+   "aliases": [],
+   "dblp": [
+    "92/6514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irfan-pyarali-dblpfaxfje",
+   "name": "Irfan Pyarali",
+   "aliases": [],
+   "dblp": [
+    "50/594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-r-larus-dblplxjamesrlarus",
+   "name": "James R. Larus",
+   "aliases": [],
+   "dblp": [
+    "l/JamesRLarus"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karin-hogstedt-dblpbhxgbhc",
+   "name": "Karin Högstedt",
+   "aliases": [],
+   "dblp": [
+    "17/6172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kirthika-parmeswaran-dblpejxgaad",
+   "name": "Kirthika Parmeswaran",
+   "aliases": [],
+   "dblp": [
+    "49/6003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marina-spivak-dblpbixhcg",
+   "name": "Marina Spivak",
+   "aliases": [],
+   "dblp": [
+    "18/726"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-parkes-dblpfaxeeja",
+   "name": "Michael Parkes",
+   "aliases": [],
+   "dblp": [
+    "50/4490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nan-wang-dblpwxnanwang",
+   "name": "Nan Wang",
+   "aliases": [],
+   "dblp": [
+    "w/NanWang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ossama-othman-dblpehxe",
+   "name": "Ossama Othman",
+   "aliases": [],
+   "dblp": [
+    "47/4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pradeep-gore-dblpjfxcifa",
+   "name": "Pradeep Gore",
+   "aliases": [],
+   "dblp": [
+    "95/2850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravichander-vaidyanathan-dblpidxcaid",
+   "name": "Ravichander Vaidyanathan",
+   "aliases": [],
+   "dblp": [
+    "83/2083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanjai-narain-dblpjexiii",
+   "name": "Sanjai Narain",
+   "aliases": [],
+   "dblp": [
+    "94/888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stanley-moyer-dblpibxbbcj",
+   "name": "Stanley Moyer",
+   "aliases": [],
+   "dblp": [
+    "81/1129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vikram-s-adve-dblphixeedi",
+   "name": "Vikram S. Adve",
+   "aliases": [],
+   "dblp": [
+    "78/4438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vinh-vi-lam-dblpcfxbfbc",
+   "name": "Vinh Vi Lam",
+   "aliases": [],
+   "dblp": [
+    "25/1512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vishal-kachroo-dblpjbxdegf",
+   "name": "Vishal Kachroo",
+   "aliases": [],
+   "dblp": [
+    "91/3465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-stephens-dblpihxceci",
+   "name": "William Stephens",
+   "aliases": [],
+   "dblp": [
+    "87/2428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yamuna-krishnamurthy-dblphhxdjja",
+   "name": "Yamuna Krishnamurthy",
+   "aliases": [],
+   "dblp": [
+    "77/3990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rastislav-bodik-dblpcaxbifi",
+   "name": "Rastislav Bodík",
+   "aliases": [],
+   "dblp": [
+    "20/1858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vugranam-c-sreedhar-dblpsxvugranamcsreedhar",
+   "name": "Vugranam C. Sreedhar",
+   "aliases": [],
+   "dblp": [
+    "s/VugranamCSreedhar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "om2001:000",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "om2001:001",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rastislav-bodik-dblpcaxbifi",
+     "as_printed": "Rastislav Bodík",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vugranam-c-sreedhar-dblpsxvugranamcsreedhar",
+     "as_printed": "Vugranam C. Sreedhar",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "om2001:002",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "om2001:003",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Stuck in the Middle: Challenges and Trends in Optimizing Middleware",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:daniel-m-yellin-dblpfdxdccd",
+     "as_printed": "Daniel M. Yellin"
+    }
+   ]
+  },
+  {
+   "id": "om2001:004",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Optimizing Component Interaction",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:karin-hogstedt-dblpbhxgbhc",
+     "as_printed": "Karin Högstedt"
+    },
+    {
+     "id": "name:doug-kimelman-dblpjcxgfbe",
+     "as_printed": "Doug Kimelman"
+    },
+    {
+     "id": "name:nan-wang-dblpwxnanwang",
+     "as_printed": "Nan Wang"
+    }
+   ]
+  },
+  {
+   "id": "om2001:005",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Using Cohort Scheduling to Enhance Server Performance (Extended Abstract)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:james-r-larus-dblplxjamesrlarus",
+     "as_printed": "James R. Larus"
+    },
+    {
+     "id": "name:michael-parkes-dblpfaxeeja",
+     "as_printed": "Michael Parkes"
+    }
+   ]
+  },
+  {
+   "id": "om2001:006",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Middleware For Building Adaptive Systems Via Configuration",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sanjai-narain-dblpjexiii",
+     "as_printed": "Sanjai Narain"
+    },
+    {
+     "id": "name:ravichander-vaidyanathan-dblpidxcaid",
+     "as_printed": "Ravichander Vaidyanathan"
+    },
+    {
+     "id": "name:stanley-moyer-dblpibxbbcj",
+     "as_printed": "Stanley Moyer"
+    },
+    {
+     "id": "name:william-stephens-dblpihxceci",
+     "as_printed": "William Stephens"
+    },
+    {
+     "id": "name:kirthika-parmeswaran-dblpejxgaad",
+     "as_printed": "Kirthika Parmeswaran"
+    },
+    {
+     "id": "name:abdul-rahim-shareef-dblpgcxgfaj",
+     "as_printed": "Abdul-Rahim Shareef"
+    }
+   ]
+  },
+  {
+   "id": "om2001:007",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Designing and Optimizing a Scalable CORBA Notification Service",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:pradeep-gore-dblpjfxcifa",
+     "as_printed": "Pradeep Gore"
+    },
+    {
+     "id": "name:ron-cytron-dblpcxrcytron",
+     "as_printed": "Ron Cytron"
+    },
+    {
+     "id": "name:douglas-c-schmidt-dblpsxdouglascschmidt",
+     "as_printed": "Douglas C. Schmidt"
+    },
+    {
+     "id": "name:carlos-o-ryan-dblpiexdaba",
+     "as_printed": "Carlos O'Ryan"
+    }
+   ]
+  },
+  {
+   "id": "om2001:008",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Issues in the Design of Adaptive Middleware Load Balancing",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ossama-othman-dblpehxe",
+     "as_printed": "Ossama Othman"
+    },
+    {
+     "id": "name:douglas-c-schmidt-dblpsxdouglascschmidt",
+     "as_printed": "Douglas C. Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "om2001:009",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Evaluating and Optimizing Thread Pool Strategies for Real-Time CORBA",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:irfan-pyarali-dblpfaxfje",
+     "as_printed": "Irfan Pyarali"
+    },
+    {
+     "id": "name:marina-spivak-dblpbixhcg",
+     "as_printed": "Marina Spivak"
+    },
+    {
+     "id": "name:ron-cytron-dblpcxrcytron",
+     "as_printed": "Ron Cytron"
+    },
+    {
+     "id": "name:douglas-c-schmidt-dblpsxdouglascschmidt",
+     "as_printed": "Douglas C. Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "om2001:010",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Designing an Efficient and Scalable Server-side Asynchrony Model for CORBA",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:darrell-brunsch-dblpijxdeeb",
+     "as_printed": "Darrell Brunsch"
+    },
+    {
+     "id": "name:carlos-o-ryan-dblpiexdaba",
+     "as_printed": "Carlos O'Ryan"
+    },
+    {
+     "id": "name:douglas-c-schmidt-dblpsxdouglascschmidt",
+     "as_printed": "Douglas C. Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "om2001:011",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Integration of QoS-Enabled Distributed Object Computing Middleware for Developing Next-Generation Distributed Application",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:yamuna-krishnamurthy-dblphhxdjja",
+     "as_printed": "Yamuna Krishnamurthy"
+    },
+    {
+     "id": "name:vishal-kachroo-dblpjbxdegf",
+     "as_printed": "Vishal Kachroo"
+    },
+    {
+     "id": "name:david-a-karr-dblpfgxdddd",
+     "as_printed": "David A. Karr"
+    },
+    {
+     "id": "name:craig-rodrigues-dblpcjxdhhb",
+     "as_printed": "Craig Rodrigues"
+    },
+    {
+     "id": "name:douglas-c-schmidt-dblpsxdouglascschmidt",
+     "as_printed": "Douglas C. Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "om2001:012",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Language and Compiler Support for Adaptive Distributed Applications",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:vikram-s-adve-dblphixeedi",
+     "as_printed": "Vikram S. Adve"
+    },
+    {
+     "id": "name:vinh-vi-lam-dblpcfxbfbc",
+     "as_printed": "Vinh Vi Lam"
+    },
+    {
+     "id": "name:brian-ensink-dblpcbxciae",
+     "as_printed": "Brian Ensink"
+    }
+   ]
+  }
+ ]
+}

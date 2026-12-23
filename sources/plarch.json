@@ -1,0 +1,1504 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "plarch",
+  "short": "PLARCH",
+  "name": "Workshop on Programming Languages for Architecture",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLARCH_atlas",
+  "site": "https://atlas-science.github.io/PLARCH_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "June 17, 2023",
+   "place": "Orlando, FL, USA",
+   "web": "https://pldi23.sigplan.org/home/plarch-2023",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:caroline-trippel-dblpbgcxjjjj",
+   "name": "Caroline Trippel",
+   "aliases": [],
+   "dblp": [
+    "162/9999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-balkind-dblpbfhxcibc",
+   "name": "Jonathan Balkind",
+   "aliases": [],
+   "dblp": [
+    "157/2812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:borivoje-nikolic-dblpeaxgjji",
+   "name": "Borivoje Nikolic",
+   "aliases": [],
+   "dblp": [
+    "40/6998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koushik-sen-dblpaexebi",
+   "name": "Koushik Sen",
+   "aliases": [],
+   "dblp": [
+    "04/418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+   "name": "Krste Asanovic",
+   "aliases": [],
+   "dblp": [
+    "a/KrsteAsanovic"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kunle-olukotun-dblpoxkunleolukotun",
+   "name": "Kunle Olukotun",
+   "aliases": [],
+   "dblp": [
+    "o/KunleOlukotun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tianrui-wei-dblpdecxicac",
+   "name": "Tianrui Wei",
+   "aliases": [],
+   "dblp": [
+    "342/8202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vighnesh-iyer-dblpcejxjfbg",
+   "name": "Vighnesh Iyer",
+   "aliases": [],
+   "dblp": [
+    "249/9516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zachary-d-sisco-dblpdfexbehf",
+   "name": "Zachary D. Sisco",
+   "aliases": [],
+   "dblp": [
+    "354/1475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adam-chlipala-dblpfcxhjg",
+   "name": "Adam Chlipala",
+   "aliases": [],
+   "dblp": [
+    "52/796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-loow-dblpcecxbjef",
+   "name": "Andreas Lööw",
+   "aliases": [],
+   "dblp": [
+    "242/1945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-alex-dblpeacxhhaa",
+   "name": "Andrew Alex",
+   "aliases": [],
+   "dblp": [
+    "402/7700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-cheung-dblpcjaxgfeb",
+   "name": "Andrew Cheung",
+   "aliases": [],
+   "dblp": [
+    "290/6541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anish-athalye-dblpcadxihja",
+   "name": "Anish Athalye",
+   "aliases": [],
+   "dblp": [
+    "203/8790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-blaxill",
+   "name": "Ben Blaxill",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-hardekopf-dblpijxeice",
+   "name": "Ben Hardekopf",
+   "aliases": [],
+   "dblp": [
+    "89/4824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-kushigian-dblpcecxgcgb",
+   "name": "Benjamin Kushigian",
+   "aliases": [],
+   "dblp": [
+    "242/6261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bill-zorn-dblpcdcxdbdg",
+   "name": "Bill Zorn",
+   "aliases": [],
+   "dblp": [
+    "232/3136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bryan-ngo-dblpdihxagaa",
+   "name": "Bryan Ngo",
+   "aliases": [],
+   "dblp": [
+    "387/0600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:caleb-donovick-dblpbgaxaggh",
+   "name": "Caleb Donovick",
+   "aliases": [],
+   "dblp": [
+    "160/0667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:clark-barrett-dblpbxclarkwbarrett",
+   "name": "Clark Barrett",
+   "aliases": [],
+   "dblp": [
+    "b/ClarkWBarrett"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:clement-pit-claudel-dblpbffxibee",
+   "name": "Clément Pit-Claudel",
+   "aliases": [],
+   "dblp": [
+    "155/8144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dapeng-gao-dblpfaxfgaj",
+   "name": "Dapeng Gao",
+   "aliases": [],
+   "dblp": [
+    "50/5609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+   "name": "Fredrik Kjolstad",
+   "aliases": [],
+   "dblp": [
+    "60/9656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gus-henry-smith-dblpbjexicah",
+   "name": "Gus Henry Smith",
+   "aliases": [],
+   "dblp": [
+    "194/8207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guy-wilks-dblpebaxgccb",
+   "name": "Guy Wilks",
+   "aliases": [],
+   "dblp": [
+    "410/6221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hamed-nemati-dblpbchxeaai",
+   "name": "Hamed Nemati",
+   "aliases": [],
+   "dblp": [
+    "127/4008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hansung-kim-dblpeexeihbye",
+   "name": "Hansung Kim",
+   "aliases": [],
+   "dblp": [
+    "44/4871-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:harlan-kringen-dblpdcbxfiba",
+   "name": "Harlan Kringen",
+   "aliases": [],
+   "dblp": [
+    "321/5810"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hasan-genc-dblpcbaxdbge",
+   "name": "Hasan Genc",
+   "aliases": [],
+   "dblp": [
+    "210/3164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jackson-melchert-dblpcbaxbhic",
+   "name": "Jackson Melchert",
+   "aliases": [],
+   "dblp": [
+    "210/1782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jade-philipoom-dblpbfixfiba",
+   "name": "Jade Philipoom",
+   "aliases": [],
+   "dblp": [
+    "158/5810"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeremy-singer-dblpicxcbhg",
+   "name": "Jeremy Singer",
+   "aliases": [],
+   "dblp": [
+    "82/2176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jerry-zhao-dblpaixfbic",
+   "name": "Jerry Zhao",
+   "aliases": [],
+   "dblp": [
+    "08/5182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-c-mitchell-dblpmxjohncmitchell",
+   "name": "John C. Mitchell",
+   "aliases": [],
+   "dblp": [
+    "m/JohnCMitchell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joseph-tassarotti-dblpahxbbfbf",
+   "name": "Joseph Tassarotti",
+   "aliases": [],
+   "dblp": [
+    "07/11515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kate-eselius",
+   "name": "Kate Eselius",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-laeufer-dblpcccxfijh",
+   "name": "Kevin Laeufer",
+   "aliases": [],
+   "dblp": [
+    "222/5897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-skadron-dblpsxkevinskadron",
+   "name": "Kevin Skadron",
+   "aliases": [],
+   "dblp": [
+    "s/KevinSkadron"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leonard-truong-dblpbhdxibje",
+   "name": "Leonard Truong",
+   "aliases": [],
+   "dblp": [
+    "173/8194"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lixiang-yin-dblpdihxafha",
+   "name": "Lixiang Yin",
+   "aliases": [],
+   "dblp": [
+    "387/0570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:m-frans-kaashoek-dblpkxmfranskaashoek",
+   "name": "M. Frans Kaashoek",
+   "aliases": [],
+   "dblp": [
+    "k/MFransKaashoek"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:magnus-o-myreen-dblpjcxcjff",
+   "name": "Magnus O. Myreen",
+   "aliases": [],
+   "dblp": [
+    "92/2955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathan-zhang-dblpcacxgghh",
+   "name": "Nathan Zhang",
+   "aliases": [],
+   "dblp": [
+    "202/6677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicholas-mosier-dblpdajxhaca",
+   "name": "Nicholas Mosier",
+   "aliases": [],
+   "dblp": [
+    "309/7020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nickolai-zeldovich-dblpjjxfhia",
+   "name": "Nickolai Zeldovich",
+   "aliases": [],
+   "dblp": [
+    "99/5780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:noah-evans-dblpbgxbabbi",
+   "name": "Noah Evans",
+   "aliases": [],
+   "dblp": [
+    "16/10118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:oliver-yu-dblpjaxbfjb",
+   "name": "Oliver Yu",
+   "aliases": [],
+   "dblp": [
+    "90/1591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:olivia-hsu-dblpcjixdffh",
+   "name": "Olivia Hsu",
+   "aliases": [],
+   "dblp": [
+    "298/3557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pat-hanrahan-dblphxpathanrahan",
+   "name": "Pat Hanrahan",
+   "aliases": [],
+   "dblp": [
+    "h/PatHanrahan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-mure-dblpdccxebjj",
+   "name": "Paul Mure",
+   "aliases": [],
+   "dblp": [
+    "322/4199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prashanth-ganesh-dblpcbdxdfff",
+   "name": "Prashanth Ganesh",
+   "aliases": [],
+   "dblp": [
+    "213/3555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:priyanka-raina-dblpbchxhhha",
+   "name": "Priyanka Raina",
+   "aliases": [],
+   "dblp": [
+    "127/7770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rachit-nigam-dblpcaaxfdgc",
+   "name": "Rachit Nigam",
+   "aliases": [],
+   "dblp": [
+    "200/5362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rene-just-dblphfxbaacj",
+   "name": "René Just",
+   "aliases": [],
+   "dblp": [
+    "75/10029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-n-m-watson-dblphaxcbbi",
+   "name": "Robert N. M. Watson",
+   "aliases": [],
+   "dblp": [
+    "70/2118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rohit-agarwal-dblpbcjxfgee",
+   "name": "Rohit Agarwal",
+   "aliases": [],
+   "dblp": [
+    "129/5644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ross-daly-dblpbejxabeg",
+   "name": "Ross Daly",
+   "aliases": [],
+   "dblp": [
+    "149/0146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rubens-lacouture-dblpddgxgeje",
+   "name": "Rubens Lacouture",
+   "aliases": [],
+   "dblp": [
+    "336/6494"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-coward-dblpchdxgacg",
+   "name": "Samuel Coward",
+   "aliases": [],
+   "dblp": [
+    "273/6026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-grutter-dblpbhhxiafa",
+   "name": "Samuel Grütter",
+   "aliases": [],
+   "dblp": [
+    "177/8050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:satnam-singh-dblpdbxdfd",
+   "name": "Satnam Singh",
+   "aliases": [],
+   "dblp": [
+    "31/353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shangyin-tan-dblpciaxfefh",
+   "name": "Shangyin Tan",
+   "aliases": [],
+   "dblp": [
+    "280/5457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stella-lau-dblpceexidcj",
+   "name": "Stella Lau",
+   "aliases": [],
+   "dblp": [
+    "244/8329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:theo-drane-dblpcdxbajfe",
+   "name": "Theo Drane",
+   "aliases": [],
+   "dblp": [
+    "23/10954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-bourgeat-dblpbefxbgfc",
+   "name": "Thomas Bourgeat",
+   "aliases": [],
+   "dblp": [
+    "145/1652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:timothy-sherwood-dblpcdxdhhi",
+   "name": "Timothy Sherwood",
+   "aliases": [],
+   "dblp": [
+    "23/3778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tommy-tracy-ii-dblpbibxefjd",
+   "name": "Tommy Tracy II",
+   "aliases": [],
+   "dblp": [
+    "181/4593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vishal-canumalla-dblpdbexjibh",
+   "name": "Vishal Canumalla",
+   "aliases": [],
+   "dblp": [
+    "314/9817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yakun-sophia-shao-dblpbddxjjeb",
+   "name": "Yakun Sophia Shao",
+   "aliases": [],
+   "dblp": [
+    "133/9941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yao-hsiao-dblpcidxhhab",
+   "name": "Yao Hsiao",
+   "aliases": [],
+   "dblp": [
+    "283/7701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yasas-seneviratne-dblpcjixihjg",
+   "name": "Yasas Seneviratne",
+   "aliases": [],
+   "dblp": [
+    "298/8796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:young-jin-park",
+   "name": "Young-Jin Park",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zachary-tatlock-dblpcexciii",
+   "name": "Zachary Tatlock",
+   "aliases": [],
+   "dblp": [
+    "24/2888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zheng-wang-dblpwxzhengwangb",
+   "name": "Zheng Wang",
+   "aliases": [],
+   "dblp": [
+    "w/ZhengWang1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "plarch2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plarch2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Generate Compilers from Hardware Models!",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gus-henry-smith-dblpbjexicah",
+     "as_printed": "Gus Henry Smith"
+    },
+    {
+     "id": "name:benjamin-kushigian-dblpcecxgcgb",
+     "as_printed": "Benjamin Kushigian"
+    },
+    {
+     "id": "name:vishal-canumalla-dblpdbexjibh",
+     "as_printed": "Vishal Canumalla"
+    },
+    {
+     "id": "name:andrew-cheung-dblpcjaxgfeb",
+     "as_printed": "Andrew Cheung"
+    },
+    {
+     "id": "name:rene-just-dblphfxbaacj",
+     "as_printed": "René Just"
+    },
+    {
+     "id": "name:zachary-tatlock-dblpcexciii",
+     "as_printed": "Zachary Tatlock"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Semi-Automated Translation of a Formal ISA Specification to Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:harlan-kringen-dblpdcbxfiba",
+     "as_printed": "Harlan Kringen"
+    },
+    {
+     "id": "name:zachary-d-sisco-dblpdfexbehf",
+     "as_printed": "Zachary D. Sisco"
+    },
+    {
+     "id": "name:jonathan-balkind-dblpbfhxcibc",
+     "as_printed": "Jonathan Balkind"
+    },
+    {
+     "id": "name:timothy-sherwood-dblpcdxdhhi",
+     "as_printed": "Timothy Sherwood"
+    },
+    {
+     "id": "name:ben-hardekopf-dblpijxeice",
+     "as_printed": "Ben Hardekopf"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Leakage models are a leaky abstraction: the case for cycle-level verification of constant-time cryptography",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anish-athalye-dblpcadxihja",
+     "as_printed": "Anish Athalye"
+    },
+    {
+     "id": "name:m-frans-kaashoek-dblpkxmfranskaashoek",
+     "as_printed": "M. Frans Kaashoek"
+    },
+    {
+     "id": "name:nickolai-zeldovich-dblpjjxfhia",
+     "as_printed": "Nickolai Zeldovich"
+    },
+    {
+     "id": "name:joseph-tassarotti-dblpahxbbfbf",
+     "as_printed": "Joseph Tassarotti"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Hardware-Software Codesign for Mitigating Spectre",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nicholas-mosier-dblpdajxhaca",
+     "as_printed": "Nicholas Mosier"
+    },
+    {
+     "id": "name:kate-eselius",
+     "as_printed": "Kate Eselius"
+    },
+    {
+     "id": "name:hamed-nemati-dblpbchxeaai",
+     "as_printed": "Hamed Nemati"
+    },
+    {
+     "id": "name:john-c-mitchell-dblpmxjohncmitchell",
+     "as_printed": "John C. Mitchell"
+    },
+    {
+     "id": "name:caroline-trippel-dblpbgcxjjjj",
+     "as_printed": "Caroline Trippel"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Hardware Verification of Timing Side Channel Freedom in the Spectre Era",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stella-lau-dblpceexidcj",
+     "as_printed": "Stella Lau"
+    },
+    {
+     "id": "name:thomas-bourgeat-dblpbefxbgfc",
+     "as_printed": "Thomas Bourgeat"
+    },
+    {
+     "id": "name:clement-pit-claudel-dblpbffxibee",
+     "as_printed": "Clément Pit-Claudel"
+    },
+    {
+     "id": "name:adam-chlipala-dblpfcxhjg",
+     "as_printed": "Adam Chlipala"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:006",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Tags: A Framework for Distributed Event Ordering",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:paul-mure-dblpdccxebjj",
+     "as_printed": "Paul Mure"
+    },
+    {
+     "id": "name:nathan-zhang-dblpcacxgghh",
+     "as_printed": "Nathan Zhang"
+    },
+    {
+     "id": "name:caroline-trippel-dblpbgcxjjjj",
+     "as_printed": "Caroline Trippel"
+    },
+    {
+     "id": "name:kunle-olukotun-dblpoxkunleolukotun",
+     "as_printed": "Kunle Olukotun"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:007",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Stellar: A DSL to Build and Explore Sparse Accelerators",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hasan-genc-dblpcbaxdbge",
+     "as_printed": "Hasan Genc"
+    },
+    {
+     "id": "name:hansung-kim-dblpeexeihbye",
+     "as_printed": "Hansung Kim"
+    },
+    {
+     "id": "name:prashanth-ganesh-dblpcbdxdfff",
+     "as_printed": "Prashanth Ganesh"
+    },
+    {
+     "id": "name:yakun-sophia-shao-dblpbddxjjeb",
+     "as_printed": "Yakun Sophia Shao"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:008",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "PEak: A Single Source of Truth for Hardware Design and Verification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:caleb-donovick-dblpbgaxaggh",
+     "as_printed": "Caleb Donovick"
+    },
+    {
+     "id": "name:ross-daly-dblpbejxabeg",
+     "as_printed": "Ross Daly"
+    },
+    {
+     "id": "name:jackson-melchert-dblpcbaxbhic",
+     "as_printed": "Jackson Melchert"
+    },
+    {
+     "id": "name:leonard-truong-dblpbhdxibje",
+     "as_printed": "Leonard Truong"
+    },
+    {
+     "id": "name:priyanka-raina-dblpbchxhhha",
+     "as_printed": "Priyanka Raina"
+    },
+    {
+     "id": "name:pat-hanrahan-dblphxpathanrahan",
+     "as_printed": "Pat Hanrahan"
+    },
+    {
+     "id": "name:clark-barrett-dblpbxclarkwbarrett",
+     "as_printed": "Clark Barrett"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:009",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Challenges with Hardware-Software Co-design for Sparse Machine Learning on Streaming Dataflow",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rubens-lacouture-dblpddgxgeje",
+     "as_printed": "Rubens Lacouture"
+    },
+    {
+     "id": "name:olivia-hsu-dblpcjixdffh",
+     "as_printed": "Olivia Hsu"
+    },
+    {
+     "id": "name:kunle-olukotun-dblpoxkunleolukotun",
+     "as_printed": "Kunle Olukotun"
+    },
+    {
+     "id": "name:fredrik-kjolstad-dblpgaxjgfg",
+     "as_printed": "Fredrik Kjolstad"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:010",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "They're the same picture: a software-verification flow adapted for hardware verification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andreas-loow-dblpcecxbjef",
+     "as_printed": "Andreas Lööw"
+    },
+    {
+     "id": "name:magnus-o-myreen-dblpjcxcjff",
+     "as_printed": "Magnus O. Myreen"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:011",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Design for Hardware Memory Model Verification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yao-hsiao-dblpcidxhhab",
+     "as_printed": "Yao Hsiao"
+    },
+    {
+     "id": "name:yasas-seneviratne-dblpcjixihjg",
+     "as_printed": "Yasas Seneviratne"
+    },
+    {
+     "id": "name:tommy-tracy-ii-dblpbibxefjd",
+     "as_printed": "Tommy Tracy II"
+    },
+    {
+     "id": "name:kevin-skadron-dblpsxkevinskadron",
+     "as_printed": "Kevin Skadron"
+    },
+    {
+     "id": "name:caroline-trippel-dblpbgcxjjjj",
+     "as_printed": "Caroline Trippel"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:012",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Nerv: Probabilistic Dynamic Partial Order Reduction for Hardware",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tianrui-wei-dblpdecxicac",
+     "as_printed": "Tianrui Wei"
+    },
+    {
+     "id": "name:shangyin-tan-dblpciaxfefh",
+     "as_printed": "Shangyin Tan"
+    },
+    {
+     "id": "name:koushik-sen-dblpaexebi",
+     "as_printed": "Koushik Sen"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:013",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "NFC: Next-generation Formal verification for high performance Caches",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tianrui-wei-dblpdecxicac",
+     "as_printed": "Tianrui Wei"
+    },
+    {
+     "id": "name:jerry-zhao-dblpaixfbic",
+     "as_printed": "Jerry Zhao"
+    },
+    {
+     "id": "name:krste-asanovic-dblpaxkrsteasanovic",
+     "as_printed": "Krste Asanovic"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:014",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Sandia's Formal Hardware Design and Verification, Present and Future",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:noah-evans-dblpbgxbabbi",
+     "as_printed": "Noah Evans"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:015",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Silver Oak: Hardware Software Co-Design and Co-Verification in Coq",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ben-blaxill",
+     "as_printed": "Ben Blaxill"
+    },
+    {
+     "id": "name:samuel-grutter-dblpbhhxiafa",
+     "as_printed": "Samuel Grütter"
+    },
+    {
+     "id": "name:jade-philipoom-dblpbfixfiba",
+     "as_printed": "Jade Philipoom"
+    },
+    {
+     "id": "name:satnam-singh-dblpdbxdfd",
+     "as_printed": "Satnam Singh"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:016",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Novel Numerical Hardware Design Methodology - From machine readable specification to optimized RTL",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:theo-drane-dblpcdxbajfe",
+     "as_printed": "Theo Drane"
+    },
+    {
+     "id": "name:bill-zorn-dblpcdcxdbdg",
+     "as_printed": "Bill Zorn"
+    },
+    {
+     "id": "name:samuel-coward-dblpchdxgacg",
+     "as_printed": "Samuel Coward"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:017",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Mixed-Abstraction HDLs and A Discussion on Other Aspects of HDL Design",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vighnesh-iyer-dblpcejxjfbg",
+     "as_printed": "Vighnesh Iyer"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "Borivoje Nikolic"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:018",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "New Embedded DSLs for Hardware Design and Verification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vighnesh-iyer-dblpcejxjfbg",
+     "as_printed": "Vighnesh Iyer"
+    },
+    {
+     "id": "name:kevin-laeufer-dblpcccxfijh",
+     "as_printed": "Kevin Laeufer"
+    },
+    {
+     "id": "name:young-jin-park",
+     "as_printed": "Young-Jin Park"
+    },
+    {
+     "id": "name:rohit-agarwal-dblpbcjxfgee",
+     "as_printed": "Rohit Agarwal"
+    },
+    {
+     "id": "name:lixiang-yin-dblpdihxafha",
+     "as_printed": "Lixiang Yin"
+    },
+    {
+     "id": "name:bryan-ngo-dblpdihxagaa",
+     "as_printed": "Bryan Ngo"
+    },
+    {
+     "id": "name:oliver-yu-dblpjaxbfjb",
+     "as_printed": "Oliver Yu"
+    },
+    {
+     "id": "name:koushik-sen-dblpaexebi",
+     "as_printed": "Koushik Sen"
+    },
+    {
+     "id": "name:borivoje-nikolic-dblpeaxgjji",
+     "as_printed": "Borivoje Nikolic"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:019",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Fearless Hardware Design",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rachit-nigam-dblpcaaxfdgc",
+     "as_printed": "Rachit Nigam"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:020",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Library-based Compartmentalisation on CHERI",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dapeng-gao-dblpfaxfgaj",
+     "as_printed": "Dapeng Gao"
+    },
+    {
+     "id": "name:robert-n-m-watson-dblphaxcbbi",
+     "as_printed": "Robert N. M. Watson"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:021",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Non-Newtonian Hardware Design for Longevity",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:guy-wilks-dblpebaxgccb",
+     "as_printed": "Guy Wilks"
+    },
+    {
+     "id": "name:jonathan-balkind-dblpbfhxcibc",
+     "as_printed": "Jonathan Balkind"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:022",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "On the Generality of Matrix Multiplication",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-alex-dblpeacxhhaa",
+     "as_printed": "Andrew Alex"
+    },
+    {
+     "id": "name:zachary-d-sisco-dblpdfexbehf",
+     "as_printed": "Zachary D. Sisco"
+    },
+    {
+     "id": "name:jonathan-balkind-dblpbfhxcibc",
+     "as_printed": "Jonathan Balkind"
+    }
+   ]
+  },
+  {
+   "id": "plarch2023:023",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "ChatGPT, Make a Secure Malloc for me",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jeremy-singer-dblpicxcbhg",
+     "as_printed": "Jeremy Singer"
+    },
+    {
+     "id": "name:zheng-wang-dblpwxzhengwangb",
+     "as_printed": "Zheng Wang"
+    }
+   ]
+  }
+ ]
+}

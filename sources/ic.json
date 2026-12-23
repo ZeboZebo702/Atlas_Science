@@ -1,0 +1,433 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ic",
+  "short": "IC",
+  "name": "Workshop on Incremental Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/ic/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "June 22, 2017",
+   "place": "Barcelona, Spain",
+   "web": "https://pldi17.sigplan.org/track/ic-2017-papers",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sebastian-erdweg-dblpgjxjbha",
+   "name": "Sebastian Erdweg",
+   "aliases": [],
+   "dblp": [
+    "69/9170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daco-harkes-dblpbeexecdf",
+   "name": "Daco Harkes",
+   "aliases": [],
+   "dblp": [
+    "144/4235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eelco-visser-dblpaaxfhaf",
+   "name": "Eelco Visser",
+   "aliases": [],
+   "dblp": [
+    "00/5705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fritz-henglein-dblphxfritzhenglein",
+   "name": "Fritz Henglein",
+   "aliases": [],
+   "dblp": [
+    "h/FritzHenglein"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guido-salvaneschi-dblpbexhjbf",
+   "name": "Guido Salvaneschi",
+   "aliases": [],
+   "dblp": [
+    "14/7915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-cheney-dblpjgxdcfd",
+   "name": "James Cheney",
+   "aliases": [],
+   "dblp": [
+    "96/3253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ken-friis-larsen-dblpgaxgfah",
+   "name": "Ken Friis Larsen",
+   "aliases": [],
+   "dblp": [
+    "60/6507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyle-headley-dblpbgaxifcb",
+   "name": "Kyle Headley",
+   "aliases": [],
+   "dblp": [
+    "160/8521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:markus-volter-dblphdxheb",
+   "name": "Markus Völter",
+   "aliases": [],
+   "dblp": [
+    "73/741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-a-hammer-dblphdxbadcc",
+   "name": "Matthew A. Hammer",
+   "aliases": [],
+   "dblp": [
+    "73/10322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mira-mezini-dblpmxmiramezini",
+   "name": "Mira Mezini",
+   "aliases": [],
+   "dblp": [
+    "m/MiraMezini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mirko-kohler-dblpddxbacddyb",
+   "name": "Mirko Köhler",
+   "aliases": [],
+   "dblp": [
+    "33/10233-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicholas-d-matsakis-dblphexfhbc",
+   "name": "Nicholas D. Matsakis",
+   "aliases": [],
+   "dblp": [
+    "74/5712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philipp-haller-dblpjexfhig",
+   "name": "Philipp Haller",
+   "aliases": [],
+   "dblp": [
+    "94/5786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rastislav-bodik-dblpcaxbifi",
+   "name": "Rastislav Bodík",
+   "aliases": [],
+   "dblp": [
+    "20/1858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rohin-shah-dblpbefxbaaj",
+   "name": "Rohin Shah",
+   "aliases": [],
+   "dblp": [
+    "145/1009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rudi-horn-dblpccdxecjj",
+   "name": "Rudi Horn",
+   "aliases": [],
+   "dblp": [
+    "223/4299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tamas-szabo-dblpffxgjgi",
+   "name": "Tamás Szabó",
+   "aliases": [],
+   "dblp": [
+    "55/6968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ic2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ic2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sebastian-erdweg-dblpgjxjbha",
+     "as_printed": "Sebastian Erdweg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-a-hammer-dblphdxbadcc",
+     "as_printed": "Matthew A. Hammer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ic2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "keynote",
+   "title": "Incrementalizing the Rust Compiler",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nicholas-d-matsakis-dblphexfhbc",
+     "as_printed": "Nicholas D. Matsakis"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "IncAL: A DSL for Incremental Program Analysis with Lattices",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tamas-szabo-dblpffxgjgi",
+     "as_printed": "Tamás Szabó"
+    },
+    {
+     "id": "name:markus-volter-dblphdxheb",
+     "as_printed": "Markus Völter"
+    },
+    {
+     "id": "name:sebastian-erdweg-dblpgjxjbha",
+     "as_printed": "Sebastian Erdweg"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Automated Incrementalization through Synthesis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rohin-shah-dblpbefxbaaj",
+     "as_printed": "Rohin Shah"
+    },
+    {
+     "id": "name:rastislav-bodik-dblpcaxbifi",
+     "as_printed": "Rastislav Bodík"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "IceDust Calculation Strategy Composition Performance in Web Applications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daco-harkes-dblpbeexecdf",
+     "as_printed": "Daco Harkes"
+    },
+    {
+     "id": "name:eelco-visser-dblpaaxfhaf",
+     "as_printed": "Eelco Visser"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Automatic Incrementalization of Functional Reports",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ken-friis-larsen-dblpgaxgfah",
+     "as_printed": "Ken Friis Larsen"
+    },
+    {
+     "id": "name:fritz-henglein-dblphxfritzhenglein",
+     "as_printed": "Fritz Henglein"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Incremental Relational Lenses",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rudi-horn-dblpccdxecjj",
+     "as_printed": "Rudi Horn"
+    },
+    {
+     "id": "name:james-cheney-dblpjgxdcfd",
+     "as_printed": "James Cheney"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Privacy-aware Distributed Incremental Computation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mirko-kohler-dblpddxbacddyb",
+     "as_printed": "Mirko Köhler"
+    },
+    {
+     "id": "name:philipp-haller-dblpjexfhig",
+     "as_printed": "Philipp Haller"
+    },
+    {
+     "id": "name:sebastian-erdweg-dblpgjxjbha",
+     "as_printed": "Sebastian Erdweg"
+    },
+    {
+     "id": "name:mira-mezini-dblpmxmiramezini",
+     "as_printed": "Mira Mezini"
+    },
+    {
+     "id": "name:guido-salvaneschi-dblpbexhjbf",
+     "as_printed": "Guido Salvaneschi"
+    }
+   ]
+  },
+  {
+   "id": "ic2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Tuning Data and Control Structures for Incremental Computation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kyle-headley-dblpbgaxifcb",
+     "as_printed": "Kyle Headley"
+    }
+   ]
+  }
+ ]
+}

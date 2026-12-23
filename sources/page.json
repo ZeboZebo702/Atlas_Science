@@ -1,0 +1,841 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "page",
+  "short": "PAgE",
+  "name": "Workshop on Principles of Agentic Engineering",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PAgE_atlas",
+  "site": "https://atlas-science.github.io/PAgE_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "June 15, 2026",
+   "place": "Boulder, CO, USA",
+   "web": "https://pldi26.sigplan.org/home/page-2026",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:martin-c-rinard-dblprxmartincrinard",
+   "name": "Martin C. Rinard",
+   "aliases": [],
+   "dblp": [
+    "r/MartinCRinard"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:satish-chandra-dblpcxsatishchandra",
+   "name": "Satish Chandra",
+   "aliases": [],
+   "dblp": [
+    "c/SatishChandra"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tyler-sorensen-dblpeexjgahyb",
+   "name": "Tyler Sorensen",
+   "aliases": [],
+   "dblp": [
+    "44/9607-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:abhijit-ramesh-dblpdfhxecba",
+   "name": "Abhijit Ramesh",
+   "aliases": [],
+   "dblp": [
+    "357/4210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-symeonidis",
+   "name": "Andreas Symeonidis",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ankush-das-dblpbgbxcbbb",
+   "name": "Ankush Das",
+   "aliases": [],
+   "dblp": [
+    "161/2111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:avaljot-singh-dblpddjxajdg",
+   "name": "Avaljot Singh",
+   "aliases": [],
+   "dblp": [
+    "339/0936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-zorn-dblpzxbgzorn",
+   "name": "Ben Zorn",
+   "aliases": [],
+   "dblp": [
+    "z/BGZorn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brendan-coyne",
+   "name": "Brendan Coyne",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dan-grossman-dblpgxdangrossman",
+   "name": "Dan Grossman",
+   "aliases": [],
+   "dblp": [
+    "g/DanGrossman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eleftherios-ioannidis-dblpcebxgdhj",
+   "name": "Eleftherios Ioannidis",
+   "aliases": [],
+   "dblp": [
+    "241/6379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabian-zaiser-dblpcejxffhi",
+   "name": "Fabian Zaiser",
+   "aliases": [],
+   "dblp": [
+    "249/5578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gagandeep-singh",
+   "name": "Gagandeep Singh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gagandeep-singh-dblpgexdhehyb",
+   "name": "Gagandeep Singh",
+   "aliases": [],
+   "dblp": [
+    "64/3747-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gogul-balakrishnan-dblpigxfbag",
+   "name": "Gogul Balakrishnan",
+   "aliases": [],
+   "dblp": [
+    "86/5106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guido-martinez-dblpbifxagfh",
+   "name": "Guido Martínez",
+   "aliases": [],
+   "dblp": [
+    "185/0657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hiroyuki-katsura-dblpchjxfcef",
+   "name": "Hiroyuki Katsura",
+   "aliases": [],
+   "dblp": [
+    "279/5245"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:isha-chaudhary-dblpdeaxdjca",
+   "name": "Isha Chaudhary",
+   "aliases": [],
+   "dblp": [
+    "340/3920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joshua-b-tenenbaum-dblptxjoshuabtenenbaum",
+   "name": "Joshua B. Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "t/JoshuaBTenenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jose-pablo-cambronero-dblpcaexdhbb",
+   "name": "José Pablo Cambronero",
+   "aliases": [],
+   "dblp": [
+    "204/3711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kavya-sachdeva-dblpecexfbic",
+   "name": "Kavya Sachdeva",
+   "aliases": [],
+   "dblp": [
+    "424/5182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kayvan-memarian-dblpcixbaiba",
+   "name": "Kayvan Memarian",
+   "aliases": [],
+   "dblp": [
+    "28/10810"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:madan-musuvathi-dblpjfxgfhi",
+   "name": "Madan Musuvathi",
+   "aliases": [],
+   "dblp": [
+    "95/6578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matin-ghavami-dblpdafxeehd",
+   "name": "Matin Ghavami",
+   "aliases": [],
+   "dblp": [
+    "305/4473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mccoy-becker-dblpdiaxgeai",
+   "name": "McCoy Becker",
+   "aliases": [],
+   "dblp": [
+    "380/6408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:meghana-aparna-sistla-dblpcehxbdjb",
+   "name": "Meghana Aparna Sistla",
+   "aliases": [],
+   "dblp": [
+    "247/1391"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michele-tufano-dblpbggxejfh",
+   "name": "Michele Tufano",
+   "aliases": [],
+   "dblp": [
+    "166/4957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:patrick-rondon-dblpccgxfhgh",
+   "name": "Patrick Rondon",
+   "aliases": [],
+   "dblp": [
+    "226/5767"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peli-de-halleux-dblpdhxdeah",
+   "name": "Peli de Halleux",
+   "aliases": [],
+   "dblp": [
+    "37/3407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-sewell-dblphexbif",
+   "name": "Peter Sewell",
+   "aliases": [],
+   "dblp": [
+    "74/185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prineet-parhar",
+   "name": "Prineet Parhar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:reese-levine-dblpddjxaije",
+   "name": "Reese Levine",
+   "aliases": [],
+   "dblp": [
+    "339/0894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sayan-ranu-dblpdixhgi",
+   "name": "Sayan Ranu",
+   "aliases": [],
+   "dblp": [
+    "38/768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shan-lu-dblpdbxfjbgyb",
+   "name": "Shan Lu",
+   "aliases": [],
+   "dblp": [
+    "31/5916-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shraddha-barke-dblpccixjbag",
+   "name": "Shraddha Barke",
+   "aliases": [],
+   "dblp": [
+    "228/9106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shubham-ugare-dblpcchxdabe",
+   "name": "Shubham Ugare",
+   "aliases": [],
+   "dblp": [
+    "227/3014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:theodoros-tsampouris-dblpecdxjccb",
+   "name": "Theodoros Tsampouris",
+   "aliases": [],
+   "dblp": [
+    "423/9221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:timothy-j-o-donnell-dblpijxdbii",
+   "name": "Timothy J. O'Donnell",
+   "aliases": [],
+   "dblp": [
+    "89/3188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vedaant-jain-dblpeefxgjia",
+   "name": "Vedaant Jain",
+   "aliases": [],
+   "dblp": [
+    "445/6980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vikash-mansinghka-dblpcdxbhdb",
+   "name": "Vikash Mansinghka",
+   "aliases": [],
+   "dblp": [
+    "23/1731"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "page2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "page2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:shraddha-barke-dblpccixjbag",
+     "as_printed": "Shraddha Barke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peli-de-halleux-dblpdhxdeah",
+     "as_printed": "Peli de Halleux",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dan-grossman-dblpgxdangrossman",
+     "as_printed": "Dan Grossman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:madan-musuvathi-dblpjfxgfhi",
+     "as_printed": "Madan Musuvathi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ben-zorn-dblpzxbgzorn",
+     "as_printed": "Ben Zorn",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "page2026:002",
+   "edition": 1,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "page2026:003",
+   "edition": 1,
+   "year": 2026,
+   "kind": "keynote",
+   "title": "Formal Methods for Frontier AI Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gagandeep-singh",
+     "as_printed": "Gagandeep Singh"
+    }
+   ]
+  },
+  {
+   "id": "page2026:004",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Agentic Code Reasoning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shubham-ugare-dblpcchxdabe",
+     "as_printed": "Shubham Ugare"
+    },
+    {
+     "id": "name:satish-chandra-dblpcxsatishchandra",
+     "as_printed": "Satish Chandra"
+    }
+   ]
+  },
+  {
+   "id": "page2026:005",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Towards Verified Code Reasoning by LLMs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:meghana-aparna-sistla-dblpcehxbdjb",
+     "as_printed": "Meghana Aparna Sistla"
+    },
+    {
+     "id": "name:gogul-balakrishnan-dblpigxfbag",
+     "as_printed": "Gogul Balakrishnan"
+    },
+    {
+     "id": "name:patrick-rondon-dblpccgxfhgh",
+     "as_printed": "Patrick Rondon"
+    },
+    {
+     "id": "name:jose-pablo-cambronero-dblpcaexdhbb",
+     "as_printed": "José Pablo Cambronero"
+    },
+    {
+     "id": "name:michele-tufano-dblpbggxejfh",
+     "as_printed": "Michele Tufano"
+    },
+    {
+     "id": "name:satish-chandra-dblpcxsatishchandra",
+     "as_printed": "Satish Chandra"
+    }
+   ]
+  },
+  {
+   "id": "page2026:006",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Testing, Credible Compilation, and Verification in the Axon Verified Compiler in Lean and Claude Code",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-c-rinard-dblprxmartincrinard",
+     "as_printed": "Martin C. Rinard"
+    }
+   ]
+  },
+  {
+   "id": "page2026:007",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "The Next Frontier for AI-Generated Kernels: Correctness",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:guido-martinez-dblpbifxagfh",
+     "as_printed": "Guido Martínez"
+    },
+    {
+     "id": "name:tyler-sorensen-dblpeexjgahyb",
+     "as_printed": "Tyler Sorensen"
+    }
+   ]
+  },
+  {
+   "id": "page2026:008",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Testing LLM-Generated Distributed Protocol Code",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ankush-das-dblpbgbxcbbb",
+     "as_printed": "Ankush Das"
+    },
+    {
+     "id": "name:brendan-coyne",
+     "as_printed": "Brendan Coyne"
+    }
+   ]
+  },
+  {
+   "id": "page2026:009",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Combining Agentic AI and Lightweight Formal Methods To Find Bugs in a Production Hypervisor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hiroyuki-katsura-dblpchjxfcef",
+     "as_printed": "Hiroyuki Katsura"
+    },
+    {
+     "id": "name:kayvan-memarian-dblpcixbaiba",
+     "as_printed": "Kayvan Memarian"
+    },
+    {
+     "id": "name:peter-sewell-dblphexbif",
+     "as_printed": "Peter Sewell"
+    }
+   ]
+  },
+  {
+   "id": "page2026:010",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "From Workarounds to Root Causes: Experience Using Agentic Workflows to Debug Complex Browser GPU Compiler Stacks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:abhijit-ramesh-dblpdfhxecba",
+     "as_printed": "Abhijit Ramesh"
+    },
+    {
+     "id": "name:reese-levine-dblpddjxaije",
+     "as_printed": "Reese Levine"
+    },
+    {
+     "id": "name:tyler-sorensen-dblpeexjgahyb",
+     "as_printed": "Tyler Sorensen"
+    }
+   ]
+  },
+  {
+   "id": "page2026:011",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Event-based Design Abstractions for Agent Harnesses",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mccoy-becker-dblpdiaxgeai",
+     "as_printed": "McCoy Becker"
+    },
+    {
+     "id": "name:matin-ghavami-dblpdafxeehd",
+     "as_printed": "Matin Ghavami"
+    },
+    {
+     "id": "name:fabian-zaiser-dblpcejxffhi",
+     "as_printed": "Fabian Zaiser"
+    },
+    {
+     "id": "name:timothy-j-o-donnell-dblpijxdbii",
+     "as_printed": "Timothy J. O'Donnell"
+    },
+    {
+     "id": "name:martin-c-rinard-dblprxmartincrinard",
+     "as_printed": "Martin C. Rinard"
+    },
+    {
+     "id": "name:joshua-b-tenenbaum-dblptxjoshuabtenenbaum",
+     "as_printed": "Joshua B. Tenenbaum"
+    },
+    {
+     "id": "name:vikash-mansinghka-dblpcdxbhdb",
+     "as_printed": "Vikash Mansinghka"
+    }
+   ]
+  },
+  {
+   "id": "page2026:012",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Lumos: Let there be Language Model System Certification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:isha-chaudhary-dblpdeaxdjca",
+     "as_printed": "Isha Chaudhary"
+    },
+    {
+     "id": "name:vedaant-jain-dblpeefxgjia",
+     "as_printed": "Vedaant Jain"
+    },
+    {
+     "id": "name:prineet-parhar",
+     "as_printed": "Prineet Parhar"
+    },
+    {
+     "id": "name:kavya-sachdeva-dblpecexfbic",
+     "as_printed": "Kavya Sachdeva"
+    },
+    {
+     "id": "name:avaljot-singh-dblpddjxajdg",
+     "as_printed": "Avaljot Singh"
+    },
+    {
+     "id": "name:sayan-ranu-dblpdixhgi",
+     "as_printed": "Sayan Ranu"
+    },
+    {
+     "id": "name:gagandeep-singh-dblpgexdhehyb",
+     "as_printed": "Gagandeep Singh"
+    }
+   ]
+  },
+  {
+   "id": "page2026:013",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Lazy Validation and Self-Healing for Agentic Programs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:theodoros-tsampouris-dblpecdxjccb",
+     "as_printed": "Theodoros Tsampouris"
+    },
+    {
+     "id": "name:eleftherios-ioannidis-dblpcebxgdhj",
+     "as_printed": "Eleftherios Ioannidis"
+    },
+    {
+     "id": "name:andreas-symeonidis",
+     "as_printed": "Andreas Symeonidis"
+    }
+   ]
+  },
+  {
+   "id": "page2026:014",
+   "edition": 1,
+   "year": 2026,
+   "kind": "keynote",
+   "title": "Can Coding Agents Write Verifiably Correct Software?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shan-lu-dblpdbxfjbgyb",
+     "as_printed": "Shan Lu"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "plooc",
+  "short": "PLOOC",
+  "name": "Workshop on Programming Languages Technology for Massive Open Online Courses",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/PLDI_atlas",
+  "site": "https://atlas-science.github.io/PLDI_atlas/plooc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "June 21, 2013",
+   "place": "Seattle, WA, USA",
+   "web": "https://people.csail.mit.edu/asolar/plooc2013",
+   "programme": true,
+   "host": "pldi"
+  },
+  {
+   "n": 2,
+   "year": 2014,
+   "dates": "June 13, 2014",
+   "place": "Edinburgh, UK",
+   "web": "https://people.csail.mit.edu/asolar/plooc2014",
+   "programme": true,
+   "host": "pldi"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:armando-solar-lezama-dblpjfxgjbj",
+   "name": "Armando Solar-Lezama",
+   "aliases": [],
+   "dblp": [
+    "95/6919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rishabh-singh-dblpcfxhafgyb",
+   "name": "Rishabh Singh",
+   "aliases": [],
+   "dblp": [
+    "25/7056-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sumit-gulwani-dblpgxsumitgulwani",
+   "name": "Sumit Gulwani",
+   "aliases": [],
+   "dblp": [
+    "g/SumitGulwani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-ruef-dblpbdfxfjhg",
+   "name": "Andrew Ruef",
+   "aliases": [],
+   "dblp": [
+    "135/5976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dan-grossman-dblpgxdangrossman",
+   "name": "Dan Grossman",
+   "aliases": [],
+   "dblp": [
+    "g/DanGrossman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-perelman-dblpabxbbfbf",
+   "name": "Daniel Perelman",
+   "aliases": [],
+   "dblp": [
+    "01/11515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ivan-radicek-dblpbedxhdgj",
+   "name": "Ivan Radicek",
+   "aliases": [],
+   "dblp": [
+    "143/7369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:loris-d-antoni-dblpifxhha",
+   "name": "Loris D'Antoni",
+   "aliases": [],
+   "dblp": [
+    "85/770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-t-vechev-dblpjdxcbij",
+   "name": "Martin T. Vechev",
+   "aliases": [],
+   "dblp": [
+    "93/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michal-moskal-dblpcixhcb",
+   "name": "Michal Moskal",
+   "aliases": [],
+   "dblp": [
+    "28/721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-c-miller-dblpmxrobmiller",
+   "name": "Robert C. Miller",
+   "aliases": [],
+   "dblp": [
+    "m/RobMiller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanjit-a-seshia-dblpsxsanjitaseshia",
+   "name": "Sanjit A. Seshia",
+   "aliases": [],
+   "dblp": [
+    "s/SanjitASeshia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:scott-rixner-dblpeexfbgb",
+   "name": "Scott Rixner",
+   "aliases": [],
+   "dblp": [
+    "44/5161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sriram-k-rajamani-dblprxsriramkrajamani",
+   "name": "Sriram K. Rajamani",
+   "aliases": [],
+   "dblp": [
+    "r/SriramKRajamani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:swarat-chaudhuri-dblpdhxgbaa",
+   "name": "Swarat Chaudhuri",
+   "aliases": [],
+   "dblp": [
+    "37/6100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "plooc2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plooc2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sumit-gulwani-dblpgxsumitgulwani",
+     "as_printed": "Sumit Gulwani",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plooc2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "keynote",
+   "title": "Anatomy of a MOOC",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:scott-rixner-dblpeexfbgb",
+     "as_printed": "Scott Rixner"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Massively Empowered Classrooms",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sriram-k-rajamani-dblprxsriramkrajamani",
+     "as_printed": "Sriram K. Rajamani"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Actual Needs and Opportunities Based on Teaching a Programming Languages MOOC",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dan-grossman-dblpgxdangrossman",
+     "as_printed": "Dan Grossman"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Caesar: Crowdsourced Code Review in the Classroom",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:robert-c-miller-dblpmxrobmiller",
+     "as_printed": "Robert C. Miller"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "The AutoGrader Tool for Correcting Errors in Programming Assignments",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rishabh-singh-dblpcfxhafgyb",
+     "as_printed": "Rishabh Singh"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:008",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Meeting the MOOC Challenge for Embedded Systems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sanjit-a-seshia-dblpsxsanjitaseshia",
+     "as_printed": "Sanjit A. Seshia"
+    }
+   ]
+  },
+  {
+   "id": "plooc2013:009",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Formal methods for computer-aided STEM Education",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sumit-gulwani-dblpgxsumitgulwani",
+     "as_printed": "Sumit Gulwani"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:000",
+   "edition": 2,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plooc2014:001",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:armando-solar-lezama-dblpjfxgjbj",
+     "as_printed": "Armando Solar-Lezama",
+     "role": "organizer"
+    },
+    {
+     "id": "name:swarat-chaudhuri-dblpdhxgbaa",
+     "as_printed": "Swarat Chaudhuri",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:002",
+   "edition": 2,
+   "year": 2014,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "plooc2014:003",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Test-Driven Synthesis for Automated Grading and Feedback for Introductory Computer Science Assignments",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-perelman-dblpabxbbfbf",
+     "as_printed": "Daniel Perelman"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:004",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "MOOC Tutoring With Statistical Models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:martin-t-vechev-dblpjdxcbij",
+     "as_printed": "Martin T. Vechev"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:005",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Tap Here: A Diff-powered programming Tutorial Engine",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michal-moskal-dblpcixhcb",
+     "as_printed": "Michal Moskal"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:006",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Teaching Finite Automata with Automata Tutor",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:loris-d-antoni-dblpifxhha",
+     "as_printed": "Loris D'Antoni"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:007",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Build it Break it: A secure coding competition",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:andrew-ruef-dblpbdfxfjhg",
+     "as_printed": "Andrew Ruef"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:008",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Feedback Generation for Performance Problems in Introductory Programming Assignments",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ivan-radicek-dblpbedxhdgj",
+     "as_printed": "Ivan Radicek"
+    }
+   ]
+  },
+  {
+   "id": "plooc2014:009",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Semantic Clustering of Student Solutions",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rishabh-singh-dblpcfxhafgyb",
+     "as_printed": "Rishabh Singh"
+    }
+   ]
+  }
+ ]
+}
