@@ -103,6 +103,9 @@ aside { background: var(--surface); border: 1px solid var(--line); border-radius
 .cat > summary .muted { font-size: 0.82rem; }
 .cat[open] > summary { color: var(--accent); }
 .cat table { margin: 0 0 8px; }
+.next { margin-top: 16px; }
+.all > summary { cursor: pointer; border-top: 1px solid var(--line); padding: 4px 0; }
+.all > summary h3 { display: inline-block; margin: 4px 0; }
 aside h2 { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.25; margin: 6px 0 4px; text-wrap: balance; }
 aside h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 16px 0 6px; }
 aside p { margin: 0 0 8px; }
@@ -1486,9 +1489,9 @@ function atlasBoot(A, API) {
     document.getElementById("card").innerHTML =
       `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (HAS_TALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
       kpis + tops +
-      `<h3>${L.sym}${which}</h3><div id="meetings">${meetingLists()}</div>`;
+      `<div id="meetings">${meetingLists()}</div>`;
   }
-  // The meetings: one folded list per conference, then "Upcoming" and "Last call".
+  // First "Upcoming" and "Last call", then the meetings: one folded list per conference, all of them in one folded section.
   // Nothing is listed until a list is opened (a click on its line).
   function meetingLists() {
     const L = t(), S = meetings(), now = Date.now();
@@ -1500,22 +1503,25 @@ function atlasBoot(A, API) {
     }).join("");
     const list = (id, name, n, what) => `<details class="cat" data-cat="${id}"><summary><b>${name}</b> <span class="muted">(${n}) · ${what}</span></summary><div></div></details>`;
     const up = S.filter(isUpcoming).length, call = S.filter(s => isLastCall(s, now)).length;
-    return cats + (up || S.some(isAhead) ? list("up", L.upcomingH, up, L.upcomingT(SOON)) : "") + (call ? list("call", L.callH, call, L.callT(CALL_MONTHS)) : "");
+    const next = (up || S.some(isAhead) ? list("up", L.upcomingH, up, L.upcomingT(SOON)) : "") + (call ? list("call", L.callH, call, L.callT(CALL_MONTHS)) : "");
+    const which = allOn() ? "" : ` <span class="muted">(${ABC.filter(x => CF.has(x)).map(x => esc(CONFS[x].short)).join(", ")})</span>`;
+    return (next ? `<div class="next">${next}</div>` : "") +
+      (MULTI ? `<details class="all"><summary><h3>${L.sym}${which} <span class="muted">(${S.filter(s => !isAhead(s)).length.toLocaleString("en")})</span></h3></summary>${cats}</details>` : `<h3>${L.sym}</h3>${cats}`);
   }
   // The meetings of the ticked conferences: those of the atlas, and the coming ones of calls.json (dates, place, deadlines).
   // That file is one for all atlases and lies beside the joint atlas; the page works without it.
   const JOINT = "https://zebozebo702.github.io/Atlas_Science/";
   function meetings() {
     const S = A.workshops.filter(cfOn), at = new Map(CONFS.map((c, x) => [MULTI ? c.id : M.id, x]));
-    const all = new Map(S.map(s => [(s.c || 0) + "/" + s.year, s]));
+    // (a conference may meet twice in a year: a line of calls.json is for its last meeting of that year)
+    const nth = new Map(S.map((s, i) => [(s.c || 0) + "/" + s.year, i]));
     (window.ATLAS_CALLS || []).forEach(m => {
-      const c = at.get(m.id), k = c + "/" + m.year, s = all.get(k);
+      const c = at.get(m.id), i = nth.get(c + "/" + m.year), s = S[i];
       if (c === undefined || !cfOn({ c })) return;
-      if (!s) all.set(k, { c, n: "", papers: 0, has: false, ...m });
-      else if (!s.has) all.set(k, { ...s, ...m, place: m.place || s.place, dates: m.dates || s.dates, span: undefined });
-      else all.set(k, { ...m, ...s });
+      if (!s) S.push({ c, n: "", papers: 0, has: false, ...m });
+      else S[i] = s.has ? { ...m, ...s } : { ...s, ...m, place: m.place || s.place, dates: m.dates || s.dates, span: undefined };
     });
-    return [...all.values()];
+    return S;
   }
   if (!window.ATLAS_CALLS) {
     window.ATLAS_CALLS = [];
