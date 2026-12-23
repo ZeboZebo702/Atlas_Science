@@ -1,0 +1,1686 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "smile",
+  "short": "SMILE",
+  "name": "European Workshop on 3D Structure from Multiple Images of Large-Scale Environments",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/smile/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1998,
+   "dates": "June 2-6, 1998",
+   "place": "Freiburg, Germany",
+   "web": "https://link.springer.com/book/10.1007/3-540-49437-5",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2000,
+   "dates": "June 26 - July 1, 2000",
+   "place": "Dublin, Ireland",
+   "web": "https://link.springer.com/book/10.1007/3-540-45296-6",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:luc-van-gool-dblpgbxfabh",
+   "name": "Luc Van Gool",
+   "aliases": [],
+   "dblp": [
+    "61/5017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+   "name": "Marc Pollefeys",
+   "aliases": [],
+   "dblp": [
+    "p/MarcPollefeys"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+   "name": "Andrew Zisserman",
+   "aliases": [],
+   "dblp": [
+    "z/AndrewZisserman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reinhard-koch-dblpffxgfhh",
+   "name": "Reinhard Koch",
+   "aliases": [],
+   "dblp": [
+    "55/6577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-j-davison-dblpdxandrewjdavison",
+   "name": "Andrew J. Davison",
+   "aliases": [],
+   "dblp": [
+    "d/AndrewJDavison"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bill-triggs-dblpejxbgcc",
+   "name": "Bill Triggs",
+   "aliases": [],
+   "dblp": [
+    "49/1622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:camillo-j-taylor-dblptxcamillojtaylor",
+   "name": "Camillo J. Taylor",
+   "aliases": [],
+   "dblp": [
+    "t/CamilloJTaylor"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+   "name": "Cornelia Fermüller",
+   "aliases": [],
+   "dblp": [
+    "f/CorneliaFermuller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-nister-dblpahxbfdd",
+   "name": "David Nistér",
+   "aliases": [],
+   "dblp": [
+    "07/1533"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
+   "name": "Gregory G. Slabaugh",
+   "aliases": [],
+   "dblp": [
+    "s/GregoryGSlabaugh"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heung-yeung-shum-dblpsxharryshum",
+   "name": "Heung-Yeung Shum",
+   "aliases": [],
+   "dblp": [
+    "s/HarryShum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-ponce-dblppxjeanponce",
+   "name": "Jean Ponce",
+   "aliases": [],
+   "dblp": [
+    "p/JeanPonce"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ken-ichi-kanatani-dblpkxkenichikanatani",
+   "name": "Ken-ichi Kanatani",
+   "aliases": [],
+   "dblp": [
+    "k/KenichiKanatani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kurt-cornelis-dblpeexcgcf",
+   "name": "Kurt Cornelis",
+   "aliases": [],
+   "dblp": [
+    "44/2625"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lutz-falkenhagen-dblpeaxedhd",
+   "name": "Lutz Falkenhagen",
+   "aliases": [],
+   "dblp": [
+    "40/4373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maarten-vergauwen-dblpaixdeji",
+   "name": "Maarten Vergauwen",
+   "aliases": [],
+   "dblp": [
+    "08/3498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:p-anandan-dblpdexgfjyb",
+   "name": "P. Anandan",
+   "aliases": [],
+   "dblp": [
+    "34/659-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-e-debevec-dblpdxpauledebevec",
+   "name": "Paul E. Debevec",
+   "aliases": [],
+   "dblp": [
+    "d/PaulEDebevec"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-szeliski-dblpegxcbig",
+   "name": "Richard Szeliski",
+   "aliases": [],
+   "dblp": [
+    "46/2186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roger-mohr-dblpmxrogermohr",
+   "name": "Roger Mohr",
+   "aliases": [],
+   "dblp": [
+    "m/RogerMohr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sing-bing-kang-dblpkxsingbingkang",
+   "name": "Sing Bing Kang",
+   "aliases": [],
+   "dblp": [
+    "k/SingBingKang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-brodsky-dblphhxehhf",
+   "name": "Tomás Brodský",
+   "aliases": [],
+   "dblp": [
+    "77/4775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+   "name": "Yiannis Aloimonos",
+   "aliases": [],
+   "dblp": [
+    "a/YiannisAloimonos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhengyou-zhang-dblphdxfaed",
+   "name": "Zhengyou Zhang",
+   "aliases": [],
+   "dblp": [
+    "73/5043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-w-fitzgibbon-dblpfxandrewwfitzgibbon",
+   "name": "Andrew W. Fitzgibbon",
+   "aliases": [],
+   "dblp": [
+    "f/AndrewWFitzgibbon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexey-zalesny-dblpcgxcgia",
+   "name": "Alexey Zalesny",
+   "aliases": [],
+   "dblp": [
+    "26/2680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amnon-shashua-dblpehxbejc",
+   "name": "Amnon Shashua",
+   "aliases": [],
+   "dblp": [
+    "47/1492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:augusto-sarti-dblpbbxbdig",
+   "name": "Augusto Sarti",
+   "aliases": [],
+   "dblp": [
+    "11/1386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:damien-minaud-dblpcgxgjhi",
+   "name": "Damien Minaud",
+   "aliases": [],
+   "dblp": [
+    "26/6978"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daphna-weinshall-dblpjdxbfgi",
+   "name": "Daphna Weinshall",
+   "aliases": [],
+   "dblp": [
+    "93/1568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:didier-bondyfalat-dblpffxebfh",
+   "name": "Didier Bondyfalat",
+   "aliases": [],
+   "dblp": [
+    "55/4157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:didier-stricker-dblpacxfehi",
+   "name": "Didier Stricker",
+   "aliases": [],
+   "dblp": [
+    "02/5478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dirk-reiners-dblpicxdgff",
+   "name": "Dirk Reiners",
+   "aliases": [],
+   "dblp": [
+    "82/3655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-pedersini-dblphixbaah",
+   "name": "Federico Pedersini",
+   "aliases": [],
+   "dblp": [
+    "78/1007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-siering-dblpdcxbcdg",
+   "name": "Frank Siering",
+   "aliases": [],
+   "dblp": [
+    "32/1236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geoffrey-cross-dblpdcxfhje",
+   "name": "Geoffrey Cross",
+   "aliases": [],
+   "dblp": [
+    "32/5794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gilles-debunne-dblpjjxcae",
+   "name": "Gilles Debunne",
+   "aliases": [],
+   "dblp": [
+    "99/204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gudrun-klinker-dblpkxgudrunklinker",
+   "name": "Gudrun Klinker",
+   "aliases": [],
+   "dblp": [
+    "k/GudrunKlinker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gunnar-sparr-dblpjexbbdi",
+   "name": "Gunnar Sparr",
+   "aliases": [],
+   "dblp": [
+    "94/1138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hagen-schumann-dblpaaxebgi",
+   "name": "Hagen Schumann",
+   "aliases": [],
+   "dblp": [
+    "00/4168"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-p-mellor-dblpggxbhc",
+   "name": "J. P. Mellor",
+   "aliases": [],
+   "dblp": [
+    "66/172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinxiang-chai-dblpgcxbfig",
+   "name": "Jinxiang Chai",
+   "aliases": [],
+   "dblp": [
+    "62/1586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-phillip-mellor-dblpbjjxfdgj",
+   "name": "John Phillip Mellor",
+   "aliases": [],
+   "dblp": [
+    "199/5369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:long-quan-dblpaexfhf",
+   "name": "Long Quan",
+   "aliases": [],
+   "dblp": [
+    "04/575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mei-han-dblpcgxefid",
+   "name": "Mei Han",
+   "aliases": [],
+   "dblp": [
+    "26/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-irani-dblpaexdbja",
+   "name": "Michal Irani",
+   "aliases": [],
+   "dblp": [
+    "04/3190"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nobuyuki-kita-dblpggxfggd",
+   "name": "Nobuyuki Kita",
+   "aliases": [],
+   "dblp": [
+    "66/5663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-baker-dblpjbxejdi",
+   "name": "Patrick Baker",
+   "aliases": [],
+   "dblp": [
+    "91/4938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-johannes-neugebauer-dblpibxbcfd",
+   "name": "Peter Johannes Neugebauer",
+   "aliases": [],
+   "dblp": [
+    "81/1253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-h-s-torr-dblptxphiliphstorr",
+   "name": "Philip H. S. Torr",
+   "aliases": [],
+   "dblp": [
+    "t/PhilipHSTorr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-pritchett-dblpghxebih",
+   "name": "Philip Pritchett",
+   "aliases": [],
+   "dblp": [
+    "67/4187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippe-robert-dblpjhxhdg",
+   "name": "Philippe Robert",
+   "aliases": [],
+   "dblp": [
+    "97/736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-buschmann-dblpgexdade",
+   "name": "R. Buschmann",
+   "aliases": [],
+   "dblp": [
+    "64/3034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-i-hartley-dblphxrihartley",
+   "name": "Richard I. Hartley",
+   "aliases": [],
+   "dblp": [
+    "h/RIHartley"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-pless-dblphgxbjgh",
+   "name": "Robert Pless",
+   "aliases": [],
+   "dblp": [
+    "76/1967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shai-avidan-dblpacxgbh",
+   "name": "Shai Avidan",
+   "aliases": [],
+   "dblp": [
+    "02/617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:silviu-burtescu-dblpacxdabj",
+   "name": "Silviu Burtescu",
+   "aliases": [],
+   "dblp": [
+    "02/3019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-baker-dblpifxcfdj",
+   "name": "Simon Baker",
+   "aliases": [],
+   "dblp": [
+    "85/2539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-grosskopf-dblpcexbfdg",
+   "name": "Stefan Großkopf",
+   "aliases": [],
+   "dblp": [
+    "24/1536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-tubaro-dblpfcxdica",
+   "name": "Stefano Tubaro",
+   "aliases": [],
+   "dblp": [
+    "52/3820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sylvain-bougnoux-dblpiexfaf",
+   "name": "Sylvain Bougnoux",
+   "aliases": [],
+   "dblp": [
+    "84/505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theo-moons-dblpfbxbfhi",
+   "name": "Theo Moons",
+   "aliases": [],
+   "dblp": [
+    "51/1578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-malzbender-dblphcxdgie",
+   "name": "Thomas Malzbender",
+   "aliases": [],
+   "dblp": [
+    "72/3684"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-wedi-dblpjexdfci",
+   "name": "Thomas Wedi",
+   "aliases": [],
+   "dblp": [
+    "94/3528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-pajdla-dblppxtomaspajdla",
+   "name": "Tomás Pajdla",
+   "aliases": [],
+   "dblp": [
+    "p/TomasPajdla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:w-bruce-culbertson-dblpgdxbcdb",
+   "name": "W. Bruce Culbertson",
+   "aliases": [],
+   "dblp": [
+    "63/1231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yasushi-kanazawa-dblpgcxgddj",
+   "name": "Yasushi Kanazawa",
+   "aliases": [],
+   "dblp": [
+    "62/6339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-shan-dblpgixfjba",
+   "name": "Ying Shan",
+   "aliases": [],
+   "dblp": [
+    "68/5910"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuichi-ohta-dblpfdxgaia",
+   "name": "Yuichi Ohta",
+   "aliases": [],
+   "dblp": [
+    "53/6080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "smile1998:000",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "CUMULI, PANORAMA, and VANGUARD Project Overview",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roger-mohr-dblpmxrogermohr",
+     "as_printed": "Roger Mohr"
+    },
+    {
+     "id": "name:r-buschmann-dblpgexdade",
+     "as_printed": "R. Buschmann"
+    },
+    {
+     "id": "name:lutz-falkenhagen-dblpeaxedhd",
+     "as_printed": "Lutz Falkenhagen"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    },
+    {
+     "id": "name:reinhard-koch-dblpffxgfhh",
+     "as_printed": "Reinhard Koch"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:001",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Dualizing Scene Reconstruction Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:richard-i-hartley-dblphxrihartley",
+     "as_printed": "Richard I. Hartley"
+    },
+    {
+     "id": "name:gilles-debunne-dblpjjxcae",
+     "as_printed": "Gilles Debunne"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:002",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Geometry of Multiple Affine Views",
+   "session": "",
+   "people": [
+    {
+     "id": "name:long-quan-dblpaexfhf",
+     "as_printed": "Long Quan"
+    },
+    {
+     "id": "name:yuichi-ohta-dblpfdxgaia",
+     "as_printed": "Yuichi Ohta"
+    },
+    {
+     "id": "name:roger-mohr-dblpmxrogermohr",
+     "as_printed": "Roger Mohr"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:003",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Tensor Embedding of the Fundamental Matrix",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shai-avidan-dblpacxgbh",
+     "as_printed": "Shai Avidan"
+    },
+    {
+     "id": "name:amnon-shashua-dblpehxbejc",
+     "as_printed": "Amnon Shashua"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:004",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Optimal Estimation of Matching Constraints",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bill-triggs-dblpejxbgcc",
+     "as_printed": "Bill Triggs"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:005",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Matching and Reconstruction from Widely Separated Views",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philip-pritchett-dblpghxebih",
+     "as_printed": "Philip Pritchett"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:006",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Improving Block-Based Disparity Estimation by Considering the Non-uniform Distribution of the Estimation Error",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lutz-falkenhagen-dblpeaxedhd",
+     "as_printed": "Lutz Falkenhagen"
+    },
+    {
+     "id": "name:thomas-wedi-dblpjexdfci",
+     "as_printed": "Thomas Wedi"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:007",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Beyond the Epipolar Constraint: Integrating 3D Motion and Structure Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomas-brodsky-dblphhxehhf",
+     "as_printed": "Tomás Brodský"
+    },
+    {
+     "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+     "as_printed": "Cornelia Fermüller"
+    },
+    {
+     "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+     "as_printed": "Yiannis Aloimonos"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:008",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Multi-Camera Acquisitions for High-Accuracy 3D Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:federico-pedersini-dblphixbaah",
+     "as_printed": "Federico Pedersini"
+    },
+    {
+     "id": "name:augusto-sarti-dblpbbxbdig",
+     "as_printed": "Augusto Sarti"
+    },
+    {
+     "id": "name:stefano-tubaro-dblpfcxdica",
+     "as_printed": "Stefano Tubaro"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:009",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Metric 3D Surface Reconstruction from Uncalibrated Image Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    },
+    {
+     "id": "name:reinhard-koch-dblpffxgfhh",
+     "as_printed": "Reinhard Koch"
+    },
+    {
+     "id": "name:maarten-vergauwen-dblpaixdeji",
+     "as_printed": "Maarten Vergauwen"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:010",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Automatic 3D Model Construction for Turn-Table Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-w-fitzgibbon-dblpfxandrewwfitzgibbon",
+     "as_printed": "Andrew W. Fitzgibbon"
+    },
+    {
+     "id": "name:geoffrey-cross-dblpdcxfhje",
+     "as_printed": "Geoffrey Cross"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:011",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Geometrically Constrained Structure from Motion: Points on Planes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:richard-szeliski-dblpegxcbig",
+     "as_printed": "Richard Szeliski"
+    },
+    {
+     "id": "name:philip-h-s-torr-dblptxphiliphstorr",
+     "as_printed": "Philip H. S. Torr"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:012",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Euclidean and Affine Structure/Motion for Uncalibrated Cameras from Affine Shape and Subsidiary Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gunnar-sparr-dblpjexbbdi",
+     "as_printed": "Gunnar Sparr"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:013",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "From Ordinal to Euclidean Reconstruction with Partial Scene Calibration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daphna-weinshall-dblpjdxbfgi",
+     "as_printed": "Daphna Weinshall"
+    },
+    {
+     "id": "name:p-anandan-dblpdexgfjyb",
+     "as_printed": "P. Anandan"
+    },
+    {
+     "id": "name:michal-irani-dblpaexdbja",
+     "as_printed": "Michal Irani"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:014",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Imposing Euclidean Constraints During Self-Calibration Processes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:didier-bondyfalat-dblpffxebfh",
+     "as_printed": "Didier Bondyfalat"
+    },
+    {
+     "id": "name:sylvain-bougnoux-dblpiexfaf",
+     "as_printed": "Sylvain Bougnoux"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:015",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Interactive 3D Modeling from Multiple Images Using Scene Regularities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heung-yeung-shum-dblpsxharryshum",
+     "as_printed": "Heung-Yeung Shum"
+    },
+    {
+     "id": "name:richard-szeliski-dblpegxcbig",
+     "as_printed": "Richard Szeliski"
+    },
+    {
+     "id": "name:simon-baker-dblpifxcfdj",
+     "as_printed": "Simon Baker"
+    },
+    {
+     "id": "name:mei-han-dblpcgxefid",
+     "as_printed": "Mei Han"
+    },
+    {
+     "id": "name:p-anandan-dblpdexgfjyb",
+     "as_printed": "P. Anandan"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:016",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Integration of Multiple Range Maps through Consistency Processing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philippe-robert-dblpjhxhdg",
+     "as_printed": "Philippe Robert"
+    },
+    {
+     "id": "name:damien-minaud-dblpcgxgjhi",
+     "as_printed": "Damien Minaud"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:017",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Fitting Geometrical Deformable Models to Registered Range Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-grosskopf-dblpcexbfdg",
+     "as_printed": "Stefan Großkopf"
+    },
+    {
+     "id": "name:peter-johannes-neugebauer-dblpibxbcfd",
+     "as_printed": "Peter Johannes Neugebauer"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:018",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "The Use of Reality Models in Augmented Reality Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gudrun-klinker-dblpkxgudrunklinker",
+     "as_printed": "Gudrun Klinker"
+    },
+    {
+     "id": "name:didier-stricker-dblpacxfehi",
+     "as_printed": "Didier Stricker"
+    },
+    {
+     "id": "name:dirk-reiners-dblpicxdgff",
+     "as_printed": "Dirk Reiners"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:019",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Applying Augmented Reality Techniques in the Field of Interactive Collaborative Design",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hagen-schumann-dblpaaxebgi",
+     "as_printed": "Hagen Schumann"
+    },
+    {
+     "id": "name:silviu-burtescu-dblpacxdabj",
+     "as_printed": "Silviu Burtescu"
+    },
+    {
+     "id": "name:frank-siering-dblpdcxbcdg",
+     "as_printed": "Frank Siering"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:020",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "A Guided Tour Through Multiview Relations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:theo-moons-dblpfbxbfhi",
+     "as_printed": "Theo Moons"
+    }
+   ]
+  },
+  {
+   "id": "smile1998:021",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "smile1998:022",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:reinhard-koch-dblpffxgfhh",
+     "as_printed": "Reinhard Koch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:000",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Pursuing Reality with Image-Based Modeling, Rendering, and Lighting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paul-e-debevec-dblpdxpauledebevec",
+     "as_printed": "Paul E. Debevec"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:001",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Frame Decimation for Structure and Motion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-nister-dblpahxbfdd",
+     "as_printed": "David Nistér"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:002",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Stabilizing Image Mosaicing by Model Selection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yasushi-kanazawa-dblpgcxgddj",
+     "as_printed": "Yasushi Kanazawa"
+    },
+    {
+     "id": "name:ken-ichi-kanatani-dblpkxkenichikanatani",
+     "as_printed": "Ken-ichi Kanatani"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:003",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "On Computing Metric Upgrades of Projective Reconstructions Under the Rectangular Pixel Assumption",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jean-ponce-dblppxjeanponce",
+     "as_printed": "Jean Ponce"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:004",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "A Progressive Scheme for Stereo Matching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhengyou-zhang-dblphdxfaed",
+     "as_printed": "Zhengyou Zhang"
+    },
+    {
+     "id": "name:ying-shan-dblpgixfjba",
+     "as_printed": "Ying Shan"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:005",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Panel Session on Computations and Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bill-triggs-dblpejxbgcc",
+     "as_printed": "Bill Triggs"
+    },
+    {
+     "id": "name:david-nister-dblpahxbfdd",
+     "as_printed": "David Nistér"
+    },
+    {
+     "id": "name:ken-ichi-kanatani-dblpkxkenichikanatani",
+     "as_printed": "Ken-ichi Kanatani"
+    },
+    {
+     "id": "name:jean-ponce-dblppxjeanponce",
+     "as_printed": "Jean Ponce"
+    },
+    {
+     "id": "name:zhengyou-zhang-dblphdxfaed",
+     "as_printed": "Zhengyou Zhang"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:006",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Rendering with Non-uniform Approximate Concentric Mosaics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jinxiang-chai-dblpgcxbfig",
+     "as_printed": "Jinxiang Chai"
+    },
+    {
+     "id": "name:sing-bing-kang-dblpkxsingbingkang",
+     "as_printed": "Sing Bing Kang"
+    },
+    {
+     "id": "name:heung-yeung-shum-dblpsxharryshum",
+     "as_printed": "Heung-Yeung Shum"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:007",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Volumetric Warping for Voxel Coloring on an Infinite Domain",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
+     "as_printed": "Gregory G. Slabaugh"
+    },
+    {
+     "id": "name:thomas-malzbender-dblphcxdgie",
+     "as_printed": "Thomas Malzbender"
+    },
+    {
+     "id": "name:w-bruce-culbertson-dblpgdxbcdb",
+     "as_printed": "W. Bruce Culbertson"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:008",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "A Compact Model for Viewpoint Dependent Texture Synthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexey-zalesny-dblpcgxcgia",
+     "as_printed": "Alexey Zalesny"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:009",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Augmented Reality Using Uncalibrated Video Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kurt-cornelis-dblpeexcgcf",
+     "as_printed": "Kurt Cornelis"
+    },
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    },
+    {
+     "id": "name:maarten-vergauwen-dblpaixdeji",
+     "as_printed": "Maarten Vergauwen"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:010",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Panel Session on Visual Scene Representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys"
+    },
+    {
+     "id": "name:sing-bing-kang-dblpkxsingbingkang",
+     "as_printed": "Sing Bing Kang"
+    },
+    {
+     "id": "name:gregory-g-slabaugh-dblpsxgregorygslabaugh",
+     "as_printed": "Gregory G. Slabaugh"
+    },
+    {
+     "id": "name:kurt-cornelis-dblpeexcgcf",
+     "as_printed": "Kurt Cornelis"
+    },
+    {
+     "id": "name:paul-e-debevec-dblpdxpauledebevec",
+     "as_printed": "Paul E. Debevec"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:011",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Geometry and Texture from Thousands of Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-phillip-mellor-dblpbjjxfdgj",
+     "as_printed": "John Phillip Mellor"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:012",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "VideoPlus: A Method for Capturing the Structure and Appearance of Immersive Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:camillo-j-taylor-dblptxcamillojtaylor",
+     "as_printed": "Camillo J. Taylor"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:013",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Eyes from Eyes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patrick-baker-dblpjbxejdi",
+     "as_printed": "Patrick Baker"
+    },
+    {
+     "id": "name:robert-pless-dblphgxbjgh",
+     "as_printed": "Robert Pless"
+    },
+    {
+     "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+     "as_printed": "Cornelia Fermüller"
+    },
+    {
+     "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+     "as_printed": "Yiannis Aloimonos"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:014",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Sequential Localisation and Map-Building in Computer Vision and Robotics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-j-davison-dblpdxandrewjdavison",
+     "as_printed": "Andrew J. Davison"
+    },
+    {
+     "id": "name:nobuyuki-kita-dblpggxfggd",
+     "as_printed": "Nobuyuki Kita"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:015",
+   "edition": 2,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Panel Session on Extended Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomas-pajdla-dblppxtomaspajdla",
+     "as_printed": "Tomás Pajdla"
+    },
+    {
+     "id": "name:j-p-mellor-dblpggxbhc",
+     "as_printed": "J. P. Mellor"
+    },
+    {
+     "id": "name:camillo-j-taylor-dblptxcamillojtaylor",
+     "as_printed": "Camillo J. Taylor"
+    },
+    {
+     "id": "name:tomas-brodsky-dblphhxehhf",
+     "as_printed": "Tomás Brodský"
+    },
+    {
+     "id": "name:andrew-j-davison-dblpdxandrewjdavison",
+     "as_printed": "Andrew J. Davison"
+    }
+   ]
+  },
+  {
+   "id": "smile2000:016",
+   "edition": 2,
+   "year": 2000,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "smile2000:017",
+   "edition": 2,
+   "year": 2000,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marc-pollefeys-dblppxmarcpollefeys",
+     "as_printed": "Marc Pollefeys",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-w-fitzgibbon-dblpfxandrewwfitzgibbon",
+     "as_printed": "Andrew W. Fitzgibbon",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

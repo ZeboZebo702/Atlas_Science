@@ -1,0 +1,964 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dmod4",
+  "short": "4DMOD",
+  "name": "International Workshop on Dynamic Shape Capture and Analysis",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/dmod4/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "November 6-13, 2011",
+   "place": "Barcelona, Spain",
+   "web": "https://dblp.org/db/conf/iccv/",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
+   "year": 2013,
+   "dates": "December 1-8, 2013",
+   "place": "Sydney, Australia",
+   "web": "https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W9",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroshi-kawasaki-dblpiexefhf",
+   "name": "Hiroshi Kawasaki",
+   "aliases": [],
+   "dblp": [
+    "84/4575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryo-furukawa-dblpbcxbhidyb",
+   "name": "Ryo Furukawa",
+   "aliases": [],
+   "dblp": [
+    "12/1783-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryusuke-sagawa-dblpffxjic",
+   "name": "Ryusuke Sagawa",
+   "aliases": [],
+   "dblp": [
+    "55/982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abed-malti-dblpddxidgf",
+   "name": "Abed Malti",
+   "aliases": [],
+   "dblp": [
+    "33/8365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-hilton-dblpgdxde",
+   "name": "Adrian Hilton",
+   "aliases": [],
+   "dblp": [
+    "63/34"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrien-bartoli-dblpfixcage",
+   "name": "Adrien Bartoli",
+   "aliases": [],
+   "dblp": [
+    "58/2064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+   "name": "Ahmed Nabil Belbachir",
+   "aliases": [],
+   "dblp": [
+    "95/6575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amael-delaunoy-dblpbjxhfee",
+   "name": "Amaël Delaunoy",
+   "aliases": [],
+   "dblp": [
+    "19/7544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aneta-nowakowska-dblpacxbahic",
+   "name": "Aneta Nowakowska",
+   "aliases": [],
+   "dblp": [
+    "02/10782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-agudo-dblpbcxbahic",
+   "name": "Antonio Agudo",
+   "aliases": [],
+   "dblp": [
+    "12/10782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:attila-bergou-dblpifxfeii",
+   "name": "Attila Bergou",
+   "aliases": [],
+   "dblp": [
+    "85/5488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:begona-calvo-dblpbdxbahib",
+   "name": "Begoña Calvo",
+   "aliases": [],
+   "dblp": [
+    "13/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changbo-hu-dblpfaxfgaa",
+   "name": "Changbo Hu",
+   "aliases": [],
+   "dblp": [
+    "50/5600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charles-malleson-dblpdgxbahib",
+   "name": "Charles Malleson",
+   "aliases": [],
+   "dblp": [
+    "36/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-taubin-dblpabxeaai",
+   "name": "Gabriel Taubin",
+   "aliases": [],
+   "dblp": [
+    "01/4008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georg-wiesmann-dblphcxbahib",
+   "name": "Georg Wiesmann",
+   "aliases": [],
+   "dblp": [
+    "72/10781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iason-oikonomidis-dblpbcxhfjb",
+   "name": "Iason Oikonomidis",
+   "aliases": [],
+   "dblp": [
+    "12/7591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+   "name": "Ioannis A. Kakadiaris",
+   "aliases": [],
+   "dblp": [
+    "29/1088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-m-m-montiel-dblpccxfdhb",
+   "name": "J. M. M. Montiel",
+   "aliases": [],
+   "dblp": [
+    "22/5371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jake-k-aggarwal-dblpaxjakekaggarwal",
+   "name": "Jake K. Aggarwal",
+   "aliases": [],
+   "dblp": [
+    "a/JakeKAggarwal"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-yves-guillemaut-dblpjixddj",
+   "name": "Jean-Yves Guillemaut",
+   "aliases": [],
+   "dblp": [
+    "98/339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josephine-sullivan-dblpdcxdghb",
+   "name": "Josephine Sullivan",
+   "aliases": [],
+   "dblp": [
+    "32/3671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-breuer-dblpffxidbg",
+   "name": "Kenneth Breuer",
+   "aliases": [],
+   "dblp": [
+    "55/8316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magnus-burenius-dblpdexjfjg",
+   "name": "Magnus Burenius",
+   "aliases": [],
+   "dblp": [
+    "34/9596"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-pateraki-dblpcaxhhdf",
+   "name": "Maria Pateraki",
+   "aliases": [],
+   "dblp": [
+    "20/7735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markos-sigalas-dblpijxhhei",
+   "name": "Markos Sigalas",
+   "aliases": [],
+   "dblp": [
+    "89/7748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-klaudiny-dblpbbjxbegh",
+   "name": "Martin Klaudiny",
+   "aliases": [],
+   "dblp": [
+    "119/1467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-r-oswald-dblpdhxhchc",
+   "name": "Martin R. Oswald",
+   "aliases": [],
+   "dblp": [
+    "37/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathieu-aubry-dblpfhxbaagh",
+   "name": "Mathieu Aubry",
+   "aliases": [],
+   "dblp": [
+    "57/10067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nozomu-kasuya-dblpbixgbcd",
+   "name": "Nozomu Kasuya",
+   "aliases": [],
+   "dblp": [
+    "18/6123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-grau-dblpbdxdcaf",
+   "name": "Oliver Grau",
+   "aliases": [],
+   "dblp": [
+    "13/3205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panos-e-trahanias-dblpjexddgh",
+   "name": "Panos E. Trahanias",
+   "aliases": [],
+   "dblp": [
+    "94/3367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-sablatnig-dblpfcxdacf",
+   "name": "Robert Sablatnig",
+   "aliases": [],
+   "dblp": [
+    "52/3025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharon-swartz-dblpejxgccb",
+   "name": "Sharon Swartz",
+   "aliases": [],
+   "dblp": [
+    "49/6221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shishir-k-shah-dblpifxigbd",
+   "name": "Shishir K. Shah",
+   "aliases": [],
+   "dblp": [
+    "85/8613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-carlsson-dblpbhxhaj",
+   "name": "Stefan Carlsson",
+   "aliases": [],
+   "dblp": [
+    "17/709"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-schraml-dblpbaxhdi",
+   "name": "Stephan Schraml",
+   "aliases": [],
+   "dblp": [
+    "10/738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suyog-dutt-jain-dblpbecxcfca",
+   "name": "Suyog Dutt Jain",
+   "aliases": [],
+   "dblp": [
+    "142/2520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianhong-fang-dblpcfxieei",
+   "name": "Tianhong Fang",
+   "aliases": [],
+   "dblp": [
+    "25/8448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toby-collins-dblpjgxjdjf",
+   "name": "Toby Collins",
+   "aliases": [],
+   "dblp": [
+    "96/9395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulrich-schlickewei-dblpabxjjig",
+   "name": "Ulrich Schlickewei",
+   "aliases": [],
+   "dblp": [
+    "01/9986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-zeng-dblpiaxbjgbyc",
+   "name": "Wei Zeng",
+   "aliases": [],
+   "dblp": [
+    "80/1961-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-zhao-dblpjfxgdccyb",
+   "name": "Xi Zhao",
+   "aliases": [],
+   "dblp": [
+    "95/6322-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xianfeng-david-gu-dblpgxxianfenggu",
+   "name": "Xianfeng David Gu",
+   "aliases": [],
+   "dblp": [
+    "g/XianfengGu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-qiu-chen-dblpfdxbhfe",
+   "name": "Yan Qiu Chen",
+   "aliases": [],
+   "dblp": [
+    "53/1754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ye-liu-dblpjgxcgbfyf",
+   "name": "Ye Liu",
+   "aliases": [],
+   "dblp": [
+    "96/2615-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dmod42011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Event-driven feature analysis in a 4D spatiotemporal representation for ambient assisted living",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ahmed-nabil-belbachir-dblpjfxgfhf",
+     "as_printed": "Ahmed Nabil Belbachir"
+    },
+    {
+     "id": "name:aneta-nowakowska-dblpacxbahic",
+     "as_printed": "Aneta Nowakowska"
+    },
+    {
+     "id": "name:stephan-schraml-dblpbaxhdi",
+     "as_printed": "Stephan Schraml"
+    },
+    {
+     "id": "name:georg-wiesmann-dblphcxbahib",
+     "as_printed": "Georg Wiesmann"
+    },
+    {
+     "id": "name:robert-sablatnig-dblpfcxdacf",
+     "as_printed": "Robert Sablatnig"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Joint reconstruction of 3D shape and non-rigid motion in a region-growing framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ye-liu-dblpjgxcgbfyf",
+     "as_printed": "Ye Liu"
+    },
+    {
+     "id": "name:yan-qiu-chen-dblpfdxbhfe",
+     "as_printed": "Yan Qiu Chen"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "FEM models to code non-rigid EKF monocular SLAM",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonio-agudo-dblpbcxbahic",
+     "as_printed": "Antonio Agudo"
+    },
+    {
+     "id": "name:begona-calvo-dblpbdxbahib",
+     "as_printed": "Begoña Calvo"
+    },
+    {
+     "id": "name:j-m-m-montiel-dblpccxfdhb",
+     "as_printed": "J. M. M. Montiel"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "4D facial expression recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tianhong-fang-dblpcfxieei",
+     "as_printed": "Tianhong Fang"
+    },
+    {
+     "id": "name:xi-zhao-dblpjfxgdccyb",
+     "as_printed": "Xi Zhao"
+    },
+    {
+     "id": "name:shishir-k-shah-dblpifxigbd",
+     "as_printed": "Shishir K. Shah"
+    },
+    {
+     "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+     "as_printed": "Ioannis A. Kakadiaris"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Multiview projectors/cameras system for 3D reconstruction of dynamic scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryo-furukawa-dblpbcxbhidyb",
+     "as_printed": "Ryo Furukawa"
+    },
+    {
+     "id": "name:ryusuke-sagawa-dblpffxjic",
+     "as_printed": "Ryusuke Sagawa"
+    },
+    {
+     "id": "name:amael-delaunoy-dblpbjxhfee",
+     "as_printed": "Amaël Delaunoy"
+    },
+    {
+     "id": "name:hiroshi-kawasaki-dblpiexefhf",
+     "as_printed": "Hiroshi Kawasaki"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "3D dynamics analysis in Teichmüller space",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-zeng-dblpiaxbjgbyc",
+     "as_printed": "Wei Zeng"
+    },
+    {
+     "id": "name:xianfeng-david-gu-dblpgxxianfenggu",
+     "as_printed": "Xianfeng David Gu"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "3D reconstruction of bat flight kinematics from sparse multiple views",
+   "session": "",
+   "people": [
+    {
+     "id": "name:attila-bergou-dblpifxfeii",
+     "as_printed": "Attila Bergou"
+    },
+    {
+     "id": "name:sharon-swartz-dblpejxgccb",
+     "as_printed": "Sharon Swartz"
+    },
+    {
+     "id": "name:kenneth-breuer-dblpffxidbg",
+     "as_printed": "Kenneth Breuer"
+    },
+    {
+     "id": "name:gabriel-taubin-dblpabxeaai",
+     "as_printed": "Gabriel Taubin"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:007",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "The wave kernel signature: A quantum mechanical approach to shape analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mathieu-aubry-dblpfhxbaagh",
+     "as_printed": "Mathieu Aubry"
+    },
+    {
+     "id": "name:ulrich-schlickewei-dblpabxjjig",
+     "as_printed": "Ulrich Schlickewei"
+    },
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:008",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Motion capture from dynamic orthographic cameras",
+   "session": "",
+   "people": [
+    {
+     "id": "name:magnus-burenius-dblpdexjfjg",
+     "as_printed": "Magnus Burenius"
+    },
+    {
+     "id": "name:josephine-sullivan-dblpdcxdghb",
+     "as_printed": "Josephine Sullivan"
+    },
+    {
+     "id": "name:stefan-carlsson-dblpbhxhaj",
+     "as_printed": "Stefan Carlsson"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:009",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Facial expression recognition with temporal modeling of shapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:suyog-dutt-jain-dblpbecxcfca",
+     "as_printed": "Suyog Dutt Jain"
+    },
+    {
+     "id": "name:changbo-hu-dblpfaxfgaa",
+     "as_printed": "Changbo Hu"
+    },
+    {
+     "id": "name:jake-k-aggarwal-dblpaxjakekaggarwal",
+     "as_printed": "Jake K. Aggarwal"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:010",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A pixel-based approach to template-based monocular 3D reconstruction of deformable surfaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abed-malti-dblpddxidgf",
+     "as_printed": "Abed Malti"
+    },
+    {
+     "id": "name:adrien-bartoli-dblpfixcage",
+     "as_printed": "Adrien Bartoli"
+    },
+    {
+     "id": "name:toby-collins-dblpjgxjdjf",
+     "as_printed": "Toby Collins"
+    }
+   ]
+  },
+  {
+   "id": "dmod42011:011",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Fast volumetric visual hull computation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oliver-grau-dblpbdxdcaf",
+     "as_printed": "Oliver Grau"
+    }
+   ]
+  },
+  {
+   "id": "dmod42013:000",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Convex Relaxation Approach to Space Time Multi-view 3D Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-r-oswald-dblpdhxhchc",
+     "as_printed": "Martin R. Oswald"
+    },
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "dmod42013:001",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "One-Shot Entire Shape Scanning by Utilizing Multiple Projector-Camera Constraints of Grid Patterns",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nozomu-kasuya-dblpbixgbcd",
+     "as_printed": "Nozomu Kasuya"
+    },
+    {
+     "id": "name:ryusuke-sagawa-dblpffxjic",
+     "as_printed": "Ryusuke Sagawa"
+    },
+    {
+     "id": "name:ryo-furukawa-dblpbcxbhidyb",
+     "as_printed": "Ryo Furukawa"
+    },
+    {
+     "id": "name:hiroshi-kawasaki-dblpiexefhf",
+     "as_printed": "Hiroshi Kawasaki"
+    }
+   ]
+  },
+  {
+   "id": "dmod42013:002",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Single-View RGBD-Based Reconstruction of Dynamic Human Geometry",
+   "session": "",
+   "people": [
+    {
+     "id": "name:charles-malleson-dblpdgxbahib",
+     "as_printed": "Charles Malleson"
+    },
+    {
+     "id": "name:martin-klaudiny-dblpbbjxbegh",
+     "as_printed": "Martin Klaudiny"
+    },
+    {
+     "id": "name:adrian-hilton-dblpgdxde",
+     "as_printed": "Adrian Hilton"
+    },
+    {
+     "id": "name:jean-yves-guillemaut-dblpjixddj",
+     "as_printed": "Jean-Yves Guillemaut"
+    }
+   ]
+  },
+  {
+   "id": "dmod42013:003",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Robust Model-Based 3D Torso Pose Estimation in RGB-D Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:markos-sigalas-dblpijxhhei",
+     "as_printed": "Markos Sigalas"
+    },
+    {
+     "id": "name:maria-pateraki-dblpcaxhhdf",
+     "as_printed": "Maria Pateraki"
+    },
+    {
+     "id": "name:iason-oikonomidis-dblpbcxhfjb",
+     "as_printed": "Iason Oikonomidis"
+    },
+    {
+     "id": "name:panos-e-trahanias-dblpjexddgh",
+     "as_printed": "Panos E. Trahanias"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "c4av",
+  "short": "C4AV",
+  "name": "Workshop on Commands 4 Autonomous Vehicles",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/c4av/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "August 23-28, 2020",
+   "place": "online (planned in Glasgow, UK)",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-66096-3",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hang-dai-dblpbbgxjigh",
+   "name": "Hang Dai",
+   "aliases": [],
+   "dblp": [
+    "116/9867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ling-shao-dblphfxbcib",
+   "name": "Ling Shao",
+   "aliases": [],
+   "dblp": [
+    "75/1281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shujie-luo-dblpcgcxgdfj",
+   "name": "Shujie Luo",
+   "aliases": [],
+   "dblp": [
+    "262/6359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yong-ding-dblpefxefajyd",
+   "name": "Yong Ding",
+   "aliases": [],
+   "dblp": [
+    "45/4509-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dusan-grujicic-dblpcejxfddf",
+   "name": "Dusan Grujicic",
+   "aliases": [],
+   "dblp": [
+    "249/5335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luc-van-gool-dblpgbxfabh",
+   "name": "Luc Van Gool",
+   "aliases": [],
+   "dblp": [
+    "61/5017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+   "name": "Marie-Francine Moens",
+   "aliases": [],
+   "dblp": [
+    "m/MarieFrancineMoens"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-b-blaschko-dblpbcxfcdd",
+   "name": "Matthew B. Blaschko",
+   "aliases": [
+    "Matthew Blaschko"
+   ],
+   "dblp": [
+    "12/5233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-vandenhende-dblpcdhxjjjd",
+   "name": "Simon Vandenhende",
+   "aliases": [],
+   "dblp": [
+    "237/9993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thierry-deruyttere-dblpcejxfdch",
+   "name": "Thierry Deruyttere",
+   "aliases": [],
+   "dblp": [
+    "249/5327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tinne-tuytelaars-dblphjxcdic",
+   "name": "Tinne Tuytelaars",
+   "aliases": [],
+   "dblp": [
+    "79/2382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-liu-dblpjhxccheybc",
+   "name": "Yu Liu",
+   "aliases": [],
+   "dblp": [
+    "97/2274-12"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-ou-dblpdhxdgcc",
+   "name": "Jie Ou",
+   "aliases": [],
+   "dblp": [
+    "37/3622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-madhava-krishna-dblpjaxeiee",
+   "name": "K. Madhava Krishna",
+   "aliases": [],
+   "dblp": [
+    "90/4844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nivedita-rufus-dblpceexcabe",
+   "name": "Nivedita Rufus",
+   "aliases": [],
+   "dblp": [
+    "244/2014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:unni-krishnan-r-nair-dblpceexcbij",
+   "name": "Unni Krishnan R. Nair",
+   "aliases": [],
+   "dblp": [
+    "244/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vineet-gandhi-dblpbbhxcacb",
+   "name": "Vineet Gandhi",
+   "aliases": [],
+   "dblp": [
+    "117/2021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-mittal-dblpchexcbda",
+   "name": "Vivek Mittal",
+   "aliases": [],
+   "dblp": [
+    "274/2130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinying-zhang-dblpccxfehc",
+   "name": "Xinying Zhang",
+   "aliases": [],
+   "dblp": [
+    "22/5472"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "c4av2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Commands 4 Autonomous Vehicles (C4AV) Workshop Summary",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thierry-deruyttere-dblpcejxfdch",
+     "as_printed": "Thierry Deruyttere"
+    },
+    {
+     "id": "name:simon-vandenhende-dblpcdhxjjjd",
+     "as_printed": "Simon Vandenhende"
+    },
+    {
+     "id": "name:dusan-grujicic-dblpcejxfddf",
+     "as_printed": "Dusan Grujicic"
+    },
+    {
+     "id": "name:yu-liu-dblpjhxccheybc",
+     "as_printed": "Yu Liu"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool"
+    },
+    {
+     "id": "name:matthew-b-blaschko-dblpbcxfcdd",
+     "as_printed": "Matthew B. Blaschko"
+    },
+    {
+     "id": "name:tinne-tuytelaars-dblphjxcdic",
+     "as_printed": "Tinne Tuytelaars"
+    },
+    {
+     "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+     "as_printed": "Marie-Francine Moens"
+    }
+   ]
+  },
+  {
+   "id": "c4av2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Commands for Autonomous Vehicles by Progressively Stacking Visual-Linguistic Representations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hang-dai-dblpbbgxjigh",
+     "as_printed": "Hang Dai"
+    },
+    {
+     "id": "name:shujie-luo-dblpcgcxgdfj",
+     "as_printed": "Shujie Luo"
+    },
+    {
+     "id": "name:yong-ding-dblpefxefajyd",
+     "as_printed": "Yong Ding"
+    },
+    {
+     "id": "name:ling-shao-dblphfxbcib",
+     "as_printed": "Ling Shao"
+    }
+   ]
+  },
+  {
+   "id": "c4av2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "C4AV: Learning Cross-Modal Representations from Transformers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shujie-luo-dblpcgcxgdfj",
+     "as_printed": "Shujie Luo"
+    },
+    {
+     "id": "name:hang-dai-dblpbbgxjigh",
+     "as_printed": "Hang Dai"
+    },
+    {
+     "id": "name:ling-shao-dblphfxbcib",
+     "as_printed": "Ling Shao"
+    },
+    {
+     "id": "name:yong-ding-dblpefxefajyd",
+     "as_printed": "Yong Ding"
+    }
+   ]
+  },
+  {
+   "id": "c4av2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Cosine Meets Softmax: A Tough-to-beat Baseline for Visual Grounding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nivedita-rufus-dblpceexcabe",
+     "as_printed": "Nivedita Rufus"
+    },
+    {
+     "id": "name:unni-krishnan-r-nair-dblpceexcbij",
+     "as_printed": "Unni Krishnan R. Nair"
+    },
+    {
+     "id": "name:k-madhava-krishna-dblpjaxeiee",
+     "as_printed": "K. Madhava Krishna"
+    },
+    {
+     "id": "name:vineet-gandhi-dblpbbhxcacb",
+     "as_printed": "Vineet Gandhi"
+    }
+   ]
+  },
+  {
+   "id": "c4av2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Attention Enhanced Single Stage Multimodal Reasoner",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jie-ou-dblpdhxdgcc",
+     "as_printed": "Jie Ou"
+    },
+    {
+     "id": "name:xinying-zhang-dblpccxfehc",
+     "as_printed": "Xinying Zhang"
+    }
+   ]
+  },
+  {
+   "id": "c4av2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "AttnGrounder: Talking to Cars with Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vivek-mittal-dblpchexcbda",
+     "as_printed": "Vivek Mittal"
+    }
+   ]
+  },
+  {
+   "id": "c4av2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "c4av2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thierry-deruyttere-dblpcejxfdch",
+     "as_printed": "Thierry Deruyttere",
+     "role": "organizer"
+    },
+    {
+     "id": "name:simon-vandenhende-dblpcdhxjjjd",
+     "as_printed": "Simon Vandenhende",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luc-van-gool-dblpgbxfabh",
+     "as_printed": "Luc Van Gool",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-b-blaschko-dblpbcxfcdd",
+     "as_printed": "Matthew Blaschko",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tinne-tuytelaars-dblphjxcdic",
+     "as_printed": "Tinne Tuytelaars",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+     "as_printed": "Marie-Francine Moens",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yu-liu-dblpjhxccheybc",
+     "as_printed": "Yu Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dusan-grujicic-dblpcejxfddf",
+     "as_printed": "Dusan Grujicic",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,739 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bigdata3d",
+  "short": "BigData3DCV",
+  "name": "Workshop on Big Data in 3D Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/bigdata3d/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "December 1-8, 2013",
+   "place": "Sydney, Australia",
+   "web": "https://openaccess.thecvf.com/ICCV2013_workshops/ICCV2013_W21",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:akihiko-torii-dblpbcxejbi",
+   "name": "Akihiko Torii",
+   "aliases": [],
+   "dblp": [
+    "12/4918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-bornik-dblpggxhaba",
+   "name": "Alexander Bornik",
+   "aliases": [],
+   "dblp": [
+    "66/7010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amar-a-el-sallam-dblpbgxccj",
+   "name": "Amar A. El-Sallam",
+   "aliases": [],
+   "dblp": [
+    "16/229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bin-liang-dblphbxgafdyd",
+   "name": "Bin Liang",
+   "aliases": [],
+   "dblp": [
+    "71/6053-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:burkhard-c-wunsche-dblpwxburkhardwunsche",
+   "name": "Burkhard C. Wünsche",
+   "aliases": [],
+   "dblp": [
+    "w/BurkhardWunsche"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farid-boussaid-dblpaexgdfe",
+   "name": "Farid Boussaïd",
+   "aliases": [],
+   "dblp": [
+    "04/6354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georg-kuschk-dblpibxbajig",
+   "name": "Georg Kuschk",
+   "aliases": [],
+   "dblp": [
+    "81/10986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-fuchs-dblpfxhenryfuchs",
+   "name": "Henry Fuchs",
+   "aliases": [],
+   "dblp": [
+    "f/HenryFuchs"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hui-li-dblpggxddih",
+   "name": "Hui Li",
+   "aliases": [],
+   "dblp": [
+    "66/3387"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianfei-cai-dblpidxgajg",
+   "name": "Jianfei Cai",
+   "aliases": [],
+   "dblp": [
+    "83/6096"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-i-joy-dblpcbxegei",
+   "name": "Kenneth I. Joy",
+   "aliases": [],
+   "dblp": [
+    "21/4648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konrad-schindler-dblphdxeii",
+   "name": "Konrad Schindler",
+   "aliases": [],
+   "dblp": [
+    "73/488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leif-kobbelt-dblpkxleifkobbelt",
+   "name": "Leif Kobbelt",
+   "aliases": [],
+   "dblp": [
+    "k/LeifKobbelt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:levente-tamas-dblpejxhdca",
+   "name": "Levente Tamas",
+   "aliases": [],
+   "dblp": [
+    "49/7320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lihong-zheng-dblpiixeabf",
+   "name": "Lihong Zheng",
+   "aliases": [],
+   "dblp": [
+    "88/4015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lixin-fan-dblpdgxdbbb",
+   "name": "Lixin Fan",
+   "aliases": [],
+   "dblp": [
+    "36/3111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maja-krivokuca-dblpbcexdabf",
+   "name": "Maja Krivokuca",
+   "aliases": [],
+   "dblp": [
+    "124/3015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-urschler-dblpgixdaj",
+   "name": "Martin Urschler",
+   "aliases": [],
+   "dblp": [
+    "68/309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masatoshi-okutomi-dblpbhxffif",
+   "name": "Masatoshi Okutomi",
+   "aliases": [],
+   "dblp": [
+    "17/5585"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mauricio-hess-flores-dblphaxhfja",
+   "name": "Mauricio Hess-Flores",
+   "aliases": [],
+   "dblp": [
+    "70/7590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-donoser-dblpcjxeejj",
+   "name": "Michael Donoser",
+   "aliases": [],
+   "dblp": [
+    "29/4499"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-havlena-dblpdexdgff",
+   "name": "Michal Havlena",
+   "aliases": [],
+   "dblp": [
+    "34/3655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammed-bennamoun-dblpaaxdcbe",
+   "name": "Mohammed Bennamoun",
+   "aliases": [],
+   "dblp": [
+    "00/3214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moncef-gabbouj-dblpaixgfjh",
+   "name": "Moncef Gabbouj",
+   "aliases": [],
+   "dblp": [
+    "08/6597"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ole-untzelmann-dblpbfaxecea",
+   "name": "Ole Untzelmann",
+   "aliases": [],
+   "dblp": [
+    "150/4240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pouria-babahajiani-dblpbgbxahhh",
+   "name": "Pouria Babahajiani",
+   "aliases": [],
+   "dblp": [
+    "161/0777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shawn-recker-dblpjcxigac",
+   "name": "Shawn Recker",
+   "aliases": [],
+   "dblp": [
+    "92/8602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sven-middelberg-dblpbfaxeccd",
+   "name": "Sven Middelberg",
+   "aliases": [],
+   "dblp": [
+    "150/4223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syed-afaq-ali-shah-dblpbebxjjdh",
+   "name": "Syed Afaq Ali Shah",
+   "aliases": [],
+   "dblp": [
+    "141/9937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takayuki-sugiura-dblpacxgfjb",
+   "name": "Takayuki Sugiura",
+   "aliases": [],
+   "dblp": [
+    "02/6591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tat-jen-cham-dblpcjxdiai",
+   "name": "Tat-Jen Cham",
+   "aliases": [],
+   "dblp": [
+    "29/3808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:teng-deng-dblpbehxegec",
+   "name": "Teng Deng",
+   "aliases": [],
+   "dblp": [
+    "147/4642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-sattler-dblpfbxjafe",
+   "name": "Torsten Sattler",
+   "aliases": [],
+   "dblp": [
+    "51/9054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:waleed-h-abdulla-dblpbhhxdbbj",
+   "name": "Waleed H. Abdulla",
+   "aliases": [],
+   "dblp": [
+    "177/3119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wilfried-hartmann-dblpbfbxiijj",
+   "name": "Wilfried Hartmann",
+   "aliases": [],
+   "dblp": [
+    "151/8899"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoltan-kato-dblpkxzkato",
+   "name": "Zoltan Kato",
+   "aliases": [],
+   "dblp": [
+    "k/ZKato"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bigdata3d2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Novel Local Surface Description for Automatic 3D Object Recognition in Low Resolution Cluttered Scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:syed-afaq-ali-shah-dblpbebxjjdh",
+     "as_printed": "Syed Afaq Ali Shah"
+    },
+    {
+     "id": "name:mohammed-bennamoun-dblpaaxdcbe",
+     "as_printed": "Mohammed Bennamoun"
+    },
+    {
+     "id": "name:farid-boussaid-dblpaexgdfe",
+     "as_printed": "Farid Boussaïd"
+    },
+    {
+     "id": "name:amar-a-el-sallam-dblpbgxccj",
+     "as_printed": "Amar A. El-Sallam"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Scalable Collaborative Online System for City Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ole-untzelmann-dblpbfaxecea",
+     "as_printed": "Ole Untzelmann"
+    },
+    {
+     "id": "name:torsten-sattler-dblpfbxjafe",
+     "as_printed": "Torsten Sattler"
+    },
+    {
+     "id": "name:sven-middelberg-dblpbfaxeccd",
+     "as_printed": "Sven Middelberg"
+    },
+    {
+     "id": "name:leif-kobbelt-dblpkxleifkobbelt",
+     "as_printed": "Leif Kobbelt"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Fury of the Swarm: Efficient and Very Accurate Triangulation for Multi-view Scene Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shawn-recker-dblpjcxigac",
+     "as_printed": "Shawn Recker"
+    },
+    {
+     "id": "name:mauricio-hess-flores-dblphaxhfja",
+     "as_printed": "Mauricio Hess-Flores"
+    },
+    {
+     "id": "name:kenneth-i-joy-dblpcbxegei",
+     "as_printed": "Kenneth I. Joy"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Sparse Approximations of 3D Mesh Geometry Using Frames as Overcomplete Dictionaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maja-krivokuca-dblpbcexdabf",
+     "as_printed": "Maja Krivokuca"
+    },
+    {
+     "id": "name:waleed-h-abdulla-dblpbhhxdbbj",
+     "as_printed": "Waleed H. Abdulla"
+    },
+    {
+     "id": "name:burkhard-c-wunsche-dblpwxburkhardwunsche",
+     "as_printed": "Burkhard C. Wünsche"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Targetless Calibration of a Lidar - Perspective Camera Pair",
+   "session": "",
+   "people": [
+    {
+     "id": "name:levente-tamas-dblpejxhdca",
+     "as_printed": "Levente Tamas"
+    },
+    {
+     "id": "name:zoltan-kato-dblpkxzkato",
+     "as_printed": "Zoltan Kato"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Optimal Reduction of Large Image Databases for Location Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michal-havlena-dblpdexdgff",
+     "as_printed": "Michal Havlena"
+    },
+    {
+     "id": "name:wilfried-hartmann-dblpbfbxiijj",
+     "as_printed": "Wilfried Hartmann"
+    },
+    {
+     "id": "name:konrad-schindler-dblphdxeii",
+     "as_printed": "Konrad Schindler"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Three Dimensional Motion Trail Model for Gesture Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bin-liang-dblphbxgafdyd",
+     "as_printed": "Bin Liang"
+    },
+    {
+     "id": "name:lihong-zheng-dblpiixeabf",
+     "as_printed": "Lihong Zheng"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "3D Surface Extraction Using Incremental Tetrahedra Carving",
+   "session": "",
+   "people": [
+    {
+     "id": "name:takayuki-sugiura-dblpacxgfjb",
+     "as_printed": "Takayuki Sugiura"
+    },
+    {
+     "id": "name:akihiko-torii-dblpbcxejbi",
+     "as_printed": "Akihiko Torii"
+    },
+    {
+     "id": "name:masatoshi-okutomi-dblpbhxffif",
+     "as_printed": "Masatoshi Okutomi"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:008",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Fast and Accurate Large-Scale Stereo Reconstruction Using Variational Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:georg-kuschk-dblpibxbajig",
+     "as_printed": "Georg Kuschk"
+    },
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:009",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Kinect Shadow Detection and Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:teng-deng-dblpbehxegec",
+     "as_printed": "Teng Deng"
+    },
+    {
+     "id": "name:hui-li-dblpggxddih",
+     "as_printed": "Hui Li"
+    },
+    {
+     "id": "name:jianfei-cai-dblpidxgajg",
+     "as_printed": "Jianfei Cai"
+    },
+    {
+     "id": "name:tat-jen-cham-dblpcjxdiai",
+     "as_printed": "Tat-Jen Cham"
+    },
+    {
+     "id": "name:henry-fuchs-dblpfxhenryfuchs",
+     "as_printed": "Henry Fuchs"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:010",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Semantic Parsing of Street Scene Images Using 3D LiDAR Point Cloud",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pouria-babahajiani-dblpbgbxahhh",
+     "as_printed": "Pouria Babahajiani"
+    },
+    {
+     "id": "name:lixin-fan-dblpdgxdbbb",
+     "as_printed": "Lixin Fan"
+    },
+    {
+     "id": "name:moncef-gabbouj-dblpaixgfjh",
+     "as_printed": "Moncef Gabbouj"
+    }
+   ]
+  },
+  {
+   "id": "bigdata3d2013:011",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Memory Efficient 3D Integral Volumes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-urschler-dblpgixdaj",
+     "as_printed": "Martin Urschler"
+    },
+    {
+     "id": "name:alexander-bornik-dblpggxhaba",
+     "as_printed": "Alexander Bornik"
+    },
+    {
+     "id": "name:michael-donoser-dblpcjxeejj",
+     "as_printed": "Michael Donoser"
+    }
+   ]
+  }
+ ]
+}

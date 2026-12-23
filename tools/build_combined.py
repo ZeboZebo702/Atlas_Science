@@ -214,6 +214,7 @@ def ready_plans(common, ids):
     return out
 
 
+ROOMY = 1.9        # a conference with many common workshops may be up to this many times as big as its people need
 FRAME = 1.6        # the map is seen in a wide screen: width : height = 16 : 10 (see free_spot)
 SPREAD = 3.0       # how much a new galaxy avoids making that frame bigger, against being near its friends
 GAP = 140          # empty space between two galaxies (besides their glow, 1.15 x radius)
@@ -635,12 +636,12 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
             w in old_gal and abs(old_gal[w]["r"] - placed[w]["r"]) < 0.05
             and [move(c) for c in hosts_in(old_gal[w])] == list(hs) for w, hs in shared.items())
         have = {h: old_gal[h]["r"] * math.sqrt(old_gal[h]["core"][1]) for h in group} if good else {}
-        good = good and all(0.98 * size[h] <= have[h] <= 1.5 * size[h] for h in group)
+        good = good and all(0.98 * size[h] <= have[h] <= ROOMY * size[h] for h in group)
         start = None
         plan = next((p for p in plans if set(p[0]) == set(group)), None) if not good else None
         if plan:
             have = {h: g["r"] * math.sqrt(g["core"][1]) for h, g in plan[0].items()}
-            if all(0.98 * size[h] <= have[h] <= 1.5 * size[h] for h in group) and \
+            if all(0.98 * size[h] <= have[h] <= ROOMY * size[h] for h in group) and \
                     all(abs(placed[w]["r"] - plan[1][w]["r"]) < 0.05 for w in shared):
                 size = have
             else:
@@ -800,13 +801,20 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     # where a workshop sticks out of its host, it keeps a new galaxy away (at its place of the last build)
     stick = {w: {"c": w, "x": old_gal[w]["x"], "y": old_gal[w]["y"], "r": old_gal[w]["r"]} for w in sorted(seats)
              if w in old_gal and (w in common or hosts[w][1] < PART)}
+    ties_of = collections.defaultdict(dict)         # galaxy -> its pairs in `tie` (as a dict: they keep their order)
+    for a, b in tie:
+        ties_of[a][(a, b)] = ties_of[b][(a, b)] = True
     for w in hosts:                       # a hosted workshop is put in at the end, after its host
         placed.pop(w, None)
-        for t, n in [(b if a == w else a, n) for (a, b), n in list(tie.items()) if w in (a, b)]:
+        for a, b in list(ties_of[w]):
+            t = b if a == w else a
             if t != hosts[w][0]:
-                tie[tuple(sorted((hosts[w][0], t)))] += n
+                k = tuple(sorted((hosts[w][0], t)))
+                ties_of[k[0]][k] = ties_of[k[1]][k] = True
+                tie[k] += tie[(a, b)]
     for c in placed:
         placed[c]["r"] = round(room[c], 1)
+    ready = {h: g for conferences, _ in plans for h, g in conferences.items()}
     for c in sorted(redo, key=lambda c: (-room[c], c)):     # big galaxies first, small ones find room around them
         if c in hosts:
             continue
@@ -817,6 +825,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         ties = {b if a == c else a: w for (a, b), w in tie.items() if c in (a, b)}
         if not placed:
             x, y = 0.0, 0.0
+        elif c in ready:        # its place is known (see ready_plans): no long search
+            x, y = ready[c]["x"], ready[c]["y"]
         else:
             x, y = free_spot(r, {**placed, **stick}, ties)
         placed[c] = {"c": c, "x": round(x, 1), "y": round(y, 1), "r": round(r, 1)}

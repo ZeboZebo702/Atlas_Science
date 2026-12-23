@@ -6,8 +6,8 @@
   "short": "LoViF",
   "name": "Workshop on Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems",
   "edition_word": "workshop",
-  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
-  "site": "https://atlas-science.github.io/CVPR_atlas/lovif/"
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/lovif/"
  },
  "editions": [
   {
@@ -18,9 +18,28 @@
    "web": "https://openaccess.thecvf.com/CVPR2026_workshops/LoViF",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3091",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
+  {
+   "id": "name:xin-li",
+   "name": "Xin Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:anustup-choudhury-dblpajxbbca",
    "name": "Anustup Choudhury",
@@ -208,16 +227,6 @@
    "dblp": [
     "352/5433"
    ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:xin-li",
-   "name": "Xin Li",
-   "aliases": [],
-   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -3718,6 +3727,30 @@
     {
      "id": "name:weijian-deng-dblpbjixbfbh",
      "as_printed": "Weijian Deng"
+    }
+   ]
+  },
+  {
+   "id": "lovif2026b:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lovif2026b:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xin-li",
+     "as_printed": "Xin Li",
+     "role": "organizer"
     }
    ]
   }

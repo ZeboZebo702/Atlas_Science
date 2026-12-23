@@ -1,0 +1,748 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "affordances",
+  "short": "Affordances",
+  "name": "Workshop on Visual Perception of Affordances and Functional Visual Primitives for Scene Analysis",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/affordances/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "September 6-12, 2014",
+   "place": "Zurich, Switzerland",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-16181-5",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:agheleh-yaghoobi-dblpbgaxdhaa",
+   "name": "Agheleh Yaghoobi",
+   "aliases": [],
+   "dblp": [
+    "160/3700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ana-belen-rodriguez-arias-dblpbgaxdheb",
+   "name": "Ana Belén Rodríguez Arias",
+   "aliases": [],
+   "dblp": [
+    "160/3741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-pichler-dblpbcxcba",
+   "name": "Andreas Pichler",
+   "aliases": [],
+   "dblp": [
+    "12/210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashley-kleinhans-dblpbffxgfji",
+   "name": "Ashley Kleinhans",
+   "aliases": [],
+   "dblp": [
+    "155/6598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-rosman-dblpefxefjb",
+   "name": "Benjamin Rosman",
+   "aliases": [],
+   "dblp": [
+    "45/4591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bryan-p-tripp-dblpfcxihgd",
+   "name": "Bryan P. Tripp",
+   "aliases": [],
+   "dblp": [
+    "52/8763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbel-mertsching-dblpihxfaji",
+   "name": "Bärbel Mertsching",
+   "aliases": [],
+   "dblp": [
+    "87/5098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-born-dblpbdcxcbge",
+   "name": "Christian Born",
+   "aliases": [],
+   "dblp": [
+    "132/2164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-zetzsche-dblpcexchde",
+   "name": "Christoph Zetzsche",
+   "aliases": [],
+   "dblp": [
+    "24/2734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-cabaneros-blanco-dblpbgaxdfjf",
+   "name": "David Cabañeros Blanco",
+   "aliases": [],
+   "dblp": [
+    "160/3595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-nakath-dblpbcixachd",
+   "name": "David Nakath",
+   "aliases": [],
+   "dblp": [
+    "128/0273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dietrich-paulus-dblppxdietrichpaulus",
+   "name": "Dietrich Paulus",
+   "aliases": [],
+   "dblp": [
+    "p/DietrichPaulus"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-g-learned-miller-dblplxerikglearnedmiller",
+   "name": "Erik G. Learned-Miller",
+   "aliases": [],
+   "dblp": [
+    "l/ErikGLearnedMiller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerald-fritz-dblpibxgbbi",
+   "name": "Gerald Fritz",
+   "aliases": [],
+   "dblp": [
+    "81/6118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hamed-rezazadegan-tavakoli-dblphgxiagg",
+   "name": "Hamed Rezazadegan Tavakoli",
+   "aliases": [],
+   "dblp": [
+    "76/8066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-tunnermann-dblpeexheaa",
+   "name": "Jan Tünnermann",
+   "aliases": [],
+   "dblp": [
+    "44/7400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joaquin-canseco-suarez-dblpbgaxdgfh",
+   "name": "Joaquín Canseco Suárez",
+   "aliases": [],
+   "dblp": [
+    "160/3657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juha-roning-dblprxjuharoning",
+   "name": "Juha Röning",
+   "aliases": [],
+   "dblp": [
+    "r/JuhaRoning"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-zhou-dblpicxbfbc",
+   "name": "Kai Zhou",
+   "aliases": [],
+   "dblp": [
+    "82/1512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kerstin-schill-dblpabxcife",
+   "name": "Kerstin Schill",
+   "aliases": [],
+   "dblp": [
+    "01/2854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-yang-ku-dblpbgaxdgcg",
+   "name": "Li Yang Ku",
+   "aliases": [],
+   "dblp": [
+    "160/3626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:malte-knauf-dblpbcjxjfcb",
+   "name": "Malte Knauf",
+   "aliases": [],
+   "dblp": [
+    "129/9521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martijn-n-rooker-dblpbgxhbe",
+   "name": "Martijn N. Rooker",
+   "aliases": [],
+   "dblp": [
+    "16/714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolai-wojke-dblpbbhxcbdf",
+   "name": "Nicolai Wojke",
+   "aliases": [],
+   "dblp": [
+    "117/2135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oscar-chang-dblpefxjie",
+   "name": "Oscar Chang",
+   "aliases": [],
+   "dblp": [
+    "45/984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:renaud-detry-dblpdbxfjhh",
+   "name": "Renaud Detry",
+   "aliases": [],
+   "dblp": [
+    "31/5977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roderic-a-grupen-dblpgxrodericagrupen",
+   "name": "Roderic A. Grupen",
+   "aliases": [],
+   "dblp": [
+    "g/RodericAGrupen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-thill-dblphfxiffg",
+   "name": "Serge Thill",
+   "aliases": [],
+   "dblp": [
+    "75/8556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharath-chandra-akkaladevi-dblpbecxedda",
+   "name": "Sharath Chandra Akkaladevi",
+   "aliases": [],
+   "dblp": [
+    "142/4330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shiraj-sen-dblpefxfedb",
+   "name": "Shiraj Sen",
+   "aliases": [],
+   "dblp": [
+    "45/5431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-reineking-dblpdcxgdef",
+   "name": "Thomas Reineking",
+   "aliases": [],
+   "dblp": [
+    "32/6345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-kluth-dblphhxbahfc",
+   "name": "Tobias Kluth",
+   "aliases": [],
+   "dblp": [
+    "77/10752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viktor-seib-dblpbbxjdfj",
+   "name": "Viktor Seib",
+   "aliases": [],
+   "dblp": [
+    "11/9359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-fernandez-carbajales-canete-dblpbbjxific",
+   "name": "Víctor Fernández-Carbajales Canete",
+   "aliases": [],
+   "dblp": [
+    "119/8582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alireza-fathi-dblphaxdiji",
+   "name": "Alireza Fathi",
+   "aliases": [],
+   "dblp": [
+    "70/3898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jurgen-gall-dblpbdxgjca",
+   "name": "Jürgen Gall",
+   "aliases": [],
+   "dblp": [
+    "13/6920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:karthik-mahesh-varadarajan-dblpjaxjjih",
+   "name": "Karthik Mahesh Varadarajan",
+   "aliases": [],
+   "dblp": [
+    "90/9987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:markus-vincze-dblpcdxgafg",
+   "name": "Markus Vincze",
+   "aliases": [],
+   "dblp": [
+    "23/6056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "affordances2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Affordances in Video Surveillance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:agheleh-yaghoobi-dblpbgaxdhaa",
+     "as_printed": "Agheleh Yaghoobi"
+    },
+    {
+     "id": "name:hamed-rezazadegan-tavakoli-dblphgxiagg",
+     "as_printed": "Hamed Rezazadegan Tavakoli"
+    },
+    {
+     "id": "name:juha-roning-dblprxjuharoning",
+     "as_printed": "Juha Röning"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Affordance-Based Object Recognition Using Interactions Obtained from a Utility Maximization Principle",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tobias-kluth-dblphhxbahfc",
+     "as_printed": "Tobias Kluth"
+    },
+    {
+     "id": "name:david-nakath-dblpbcixachd",
+     "as_printed": "David Nakath"
+    },
+    {
+     "id": "name:thomas-reineking-dblpdcxgdef",
+     "as_printed": "Thomas Reineking"
+    },
+    {
+     "id": "name:christoph-zetzsche-dblpcexchde",
+     "as_printed": "Christoph Zetzsche"
+    },
+    {
+     "id": "name:kerstin-schill-dblpabxcife",
+     "as_printed": "Kerstin Schill"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Detecting Fine-Grained Affordances with an Anthropomorphic Agent Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:viktor-seib-dblpbbxjdfj",
+     "as_printed": "Viktor Seib"
+    },
+    {
+     "id": "name:nicolai-wojke-dblpbbhxcbdf",
+     "as_printed": "Nicolai Wojke"
+    },
+    {
+     "id": "name:malte-knauf-dblpbcjxjfcb",
+     "as_printed": "Malte Knauf"
+    },
+    {
+     "id": "name:dietrich-paulus-dblppxdietrichpaulus",
+     "as_printed": "Dietrich Paulus"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:003",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Bio-Inspired Robot with Visual Perception of Affordances",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oscar-chang-dblpefxjie",
+     "as_printed": "Oscar Chang"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:004",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Integrating Object Affordances with Artificial Visual Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-tunnermann-dblpeexheaa",
+     "as_printed": "Jan Tünnermann"
+    },
+    {
+     "id": "name:christian-born-dblpbdcxcbge",
+     "as_printed": "Christian Born"
+    },
+    {
+     "id": "name:barbel-mertsching-dblpihxfaji",
+     "as_printed": "Bärbel Mertsching"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:005",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Modelling Primate Control of Grasping for Robotics Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ashley-kleinhans-dblpbffxgfji",
+     "as_printed": "Ashley Kleinhans"
+    },
+    {
+     "id": "name:serge-thill-dblphfxiffg",
+     "as_printed": "Serge Thill"
+    },
+    {
+     "id": "name:benjamin-rosman-dblpefxefjb",
+     "as_printed": "Benjamin Rosman"
+    },
+    {
+     "id": "name:renaud-detry-dblpdbxfjhh",
+     "as_printed": "Renaud Detry"
+    },
+    {
+     "id": "name:bryan-p-tripp-dblpfcxihgd",
+     "as_printed": "Bryan P. Tripp"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:006",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "OBEliSK: Novel Knowledgebase of Object Features and Exchange Strategies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-cabaneros-blanco-dblpbgaxdfjf",
+     "as_printed": "David Cabañeros Blanco"
+    },
+    {
+     "id": "name:ana-belen-rodriguez-arias-dblpbgaxdheb",
+     "as_printed": "Ana Belén Rodríguez Arias"
+    },
+    {
+     "id": "name:victor-fernandez-carbajales-canete-dblpbbjxific",
+     "as_printed": "Víctor Fernández-Carbajales Canete"
+    },
+    {
+     "id": "name:joaquin-canseco-suarez-dblpbgaxdgfh",
+     "as_printed": "Joaquín Canseco Suárez"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:007",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "How Industrial Robots Benefit from Affordances",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kai-zhou-dblpicxbfbc",
+     "as_printed": "Kai Zhou"
+    },
+    {
+     "id": "name:martijn-n-rooker-dblpbgxhbe",
+     "as_printed": "Martijn N. Rooker"
+    },
+    {
+     "id": "name:sharath-chandra-akkaladevi-dblpbecxedda",
+     "as_printed": "Sharath Chandra Akkaladevi"
+    },
+    {
+     "id": "name:gerald-fritz-dblpibxgbbi",
+     "as_printed": "Gerald Fritz"
+    },
+    {
+     "id": "name:andreas-pichler-dblpbcxcba",
+     "as_printed": "Andreas Pichler"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:008",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "The Aspect Transition Graph: An Affordance-Based Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:li-yang-ku-dblpbgaxdgcg",
+     "as_printed": "Li Yang Ku"
+    },
+    {
+     "id": "name:shiraj-sen-dblpefxfedb",
+     "as_printed": "Shiraj Sen"
+    },
+    {
+     "id": "name:erik-g-learned-miller-dblplxerikglearnedmiller",
+     "as_printed": "Erik G. Learned-Miller"
+    },
+    {
+     "id": "name:roderic-a-grupen-dblpgxrodericagrupen",
+     "as_printed": "Roderic A. Grupen"
+    }
+   ]
+  },
+  {
+   "id": "affordances2014:009",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "affordances2014:010",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:karthik-mahesh-varadarajan-dblpjaxjjih",
+     "as_printed": "Karthik Mahesh Varadarajan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alireza-fathi-dblphaxdiji",
+     "as_printed": "Alireza Fathi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jurgen-gall-dblpbdxgjca",
+     "as_printed": "Jürgen Gall",
+     "role": "organizer"
+    },
+    {
+     "id": "name:markus-vincze-dblpcdxgafg",
+     "as_printed": "Markus Vincze",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,933 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "fa3d",
+  "short": "3DFAW",
+  "name": "3D Face Alignment in the Wild Challenge Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/fa3d/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "October 11-14, 2016",
+   "place": "Amsterdam, The Netherlands",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-48881-3",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_3DFAW",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:lijun-yin-dblpyxlijunyin",
+   "name": "Lijun Yin",
+   "aliases": [],
+   "dblp": [
+    "y/LijunYin"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+   "name": "Jeffrey F. Cohn",
+   "aliases": [],
+   "dblp": [
+    "54/1171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+   "name": "László Attila Jeni",
+   "aliases": [
+    "Laszlo A. Jeni",
+    "László A. Jeni"
+   ],
+   "dblp": [
+    "35/7547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-tzimiropoulos-dblpadxdchd",
+   "name": "Georgios Tzimiropoulos",
+   "aliases": [],
+   "dblp": [
+    "03/3273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicu-sebe-dblpcaxdfbj",
+   "name": "Nicu Sebe",
+   "aliases": [],
+   "dblp": [
+    "20/3519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergey-tulyakov-dblpeaxgbbf",
+   "name": "Sergey Tulyakov",
+   "aliases": [],
+   "dblp": [
+    "40/6115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-bulat-dblpbifxgihi",
+   "name": "Adrian Bulat",
+   "aliases": [],
+   "dblp": [
+    "185/6878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleix-m-martinez-dblpmxaleixmmartinez",
+   "name": "Aleix M. Martinez",
+   "aliases": [],
+   "dblp": [
+    "m/AleixMMartinez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-c-p-nascimento-dblpbiixhgea",
+   "name": "Antônio C. P. Nascimento",
+   "aliases": [],
+   "dblp": [
+    "188/7640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-martin-grewe-dblpbiixhhbi",
+   "name": "Carl Martin Grewe",
+   "aliases": [],
+   "dblp": [
+    "188/7718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlos-fabian-benitez-quiroz-dblpjfxhicd",
+   "name": "Carlos Fabian Benitez-Quiroz",
+   "aliases": [],
+   "dblp": [
+    "95/7823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-gou-dblpbdexihed",
+   "name": "Chao Gou",
+   "aliases": [],
+   "dblp": [
+    "134/8743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduard-ramon-dblpbjbxchai",
+   "name": "Eduard Ramon",
+   "aliases": [],
+   "dblp": [
+    "191/2708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fei-yue-wang-dblpbexdheyb",
+   "name": "Fei-Yue Wang",
+   "aliases": [],
+   "dblp": [
+    "14/374-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:flavio-h-de-bittencourt-zavan-dblpbiixhedg",
+   "name": "Flávio H. de Bittencourt Zavan",
+   "aliases": [],
+   "dblp": [
+    "188/7436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiyuan-yang-dblpbfaxeaih",
+   "name": "Huiyuan Yang",
+   "aliases": [],
+   "dblp": [
+    "150/4087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janna-escur-dblpcdixaeff",
+   "name": "Janna Escur",
+   "aliases": [],
+   "dblp": [
+    "238/0455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiangjing-lyu-dblpcgaxcihf",
+   "name": "Jiangjing Lyu",
+   "aliases": [],
+   "dblp": [
+    "260/2875"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-mcdonagh-dblpbiixhegd",
+   "name": "John McDonagh",
+   "aliases": [],
+   "dblp": [
+    "188/7463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junliang-xing-dblpedxhgfj",
+   "name": "Junliang Xing",
+   "aliases": [],
+   "dblp": [
+    "43/7659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lijun-zhang-dblphgxeabf",
+   "name": "Lijun Zhang",
+   "aliases": [],
+   "dblp": [
+    "76/4015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luan-p-e-silva-dblpbiixhgid",
+   "name": "Luan P. e Silva",
+   "aliases": [],
+   "dblp": [
+    "188/7683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luciano-silva-dblpgjxcdab",
+   "name": "Luciano Silva",
+   "aliases": [],
+   "dblp": [
+    "69/2301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-r-p-bellon-dblpcgxdijc",
+   "name": "Olga R. P. Bellon",
+   "aliases": [],
+   "dblp": [
+    "26/3892"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiang-ji-dblpecxdfig",
+   "name": "Qiang Ji",
+   "aliases": [],
+   "dblp": [
+    "42/3586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rohith-krishnan-pillai-dblpcadxacbb",
+   "name": "Rohith Krishnan Pillai",
+   "aliases": [],
+   "dblp": [
+    "203/0211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruiqi-zhao-dblpbicxhjfg",
+   "name": "Ruiqi Zhao",
+   "aliases": [],
+   "dblp": [
+    "182/7956"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shenghua-gao-dblpgdxhgec",
+   "name": "Shenghua Gao",
+   "aliases": [],
+   "dblp": [
+    "63/7642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-zachow-dblpecxcje",
+   "name": "Stefan Zachow",
+   "aliases": [],
+   "dblp": [
+    "42/294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xavier-giro-i-nieto-dblpbcxhcaf",
+   "name": "Xavier Giró-i-Nieto",
+   "aliases": [],
+   "dblp": [
+    "12/7205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangdong-zhou-dblpijxffi",
+   "name": "Xiangdong Zhou",
+   "aliases": [],
+   "dblp": [
+    "89/558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaobo-li-dblpbibxcieb",
+   "name": "Xiaobo Li",
+   "aliases": [],
+   "dblp": [
+    "181/2841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaohu-shao-dblpbihxjbei",
+   "name": "Xiaohu Shao",
+   "aliases": [],
+   "dblp": [
+    "187/9148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-wang-dblpfjxccch",
+   "name": "Yan Wang",
+   "aliases": [],
+   "dblp": [
+    "59/2227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanyu-xu-dblpbiixhfgayb",
+   "name": "Yanyu Xu",
+   "aliases": [],
+   "dblp": [
+    "188/7560-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yaojie-liu-dblpbiixhhhf",
+   "name": "Yaojie Liu",
+   "aliases": [],
+   "dblp": [
+    "188/7775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-shi-dblpffxehdgyd",
+   "name": "Yu Shi",
+   "aliases": [],
+   "dblp": [
+    "55/4736-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-wu-dblpebxfjhjyc",
+   "name": "Yue Wu",
+   "aliases": [],
+   "dblp": [
+    "41/5979-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-zhang-dblpbibxcgcbycd",
+   "name": "Zheng Zhang",
+   "aliases": [],
+   "dblp": [
+    "181/2621-23"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoltan-kato-dblpkxzkato",
+   "name": "Zoltan Kato",
+   "aliases": [],
+   "dblp": [
+    "k/ZKato"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zsolt-santa-dblpbcexhahi",
+   "name": "Zsolt Sánta",
+   "aliases": [],
+   "dblp": [
+    "124/7078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-cohn-dblpeaixijgh",
+   "name": "Jeffrey Cohn",
+   "aliases": [],
+   "dblp": [
+    "408/8967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:laszlo-jeni-dblpeehxaijd",
+   "name": "Laszlo Jeni",
+   "aliases": [],
+   "dblp": [
+    "447/0893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "fa3d2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The First 3D Face Alignment in the Wild (3DFAW) Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+     "as_printed": "László A. Jeni"
+    },
+    {
+     "id": "name:sergey-tulyakov-dblpeaxgbbf",
+     "as_printed": "Sergey Tulyakov"
+    },
+    {
+     "id": "name:lijun-yin-dblpyxlijunyin",
+     "as_printed": "Lijun Yin"
+    },
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "3D Face Alignment Without Correspondences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zsolt-santa-dblpbcexhahi",
+     "as_printed": "Zsolt Sánta"
+    },
+    {
+     "id": "name:zoltan-kato-dblpkxzkato",
+     "as_printed": "Zoltan Kato"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Bi-Level Multi-column Convolutional Neural Networks for Facial Landmark Point Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yanyu-xu-dblpbiixhfgayb",
+     "as_printed": "Yanyu Xu"
+    },
+    {
+     "id": "name:shenghua-gao-dblpgdxhgec",
+     "as_printed": "Shenghua Gao"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Fully Automated and Highly Accurate Dense Correspondence for Facial Surfaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:carl-martin-grewe-dblpbiixhhbi",
+     "as_printed": "Carl Martin Grewe"
+    },
+    {
+     "id": "name:stefan-zachow-dblpecxcje",
+     "as_printed": "Stefan Zachow"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Joint Face Detection and Alignment with a Deformable Hough Transform Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-mcdonagh-dblpbiixhegd",
+     "as_printed": "John McDonagh"
+    },
+    {
+     "id": "name:georgios-tzimiropoulos-dblpadxdchd",
+     "as_printed": "Georgios Tzimiropoulos"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "3D Face Alignment in the Wild: A Landmark-Free, Nose-Based Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:flavio-h-de-bittencourt-zavan-dblpbiixhedg",
+     "as_printed": "Flávio H. de Bittencourt Zavan"
+    },
+    {
+     "id": "name:antonio-c-p-nascimento-dblpbiixhgea",
+     "as_printed": "Antônio C. P. Nascimento"
+    },
+    {
+     "id": "name:luan-p-e-silva-dblpbiixhgid",
+     "as_printed": "Luan P. e Silva"
+    },
+    {
+     "id": "name:olga-r-p-bellon-dblpcgxdijc",
+     "as_printed": "Olga R. P. Bellon"
+    },
+    {
+     "id": "name:luciano-silva-dblpgjxcdab",
+     "as_printed": "Luciano Silva"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Fast and Precise Face Alignment and 3D Shape Reconstruction from a Single 2D Image",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ruiqi-zhao-dblpbicxhjfg",
+     "as_printed": "Ruiqi Zhao"
+    },
+    {
+     "id": "name:yan-wang-dblpfjxccch",
+     "as_printed": "Yan Wang"
+    },
+    {
+     "id": "name:carlos-fabian-benitez-quiroz-dblpjfxhicd",
+     "as_printed": "Carlos Fabian Benitez-Quiroz"
+    },
+    {
+     "id": "name:yaojie-liu-dblpbiixhhhf",
+     "as_printed": "Yaojie Liu"
+    },
+    {
+     "id": "name:aleix-m-martinez-dblpmxaleixmmartinez",
+     "as_printed": "Aleix M. Martinez"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Shape Augmented Regression for 3D Face Alignment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chao-gou-dblpbdexihed",
+     "as_printed": "Chao Gou"
+    },
+    {
+     "id": "name:yue-wu-dblpebxfjhjyc",
+     "as_printed": "Yue Wu"
+    },
+    {
+     "id": "name:fei-yue-wang-dblpbexdheyb",
+     "as_printed": "Fei-Yue Wang"
+    },
+    {
+     "id": "name:qiang-ji-dblpecxdfig",
+     "as_printed": "Qiang Ji"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Two-Stage Convolutional Part Heatmap Regression for the 1st 3D Face Alignment in the Wild (3DFAW) Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-bulat-dblpbifxgihi",
+     "as_printed": "Adrian Bulat"
+    },
+    {
+     "id": "name:georgios-tzimiropoulos-dblpadxdchd",
+     "as_printed": "Georgios Tzimiropoulos"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "fa3d2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jeffrey-cohn-dblpeaixijgh",
+     "as_printed": "Jeffrey Cohn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laszlo-jeni-dblpeehxaijd",
+     "as_printed": "Laszlo Jeni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicu-sebe-dblpcaxdfbj",
+     "as_printed": "Nicu Sebe",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sergey-tulyakov-dblpeaxgbbf",
+     "as_printed": "Sergey Tulyakov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lijun-yin-dblpyxlijunyin",
+     "as_printed": "Lijun Yin",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "The 2nd 3D Face Alignment in the Wild Challenge (3DFAW-Video): Dense Reconstruction From Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rohith-krishnan-pillai-dblpcadxacbb",
+     "as_printed": "Rohith Krishnan Pillai"
+    },
+    {
+     "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+     "as_printed": "László Attila Jeni"
+    },
+    {
+     "id": "name:huiyuan-yang-dblpbfaxeaih",
+     "as_printed": "Huiyuan Yang"
+    },
+    {
+     "id": "name:zheng-zhang-dblpbibxcgcbycd",
+     "as_printed": "Zheng Zhang"
+    },
+    {
+     "id": "name:lijun-yin-dblpyxlijunyin",
+     "as_printed": "Lijun Yin"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "3D Face Shape Regression From 2D Videos with Multi-Reconstruction and Mesh Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaohu-shao-dblpbihxjbei",
+     "as_printed": "Xiaohu Shao"
+    },
+    {
+     "id": "name:jiangjing-lyu-dblpcgaxcihf",
+     "as_printed": "Jiangjing Lyu"
+    },
+    {
+     "id": "name:junliang-xing-dblpedxhgfj",
+     "as_printed": "Junliang Xing"
+    },
+    {
+     "id": "name:lijun-zhang-dblphgxeabf",
+     "as_printed": "Lijun Zhang"
+    },
+    {
+     "id": "name:xiaobo-li-dblpbibxcieb",
+     "as_printed": "Xiaobo Li"
+    },
+    {
+     "id": "name:xiangdong-zhou-dblpijxffi",
+     "as_printed": "Xiangdong Zhou"
+    },
+    {
+     "id": "name:yu-shi-dblpffxehdgyd",
+     "as_printed": "Yu Shi"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:002",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Multi-View 3D Face Reconstruction in the Wild Using Siamese Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eduard-ramon-dblpbjbxchai",
+     "as_printed": "Eduard Ramon"
+    },
+    {
+     "id": "name:janna-escur-dblpcdixaeff",
+     "as_printed": "Janna Escur"
+    },
+    {
+     "id": "name:xavier-giro-i-nieto-dblpbcxhcaf",
+     "as_printed": "Xavier Giró-i-Nieto"
+    }
+   ]
+  },
+  {
+   "id": "fa3d2019:003",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "fa3d2019:004",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:laszlo-a-jeni-dblpdfxhfeh",
+     "as_printed": "Laszlo A. Jeni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeffrey-f-cohn-dblpfexbbhb",
+     "as_printed": "Jeffrey F. Cohn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lijun-yin-dblpyxlijunyin",
+     "as_printed": "Lijun Yin",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

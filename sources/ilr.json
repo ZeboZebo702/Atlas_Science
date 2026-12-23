@@ -1,0 +1,896 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ilr",
+  "short": "ILR",
+  "name": "Instance-Level Recognition (and Generation) Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/ilr/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "August 23-28, 2020",
+   "place": "online (planned in Glasgow, UK)",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-66415-2",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2024,
+   "dates": "September 29-October 4, 2024",
+   "place": "Milan, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-031-91856-8",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 3,
+   "year": 2025,
+   "dates": "October 19-25, 2025",
+   "place": "Honolulu, HI, USA",
+   "web": "https://openaccess.thecvf.com/ICCV2025_workshops/ILR+G",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 4,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3081",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:adel-bibi-dblpbhgxajge",
+   "name": "Adel Bibi",
+   "aliases": [],
+   "dblp": [
+    "176/0964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-geiger-dblpeaxficfyb",
+   "name": "Andreas Geiger",
+   "aliases": [],
+   "dblp": [
+    "40/5825-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anh-thai-dblpcfaxedje",
+   "name": "Anh Thai",
+   "aliases": [],
+   "dblp": [
+    "250/4394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bikram-boote-dblpcjcxchah",
+   "name": "Bikram Boote",
+   "aliases": [],
+   "dblp": [
+    "292/2707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-reich-dblpfixge",
+   "name": "Christoph Reich",
+   "aliases": [],
+   "dblp": [
+    "58/64"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-zhang-dblpcbxiac",
+   "name": "Dan Zhang",
+   "aliases": [],
+   "dblp": [
+    "21/802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francisco-eiras-dblpcbixfied",
+   "name": "Francisco Eiras",
+   "aliases": [],
+   "dblp": [
+    "218/5843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haiwen-huang-dblpccaxdjii",
+   "name": "Haiwen Huang",
+   "aliases": [],
+   "dblp": [
+    "220/3988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-m-rehg-dblprxjmrehg",
+   "name": "James M. Rehg",
+   "aliases": [],
+   "dblp": [
+    "r/JMRehg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kemal-oksuz-dblpcacxhfcc",
+   "name": "Kemal Oksuz",
+   "aliases": [],
+   "dblp": [
+    "202/7522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishnakant-singh-dblpcedxdbhd",
+   "name": "Krishnakant Singh",
+   "aliases": [],
+   "dblp": [
+    "243/3173"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-hahn-dblpgdxeeefyb",
+   "name": "Oliver Hahn",
+   "aliases": [],
+   "dblp": [
+    "63/4445-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ozgur-kara-dblpcihxjbcc",
+   "name": "Ozgur Kara",
+   "aliases": [],
+   "dblp": [
+    "287/9122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-h-s-torr-dblptxphiliphstorr",
+   "name": "Philip H. S. Torr",
+   "aliases": [],
+   "dblp": [
+    "t/PhilipHSTorr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:puneet-k-dokania-dblpbfaxecbb",
+   "name": "Puneet K. Dokania",
+   "aliases": [],
+   "dblp": [
+    "150/4211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sangmin-lee-dblpgixdbbyb",
+   "name": "Sangmin Lee",
+   "aliases": [],
+   "dblp": [
+    "68/311-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-schaub-meyer-dblpbgjxejdf",
+   "name": "Simone Schaub-Meyer",
+   "aliases": [],
+   "dblp": [
+    "169/4935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-roth-dblpcexdefc",
+   "name": "Stefan Roth",
+   "aliases": [],
+   "dblp": [
+    "24/3452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-stojanov-dblpcdjxfafi",
+   "name": "Stefan Stojanov",
+   "aliases": [],
+   "dblp": [
+    "239/5058"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:volodymyr-havrylov-dblpeafxfaaj",
+   "name": "Volodymyr Havrylov",
+   "aliases": [],
+   "dblp": [
+    "405/5009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenqi-jia-dblpcfexicbg",
+   "name": "Wenqi Jia",
+   "aliases": [],
+   "dblp": [
+    "254/8216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinrui-gong-dblpdcixccbi",
+   "name": "Xinrui Gong",
+   "aliases": [],
+   "dblp": [
+    "328/2218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andre-araujo-dblpbhhxbfghyb",
+   "name": "Andre Araujo",
+   "aliases": [],
+   "dblp": [
+    "177/1567-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bingyi-cao-dblpbdaxhgce",
+   "name": "Bingyi Cao",
+   "aliases": [],
+   "dblp": [
+    "130/7624"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giorgos-tolias-dblpajxegfc",
+   "name": "Giorgos Tolias",
+   "aliases": [],
+   "dblp": [
+    "09/4652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:guangxing-han-dblpcaixeije",
+   "name": "Guangxing Han",
+   "aliases": [],
+   "dblp": [
+    "208/4894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ondrej-chum-dblpjgxgd",
+   "name": "Ondrej Chum",
+   "aliases": [],
+   "dblp": [
+    "96/63"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xu-zhang",
+   "name": "Xu Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bohyung-han-dblphdxeiia",
+   "name": "Bohyung Han",
+   "aliases": [],
+   "dblp": [
+    "73/4880"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giorgos-kordopatis-zilos-dblpbdixaigc",
+   "name": "Giorgos Kordopatis-Zilos",
+   "aliases": [],
+   "dblp": [
+    "138/0862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hao-yang",
+   "name": "Hao Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kaifeng-chen-dblpbigxheae",
+   "name": "Kaifeng Chen",
+   "aliases": [],
+   "dblp": [
+    "186/7404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nikolaos-antonios-ypsilantis-dblpdbdxbefc",
+   "name": "Nikolaos-Antonios Ypsilantis",
+   "aliases": [],
+   "dblp": [
+    "313/1452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:noa-garcia-dblpcagxggha",
+   "name": "Noa Garcia",
+   "aliases": [],
+   "dblp": [
+    "206/6670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cam-askew-dblpcjjxjchj",
+   "name": "Cam Askew",
+   "aliases": [],
+   "dblp": [
+    "299/9279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jack-sim-dblphbxjacj",
+   "name": "Jack Sim",
+   "aliases": [],
+   "dblp": [
+    "71/9029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tobias-weyand-dblphbxgjdb",
+   "name": "Tobias Weyand",
+   "aliases": [],
+   "dblp": [
+    "71/6931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:torsten-sattler-dblpfbxjafe",
+   "name": "Torsten Sattler",
+   "aliases": [],
+   "dblp": [
+    "51/9054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ilr2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ilr2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:andre-araujo-dblpbhhxbfghyb",
+     "as_printed": "Andre Araujo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bingyi-cao-dblpbdaxhgce",
+     "as_printed": "Bingyi Cao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ondrej-chum-dblpjgxgd",
+     "as_printed": "Ondrej Chum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bohyung-han-dblphdxeiia",
+     "as_printed": "Bohyung Han",
+     "role": "organizer"
+    },
+    {
+     "id": "name:torsten-sattler-dblpfbxjafe",
+     "as_printed": "Torsten Sattler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jack-sim-dblphbxjacj",
+     "as_printed": "Jack Sim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:giorgos-tolias-dblpajxegfc",
+     "as_printed": "Giorgos Tolias",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tobias-weyand-dblphbxgjdb",
+     "as_printed": "Tobias Weyand",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xu-zhang",
+     "as_printed": "Xu Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cam-askew-dblpcjjxjchj",
+     "as_printed": "Cam Askew",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guangxing-han-dblpcaixeije",
+     "as_printed": "Guangxing Han",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ilr2024:000",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Segment, Select, Correct: A Framework for Weakly-Supervised Referring Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:francisco-eiras-dblpcbixfied",
+     "as_printed": "Francisco Eiras"
+    },
+    {
+     "id": "name:kemal-oksuz-dblpcacxhfcc",
+     "as_printed": "Kemal Oksuz"
+    },
+    {
+     "id": "name:adel-bibi-dblpbhgxajge",
+     "as_printed": "Adel Bibi"
+    },
+    {
+     "id": "name:philip-h-s-torr-dblptxphiliphstorr",
+     "as_printed": "Philip H. S. Torr"
+    },
+    {
+     "id": "name:puneet-k-dokania-dblpbfaxecbb",
+     "as_printed": "Puneet K. Dokania"
+    }
+   ]
+  },
+  {
+   "id": "ilr2024:001",
+   "edition": 2,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Leveraging Object Priors for Point Tracking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bikram-boote-dblpcjcxchah",
+     "as_printed": "Bikram Boote"
+    },
+    {
+     "id": "name:anh-thai-dblpcfaxedje",
+     "as_printed": "Anh Thai"
+    },
+    {
+     "id": "name:wenqi-jia-dblpcfexicbg",
+     "as_printed": "Wenqi Jia"
+    },
+    {
+     "id": "name:ozgur-kara-dblpcihxjbcc",
+     "as_printed": "Ozgur Kara"
+    },
+    {
+     "id": "name:stefan-stojanov-dblpcdjxfafi",
+     "as_printed": "Stefan Stojanov"
+    },
+    {
+     "id": "name:james-m-rehg-dblprxjmrehg",
+     "as_printed": "James M. Rehg"
+    },
+    {
+     "id": "name:sangmin-lee-dblpgixdbbyb",
+     "as_printed": "Sangmin Lee"
+    }
+   ]
+  },
+  {
+   "id": "ilr2024:002",
+   "edition": 2,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ilr2024:003",
+   "edition": 2,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:andre-araujo-dblpbhhxbfghyb",
+     "as_printed": "Andre Araujo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bingyi-cao-dblpbdaxhgce",
+     "as_printed": "Bingyi Cao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kaifeng-chen-dblpbigxheae",
+     "as_printed": "Kaifeng Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ondrej-chum-dblpjgxgd",
+     "as_printed": "Ondrej Chum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:noa-garcia-dblpcagxggha",
+     "as_printed": "Noa Garcia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bohyung-han-dblphdxeiia",
+     "as_printed": "Bohyung Han",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guangxing-han-dblpcaixeije",
+     "as_printed": "Guangxing Han",
+     "role": "organizer"
+    },
+    {
+     "id": "name:giorgos-tolias-dblpajxegfc",
+     "as_printed": "Giorgos Tolias",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hao-yang",
+     "as_printed": "Hao Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikolaos-antonios-ypsilantis-dblpdbdxbefc",
+     "as_printed": "Nikolaos-Antonios Ypsilantis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xu-zhang",
+     "as_printed": "Xu Zhang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ilr2025:000",
+   "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Benchmarking Feature Upsampling Methods for Vision Foundation Models Using Interactive Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:volodymyr-havrylov-dblpeafxfaaj",
+     "as_printed": "Volodymyr Havrylov"
+    },
+    {
+     "id": "name:haiwen-huang-dblpccaxdjii",
+     "as_printed": "Haiwen Huang"
+    },
+    {
+     "id": "name:dan-zhang-dblpcbxiac",
+     "as_printed": "Dan Zhang"
+    },
+    {
+     "id": "name:andreas-geiger-dblpeaxficfyb",
+     "as_printed": "Andreas Geiger"
+    }
+   ]
+  },
+  {
+   "id": "ilr2025:001",
+   "edition": 3,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Motion-Refined DINOSAUR for Unsupervised Multi-Object Discovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xinrui-gong-dblpdcixccbi",
+     "as_printed": "Xinrui Gong"
+    },
+    {
+     "id": "name:oliver-hahn-dblpgdxeeefyb",
+     "as_printed": "Oliver Hahn"
+    },
+    {
+     "id": "name:christoph-reich-dblpfixge",
+     "as_printed": "Christoph Reich"
+    },
+    {
+     "id": "name:krishnakant-singh-dblpcedxdbhd",
+     "as_printed": "Krishnakant Singh"
+    },
+    {
+     "id": "name:simone-schaub-meyer-dblpbgjxejdf",
+     "as_printed": "Simone Schaub-Meyer"
+    },
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    },
+    {
+     "id": "name:stefan-roth-dblpcexdefc",
+     "as_printed": "Stefan Roth"
+    }
+   ]
+  },
+  {
+   "id": "ilr2025:002",
+   "edition": 3,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ilr2025:003",
+   "edition": 3,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:andre-araujo-dblpbhhxbfghyb",
+     "as_printed": "Andre Araujo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bingyi-cao-dblpbdaxhgce",
+     "as_printed": "Bingyi Cao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kaifeng-chen-dblpbigxheae",
+     "as_printed": "Kaifeng Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ondrej-chum-dblpjgxgd",
+     "as_printed": "Ondrej Chum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:noa-garcia-dblpcagxggha",
+     "as_printed": "Noa Garcia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:guangxing-han-dblpcaixeije",
+     "as_printed": "Guangxing Han",
+     "role": "organizer"
+    },
+    {
+     "id": "name:giorgos-kordopatis-zilos-dblpbdixaigc",
+     "as_printed": "Giorgos Kordopatis-Zilos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:giorgos-tolias-dblpajxegfc",
+     "as_printed": "Giorgos Tolias",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hao-yang",
+     "as_printed": "Hao Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikolaos-antonios-ypsilantis-dblpdbdxbefc",
+     "as_printed": "Nikolaos-Antonios Ypsilantis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xu-zhang",
+     "as_printed": "Xu Zhang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ilr2026:000",
+   "edition": 4,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ilr2026:001",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:giorgos-kordopatis-zilos-dblpbdixaigc",
+     "as_printed": "Giorgos Kordopatis-Zilos",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

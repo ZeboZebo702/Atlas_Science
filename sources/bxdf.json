@@ -1,0 +1,414 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bxdf",
+  "short": "BxDF4CV",
+  "name": "Workshop on Data-Driven BxDF Models for Computer Vision Applications",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/bxdf/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W2",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:henrik-aanaes-dblpfaxchaa",
+   "name": "Henrik Aanæs",
+   "aliases": [],
+   "dblp": [
+    "50/2700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jannik-boll-nielsen-dblpbecxbjca",
+   "name": "Jannik Boll Nielsen",
+   "aliases": [],
+   "dblp": [
+    "142/1920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeppe-revall-frisvad-dblpjgxef",
+   "name": "Jeppe Revall Frisvad",
+   "aliases": [],
+   "dblp": [
+    "96/45"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-unger-dblpeexdjig",
+   "name": "Jonas Unger",
+   "aliases": [],
+   "dblp": [
+    "44/3986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anders-bjorholm-dahl-dblpaaxfgdc",
+   "name": "Anders Bjorholm Dahl",
+   "aliases": [],
+   "dblp": [
+    "00/5632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-luongo-dblpcbdxeadd",
+   "name": "Andrea Luongo",
+   "aliases": [],
+   "dblp": [
+    "213/4033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongya-li-dblpcbdxeaej",
+   "name": "Dongya Li",
+   "aliases": [],
+   "dblp": [
+    "213/4049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-regi-dblpcbdxecab",
+   "name": "Francesco Regi",
+   "aliases": [],
+   "dblp": [
+    "213/4201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-dyssel-stets-dblpcaaxbabj",
+   "name": "Jonathan Dyssel Stets",
+   "aliases": [],
+   "dblp": [
+    "200/1019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mads-brix-doest-dblpcbdxeaff",
+   "name": "Mads Brix Doest",
+   "aliases": [],
+   "dblp": [
+    "213/4055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:murat-kurt-dblpdgxcfed",
+   "name": "Murat Kurt",
+   "aliases": [],
+   "dblp": [
+    "36/2543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rasmus-ahrenkiel-lyngby-dblpcbdxeacg",
+   "name": "Rasmus Ahrenkiel Lyngby",
+   "aliases": [],
+   "dblp": [
+    "213/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanaboon-tongbuasirilai-dblpbigxabfd",
+   "name": "Tanaboon Tongbuasirilai",
+   "aliases": [],
+   "dblp": [
+    "186/0153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viggo-falster-dblpbibxfeed",
+   "name": "Viggo Falster",
+   "aliases": [],
+   "dblp": [
+    "181/5443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-zhang-dblpagxghifyed",
+   "name": "Yang Zhang",
+   "aliases": [],
+   "dblp": [
+    "06/6785-43"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hendrik-lensch-dblpebdxeaac",
+   "name": "Hendrik Lensch",
+   "aliases": [],
+   "dblp": [
+    "413/4002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manmohan-chandraker-dblphjxfij",
+   "name": "Manmohan Chandraker",
+   "aliases": [],
+   "dblp": [
+    "79/589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-debevec-dblpdxpauledebevec",
+   "name": "Paul Debevec",
+   "aliases": [],
+   "dblp": [
+    "d/PaulEDebevec"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bxdf2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Variational Study on BRDF Reconstruction in a Structured Light Scanner",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jannik-boll-nielsen-dblpbecxbjca",
+     "as_printed": "Jannik Boll Nielsen"
+    },
+    {
+     "id": "name:jonathan-dyssel-stets-dblpcaaxbabj",
+     "as_printed": "Jonathan Dyssel Stets"
+    },
+    {
+     "id": "name:rasmus-ahrenkiel-lyngby-dblpcbdxeacg",
+     "as_printed": "Rasmus Ahrenkiel Lyngby"
+    },
+    {
+     "id": "name:henrik-aanaes-dblpfaxchaa",
+     "as_printed": "Henrik Aanæs"
+    },
+    {
+     "id": "name:anders-bjorholm-dahl-dblpaaxfgdc",
+     "as_printed": "Anders Bjorholm Dahl"
+    },
+    {
+     "id": "name:jeppe-revall-frisvad-dblpjgxef",
+     "as_printed": "Jeppe Revall Frisvad"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Efficient BRDF Sampling Using Projected Deviation Vector Parameterization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tanaboon-tongbuasirilai-dblpbigxabfd",
+     "as_printed": "Tanaboon Tongbuasirilai"
+    },
+    {
+     "id": "name:jonas-unger-dblpeexdjig",
+     "as_printed": "Jonas Unger"
+    },
+    {
+     "id": "name:murat-kurt-dblpdgxcfed",
+     "as_printed": "Murat Kurt"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Modeling the Anisotropic Reflectance of a Surface with Microstructure Engineered to Obtain Visible Contrast After Rotation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-luongo-dblpcbdxeadd",
+     "as_printed": "Andrea Luongo"
+    },
+    {
+     "id": "name:viggo-falster-dblpbibxfeed",
+     "as_printed": "Viggo Falster"
+    },
+    {
+     "id": "name:mads-brix-doest-dblpcbdxeaff",
+     "as_printed": "Mads Brix Doest"
+    },
+    {
+     "id": "name:dongya-li-dblpcbdxeaej",
+     "as_printed": "Dongya Li"
+    },
+    {
+     "id": "name:francesco-regi-dblpcbdxecab",
+     "as_printed": "Francesco Regi"
+    },
+    {
+     "id": "name:yang-zhang-dblpagxghifyed",
+     "as_printed": "Yang Zhang"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bxdf2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "The Relentless Pursuit of Reflection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:paul-debevec-dblpdxpauledebevec",
+     "as_printed": "Paul Debevec"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:manmohan-chandraker-dblphjxfij",
+     "as_printed": "Manmohan Chandraker"
+    }
+   ]
+  },
+  {
+   "id": "bxdf2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bxdf2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:henrik-aanaes-dblpfaxchaa",
+     "as_printed": "Henrik Aanæs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jannik-boll-nielsen-dblpbecxbjca",
+     "as_printed": "Jannik Boll Nielsen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jonas-unger-dblpeexdjig",
+     "as_printed": "Jonas Unger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hendrik-lensch-dblpebdxeaac",
+     "as_printed": "Hendrik Lensch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeppe-revall-frisvad-dblpjgxef",
+     "as_printed": "Jeppe Revall Frisvad",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

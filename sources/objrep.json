@@ -1,0 +1,1199 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "objrep",
+  "short": "Object Representation",
+  "name": "International Workshop on Object Representation in Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/objrep/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1996,
+   "dates": "April 15-18, 1996",
+   "place": "Cambridge, UK",
+   "web": "https://link.springer.com/book/10.1007/3-540-61750-7",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+   "name": "Andrew Zisserman",
+   "aliases": [],
+   "dblp": [
+    "z/AndrewZisserman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martial-hebert-dblphxmartialhebert",
+   "name": "Martial Hebert",
+   "aliases": [],
+   "dblp": [
+    "h/MartialHebert"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charlie-rothwell-dblpjfxccg",
+   "name": "Charlie Rothwell",
+   "aliases": [],
+   "dblp": [
+    "95/226"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-l-mundy-dblpdcxfcjh",
+   "name": "Joseph L. Mundy",
+   "aliases": [],
+   "dblp": [
+    "32/5297"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shree-k-nayar-dblpnxshreeknayar",
+   "name": "Shree K. Nayar",
+   "aliases": [],
+   "dblp": [
+    "n/ShreeKNayar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-ponce-dblppxjeanponce",
+   "name": "Jean Ponce",
+   "aliases": [],
+   "dblp": [
+    "p/JeanPonce"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-liu-dblpjixgahe",
+   "name": "A. Liu",
+   "aliases": [],
+   "dblp": [
+    "98/6074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-l-yuille-dblpyxalanlyuille",
+   "name": "Alan L. Yuille",
+   "aliases": [],
+   "dblp": [
+    "y/AlanLYuille"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-r-j-francois-dblpdcxgahj",
+   "name": "Alexandre R. J. François",
+   "aliases": [],
+   "dblp": [
+    "32/6079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-j-van-doorn-dblpjdxdchi",
+   "name": "Andrea J. van Doorn",
+   "aliases": [],
+   "dblp": [
+    "93/3278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-w-fitzgibbon-dblpfxandrewwfitzgibbon",
+   "name": "Andrew W. Fitzgibbon",
+   "aliases": [],
+   "dblp": [
+    "f/AndrewWFitzgibbon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-r-pope-dblpjgxcgee",
+   "name": "Arthur R. Pope",
+   "aliases": [],
+   "dblp": [
+    "96/2644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bart-lamiroy-dblpfexgccd",
+   "name": "Bart Lamiroy",
+   "aliases": [],
+   "dblp": [
+    "54/6223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bill-hoffman-dblpbcxeaji",
+   "name": "Bill Hoffman",
+   "aliases": [],
+   "dblp": [
+    "12/4098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chad-carson-dblpcbxgdcj",
+   "name": "Chad Carson",
+   "aliases": [],
+   "dblp": [
+    "21/6329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-christou-dblpiaxefjj",
+   "name": "Chris Christou",
+   "aliases": [],
+   "dblp": [
+    "80/4599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-bregler-dblpbxchristophbregler",
+   "name": "Christoph Bregler",
+   "aliases": [],
+   "dblp": [
+    "b/ChristophBregler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+   "name": "Cordelia Schmid",
+   "aliases": [],
+   "dblp": [
+    "s/CordeliaSchmid"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-forsyth-dblpfxdavidaforsyth",
+   "name": "David A. Forsyth",
+   "aliases": [],
+   "dblp": [
+    "f/DavidAForsyth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-g-lowe-dblpeexiec",
+   "name": "David G. Lowe",
+   "aliases": [],
+   "dblp": [
+    "44/842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elli-angelopoulou-dblpeixfggg",
+   "name": "Elli Angelopoulou",
+   "aliases": [],
+   "dblp": [
+    "48/5666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-p-ferrie-dblpfhxehab",
+   "name": "Frank P. Ferrie",
+   "aliases": [],
+   "dblp": [
+    "57/4701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregory-dudek-dblpdxgregorydudek",
+   "name": "Gregory Dudek",
+   "aliases": [],
+   "dblp": [
+    "d/GregoryDudek"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-g-medioni-dblpacxdabg",
+   "name": "Gérard G. Medioni",
+   "aliases": [],
+   "dblp": [
+    "02/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hayit-greenspan-dblpfbxdic",
+   "name": "Hayit Greenspan",
+   "aliases": [],
+   "dblp": [
+    "51/382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heung-yeung-shum-dblpsxharryshum",
+   "name": "Heung-Yeung Shum",
+   "aliases": [],
+   "dblp": [
+    "s/HarryShum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroshi-murase-dblpjcxeeie",
+   "name": "Hiroshi Murase",
+   "aliases": [],
+   "dblp": [
+    "92/4484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-p-williams-dblpjaxgicbyc",
+   "name": "James P. Williams",
+   "aliases": [],
+   "dblp": [
+    "90/6821-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-r-vallino-dblpvxjamesrvallino",
+   "name": "James R. Vallino",
+   "aliases": [],
+   "dblp": [
+    "v/JamesRVallino"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-j-koenderink-dblpeixfbbf",
+   "name": "Jan J. Koenderink",
+   "aliases": [],
+   "dblp": [
+    "48/5115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-marc-lavest-dblpcbxgjji",
+   "name": "Jean-Marc Lavest",
+   "aliases": [],
+   "dblp": [
+    "21/6998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jitendra-malik-dblpfixcjee",
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "dblp": [
+    "58/2944"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-s-lappin-dblpcfxejdg",
+   "name": "Joseph S. Lappin",
+   "aliases": [],
+   "dblp": [
+    "25/4936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katsushi-ikeuchi-dblpeexehhb",
+   "name": "Katsushi Ikeuchi",
+   "aliases": [],
+   "dblp": [
+    "44/4771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiriakos-n-kutulakos-dblpgexeihf",
+   "name": "Kiriakos N. Kutulakos",
+   "aliases": [],
+   "dblp": [
+    "64/4875"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lawrence-b-wolff-dblpjixcjce",
+   "name": "Lawrence B. Wolff",
+   "aliases": [],
+   "dblp": [
+    "98/2924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:margaret-m-fleck-dblpcgxdgbb",
+   "name": "Margaret M. Fleck",
+   "aliases": [],
+   "dblp": [
+    "26/3611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-w-wright-dblpjixfehe",
+   "name": "Mark W. Wright",
+   "aliases": [],
+   "dblp": [
+    "98/5474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michel-dhome-dblpcaxfgja",
+   "name": "Michel Dhome",
+   "aliases": [],
+   "dblp": [
+    "20/5690"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mourad-zerroug-dblpchxecjd",
+   "name": "Mourad Zerroug",
+   "aliases": [],
+   "dblp": [
+    "27/4293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nic-pillow-dblpbdxedag",
+   "name": "Nic Pillow",
+   "aliases": [],
+   "dblp": [
+    "13/4306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nigel-ayoung-chee-dblpegxbedi",
+   "name": "Nigel Ayoung-Chee",
+   "aliases": [],
+   "dblp": [
+    "46/1438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+   "name": "P. J. Narayanan",
+   "aliases": [],
+   "dblp": [
+    "n/PJNarayanan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-sayd-dblpgbxcjad",
+   "name": "Patrick Sayd",
+   "aliases": [],
+   "dblp": [
+    "61/2903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-j-giblin-dblpfjxbidd",
+   "name": "Peter J. Giblin",
+   "aliases": [],
+   "dblp": [
+    "59/1833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-n-belhumeur-dblpbcxfffi",
+   "name": "Peter N. Belhumeur",
+   "aliases": [],
+   "dblp": [
+    "12/5558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-rander-dblpcaxdcdc",
+   "name": "Peter Rander",
+   "aliases": [],
+   "dblp": [
+    "20/3232"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippe-bobet-dblphaxcbdb",
+   "name": "Philippe Bobet",
+   "aliases": [],
+   "dblp": [
+    "70/2131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramakant-nevatia-dblpnxramakantnevatia",
+   "name": "Ramakant Nevatia",
+   "aliases": [],
+   "dblp": [
+    "n/RamakantNevatia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-b-fisher-dblpfxrobertbfisher",
+   "name": "Robert B. Fisher",
+   "aliases": [],
+   "dblp": [
+    "f/RobertBFisher"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roger-mohr-dblpmxrogermohr",
+   "name": "Roger Mohr",
+   "aliases": [],
+   "dblp": [
+    "m/RogerMohr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:russell-epstein-dblphbxcej",
+   "name": "Russell Epstein",
+   "aliases": [],
+   "dblp": [
+    "71/249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-abdallah-dblpicxfaee",
+   "name": "S. Abdallah",
+   "aliases": [],
+   "dblp": [
+    "82/5044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-j-belongie-dblpbxsjbelongie",
+   "name": "Serge J. Belongie",
+   "aliases": [],
+   "dblp": [
+    "b/SJBelongie"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-carlsson-dblpbhxhaj",
+   "name": "Stefan Carlsson",
+   "aliases": [],
+   "dblp": [
+    "17/709"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sven-utcke-dblpjaxhai",
+   "name": "Sven Utcke",
+   "aliases": [],
+   "dblp": [
+    "90/708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takeo-kanade-dblpkxtakeokanade",
+   "name": "Takeo Kanade",
+   "aliases": [],
+   "dblp": [
+    "k/TakeoKanade"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-k-leung-dblpdjxcfjd",
+   "name": "Thomas K. Leung",
+   "aliases": [],
+   "dblp": [
+    "39/2593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "objrep1996:000",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Report on the 1996 International Workshop on Object Representation in Computer Vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jean-ponce-dblppxjeanponce",
+     "as_printed": "Jean Ponce"
+    },
+    {
+     "id": "name:martial-hebert-dblphxmartialhebert",
+     "as_printed": "Martial Hebert"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:001",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "From an Intensity Image to 3-D Segmented Descriptions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mourad-zerroug-dblpchxecjd",
+     "as_printed": "Mourad Zerroug"
+    },
+    {
+     "id": "name:ramakant-nevatia-dblpnxramakantnevatia",
+     "as_printed": "Ramakant Nevatia"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:002",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Recovering Generalized Cylinders by Monocular Vision",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patrick-sayd-dblpgbxcjad",
+     "as_printed": "Patrick Sayd"
+    },
+    {
+     "id": "name:michel-dhome-dblpcaxfgja",
+     "as_printed": "Michel Dhome"
+    },
+    {
+     "id": "name:jean-marc-lavest-dblpcbxgjji",
+     "as_printed": "Jean-Marc Lavest"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:003",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Combinatorial Geometry for Shape Representation and Indexing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-carlsson-dblpbhxhaj",
+     "as_printed": "Stefan Carlsson"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:004",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Representing Objects Using Topology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:charlie-rothwell-dblpjfxccg",
+     "as_printed": "Charlie Rothwell"
+    },
+    {
+     "id": "name:joseph-l-mundy-dblpdcxfcjh",
+     "as_printed": "Joseph L. Mundy"
+    },
+    {
+     "id": "name:bill-hoffman-dblpbcxeaji",
+     "as_printed": "Bill Hoffman"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:005",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Curvature Based Signatures for Object Description and Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elli-angelopoulou-dblpeixfggg",
+     "as_printed": "Elli Angelopoulou"
+    },
+    {
+     "id": "name:james-p-williams-dblpjaxgicbyc",
+     "as_printed": "James P. Williams"
+    },
+    {
+     "id": "name:lawrence-b-wolff-dblpjixcjce",
+     "as_printed": "Lawrence B. Wolff"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:006",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "On 3D Shape Synthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heung-yeung-shum-dblpsxharryshum",
+     "as_printed": "Heung-Yeung Shum"
+    },
+    {
+     "id": "name:martial-hebert-dblphxmartialhebert",
+     "as_printed": "Martial Hebert"
+    },
+    {
+     "id": "name:katsushi-ikeuchi-dblpeexehhb",
+     "as_printed": "Katsushi Ikeuchi"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:007",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Shape Constancy in Pictorial Relief",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-j-koenderink-dblpeixfbbf",
+     "as_printed": "Jan J. Koenderink"
+    },
+    {
+     "id": "name:andrea-j-van-doorn-dblpjdxdchi",
+     "as_printed": "Andrea J. van Doorn"
+    },
+    {
+     "id": "name:chris-christou-dblpiaxefjj",
+     "as_printed": "Chris Christou"
+    },
+    {
+     "id": "name:joseph-s-lappin-dblpcfxejdg",
+     "as_printed": "Joseph S. Lappin"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:008",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Dimensionality of Illumination Manifolds in Appearance Matching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shree-k-nayar-dblpnxshreeknayar",
+     "as_printed": "Shree K. Nayar"
+    },
+    {
+     "id": "name:hiroshi-murase-dblpjcxeeie",
+     "as_printed": "Hiroshi Murase"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:009",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Learning Object Representation form Lighting Variations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:russell-epstein-dblphbxcej",
+     "as_printed": "Russell Epstein"
+    },
+    {
+     "id": "name:alan-l-yuille-dblpyxalanlyuille",
+     "as_printed": "Alan L. Yuille"
+    },
+    {
+     "id": "name:peter-n-belhumeur-dblpbcxfffi",
+     "as_printed": "Peter N. Belhumeur"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:010",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Learning Appearance Models for Object Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arthur-r-pope-dblpjgxcgee",
+     "as_printed": "Arthur R. Pope"
+    },
+    {
+     "id": "name:david-g-lowe-dblpeexiec",
+     "as_printed": "David G. Lowe"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:011",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "An Image Oriented CAD Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+     "as_printed": "Cordelia Schmid"
+    },
+    {
+     "id": "name:philippe-bobet-dblphaxcbdb",
+     "as_printed": "Philippe Bobet"
+    },
+    {
+     "id": "name:bart-lamiroy-dblpfexgccd",
+     "as_printed": "Bart Lamiroy"
+    },
+    {
+     "id": "name:roger-mohr-dblpmxrogermohr",
+     "as_printed": "Roger Mohr"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:012",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "An Experimental Comparison of Appearance and Geometric Model Based Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joseph-l-mundy-dblpdcxfcjh",
+     "as_printed": "Joseph L. Mundy"
+    },
+    {
+     "id": "name:a-liu-dblpjixgahe",
+     "as_printed": "A. Liu"
+    },
+    {
+     "id": "name:nic-pillow-dblpbdxedag",
+     "as_printed": "Nic Pillow"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman"
+    },
+    {
+     "id": "name:s-abdallah-dblpicxfaee",
+     "as_printed": "S. Abdallah"
+    },
+    {
+     "id": "name:sven-utcke-dblpjaxhai",
+     "as_printed": "Sven Utcke"
+    },
+    {
+     "id": "name:shree-k-nayar-dblpnxshreeknayar",
+     "as_printed": "Shree K. Nayar"
+    },
+    {
+     "id": "name:charlie-rothwell-dblpjfxccg",
+     "as_printed": "Charlie Rothwell"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:013",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Virtualized Reality: Being Mobile in a Visual Scene",
+   "session": "",
+   "people": [
+    {
+     "id": "name:takeo-kanade-dblpkxtakeokanade",
+     "as_printed": "Takeo Kanade"
+    },
+    {
+     "id": "name:p-j-narayanan-dblpnxpjnarayanan",
+     "as_printed": "P. J. Narayanan"
+    },
+    {
+     "id": "name:peter-rander-dblpcaxdcdc",
+     "as_printed": "Peter Rander"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:014",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Generic Shape Learning and Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-r-j-francois-dblpdcxgahj",
+     "as_printed": "Alexandre R. J. François"
+    },
+    {
+     "id": "name:gerard-g-medioni-dblpacxdabg",
+     "as_printed": "Gérard G. Medioni"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:015",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "A Hybrid Approach to 3D Representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nigel-ayoung-chee-dblpegxbedi",
+     "as_printed": "Nigel Ayoung-Chee"
+    },
+    {
+     "id": "name:gregory-dudek-dblpdxgregorydudek",
+     "as_printed": "Gregory Dudek"
+    },
+    {
+     "id": "name:frank-p-ferrie-dblpfhxehab",
+     "as_printed": "Frank P. Ferrie"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:016",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Finding Pictures of Objects in Large Collections of Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-a-forsyth-dblpfxdavidaforsyth",
+     "as_printed": "David A. Forsyth"
+    },
+    {
+     "id": "name:jitendra-malik-dblpfixcjee",
+     "as_printed": "Jitendra Malik"
+    },
+    {
+     "id": "name:margaret-m-fleck-dblpcgxdgbb",
+     "as_printed": "Margaret M. Fleck"
+    },
+    {
+     "id": "name:hayit-greenspan-dblpfbxdic",
+     "as_printed": "Hayit Greenspan"
+    },
+    {
+     "id": "name:thomas-k-leung-dblpdjxcfjd",
+     "as_printed": "Thomas K. Leung"
+    },
+    {
+     "id": "name:serge-j-belongie-dblpbxsjbelongie",
+     "as_printed": "Serge J. Belongie"
+    },
+    {
+     "id": "name:chad-carson-dblpcbxgdcj",
+     "as_printed": "Chad Carson"
+    },
+    {
+     "id": "name:christoph-bregler-dblpbxchristophbregler",
+     "as_printed": "Christoph Bregler"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:017",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Beyond the Hough Transform: Further Properties of the R-theta Mapping and Their Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-w-wright-dblpjixfehe",
+     "as_printed": "Mark W. Wright"
+    },
+    {
+     "id": "name:andrew-w-fitzgibbon-dblpfxandrewwfitzgibbon",
+     "as_printed": "Andrew W. Fitzgibbon"
+    },
+    {
+     "id": "name:peter-j-giblin-dblpfjxbidd",
+     "as_printed": "Peter J. Giblin"
+    },
+    {
+     "id": "name:robert-b-fisher-dblpfxrobertbfisher",
+     "as_printed": "Robert B. Fisher"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:018",
+   "edition": 1,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Non-Euclidean Object Representations for Calibration-Free Video Overlay",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kiriakos-n-kutulakos-dblpgexeihf",
+     "as_printed": "Kiriakos N. Kutulakos"
+    },
+    {
+     "id": "name:james-r-vallino-dblpvxjamesrvallino",
+     "as_printed": "James R. Vallino"
+    }
+   ]
+  },
+  {
+   "id": "objrep1996:019",
+   "edition": 1,
+   "year": 1996,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "objrep1996:020",
+   "edition": 1,
+   "year": 1996,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jean-ponce-dblppxjeanponce",
+     "as_printed": "Jean Ponce",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:martial-hebert-dblphxmartialhebert",
+     "as_printed": "Martial Hebert",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
