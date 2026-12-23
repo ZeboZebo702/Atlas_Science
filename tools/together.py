@@ -4,6 +4,11 @@ In simple words. A workshop held with several conferences in different years is 
 inside every one of them (the owner's rule of 2026-12-21). One circle can do that only where these conferences
 stand side by side, so conferences with common workshops are moved next to each other. They must not cover each
 other: they meet in their common workshops and nowhere else (the owner's rule of 2026-12-22).
+Three conferences that do not overlap at all can have at most two circles in common that lie in all three (the puzzle of
+three houses and three wells: more than that cannot be drawn without crossings). NeurIPS, ICLR and ICML have four, and
+some fifty workshops in twos. So conferences with many common workshops may overlap in a narrow belt along their border:
+only common workshops lie there, no other workshop and none of the people (see `others` in spread, and squeeze_hosts
+in build_combined.py). Such places come from a long search and are kept in data/petals.json.
 Galaxies in the sky all have different shapes, and so have these: a galaxy is a smooth oval that is a little narrower
 at one end, like an egg. Its shape follows its inner part, the biggest group of co-authors (see core_shape); one
 with common workshops is as long and thin as they need (see petals), and lies like a petal of a flower.
@@ -109,6 +114,13 @@ def oval(core, steps=STEPS):
     t = 2 * math.pi * np.arange(720) / 720
     x, y = np.cos(t), wide * np.sin(t) * (1 - egg * np.cos(t))          # narrower towards +x
     return around(np.stack([x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)], 1), steps=steps)
+
+
+def outline(core):
+    """The outline of a conference with common workshops. One with a sharp end (see `overlap`) needs twice as many
+    directions: with few of them the sharp end is cut off, and a workshop that lies there would be outside.
+    Example: HVU and MAR, held with NeurIPS and CVPR, lie at the sharp end of NeurIPS."""
+    return oval(core, FINE if core[2] < 0.3 else 2 * FINE)
 
 
 def around(P, bow=0.0, steps=STEPS):
@@ -292,13 +304,24 @@ def petals(area, shops, shared, egg=0.1, starts=60, begin=None):
     return out, {w: (round(float(S[i, 0]), 1), round(float(S[i, 1]), 1)) for i, w in enumerate(W)}
 
 
-def spread(g, sizes, taken, middle, tries=4, begin=None):
+def overlap(g, o, steps=FINE):
+    """The points (x, y) of the edge of the galaxy o that lie inside the galaxy g (both eggs, see off_edge)."""
+    t, turn = 2 * math.pi * np.arange(steps) / steps, math.radians(o["core"][0])
+    u, v = np.cos(t), o["core"][1] * np.sin(t) * (1 - o["core"][2] * np.cos(t))
+    x = o["x"] + o["r"] * (u * math.cos(turn) - v * math.sin(turn))
+    y = o["y"] + o["r"] * (u * math.sin(turn) + v * math.cos(turn))
+    inside = off_edge(g, x, y) < 0
+    return list(zip(x[inside].tolist(), y[inside].tolist()))
+
+
+def spread(g, sizes, taken, middle, tries=4, begin=None, others=()):
     """Places for the workshops inside the galaxy g (an egg, see off_edge), spread evenly over the ring between its edge
     and its middle, the same egg `middle` times as big, which belongs to its own people.
     sizes: workshop -> radius; taken: [(x, y, r)] circles that are there already.
     They push each other away until the smallest gap between them is as big as it can be: 50, 80, 120, ...
     begin: the places of the last build {workshop: (x, y)}: then a new workshop starts in the emptiest spot of the ring,
     the old ones only make room for it, and nothing is spread anew (the reader finds them where they were).
+    others: the conferences that overlap g in a belt of common workshops: the workshops of g stay out of them.
     Returns {workshop: (x, y)}, or None when they do not fit."""
     W = sorted(sizes, key=lambda w: (-sizes[w], w))
     n = len(W)
@@ -308,6 +331,7 @@ def spread(g, sizes, taken, middle, tries=4, begin=None):
     T = np.array([[(x - g["x"]) / UNIT, (y - g["y"]) / UNIT, q / UNIT] for x, y, q in taken] or [[1e3, 1e3, 0.0]])
     here = {**g, "x": 0.0, "y": 0.0, "r": g["r"] / UNIT}
     core = {**here, "r": here["r"] * middle}
+    away = [{**o, "x": (o["x"] - g["x"]) / UNIT, "y": (o["y"] - g["y"]) / UNIT, "r": o["r"] / UNIT} for o in others]
     I, J = np.triu_indices(n, 1)
 
     def cost(z, pad):
@@ -325,7 +349,7 @@ def spread(g, sizes, taken, middle, tries=4, begin=None):
         mt = np.maximum(0, r[:, None] + T[:, 2] + pad - dt)
         G += ((-2 * mt / dt)[..., None] * D).sum(1)
         e = (m ** 2).sum() + (mt ** 2).sum()
-        for egg, sign, room in ((here, 1, r + min(pad, 0.09)), (core, -1, r + pad)):
+        for egg, sign, room in [(here, 1, r + min(pad, 0.09)), (core, -1, r + pad)] + [(o, -1, r + min(pad, 0.09)) for o in away]:
             f = lambda x, y: np.maximum(0, room + sign * off_edge(egg, x, y))                       # noqa: E731,B023
             q = f(X[:, 0], X[:, 1])
             e += (q ** 2).sum()
@@ -345,7 +369,7 @@ def spread(g, sizes, taken, middle, tries=4, begin=None):
             if i not in at:
                 busy = [(*at[k], r[k]) for k in sorted(at)] + [tuple(t) for t in T]
                 room = lambda x, y: min([math.hypot(x - a, y - b) - q for a, b, q in busy]              # noqa: E731,B023
-                                        + [-float(off_edge(here, x, y)), float(off_edge(core, x, y))])
+                                        + [-float(off_edge(here, x, y))] + [float(off_edge(o, x, y)) for o in [core] + away])
                 at[i] = max(grid, key=lambda xy: (room(*xy), xy))
         z, ok = settle(np.array([v for i in range(n) for v in at[i]]), 0.05)
         if not ok:
@@ -360,6 +384,19 @@ def spread(g, sizes, taken, middle, tries=4, begin=None):
             a, f = 2.399963 * i + seed, here["r"] * (middle + (1 - middle) * rng.uniform(0.25, 0.75))
             u, v = f * math.cos(a), f * wide * math.sin(a)
             z += [u * math.cos(turn) - v * math.sin(turn), u * math.sin(turn) + v * math.cos(turn)]
+        if others:
+            # a belt cuts the ring in parts, and a workshop that starts in the belt or in a part that is full cannot get
+            # out: so the big ones first, each in the emptiest spot
+            X = np.arange(-here["r"], here["r"], here["r"] / 60)
+            X = np.stack(np.meshgrid(X, X), 2).reshape(-1, 2)
+            room = np.minimum(-off_edge(here, X[:, 0], X[:, 1]), np.min([off_edge(o, X[:, 0], X[:, 1]) for o in [core] + away], 0))
+            room = np.minimum(room, np.min(np.hypot(X[:, None, 0] - T[:, 0], X[:, None, 1] - T[:, 1]) - T[:, 2], 1))
+            X, room = X[room > 0], room[room > 0]
+            z = []
+            for i in range(n):
+                k = int(np.argmax(np.minimum(room, 2.5 * r[i]) * np.array([rng.uniform(0.8, 1) for _ in room])))
+                z += X[k].tolist()
+                room = np.minimum(room, np.hypot(X[:, 0] - X[k, 0], X[:, 1] - X[k, 1]) - r[i])
         z, ok = settle(np.array(z), 0.05)
         if ok:
             found = z

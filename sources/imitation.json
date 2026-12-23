@@ -1,0 +1,460 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "imitation",
+  "short": "I3",
+  "name": "ICML Workshop on Imitation, Intent, and Interaction",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/imitation/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 9-15, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://icml.cc/Conferences/2019/Schedule?showEvent=3523",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:abhishek-das-dblpeaxfcgc",
+   "name": "Abhishek Das",
+   "aliases": [],
+   "dblp": [
+    "40/5262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:changyou-chen-dblpgfxciac",
+   "name": "Changyou Chen",
+   "aliases": [],
+   "dblp": [
+    "65/2802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:faraz-torabi-dblpccaxdcci",
+   "name": "Faraz Torabi",
+   "aliases": [],
+   "dblp": [
+    "220/3228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hal-daume-iii-dblphhxcifg",
+   "name": "Hal Daumé III",
+   "aliases": [],
+   "dblp": [
+    "77/2856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:he-he-dblpaixigbiyb",
+   "name": "He He",
+   "aliases": [],
+   "dblp": [
+    "08/8618-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ilya-kostrikov-dblpbfbxiide",
+   "name": "Ilya Kostrikov",
+   "aliases": [],
+   "dblp": [
+    "151/8834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joyce-chai-dblpcxjoyceychai",
+   "name": "Joyce Chai",
+   "aliases": [],
+   "dblp": [
+    "c/JoyceYChai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:justin-fu-dblpbgixicde",
+   "name": "Justin Fu",
+   "aliases": [],
+   "dblp": [
+    "168/8234"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kris-kitani-dblpecxbgd",
+   "name": "Kris Kitani",
+   "aliases": [],
+   "dblp": [
+    "42/163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:natasha-jaques-dblpbefxhhdc",
+   "name": "Natasha Jaques",
+   "aliases": [],
+   "dblp": [
+    "145/7732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicholas-r-waytowich-dblpchxjicg",
+   "name": "Nicholas R Waytowich",
+   "aliases": [],
+   "dblp": [
+    "27/9826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicholas-rhinehart-dblpbfdxcbjd",
+   "name": "Nicholas Rhinehart",
+   "aliases": [],
+   "dblp": [
+    "153/2193"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pierre-sermanet-dblpcixgefh",
+   "name": "Pierre Sermanet",
+   "aliases": [],
+   "dblp": [
+    "28/6457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sergey-levine-dblpiaxhfje",
+   "name": "Sergey Levine",
+   "aliases": [],
+   "dblp": [
+    "80/7594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:seyed-kamyar-seyed-ghasemipour-dblpcdixcfff",
+   "name": "Seyed Kamyar Seyed Ghasemipour",
+   "aliases": [],
+   "dblp": [
+    "238/2555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siddharth-reddy-dblpbhgxfafd",
+   "name": "Siddharth Reddy",
+   "aliases": [],
+   "dblp": [
+    "176/5053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-ermon-dblpehxibdf",
+   "name": "Stefano Ermon",
+   "aliases": [],
+   "dblp": [
+    "47/8135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "imitation2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "imitation2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hal-daume-iii-dblphhxcifg",
+     "as_printed": "Hal Daumé III"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:joyce-chai-dblpcxjoyceychai",
+     "as_printed": "Joyce Chai"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefano-ermon-dblpehxibdf",
+     "as_printed": "Stefano Ermon"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:natasha-jaques-dblpbefxhhdc",
+     "as_printed": "Natasha Jaques"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pierre-sermanet-dblpcixgefh",
+     "as_printed": "Pierre Sermanet"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kris-kitani-dblpecxbgd",
+     "as_printed": "Kris Kitani"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:changyou-chen-dblpgfxciac",
+     "as_printed": "Changyou Chen"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:faraz-torabi-dblpccaxdcci",
+     "as_printed": "Faraz Torabi"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:seyed-kamyar-seyed-ghasemipour-dblpcdixcfff",
+     "as_printed": "Seyed Kamyar Seyed Ghasemipour"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nicholas-r-waytowich-dblpchxjicg",
+     "as_printed": "Nicholas R Waytowich"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abhishek-das-dblpeaxfcgc",
+     "as_printed": "Abhishek Das"
+    }
+   ]
+  },
+  {
+   "id": "imitation2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "imitation2019:013",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:nicholas-rhinehart-dblpbfdxcbjd",
+     "as_printed": "Nicholas Rhinehart",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sergey-levine-dblpiaxhfje",
+     "as_printed": "Sergey Levine",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:he-he-dblpaixigbiyb",
+     "as_printed": "He He",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ilya-kostrikov-dblpbfbxiide",
+     "as_printed": "Ilya Kostrikov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:justin-fu-dblpbgixicde",
+     "as_printed": "Justin Fu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:siddharth-reddy-dblpbhgxfafd",
+     "as_printed": "Siddharth Reddy",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

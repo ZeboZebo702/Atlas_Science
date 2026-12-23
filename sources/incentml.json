@@ -1,0 +1,990 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "incentml",
+  "short": "Incentives in ML",
+  "name": "Workshop on Incentives in Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/incentml/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "July 13-18, 2020",
+   "place": "online",
+   "web": "https://icml.cc/virtual/2020/workshop/5716",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hanrui-zhang-dblpbgixiieh",
+   "name": "Hanrui Zhang",
+   "aliases": [],
+   "dblp": [
+    "168/8847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+   "name": "Vincent Conitzer",
+   "aliases": [],
+   "dblp": [
+    "c/VincentConitzer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nihar-shah-dblphexhbbd",
+   "name": "Nihar Shah",
+   "aliases": [],
+   "dblp": [
+    "74/7113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-liu-dblpfbxdhbaybi",
+   "name": "Yang Liu",
+   "aliases": [],
+   "dblp": [
+    "51/3710-18"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-wu-dblpbdhxidfa",
+   "name": "Steven Wu",
+   "aliases": [],
+   "dblp": [
+    "137/8350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:boi-faltings-dblpfxboifaltings",
+   "name": "Boi Faltings",
+   "aliases": [],
+   "dblp": [
+    "f/BoiFaltings"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-parkes-dblpbjixfbge",
+   "name": "David Parkes",
+   "aliases": [],
+   "dblp": [
+    "198/5164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aarti-singh-dblpgexfdci",
+   "name": "Aarti Singh",
+   "aliases": [],
+   "dblp": [
+    "64/5328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-richardson-dblpbigxibhb",
+   "name": "Adam Richardson",
+   "aliases": [],
+   "dblp": [
+    "186/8171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ariel-procaccia-dblppxarieldprocaccia",
+   "name": "Ariel Procaccia",
+   "aliases": [],
+   "dblp": [
+    "p/ArielDProcaccia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arnaud-fickinger-dblpcdgxeijg",
+   "name": "Arnaud Fickinger",
+   "aliases": [],
+   "dblp": [
+    "236/4896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhuvesh-kumar-dblpcffxhafe",
+   "name": "Bhuvesh Kumar",
+   "aliases": [],
+   "dblp": [
+    "255/7054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chien-ju-ho-dblpifxejcj",
+   "name": "Chien-Ju Ho",
+   "aliases": [],
+   "dblp": [
+    "85/4929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dung-ngo-dblpcjgxidhj",
+   "name": "Dung Ngo",
+   "aliases": [],
+   "dblp": [
+    "296/8379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irving-rein",
+   "name": "Irving Rein",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-stelmakh-dblpcccxdcaa",
+   "name": "Ivan Stelmakh",
+   "aliases": [],
+   "dblp": [
+    "222/3200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-abernethy-dblpjbxcfca",
+   "name": "Jacob Abernethy",
+   "aliases": [],
+   "dblp": [
+    "91/2520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiaheng-wei-dblpchaxijdg",
+   "name": "Jiaheng Wei",
+   "aliases": [],
+   "dblp": [
+    "270/8936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jingyan-wang-dblpfjxicagyb",
+   "name": "Jingyan Wang",
+   "aliases": [],
+   "dblp": [
+    "59/8206-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juba-ziani-dblpbfhxdhie",
+   "name": "Juba Ziani",
+   "aliases": [],
+   "dblp": [
+    "157/3784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:logan-stapleton-dblpcebxjhid",
+   "name": "Logan Stapleton",
+   "aliases": [],
+   "dblp": [
+    "241/9783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nihar-shah-dblpdehxicai",
+   "name": "Nihar Shah",
+   "aliases": [],
+   "dblp": [
+    "347/8208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nir-rosenfeld-dblpbefxjiaa",
+   "name": "Nir Rosenfeld",
+   "aliases": [],
+   "dblp": [
+    "145/9800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ritesh-noothigattu-dblpbiaxjbgh",
+   "name": "Ritesh Noothigattu",
+   "aliases": [],
+   "dblp": [
+    "180/9167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-liu-dblpcgixghcayb",
+   "name": "Ryan Liu",
+   "aliases": [],
+   "dblp": [
+    "268/6720-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sai-srivatsa-ravindranath-dblpbgjxadij",
+   "name": "Sai Srivatsa Ravindranath",
+   "aliases": [],
+   "dblp": [
+    "169/0389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-jecmen-dblpcggxeidg",
+   "name": "Steven Jecmen",
+   "aliases": [],
+   "dblp": [
+    "266/4836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stuart-russell-dblprxsjrussell",
+   "name": "Stuart Russell",
+   "aliases": [],
+   "dblp": [
+    "r/SJRussell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thodoris-lykouris-dblpbfaxhcfa",
+   "name": "Thodoris Lykouris",
+   "aliases": [],
+   "dblp": [
+    "150/7250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasilis-syrgkanis-dblpdcxiica",
+   "name": "Vasilis Syrgkanis",
+   "aliases": [],
+   "dblp": [
+    "32/8820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-tang-dblpfixbihe",
+   "name": "Wei Tang",
+   "aliases": [],
+   "dblp": [
+    "58/1874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yahav-bechavod-dblpcadxjaei",
+   "name": "Yahav Bechavod",
+   "aliases": [],
+   "dblp": [
+    "203/9048"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yinglun-xu-dblpdbjxejci",
+   "name": "Yinglun Xu",
+   "aliases": [],
+   "dblp": [
+    "319/4928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-cheng-dblpjgxdagayc",
+   "name": "Yu Cheng",
+   "aliases": [],
+   "dblp": [
+    "96/3060-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aurelien-baillon-dblpabxhiif",
+   "name": "Aurelien Baillon",
+   "aliases": [],
+   "dblp": [
+    "01/7885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:goran-radanovic-dblpbddxbhhb",
+   "name": "Goran Radanovic",
+   "aliases": [],
+   "dblp": [
+    "133/1771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jens-witkowski-dblpbdxheec",
+   "name": "Jens Witkowski",
+   "aliases": [],
+   "dblp": [
+    "13/7442"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nihar-shah",
+   "name": "Nihar Shah",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ruoxi-jia-dblpbehxfdffyb",
+   "name": "Ruoxi Jia",
+   "aliases": [],
+   "dblp": [
+    "147/5355-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yiling-chen-dblphcxdhgcyb",
+   "name": "Yiling Chen",
+   "aliases": [],
+   "dblp": [
+    "72/3762-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuqing-kong-dblpbhhxjddj",
+   "name": "Yuqing Kong",
+   "aliases": [],
+   "dblp": [
+    "177/9339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "incentml2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Incentive-Aware PAC Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hanrui-zhang-dblpbgixiieh",
+     "as_printed": "Hanrui Zhang"
+    },
+    {
+     "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+     "as_printed": "Vincent Conitzer"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Loss Functions, Axioms, and Peer Review",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ritesh-noothigattu-dblpbiaxjbgh",
+     "as_printed": "Ritesh Noothigattu"
+    },
+    {
+     "id": "name:nihar-shah-dblpdehxicai",
+     "as_printed": "Nihar Shah"
+    },
+    {
+     "id": "name:ariel-procaccia-dblppxarieldprocaccia",
+     "as_printed": "Ariel Procaccia"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Incentives for Federated Learning: a Hypothesis Elicitation Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yang-liu-dblpfbxdhbaybi",
+     "as_printed": "Yang Liu"
+    },
+    {
+     "id": "name:jiaheng-wei-dblpchaxijdg",
+     "as_printed": "Jiaheng Wei"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Linear Models are Robust Optimal Under Strategic Behavior",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-tang-dblpfixbihe",
+     "as_printed": "Wei Tang"
+    },
+    {
+     "id": "name:chien-ju-ho-dblpifxejcj",
+     "as_printed": "Chien-Ju Ho"
+    },
+    {
+     "id": "name:yang-liu-dblpfbxdhbaybi",
+     "as_printed": "Yang Liu"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Classification with Strategically Withheld Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:irving-rein",
+     "as_printed": "Irving Rein"
+    },
+    {
+     "id": "name:hanrui-zhang-dblpbgixiieh",
+     "as_printed": "Hanrui Zhang"
+    },
+    {
+     "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+     "as_printed": "Vincent Conitzer"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Incentivizing Bandit Exploration:Recommendations as Instruments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dung-ngo-dblpcjgxidhj",
+     "as_printed": "Dung Ngo"
+    },
+    {
+     "id": "name:logan-stapleton-dblpcebxjhid",
+     "as_printed": "Logan Stapleton"
+    },
+    {
+     "id": "name:vasilis-syrgkanis-dblpdcxiica",
+     "as_printed": "Vasilis Syrgkanis"
+    },
+    {
+     "id": "name:steven-wu-dblpbdhxidfa",
+     "as_printed": "Steven Wu"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Causal Feature Discovery through Strategic Modification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yahav-bechavod-dblpcadxjaei",
+     "as_printed": "Yahav Bechavod"
+    },
+    {
+     "id": "name:steven-wu-dblpbdhxidfa",
+     "as_printed": "Steven Wu"
+    },
+    {
+     "id": "name:juba-ziani-dblpbfhxdhie",
+     "as_printed": "Juba Ziani"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Incentivizing and Rewarding High-Quality Data via Influence Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adam-richardson-dblpbigxibhb",
+     "as_printed": "Adam Richardson"
+    },
+    {
+     "id": "name:boi-faltings-dblpfxboifaltings",
+     "as_printed": "Boi Faltings"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Bridging Truthfulness and Corruption-Robustness in Multi-Armed Bandit Mechanisms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacob-abernethy-dblpjbxcfca",
+     "as_printed": "Jacob Abernethy"
+    },
+    {
+     "id": "name:bhuvesh-kumar-dblpcffxhafe",
+     "as_printed": "Bhuvesh Kumar"
+    },
+    {
+     "id": "name:thodoris-lykouris-dblpbfaxhcfa",
+     "as_printed": "Thodoris Lykouris"
+    },
+    {
+     "id": "name:yinglun-xu-dblpdbjxejci",
+     "as_printed": "Yinglun Xu"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Multi-Principal Assistance Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arnaud-fickinger-dblpcdgxeijg",
+     "as_printed": "Arnaud Fickinger"
+    },
+    {
+     "id": "name:stuart-russell-dblprxsjrussell",
+     "as_printed": "Stuart Russell"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Mitigating Manipulation in Peer Review via Randomized Reviewer Assignments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steven-jecmen-dblpcggxeidg",
+     "as_printed": "Steven Jecmen"
+    },
+    {
+     "id": "name:hanrui-zhang-dblpbgixiieh",
+     "as_printed": "Hanrui Zhang"
+    },
+    {
+     "id": "name:ryan-liu-dblpcgixghcayb",
+     "as_printed": "Ryan Liu"
+    },
+    {
+     "id": "name:nihar-shah-dblphexhbbd",
+     "as_printed": "Nihar Shah"
+    },
+    {
+     "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+     "as_printed": "Vincent Conitzer"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Debiasing Evaluations That are Biased by Evaluations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jingyan-wang-dblpfjxicagyb",
+     "as_printed": "Jingyan Wang"
+    },
+    {
+     "id": "name:nihar-shah-dblphexhbbd",
+     "as_printed": "Nihar Shah"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Catch Me if I Can: Detecting Strategic Behaviour in Peer Assessment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ivan-stelmakh-dblpcccxdcaa",
+     "as_printed": "Ivan Stelmakh"
+    },
+    {
+     "id": "name:nihar-shah-dblphexhbbd",
+     "as_printed": "Nihar Shah"
+    },
+    {
+     "id": "name:aarti-singh-dblpgexfdci",
+     "as_printed": "Aarti Singh"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Talk",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nir-rosenfeld-dblpbefxjiaa",
+     "as_printed": "Nir Rosenfeld"
+    },
+    {
+     "id": "name:sai-srivatsa-ravindranath-dblpbgjxadij",
+     "as_printed": "Sai Srivatsa Ravindranath"
+    },
+    {
+     "id": "name:david-parkes-dblpbjixfbge",
+     "as_printed": "David Parkes"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Classification with Few Tests through Self-Selection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hanrui-zhang-dblpbgixiieh",
+     "as_printed": "Hanrui Zhang"
+    },
+    {
+     "id": "name:yu-cheng-dblpjgxdagayc",
+     "as_printed": "Yu Cheng"
+    },
+    {
+     "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+     "as_printed": "Vincent Conitzer"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "incentml2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Follow the money, not the majority: Incentivizing and aggregating expert opinions with Bayesian markets",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aurelien-baillon-dblpabxhiif",
+     "as_printed": "Aurelien Baillon"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Strategic Considerations in Statistical Estimation and Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yiling-chen-dblphcxdhgcyb",
+     "as_printed": "Yiling Chen"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "What is my data worth? Towards a Principled and Practical Approach for Data Valuation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ruoxi-jia-dblpbehxfdffyb",
+     "as_printed": "Ruoxi Jia"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Dominantly Truthful Multi-task Peer Prediction with a Constant Number of Tasks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yuqing-kong-dblpbhhxjddj",
+     "as_printed": "Yuqing Kong"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Thwarting Dr. Deceit's Malicious Activities in Conference Peer Review",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nihar-shah",
+     "as_printed": "Nihar Shah"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Incentive-Compatible Forecasting Competitions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jens-witkowski-dblpbdxheec",
+     "as_printed": "Jens Witkowski"
+    }
+   ]
+  },
+  {
+   "id": "incentml2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "incentml2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:boi-faltings-dblpfxboifaltings",
+     "as_printed": "Boi Faltings",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yang-liu-dblpfbxdhbaybi",
+     "as_printed": "Yang Liu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-parkes-dblpbjixfbge",
+     "as_printed": "David Parkes",
+     "role": "organizer"
+    },
+    {
+     "id": "name:goran-radanovic-dblpbddxbhhb",
+     "as_printed": "Goran Radanovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

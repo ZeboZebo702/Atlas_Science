@@ -1,0 +1,742 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "innf",
+  "short": "INNF+",
+  "name": "Invertible Neural Networks, Normalizing Flows, and Explicit Likelihood Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/innf/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 9-15, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://icml.cc/Conferences/2019/Schedule?showEvent=3521",
+   "programme": true,
+   "host": "icml"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "July 13-18, 2020",
+   "place": "online",
+   "web": "https://icml.cc/virtual/2020/workshop/5742",
+   "programme": true,
+   "host": "icml"
+  },
+  {
+   "n": 3,
+   "year": 2021,
+   "dates": "July 18-24, 2021",
+   "place": "online",
+   "web": "https://icml.cc/virtual/2021/workshop/8360",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:diederik-p-kingma-dblpcgxbaefc",
+   "name": "Diederik P. Kingma",
+   "aliases": [],
+   "dblp": [
+    "26/10452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prafulla-dhariwal-dblpbjaxhcdf",
+   "name": "Prafulla Dhariwal",
+   "aliases": [],
+   "dblp": [
+    "190/7235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chin-wei-huang-dblpihxhedb",
+   "name": "Chin-Wei Huang",
+   "aliases": [],
+   "dblp": [
+    "87/7431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danilo-j-rezende-dblpdbxbbbah",
+   "name": "Danilo J. Rezende",
+   "aliases": [],
+   "dblp": [
+    "31/11107"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-krueger-dblpbecxcheb",
+   "name": "David Krueger",
+   "aliases": [],
+   "dblp": [
+    "142/2741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-papamakarios-dblpbgjxjhhb",
+   "name": "George Papamakarios",
+   "aliases": [],
+   "dblp": [
+    "169/9771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rianne-van-den-berg-dblpbjixbahh",
+   "name": "Rianne Van den Berg",
+   "aliases": [],
+   "dblp": [
+    "198/1077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ricky-t-q-chen-dblpccixggji",
+   "name": "Ricky T. Q. Chen",
+   "aliases": [],
+   "dblp": [
+    "228/6698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-cremer-dblpcbdxhfeg",
+   "name": "Chris Cremer",
+   "aliases": [],
+   "dblp": [
+    "213/7546"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aaron-courville-dblpfgxbgii",
+   "name": "Aaron Courville",
+   "aliases": [],
+   "dblp": [
+    "56/1688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aditya-ramesh-dblpfixbadff",
+   "name": "Aditya Ramesh",
+   "aliases": [],
+   "dblp": [
+    "58/10355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adji-bousso-dieng-dblpbiixgehi",
+   "name": "Adji Bousso Dieng",
+   "aliases": [],
+   "dblp": [
+    "188/6478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aidan-gomez-dblpcacxccgc",
+   "name": "Aidan Gomez",
+   "aliases": [],
+   "dblp": [
+    "202/2262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charline-le-lan-dblpcdexjaab",
+   "name": "Charline Le Lan",
+   "aliases": [],
+   "dblp": [
+    "234/9001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cheng-zhang",
+   "name": "Cheng Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emilien-dupont-dblpcbixffjc",
+   "name": "Emilien Dupont",
+   "aliases": [],
+   "dblp": [
+    "218/5592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eric-nalisnick-dblpbdgxeafh",
+   "name": "Eric Nalisnick",
+   "aliases": [],
+   "dblp": [
+    "136/4057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyle-cranmer-dblpcgxdcjc",
+   "name": "Kyle Cranmer",
+   "aliases": [],
+   "dblp": [
+    "26/3292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marcus-a-brubaker-dblpbixdaga",
+   "name": "Marcus A Brubaker",
+   "aliases": [],
+   "dblp": [
+    "18/3060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:martin-jankowiak-dblpbegxeejf",
+   "name": "Martin Jankowiak",
+   "aliases": [],
+   "dblp": [
+    "146/4495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:max-welling-dblpbgxccig",
+   "name": "Max Welling",
+   "aliases": [],
+   "dblp": [
+    "16/2286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maximilian-nickel-dblpidxbagcc",
+   "name": "Maximilian Nickel",
+   "aliases": [],
+   "dblp": [
+    "83/10622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:phiala-shanahan-dblpcfixbadj",
+   "name": "Phiala Shanahan",
+   "aliases": [],
+   "dblp": [
+    "258/1039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-ermon-dblpehxibdf",
+   "name": "Stefano Ermon",
+   "aliases": [],
+   "dblp": [
+    "47/8135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yingzhen-li-dblpbbhxjcda",
+   "name": "Yingzhen Li",
+   "aliases": [],
+   "dblp": [
+    "117/9230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "innf2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Glow: Generative Flow with Invertible 1x1 Convolutions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:diederik-p-kingma-dblpcgxbaefc",
+     "as_printed": "Diederik P. Kingma"
+    },
+    {
+     "id": "name:prafulla-dhariwal-dblpbjaxhcdf",
+     "as_printed": "Prafulla Dhariwal"
+    }
+   ]
+  },
+  {
+   "id": "innf2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "innf2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chin-wei-huang-dblpihxhedb",
+     "as_printed": "Chin-Wei Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-krueger-dblpbecxcheb",
+     "as_printed": "David Krueger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rianne-van-den-berg-dblpbjixbahh",
+     "as_printed": "Rianne Van den Berg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-papamakarios-dblpbgjxjhhb",
+     "as_printed": "George Papamakarios",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aidan-gomez-dblpcacxccgc",
+     "as_printed": "Aidan Gomez",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chris-cremer-dblpcbdxhfeg",
+     "as_printed": "Chris Cremer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aaron-courville-dblpfgxbgii",
+     "as_printed": "Aaron Courville",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ricky-t-q-chen-dblpccixggji",
+     "as_printed": "Ricky T. Q. Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:danilo-j-rezende-dblpdbxbbbah",
+     "as_printed": "Danilo J. Rezende",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "innf2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Unifying VAEs and Flows",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:max-welling-dblpbgxccig",
+     "as_printed": "Max Welling"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:002",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Detecting Distribution Shift with Deep Generative Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:eric-nalisnick-dblpbdgxeafh",
+     "as_printed": "Eric Nalisnick"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:003",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Representational limitations of invertible models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:emilien-dupont-dblpcbixffjc",
+     "as_printed": "Emilien Dupont"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:004",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Divergence Measures in Variational Inference and How to Choose Them",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cheng-zhang",
+     "as_printed": "Cheng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:005",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Adversarial Learning of Prescribed Generative Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:adji-bousso-dieng-dblpbiixgehi",
+     "as_printed": "Adji Bousso Dieng"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:006",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Likelihood Models for Science",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kyle-cranmer-dblpcgxdcjc",
+     "as_printed": "Kyle Cranmer"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:007",
+   "edition": 2,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Flows in Probabilistic Modeling & Inference",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:martin-jankowiak-dblpbegxeejf",
+     "as_printed": "Martin Jankowiak"
+    }
+   ]
+  },
+  {
+   "id": "innf2020:008",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "innf2020:009",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chin-wei-huang-dblpihxhedb",
+     "as_printed": "Chin-Wei Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-krueger-dblpbecxcheb",
+     "as_printed": "David Krueger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rianne-van-den-berg-dblpbjixbahh",
+     "as_printed": "Rianne Van den Berg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-papamakarios-dblpbgjxjhhb",
+     "as_printed": "George Papamakarios",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chris-cremer-dblpcbdxhfeg",
+     "as_printed": "Chris Cremer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ricky-t-q-chen-dblpccixggji",
+     "as_printed": "Ricky T. Q. Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:danilo-j-rezende-dblpdbxbbbah",
+     "as_printed": "Danilo J. Rezende",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:000",
+   "edition": 3,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "innf2021:001",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "): On the use of density models for anomaly detection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:charline-le-lan-dblpcdexjaab",
+     "as_printed": "Charline Le Lan"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:002",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "): Inference with scores: slices, diffusions and flows",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yingzhen-li-dblpbbhxjcda",
+     "as_printed": "Yingzhen Li"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:003",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "): Flow models for theoretical particle and nuclear physics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:phiala-shanahan-dblpcfixbadj",
+     "as_printed": "Phiala Shanahan"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:004",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "(Marcus Brubaker): Wavelet Flow: Fast Training of High Resolution Normalizing Flows",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marcus-a-brubaker-dblpbixdaga",
+     "as_printed": "Marcus A Brubaker"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:005",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "): Maximum Likelihood Training of Score-Based Diffusion Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefano-ermon-dblpehxibdf",
+     "as_printed": "Stefano Ermon"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:006",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "): Modeling Spatio-Temporal Events via Normalizing Flows",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:maximilian-nickel-dblpidxbagcc",
+     "as_printed": "Maximilian Nickel"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:007",
+   "edition": 3,
+   "year": 2021,
+   "kind": "invited",
+   "title": "): Scaling up generative models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aditya-ramesh-dblpfixbadff",
+     "as_printed": "Aditya Ramesh"
+    }
+   ]
+  },
+  {
+   "id": "innf2021:008",
+   "edition": 3,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "innf2021:009",
+   "edition": 3,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chin-wei-huang-dblpihxhedb",
+     "as_printed": "Chin-Wei Huang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-krueger-dblpbecxcheb",
+     "as_printed": "David Krueger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rianne-van-den-berg-dblpbjixbahh",
+     "as_printed": "Rianne Van den Berg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-papamakarios-dblpbgjxjhhb",
+     "as_printed": "George Papamakarios",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ricky-t-q-chen-dblpccixggji",
+     "as_printed": "Ricky T. Q. Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:danilo-j-rezende-dblpdbxbbbah",
+     "as_printed": "Danilo J. Rezende",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

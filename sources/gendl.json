@@ -1,0 +1,609 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "gendl",
+  "short": "Generalization in DL",
+  "name": "Workshop on Understanding and Improving Generalization in Deep Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/gendl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 9-15, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://icml.cc/Conferences/2019/Schedule?showEvent=3502",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:benjamin-recht-dblprxbenrecht",
+   "name": "Benjamin Recht",
+   "aliases": [],
+   "dblp": [
+    "r/BenRecht"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:colin-wei-dblpbifxhjac",
+   "name": "Colin Wei",
+   "aliases": [],
+   "dblp": [
+    "185/7902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanna-mazzawi-dblpiexfeib",
+   "name": "Hanna Mazzawi",
+   "aliases": [],
+   "dblp": [
+    "84/5481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-zico-kolter-dblpghxcfcg",
+   "name": "J. Zico Kolter",
+   "aliases": [],
+   "dblp": [
+    "67/2526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-gonzalvo-dblpcdixacdg",
+   "name": "Javier Gonzalvo",
+   "aliases": [],
+   "dblp": [
+    "238/0236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-miller-dblphaxegagyb",
+   "name": "John Miller",
+   "aliases": [],
+   "dblp": [
+    "70/4606-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ludwig-schmidt-dblpbebxchca",
+   "name": "Ludwig Schmidt",
+   "aliases": [],
+   "dblp": [
+    "141/2720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moritz-hardt-dblpcgxegid",
+   "name": "Moritz Hardt",
+   "aliases": [],
+   "dblp": [
+    "26/4683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rebecca-roelofs-dblpbefxccce",
+   "name": "Rebecca Roelofs",
+   "aliases": [],
+   "dblp": [
+    "145/2224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-fridovich-keil-dblpcdgxhacd",
+   "name": "Sara Fridovich-Keil",
+   "aliases": [],
+   "dblp": [
+    "236/7023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-yak-dblpcebxfehc",
+   "name": "Scott Yak",
+   "aliases": [],
+   "dblp": [
+    "241/5472"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tengyu-ma-dblpfexjagb",
+   "name": "Tengyu Ma",
+   "aliases": [],
+   "dblp": [
+    "54/9061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaishaal-shankar-dblpbfjxdgci",
+   "name": "Vaishaal Shankar",
+   "aliases": [],
+   "dblp": [
+    "159/3628"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaishnavh-nagarajan-dblpbgbxaahj",
+   "name": "Vaishnavh Nagarajan",
+   "aliases": [],
+   "dblp": [
+    "161/0079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleksander-madry-dblpghxcefe",
+   "name": "Aleksander Mądry",
+   "aliases": [],
+   "dblp": [
+    "67/2454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dan-roy-dblpcdcxjcjf",
+   "name": "Dan Roy",
+   "aliases": [],
+   "dblp": [
+    "232/9295"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-lee",
+   "name": "Jason Lee",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mikhail-belkin-dblpebxcddh",
+   "name": "Mikhail Belkin",
+   "aliases": [],
+   "dblp": [
+    "41/2337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nati-srebro-dblpfaxdgdd",
+   "name": "Nati Srebro",
+   "aliases": [],
+   "dblp": [
+    "50/3633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:behnam-neyshabur-dblpbdbxjiji",
+   "name": "Behnam Neyshabur",
+   "aliases": [],
+   "dblp": [
+    "131/9898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dilip-krishnan-dblpaixcdbg",
+   "name": "Dilip Krishnan",
+   "aliases": [],
+   "dblp": [
+    "08/2316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hossein-mobahi-dblpjexbeja",
+   "name": "Hossein Mobahi",
+   "aliases": [],
+   "dblp": [
+    "94/1490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-bartlett-dblpgixeaca",
+   "name": "Peter Bartlett",
+   "aliases": [],
+   "dblp": [
+    "68/4020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sham-kakade-dblpsxsmkakade",
+   "name": "Sham Kakade",
+   "aliases": [],
+   "dblp": [
+    "s/SMKakade"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "gendl2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Meta-Analysis of Overfitting in Machine Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rebecca-roelofs-dblpbefxccce",
+     "as_printed": "Rebecca Roelofs"
+    },
+    {
+     "id": "name:vaishaal-shankar-dblpbfjxdgci",
+     "as_printed": "Vaishaal Shankar"
+    },
+    {
+     "id": "name:benjamin-recht-dblprxbenrecht",
+     "as_printed": "Benjamin Recht"
+    },
+    {
+     "id": "name:sara-fridovich-keil-dblpcdgxhacd",
+     "as_printed": "Sara Fridovich-Keil"
+    },
+    {
+     "id": "name:moritz-hardt-dblpcgxegid",
+     "as_printed": "Moritz Hardt"
+    },
+    {
+     "id": "name:john-miller-dblphaxegagyb",
+     "as_printed": "John Miller"
+    },
+    {
+     "id": "name:ludwig-schmidt-dblpbebxchca",
+     "as_printed": "Ludwig Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Uniform convergence may be unable to explain generalization in deep learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vaishnavh-nagarajan-dblpbgbxaahj",
+     "as_printed": "Vaishnavh Nagarajan"
+    },
+    {
+     "id": "name:j-zico-kolter-dblpghxcfcg",
+     "as_printed": "J. Zico Kolter"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Towards Task and Architecture-Independent Generalization Gap Predictors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:scott-yak-dblpcebxfehc",
+     "as_printed": "Scott Yak"
+    },
+    {
+     "id": "name:javier-gonzalvo-dblpcdixacdg",
+     "as_printed": "Javier Gonzalvo"
+    },
+    {
+     "id": "name:hanna-mazzawi-dblpiexfeib",
+     "as_printed": "Hanna Mazzawi"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Data-Dependent Sample Complexity of Deep Neural Networks via Lipschitz Augmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:colin-wei-dblpbifxhjac",
+     "as_printed": "Colin Wei"
+    },
+    {
+     "id": "name:tengyu-ma-dblpfexjagb",
+     "as_printed": "Tengyu Ma"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "gendl2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Progress on Nonvacuous Generalization Bounds",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dan-roy-dblpcdcxjcjf",
+     "as_printed": "Dan Roy"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Training for Generalization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Prediction, Learning, and Memory",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sham-kakade-dblpsxsmkakade",
+     "as_printed": "Sham Kakade"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "A Hard Look at Generalization and its Theories",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mikhail-belkin-dblpebxcddh",
+     "as_printed": "Mikhail Belkin"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Are All Features Created Equal?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aleksander-madry-dblpghxcefe",
+     "as_printed": "Aleksander Mądry"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "On the Foundations of Deep Learning: SGD, Overparametrization, and Generalization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jason-lee",
+     "as_printed": "Jason Lee"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "panel",
+   "title": "Panel discussion",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nati-srebro-dblpfaxdgdd",
+     "as_printed": "Nati Srebro"
+    },
+    {
+     "id": "name:dan-roy-dblpcdcxjcjf",
+     "as_printed": "Dan Roy"
+    },
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    },
+    {
+     "id": "name:mikhail-belkin-dblpebxcddh",
+     "as_printed": "Mikhail Belkin"
+    },
+    {
+     "id": "name:aleksander-madry-dblpghxcefe",
+     "as_printed": "Aleksander Mądry"
+    },
+    {
+     "id": "name:jason-lee",
+     "as_printed": "Jason Lee"
+    }
+   ]
+  },
+  {
+   "id": "gendl2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "gendl2019:013",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:dilip-krishnan-dblpaixcdbg",
+     "as_printed": "Dilip Krishnan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hossein-mobahi-dblpjexbeja",
+     "as_printed": "Hossein Mobahi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:behnam-neyshabur-dblpbdbxjiji",
+     "as_printed": "Behnam Neyshabur",
+     "role": "organizer"
+    },
+    {
+     "id": "name:peter-bartlett-dblpgixeaca",
+     "as_printed": "Peter Bartlett",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nati-srebro-dblpfaxdgdd",
+     "as_printed": "Nati Srebro",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

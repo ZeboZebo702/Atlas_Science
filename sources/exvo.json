@@ -1,0 +1,930 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "exvo",
+  "short": "ExVo",
+  "name": "ICML Expressive Vocalizations Workshop and Competition",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/exvo/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "July 17-23, 2022",
+   "place": "Baltimore, MD, USA",
+   "web": "https://icml.cc/virtual/2022/workshop/13454",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andreas-triantafyllopoulos-dblpccaxdaga",
+   "name": "Andreas Triantafyllopoulos",
+   "aliases": [],
+   "dblp": [
+    "220/3060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjorn-schuller-dblpfexejde",
+   "name": "Björn Schuller",
+   "aliases": [],
+   "dblp": [
+    "54/4934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meishu-song-dblpcffxaabe",
+   "name": "Meishu Song",
+   "aliases": [],
+   "dblp": [
+    "255/0014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-jing-dblpadxbbdaiyb",
+   "name": "Xin Jing",
+   "aliases": [],
+   "dblp": [
+    "03/11308-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zijiang-yang-dblpjhxdeifyh",
+   "name": "Zijiang Yang",
+   "aliases": [],
+   "dblp": [
+    "97/3485-7"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gauthier-gidel-dblpbiixgdcg",
+   "name": "Gauthier Gidel",
+   "aliases": [],
+   "dblp": [
+    "188/6326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-jiralerspong-dblpdbjxggdb",
+   "name": "Marco Jiralerspong",
+   "aliases": [],
+   "dblp": [
+    "319/6631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-cowen-dblpdbjxgfih",
+   "name": "Alan Cowen",
+   "aliases": [],
+   "dblp": [
+    "319/6587"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-cambria-dblpiaxhecb",
+   "name": "Erik Cambria",
+   "aliases": [],
+   "dblp": [
+    "80/7421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alice-baird-dblpbjexbcjj",
+   "name": "Alice Baird",
+   "aliases": [],
+   "dblp": [
+    "194/1299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjoern-schuller",
+   "name": "Bjoern Schuller",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dacher-keltner-dblpccfxeebc",
+   "name": "Dacher Keltner",
+   "aliases": [],
+   "dblp": [
+    "225/4412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eilif-muller",
+   "name": "Eilif Muller",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kory-mathewson-dblpecaxhffa",
+   "name": "Kory Mathewson",
+   "aliases": [],
+   "dblp": [
+    "420/7550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-tzirakis-dblpbddxijji",
+   "name": "Panagiotis Tzirakis",
+   "aliases": [],
+   "dblp": [
+    "133/8998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atijit-anuchitanukul-dblpcjhxbjjh",
+   "name": "Atijit Anuchitanukul",
+   "aliases": [],
+   "dblp": [
+    "297/1997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhiksha-raj-dblpgaxdjjg",
+   "name": "Bhiksha Raj",
+   "aliases": [],
+   "dblp": [
+    "60/3996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bogdan-vlasenko-dblphixcieb",
+   "name": "Bogdan Vlasenko",
+   "aliases": [],
+   "dblp": [
+    "78/2841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brendan-jou-dblpbcaxifgh",
+   "name": "Brendan Jou",
+   "aliases": [],
+   "dblp": [
+    "120/8567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-eoff-dblpfexdede",
+   "name": "Brian Eoff",
+   "aliases": [],
+   "dblp": [
+    "54/3434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chin-cheng-hsu-dblpcexbajdi",
+   "name": "Chin-Cheng Hsu",
+   "aliases": [],
+   "dblp": [
+    "24/10938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:detai-xin-dblpchhxdjbh",
+   "name": "Detai Xin",
+   "aliases": [],
+   "dblp": [
+    "277/3917"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hira-dhamyal-dblpcfbxjajf",
+   "name": "Hira Dhamyal",
+   "aliases": [],
+   "dblp": [
+    "251/9095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroshi-saruwatari-dblpihxgcj",
+   "name": "Hiroshi Saruwatari",
+   "aliases": [],
+   "dblp": [
+    "87/629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:imen-ben-mahmoud-dblpdccxjdfc",
+   "name": "Imen Ben Mahmoud",
+   "aliases": [],
+   "dblp": [
+    "322/9352"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiangjian-xie-dblpcbhxbfhb",
+   "name": "Jiangjian Xie",
+   "aliases": [],
+   "dblp": [
+    "217/1571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josh-belanich-dblpdcdxfjbj",
+   "name": "Josh Belanich",
+   "aliases": [],
+   "dblp": [
+    "323/5919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-somandepalli-dblpbjcxfgab",
+   "name": "Krishna Somandepalli",
+   "aliases": [],
+   "dblp": [
+    "192/5601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucia-specia-dblpcdxcjaa",
+   "name": "Lucia Specia",
+   "aliases": [],
+   "dblp": [
+    "23/2900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-lindsey-dblpfhxgjc",
+   "name": "Mark Lindsey",
+   "aliases": [],
+   "dblp": [
+    "57/692"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathew-magimai-doss-dblphgxdhci",
+   "name": "Mathew Magimai.-Doss",
+   "aliases": [],
+   "dblp": [
+    "76/3728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rita-singh-dblpgdxegd",
+   "name": "Rita Singh",
+   "aliases": [],
+   "dblp": [
+    "63/463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roshan-sharma-dblpcgdxjjad",
+   "name": "Roshan Sharma",
+   "aliases": [],
+   "dblp": [
+    "263/9903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shinnosuke-takamichi-dblpbcexjccb",
+   "name": "Shinnosuke Takamichi",
+   "aliases": [],
+   "dblp": [
+    "124/9221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tilak-purohit-dblpchexfdcd",
+   "name": "Tilak Purohit",
+   "aliases": [],
+   "dblp": [
+    "274/5323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tyler-vuong-dblpcchxcddh",
+   "name": "Tyler Vuong",
+   "aliases": [],
+   "dblp": [
+    "227/2337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-karas-dblpbgbxibgj",
+   "name": "Vincent Karas",
+   "aliases": [],
+   "dblp": [
+    "161/8169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yamamoto-yoshiharu",
+   "name": "Yamamoto Yoshiharu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zixing-zhang-dblpacxbageiyb",
+   "name": "Zixing Zhang",
+   "aliases": [],
+   "dblp": [
+    "02/10648-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yutian-chen-dblpjfxheebyb",
+   "name": "Yutian Chen",
+   "aliases": [],
+   "dblp": [
+    "95/7441-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "exvo2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "The ICML 2022 Expressive Vocalizations Workshop and Competition: Recognizing, Generating, and Personalizing Vocal Bursts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alice-baird-dblpbjexbcjj",
+     "as_printed": "Alice Baird"
+    },
+    {
+     "id": "name:panagiotis-tzirakis-dblpbddxijji",
+     "as_printed": "Panagiotis Tzirakis"
+    },
+    {
+     "id": "name:alan-cowen-dblpdbjxgfih",
+     "as_printed": "Alan Cowen"
+    },
+    {
+     "id": "name:gauthier-gidel-dblpbiixgdcg",
+     "as_printed": "Gauthier Gidel"
+    },
+    {
+     "id": "name:marco-jiralerspong-dblpdbjxggdb",
+     "as_printed": "Marco Jiralerspong"
+    },
+    {
+     "id": "name:eilif-muller",
+     "as_printed": "Eilif Muller"
+    },
+    {
+     "id": "name:kory-mathewson-dblpecaxhffa",
+     "as_printed": "Kory Mathewson"
+    },
+    {
+     "id": "name:bjoern-schuller",
+     "as_printed": "Bjoern Schuller"
+    },
+    {
+     "id": "name:erik-cambria-dblpiaxhecb",
+     "as_printed": "Erik Cambria"
+    },
+    {
+     "id": "name:dacher-keltner-dblpccfxeebc",
+     "as_printed": "Dacher Keltner"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Exploring speaker enrolment for few-shot personalisation in emotional vocalisation prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andreas-triantafyllopoulos-dblpccaxdaga",
+     "as_printed": "Andreas Triantafyllopoulos"
+    },
+    {
+     "id": "name:meishu-song-dblpcffxaabe",
+     "as_printed": "Meishu Song"
+    },
+    {
+     "id": "name:zijiang-yang-dblpjhxdeifyh",
+     "as_printed": "Zijiang Yang"
+    },
+    {
+     "id": "name:xin-jing-dblpadxbbdaiyb",
+     "as_printed": "Xin Jing"
+    },
+    {
+     "id": "name:bjorn-schuller-dblpfexejde",
+     "as_printed": "Björn Schuller"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Redundancy Reduction Twins Network: A Training framework for Multi-output Emotion Regression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xin-jing-dblpadxbbdaiyb",
+     "as_printed": "Xin Jing"
+    },
+    {
+     "id": "name:andreas-triantafyllopoulos-dblpccaxdaga",
+     "as_printed": "Andreas Triantafyllopoulos"
+    },
+    {
+     "id": "name:zijiang-yang-dblpjhxdeifyh",
+     "as_printed": "Zijiang Yang"
+    },
+    {
+     "id": "name:bjorn-schuller-dblpfexejde",
+     "as_printed": "Björn Schuller"
+    },
+    {
+     "id": "name:meishu-song-dblpcffxaabe",
+     "as_printed": "Meishu Song"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Synthesizing Personalized Non-speech Vocalization from Discrete Speech Representations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chin-cheng-hsu-dblpcexbajdi",
+     "as_printed": "Chin-Cheng Hsu"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Generating Diverse Vocal Bursts with StyleGAN2 and MEL-Spectrograms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-jiralerspong-dblpdbjxggdb",
+     "as_printed": "Marco Jiralerspong"
+    },
+    {
+     "id": "name:gauthier-gidel-dblpbiixgdcg",
+     "as_printed": "Gauthier Gidel"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Dynamic Restrained Uncertainty Weighting Loss for Multitask Learning of Vocal Expression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:meishu-song-dblpcffxaabe",
+     "as_printed": "Meishu Song"
+    },
+    {
+     "id": "name:zijiang-yang-dblpjhxdeifyh",
+     "as_printed": "Zijiang Yang"
+    },
+    {
+     "id": "name:andreas-triantafyllopoulos-dblpccaxdaga",
+     "as_printed": "Andreas Triantafyllopoulos"
+    },
+    {
+     "id": "name:xin-jing-dblpadxbbdaiyb",
+     "as_printed": "Xin Jing"
+    },
+    {
+     "id": "name:vincent-karas-dblpbgbxibgj",
+     "as_printed": "Vincent Karas"
+    },
+    {
+     "id": "name:jiangjian-xie-dblpcbhxbfhb",
+     "as_printed": "Jiangjian Xie"
+    },
+    {
+     "id": "name:zixing-zhang-dblpacxbageiyb",
+     "as_printed": "Zixing Zhang"
+    },
+    {
+     "id": "name:yamamoto-yoshiharu",
+     "as_printed": "Yamamoto Yoshiharu"
+    },
+    {
+     "id": "name:bjorn-schuller-dblpfexejde",
+     "as_printed": "Björn Schuller"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Multitask vocal burst modeling with ResNets and pre-trained paralinguistic Conformers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:josh-belanich-dblpdcdxfjbj",
+     "as_printed": "Josh Belanich"
+    },
+    {
+     "id": "name:krishna-somandepalli-dblpbjcxfgab",
+     "as_printed": "Krishna Somandepalli"
+    },
+    {
+     "id": "name:brian-eoff-dblpfexdede",
+     "as_printed": "Brian Eoff"
+    },
+    {
+     "id": "name:brendan-jou-dblpbcaxifgh",
+     "as_printed": "Brendan Jou"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Exploring the Effectiveness of Self-supervised Learning and Classifier Chains in Emotion Recognition of Nonverbal Vocalizations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:detai-xin-dblpchhxdjbh",
+     "as_printed": "Detai Xin"
+    },
+    {
+     "id": "name:shinnosuke-takamichi-dblpbcexjccb",
+     "as_printed": "Shinnosuke Takamichi"
+    },
+    {
+     "id": "name:hiroshi-saruwatari-dblpihxgcj",
+     "as_printed": "Hiroshi Saruwatari"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Self-supervision and Learnable STRFs for Age, Emotion and Country Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roshan-sharma-dblpcgdxjjad",
+     "as_printed": "Roshan Sharma"
+    },
+    {
+     "id": "name:tyler-vuong-dblpcchxcddh",
+     "as_printed": "Tyler Vuong"
+    },
+    {
+     "id": "name:mark-lindsey-dblpfhxgjc",
+     "as_printed": "Mark Lindsey"
+    },
+    {
+     "id": "name:hira-dhamyal-dblpcfbxjajf",
+     "as_printed": "Hira Dhamyal"
+    },
+    {
+     "id": "name:bhiksha-raj-dblpgaxdjjg",
+     "as_printed": "Bhiksha Raj"
+    },
+    {
+     "id": "name:rita-singh-dblpgdxegd",
+     "as_printed": "Rita Singh"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Comparing supervised and self-supervised embedding for ExVo Multi-Task learning track",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tilak-purohit-dblpchexfdcd",
+     "as_printed": "Tilak Purohit"
+    },
+    {
+     "id": "name:imen-ben-mahmoud-dblpdccxjdfc",
+     "as_printed": "Imen Ben Mahmoud"
+    },
+    {
+     "id": "name:bogdan-vlasenko-dblphixcieb",
+     "as_printed": "Bogdan Vlasenko"
+    },
+    {
+     "id": "name:mathew-magimai-doss-dblphgxdhci",
+     "as_printed": "Mathew Magimai.-Doss"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Burst2Vec: An Adversarial Multi-Task Approach for Predicting Emotion, Age, and Origin from Vocal Bursts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:atijit-anuchitanukul-dblpcjhxbjjh",
+     "as_printed": "Atijit Anuchitanukul"
+    },
+    {
+     "id": "name:lucia-specia-dblpcdxcjaa",
+     "as_printed": "Lucia Specia"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "exvo2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Using WaveNet to reunite speech-impaired users with their original voices",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yutian-chen-dblpjfxheebyb",
+     "as_printed": "Yutian Chen"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:013",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Fundamental advances in understanding nonverbal behavior",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alan-cowen-dblpdbjxgfih",
+     "as_printed": "Alan Cowen"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:014",
+   "edition": 1,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Neurosymbolic AI for Sentiment Analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:erik-cambria-dblpiaxhecb",
+     "as_printed": "Erik Cambria"
+    }
+   ]
+  },
+  {
+   "id": "exvo2022:015",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "exvo2022:016",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alice-baird-dblpbjexbcjj",
+     "as_printed": "Alice Baird",
+     "role": "organizer"
+    },
+    {
+     "id": "name:panagiotis-tzirakis-dblpbddxijji",
+     "as_printed": "Panagiotis Tzirakis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kory-mathewson-dblpecaxhffa",
+     "as_printed": "Kory Mathewson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gauthier-gidel-dblpbiixgdcg",
+     "as_printed": "Gauthier Gidel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eilif-muller",
+     "as_printed": "Eilif Muller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bjoern-schuller",
+     "as_printed": "Bjoern Schuller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:erik-cambria-dblpiaxhecb",
+     "as_printed": "Erik Cambria",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dacher-keltner-dblpccfxeebc",
+     "as_printed": "Dacher Keltner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alan-cowen-dblpdbjxgfih",
+     "as_printed": "Alan Cowen",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
