@@ -1491,6 +1491,10 @@ DATA, SOURCES = ROOT / "data", ROOT / "sources"
 
 def load_sources():
     cfg = load_yaml(DATA / "sources.yaml", {})
+    ids = [s["id"] for s in cfg.get("conferences") or []]
+    twice = sorted({i for i in ids if ids.count(i) > 1})
+    if twice:
+        raise SystemExit("data/sources.yaml has these ids twice: " + ", ".join(twice))
     confs = []
     for s in cfg.get("conferences") or []:
         path = SOURCES / f"{s['id']}.json"

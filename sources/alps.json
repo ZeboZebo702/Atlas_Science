@@ -1,0 +1,570 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "alps",
+  "short": "Algorithms with Predictions",
+  "name": "Workshop on Algorithms with Predictions",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/alps/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "June 26, 2020",
+   "place": "online (planned in Chicago)",
+   "web": "https://www.mit.edu/~vakilian/stoc-workshop.html",
+   "programme": true,
+   "host": "stoc"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "June 21-24, 2022",
+   "place": "Rome, Italy",
+   "web": "https://people.csail.mit.edu/indyk/alps.html",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:michael-mitzenmacher-dblphexidi",
+   "name": "Michael Mitzenmacher",
+   "aliases": [],
+   "dblp": [
+    "74/838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sergei-vassilvitskii-dblpdbxgife",
+   "name": "Sergei Vassilvitskii",
+   "aliases": [],
+   "dblp": [
+    "31/6854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:piotr-indyk-dblpixpiotrindyk",
+   "name": "Piotr Indyk",
+   "aliases": [],
+   "dblp": [
+    "i/PiotrIndyk"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ravi-kumar-dblpkxravikumar",
+   "name": "Ravi Kumar",
+   "aliases": [],
+   "dblp": [
+    "k/RaviKumar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ali-vakilian-dblpbbgxeghj",
+   "name": "Ali Vakilian",
+   "aliases": [],
+   "dblp": [
+    "116/4679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:benjamin-moseley-dblpcixfgdi",
+   "name": "Benjamin Moseley",
+   "aliases": [],
+   "dblp": [
+    "28/5638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:debmalya-panigrahi-dblpibxgfeh",
+   "name": "Debmalya Panigrahi",
+   "aliases": [],
+   "dblp": [
+    "81/6547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:edith-cohen-dblpeaxbadj",
+   "name": "Edith Cohen",
+   "aliases": [],
+   "dblp": [
+    "40/1039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ellen-vitercik-dblpbgaxijaa",
+   "name": "Ellen Vitercik",
+   "aliases": [],
+   "dblp": [
+    "160/8900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:isaac-grosof-dblpbghxfbaa",
+   "name": "Isaac Grosof",
+   "aliases": [],
+   "dblp": [
+    "167/5100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kapil-vaidya-dblpbiixgdeb",
+   "name": "Kapil Vaidya",
+   "aliases": [],
+   "dblp": [
+    "188/6341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ola-svensson-dblpbbxgjef",
+   "name": "Ola Svensson",
+   "aliases": [],
+   "dblp": [
+    "11/6945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ronitt-rubinfeld-dblprxronittrubinfeld",
+   "name": "Ronitt Rubinfeld",
+   "aliases": [],
+   "dblp": [
+    "r/RonittRubinfeld"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-leonardi-dblplxstefanoleonardi",
+   "name": "Stefano Leonardi",
+   "aliases": [],
+   "dblp": [
+    "l/StefanoLeonardi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tim-roughgarden-dblprxtimroughgarden",
+   "name": "Tim Roughgarden",
+   "aliases": [],
+   "dblp": [
+    "r/TimRoughgarden"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yaron-singer-dblpicxehaj",
+   "name": "Yaron Singer",
+   "aliases": [],
+   "dblp": [
+    "82/4709"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yossi-azar-dblpaxyazar",
+   "name": "Yossi Azar",
+   "aliases": [],
+   "dblp": [
+    "a/YAzar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "alps2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "alps2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:piotr-indyk-dblpixpiotrindyk",
+     "as_printed": "Piotr Indyk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yaron-singer-dblpicxehaj",
+     "as_printed": "Yaron Singer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ali-vakilian-dblpbbgxeghj",
+     "as_printed": "Ali Vakilian",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sergei-vassilvitskii-dblpdbxgife",
+     "as_printed": "Sergei Vassilvitskii",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "alps2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "alps2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Opening Remarks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sergei-vassilvitskii-dblpdbxgife",
+     "as_printed": "Sergei Vassilvitskii"
+    }
+   ]
+  },
+  {
+   "id": "alps2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Data-Driven Algorithm Design",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tim-roughgarden-dblprxtimroughgarden",
+     "as_printed": "Tim Roughgarden"
+    }
+   ]
+  },
+  {
+   "id": "alps2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Sketching Functions of Frequencies: Beyond the Worst Case",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:edith-cohen-dblpeaxbadj",
+     "as_printed": "Edith Cohen"
+    }
+   ]
+  },
+  {
+   "id": "alps2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Learning-Augmented Online Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ravi-kumar-dblpkxravikumar",
+     "as_printed": "Ravi Kumar"
+    }
+   ]
+  },
+  {
+   "id": "alps2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Works in Progress: Queues with Predictions and the Partitioned Learned Bloom Filter",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-mitzenmacher-dblphexidi",
+     "as_printed": "Michael Mitzenmacher"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "alps2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:piotr-indyk-dblpixpiotrindyk",
+     "as_printed": "Piotr Indyk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-mitzenmacher-dblphexidi",
+     "as_printed": "Michael Mitzenmacher",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sergei-vassilvitskii-dblpdbxgife",
+     "as_printed": "Sergei Vassilvitskii",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "alps2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Opening Remarks and Area Overview",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-mitzenmacher-dblphexidi",
+     "as_printed": "Michael Mitzenmacher"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Flow Time Scheduling with Uncertain Processing Time",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yossi-azar-dblpaxyazar",
+     "as_printed": "Yossi Azar"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:005",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Machine Learning for Faster Optimization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:benjamin-moseley-dblpcixfgdi",
+     "as_printed": "Benjamin Moseley"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:006",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Parsimonious Learning-Augmented Algorithms",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ravi-kumar-dblpkxravikumar",
+     "as_printed": "Ravi Kumar"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:007",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Online Algorithms with Multiple Advice",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:debmalya-panigrahi-dblpibxgfeh",
+     "as_printed": "Debmalya Panigrahi"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:008",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Learning-Augmented Online Algorithms and the Primal-Dual Method",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ola-svensson-dblpbbxgjef",
+     "as_printed": "Ola Svensson"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:009",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Oracles in distribution testing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ronitt-rubinfeld-dblprxronittrubinfeld",
+     "as_printed": "Ronitt Rubinfeld"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:010",
+   "edition": 2,
+   "year": 2022,
+   "kind": "panel",
+   "title": "Panel",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-mitzenmacher-dblphexidi",
+     "as_printed": "Michael Mitzenmacher",
+     "role": "moderator"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:011",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Prophet inequalities and mechanism design with a single sample",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:stefano-leonardi-dblplxstefanoleonardi",
+     "as_printed": "Stefano Leonardi"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:012",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "SNARF: A Learning-Enhanced Range Filter",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kapil-vaidya-dblpbiixgdeb",
+     "as_printed": "Kapil Vaidya"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:013",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Tree Search Configuration: Cutting Planes and Beyond",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ellen-vitercik-dblpbgaxijaa",
+     "as_printed": "Ellen Vitercik"
+    }
+   ]
+  },
+  {
+   "id": "alps2022:014",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Stochastic Scheduling with Predictions",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:isaac-grosof-dblpbghxfbaa",
+     "as_printed": "Isaac Grosof"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "robuststream",
+  "short": "Robust Streaming",
+  "name": "Workshop on Robust Streaming, Sketching and Sampling",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/robuststream/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "June 24, 2021",
+   "place": "online (planned in Rome)",
+   "web": "https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:uri-stemmer-dblpbcfxifdc",
+   "name": "Uri Stemmer",
+   "aliases": [],
+   "dblp": [
+    "125/8532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-p-woodruff-dblpwxdpwoodruff",
+   "name": "David P. Woodruff",
+   "aliases": [],
+   "dblp": [
+    "w/DPWoodruff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haim-kaplan-dblpeixdjfa",
+   "name": "Haim Kaplan",
+   "aliases": [],
+   "dblp": [
+    "48/3950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:omri-ben-eliezer-dblpbhaxiacd",
+   "name": "Omri Ben-Eliezer",
+   "aliases": [],
+   "dblp": [
+    "170/8023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rajesh-jayaram-dblpcacxjjha",
+   "name": "Rajesh Jayaram",
+   "aliases": [],
+   "dblp": [
+    "202/9970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yeshwanth-cherapanamjeri-dblpbicxcceh",
+   "name": "Yeshwanth Cherapanamjeri",
+   "aliases": [],
+   "dblp": [
+    "182/2247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuval-dagan-dblpbjaxhcjc",
+   "name": "Yuval Dagan",
+   "aliases": [],
+   "dblp": [
+    "190/7292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "robuststream2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "robuststream2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:omri-ben-eliezer-dblpbhaxiacd",
+     "as_printed": "Omri Ben-Eliezer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rajesh-jayaram-dblpcacxjjha",
+     "as_printed": "Rajesh Jayaram",
+     "role": "organizer"
+    },
+    {
+     "id": "name:uri-stemmer-dblpbcfxifdc",
+     "as_printed": "Uri Stemmer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "robuststream2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "robuststream2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Adversarially Robust Streaming Algorithms",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:david-p-woodruff-dblpwxdpwoodruff",
+     "as_printed": "David P. Woodruff"
+    }
+   ]
+  },
+  {
+   "id": "robuststream2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Adversarial Laws of Large Numbers for Sampling Algorithms",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yuval-dagan-dblpbjaxhcjc",
+     "as_printed": "Yuval Dagan"
+    }
+   ]
+  },
+  {
+   "id": "robuststream2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Adversarially Robust Streaming Algorithms via Differential Privacy",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:haim-kaplan-dblpeixdjfa",
+     "as_printed": "Haim Kaplan"
+    }
+   ]
+  },
+  {
+   "id": "robuststream2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Separating Adaptive Streaming from Oblivious Streaming",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:uri-stemmer-dblpbcfxifdc",
+     "as_printed": "Uri Stemmer"
+    }
+   ]
+  },
+  {
+   "id": "robuststream2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "A General Framework for Adaptive Data Structures",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yeshwanth-cherapanamjeri-dblpbicxcceh",
+     "as_printed": "Yeshwanth Cherapanamjeri"
+    }
+   ]
+  }
+ ]
+}

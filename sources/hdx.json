@@ -1,0 +1,243 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "hdx",
+  "short": "High-Dimensional Expanders",
+  "name": "Workshop on High-Dimensional Expanders",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/hdx/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "June 23-26, 2025",
+   "place": "Prague, Czech Republic",
+   "web": "https://sites.google.com/view/hdx-stoc2025/",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:max-hopkins-dblpcagxghff",
+   "name": "Max Hopkins",
+   "aliases": [],
+   "dblp": [
+    "206/6755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mitali-bafna-dblpbiexiefa",
+   "name": "Mitali Bafna",
+   "aliases": [],
+   "dblp": [
+    "184/8450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yotam-dikstein-dblpcbixfgib",
+   "name": "Yotam Dikstein",
+   "aliases": [],
+   "dblp": [
+    "218/5681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chinmay-nirkhe-dblpcbhxdehi",
+   "name": "Chinmay Nirkhe",
+   "aliases": [],
+   "dblp": [
+    "217/3478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dor-minzer-dblpbgbxebac",
+   "name": "Dor Minzer",
+   "aliases": [],
+   "dblp": [
+    "161/4102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-leake-dblpcgdxcfhj",
+   "name": "Jonathan Leake",
+   "aliases": [],
+   "dblp": [
+    "263/2579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rachel-yun-zhang-dblpcifxiheh",
+   "name": "Rachel Yun Zhang",
+   "aliases": [],
+   "dblp": [
+    "285/8747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "hdx2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hdx2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mitali-bafna-dblpbiexiefa",
+     "as_printed": "Mitali Bafna",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yotam-dikstein-dblpcbixfgib",
+     "as_printed": "Yotam Dikstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:max-hopkins-dblpcagxghff",
+     "as_printed": "Max Hopkins",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dor-minzer-dblpbgbxebac",
+     "as_printed": "Dor Minzer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hdx2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hdx2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "HDX and the 'Local-to-Global' Method",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:max-hopkins-dblpcagxghff",
+     "as_printed": "Max Hopkins"
+    }
+   ]
+  },
+  {
+   "id": "hdx2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Approximate Sampling via HDX, with connections to Log-concave Polynomials",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jonathan-leake-dblpcgdxcfhj",
+     "as_printed": "Jonathan Leake"
+    }
+   ]
+  },
+  {
+   "id": "hdx2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Explicit Lossless Vertex Expanders",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rachel-yun-zhang-dblpcifxiheh",
+     "as_printed": "Rachel Yun Zhang"
+    }
+   ]
+  },
+  {
+   "id": "hdx2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Bounded-Degree HDX Constructions (for the Working Computer Scientist)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yotam-dikstein-dblpcbixfgib",
+     "as_printed": "Yotam Dikstein"
+    }
+   ]
+  },
+  {
+   "id": "hdx2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Coboundary Expansion and Applications to Property Testing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mitali-bafna-dblpbiexiefa",
+     "as_printed": "Mitali Bafna"
+    }
+   ]
+  },
+  {
+   "id": "hdx2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "The impact of HDX on quantum coding theory",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chinmay-nirkhe-dblpcbhxdehi",
+     "as_printed": "Chinmay Nirkhe"
+    }
+   ]
+  }
+ ]
+}

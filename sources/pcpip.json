@@ -1,0 +1,238 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "pcpip",
+  "short": "PCP and Interactive Proofs",
+  "name": "Workshop on Probabilistically Checkable and Interactive Proofs",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/pcpip/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "June 23, 2017",
+   "place": "Montreal, Canada",
+   "web": "https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alessandro-chiesa-dblpchxifde",
+   "name": "Alessandro Chiesa",
+   "aliases": [],
+   "dblp": [
+    "27/8534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eli-ben-sasson-dblpacxehg",
+   "name": "Eli Ben-Sasson",
+   "aliases": [],
+   "dblp": [
+    "02/476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:justin-thaler-dblpgbxiadi",
+   "name": "Justin Thaler",
+   "aliases": [],
+   "dblp": [
+    "61/8038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rafael-pass-dblppxrpass",
+   "name": "Rafael Pass",
+   "aliases": [],
+   "dblp": [
+    "p/RPass"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ron-d-rothblum-dblpdcxbfbf",
+   "name": "Ron D. Rothblum",
+   "aliases": [],
+   "dblp": [
+    "32/1515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yael-tauman-kalai-dblpkxyaeltaumankalai",
+   "name": "Yael Tauman Kalai",
+   "aliases": [],
+   "dblp": [
+    "k/YaelTaumanKalai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yuval-ishai-dblpafxggh",
+   "name": "Yuval Ishai",
+   "aliases": [],
+   "dblp": [
+    "05/667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "pcpip2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "pcpip2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:eli-ben-sasson-dblpacxehg",
+     "as_printed": "Eli Ben-Sasson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alessandro-chiesa-dblpchxifde",
+     "as_printed": "Alessandro Chiesa",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yuval-ishai-dblpafxggh",
+     "as_printed": "Yuval Ishai",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "pcpip2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "pcpip2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Foundations of Blockchains",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rafael-pass-dblppxrpass",
+     "as_printed": "Rafael Pass"
+    }
+   ]
+  },
+  {
+   "id": "pcpip2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Verifiable Computing: Between Theory and Practice",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:justin-thaler-dblpgbxiadi",
+     "as_printed": "Justin Thaler"
+    }
+   ]
+  },
+  {
+   "id": "pcpip2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Doubly-Efficient Interactive Proofs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ron-d-rothblum-dblpdcxbfbf",
+     "as_printed": "Ron D. Rothblum"
+    }
+   ]
+  },
+  {
+   "id": "pcpip2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Concretely Efficient Computational Integrity from PCPs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:eli-ben-sasson-dblpacxehg",
+     "as_printed": "Eli Ben-Sasson"
+    }
+   ]
+  },
+  {
+   "id": "pcpip2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "A New Perspective on Delegating Computation",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yael-tauman-kalai-dblpkxyaeltaumankalai",
+     "as_printed": "Yael Tauman Kalai"
+    }
+   ]
+  },
+  {
+   "id": "pcpip2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Succinct Arguments: Constructions and Open Problems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alessandro-chiesa-dblpchxifde",
+     "as_printed": "Alessandro Chiesa"
+    }
+   ]
+  }
+ ]
+}
