@@ -121,7 +121,10 @@ one person can be followed **across conferences**, and co-author links can be se
   "Topics: Computer arithmetic 60% · FPGA and reconfigurable computing 40%".
 - The **Events** list (top right) chooses which conferences and workshops are shown: tick one, several (for example
   IWLS + ARITH) or all; "only this" and "all" are one click. The list has a search box, so it stays usable
-  with many conferences.
+  with many conferences. An event that had other events inside it has a second button, for example MICRO "with 39
+  events inside": it shows MICRO together with every event that is, or once was, held within it, even if only at some
+  of its meetings, and lists them under MICRO, each with its own tick box and how often it was held there
+  ("Arch4Health, 2 of 4 meetings here"). The address keeps this choice (`#c=micro&with=1`).
 
 ## What is inside
 
