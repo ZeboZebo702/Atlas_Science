@@ -1,0 +1,749 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "carbon",
+  "short": "CarbonMetrics",
+  "name": "Workshop on Measurements, Modeling, and Metrics for Carbon-Aware Computing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/carbon/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2025,
+   "dates": "June 13, 2025",
+   "place": "Stony Brook, NY, USA",
+   "web": "https://noman-bashir.github.io/CarbonMetrics/",
+   "programme": true,
+   "host": "sigmetrics"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "June 12, 2026",
+   "place": "Ann Arbor, MI, USA",
+   "web": "https://noman-bashir.github.io/CarbonMetrics/index.html",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:prateek-sharma-dblpiixijadyb",
+   "name": "Prateek Sharma",
+   "aliases": [],
+   "dblp": [
+    "88/8903-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:line-roald-dblpbgbxjide",
+   "name": "Line Roald",
+   "aliases": [],
+   "dblp": [
+    "161/9834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-shahrad-dblpbggxdbgf",
+   "name": "Mohammad Shahrad",
+   "aliases": [],
+   "dblp": [
+    "166/3165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abel-souza-dblpcbfxcdje",
+   "name": "Abel Souza",
+   "aliases": [],
+   "dblp": [
+    "215/2394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-wierman-dblpfgxeeeh",
+   "name": "Adam Wierman",
+   "aliases": [],
+   "dblp": [
+    "56/4447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changyuan-lin-dblpceexjeah",
+   "name": "Changyuan Lin",
+   "aliases": [],
+   "dblp": [
+    "244/9407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-yeh-dblpcbaxceia",
+   "name": "Christopher Yeh",
+   "aliases": [],
+   "dblp": [
+    "210/2480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elizabeth-rogers",
+   "name": "Elizabeth Rogers",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-atroshchenko",
+   "name": "Ian Atroshchenko",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-umar-farooq-dblphaxdcih",
+   "name": "Muhammad Umar Farooq",
+   "aliases": [],
+   "dblp": [
+    "70/3287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolas-christianson-dblpdccxigei",
+   "name": "Nicolas Christianson",
+   "aliases": [],
+   "dblp": [
+    "322/8648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaolei-ren-dblpgaxefei",
+   "name": "Shaolei Ren",
+   "aliases": [],
+   "dblp": [
+    "60/4548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:umar-mohammad-dblpcjexdhhe",
+   "name": "Umar Mohammad",
+   "aliases": [],
+   "dblp": [
+    "294/3774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenqian-jiang-dblpbfexcbbh",
+   "name": "Wenqian Jiang",
+   "aliases": [],
+   "dblp": [
+    "154/2117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-irwin-dblpcixhgayb",
+   "name": "David Irwin",
+   "aliases": [],
+   "dblp": [
+    "28/760-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:noman-bashir-dblpbegxhibj",
+   "name": "Noman Bashir",
+   "aliases": [],
+   "dblp": [
+    "146/7819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adam-lechowicz-dblpdahxfbjj",
+   "name": "Adam Lechowicz",
+   "aliases": [],
+   "dblp": [
+    "307/5199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prashant-shenoy-dblpsxprashantjshenoy",
+   "name": "Prashant Shenoy",
+   "aliases": [],
+   "dblp": [
+    "s/PrashantJShenoy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:walid-hanafy-dblpcdixgefi",
+   "name": "Walid Hanafy",
+   "aliases": [],
+   "dblp": [
+    "238/6458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ankur-sharma-dblpbdcxicejyb",
+   "name": "Ankur Sharma",
+   "aliases": [],
+   "dblp": [
+    "132/8249-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:debajyoti-halder-dblpcjcxhjcg",
+   "name": "Debajyoti Halder",
+   "aliases": [],
+   "dblp": [
+    "292/7926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:diptyaroop-maji-dblpdbjxfafe",
+   "name": "Diptyaroop Maji",
+   "aliases": [],
+   "dblp": [
+    "319/5054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leo-han-dblpeaixabha",
+   "name": "Leo Han",
+   "aliases": [],
+   "dblp": [
+    "408/0170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:philipp-wiesner-dblpcdhxbaef",
+   "name": "Philipp Wiesner",
+   "aliases": [],
+   "dblp": [
+    "237/1045"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladimir-dvorkin-dblpcdexcaie",
+   "name": "Vladimir Dvorkin",
+   "aliases": [],
+   "dblp": [
+    "234/2084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wenkai-guan-dblpcbgxicbd",
+   "name": "Wenkai Guan",
+   "aliases": [],
+   "dblp": [
+    "216/8213"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yueying-li-dblpcfexafbd",
+   "name": "Yueying Li",
+   "aliases": [],
+   "dblp": [
+    "254/0513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yujin-huang-dblpcfaxfcca",
+   "name": "Yujin Huang",
+   "aliases": [],
+   "dblp": [
+    "250/5220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "carbon2025:000",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carbon2025:001",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:noman-bashir-dblpbegxhibj",
+     "as_printed": "Noman Bashir",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adam-lechowicz-dblpdahxfbjj",
+     "as_printed": "Adam Lechowicz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:walid-hanafy-dblpcdixgefi",
+     "as_printed": "Walid Hanafy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mohammad-shahrad-dblpbggxdbgf",
+     "as_printed": "Mohammad Shahrad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-irwin-dblpcixhgayb",
+     "as_printed": "David Irwin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prashant-shenoy-dblpsxprashantjshenoy",
+     "as_printed": "Prashant Shenoy",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:002",
+   "edition": 1,
+   "year": 2025,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carbon2025:003",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Toward Optimal Carbon-Aware Scheduling of Server Replacement",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ankur-sharma-dblpbdcxicejyb",
+     "as_printed": "Ankur Sharma"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:004",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Green GPU: Integrating Carbon Metrics into GPU Manufacturing with Minimal Disruption",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:wenkai-guan-dblpcbgxicbd",
+     "as_printed": "Wenkai Guan"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:005",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Metrics for Data Center Embodied Carbon",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:leo-han-dblpeaixabha",
+     "as_printed": "Leo Han"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:006",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "The Case for Accurate Lifetime Accounting in Carbon Metrics",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yujin-huang-dblpcfaxfcca",
+     "as_printed": "Yujin Huang"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:007",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Fair Carbon Disaggregation and Scoped Attribution for Cloud Applications",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:prateek-sharma-dblpiixijadyb",
+     "as_printed": "Prateek Sharma"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:008",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Fair, Practical, and Efficient Carbon Attribution for LLM Serving",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yueying-li-dblpcfexafbd",
+     "as_printed": "Yueying Li"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:009",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "How Carbon Metrics Impact Device Selection",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:debajyoti-halder-dblpcjcxhjcg",
+     "as_printed": "Debajyoti Halder"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:010",
+   "edition": 1,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Moving Beyond Marginal Carbon Intensity: A Poor Metric for Both Carbon Accounting and Grid Flexibility",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:philipp-wiesner-dblpcdhxbaef",
+     "as_printed": "Philipp Wiesner"
+    }
+   ]
+  },
+  {
+   "id": "carbon2025:011",
+   "edition": 1,
+   "year": 2025,
+   "kind": "panel",
+   "title": "Measurements and Metrics for Sustainable Computing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:david-irwin-dblpcixhgayb",
+     "as_printed": "David Irwin"
+    },
+    {
+     "id": "name:prateek-sharma-dblpiixijadyb",
+     "as_printed": "Prateek Sharma"
+    },
+    {
+     "id": "name:noman-bashir-dblpbegxhibj",
+     "as_printed": "Noman Bashir"
+    }
+   ]
+  },
+  {
+   "id": "carbon2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carbon2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:noman-bashir-dblpbegxhibj",
+     "as_printed": "Noman Bashir",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prateek-sharma-dblpiixijadyb",
+     "as_printed": "Prateek Sharma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adam-lechowicz-dblpdahxfbjj",
+     "as_printed": "Adam Lechowicz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:diptyaroop-maji-dblpdbjxfafe",
+     "as_printed": "Diptyaroop Maji",
+     "role": "organizer"
+    },
+    {
+     "id": "name:walid-hanafy-dblpcdixgefi",
+     "as_printed": "Walid Hanafy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-irwin-dblpcixhgayb",
+     "as_printed": "David Irwin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prashant-shenoy-dblpsxprashantjshenoy",
+     "as_printed": "Prashant Shenoy",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "carbon2026:002",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "carbon2026:003",
+   "edition": 2,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Carbon Footprint Context Cards: A Metadata Framework for Software Carbon Accounting",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:prateek-sharma-dblpiixijadyb",
+     "as_printed": "Prateek Sharma"
+    },
+    {
+     "id": "name:changyuan-lin-dblpceexjeah",
+     "as_printed": "Changyuan Lin"
+    },
+    {
+     "id": "name:abel-souza-dblpcbfxcdje",
+     "as_printed": "Abel Souza"
+    },
+    {
+     "id": "name:mohammad-shahrad-dblpbggxdbgf",
+     "as_printed": "Mohammad Shahrad"
+    }
+   ]
+  },
+  {
+   "id": "carbon2026:004",
+   "edition": 2,
+   "year": 2026,
+   "kind": "paper",
+   "title": "CARINA: Carbon-Aware Execution of Recurrent Industrial Analytics",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:muhammad-umar-farooq-dblphaxdcih",
+     "as_printed": "Muhammad Umar Farooq"
+    }
+   ]
+  },
+  {
+   "id": "carbon2026:005",
+   "edition": 2,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Evolving Electricity Markets to Consider Carbon-Aware Computing Loads",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:line-roald-dblpbgbxjide",
+     "as_printed": "Line Roald"
+    },
+    {
+     "id": "name:wenqian-jiang-dblpbfexcbbh",
+     "as_printed": "Wenqian Jiang"
+    }
+   ]
+  },
+  {
+   "id": "carbon2026:006",
+   "edition": 2,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Health-Aware Optimal Power Flow",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:elizabeth-rogers",
+     "as_printed": "Elizabeth Rogers"
+    },
+    {
+     "id": "name:umar-mohammad-dblpcjexdhhe",
+     "as_printed": "Umar Mohammad"
+    },
+    {
+     "id": "name:ian-atroshchenko",
+     "as_printed": "Ian Atroshchenko"
+    },
+    {
+     "id": "name:christopher-yeh-dblpcbaxceia",
+     "as_printed": "Christopher Yeh"
+    },
+    {
+     "id": "name:nicolas-christianson-dblpdccxigei",
+     "as_printed": "Nicolas Christianson"
+    },
+    {
+     "id": "name:shaolei-ren-dblpgaxefei",
+     "as_printed": "Shaolei Ren"
+    },
+    {
+     "id": "name:adam-wierman-dblpfgxeeeh",
+     "as_printed": "Adam Wierman"
+    }
+   ]
+  },
+  {
+   "id": "carbon2026:007",
+   "edition": 2,
+   "year": 2026,
+   "kind": "panel",
+   "title": "Measurements and Metrics for Sustainable Computing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:prateek-sharma-dblpiixijadyb",
+     "as_printed": "Prateek Sharma"
+    },
+    {
+     "id": "name:david-irwin-dblpcixhgayb",
+     "as_printed": "David Irwin"
+    },
+    {
+     "id": "name:line-roald-dblpbgbxjide",
+     "as_printed": "Line Roald"
+    },
+    {
+     "id": "name:vladimir-dvorkin-dblpcdexcaie",
+     "as_printed": "Vladimir Dvorkin"
+    },
+    {
+     "id": "name:noman-bashir-dblpbegxhibj",
+     "as_printed": "Noman Bashir"
+    }
+   ]
+  }
+ ]
+}

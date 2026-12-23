@@ -5,6 +5,7 @@ Input:  data/sources.yaml       which conference atlases to read
         data/people.yaml        our own decisions about people of DIFFERENT conferences
         data/layout.json        positions of the circles (kept between builds)
         data/galaxies.json      the same for the "galaxies" layout (layout: galaxies in sources.yaml)
+        data/petals.json        places of a group of conferences found by a long search (see ready_plans)
 Output: docs/atlas.js           data for the viewer (the same page as in every conference atlas)
         data/people.csv         one line per person: conferences, papers, other spellings
         data/across.md          people who took part in more than one conference
@@ -189,6 +190,27 @@ def common_workshops(hosts):
         more = [o for o, _ in sorted(getattr(hs, "others", {}).items(), key=lambda x: (-x[1], x[0])) if o not in hosts]
         if more and hs[0] not in hosts and getattr(hs, "also", None) is None:
             out[w] = [hs[0]] + more
+    return out
+
+
+def ready_plans(common, ids):
+    """Places for whole groups of conferences that were found by a long search and are kept in data/petals.json:
+    [({conference: {"x", "y", "r", "core"}}, {workshop: {"x", "y", "r"}}), ...], only for groups that have the same
+    conferences and the same common workshops as in the file.
+
+    A build looks for good places for a minute; for some groups that is not enough. Example: JSSPP was held with
+    SIGMETRICS, HPDC and ICS, and Feedback Computing with ACSOS and SIGMETRICS, so SC, ICS, SIGMETRICS and ACSOS must
+    stand in a ring round HPDC. The common workshops in the file may be larger than their people need, to reach
+    all their conferences."""
+    f = DATA / "petals.json"
+    index = {cid: c for c, cid in enumerate(ids)}
+    out = []
+    for plan in json.loads(f.read_text(encoding="utf-8")) if f.exists() else []:
+        tops = {index.get(h): {k: g[k] for k in ("x", "y", "r", "core")} for h, g in plan["conferences"].items()}
+        shops = {index.get(w): g for w, g in plan["workshops"].items()}
+        now = {w: hs for w, hs in common.items() if set(hs) & set(tops)}
+        if set(now) == set(shops) and all(set(hs) == {index.get(h) for h in shops[w]["in"]} for w, hs in now.items()):
+            out.append((tops, shops))
     return out
 
 
@@ -563,12 +585,13 @@ def push_free(placed, free, pairs=None, near=()):
             break
 
 
-def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, redo, room, move, settle):
+def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, redo, room, move, settle, plans=()):
     """Places and shapes for the conferences with common workshops and for the crowded hosts (`groups`, each laid out as one
     piece: see petals in together.py), and places for the workshops inside them. Changes `placed`.
 
     A group whose places of the last build are still good keeps them. Otherwise it is laid out again, near its old
-    place; a host without room for its workshops grows by 3% and all is done again. Then the whole map makes
+    place, or takes the places of `plans` (see ready_plans); a host without room for its workshops grows by 3% and
+    all is done again. Then the whole map makes
     room for the groups laid out again (see arrange).
     Returns {workshop: (x, y)} for the common workshops and those of the crowded hosts."""
     seated, fresh = {}, []
@@ -583,6 +606,14 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
         have = {h: old_gal[h]["r"] * math.sqrt(old_gal[h]["core"][1]) for h in group} if good else {}
         good = good and all(0.98 * size[h] <= have[h] <= 1.5 * size[h] for h in group)
         start = None
+        plan = next((p for p in plans if set(p[0]) == set(group)), None) if not good else None
+        if plan:
+            have = {h: g["r"] * math.sqrt(g["core"][1]) for h, g in plan[0].items()}
+            if all(0.98 * size[h] <= have[h] <= 1.5 * size[h] for h in group) and \
+                    all(abs(placed[w]["r"] - plan[1][w]["r"]) < 0.05 for w in shared):
+                size = have
+            else:
+                plan = None
         if good:
             size = have
             start = ({h: old_gal[h] for h in group}, {w: (old_gal[w]["x"], old_gal[w]["y"]) for w in shared})
@@ -600,6 +631,8 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
             if good:
                 tops, shops = start
                 tops = {h: {k: tops[h][k] for k in ("x", "y", "r", "core")} for h in tops}
+            elif plan:
+                tops, shops = {h: dict(g) for h, g in plan[0].items()}, {w: (g["x"], g["y"]) for w, g in plan[1].items()}
             elif shared:
                 tops, shops = petals(size, {w: placed[w]["r"] for w in shared}, shared, begin=start)
             else:
@@ -621,7 +654,7 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
                 seats.update(spots)
             if not crowd:
                 break
-            good, stay = False, {}
+            good, stay, plan = False, {}, None
             for h in crowd:
                 size[h] *= 1.03
         for h in group:
@@ -716,6 +749,11 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
     common = common_workshops(hosts)
     many = crowded(hosts, common)
+    # a common workshop may be larger than its people need (see ready_plans); `need` is the radius that they need
+    plans = ready_plans(common, ids)
+    wide = {w: g["r"] for _, shops in plans for w, g in shops.items()}
+    need = {w: size[w] if w in redo else old_gal[w].get("own", old_gal[w]["r"]) for w in common}
+    size.update({w: max(size[w], wide[w]) for w in need if w in wide})
     # the galaxies that are laid like petals (see together.py): conferences with common workshops, and crowded hosts.
     # "own" in galaxies.json keeps the radius of the circle in which their people were laid out
     groups = components(common)
@@ -723,7 +761,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     petal = {h for g in groups for h in g}
     near = {frozenset((a, b)) for g in groups for a in g for b in g if a != b}
     own = {h: local[h][1] if h in redo else old_gal[h].get("own", old_gal[h]["r"]) for h in sorted(petal)}
-    area = {h: petal_size(own[h], [(size[w], 0.3 if w in common else hosts[w][1]) for w in sorted(hosts) if h in many
+    area = {h: petal_size(own[h], [(need.get(w, size[w]), 0.3 if w in common else hosts[w][1]) for w in sorted(hosts) if h in many
                                    and h in common.get(w, [hosts[w][0]]) and getattr(hosts[w], "also", None) is None])
             for h in own}
     seats = {w for w in hosts if w in common or (hosts[w][0] in many and getattr(hosts[w], "also", None) is None)}
@@ -774,6 +812,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             placed[c].pop("free", None)
     for w in hosts:
         placed[w] = {"c": w, "x": 0.0, "y": 0.0, "r": round(size[w], 1)}
+        if need.get(w, size[w]) < size[w]:
+            placed[w]["own"] = round(need[w], 1)
     # the shape of every galaxy follows its inner part, the biggest group of co-authors; it is kept ("core" in
     # galaxies.json) until the galaxy is laid out again
     core = {c: old_gal[c]["core"] for c in count if c not in redo and len(old_gal[c].get("core", ())) == 3}
@@ -800,7 +840,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             for p in lives[c]:
                 club[clubs[c].find(p)].append(local[c][0][p])
             free_form[c] = free_shape(max(club.values(), key=lambda v: (len(v), sorted(v))) if club else [])
-    seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle)
+    seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle, plans)
     for c in placed:
         if c in petal:
             core[c], size[c] = placed[c]["core"], placed[c]["r"]

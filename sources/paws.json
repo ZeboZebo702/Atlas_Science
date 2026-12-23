@@ -1,0 +1,1002 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "paws",
+  "short": "PAWS",
+  "name": "Workshop on Performance and Architecture of Web Servers",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/paws/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2000,
+   "dates": "June 17-21, 2000",
+   "place": "Santa Clara, CA, USA",
+   "web": "https://doi.org/10.1145/362883.581257",
+   "programme": true,
+   "host": "sigmetrics"
+  },
+  {
+   "n": 2,
+   "year": 2001,
+   "dates": "June 16-17, 2001",
+   "place": "Cambridge, MA, USA",
+   "web": "https://www.cs.umd.edu/conference/sigmetrics2001/workshops.html",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:krishna-kant-dblpcfxcfheyb",
+   "name": "Krishna Kant",
+   "aliases": [],
+   "dblp": [
+    "25/2574-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prasant-mohapatra-dblpmxprasantmohapatra",
+   "name": "Prasant Mohapatra",
+   "aliases": [],
+   "dblp": [
+    "m/PrasantMohapatra"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amy-csizmar-dalal-dblphgxfgi",
+   "name": "Amy Csizmar Dalal",
+   "aliases": [],
+   "dblp": [
+    "76/568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-d-davison-dblpjhxfcfhyb",
+   "name": "Brian D. Davison",
+   "aliases": [],
+   "dblp": [
+    "97/5257-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-fu-chou-dblpiixbeia",
+   "name": "Cheng-Fu Chou",
+   "aliases": [],
+   "dblp": [
+    "88/1480"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:d-cura-dblpecxbadd",
+   "name": "D. Cura",
+   "aliases": [],
+   "dblp": [
+    "42/1033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darrell-d-e-long-dblpejxecji",
+   "name": "Darrell D. E. Long",
+   "aliases": [],
+   "dblp": [
+    "49/4298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dorgival-olavo-guedes-neto-dblpnxdorgivalolavoguedesneto",
+   "name": "Dorgival Olavo Guedes Neto",
+   "aliases": [],
+   "dblp": [
+    "n/DorgivalOlavoGuedesNeto"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:e-kraemer-dblpjixbi",
+   "name": "E. Kraemer",
+   "aliases": [],
+   "dblp": [
+    "98/18"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emiliano-casalicchio-dblpbaxcedi",
+   "name": "Emiliano Casalicchio",
+   "aliases": [],
+   "dblp": [
+    "10/2438"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felix-freitag-dblpdfxdaej",
+   "name": "Felix Freitag",
+   "aliases": [],
+   "dblp": [
+    "35/3049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:goedson-t-paixao-dblpgixeidg",
+   "name": "Goedson T. Paixão",
+   "aliases": [],
+   "dblp": [
+    "68/4836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanan-lutfiyya-dblplxhananlutfiyya",
+   "name": "Hanan Lutfiyya",
+   "aliases": [],
+   "dblp": [
+    "l/HananLutfiyya"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hector-garcia-molina-dblpgxhgarciamolina",
+   "name": "Hector Garcia-Molina",
+   "aliases": [],
+   "dblp": [
+    "g/HGarciaMolina"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-wang-dblpwxjunwangb",
+   "name": "Jun Wang",
+   "aliases": [],
+   "dblp": [
+    "w/JunWang1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junghoo-cho-dblphgxejhh",
+   "name": "Junghoo Cho",
+   "aliases": [],
+   "dblp": [
+    "76/4977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leana-golubchik-dblpgxleanagolubchik",
+   "name": "Leana Golubchik",
+   "aliases": [],
+   "dblp": [
+    "g/LeanaGolubchik"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leandro-navarro-dblpnxlnavarrom",
+   "name": "Leandro Navarro",
+   "aliases": [],
+   "dblp": [
+    "n/LNavarroM"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-mambelli-dblpiexfehi",
+   "name": "Marco Mambelli",
+   "aliases": [],
+   "dblp": [
+    "84/5478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-f-arlitt-dblphgxgddj",
+   "name": "Martin F. Arlitt",
+   "aliases": [],
+   "dblp": [
+    "76/6339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michele-colajanni-dblpcxmichelecolajanni",
+   "name": "Michele Colajanni",
+   "aliases": [],
+   "dblp": [
+    "c/MicheleColajanni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:narayanan-shivakumar-dblpsxnshivakumar",
+   "name": "Narayanan Shivakumar",
+   "aliases": [],
+   "dblp": [
+    "s/NShivakumar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolaos-vasiliou-dblpfhxeafe",
+   "name": "Nikolaos Vasiliou",
+   "aliases": [],
+   "dblp": [
+    "57/4054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:onn-brandman-dblpgbxchh",
+   "name": "Onn Brandman",
+   "aliases": [],
+   "dblp": [
+    "61/277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oscar-ardaiz-dblphixcecg",
+   "name": "Oscar Ardaiz",
+   "aliases": [],
+   "dblp": [
+    "78/2426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-reeser-dblphcxcgba",
+   "name": "Paul Reeser",
+   "aliases": [],
+   "dblp": [
+    "72/2610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:per-gunningberg-dblpfgxgahg",
+   "name": "Per Gunningberg",
+   "aliases": [],
+   "dblp": [
+    "56/6076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-hadharan-dblpeixhba",
+   "name": "R. Hadharan",
+   "aliases": [],
+   "dblp": [
+    "48/710"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:randal-c-burns-dblpbxrandalcburns",
+   "name": "Randal C. Burns",
+   "aliases": [],
+   "dblp": [
+    "b/RandalCBurns"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-m-rees-dblpidxdgdd",
+   "name": "Robert M. Rees",
+   "aliases": [],
+   "dblp": [
+    "83/3633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-min-dblphhxgihh",
+   "name": "Rui Min",
+   "aliases": [],
+   "dblp": [
+    "77/6877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samir-khuller-dblpkxsamirkhuller",
+   "name": "Samir Khuller",
+   "aliases": [],
+   "dblp": [
+    "k/SamirKhuller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samrat-bhattacharjee-dblpeaxcbfa",
+   "name": "Samrat Bhattacharjee",
+   "aliases": [],
+   "dblp": [
+    "40/2150"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-jordan-dblpicxcjeb",
+   "name": "Scott Jordan",
+   "aliases": [],
+   "dblp": [
+    "82/2941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thiemo-voigt-dblpegxfabg",
+   "name": "Thiemo Voigt",
+   "aliases": [],
+   "dblp": [
+    "46/5016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valeria-cardellini-dblpcxvaleriacardellini",
+   "name": "Valeria Cardellini",
+   "aliases": [],
+   "dblp": [
+    "c/ValeriaCardellini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-liberatore-dblpafxcaih",
+   "name": "Vincenzo Liberatore",
+   "aliases": [],
+   "dblp": [
+    "05/2087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:virgilio-a-f-almeida-dblpaxvirgilioalmeida",
+   "name": "Virgílio A. F. Almeida",
+   "aliases": [],
+   "dblp": [
+    "a/VirgilioAlmeida"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wagner-meira-jr-dblpmxwagnermeirajr",
+   "name": "Wagner Meira Jr.",
+   "aliases": [],
+   "dblp": [
+    "m/WagnerMeiraJr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:willa-k-ehrlich-dblpiaxdci",
+   "name": "Willa K. Ehrlich",
+   "aliases": [],
+   "dblp": [
+    "80/328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-c-cheng-dblpbixchec",
+   "name": "William C. Cheng",
+   "aliases": [],
+   "dblp": [
+    "18/2742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaodong-zhang-dblpdhxedfgyb",
+   "name": "Xiaodong Zhang",
+   "aliases": [],
+   "dblp": [
+    "37/4356-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-chen-dblpcexbfbiyde",
+   "name": "Xin Chen",
+   "aliases": [],
+   "dblp": [
+    "24/1518-34"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiming-hu-dblpgixfbgj",
+   "name": "Yiming Hu",
+   "aliases": [],
+   "dblp": [
+    "68/5169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhuying-wu-dblpdfxffgi",
+   "name": "Zhuying Wu",
+   "aliases": [],
+   "dblp": [
+    "35/5568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-kant-dblpcfxcfhe",
+   "name": "Krishna Kant",
+   "aliases": [],
+   "dblp": [
+    "25/2574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "paws2000:000",
+   "edition": 1,
+   "year": 2000,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "paws2000:001",
+   "edition": 1,
+   "year": 2000,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krishna-kant-dblpcfxcfhe",
+     "as_printed": "Krishna Kant",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:002",
+   "edition": 1,
+   "year": 2000,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "paws2000:003",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Scalable internet servers: issues and challenges",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:krishna-kant-dblpcfxcfheyb",
+     "as_printed": "Krishna Kant"
+    },
+    {
+     "id": "name:prasant-mohapatra-dblpmxprasantmohapatra",
+     "as_printed": "Prasant Mohapatra"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:004",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Crawler-Friendly Web Servers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:onn-brandman-dblpgbxchh",
+     "as_printed": "Onn Brandman"
+    },
+    {
+     "id": "name:junghoo-cho-dblphgxejhh",
+     "as_printed": "Junghoo Cho"
+    },
+    {
+     "id": "name:hector-garcia-molina-dblpgxhgarciamolina",
+     "as_printed": "Hector Garcia-Molina"
+    },
+    {
+     "id": "name:narayanan-shivakumar-dblpsxnshivakumar",
+     "as_printed": "Narayanan Shivakumar"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:005",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Consistency and locking for distributing updates to web servers using a file system",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:randal-c-burns-dblpbxrandalcburns",
+     "as_printed": "Randal C. Burns"
+    },
+    {
+     "id": "name:darrell-d-e-long-dblpejxecji",
+     "as_printed": "Darrell D. E. Long"
+    },
+    {
+     "id": "name:robert-m-rees-dblpidxdgdd",
+     "as_printed": "Robert M. Rees"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:006",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Providing a differentiated quality of service in a World Wide Web server",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nikolaos-vasiliou-dblpfhxeafe",
+     "as_printed": "Nikolaos Vasiliou"
+    },
+    {
+     "id": "name:hanan-lutfiyya-dblplxhananlutfiyya",
+     "as_printed": "Hanan Lutfiyya"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:007",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Bistro: a framework for building scalable wide-area Upload applications",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:samrat-bhattacharjee-dblpeaxcbfa",
+     "as_printed": "Samrat Bhattacharjee"
+    },
+    {
+     "id": "name:william-c-cheng-dblpbixchec",
+     "as_printed": "William C. Cheng"
+    },
+    {
+     "id": "name:cheng-fu-chou-dblpiixbeia",
+     "as_printed": "Cheng-Fu Chou"
+    },
+    {
+     "id": "name:leana-golubchik-dblpgxleanagolubchik",
+     "as_printed": "Leana Golubchik"
+    },
+    {
+     "id": "name:samir-khuller-dblpkxsamirkhuller",
+     "as_printed": "Samir Khuller"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:008",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Minimizing the impact of orphan requests in e-commerce services",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:e-kraemer-dblpjixbi",
+     "as_printed": "E. Kraemer"
+    },
+    {
+     "id": "name:goedson-t-paixao-dblpgixeidg",
+     "as_printed": "Goedson T. Paixão"
+    },
+    {
+     "id": "name:dorgival-olavo-guedes-neto-dblpnxdorgivalolavoguedesneto",
+     "as_printed": "Dorgival Olavo Guedes Neto"
+    },
+    {
+     "id": "name:wagner-meira-jr-dblpmxwagnermeirajr",
+     "as_printed": "Wagner Meira Jr."
+    },
+    {
+     "id": "name:virgilio-a-f-almeida-dblpaxvirgilioalmeida",
+     "as_printed": "Virgílio A. F. Almeida"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:009",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Pushing politely: improving Web responsiveness one packet at a time",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:brian-d-davison-dblpjhxfcfhyb",
+     "as_printed": "Brian D. Davison"
+    },
+    {
+     "id": "name:vincenzo-liberatore-dblpafxcaih",
+     "as_printed": "Vincenzo Liberatore"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:010",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "Characterizing Web user sessions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:martin-f-arlitt-dblphgxgddj",
+     "as_printed": "Martin F. Arlitt"
+    }
+   ]
+  },
+  {
+   "id": "paws2000:011",
+   "edition": 1,
+   "year": 2000,
+   "kind": "paper",
+   "title": "End to End Performance Modeling of Web Sewer Architectures",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:r-hadharan-dblpeixhba",
+     "as_printed": "R. Hadharan"
+    },
+    {
+     "id": "name:willa-k-ehrlich-dblpiaxdci",
+     "as_printed": "Willa K. Ehrlich"
+    },
+    {
+     "id": "name:d-cura-dblpecxbadd",
+     "as_printed": "D. Cura"
+    },
+    {
+     "id": "name:paul-reeser-dblphcxcgba",
+     "as_printed": "Paul Reeser"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:000",
+   "edition": 2,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "paws2001:001",
+   "edition": 2,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:krishna-kant-dblpcfxcfhe",
+     "as_printed": "Krishna Kant",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:002",
+   "edition": 2,
+   "year": 2001,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "paws2001:003",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Current research trends in internet servers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:krishna-kant-dblpcfxcfheyb",
+     "as_printed": "Krishna Kant"
+    },
+    {
+     "id": "name:prasant-mohapatra-dblpmxprasantmohapatra",
+     "as_printed": "Prasant Mohapatra"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:004",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "An optimal service ordering for a world wide web server",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:amy-csizmar-dalal-dblphgxfgi",
+     "as_printed": "Amy Csizmar Dalal"
+    },
+    {
+     "id": "name:scott-jordan-dblpicxcjeb",
+     "as_printed": "Scott Jordan"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:005",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Web switch support for differentiated services",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:valeria-cardellini-dblpcxvaleriacardellini",
+     "as_printed": "Valeria Cardellini"
+    },
+    {
+     "id": "name:emiliano-casalicchio-dblpbaxcedi",
+     "as_printed": "Emiliano Casalicchio"
+    },
+    {
+     "id": "name:michele-colajanni-dblpcxmichelecolajanni",
+     "as_printed": "Michele Colajanni"
+    },
+    {
+     "id": "name:marco-mambelli-dblpiexfehi",
+     "as_printed": "Marco Mambelli"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:006",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Kernel-based control of persistent web server connections",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:thiemo-voigt-dblpegxfabg",
+     "as_printed": "Thiemo Voigt"
+    },
+    {
+     "id": "name:per-gunningberg-dblpfgxgahg",
+     "as_printed": "Per Gunningberg"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:007",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Boosting I/O performance of internet servers with user-level custom file systems",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jun-wang-dblpwxjunwangb",
+     "as_printed": "Jun Wang"
+    },
+    {
+     "id": "name:rui-min-dblphhxgihh",
+     "as_printed": "Rui Min"
+    },
+    {
+     "id": "name:zhuying-wu-dblpdfxffgi",
+     "as_printed": "Zhuying Wu"
+    },
+    {
+     "id": "name:yiming-hu-dblpgixfbgj",
+     "as_printed": "Yiming Hu"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:008",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Coordinated data prefetching by utilizing reference information at both proxy and web servers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:xin-chen-dblpcexbfbiyde",
+     "as_printed": "Xin Chen"
+    },
+    {
+     "id": "name:xiaodong-zhang-dblpdhxedfgyb",
+     "as_printed": "Xiaodong Zhang"
+    }
+   ]
+  },
+  {
+   "id": "paws2001:009",
+   "edition": 2,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Improving the service time of web clients using server redirection",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:oscar-ardaiz-dblphixcecg",
+     "as_printed": "Oscar Ardaiz"
+    },
+    {
+     "id": "name:felix-freitag-dblpdfxdaej",
+     "as_printed": "Felix Freitag"
+    },
+    {
+     "id": "name:leandro-navarro-dblpnxlnavarrom",
+     "as_printed": "Leandro Navarro"
+    }
+   ]
+  }
+ ]
+}

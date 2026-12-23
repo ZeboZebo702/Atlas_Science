@@ -1,0 +1,841 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cins",
+  "short": "CINS",
+  "name": "International Workshop on Critical Infrastructure Network Security",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/cins/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "June 5, 2017",
+   "place": "Urbana-Champaign, IL, USA",
+   "web": "https://www.sigmetrics.org/sigmetrics2017/workshops.html",
+   "programme": true,
+   "host": "sigmetrics"
+  },
+  {
+   "n": 2,
+   "year": 2018,
+   "dates": "June 18, 2018",
+   "place": "Irvine, CA, USA",
+   "web": "https://doi.org/10.1145/3305218.3305237",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andjelka-kelic-dblpchxdgga",
+   "name": "Andjelka Kelic",
+   "aliases": [],
+   "dblp": [
+    "27/3660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chen-liang-dblpdfxdccb",
+   "name": "Chen Liang",
+   "aliases": [],
+   "dblp": [
+    "35/3221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fernando-a-kuipers-dblpffxcfbc",
+   "name": "Fernando A. Kuipers",
+   "aliases": [],
+   "dblp": [
+    "55/2512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gil-zussman-dblpbixgjba",
+   "name": "Gil Zussman",
+   "aliases": [],
+   "dblp": [
+    "18/6910"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorik-oostenbrink-dblpbjexcfhj",
+   "name": "Jorik Oostenbrink",
+   "aliases": [],
+   "dblp": [
+    "194/2579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linqi-guo-dblpbjbxhhih",
+   "name": "Linqi Guo",
+   "aliases": [],
+   "dblp": [
+    "191/7787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quanyan-zhu-dblpadxgcah",
+   "name": "Quanyan Zhu",
+   "aliases": [],
+   "dblp": [
+    "03/6207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saleh-soltan-dblpbdaxjibd",
+   "name": "Saleh Soltan",
+   "aliases": [],
+   "dblp": [
+    "130/9813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-h-low-dblplxstevenhlow",
+   "name": "Steven H. Low",
+   "aliases": [],
+   "dblp": [
+    "l/StevenHLow"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-wierman-dblpfgxeeeh",
+   "name": "Adam Wierman",
+   "aliases": [],
+   "dblp": [
+    "56/4447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-zocca-dblpbbjxfbai",
+   "name": "Alessandro Zocca",
+   "aliases": [],
+   "dblp": [
+    "119/5108"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:birgitta-lindstrom-dblpijxedif",
+   "name": "Birgitta Lindström",
+   "aliases": [],
+   "dblp": [
+    "89/4385"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjarne-e-helvik-dblpaaxbggd",
+   "name": "Bjarne E. Helvik",
+   "aliases": [],
+   "dblp": [
+    "00/1663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:corinne-touati-dblptxcorinnetouati",
+   "name": "Corinne Touati",
+   "aliases": [],
+   "dblp": [
+    "t/CorinneTouati"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-bienstock-dblpjbxehbg",
+   "name": "Daniel Bienstock",
+   "aliases": [],
+   "dblp": [
+    "91/4716"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-gritzalis-dblpeixegge",
+   "name": "Dimitris Gritzalis",
+   "aliases": [],
+   "dblp": [
+    "48/4664"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evangelos-valvis-dblpbjbxiaeh",
+   "name": "Evangelos Valvis",
+   "aliases": [],
+   "dblp": [
+    "191/8047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:foivos-anagnou-misyris-dblpcahxiiaj",
+   "name": "Foivos Anagnou-Misyris",
+   "aliases": [],
+   "dblp": [
+    "207/8809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-stergiopoulos-dblpfcxbaihi",
+   "name": "George Stergiopoulos",
+   "aliases": [],
+   "dblp": [
+    "52/10878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hana-khamfroush-dblpbdhxgbgb",
+   "name": "Hana Khamfroush",
+   "aliases": [],
+   "dblp": [
+    "137/6161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianguo-ding-dblpacxdcjg",
+   "name": "Jianguo Ding",
+   "aliases": [],
+   "dblp": [
+    "02/3296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juntao-chen-dblpbbxidjayd",
+   "name": "Juntao Chen",
+   "aliases": [],
+   "dblp": [
+    "11/8390-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linan-huang-dblpbhcxchhb",
+   "name": "Linan Huang",
+   "aliases": [],
+   "dblp": [
+    "172/2771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahshid-rahnamay-naeini-dblpgfxjfcb",
+   "name": "Mahshid Rahnamay-Naeini",
+   "aliases": [],
+   "dblp": [
+    "65/9521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-a-jeusfeld-dblpjxmanfredajeusfeld",
+   "name": "Manfred A. Jeusfeld",
+   "aliases": [],
+   "dblp": [
+    "j/ManfredAJeusfeld"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mauro-escobar-dblpcahxiide",
+   "name": "Mauro Escobar",
+   "aliases": [],
+   "dblp": [
+    "207/8834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihalis-yannakakis-dblpyxmihalisyannakakis",
+   "name": "Mihalis Yannakakis",
+   "aliases": [],
+   "dblp": [
+    "y/MihalisYannakakis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nick-bozovic-dblpbdhxefdc",
+   "name": "Nick Bozovic",
+   "aliases": [],
+   "dblp": [
+    "137/4532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:poul-e-heegaard-dblpbaxddah",
+   "name": "Poul E. Heegaard",
+   "aliases": [],
+   "dblp": [
+    "10/3307"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-lofumbwa-iloo-dblpcdgxcege",
+   "name": "Samuel Lofumbwa Iloo",
+   "aliases": [],
+   "dblp": [
+    "236/2464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sten-f-andler-dblpaxstenfandler",
+   "name": "Sten F. Andler",
+   "aliases": [],
+   "dblp": [
+    "a/StenFAndler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yacine-atif-dblpbfxgeda",
+   "name": "Yacine Atif",
+   "aliases": [],
+   "dblp": [
+    "15/6430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arunabha-sen-dblpsxarunabhasen",
+   "name": "Arunabha Sen",
+   "aliases": [],
+   "dblp": [
+    "s/ArunabhaSen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:my-t-thai-dblpgdxehbb",
+   "name": "My T. Thai",
+   "aliases": [],
+   "dblp": [
+    "63/4711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arun-das-dblpbcdxgeabyc",
+   "name": "Arun Das",
+   "aliases": [],
+   "dblp": [
+    "123/6401-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cins2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cins2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:my-t-thai-dblpgdxehbb",
+     "as_printed": "My T. Thai",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arunabha-sen-dblpsxarunabhasen",
+     "as_printed": "Arunabha Sen",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cins2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Interdependencies in Critical Infrastructure Modeling",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:andjelka-kelic-dblpchxdgga",
+     "as_printed": "Andjelka Kelic"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Monotonicity Properties and Spectral Characterization of Power Redistribution in Cascading Failures",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:linqi-guo-dblpbjbxhhih",
+     "as_printed": "Linqi Guo"
+    },
+    {
+     "id": "name:chen-liang-dblpdfxdccb",
+     "as_printed": "Chen Liang"
+    },
+    {
+     "id": "name:steven-h-low-dblplxstevenhlow",
+     "as_printed": "Steven H. Low"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Computing the Impact of Disasters on Networks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jorik-oostenbrink-dblpbjexcfhj",
+     "as_printed": "Jorik Oostenbrink"
+    },
+    {
+     "id": "name:fernando-a-kuipers-dblpffxcfbc",
+     "as_printed": "Fernando A. Kuipers"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Algorithms for Power Grid State Estimation after Cyber-Physical Attacks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:saleh-soltan-dblpbdaxjibd",
+     "as_printed": "Saleh Soltan"
+    },
+    {
+     "id": "name:gil-zussman-dblpbixgjba",
+     "as_printed": "Gil Zussman"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Computing undetectable attacks on power grids",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:daniel-bienstock-dblpjbxehbg",
+     "as_printed": "Daniel Bienstock"
+    },
+    {
+     "id": "name:mauro-escobar-dblpcahxiide",
+     "as_printed": "Mauro Escobar"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Interdependency analysis of junctions for congestion mitigation in Transportation Infrastructures",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:george-stergiopoulos-dblpfcxbaihi",
+     "as_printed": "George Stergiopoulos"
+    },
+    {
+     "id": "name:evangelos-valvis-dblpbjbxiaeh",
+     "as_printed": "Evangelos Valvis"
+    },
+    {
+     "id": "name:foivos-anagnou-misyris-dblpcahxiiaj",
+     "as_printed": "Foivos Anagnou-Misyris"
+    },
+    {
+     "id": "name:nick-bozovic-dblpbdhxefdc",
+     "as_printed": "Nick Bozovic"
+    },
+    {
+     "id": "name:dimitris-gritzalis-dblpeixegge",
+     "as_printed": "Dimitris Gritzalis"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Dynamic Game Analysis and Design of Infrastructure Network Protection and Recovery: 125",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:juntao-chen-dblpbbxidjayd",
+     "as_printed": "Juntao Chen"
+    },
+    {
+     "id": "name:corinne-touati-dblptxcorinnetouati",
+     "as_printed": "Corinne Touati"
+    },
+    {
+     "id": "name:quanyan-zhu-dblpadxgcah",
+     "as_printed": "Quanyan Zhu"
+    }
+   ]
+  },
+  {
+   "id": "cins2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "CPS-based Threat Modeling for Critical Infrastructure Protection",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jianguo-ding-dblpacxdcjg",
+     "as_printed": "Jianguo Ding"
+    },
+    {
+     "id": "name:yacine-atif-dblpbfxgeda",
+     "as_printed": "Yacine Atif"
+    },
+    {
+     "id": "name:sten-f-andler-dblpaxstenfandler",
+     "as_printed": "Sten F. Andler"
+    },
+    {
+     "id": "name:birgitta-lindstrom-dblpijxedif",
+     "as_printed": "Birgitta Lindström"
+    },
+    {
+     "id": "name:manfred-a-jeusfeld-dblpjxmanfredajeusfeld",
+     "as_printed": "Manfred A. Jeusfeld"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:000",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cins2018:001",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:my-t-thai-dblpgdxehbb",
+     "as_printed": "My T. Thai",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arunabha-sen-dblpsxarunabhasen",
+     "as_printed": "Arunabha Sen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arun-das-dblpbcdxgeabyc",
+     "as_printed": "Arun Das",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:002",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cins2018:003",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "REACT to Cyber-Physical Attacks on Power grids (Extended Abstract)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:saleh-soltan-dblpbdaxjibd",
+     "as_printed": "Saleh Soltan"
+    },
+    {
+     "id": "name:mihalis-yannakakis-dblpyxmihalisyannakakis",
+     "as_printed": "Mihalis Yannakakis"
+    },
+    {
+     "id": "name:gil-zussman-dblpbixgjba",
+     "as_printed": "Gil Zussman"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:004",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Adaptive Strategic Cyber Defense for Advanced Persistent Threats in Critical Infrastructure Networks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:linan-huang-dblpbhcxchhb",
+     "as_printed": "Linan Huang"
+    },
+    {
+     "id": "name:quanyan-zhu-dblpadxgcah",
+     "as_printed": "Quanyan Zhu"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:005",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Failure Localization in Power Systems via Tree Partitions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:linqi-guo-dblpbjbxhhih",
+     "as_printed": "Linqi Guo"
+    },
+    {
+     "id": "name:chen-liang-dblpdfxdccb",
+     "as_printed": "Chen Liang"
+    },
+    {
+     "id": "name:alessandro-zocca-dblpbbjxfbai",
+     "as_printed": "Alessandro Zocca"
+    },
+    {
+     "id": "name:steven-h-low-dblplxstevenhlow",
+     "as_printed": "Steven H. Low"
+    },
+    {
+     "id": "name:adam-wierman-dblpfgxeeeh",
+     "as_printed": "Adam Wierman"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:006",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Evaluating Local Disaster Recovery Strategies",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jorik-oostenbrink-dblpbjexcfhj",
+     "as_printed": "Jorik Oostenbrink"
+    },
+    {
+     "id": "name:fernando-a-kuipers-dblpffxcfbc",
+     "as_printed": "Fernando A. Kuipers"
+    },
+    {
+     "id": "name:poul-e-heegaard-dblpbaxddah",
+     "as_printed": "Poul E. Heegaard"
+    },
+    {
+     "id": "name:bjarne-e-helvik-dblpaaxbggd",
+     "as_printed": "Bjarne E. Helvik"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:007",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Vulnerability of Interdependent Infrastructures Under Random Attacks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hana-khamfroush-dblpbdhxgbgb",
+     "as_printed": "Hana Khamfroush"
+    },
+    {
+     "id": "name:samuel-lofumbwa-iloo-dblpcdgxcege",
+     "as_printed": "Samuel Lofumbwa Iloo"
+    },
+    {
+     "id": "name:mahshid-rahnamay-naeini-dblpgfxjfcb",
+     "as_printed": "Mahshid Rahnamay-Naeini"
+    }
+   ]
+  },
+  {
+   "id": "cins2018:008",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Cyber Risk in Critical Infrastructure",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:andjelka-kelic-dblpchxdgga",
+     "as_printed": "Andjelka Kelic"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "iwsac",
+  "short": "Systems Analytics (SAC)",
+  "name": "International Workshop in Systems Analytics and Characterization",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/iwsac/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "June 18, 2016",
+   "place": "Antibes Juan-les-Pins, France",
+   "web": "https://www.sigmetrics.org/sigmetrics2016/workshops.html",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:avani-wildani-dblpgjxibha",
+   "name": "Avani Wildani",
+   "aliases": [],
+   "dblp": [
+    "69/8170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ian-f-adams-dblpgbxidif",
+   "name": "Ian F. Adams",
+   "aliases": [],
+   "dblp": [
+    "61/8385"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "iwsac2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsac2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:avani-wildani-dblpgjxibha",
+     "as_printed": "Avani Wildani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ian-f-adams-dblpgbxidif",
+     "as_printed": "Ian F. Adams",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2385 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "minenet",
+  "short": "MineNet",
+  "name": "ACM Workshop on Mining Network Data",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/MineNet_atlas",
+  "site": "https://atlas-science.github.io/MineNet_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2005,
+   "dates": "August 26, 2005",
+   "place": "Philadelphia, PA, USA",
+   "web": "https://doi.org/10.1145/1080173",
+   "programme": true,
+   "host": "sigcomm"
+  },
+  {
+   "n": 2,
+   "year": 2006,
+   "dates": "September 15, 2006",
+   "place": "Pisa, Italy",
+   "web": "https://doi.org/10.1145/1162678",
+   "programme": true,
+   "host": "sigcomm"
+  },
+  {
+   "n": 3,
+   "year": 2007,
+   "dates": "June 12, 2007",
+   "place": "San Diego, CA, USA",
+   "web": "https://doi.org/10.1145/1269880",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:martin-f-arlitt-dblphgxgddj",
+   "name": "Martin F. Arlitt",
+   "aliases": [],
+   "dblp": [
+    "76/6339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhi-li-zhang-dblpahxfjaf",
+   "name": "Zhi-Li Zhang",
+   "aliases": [],
+   "dblp": [
+    "07/5905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anirban-mahanti-dblpmxanirbanmahanti",
+   "name": "Anirban Mahanti",
+   "aliases": [],
+   "dblp": [
+    "m/AnirbanMahanti"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-erman-dblpacxbahf",
+   "name": "Jeffrey Erman",
+   "aliases": [],
+   "dblp": [
+    "02/1075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuai-xu-dblpxxkuaixu",
+   "name": "Kuai Xu",
+   "aliases": [],
+   "dblp": [
+    "x/KuaiXu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subhabrata-sen-dblphbxdhgb",
+   "name": "Subhabrata Sen",
+   "aliases": [],
+   "dblp": [
+    "71/3761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sambit-sahu-dblphgxbfh",
+   "name": "Sambit Sahu",
+   "aliases": [],
+   "dblp": [
+    "76/157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chuanyi-ji-dblpcdxbgf",
+   "name": "Chuanyi Ji",
+   "aliases": [],
+   "dblp": [
+    "23/165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-striegel-dblpecxgiha",
+   "name": "Aaron Striegel",
+   "aliases": [],
+   "dblp": [
+    "42/6870"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-pacholski-dblpcexbaaf",
+   "name": "Adam Pacholski",
+   "aliases": [],
+   "dblp": [
+    "24/1005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alefiya-hussain-dblpbdxcdch",
+   "name": "Alefiya Hussain",
+   "aliases": [],
+   "dblp": [
+    "13/2327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alfred-o-hero-iii-dblphxalfredoheroiii",
+   "name": "Alfred O. Hero III",
+   "aliases": [],
+   "dblp": [
+    "h/AlfredOHeroIII"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ann-devitt-dblpccxdbcb",
+   "name": "Ann Devitt",
+   "aliases": [],
+   "dblp": [
+    "22/3121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-d-joseph-dblpdaxcdbh",
+   "name": "Anthony D. Joseph",
+   "aliases": [],
+   "dblp": [
+    "30/2317"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonio-nucci-dblpidxegaa",
+   "name": "Antonio Nucci",
+   "aliases": [],
+   "dblp": [
+    "83/4600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-w-berger-dblpegxedef",
+   "name": "Arthur W. Berger",
+   "aliases": [],
+   "dblp": [
+    "46/4345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arup-acharya-dblpbdxfiaj",
+   "name": "Arup Acharya",
+   "aliases": [],
+   "dblp": [
+    "13/5809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beichuan-zhang-dblpibxdcjdyb",
+   "name": "Beichuan Zhang",
+   "aliases": [],
+   "dblp": [
+    "81/3293-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-plattner-dblphfxgbbf",
+   "name": "Bernhard Plattner",
+   "aliases": [],
+   "dblp": [
+    "75/6115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bikram-sengupta-dblpgdxbed",
+   "name": "Bikram Sengupta",
+   "aliases": [],
+   "dblp": [
+    "63/143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charles-wright-dblpfjxchaf",
+   "name": "Charles Wright",
+   "aliases": [],
+   "dblp": [
+    "59/2705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christos-papadopoulos-dblpjbxbhha",
+   "name": "Christos Papadopoulos",
+   "aliases": [],
+   "dblp": [
+    "91/1770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:d-k-lee-dblpiaxgejc",
+   "name": "D. K. Lee",
+   "aliases": [],
+   "dblp": [
+    "80/6492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-massey-dblphaxbgbg",
+   "name": "Daniel Massey",
+   "aliases": [],
+   "dblp": [
+    "70/1616"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniela-brauckhoff-dblpcixeiee",
+   "name": "Daniela Brauckhoff",
+   "aliases": [],
+   "dblp": [
+    "28/4844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darrell-newcomb-dblpbcxcdba",
+   "name": "Darrell Newcomb",
+   "aliases": [],
+   "dblp": [
+    "12/2310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davi-geiger-dblphgxbbef",
+   "name": "Davi Geiger",
+   "aliases": [],
+   "dblp": [
+    "76/1145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-maltz-dblpgfxbefj",
+   "name": "David A. Maltz",
+   "aliases": [],
+   "dblp": [
+    "65/1459"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-rosse-dblpdbxcddf",
+   "name": "David Rossé",
+   "aliases": [],
+   "dblp": [
+    "31/2335"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dina-katabi-dblpkxdinakatabi",
+   "name": "Dina Katabi",
+   "aliases": [],
+   "dblp": [
+    "k/DinaKatabi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongmei-wang-dblpgfxeiid",
+   "name": "Dongmei Wang",
+   "aliases": [],
+   "dblp": [
+    "65/4883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emre-kiciman-dblpijxbcgd",
+   "name": "Emre Kiciman",
+   "aliases": [],
+   "dblp": [
+    "89/1263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-cao-dblpabxbigh",
+   "name": "Feng Cao",
+   "aliases": [],
+   "dblp": [
+    "01/1867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franck-le-dblpdixcjef",
+   "name": "Franck Le",
+   "aliases": [],
+   "dblp": [
+    "38/2945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:genevieve-bartlett-dblpibxejhf",
+   "name": "Genevieve Bartlett",
+   "aliases": [],
+   "dblp": [
+    "81/4975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-j-lee-dblpeexddbi",
+   "name": "George J. Lee",
+   "aliases": [],
+   "dblp": [
+    "44/3318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-di-battista-dblpbxgiuseppedibattista",
+   "name": "Giuseppe Di Battista",
+   "aliases": [],
+   "dblp": [
+    "b/GiuseppeDiBattista"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grenville-j-armitage-dblpejxbie",
+   "name": "Grenville J. Armitage",
+   "aliases": [],
+   "dblp": [
+    "49/184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabor-vattay-dblpicxgidc",
+   "name": "Gábor Vattay",
+   "aliases": [],
+   "dblp": [
+    "82/6832"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hamza-dahmouni-dblpebxdbif",
+   "name": "Hamza Dahmouni",
+   "aliases": [],
+   "dblp": [
+    "41/3185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haruhiko-ohshima-dblpidxdeed",
+   "name": "Haruhiko Ohshima",
+   "aliases": [],
+   "dblp": [
+    "83/3443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hun-jeong-kang-dblpjhxefii",
+   "name": "Hun-Jeong Kang",
+   "aliases": [],
+   "dblp": [
+    "97/4588"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyong-s-kim-dblpjgxcfca",
+   "name": "Hyong S. Kim",
+   "aliases": [],
+   "dblp": [
+    "96/2520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ichiro-mizukoshi-dblpdhxejgj",
+   "name": "Ichiro Mizukoshi",
+   "aliases": [],
+   "dblp": [
+    "37/4969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:istvan-csabai-dblpcxistvancsabai",
+   "name": "István Csabai",
+   "aliases": [],
+   "dblp": [
+    "c/IstvanCsabai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaideep-chandrashekar-dblpbdxiag",
+   "name": "Jaideep Chandrashekar",
+   "aliases": [],
+   "dblp": [
+    "13/806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-philippe-vasseur-dblpchxghec",
+   "name": "Jean-Philippe Vasseur",
+   "aliases": [],
+   "dblp": [
+    "27/6742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-c-mogul-dblpmxjeffreycmogul",
+   "name": "Jeffrey C. Mogul",
+   "aliases": [],
+   "dblp": [
+    "m/JeffreyCMogul"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jennifer-rexford-dblprxjenniferrexford",
+   "name": "Jennifer Rexford",
+   "aliases": [],
+   "dblp": [
+    "r/JenniferRexford"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-zhang-dblpahxdbeye",
+   "name": "Jian Zhang",
+   "aliases": [],
+   "dblp": [
+    "07/314-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianping-pan-dblppxjianpingpan",
+   "name": "Jianping Pan",
+   "aliases": [],
+   "dblp": [
+    "p/JianpingPan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joan-feigenbaum-dblpfxjoanfeigenbaum",
+   "name": "Joan Feigenbaum",
+   "aliases": [],
+   "dblp": [
+    "f/JoanFeigenbaum"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-c-platt-dblpchxbebi",
+   "name": "John C. Platt",
+   "aliases": [],
+   "dblp": [
+    "27/1418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-s-heidemann-dblphxjohnsheidemann",
+   "name": "John S. Heidemann",
+   "aliases": [],
+   "dblp": [
+    "h/JohnSHeidemann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-a-bannister-dblpfixcafg",
+   "name": "Joseph A. Bannister",
+   "aliases": [],
+   "dblp": [
+    "58/2056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-duffin-dblpcexebbf",
+   "name": "Joseph Duffin",
+   "aliases": [],
+   "dblp": [
+    "24/4115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-m-hellerstein-dblphxjosephmhellerstein",
+   "name": "Joseph M. Hellerstein",
+   "aliases": [],
+   "dblp": [
+    "h/JosephMHellerstein"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jozsef-steger-dblphjxddic",
+   "name": "József Stéger",
+   "aliases": [],
+   "dblp": [
+    "79/3382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-hwang-dblpifxchgyb",
+   "name": "Kai Hwang",
+   "aliases": [],
+   "dblp": [
+    "85/276-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karen-r-sollins-dblpbfxdihi",
+   "name": "Karen R. Sollins",
+   "aliases": [],
+   "dblp": [
+    "15/3878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katsuyasu-toyama-dblpebxgabg",
+   "name": "Katsuyasu Toyama",
+   "aliases": [],
+   "dblp": [
+    "41/6016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keisuke-ishibashi-dblpaaxgahb",
+   "name": "Keisuke Ishibashi",
+   "aliases": [],
+   "dblp": [
+    "00/6071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-s-killourhy-dblpggxdjjj",
+   "name": "Kevin S. Killourhy",
+   "aliases": [],
+   "dblp": [
+    "66/3999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khalid-el-arini-dblphdxcaac",
+   "name": "Khalid El-Arini",
+   "aliases": [],
+   "dblp": [
+    "73/2002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lindsey-poole-dblphbxeedd",
+   "name": "Lindsey Poole",
+   "aliases": [],
+   "dblp": [
+    "71/4433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ling-huang-dblpjaxdhjjyb",
+   "name": "Ling Huang",
+   "aliases": [],
+   "dblp": [
+    "90/3799-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lixia-zhang-dblpzxlixiazhangb",
+   "name": "Lixia Zhang",
+   "aliases": [],
+   "dblp": [
+    "z/LixiaZhang1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laszlo-dobos-dblpchxegjfyb",
+   "name": "László Dobos",
+   "aliases": [],
+   "dblp": [
+    "27/4695-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-may-dblphfxfjc",
+   "name": "Martin May",
+   "aliases": [],
+   "dblp": [
+    "75/592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masahiro-ishino-dblpccxhacj",
+   "name": "Masahiro Ishino",
+   "aliases": [],
+   "dblp": [
+    "22/7029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:massimo-rimondini-dblpdexbdhb",
+   "name": "Massimo Rimondini",
+   "aliases": [],
+   "dblp": [
+    "34/1371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-roughan-dblphcxgjga",
+   "name": "Matthew Roughan",
+   "aliases": [],
+   "dblp": [
+    "72/6960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-j-chapple-dblpicxbgfh",
+   "name": "Michael J. Chapple",
+   "aliases": [],
+   "dblp": [
+    "82/1657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-cai-dblpihxffej",
+   "name": "Min Cai",
+   "aliases": [],
+   "dblp": [
+    "87/5549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minos-n-garofalakis-dblpgxminosngarofalakis",
+   "name": "Minos N. Garofalakis",
+   "aliases": [],
+   "dblp": [
+    "g/MinosNGarofalakis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohit-lad-dblphjxfaab",
+   "name": "Mohit Lad",
+   "aliases": [],
+   "dblp": [
+    "79/5001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moises-goldszmidt-dblpdhxbcii",
+   "name": "Moisés Goldszmidt",
+   "aliases": [],
+   "dblp": [
+    "37/1288"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neal-patwari-dblpefxdjhe",
+   "name": "Neal Patwari",
+   "aliases": [],
+   "dblp": [
+    "45/3974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nilanjan-banerjee-dblpbhxejbj",
+   "name": "Nilanjan Banerjee",
+   "aliases": [],
+   "dblp": [
+    "17/4919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nina-taft-dblptxninataft",
+   "name": "Nina Taft",
+   "aliases": [],
+   "dblp": [
+    "t/NinaTaft"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nitesh-v-chawla-dblpcxniteshvchawla",
+   "name": "Nitesh V. Chawla",
+   "aliases": [],
+   "dblp": [
+    "c/NiteshVChawla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-spatscheck-dblpeexcedd",
+   "name": "Oliver Spatscheck",
+   "aliases": [],
+   "dblp": [
+    "44/2433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-haffner-dblphxpatrickhaffner",
+   "name": "Patrick Haffner",
+   "aliases": [],
+   "dblp": [
+    "h/PatrickHaffner"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-barham-dblpbxpaulbarham",
+   "name": "Paul Barham",
+   "aliases": [],
+   "dblp": [
+    "b/PaulBarham"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-haga-dblpjjxgjcc",
+   "name": "Péter Hága",
+   "aliases": [],
+   "dblp": [
+    "99/6922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-matray-dblpgaxfife",
+   "name": "Péter Mátray",
+   "aliases": [],
+   "dblp": [
+    "60/5854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rebecca-isaacs-dblpijxeiid",
+   "name": "Rebecca Isaacs",
+   "aliases": [],
+   "dblp": [
+    "89/4883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-mortier-dblpcixfbff",
+   "name": "Richard Mortier",
+   "aliases": [],
+   "dblp": [
+    "28/5155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-beverly-dblpbcxbibh",
+   "name": "Robert Beverly",
+   "aliases": [],
+   "dblp": [
+    "12/1817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-moloney-dblpjfxghbe",
+   "name": "Robert Moloney",
+   "aliases": [],
+   "dblp": [
+    "95/6714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-muthukrishnan-dblpmxsmuthukrishnan",
+   "name": "S. Muthukrishnan",
+   "aliases": [],
+   "dblp": [
+    "m/SMuthukrishnan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandrine-vaton-dblpggxjec",
+   "name": "Sandrine Vaton",
+   "aliases": [],
+   "dblp": [
+    "66/942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sihyung-lee-dblpdexcica",
+   "name": "Sihyung Lee",
+   "aliases": [],
+   "dblp": [
+    "34/2820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srikanth-kandula-dblpkxsrikanthkandula",
+   "name": "Srikanth Kandula",
+   "aliases": [],
+   "dblp": [
+    "k/SrikanthKandula"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sue-b-moon-dblpmxsuebmoon",
+   "name": "Sue B. Moon",
+   "aliases": [],
+   "dblp": [
+    "m/SueBMoon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sung-eok-jeon-dblpifxfbgd",
+   "name": "Sung-eok Jeon",
+   "aliases": [],
+   "dblp": [
+    "85/5163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:supranamaya-ranjan-dblphbxbdbg",
+   "name": "Supranamaya Ranjan",
+   "aliases": [],
+   "dblp": [
+    "71/1316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taesang-choi-dblpdjxfffh",
+   "name": "Taesang Choi",
+   "aliases": [],
+   "dblp": [
+    "39/5557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taesoo-jeong-dblphexhbj",
+   "name": "Taesoo Jeong",
+   "aliases": [],
+   "dblp": [
+    "74/719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tina-wong-dblpeexfgh",
+   "name": "Tina Wong",
+   "aliases": [],
+   "dblp": [
+    "44/567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiziana-refice-dblpfbxebjf",
+   "name": "Tiziana Refice",
+   "aliases": [],
+   "dblp": [
+    "51/4195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tsong-song-hwang-dblpdixdae",
+   "name": "Tsong Song Hwang",
+   "aliases": [],
+   "dblp": [
+    "38/304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tsung-ju-lee-dblphaxdbcb",
+   "name": "Tsung-Ju Lee",
+   "aliases": [],
+   "dblp": [
+    "70/3121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tsuyoshi-toyono-dblpcfxdaha",
+   "name": "Tsuyoshi Toyono",
+   "aliases": [],
+   "dblp": [
+    "25/3070"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vamsi-kambhampati-dblpcbxfecg",
+   "name": "Vamsi Kambhampati",
+   "aliases": [],
+   "dblp": [
+    "21/5426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vijay-karamcheti-dblplxvijaykaramcheti",
+   "name": "Vijay Karamcheti",
+   "aliases": [],
+   "dblp": [
+    "l/VijayKaramcheti"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:warren-harrop-dblpjaxeffg",
+   "name": "Warren Harrop",
+   "aliases": [],
+   "dblp": [
+    "90/4556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiping-wang-dblpgixeeda",
+   "name": "Xiping Wang",
+   "aliases": [],
+   "dblp": [
+    "68/4430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yin-zhang-dblpjbxdaefyb",
+   "name": "Yin Zhang",
+   "aliases": [],
+   "dblp": [
+    "91/3045-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-jin-dblpagxgbheyb",
+   "name": "Yu Jin",
+   "aliases": [],
+   "dblp": [
+    "06/6174-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-kwong-kwok-dblphjxbedc",
+   "name": "Yu-Kwong Kwok",
+   "aliases": [],
+   "dblp": [
+    "79/1432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuh-jye-lee-dblpbcxbia",
+   "name": "Yuh-Jye Lee",
+   "aliases": [],
+   "dblp": [
+    "12/180"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuri-pryadkin-dblpijxfchi",
+   "name": "Yuri Pryadkin",
+   "aliases": [],
+   "dblp": [
+    "89/5278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zvi-m-kedem-dblpkxzvimkedem",
+   "name": "Zvi M. Kedem",
+   "aliases": [],
+   "dblp": [
+    "k/ZviMKedem"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:debanjan-saha-dblphjxfacc",
+   "name": "Debanjan Saha",
+   "aliases": [],
+   "dblp": [
+    "79/5022"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joe-mccloskey-dblphdxfebd",
+   "name": "Joe McCloskey",
+   "aliases": [],
+   "dblp": [
+    "73/5413"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "minenet2005:000",
+   "edition": 1,
+   "year": 2005,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2005:001",
+   "edition": 1,
+   "year": 2005,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:subhabrata-sen-dblphbxdhgb",
+     "as_printed": "Subhabrata Sen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chuanyi-ji-dblpcdxbgf",
+     "as_printed": "Chuanyi Ji",
+     "role": "organizer"
+    },
+    {
+     "id": "name:debanjan-saha-dblphjxfacc",
+     "as_printed": "Debanjan Saha",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joe-mccloskey-dblphdxfebd",
+     "as_printed": "Joe McCloskey",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:002",
+   "edition": 1,
+   "year": 2005,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2005:003",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Detecting mass-mailing worm infected hosts by mining DNS traffic data",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:keisuke-ishibashi-dblpaaxgahb",
+     "as_printed": "Keisuke Ishibashi"
+    },
+    {
+     "id": "name:tsuyoshi-toyono-dblpcfxdaha",
+     "as_printed": "Tsuyoshi Toyono"
+    },
+    {
+     "id": "name:katsuyasu-toyama-dblpebxgabg",
+     "as_printed": "Katsuyasu Toyama"
+    },
+    {
+     "id": "name:masahiro-ishino-dblpccxhacj",
+     "as_printed": "Masahiro Ishino"
+    },
+    {
+     "id": "name:haruhiko-ohshima-dblpidxdeed",
+     "as_printed": "Haruhiko Ohshima"
+    },
+    {
+     "id": "name:ichiro-mizukoshi-dblpdhxejgj",
+     "as_printed": "Ichiro Mizukoshi"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:004",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Detecting malicious network traffic using inverse distributions of packet contents",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:vijay-karamcheti-dblplxvijaykaramcheti",
+     "as_printed": "Vijay Karamcheti"
+    },
+    {
+     "id": "name:davi-geiger-dblphgxbbef",
+     "as_printed": "Davi Geiger"
+    },
+    {
+     "id": "name:zvi-m-kedem-dblpkxzvimkedem",
+     "as_printed": "Zvi M. Kedem"
+    },
+    {
+     "id": "name:s-muthukrishnan-dblpmxsmuthukrishnan",
+     "as_printed": "S. Muthukrishnan"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:005",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Greynets: a definition and evaluation of sparsely populated darknets",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:warren-harrop-dblpjaxeffg",
+     "as_printed": "Warren Harrop"
+    },
+    {
+     "id": "name:grenville-j-armitage-dblpejxbie",
+     "as_printed": "Grenville J. Armitage"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:006",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Shrink: a tool for failure diagnosis in IP networks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:srikanth-kandula-dblpkxsrikanthkandula",
+     "as_printed": "Srikanth Kandula"
+    },
+    {
+     "id": "name:dina-katabi-dblpkxdinakatabi",
+     "as_printed": "Dina Katabi"
+    },
+    {
+     "id": "name:jean-philippe-vasseur-dblpchxghec",
+     "as_printed": "Jean-Philippe Vasseur"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:007",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Topographical proximity for mining network alarm data",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ann-devitt-dblpccxdbcb",
+     "as_printed": "Ann Devitt"
+    },
+    {
+     "id": "name:joseph-duffin-dblpcexebbf",
+     "as_printed": "Joseph Duffin"
+    },
+    {
+     "id": "name:robert-moloney-dblpjfxghbe",
+     "as_printed": "Robert Moloney"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:008",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Experiences with a continuous network tracing infrastructure",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:alefiya-hussain-dblpbdxcdch",
+     "as_printed": "Alefiya Hussain"
+    },
+    {
+     "id": "name:genevieve-bartlett-dblpibxejhf",
+     "as_printed": "Genevieve Bartlett"
+    },
+    {
+     "id": "name:yuri-pryadkin-dblpijxfchi",
+     "as_printed": "Yuri Pryadkin"
+    },
+    {
+     "id": "name:john-s-heidemann-dblphxjohnsheidemann",
+     "as_printed": "John S. Heidemann"
+    },
+    {
+     "id": "name:christos-papadopoulos-dblpjbxbhha",
+     "as_printed": "Christos Papadopoulos"
+    },
+    {
+     "id": "name:joseph-a-bannister-dblpfixcafg",
+     "as_printed": "Joseph A. Bannister"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:009",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Manifold learning visualization of network traffic data",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:neal-patwari-dblpefxdjhe",
+     "as_printed": "Neal Patwari"
+    },
+    {
+     "id": "name:alfred-o-hero-iii-dblphxalfredoheroiii",
+     "as_printed": "Alfred O. Hero III"
+    },
+    {
+     "id": "name:adam-pacholski-dblpcexbaaf",
+     "as_printed": "Adam Pacholski"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:010",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "ACAS: automated construction of application signatures",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:patrick-haffner-dblphxpatrickhaffner",
+     "as_printed": "Patrick Haffner"
+    },
+    {
+     "id": "name:subhabrata-sen-dblphbxdhgb",
+     "as_printed": "Subhabrata Sen"
+    },
+    {
+     "id": "name:oliver-spatscheck-dblpeexcedd",
+     "as_printed": "Oliver Spatscheck"
+    },
+    {
+     "id": "name:dongmei-wang-dblpgfxeiid",
+     "as_printed": "Dongmei Wang"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:011",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Anemone: using end-systems as a rich network management platform",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:richard-mortier-dblpcixfbff",
+     "as_printed": "Richard Mortier"
+    },
+    {
+     "id": "name:rebecca-isaacs-dblpijxeiid",
+     "as_printed": "Rebecca Isaacs"
+    },
+    {
+     "id": "name:paul-barham-dblpbxpaulbarham",
+     "as_printed": "Paul Barham"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:012",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Fast and accurate traffic matrix measurement using adaptive cardinality counting",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:min-cai-dblpihxffej",
+     "as_printed": "Min Cai"
+    },
+    {
+     "id": "name:jianping-pan-dblppxjianpingpan",
+     "as_printed": "Jianping Pan"
+    },
+    {
+     "id": "name:yu-kwong-kwok-dblphjxbedc",
+     "as_printed": "Yu-Kwong Kwok"
+    },
+    {
+     "id": "name:kai-hwang-dblpifxchgyb",
+     "as_printed": "Kai Hwang"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:013",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A first step toward understanding inter-domain routing dynamics",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:kuai-xu-dblpxxkuaixu",
+     "as_printed": "Kuai Xu"
+    },
+    {
+     "id": "name:jaideep-chandrashekar-dblpbdxiag",
+     "as_printed": "Jaideep Chandrashekar"
+    },
+    {
+     "id": "name:zhi-li-zhang-dblpahxfjaf",
+     "as_printed": "Zhi-Li Zhang"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:014",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Identifying BGP routing table transfers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:beichuan-zhang-dblpibxdcjdyb",
+     "as_printed": "Beichuan Zhang"
+    },
+    {
+     "id": "name:vamsi-kambhampati-dblpcbxfecg",
+     "as_printed": "Vamsi Kambhampati"
+    },
+    {
+     "id": "name:mohit-lad-dblphjxfaab",
+     "as_printed": "Mohit Lad"
+    },
+    {
+     "id": "name:daniel-massey-dblphaxbgbg",
+     "as_printed": "Daniel Massey"
+    },
+    {
+     "id": "name:lixia-zhang-dblpzxlixiazhangb",
+     "as_printed": "Lixia Zhang"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:015",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Learning-based anomaly detection in BGP updates",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jian-zhang-dblpahxdbeye",
+     "as_printed": "Jian Zhang"
+    },
+    {
+     "id": "name:jennifer-rexford-dblprxjenniferrexford",
+     "as_printed": "Jennifer Rexford"
+    },
+    {
+     "id": "name:joan-feigenbaum-dblpfxjoanfeigenbaum",
+     "as_printed": "Joan Feigenbaum"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:016",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Bayesian detection of router configuration anomalies",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:khalid-el-arini-dblphdxcaac",
+     "as_printed": "Khalid El-Arini"
+    },
+    {
+     "id": "name:kevin-s-killourhy-dblpggxdjjj",
+     "as_printed": "Kevin S. Killourhy"
+    }
+   ]
+  },
+  {
+   "id": "minenet2005:017",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Role of machine learning in configuration management of ad hoc wireless networks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sung-eok-jeon-dblpifxfbgd",
+     "as_printed": "Sung-eok Jeon"
+    },
+    {
+     "id": "name:chuanyi-ji-dblpcdxbgf",
+     "as_printed": "Chuanyi Ji"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:000",
+   "edition": 2,
+   "year": 2006,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2006:001",
+   "edition": 2,
+   "year": 2006,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:subhabrata-sen-dblphbxdhgb",
+     "as_printed": "Subhabrata Sen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sambit-sahu-dblphgxbfh",
+     "as_printed": "Sambit Sahu",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:002",
+   "edition": 2,
+   "year": 2006,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2006:003",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Traffic classification using clustering algorithms",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jeffrey-erman-dblpacxbahf",
+     "as_printed": "Jeffrey Erman"
+    },
+    {
+     "id": "name:martin-f-arlitt-dblphgxgddj",
+     "as_printed": "Martin F. Arlitt"
+    },
+    {
+     "id": "name:anirban-mahanti-dblpmxanirbanmahanti",
+     "as_printed": "Anirban Mahanti"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:004",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Mining web logs to debug distant connectivity problems",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:emre-kiciman-dblpijxbcgd",
+     "as_printed": "Emre Kiciman"
+    },
+    {
+     "id": "name:david-a-maltz-dblpgfxbefj",
+     "as_printed": "David A. Maltz"
+    },
+    {
+     "id": "name:moises-goldszmidt-dblpdhxbcii",
+     "as_printed": "Moisés Goldszmidt"
+    },
+    {
+     "id": "name:john-c-platt-dblpchxbebi",
+     "as_printed": "John C. Platt"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:005",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Minerals: using data mining to detect router misconfigurations",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:franck-le-dblpdixcjef",
+     "as_printed": "Franck Le"
+    },
+    {
+     "id": "name:sihyung-lee-dblpdexcica",
+     "as_printed": "Sihyung Lee"
+    },
+    {
+     "id": "name:tina-wong-dblpeexfgh",
+     "as_printed": "Tina Wong"
+    },
+    {
+     "id": "name:hyong-s-kim-dblpjgxcfca",
+     "as_printed": "Hyong S. Kim"
+    },
+    {
+     "id": "name:darrell-newcomb-dblpbcxcdba",
+     "as_printed": "Darrell Newcomb"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:006",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "SVM learning of IP address structure for latency prediction",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:robert-beverly-dblpbcxbibh",
+     "as_printed": "Robert Beverly"
+    },
+    {
+     "id": "name:karen-r-sollins-dblpbfxdihi",
+     "as_printed": "Karen R. Sollins"
+    },
+    {
+     "id": "name:arthur-w-berger-dblpegxedef",
+     "as_printed": "Arthur W. Berger"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:007",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Diagnosis of TCP overlay connection failures using bayesian networks",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:george-j-lee-dblpeexddbi",
+     "as_printed": "George J. Lee"
+    },
+    {
+     "id": "name:lindsey-poole-dblphbxeedd",
+     "as_printed": "Lindsey Poole"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:008",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Toward sophisticated detection with distributed triggers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ling-huang-dblpjaxdhjjyb",
+     "as_printed": "Ling Huang"
+    },
+    {
+     "id": "name:minos-n-garofalakis-dblpgxminosngarofalakis",
+     "as_printed": "Minos N. Garofalakis"
+    },
+    {
+     "id": "name:joseph-m-hellerstein-dblphxjosephmhellerstein",
+     "as_printed": "Joseph M. Hellerstein"
+    },
+    {
+     "id": "name:anthony-d-joseph-dblpdaxcdbh",
+     "as_printed": "Anthony D. Joseph"
+    },
+    {
+     "id": "name:nina-taft-dblptxninataft",
+     "as_printed": "Nina Taft"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:009",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "How to extract BGP peering information from the internet routing registry",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:giuseppe-di-battista-dblpbxgiuseppedibattista",
+     "as_printed": "Giuseppe Di Battista"
+    },
+    {
+     "id": "name:tiziana-refice-dblpfbxebjf",
+     "as_printed": "Tiziana Refice"
+    },
+    {
+     "id": "name:massimo-rimondini-dblpdexbdhb",
+     "as_printed": "Massimo Rimondini"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:010",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "SC2D: an alternative to trace anonymization",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jeffrey-c-mogul-dblpmxjeffreycmogul",
+     "as_printed": "Jeffrey C. Mogul"
+    },
+    {
+     "id": "name:martin-f-arlitt-dblphgxgddj",
+     "as_printed": "Martin F. Arlitt"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:011",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Privacy-preserving performance measurements",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:matthew-roughan-dblphcxgjga",
+     "as_printed": "Matthew Roughan"
+    },
+    {
+     "id": "name:yin-zhang-dblpjbxdaefyb",
+     "as_printed": "Yin Zhang"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:012",
+   "edition": 2,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Forensic analysis of autonomous system reachability",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:d-k-lee-dblpiaxgejc",
+     "as_printed": "D. K. Lee"
+    },
+    {
+     "id": "name:sue-b-moon-dblpmxsuebmoon",
+     "as_printed": "Sue B. Moon"
+    },
+    {
+     "id": "name:taesang-choi-dblpdjxfffh",
+     "as_printed": "Taesang Choi"
+    },
+    {
+     "id": "name:taesoo-jeong-dblphexhbj",
+     "as_printed": "Taesoo Jeong"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:000",
+   "edition": 3,
+   "year": 2007,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2007:001",
+   "edition": 3,
+   "year": 2007,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:subhabrata-sen-dblphbxdhgb",
+     "as_printed": "Subhabrata Sen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sambit-sahu-dblphgxbfh",
+     "as_printed": "Sambit Sahu",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:002",
+   "edition": 3,
+   "year": 2007,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2007:003",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "A three-tier IDS via data mining approach",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:tsong-song-hwang-dblpdixdae",
+     "as_printed": "Tsong Song Hwang"
+    },
+    {
+     "id": "name:tsung-ju-lee-dblphaxdbcb",
+     "as_printed": "Tsung-Ju Lee"
+    },
+    {
+     "id": "name:yuh-jye-lee-dblpbcxbia",
+     "as_printed": "Yuh-Jye Lee"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:004",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Identifying and tracking suspicious activities through IP gray space analysis",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:yu-jin-dblpagxgbheyb",
+     "as_printed": "Yu Jin"
+    },
+    {
+     "id": "name:zhi-li-zhang-dblpahxfjaf",
+     "as_printed": "Zhi-Li Zhang"
+    },
+    {
+     "id": "name:kuai-xu-dblpxxkuaixu",
+     "as_printed": "Kuai Xu"
+    },
+    {
+     "id": "name:feng-cao-dblpabxbigh",
+     "as_printed": "Feng Cao"
+    },
+    {
+     "id": "name:sambit-sahu-dblphgxbfh",
+     "as_printed": "Sambit Sahu"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:005",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Comparison of anomaly signal quality in common detection metrics",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:daniela-brauckhoff-dblpcixeiee",
+     "as_printed": "Daniela Brauckhoff"
+    },
+    {
+     "id": "name:martin-may-dblphfxfjc",
+     "as_printed": "Martin May"
+    },
+    {
+     "id": "name:bernhard-plattner-dblphfxgbbf",
+     "as_printed": "Bernhard Plattner"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:006",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Authentication anomaly detection: a case study on a virtual private network",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:michael-j-chapple-dblpicxbgfh",
+     "as_printed": "Michael J. Chapple"
+    },
+    {
+     "id": "name:nitesh-v-chawla-dblpcxniteshvchawla",
+     "as_printed": "Nitesh V. Chawla"
+    },
+    {
+     "id": "name:aaron-striegel-dblpecxgiha",
+     "as_printed": "Aaron Striegel"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:007",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Building a prototype for network measurement virtual observatory",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:peter-matray-dblpgaxfife",
+     "as_printed": "Péter Mátray"
+    },
+    {
+     "id": "name:istvan-csabai-dblpcxistvancsabai",
+     "as_printed": "István Csabai"
+    },
+    {
+     "id": "name:peter-haga-dblpjjxgjcc",
+     "as_printed": "Péter Hága"
+    },
+    {
+     "id": "name:jozsef-steger-dblphjxddic",
+     "as_printed": "József Stéger"
+    },
+    {
+     "id": "name:laszlo-dobos-dblpchxegjfyb",
+     "as_printed": "László Dobos"
+    },
+    {
+     "id": "name:gabor-vattay-dblpicxgidc",
+     "as_printed": "Gábor Vattay"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:008",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "A markovian signature-based approach to IP traffic classification",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hamza-dahmouni-dblpebxdbif",
+     "as_printed": "Hamza Dahmouni"
+    },
+    {
+     "id": "name:sandrine-vaton-dblpggxjec",
+     "as_printed": "Sandrine Vaton"
+    },
+    {
+     "id": "name:david-rosse-dblpdbxcddf",
+     "as_printed": "David Rossé"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:009",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Byte me: a case for byte accuracy in traffic classification",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jeffrey-erman-dblpacxbahf",
+     "as_printed": "Jeffrey Erman"
+    },
+    {
+     "id": "name:anirban-mahanti-dblpmxanirbanmahanti",
+     "as_printed": "Anirban Mahanti"
+    },
+    {
+     "id": "name:martin-f-arlitt-dblphgxgddj",
+     "as_printed": "Martin F. Arlitt"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:010",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "SIP-based VoIP traffic behavior profiling and its applications",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hun-jeong-kang-dblpjhxefii",
+     "as_printed": "Hun-Jeong Kang"
+    },
+    {
+     "id": "name:zhi-li-zhang-dblpahxfjaf",
+     "as_printed": "Zhi-Li Zhang"
+    },
+    {
+     "id": "name:supranamaya-ranjan-dblphbxbdbg",
+     "as_printed": "Supranamaya Ranjan"
+    },
+    {
+     "id": "name:antonio-nucci-dblpidxegaa",
+     "as_printed": "Antonio Nucci"
+    }
+   ]
+  },
+  {
+   "id": "minenet2007:011",
+   "edition": 3,
+   "year": 2007,
+   "kind": "paper",
+   "title": "Real-time monitoring of SIP infrastructure using message classification",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:arup-acharya-dblpbdxfiaj",
+     "as_printed": "Arup Acharya"
+    },
+    {
+     "id": "name:xiping-wang-dblpgixeeda",
+     "as_printed": "Xiping Wang"
+    },
+    {
+     "id": "name:charles-wright-dblpfjxchaf",
+     "as_printed": "Charles Wright"
+    },
+    {
+     "id": "name:nilanjan-banerjee-dblpbhxejbj",
+     "as_printed": "Nilanjan Banerjee"
+    },
+    {
+     "id": "name:bikram-sengupta-dblpgdxbed",
+     "as_printed": "Bikram Sengupta"
+    }
+   ]
+  }
+ ]
+}
