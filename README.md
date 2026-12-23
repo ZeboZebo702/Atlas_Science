@@ -40,6 +40,9 @@ one person can be followed **across conferences**, and co-author links can be se
 | ARCS: International Conference on Architecture of Computing Systems (Architektur von Rechensystemen until 1999; 1970-2026) | [site](https://atlas-science.github.io/ARCS_atlas/) · [repository](https://github.com/ATLAS-science/ARCS_atlas) |
 | 14 workshops held only with ARCS (1999-2024), and a workshop of 1975 on computer architecture | [list](https://github.com/ATLAS-science/ARCS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ARCS_atlas) (a folder for each) |
 | 7 workshops held with ARCS and also elsewhere: [CPHPCA](https://atlas-science.github.io/CPHPCA_atlas/), [PASA](https://atlas-science.github.io/PASA_atlas/), [PARS](https://atlas-science.github.io/PARS_atlas/), [CoSDEO](https://atlas-science.github.io/CoSDEO_atlas/), [PARMA-DITAM](https://atlas-science.github.io/PARMA_atlas/), [LIFELIKE (SAOS)](https://atlas-science.github.io/LIFELIKE_atlas/), [Energy-aware Systems](https://atlas-science.github.io/EnergyAware_atlas/) | a repository for each |
+| IWQoS: IEEE/ACM International Symposium on Quality of Service (International Workshop on Quality of Service until 2012; 1997-2026) | [site](https://atlas-science.github.io/IWQoS_atlas/) · [repository](https://github.com/ATLAS-science/IWQoS_atlas) |
+| 2 workshops held only with IWQoS: [GCNI](https://atlas-science.github.io/IWQoS_atlas/gcni/) and [QSP-AI-MetaTwin](https://atlas-science.github.io/IWQoS_atlas/qspai/) (2026) | [repository](https://github.com/ATLAS-science/IWQoS_atlas) (a folder for each) |
+| A workshop held with IWQoS and also elsewhere: [ELASTICNETS](https://atlas-science.github.io/ELASTICNETS_atlas/) | [repository](https://github.com/ATLAS-science/ELASTICNETS_atlas) |
 
 ## What you see
 
