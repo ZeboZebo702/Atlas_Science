@@ -3,7 +3,7 @@
 Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 `data/people.yaml` (`same` or `different`) and run the build again.
 
-84813 people took part in more than one of: IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL, ULSIWS, ISCAS, DSD, SEAA, DSD/SEAA WiP, SAC, VLSI-SoC (IFIP VLSI), SC (Supercomputing), HPDC, AI4Sys, AI-Science, Astro-HPC, BigSystem, CLADE, CLHS, DIDC (DADC), ECMLS, EMOSS, FlexScience (ScienceCloud), FRAME, GMW, HiPS, HPGP, HPPN, LSAP, MapReduce, MDQCS, MLCS, ORMaCloud, PERMAVOST, PFSW, P-RECS, QUASAR, SCREAM, SEATED, SEM4HPC, SOCP, 3DAPAS, UPGRADE-CN, VTDC, FTXS, ROSS, WORKS, PECS, REX-IO, SNTA, AI4DEV, AI4S (MLHPC), CANOPIE-HPC, CIOS, Co-HPC, COMHPC, Correctness, D-HPC, DLS, E2SC, EduHPC, EPSOUQ-HPC, ESHPS, ESPM2, ExaMPI, ExHetAI, Frontiers in Generative AI, HiPCNA-PG, HPCSYSPROS, HPCTESTS, HPGDMP, HPPSS, HPRCTA, HPTCDL, HUST, IA3, INDIS, ISAV, LLVM-HPC, MCHPC, Memory Technologies, ML with Graphs, NDM, P3HPC, PAW-ATM (PAW), PDSW (PDSW-DISCS), PEHC, PHOTONICS, PMBS, ProTools (ESPT, VPA), PyHPC, Quantum-HPC Software Frameworks, RSDHA, ScalAH (ScalA), SE-HPCCSE, SHDA, S-HPC, UltraVis, UrgentHPC, WACCPD, WHPCF, XLOOP, WOLFHPC, DRBSD, IPDRM, SuperCompCloud, RISC-V HPC, Interactive HPC (Interactive and Urgent HPC), HMEM, VHPC, SuperCheck, ACSOS (ICAC), ACDC, ACE, AI4AS, AICR-ACS, ASMECC, BADS, DAS, DAT, EMSAC, ESOS, FederatedClouds, GMAC, IEEMC, MBDS, MRT-ICAC, OC, SaSSO, SeAC (MRT-SeAC), Self-IoT, SOSeMC, SPS, SISSY, eCAS, AMGCC, SOCO, DSS, Feedback Computing (FeBID), SOAR, SelfMan, MUCS, ICS, AI4HPCC, FutureHPC, NextAccel, PhysQ, Ramulator & DRAM Bender, RS-HPCBench, SFWQHPC, MCCSys, Arch4Health, WOCC, QCCC, FTAC, SASO, ECOSOA, SARC, SELFMAN, SAN, SEISMYC, QTESO, TSOS, Metareasoning, SASO^ST (SocioAware), AWARE (AWARENESS), AHANS, TOAST, Eval4SASO, ASENSIS, QA4SASO, SCOPES, FMEC/ISCW, ACCO, AMLCS, ASBDA, ACS, SCW, FoCAS, PerAda, DSPL, DDDAS, HotCloudPerf, ASD, CIM, Dependable GPU Computing, DUHDe, eARTS (ARTe), Eco-ES, Emerging Memory Solutions, ERMAVSS, ES4CPS, ESIIT, eSLM, HIS, M-BED, MiFi, NanoSec, NeuComp, OPTICS, OSDA, OSSMPIC, PPES, ReCPS, RES4ANT, RESCUE, SLOHA, Sustainability in Security, 3D Integration, 3PMCES, Designing with Uncertainty, WICERT, SCOPES, FMGALS, TRUDEVICE, MEDIAN, AxC, REES, SDD, CVPR, PBVS (OTCBVS), EVW, Biometrics, AMFG, PROCAMS, POCV, MMBIA, V4HCI (CVPRHCI, RTV4HCI), LCVPR, Event Mining, ACVA, CV for the Nano-Scale, DIAR, OMNIVIS, SACV, WOMOT, ANM, Real-Time 3-D Sensors, FPIV, MDDE, IVR, GMBV, CVAVI, EEMCV, MVIV, WAPCV, A3DISS, CVMB, FRGC, Beyond Patches, 25 Years of RANSAC, SLAM (multimedia), PRIV, 3DCINE, BenCOS, Beyond Multiview Geometry, Component Analysis, Image Registration and Fusion, OLCV, Visual Surveillance, WMSC, Internet Vision, Tensors in Image Processing, WVU, S3D, 3D Face Processing, NORDIA, CVGPU, VLMP, TOF-CV, CVPR4HB, VCL-ViSU, Feature Detectors, Stochastic Image Grammars, EgoVis (EPIC, Egocentric Vision), IWMV, ACVHL, SMiCV, SISM, CVCG, CVHRI, CNWASA, UCVP, 3D Information from Video, WAVP, MLVMA, HAU3D, Gesture Recognition, WBCV, Point Cloud Processing, CDW, MCV, LSVSM, CCD, Action Similarity, Symmetry Detection, V&L Net, VisGeo, Behavior Analysis in Games, BDCV, Structured Prediction, CVsports, Ground Truth, Visual Analysis beyond Semantics, Registration of Very Large Images, Vision Meets Cognition, CMSI, DeepVision, LTDT, MSF, VSM, BIC, Group and Crowd Behavior, 3D from a Single Image, ChaLearn LAP, CVVT, EarthVision, HANDS, WBIR, Large Scale 3D Data, PETS, Diff-CVML, Robust Features, Automatic Traffic Surveillance, CVMI, CBAR, Moving Cameras, Deep Learning for Robotic Vision, VOCVALC, NTIRE, Open Domain Action Recognition, CV-COPS, TRMTMCT, VUHCS (Look Into Person), Brave New Ideas, LFNAT (Light Fields), WMF, Tensor Methods, Menpo Challenge, BMTT (MOTChallenge), DFW, AI City, DL4VSLAM, WAD, Human Pose, Motion, Activities and Shape in 3D, CVPM, AAMVEM, Joint Detection, Tracking and Prediction, ECV, WiCV, MBCCV, VBSD, Models for Learning Systems, Subjective Attributes, Sight and Sound, CLIC, Precognition, MULA, PCV, BEFA, CVPPP, ISIC, DLGC (SkelNetOn), BCMCVAI, CEFRL, SAIAD, UAVision, EventVision, Fashion and Subjective Search, Weakly Supervised Learning, Explainable AI, Uncertainty and Robustness, LPCV, FGAHI, SUMO, V4AS, IMW, CV4GC, DynaVis, 3D-WiDGET, MMLV, UG2+, DOAI, Anti-UAV, Minds vs. Machines, Compositionality, AdvML (Art of Robustness), Inferring Emotion, TCV, Long-Term Visual Localization, Agriculture-Vision, DIRA, OmniCV, CLVision, Learning 3D Generative Models, VL3 (LLID), Text and Documents, LXCV, AUVi, CiV, AI4Space, SketchDL, Responsible CV, MAI, JRDB, GAZE, HVU, CVFAD, BiVision, NAS, ABAW, FedVision, RoSe, L3D-IVU, HCIS, DataCV (VDU), O-DRUM, TAG-PRA, GCV, MMCM, NFVLR, StruCo3D, CV4MR, MIPI, VAND, MDEC, DL-UIA, E2EAD, CIVILS, PVUW, XAI4CV, VISION, RHOBIN, WFM, FAS, CV4MS, 3DMV, EDGE, INRV, GDUG, MAT, FGVC, PBDL, Prompting in Vision, MMFM, HuMoGen, MAR, DCAMI, SyntaGen, SG2RL, NRI, FRCSyn, eLVM, MTF, DFAD, PHAROS (DEF-AI-MIA), EvGenFM, AIS, NICE, OpenSUN3D, USM3D, DD-CV, LIMIT, ReGenAI, Responsible Data, CV4Metaverse, BEAM, CV2, TMM-OpenWorld, UNCV, DDADS, MORSE, ViSCALE, IViSE, WDFM, SLRTP, PixFoundation, MEIS, CVDD, DriveX, MIV (HOW), NeXD, CVEU, DG-EBF, MedSAM on Laptop, SINT4CH, SAFE, AUTOPILOT, AERO-HPR, FoundGen-Bio, SVC, Embodied AI in Life, IPA, Sense of Space, DataMFM, GigaBrain Challenge, A4VM, ScaleBot, GenXR-ID, GenRecon3D, AISTORY, P13N, LoViF, VGBE, CV4CHL, HiGen, PhysHuman, Video World Models, J2A, CV4Clinic, Med-Reasoner, Any-to-Any, ADFM, MaCVi, URVIS, MUV, AIMS, CV4Smalls, SAUAFG, AI4VA, AIGENS, AI4RWC, CV4AEC, MSLR, GenSign, APAI, CV4Edu, PPMisDet, CogVL, GRAIL-V, VAR, ReGen4D, NeurIPS (NIPS), Collective Action, AFM, Africa in AI, AI4D3, AIDrugX, MATHAI4ED, AIM-FM, AI4Music, AIPLANS, AI Virtual Cells, AI for Animal Communication, All Things Attention, ATTRIB, Audio Imagination, BabyMind, BARL, Bayesian Deep Learning, Behavioral ML, BERT2S, Beyond Backpropagation, Broader Impacts, Biosecurity Safeguards, BrainBodyFM, BRC, BUGS, CaLM, CAP, CDML, CauScien, CDS, Causal Learning, CCFM, Consequential Decisions, Causal Sequential, ML to Clinical Practice, CML4Impact, Causality 2008, CoCo, CogInterp, ML and Compression, CompSust, COML, Cooperative AI, CRL, Crowd Science, CtrlGen, D3S3, DBAI, Data on the Brain & Mind, Data Centric AI, Dataset Curation, DDM, DGM4H, DGMs Applications, DiffCVGP, DiffGeo4DL, Differentiable Programming, Diffusion Models, DistShift, DLDE, DL-IG, DL and Inverse Problems, Deep RL, DynaFront, EcoRL, Efficient Reasoning, AI for Elections, ENLSP, EvalEval, EWM, AI in Finance, Feature Extraction, FITML, FL-NeurIPS, FM-Assess, FMDM, GAIED, Gaze Meets ML, GCRL, GenAI4Health, GenAI Creativity, GenAI in Finance, GenProCC, GLFrontiers, Industrial Graphs, Good Video, GPSMDMS, AI+HADR, HAMLETS, HCAI, Heavy Tails, HEGM, HEPML, HLDS, HITY, WHMD, Hybrid Neural Systems, Imperfect Decision Makers, ImageNet PPF, Imageomics, IMOL, Indigenous in AI, InfoCog, Interpretable AI, InterNLP, INTERPOLATE, Instruction, KR2ML, L2S, Language Gamification, LaReL, LAW, LLM Evaluation, LMCA, Lock-LLM, Low-Resource Languages, M3L, MASEC, Med Datasets, Med-NeurIPS, MemARI, AI for Mental Health, Metacognition, Meta-Learning, MIC, MINT, ML4CD, ML4D, ML4ED, ML4Eng, ML4H, ML4MobileHealth, ML4Molecules, ML4PS (DLPS), MLINI, MLECON, MLNCP, MLPH, ML Retrospectives, ML Safety, MLSB, MLxOR, AI and Morals, Causality in Time Series, MTI-LLM, nCSI, NEGEL, NeuroAI, NeurReps, NFFL, NORA, NPGML, Offline RL, OOD Brains, OPT, OTML, OWA, PERLS, LLM Persona, Inductive Biases, Physical Reasoning, Pre-registration, PriML, QTNML, R0-FoMo, RBFM, Red Teaming GenAI, RegML, Reliable ML, Resistance AI, ResponsibleFM, RoSMo, RWRL, Safe Agents, SafeGenAI, SafeRL Control, SAS, Score-Based Methods, Continual FoMo, ScaleOpt, SEA, SFLLM, SoLaR, SSL-TP, Strategic Behavior, StratML, SVRHM, SyntheticData4ML, System-2 Reasoning, TDA and Beyond, TEA, TL4NLP, Touch Processing, TSRML, UniReps, UrbanAI, Video-Language Models, VLM4RWD, Vision Transformers, Web3 ML, WHY, Your Model is Wrong, XAI4Debugging, XAIA, Extreme Classification, AdvML-Frontiers, AFC (AFCI, AFCP, AFCR, AFT, AFME), AI for Earth Sciences, AI4Mat, AI4NextG, AI4Science, AKBC, ALOE, AMHN, ARLET, Black in AI, Climate Change AI, Compositional Learning, DL4C, DMML, EMC2, FL@FM (SpicyFL), FM4Science, FPI, GenBio, GenPlan, Global South in AI, HiLL, HOO, ICBINB, FM4LS, LMRL, LatinX in AI, MATH-AI, ML4AD (MLITS), ML for Audio, ML for Systems, Muslims in ML, New in ML, Pluralistic Alignment, Queer in AI, ReALML, RL4RealLife, Robot Learning, SciForDL, SPIGM, TGL, TRL, TS4H, TSALM, Time Series, ViGIL, WANT, WiML, Wordplay, ISFPGA, Spatial ML, DS-FPGA, OLAF, SCCM, MICRO (Microprogramming Workshop), A3, CAMS, CHASM, CogSense, CWIDCA (CWWMCA), dasCMP, EmergingBench, Euro-RV, FHPM, JOBS, MOA, NoCArc, NSF GenAI-HW, PIM2, RAAW, ReLAMP, RETRIEVE, RoboARCH, SAGE, SPICE, Sustainable Architecture, Virtuoso, VISA, Vortex, WAR, WDDSA, WNTC, WoNDP, ZKArch, HASP, DOSSA, HiPChips, PACS, DISCC, CARRV, FastPath, CBP, ARCS (Architektur von Rechensystemen), ARCS'99 Processor Workshop, ASPRIT, CompSpace, CSECS, DRS, FORMUS3IC, GI Workshop Computer Architecture, Many-Cores Workshop, MOMAC, Organic Computing Workshop, ARCS'99 Parallel Systems Workshop, Regular Fabrics Workshop, SOS in Physics and CS, VERFE, WUPS, CPHPCA, PASA, PARS, CoSDEO, PARMA-DITAM (PARMA), LIFELIKE (SAOS), Energy-aware Systems, IWQoS, GCNI, QSP-AI-MetaTwin, ELASTICNETS, ChipletNet.
+85046 people took part in more than one of: IWLS, IWSBP, ARITH, RM, DATE, DAC, ICCAD, ASP-DAC, FPL, ISMVL, ULSIWS, ISCAS, DSD, SEAA, DSD/SEAA WiP, SAC, VLSI-SoC (IFIP VLSI), SC (Supercomputing), HPDC, AI4Sys, AI-Science, Astro-HPC, BigSystem, CLADE, CLHS, DIDC (DADC), ECMLS, EMOSS, FlexScience (ScienceCloud), FRAME, GMW, HiPS, HPGP, HPPN, LSAP, MapReduce, MDQCS, MLCS, ORMaCloud, PERMAVOST, PFSW, P-RECS, QUASAR, SCREAM, SEATED, SEM4HPC, SOCP, 3DAPAS, UPGRADE-CN, VTDC, FTXS, ROSS, WORKS, PECS, REX-IO, SNTA, AI4DEV, AI4S (MLHPC), CANOPIE-HPC, CIOS, Co-HPC, COMHPC, Correctness, D-HPC, DLS, E2SC, EduHPC, EPSOUQ-HPC, ESHPS, ESPM2, ExaMPI, ExHetAI, Frontiers in Generative AI, HiPCNA-PG, HPCSYSPROS, HPCTESTS, HPGDMP, HPPSS, HPRCTA, HPTCDL, HUST, IA3, INDIS, ISAV, LLVM-HPC, MCHPC, Memory Technologies, ML with Graphs, NDM, P3HPC, PAW-ATM (PAW), PDSW (PDSW-DISCS), PEHC, PHOTONICS, PMBS, ProTools (ESPT, VPA), PyHPC, Quantum-HPC Software Frameworks, RSDHA, ScalAH (ScalA), SE-HPCCSE, SHDA, S-HPC, UltraVis, UrgentHPC, WACCPD, WHPCF, XLOOP, WOLFHPC, DRBSD, IPDRM, SuperCompCloud, RISC-V HPC, Interactive HPC (Interactive and Urgent HPC), HMEM, VHPC, SuperCheck, ACSOS (ICAC), ACDC, ACE, AI4AS, AICR-ACS, ASMECC, BADS, DAS, DAT, EMSAC, ESOS, FederatedClouds, GMAC, IEEMC, MBDS, MRT-ICAC, OC, SaSSO, SeAC (MRT-SeAC), Self-IoT, SOSeMC, SPS, SISSY, eCAS, AMGCC, SOCO, DSS, Feedback Computing (FeBID), SOAR, SelfMan, MUCS, ICS, AI4HPCC, FutureHPC, NextAccel, PhysQ, Ramulator & DRAM Bender, RS-HPCBench, SFWQHPC, MCCSys, Arch4Health, WOCC, QCCC, FTAC, SASO, ECOSOA, SARC, SELFMAN, SAN, SEISMYC, QTESO, TSOS, Metareasoning, SASO^ST (SocioAware), AWARE (AWARENESS), AHANS, TOAST, Eval4SASO, ASENSIS, QA4SASO, SCOPES, FMEC/ISCW, ACCO, AMLCS, ASBDA, ACS, SCW, FoCAS, PerAda, DSPL, DDDAS, HotCloudPerf, ASD, CIM, Dependable GPU Computing, DUHDe, eARTS (ARTe), Eco-ES, Emerging Memory Solutions, ERMAVSS, ES4CPS, ESIIT, eSLM, HIS, M-BED, MiFi, NanoSec, NeuComp, OPTICS, OSDA, OSSMPIC, PPES, ReCPS, RES4ANT, RESCUE, SLOHA, Sustainability in Security, 3D Integration, 3PMCES, Designing with Uncertainty, WICERT, SCOPES, FMGALS, TRUDEVICE, MEDIAN, AxC, REES, SDD, CVPR, PBVS (OTCBVS), EVW, Biometrics, AMFG, PROCAMS, POCV, MMBIA, V4HCI (CVPRHCI, RTV4HCI), LCVPR, Event Mining, ACVA, CV for the Nano-Scale, DIAR, OMNIVIS, SACV, WOMOT, ANM, Real-Time 3-D Sensors, FPIV, MDDE, IVR, GMBV, CVAVI, EEMCV, MVIV, WAPCV, A3DISS, CVMB, FRGC, Beyond Patches, 25 Years of RANSAC, SLAM (multimedia), PRIV, 3DCINE, BenCOS, Beyond Multiview Geometry, Component Analysis, Image Registration and Fusion, OLCV, Visual Surveillance, WMSC, Internet Vision, Tensors in Image Processing, WVU, S3D, 3D Face Processing, NORDIA, CVGPU, VLMP, TOF-CV, CVPR4HB, VCL-ViSU, Feature Detectors, Stochastic Image Grammars, EgoVis (EPIC, Egocentric Vision), IWMV, ACVHL, SMiCV, SISM, CVCG, CVHRI, CNWASA, UCVP, 3D Information from Video, WAVP, MLVMA, HAU3D, Gesture Recognition, WBCV, Point Cloud Processing, CDW, MCV, LSVSM, CCD, Action Similarity, Symmetry Detection, V&L Net, VisGeo, Behavior Analysis in Games, BDCV, Structured Prediction, CVsports, Ground Truth, Visual Analysis beyond Semantics, Registration of Very Large Images, Vision Meets Cognition, CMSI, DeepVision, LTDT, MSF, VSM, BIC, Group and Crowd Behavior, 3D from a Single Image, ChaLearn LAP, CVVT, EarthVision, HANDS, WBIR, Large Scale 3D Data, PETS, Diff-CVML, Robust Features, Automatic Traffic Surveillance, CVMI, CBAR, Moving Cameras, Deep Learning for Robotic Vision, VOCVALC, NTIRE, Open Domain Action Recognition, CV-COPS, TRMTMCT, VUHCS (Look Into Person), Brave New Ideas, LFNAT (Light Fields), WMF, Tensor Methods, Menpo Challenge, BMTT (MOTChallenge), DFW, AI City, DL4VSLAM, WAD, Human Pose, Motion, Activities and Shape in 3D, CVPM, AAMVEM, Joint Detection, Tracking and Prediction, ECV, WiCV, MBCCV, VBSD, Models for Learning Systems, Subjective Attributes, Sight and Sound, CLIC, Precognition, MULA, PCV, BEFA, CVPPP, ISIC, DLGC (SkelNetOn), BCMCVAI, CEFRL, SAIAD, UAVision, EventVision, Fashion and Subjective Search, Weakly Supervised Learning, Explainable AI, Uncertainty and Robustness, LPCV, FGAHI, SUMO, V4AS, IMW, CV4GC, DynaVis, 3D-WiDGET, MMLV, UG2+, DOAI, Anti-UAV, Minds vs. Machines, Compositionality, AdvML (Art of Robustness), Inferring Emotion, TCV, Long-Term Visual Localization, Agriculture-Vision, DIRA, OmniCV, CLVision, Learning 3D Generative Models, VL3 (LLID), Text and Documents, LXCV, AUVi, CiV, AI4Space, SketchDL, Responsible CV, MAI, JRDB, GAZE, HVU, CVFAD, BiVision, NAS, ABAW, FedVision, RoSe, L3D-IVU, HCIS, DataCV (VDU), O-DRUM, TAG-PRA, GCV, MMCM, NFVLR, StruCo3D, CV4MR, MIPI, VAND, MDEC, DL-UIA, E2EAD, CIVILS, PVUW, XAI4CV, VISION, RHOBIN, WFM, FAS, CV4MS, 3DMV, EDGE, INRV, GDUG, MAT, FGVC, PBDL, Prompting in Vision, MMFM, HuMoGen, MAR, DCAMI, SyntaGen, SG2RL, NRI, FRCSyn, eLVM, MTF, DFAD, PHAROS (DEF-AI-MIA), EvGenFM, AIS, NICE, OpenSUN3D, USM3D, DD-CV, LIMIT, ReGenAI, Responsible Data, CV4Metaverse, BEAM, CV2, TMM-OpenWorld, UNCV, DDADS, MORSE, ViSCALE, IViSE, WDFM, SLRTP, PixFoundation, MEIS, CVDD, DriveX, MIV (HOW), NeXD, CVEU, DG-EBF, MedSAM on Laptop, SINT4CH, SAFE, AUTOPILOT, AERO-HPR, FoundGen-Bio, SVC, Embodied AI in Life, IPA, Sense of Space, DataMFM, GigaBrain Challenge, A4VM, ScaleBot, GenXR-ID, GenRecon3D, AISTORY, P13N, LoViF, VGBE, CV4CHL, HiGen, PhysHuman, Video World Models, J2A, CV4Clinic, Med-Reasoner, Any-to-Any, ADFM, MaCVi, URVIS, MUV, AIMS, CV4Smalls, SAUAFG, AI4VA, AIGENS, AI4RWC, CV4AEC, MSLR, GenSign, APAI, CV4Edu, PPMisDet, CogVL, GRAIL-V, VAR, ReGen4D, NeurIPS (NIPS), Collective Action, AFM, Africa in AI, AI4D3, AIDrugX, MATHAI4ED, AIM-FM, AI4Music, AIPLANS, AI Virtual Cells, AI for Animal Communication, All Things Attention, ATTRIB, Audio Imagination, BabyMind, BARL, Bayesian Deep Learning, Behavioral ML, BERT2S, Beyond Backpropagation, Broader Impacts, Biosecurity Safeguards, BrainBodyFM, BRC, BUGS, CaLM, CAP, CDML, CauScien, CDS, Causal Learning, CCFM, Consequential Decisions, Causal Sequential, ML to Clinical Practice, CML4Impact, Causality 2008, CoCo, CogInterp, ML and Compression, CompSust, COML, Cooperative AI, CRL, Crowd Science, CtrlGen, D3S3, DBAI, Data on the Brain & Mind, Data Centric AI, Dataset Curation, DDM, DGM4H, DGMs Applications, DiffCVGP, DiffGeo4DL, Differentiable Programming, Diffusion Models, DistShift, DLDE, DL-IG, DL and Inverse Problems, Deep RL, DynaFront, EcoRL, Efficient Reasoning, AI for Elections, ENLSP, EvalEval, EWM, AI in Finance, Feature Extraction, FITML, FL-NeurIPS, FM-Assess, FMDM, GAIED, Gaze Meets ML, GCRL, GenAI4Health, GenAI Creativity, GenAI in Finance, GenProCC, GLFrontiers, Industrial Graphs, Good Video, GPSMDMS, AI+HADR, HAMLETS, HCAI, Heavy Tails, HEGM, HEPML, HLDS, HITY, WHMD, Hybrid Neural Systems, Imperfect Decision Makers, ImageNet PPF, Imageomics, IMOL, Indigenous in AI, InfoCog, Interpretable AI, InterNLP, INTERPOLATE, Instruction, KR2ML, L2S, Language Gamification, LaReL, LAW, LLM Evaluation, LMCA, Lock-LLM, Low-Resource Languages, M3L, MASEC, Med Datasets, Med-NeurIPS, MemARI, AI for Mental Health, Metacognition, Meta-Learning, MIC, MINT, ML4CD, ML4D, ML4ED, ML4Eng, ML4H, ML4MobileHealth, ML4Molecules, ML4PS (DLPS), MLINI, MLECON, MLNCP, MLPH, ML Retrospectives, ML Safety, MLSB, MLxOR, AI and Morals, Causality in Time Series, MTI-LLM, nCSI, NEGEL, NeuroAI, NeurReps, NFFL, NORA, NPGML, Offline RL, OOD Brains, OPT, OTML, OWA, PERLS, LLM Persona, Inductive Biases, Physical Reasoning, Pre-registration, PriML, QTNML, R0-FoMo, RBFM, Red Teaming GenAI, RegML, Reliable ML, Resistance AI, ResponsibleFM, RoSMo, RWRL, Safe Agents, SafeGenAI, SafeRL Control, SAS, Score-Based Methods, Continual FoMo, ScaleOpt, SEA, SFLLM, SoLaR, SSL-TP, Strategic Behavior, StratML, SVRHM, SyntheticData4ML, System-2 Reasoning, TDA and Beyond, TEA, TL4NLP, Touch Processing, TSRML, UniReps, UrbanAI, Video-Language Models, VLM4RWD, Vision Transformers, Web3 ML, WHY, Your Model is Wrong, XAI4Debugging, XAIA, Extreme Classification, AdvML-Frontiers, AFC (AFCI, AFCP, AFCR, AFT, AFME), AI for Earth Sciences, AI4Mat, AI4NextG, AI4Science, AKBC, ALOE, AMHN, ARLET, Black in AI, Climate Change AI, Compositional Learning, DL4C, DMML, EMC2, FL@FM (SpicyFL), FM4Science, FPI, GenBio, GenPlan, Global South in AI, HiLL, HOO, ICBINB, FM4LS, LMRL, LatinX in AI, MATH-AI, ML4AD (MLITS), ML for Audio, ML for Systems, Muslims in ML, New in ML, Pluralistic Alignment, Queer in AI, ReALML, RL4RealLife, Robot Learning, SciForDL, SPIGM, TGL, TRL, TS4H, TSALM, Time Series, ViGIL, WANT, WiML, Wordplay, ISFPGA, Spatial ML, DS-FPGA, OLAF, SCCM, MICRO (Microprogramming Workshop), A3, CAMS, CHASM, CogSense, CWIDCA (CWWMCA), dasCMP, EmergingBench, Euro-RV, FHPM, JOBS, MOA, NoCArc, NSF GenAI-HW, PIM2, RAAW, ReLAMP, RETRIEVE, RoboARCH, SAGE, SPICE, Sustainable Architecture, Virtuoso, VISA, Vortex, WAR, WDDSA, WNTC, WoNDP, ZKArch, HASP, DOSSA, HiPChips, PACS, DISCC, CARRV, FastPath, CBP, ARCS (Architektur von Rechensystemen), ARCS'99 Processor Workshop, ASPRIT, CompSpace, CSECS, DRS, FORMUS3IC, GI Workshop Computer Architecture, Many-Cores Workshop, MOMAC, Organic Computing Workshop, ARCS'99 Parallel Systems Workshop, Regular Fabrics Workshop, SOS in Physics and CS, VERFE, WUPS, CPHPCA, PASA, PARS, CoSDEO, PARMA-DITAM (PARMA), LIFELIKE (SAOS), Energy-aware Systems, IWQoS, GCNI, QSP-AI-MetaTwin, ELASTICNETS, ChipletNet, PADS.
 
 | Person | Conferences | Papers | How they were joined |
 |---|---|---|---|
@@ -73,9 +73,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhangyang Wang | DAC 2, ICCAD 2, ASP-DAC 1, FPL 1, ISCAS 1, CVPR 38, DeepVision 1, MSF 1, NTIRE 2, ECV 1, WiCV 1, UG2+ 5, DOAI 1, BiVision 1, NAS 1, FedVision 1, 3DMV 1, MMFM 1, NRI 1, eLVM 1, LIMIT 1, NeurIPS (NIPS) 72, ML and Compression 1, Efficient Reasoning 1, FITML 1, GenAI in Finance 1, AI+HADR 2, Language Gamification 1, AdvML-Frontiers 1, AI4Science 1, Compositional Learning 1, ML for Systems 1 | 140 | joined across conferences: dblp |
 | Chung-Kuan Cheng | IWLS 4, ARITH 1, DATE 4, DAC 37, ICCAD 36, ASP-DAC 41, ISCAS 16, NeurIPS (NIPS) 1, ISFPGA 2 | 140 | joined across conferences: dblp, same name |
 | Anima Anandkumar | DAC 1, SC (Supercomputing) 6, CVPR 11, Tensor Methods 1, L3D-IVU 1, NeurIPS (NIPS) 54, AI4D3 1, AIDrugX 5, AIM-FM 1, ML and Compression 1, D3S3 3, Data Centric AI 1, DLDE 3, Efficient Reasoning 1, Feature Extraction 2, FMDM 3, Imageomics 1, IMOL 1, LAW 1, ML4PS (DLPS) 15, MLSB 3, OOD Brains 1, OPT 3, LLM Persona 1, QTNML 3, ResponsibleFM 1, Score-Based Methods 1, SEA 1, TL4NLP 1, TSRML 2, UniReps 1, XAIA 1, AI4Mat 2, AI4Science 11, ALOE 2, Climate Change AI 5, FM4Science 3, GenBio 1, ICBINB 1, MATH-AI 3, ML4AD (MLITS) 2, ML for Systems 3, New in ML 1, SPIGM 1, TS4H 1, WANT 1, WiML 1 | 139 | joined across conferences: dblp |
+| Vijaykrishnan Narayanan | IWLS 1, DATE 41, DAC 24, ICCAD 13, ASP-DAC 20, FPL 6, ISCAS 5, DSD 1, VLSI-SoC (IFIP VLSI) 7, ICS 1, NeuComp 1, SCOPES 2, MEDIAN 1, EVW 1, MULA 1, eLVM 1, MTF 1, NeurIPS (NIPS) 2, UniReps 1, ISFPGA 3, MICRO (Microprogramming Workshop) 10, CAMS 1, PIM2 1, PADS 1 | 139 | joined across conferences: dblp, same name |
 | Shuicheng Yan | ISCAS 1, CVPR 90, VUHCS (Look Into Person) 1, Menpo Challenge 2, NeurIPS (NIPS) 37, Deep RL 2, Good Video 1, HITY 2, Offline RL 2, OWA 2, ML for Systems 1 | 139 | joined across conferences: dblp |
 | Andrew Zisserman | CVPR 99, DeepVision 1, Precognition 1, VGBE 1, NeurIPS (NIPS) 35, Med-NeurIPS 1, SSL-TP 1 | 139 | joined across conferences: dblp |
-| Vijaykrishnan Narayanan | IWLS 1, DATE 41, DAC 24, ICCAD 13, ASP-DAC 20, FPL 6, ISCAS 5, DSD 1, VLSI-SoC (IFIP VLSI) 7, ICS 1, NeuComp 1, SCOPES 2, MEDIAN 1, EVW 1, MULA 1, eLVM 1, MTF 1, NeurIPS (NIPS) 2, UniReps 1, ISFPGA 3, MICRO (Microprogramming Workshop) 10, CAMS 1, PIM2 1 | 138 | joined across conferences: dblp, same name |
 | Dahua Lin | DAC 2, ICCAD 1, SC (Supercomputing) 1, HPDC 1, CVPR 87, WFM 1, USM3D 1, NeurIPS (NIPS) 43, Industrial Graphs 1 | 138 | joined across conferences: dblp |
 | Miodrag Potkonjak | DATE 7, DAC 55, ICCAD 47, ASP-DAC 11, FPL 5, ISCAS 4, VLSI-SoC (IFIP VLSI) 3, Feedback Computing (FeBID) 1, EVW 1, ISFPGA 4, MICRO (Microprogramming Workshop) 1 | 137 | joined across conferences: dblp |
 | Yanzhi Wang | IWLS 1, DATE 25, DAC 21, ICCAD 20, ASP-DAC 19, FPL 1, ISCAS 4, ICS 4, CVPR 14, NeurIPS (NIPS) 20, FL@FM (SpicyFL) 1, ML4AD (MLITS) 1, ISFPGA 2, MICRO (Microprogramming Workshop) 5, IWQoS 1 | 137 | joined across conferences: dblp, same name |
@@ -332,6 +332,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yujun Shen | CVPR 56, ECV 1, NeurIPS (NIPS) 24 | 81 | joined across conferences: dblp |
 | Bo Li | CVPR 13, NeurIPS (NIPS) 52, BUGS 2, Dataset Curation 1, DistShift 1, FL-NeurIPS 1, GenAI4Health 2, Instruction 1, ML Safety 1, NFFL 2, OWA 1, Pre-registration 1, RBFM 1, RegML 1, ResponsibleFM 2, Safe Agents 1, SafeGenAI 1, TSRML 2, AdvML-Frontiers 1, FL@FM (SpicyFL) 1, FM4Science 1, MATH-AI 1, ML4AD (MLITS) 1, WiML 2 | 80 | joined across conferences: dblp |
 | Andreas Herkersdorf | DATE 32, DAC 4, ASP-DAC 1, FPL 6, ISCAS 1, DSD 12, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 4, ACSOS (ICAC) 2, 3D Integration 1, SCOPES 1, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 17, DRS 2, MOMAC 3, Organic Computing Workshop 1, VERFE 2, PASA 1 | 80 | joined across conferences: dblp, same name |
+| Jeffrey S. Vetter | DATE 4, FPL 1, ISCAS 2, SC (Supercomputing) 29, HPDC 11, WORKS 1, AI4S (MLHPC) 1, Co-HPC 1, Correctness 1, IA3 1, LLVM-HPC 3, MCHPC 1, ML with Graphs 1, P3HPC 4, PMBS 4, ProTools (ESPT, VPA) 1, RSDHA 4, ScalAH (ScalA) 2, WACCPD 4, XLOOP 1, DRBSD 1, VHPC 1, ICS 5, SFWQHPC 1, ISFPGA 2, MICRO (Microprogramming Workshop) 1, CARRV 1, PADS 1 | 80 | joined across conferences: dblp, same name |
 | Yarin Gal | CVPR 2, NeurIPS (NIPS) 43, Bayesian Deep Learning 11, Biosecurity Safeguards 1, CML4Impact 1, CogInterp 1, DDM 1, DistShift 1, GPSMDMS 1, Meta-Learning 1, MINT 1, ML4PS (DLPS) 3, ML Safety 3, MLSB 1, Offline RL 1, RegML 1, SafeGenAI 1, UniReps 1, WHY 1, XAI4Debugging 2, AI4Mat 1, Climate Change AI 1, DL4C 1, FPI 1, GenBio 1, LMRL 1, ML4AD (MLITS) 2, SPIGM 1 | 80 | joined across conferences: dblp |
 | Hengshuang Zhao | CVPR 48, NeurIPS (NIPS) 33, Good Video 2 | 80 | joined across conferences: dblp |
 | Rajesh K. Gupta | IWLS 1, DATE 31, DAC 24, ICCAD 9, ASP-DAC 5, FPL 1, SC (Supercomputing) 1, ICS 1, FMGALS 1, EVW 1, NeurIPS (NIPS) 1, Climate Change AI 1, ISFPGA 2, MICRO (Microprogramming Workshop) 2, CARRV 1 | 80 | joined across conferences: dblp, same name |
@@ -339,7 +340,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tao Xiang | CVPR 72, TRMTMCT 1, CVFAD 1, FGVC 1, NeurIPS (NIPS) 5 | 80 | joined across conferences: dblp |
 | Yehea I. Ismail | DAC 9, ICCAD 13, ASP-DAC 3, ISCAS 52, SC (Supercomputing) 1, 3D Integration 1, MICRO (Microprogramming Workshop) 1 | 80 | joined across conferences: dblp |
 | Dawn Song | DATE 1, CVPR 8, NeurIPS (NIPS) 51, Dataset Curation 1, DistShift 1, Efficient Reasoning 1, ImageNet PPF 2, Lock-LLM 2, ML Safety 1, MTI-LLM 2, NFFL 1, OWA 1, RegML 2, ResponsibleFM 3, Safe Agents 1, SafeGenAI 2, SEA 1, TSRML 1, Web3 ML 1, DL4C 1, MATH-AI 7, ML for Systems 1, CARRV 2, IWQoS 1 | 79 | joined across conferences: dblp |
-| Jeffrey S. Vetter | DATE 4, FPL 1, ISCAS 2, SC (Supercomputing) 29, HPDC 11, WORKS 1, AI4S (MLHPC) 1, Co-HPC 1, Correctness 1, IA3 1, LLVM-HPC 3, MCHPC 1, ML with Graphs 1, P3HPC 4, PMBS 4, ProTools (ESPT, VPA) 1, RSDHA 4, ScalAH (ScalA) 2, WACCPD 4, XLOOP 1, DRBSD 1, VHPC 1, ICS 5, SFWQHPC 1, ISFPGA 2, MICRO (Microprogramming Workshop) 1, CARRV 1 | 79 | joined across conferences: dblp, same name |
 | Doina Precup | CVPR 1, Biometrics 1, NeurIPS (NIPS) 52, AI4D3 1, AIDrugX 2, All Things Attention 1, BARL 4, Deep RL 3, FMDM 1, Gaze Meets ML 1, GLFrontiers 1, Offline RL 7, RWRL 2, SafeGenAI 1, SoLaR 1, System-2 Reasoning 1, FPI 1, GenBio 1, GenPlan 1, MATH-AI 1, ViGIL 1, WiML 3 | 79 | joined across conferences: dblp |
 | Bashir M. Al-Hashimi | DATE 47, DAC 1, ICCAD 1, ASP-DAC 3, ISCAS 25, DSD 1, VLSI-SoC (IFIP VLSI) 1, 3D Integration 1, Designing with Uncertainty 1, ISFPGA 1, PARMA-DITAM (PARMA) 1 | 79 | joined across conferences: dblp |
 | Alex Orailoglu | DATE 28, DAC 16, ICCAD 9, ASP-DAC 12, ISCAS 6, DSD 3, VLSI-SoC (IFIP VLSI) 3, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 2 | 79 | joined across conferences: dblp |
@@ -374,6 +374,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lothar Thiele | DATE 40, DAC 13, ICCAD 5, ASP-DAC 8, FPL 1, ISCAS 9, DSD 1, SAC 4, CVPR 1, NeurIPS (NIPS) 1 | 76 | joined across conferences: dblp |
 | Silvio Savarese | DAC 1, CVPR 53, NeurIPS (NIPS) 14, EcoRL 1, M3L 1, Offline RL 1, Safe Agents 1, SEA 2, ML4AD (MLITS) 2, TSALM 2 | 76 | joined across conferences: dblp |
 | Wei-Shi Zheng | CVPR 64, NeurIPS (NIPS) 13 | 76 | joined across conferences: dblp |
+| Prithviraj Banerjee | DATE 6, DAC 19, ICCAD 10, ASP-DAC 8, ISCAS 7, SC (Supercomputing) 3, ICS 12, CVPR 1, NTIRE 1, ISFPGA 6, MICRO (Microprogramming Workshop) 1, PADS 2 | 76 | joined across conferences: dblp |
 | Sung Ju Hwang | CVPR 12, NeurIPS (NIPS) 49, AFM 1, Deep RL 2, Meta-Learning 2, ML Safety 2, Offline RL 1, Red Teaming GenAI 1, SSL-TP 1, SyntheticData4ML 1, AI4Science 1, ALOE 1, DL4C 1, ML4AD (MLITS) 1 | 76 | joined across conferences: dblp |
 | Oliver Bringmann | DATE 48, DAC 5, ICCAD 2, ASP-DAC 10, DSD 10, SEAA 2, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 1, ACSOS (ICAC) 2, SASO 1, ESIIT 5, M-BED 1, MEDIAN 1, REES 5, NeurIPS (NIPS) 1, ARCS (Architektur von Rechensystemen) 1, Organic Computing Workshop 1 | 75 | joined across conferences: dblp, same name |
 | Max Welling | CVPR 5, NeurIPS (NIPS) 62, AIDrugX 1, Bayesian Deep Learning 5, DGMs Applications 1, ML4PS (DLPS) 3, MLSB 1, NeurReps 1, OOD Brains 1, SVRHM 1, SyntheticData4ML 1, WHY 1, AI4Mat 1, AI4Science 7, FM4Science 1, GenBio 1, ICBINB 1, MATH-AI 1 | 75 | joined across conferences: dblp |
@@ -399,14 +400,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Giacomo Indiveri | DATE 1, ISCAS 58, NeuComp 2, EVW 1, EventVision 1, NeurIPS (NIPS) 11, MLNCP 1, NeurReps 1 | 74 | joined across conferences: dblp |
 | Haoxing Ren | IWLS 1, DATE 9, DAC 28, ICCAD 26, ASP-DAC 9, SC (Supercomputing) 1, MATH-AI 1, NSF GenAI-HW 1 | 74 | joined across conferences: dblp, same name |
 | Cho-Jui Hsieh | SC (Supercomputing) 1, ICS 1, CVPR 7, NeurIPS (NIPS) 56, COML 1, DistShift 1, FL-NeurIPS 1, ML Safety 2, RegML 1, ResponsibleFM 1, SFLLM 1, AI4Science 1, FL@FM (SpicyFL) 1 | 74 | joined across conferences: dblp |
+| Chong-Min Kyung | DATE 4, DAC 10, ICCAD 6, ASP-DAC 16, ISCAS 26, VLSI-SoC (IFIP VLSI) 9, CVPR 2, PADS 1 | 74 | joined across conferences: dblp |
 | Gao Huang | CVPR 34, HuMoGen 1, NeurIPS (NIPS) 38, Offline RL 1 | 74 | joined across conferences: dblp |
 | Gim Hee Lee | CVPR 49, NeurIPS (NIPS) 25 | 74 | joined across conferences: dblp |
 | Gordon W. Roberts | ICCAD 1, ISCAS 73 | 74 | joined across conferences: dblp |
-| Prithviraj Banerjee | DATE 6, DAC 19, ICCAD 10, ASP-DAC 8, ISCAS 7, SC (Supercomputing) 3, ICS 12, CVPR 1, NTIRE 1, ISFPGA 6, MICRO (Microprogramming Workshop) 1 | 74 | joined across conferences: dblp |
 | Jacob A. Abraham | IWLS 4, DATE 13, DAC 21, ICCAD 16, ASP-DAC 11, FPL 2, ISCAS 6, SC (Supercomputing) 1, REES 1, ISFPGA 1 | 73 | joined across conferences: dblp, same name |
 | Yanwei Fu | CVPR 53, Biometrics 1, NTIRE 2, MULA 1, VL3 (LLID) 1, NeurIPS (NIPS) 17 | 73 | joined across conferences: dblp |
 | Yu Cao | DATE 10, DAC 16, ICCAD 17, ASP-DAC 11, FPL 4, ISCAS 7, CIM 1, CLVision 1, NeurIPS (NIPS) 1, ISFPGA 4, MICRO (Microprogramming Workshop) 1, HiPChips 1 | 73 | joined across conferences: dblp |
-| Chong-Min Kyung | DATE 4, DAC 10, ICCAD 6, ASP-DAC 16, ISCAS 26, VLSI-SoC (IFIP VLSI) 9, CVPR 2 | 73 | joined across conferences: dblp |
 | Gaetano Palumbo | ISCAS 72, DSD 1 | 73 | joined across conferences: dblp |
 | Lawrence Carin | CVPR 11, TCV 1, NeurIPS (NIPS) 60, WiML 1 | 73 | joined across conferences: dblp |
 | Tao Mei | ISCAS 4, CVPR 64, NeurIPS (NIPS) 5 | 73 | joined across conferences: dblp |
@@ -441,6 +441,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jieping Ye | DATE 1, ICCAD 1, CVPR 18, Beyond Patches 1, TMM-OpenWorld 1, NeurIPS (NIPS) 48 | 70 | joined across conferences: dblp |
 | Mingxuan Yuan | IWLS 7, DATE 7, DAC 16, ICCAD 11, ASP-DAC 4, ISCAS 1, SAC 1, NeurIPS (NIPS) 22, MICRO (Microprogramming Workshop) 1 | 70 | joined across conferences: dblp, same name |
 | Xiangyang Ji | ISCAS 6, CVPR 33, CCD 1, NTIRE 1, NeurIPS (NIPS) 27, DistShift 1, FL@FM (SpicyFL) 1 | 70 | joined across conferences: dblp |
+| Robert B. Ross | SC (Supercomputing) 35, HPDC 6, ROSS 2, WORKS 2, Frontiers in Generative AI 1, ISAV 1, PDSW (PDSW-DISCS) 12, PMBS 6, ProTools (ESPT, VPA) 2, IPDRM 2, PADS 11 | 69 | joined across conferences: dblp |
 | Aviral Kumar | CVPR 1, NeurIPS (NIPS) 27, ATTRIB 1, Deep RL 9, Efficient Reasoning 1, FMDM 7, GCRL 1, LAW 1, MLSB 2, MTI-LLM 2, Offline RL 6, Reliable ML 1, SEA 1, System-2 Reasoning 1, AI4Mat 1, ARLET 5, GenPlan 1, MATH-AI 3, ML for Systems 1, Robot Learning 3 | 69 | joined across conferences: dblp |
 | Bernd Steinbach | IWLS 2, IWSBP 45, RM 15, DAC 1, ISMVL 7, ULSIWS 4 | 69 | joined across conferences: same name |
 | Kate Saenko | CVPR 36, Deep Learning for Robotic Vision 1, NTIRE 1, ECV 1, Explainable AI 1, TCV 1, MAR 2, NeurIPS (NIPS) 22, AFM 2, DistShift 4, HEGM 1, ML4CD 1 | 69 | joined across conferences: dblp |
@@ -459,8 +460,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ying Nian Wu | CVPR 26, GMBV 1, NeurIPS (NIPS) 26, AFM 1, DGMs Applications 1, Meta-Learning 1, ML4PS (DLPS) 2, NeurReps 2, AI4Science 2, HiLL 1, MATH-AI 3, ML4AD (MLITS) 1, SPIGM 1, MICRO (Microprogramming Workshop) 1 | 69 | joined across conferences: dblp |
 | Satinder Singh | NeurIPS (NIPS) 63, Deep RL 8, FMDM 2, Meta-Learning 2, ALOE 1, GenPlan 1 | 68 | joined across conferences: dblp |
 | Görschwin Fey | IWLS 1, IWSBP 10, RM 2, DATE 14, DAC 3, ICCAD 3, ASP-DAC 5, ISMVL 8, ULSIWS 1, ISCAS 2, DSD 14, SEAA 1, VLSI-SoC (IFIP VLSI) 5, DUHDe 7 | 68 | joined across conferences: same name |
+| Mateo Valero | DATE 3, DAC 1, FPL 2, ISCAS 2, DSD 2, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 8, ICS 31, ISFPGA 1, MICRO (Microprogramming Workshop) 20, PACS 1, ARCS (Architektur von Rechensystemen) 2, PADS 1 | 68 | joined across conferences: dblp, initials |
 | Jordi Cortadella | IWLS 13, ARITH 1, DATE 16, DAC 15, ICCAD 17, ASP-DAC 3, ISCAS 1, DSD 3, SAC 1, REES 1, ISFPGA 2, ARCS (Architektur von Rechensystemen) 1 | 68 | joined across conferences: dblp, same name |
-| Mateo Valero | DATE 3, DAC 1, FPL 2, ISCAS 2, DSD 2, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 8, ICS 31, ISFPGA 1, MICRO (Microprogramming Workshop) 20, PACS 1, ARCS (Architektur von Rechensystemen) 2 | 68 | joined across conferences: dblp, initials |
 | Percy Liang | NeurIPS (NIPS) 54, DistShift 7, FMDM 1, HLDS 1, LAW 1, LLM Evaluation 1, PriML 1, R0-FoMo 1, RegML 2, TL4NLP 1, ICBINB 1, MATH-AI 1, ViGIL 1 | 68 | joined across conferences: dblp |
 | Sergio Bampi | DATE 10, DAC 3, ICCAD 3, FPL 5, ISCAS 31, DSD 1, VLSI-SoC (IFIP VLSI) 18, AxC 1 | 68 | joined across conferences: dblp |
 | Masanori Hashimoto | IWLS 2, DATE 10, DAC 4, ICCAD 12, ASP-DAC 34, FPL 4, ISCAS 5 | 68 | joined across conferences: dblp, same name |
@@ -481,6 +482,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yi-Zhe Song | CVPR 60, CVFAD 1, FGVC 1, OpenSUN3D 1, NeurIPS (NIPS) 5 | 68 | joined across conferences: dblp |
 | Zuxuan Wu | CVPR 40, NeurIPS (NIPS) 27, VLM4RWD 1 | 68 | joined across conferences: dblp |
 | Luciano Lavagno | IWLS 10, DATE 34, DAC 19, ICCAD 11, ASP-DAC 4, FPL 2, ISCAS 1, DSD 4, SCOPES 1, ISFPGA 1 | 67 | joined across conferences: dblp, same name |
+| Wentong Cai | HPDC 1, CLADE 1, CVPR 1, PADS 73 | 67 | joined across conferences: dblp |
 | Nati Srebro | NeurIPS (NIPS) 69, Deep RL 1, OPT 1 | 67 | joined across conferences: dblp |
 | Bing Li | DATE 29, DAC 15, ICCAD 15, ASP-DAC 7, ISCAS 2, NeurIPS (NIPS) 1 | 67 | joined across conferences: dblp |
 | Jianfei Cai | ISCAS 12, CVPR 44, NeurIPS (NIPS) 12, Global South in AI 1 | 67 | joined across conferences: dblp |
@@ -632,7 +634,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhaoxiang Zhang | CVPR 43, Visual Surveillance 1, NeurIPS (NIPS) 16 | 60 | joined across conferences: dblp |
 | Michael T. Niemier | DATE 46, DAC 9, ICCAD 14, ASP-DAC 4, FPL 1, ISCAS 4, MICRO (Microprogramming Workshop) 2, NoCArc 1 | 59 | joined across conferences: dblp |
 | Lionel Torres | DATE 28, DAC 3, FPL 24, ISCAS 5, DSD 2, VLSI-SoC (IFIP VLSI) 14, TRUDEVICE 1, ISFPGA 2, ARCS (Architektur von Rechensystemen) 1 | 59 | joined across conferences: dblp |
-| Robert B. Ross | SC (Supercomputing) 35, HPDC 6, ROSS 2, WORKS 2, Frontiers in Generative AI 1, ISAV 1, PDSW (PDSW-DISCS) 12, PMBS 6, ProTools (ESPT, VPA) 2, IPDRM 2 | 59 | joined across conferences: dblp |
+| Karsten Schwan | SC (Supercomputing) 8, HPDC 28, CLADE 2, VTDC 3, WORKS 2, ESPM2 1, PDSW (PDSW-DISCS) 1, IPDRM 1, ACSOS (ICAC) 22, MBDS 1, SelfMan 1, SASO 1, SCOPES 1, ARCS (Architektur von Rechensystemen) 4, IWQoS 1, PADS 2 | 59 | joined across conferences: dblp |
 | Zoubin Ghahramani | CVPR 3, NeurIPS (NIPS) 60, Bayesian Deep Learning 5, MLINI 1 | 59 | joined across conferences: dblp |
 | Trevor N. Mudge | IWLS 1, DATE 5, DAC 14, ICCAD 7, ASP-DAC 1, ISCAS 5, DSD 1, SC (Supercomputing) 1, ACSOS (ICAC) 1, ICS 6, MICRO (Microprogramming Workshop) 24, CBP 2 | 59 | joined across conferences: dblp, same name |
 | Dhruv Batra | CVPR 40, Internet Vision 1, Deep Learning for Robotic Vision 1, NeurIPS (NIPS) 19, EcoRL 1, ALOE 1, ViGIL 2 | 59 | joined across conferences: dblp |
@@ -656,6 +658,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bronis R. de Supinski | SC (Supercomputing) 45, HPDC 4, ROSS 1, REX-IO 1, E2SC 1, ProTools (ESPT, VPA) 1, WACCPD 1, WOLFHPC 1, ICS 22 | 58 | joined across conferences: dblp |
 | Olivier Sentieys | ARITH 1, DATE 25, DAC 4, ICCAD 5, FPL 4, ISMVL 1, ISCAS 11, DSD 5, VLSI-SoC (IFIP VLSI) 1, OPTICS 3, SCOPES 1, AxC 2, ECV 1, ISFPGA 1, ARCS (Architektur von Rechensystemen) 1, WUPS 5 | 58 | joined across conferences: dblp |
 | Yale N. Patt | DSD 1, VLSI-SoC (IFIP VLSI) 2, HPDC 1, ICS 7, MICRO (Microprogramming Workshop) 57, CBP 2, ARCS (Architektur von Rechensystemen) 1 | 58 | joined across conferences: dblp |
+| Laxmikant V. Kalé | SC (Supercomputing) 29, HPDC 5, FlexScience (ScienceCloud) 1, ROSS 3, CANOPIE-HPC 1, E2SC 1, ESPM2 5, ExaMPI 1, IA3 2, ProTools (ESPT, VPA) 1, WOLFHPC 1, IPDRM 1, FederatedClouds 1, ICS 8, PADS 5 | 58 | joined across conferences: dblp |
 | Quoc V. Le | CVPR 16, ECV 1, NeurIPS (NIPS) 41, Language Gamification 1, Meta-Learning 1, SAS 1, SSL-TP 3 | 58 | joined across conferences: dblp |
 | Naehyuck Chang | DATE 18, DAC 14, ICCAD 14, ASP-DAC 14, VLSI-SoC (IFIP VLSI) 1 | 58 | joined across conferences: dblp |
 | Jae-sun Seo | IWLS 1, DATE 9, DAC 4, ICCAD 9, ASP-DAC 6, FPL 5, ISCAS 11, VLSI-SoC (IFIP VLSI) 2, CIM 1, CVPR 2, CLVision 1, NeurIPS (NIPS) 3, ISFPGA 3, MICRO (Microprogramming Workshop) 3 | 58 | joined across conferences: dblp, same name |
@@ -668,7 +671,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sherief Reda | IWLS 1, DATE 16, DAC 14, ICCAD 8, ASP-DAC 6, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 2, ACSOS (ICAC) 1, AxC 1, CVPR 2, ECV 1, ISFPGA 2, MICRO (Microprogramming Workshop) 1 | 58 | joined across conferences: dblp, same name |
 | Stefan Roth | CVPR 45, Ground Truth 1, ECV 1, SyntaGen 1, AIS 1, MIV (HOW) 1, NeurIPS (NIPS) 8 | 58 | joined across conferences: dblp |
 | Manish Parashar | SC (Supercomputing) 19, HPDC 22, BigSystem 2, CLADE 4, DIDC (DADC) 2, FlexScience (ScienceCloud) 2, UPGRADE-CN 1, ROSS 1, WORKS 3, ESPM2 2, ISAV 1, NDM 1, PDSW (PDSW-DISCS) 1, UrgentHPC 1, WHPCF 1, Interactive HPC (Interactive and Urgent HPC) 1, ACSOS (ICAC) 13, GMAC 2, SOAR 1, ICS 1, SASO 3, DDDAS 1 | 57 | joined across conferences: dblp |
-| Karsten Schwan | SC (Supercomputing) 8, HPDC 28, CLADE 2, VTDC 3, WORKS 2, ESPM2 1, PDSW (PDSW-DISCS) 1, IPDRM 1, ACSOS (ICAC) 22, MBDS 1, SelfMan 1, SASO 1, SCOPES 1, ARCS (Architektur von Rechensystemen) 4, IWQoS 1 | 57 | joined across conferences: dblp |
+| Ewa Deelman | SAC 1, SC (Supercomputing) 14, HPDC 7, CLADE 1, FlexScience (ScienceCloud) 2, P-RECS 2, WORKS 27, INDIS 3, NDM 1, PMBS 1, ICS 1, DDDAS 1, PADS 3 | 57 | joined across conferences: dblp |
 | Scott Klasky | SC (Supercomputing) 29, HPDC 12, CLADE 2, DIDC (DADC) 1, WORKS 4, REX-IO 1, AI4S (MLHPC) 1, ESPM2 1, ISAV 3, PDSW (PDSW-DISCS) 1, PMBS 1, UrgentHPC 1, DRBSD 4, IPDRM 1, WoNDP 1 | 57 | joined across conferences: dblp |
 | Arthur Gretton | NeurIPS (NIPS) 55, Causal Sequential 1, CRL 2, M3L 1, MLECON 1, Your Model is Wrong 1, ICBINB 1 | 57 | joined across conferences: dblp |
 | Hugo De Man | IWLS 4, DATE 11, DAC 19, ICCAD 9, ASP-DAC 1, FPL 3, ISCAS 11, DSD 1, VLSI-SoC (IFIP VLSI) 1, MICRO (Microprogramming Workshop) 1, PACS 1 | 57 | joined across conferences: dblp, same name |
@@ -737,9 +740,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yasuyuki Matsushita | CVPR 54, NeurIPS (NIPS) 1 | 55 | joined across conferences: dblp |
 | Satoshi Matsuoka | ASP-DAC 1, FPL 1, SC (Supercomputing) 38, HPDC 10, DIDC (DADC) 1, VTDC 1, FTXS 1, AI4S (MLHPC) 1, LLVM-HPC 1, PMBS 1, PyHPC 2, WACCPD 1, ICS 9, CVPR 1, NeurIPS (NIPS) 2, ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 54 | joined across conferences: dblp |
 | Hans-Joachim Wunderlich | DATE 32, DAC 9, ICCAD 6, ASP-DAC 2, FPL 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1, Dependable GPU Computing 1, eSLM 3, AxC 4, SDD 1, VERFE 1 | 54 | joined across conferences: dblp |
-| Ewa Deelman | SAC 1, SC (Supercomputing) 14, HPDC 7, CLADE 1, FlexScience (ScienceCloud) 2, P-RECS 2, WORKS 27, INDIS 3, NDM 1, PMBS 1, ICS 1, DDDAS 1 | 54 | joined across conferences: dblp |
 | Yuandong Tian | CVPR 13, NeurIPS (NIPS) 24, AFM 2, Efficient Reasoning 4, FITML 2, FMDM 1, M3L 2, Offline RL 1, OPT 3, SSL-TP 2, ARLET 1, Compositional Learning 1, MATH-AI 2, ML for Systems 2, RL4RealLife 1 | 54 | joined across conferences: dblp |
-| Laxmikant V. Kalé | SC (Supercomputing) 29, HPDC 5, FlexScience (ScienceCloud) 1, ROSS 3, CANOPIE-HPC 1, E2SC 1, ESPM2 5, ExaMPI 1, IA3 2, ProTools (ESPT, VPA) 1, WOLFHPC 1, IPDRM 1, FederatedClouds 1, ICS 8 | 54 | joined across conferences: dblp |
 | Shinobu Nagayama | IWLS 2, IWSBP 1, RM 4, ASP-DAC 3, FPL 3, ISMVL 31, ULSIWS 10, DSD 6 | 54 | joined across conferences: same name |
 | Caiwen Ding | DATE 5, DAC 11, ICCAD 12, ASP-DAC 4, ISCAS 2, SC (Supercomputing) 4, ICS 3, CVPR 3, NeurIPS (NIPS) 5, Med-NeurIPS 1, ISFPGA 7, MICRO (Microprogramming Workshop) 2 | 54 | joined across conferences: dblp |
 | Sander Stuijk | DATE 19, DAC 6, ASP-DAC 2, FPL 3, ISCAS 1, DSD 16, SAC 1, PPES 1, SCOPES 6, CVPM 1, NeurIPS (NIPS) 1, ISFPGA 1 | 54 | joined across conferences: dblp |
@@ -901,6 +902,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ilia Polian | DATE 32, DAC 1, ICCAD 4, ASP-DAC 3, ISMVL 1, ISCAS 2, DSD 3, VLSI-SoC (IFIP VLSI) 3, NanoSec 11, Sustainability in Security 2, TRUDEVICE 9, AxC 2, Many-Cores Workshop 1 | 49 | joined across conferences: dblp |
 | Antonino Tumeo | DATE 9, DAC 4, ICCAD 9, ASP-DAC 7, FPL 3, SC (Supercomputing) 6, HiPCNA-PG 1, IA3 2, PDSW (PDSW-DISCS) 1, PMBS 1, IPDRM 2, ICS 5, NextAccel 1, Ramulator & DRAM Bender 1, OSDA 1, ISFPGA 3, MICRO (Microprogramming Workshop) 2, EmergingBench 2, SPICE 2, WoNDP 1, FastPath 1, ARCS (Architektur von Rechensystemen) 2, PARMA-DITAM (PARMA) 1 | 49 | joined across conferences: dblp |
 | Diana Göhringer | DATE 12, FPL 29, ISCAS 2, DSD 14, VLSI-SoC (IFIP VLSI) 2, HIS 1, ISFPGA 1, NoCArc 3, ARCS (Architektur von Rechensystemen) 1, PARMA-DITAM (PARMA) 2 | 49 | joined across conferences: dblp |
+| Richard Fujimoto | ISCAS 1, HPDC 1, PADS 56 | 49 | joined across conferences: dblp, initials |
 | Frank Hannig | DATE 9, DAC 2, ICCAD 2, ASP-DAC 1, FPL 7, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 1, WOLFHPC 2, HIS 2, 3PMCES 1, SCOPES 10, NeurIPS (NIPS) 1, ML and Compression 1, ARCS (Architektur von Rechensystemen) 9, MOMAC 1, PASA 1 | 49 | joined across conferences: dblp |
 | Wei Wang | IWLS 2, DATE 3, ISCAS 5, SAC 5, HPDC 1, CVPR 10, NTIRE 2, AI City 1, CEFRL 1, OmniCV 3, NeurIPS (NIPS) 14, ML4PS (DLPS) 1, MLSB 1, NPGML 1, Climate Change AI 1, MATH-AI 1, SPIGM 1, IWQoS 1 | 49 | joined across conferences: dblp, same name |
 | Gagan Agrawal | SC (Supercomputing) 19, HPDC 9, DIDC (DADC) 1, PDSW (PDSW-DISCS) 1, ACSOS (ICAC) 2, ICS 19, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 49 | joined across conferences: dblp |
@@ -922,6 +924,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xueqing Li | DATE 11, DAC 13, ICCAD 7, ASP-DAC 6, ISCAS 10, VLSI-SoC (IFIP VLSI) 2, MICRO (Microprogramming Workshop) 1 | 49 | joined across conferences: dblp |
 | Yulan Guo | CVPR 37, Large Scale 3D Data 1, NTIRE 9, NeurIPS (NIPS) 2, IWQoS 1 | 49 | joined across conferences: dblp |
 | Zhonghai Lu | DATE 17, DAC 2, ICCAD 2, ASP-DAC 5, FPL 2, ISCAS 9, DSD 9, VLSI-SoC (IFIP VLSI) 1, NoCArc 3 | 49 | joined across conferences: dblp |
+| Alois C. Knoll | DATE 9, DAC 3, ASP-DAC 2, ISCAS 2, DSD 2, SAC 1, REES 1, CVPR 5, SAIAD 3, DriveX 1, NeurIPS (NIPS) 4, PADS 16 | 49 | joined across conferences: dblp |
 | Arjuna Madanayake | ARITH 2, ISCAS 47 | 49 | joined across conferences: dblp |
 | Bo Du | CVPR 25, NeurIPS (NIPS) 24 | 49 | joined across conferences: dblp |
 | Cheng Deng | CVPR 37, NeurIPS (NIPS) 12 | 49 | joined across conferences: dblp |
@@ -982,9 +985,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qing Wu | DATE 4, DAC 14, ICCAD 7, ASP-DAC 9, ISCAS 13, NeuComp 1 | 48 | joined across conferences: dblp |
 | Shu-Tao Xia | DAC 1, CVPR 23, NTIRE 1, NeurIPS (NIPS) 19, ML Safety 1, IWQoS 3 | 48 | joined across conferences: dblp |
 | Vineeth N. Balasubramanian | CVPR 16, PBVS (OTCBVS) 1, Biometrics 1, OLCV 1, CVsports 2, MULA 1, CLVision 1, VL3 (LLID) 1, CiV 1, L3D-IVU 1, XAI4CV 1, AIMS 1, NeurIPS (NIPS) 10, AFM 1, CaLM 2, CML4Impact 1, GenProCC 1, Pre-registration 2, UniReps 2, ML4AD (MLITS) 1 | 48 | joined across conferences: dblp |
+| Wei Li | DATE 1, ISCAS 9, SAC 1, CVPR 13, VOCVALC 1, NTIRE 2, VAND 1, NeurIPS (NIPS) 15, UniReps 1, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 1, IWQoS 1, PADS 1 | 48 | joined across conferences: dblp |
 | Yizhou Wang | ISCAS 1, CVPR 29, DeepVision 1, AI City 1, MULA 1, NeurIPS (NIPS) 14, OWA 1 | 48 | joined across conferences: dblp |
 | Yujiu Yang | CVPR 21, NTIRE 5, NeurIPS (NIPS) 20, DL and Inverse Problems 1, ALOE 1 | 48 | joined across conferences: dblp |
-| Jeremy Pitt | SAC 2, ACSOS (ICAC) 9, SaSSO 3, SISSY 3, eCAS 5, SASO 24, SASO^ST (SocioAware) 9, AWARE (AWARENESS) 5, TOAST 2, FoCAS 3 | 47 | joined across conferences: dblp |
+| Jeremy Pitt | SAC 2, ACSOS (ICAC) 9, SaSSO 3, SISSY 3, eCAS 5, SASO 24, SASO^ST (SocioAware) 9, AWARE (AWARENESS) 5, TOAST 2, FoCAS 3, PADS 1 | 47 | joined across conferences: dblp |
 | Ayse K. Coskun | DATE 31, DAC 3, ICCAD 7, ASP-DAC 4, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 4, SC (Supercomputing) 1, AI4Sys 1, ESHPS 1, ICS 1, OPTICS 1, 3D Integration 1, MICRO (Microprogramming Workshop) 2 | 47 | joined across conferences: dblp |
 | Elias Bareinboim | CVPR 1, NeurIPS (NIPS) 47, CaLM 2, CDML 1, Causal Sequential 1, EWM 1, WHY 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 47 | joined across conferences: dblp |
 | David Brooks | DATE 7, DAC 10, ICCAD 5, ASP-DAC 1, FPL 1, ISCAS 2, ProTools (ESPT, VPA) 1, ICS 1, NeurIPS (NIPS) 2, MICRO (Microprogramming Workshop) 19, DOSSA 1, PACS 3 | 47 | joined across conferences: dblp |
@@ -992,6 +996,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Carl Sechen | IWLS 5, DATE 12, DAC 12, ICCAD 16, ISCAS 6, ISFPGA 1 | 47 | joined across conferences: dblp, same name |
 | David Novo | IWLS 3, DATE 24, DAC 4, ICCAD 3, ASP-DAC 1, FPL 5, DSD 1, VLSI-SoC (IFIP VLSI) 2, SLOHA 1, AxC 1, ISFPGA 4, MICRO (Microprogramming Workshop) 2, ARCS (Architektur von Rechensystemen) 1 | 47 | joined across conferences: dblp, same name |
 | Juan Carlos Niebles | CVPR 33, VCL-ViSU 1, Precognition 1, HVU 1, EDGE 1, MAR 1, NeurIPS (NIPS) 12, ML4AD (MLITS) 2 | 47 | joined across conferences: dblp |
+| Michael E. Papka | SC (Supercomputing) 24, HPDC 9, CLADE 1, AI4S (MLHPC) 1, HUST 1, ISAV 6, PMBS 1, ProTools (ESPT, VPA) 2, UltraVis 2, XLOOP 1, ICS 2, NeurIPS (NIPS) 1, PADS 1 | 47 | joined across conferences: dblp, same name |
 | Zachary C. Lipton | CVPR 1, Tensor Methods 1, NeurIPS (NIPS) 26, AFM 1, Consequential Decisions 1, CML4Impact 1, DistShift 2, GenAI4Health 2, HAMLETS 1, HEGM 2, Instruction 1, M3L 1, Med-NeurIPS 1, MLECON 1, ML Safety 1, Red Teaming GenAI 2, Reliable ML 1, SafeGenAI 1, TL4NLP 1, HOO 1, ICBINB 1, WiML 2 | 47 | joined across conferences: dblp |
 | Niao He | NeurIPS (NIPS) 36, COML 1, DynaFront 3, OPT 9, FL@FM (SpicyFL) 1 | 47 | joined across conferences: dblp |
 | Ahmad-Reza Sadeghi | DATE 11, DAC 28, ICCAD 6, ASP-DAC 1, FPL 1, SAC 1, VLSI-SoC (IFIP VLSI) 1 | 47 | joined across conferences: dblp |
@@ -1001,6 +1006,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hyuk-Jae Lee | DATE 4, DAC 4, ISCAS 31, ICS 2, SCOPES 1, CVPR 1, NeurIPS (NIPS) 3, MICRO (Microprogramming Workshop) 1, MOA 1 | 47 | joined across conferences: dblp, same name |
 | Jianmin Wang | SAC 4, SC (Supercomputing) 1, CVPR 19, NeurIPS (NIPS) 24 | 47 | joined across conferences: dblp |
 | Peter L. Bartlett | ISCAS 1, NeurIPS (NIPS) 46, R0-FoMo 1 | 47 | joined across conferences: dblp |
+| Xian-He Sun | DATE 1, DAC 1, ICCAD 1, SC (Supercomputing) 16, HPDC 7, REX-IO 2, MCHPC 2, PDSW (PDSW-DISCS) 8, ScalAH (ScalA) 1, ICS 7, MICRO (Microprogramming Workshop) 1, PADS 1 | 47 | joined across conferences: dblp |
 | Alex C. Kot | ISCAS 19, CVPR 21, Precognition 1, NeurIPS (NIPS) 5, DistShift 1 | 47 | joined across conferences: dblp |
 | André van Schaik | ISCAS 41, EventVision 1, NeurIPS (NIPS) 5 | 47 | joined across conferences: dblp |
 | Bir Bhanu | CVPR 17, PBVS (OTCBVS) 4, Biometrics 9, AMFG 1, MMBIA 1, LCVPR 3, Event Mining 1, A3DISS 1, 3D Information from Video 1, CVsports 3, Automatic Traffic Surveillance 1, FGAHI 1, AI4Space 1, ABAW 3 | 47 | joined across conferences: dblp |
@@ -1012,19 +1018,18 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ping Li | CVPR 3, NeurIPS (NIPS) 44 | 47 | joined across conferences: dblp |
 | Santiago Celma | ISCAS 43, VLSI-SoC (IFIP VLSI) 4 | 47 | joined across conferences: dblp |
 | Sorin Dan Cotofana | ARITH 1, DATE 10, FPL 3, ISCAS 22, DSD 4, SEAA 1, VLSI-SoC (IFIP VLSI) 3, 3D Integration 1, SCOPES 1, NoCArc 1 | 47 | joined across conferences: dblp |
-| Wei Li | DATE 1, ISCAS 9, SAC 1, CVPR 13, VOCVALC 1, NTIRE 2, VAND 1, NeurIPS (NIPS) 15, UniReps 1, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 1, IWQoS 1 | 47 | joined across conferences: dblp |
 | Weiming Hu | CVPR 34, 3D Information from Video 1, VOCVALC 1, NTIRE 2, Anti-UAV 1, NeurIPS (NIPS) 8 | 47 | joined across conferences: dblp |
 | William Kenneth Jenkins | ARITH 1, ISCAS 45, CVPR 1 | 47 | joined across conferences: dblp |
 | Xiatian Zhu | CVPR 25, FGVC 1, NeurIPS (NIPS) 18, Audio Imagination 1, Climate Change AI 2 | 47 | joined across conferences: dblp |
 | Xin Yu | CVPR 28, AI City 1, ABAW 3, NeurIPS (NIPS) 15 | 47 | joined across conferences: dblp |
 | Luís Miguel Silveira | DATE 27, DAC 9, ICCAD 9, ASP-DAC 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 10 | 46 | joined across conferences: dblp |
+| Christopher D. Carothers | SC (Supercomputing) 2, ROSS 2, IA3 1, PMBS 6, ScalAH (ScalA) 2, Interactive HPC (Interactive and Urgent HPC) 1, ICS 1, PADS 42 | 46 | joined across conferences: dblp |
 | Phillip Isola | CVPR 16, CCD 1, CV4Metaverse 1, NeurIPS (NIPS) 29, LAW 1, NeurReps 1, SSL-TP 1, SVRHM 1, TSRML 1, UniReps 2, New in ML 1 | 46 | joined across conferences: dblp |
 | Christos-Savvas Bouganis | DATE 13, ASP-DAC 2, FPL 29, ISCAS 1, DSD 2, CVPR 1, ECV 1, AFM 1, ISFPGA 3, Spatial ML 1 | 46 | joined across conferences: dblp |
 | Paul Chow | FPL 21, ISCAS 1, HPRCTA 1, ICS 1, ISFPGA 28, Spatial ML 1, MICRO (Microprogramming Workshop) 1 | 46 | joined across conferences: dblp |
 | Sudeep Pasricha | DATE 22, DAC 13, ICCAD 3, ASP-DAC 10, DSD 1, 3D Integration 1, MICRO (Microprogramming Workshop) 1, NoCArc 2 | 46 | joined across conferences: dblp |
 | Devesh Tiwari | DATE 3, DAC 2, ICCAD 1, SC (Supercomputing) 29, HPDC 6, HiPS 1, CANOPIE-HPC 1, SuperCompCloud 1, Interactive HPC (Interactive and Urgent HPC) 1, SuperCheck 1, ACSOS (ICAC) 3, ICS 1, MICRO (Microprogramming Workshop) 2 | 46 | joined across conferences: dblp |
 | Scott A. Mahlke | DAC 3, ICCAD 1, ISCAS 1, SC (Supercomputing) 2, ICS 2, MICRO (Microprogramming Workshop) 41, WAR 1, WNTC 1 | 46 | joined across conferences: dblp |
-| Michael E. Papka | SC (Supercomputing) 24, HPDC 9, CLADE 1, AI4S (MLHPC) 1, HUST 1, ISAV 6, PMBS 1, ProTools (ESPT, VPA) 2, UltraVis 2, XLOOP 1, ICS 2, NeurIPS (NIPS) 1 | 46 | joined across conferences: dblp, same name |
 | Yingyan Lin | DAC 9, ICCAD 8, FPL 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 1, CVPR 5, NeurIPS (NIPS) 13, ISFPGA 1, MICRO (Microprogramming Workshop) 7, NSF GenAI-HW 1, SAGE 1 | 46 | joined across conferences: dblp |
 | Peter Zipf | ARITH 3, DATE 1, ASP-DAC 1, FPL 31, ISCAS 6, VLSI-SoC (IFIP VLSI) 3, ACSOS (ICAC) 1, ISFPGA 2, DRS 1 | 46 | joined across conferences: dblp |
 | Zsolt Kira | CVPR 21, CLVision 1, MMFM 1, eLVM 1, NeurIPS (NIPS) 15, DistShift 2, EcoRL 1, MTI-LLM 1, R0-FoMo 1, Continual FoMo 1, Vision Transformers 1, ALOE 1, AMHN 1, FL@FM (SpicyFL) 1 | 46 | joined across conferences: dblp |
@@ -1040,7 +1045,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jong Chul Ye | CVPR 22, NTIRE 3, NeurIPS (NIPS) 17, Diffusion Models 2, ML4PS (DLPS) 2, Score-Based Methods 1 | 46 | joined across conferences: dblp |
 | Robert P. Dick | DATE 17, DAC 7, ICCAD 9, ASP-DAC 4, ACSOS (ICAC) 1, ECV 1, NeurIPS (NIPS) 4, NeurReps 1, R0-FoMo 2, MICRO (Microprogramming Workshop) 1 | 46 | joined across conferences: dblp |
 | Taiji Suzuki | NeurIPS (NIPS) 40, FITML 1, M3L 5, OPT 1 | 46 | joined across conferences: dblp |
-| Xian-He Sun | DATE 1, DAC 1, ICCAD 1, SC (Supercomputing) 16, HPDC 7, REX-IO 2, MCHPC 2, PDSW (PDSW-DISCS) 8, ScalAH (ScalA) 1, ICS 7, MICRO (Microprogramming Workshop) 1 | 46 | joined across conferences: dblp |
 | Alejandro Linares-Barranco | FPL 1, ISCAS 42, EventVision 1, NeurIPS (NIPS) 2 | 46 | joined across conferences: dblp |
 | Bo Dai | CVPR 1, NeurIPS (NIPS) 39, CRL 1, Deep RL 1, FMDM 1, LAW 1, NeurReps 1, Reliable ML 1 | 46 | joined across conferences: dblp |
 | Bodo Rosenhahn | CVPR 23, EVW 1, Feature Detectors 1, CVsports 1, Vision Meets Cognition 2, MSF 1, BMTT (MOTChallenge) 2, WAD 1, Joint Detection, Tracking and Prediction 1, ECV 1, VBSD 1, MULA 3, DataCV (VDU) 1, VAND 2, XAI4CV 1, NeurIPS (NIPS) 2, TEA 1, TSRML 1 | 46 | joined across conferences: dblp |
@@ -1067,9 +1071,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yoichi Sato | CVPR 38, PROCAMS 3, EgoVis (EPIC, Egocentric Vision) 2, GAZE 1, NeurIPS (NIPS) 2 | 46 | joined across conferences: dblp |
 | Ada Diaconescu | ACSOS (ICAC) 20, SaSSO 2, SISSY 24, SASO 14, SASO^ST (SocioAware) 3, FoCAS 1, CauScien 1, LIFELIKE (SAOS) 2 | 45 | joined across conferences: dblp |
 | Koen Bertels | DATE 32, DAC 1, ICCAD 1, ASP-DAC 1, FPL 15, ISCAS 2, DSD 1, SELFMAN 2, ISFPGA 2, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 4 | 45 | joined across conferences: dblp |
+| Todd Gamblin | SC (Supercomputing) 39, CANOPIE-HPC 1, HPCTESTS 1, HUST 2, P3HPC 1, ProTools (ESPT, VPA) 5, WACCPD 1, WOLFHPC 1, ICS 7, PADS 1 | 45 | joined across conferences: dblp |
 | Fadi J. Kurdahi | DATE 19, DAC 7, ICCAD 5, ASP-DAC 6, FPL 2, ISCAS 7, DSD 2, VLSI-SoC (IFIP VLSI) 3, RES4ANT 1, MEDIAN 1, PROCAMS 1, MICRO (Microprogramming Workshop) 1 | 45 | joined across conferences: dblp |
 | Christian Haubelt | DATE 29, DAC 5, ICCAD 1, ASP-DAC 5, FPL 2, ISCAS 1, ESIIT 2, SCOPES 1, ISFPGA 1, ARCS (Architektur von Rechensystemen) 6, MOMAC 1 | 45 | joined across conferences: dblp |
 | Peter A. Dinda | DATE 2, SC (Supercomputing) 7, HPDC 28, VTDC 2, ROSS 2, ExaMPI 1, ACSOS (ICAC) 9, MICRO (Microprogramming Workshop) 1 | 45 | joined across conferences: dblp |
+| Andreas Gerstlauer | ARITH 1, DATE 18, DAC 6, ICCAD 4, ASP-DAC 12, ISCAS 1, VLSI-SoC (IFIP VLSI) 2, ICS 1, SCOPES 1, AxC 1, ISFPGA 1, HASP 1, PADS 2 | 45 | joined across conferences: dblp |
 | Geoffrey C. Fox | SC (Supercomputing) 17, HPDC 17, BigSystem 1, CLADE 1, ECMLS 2, MapReduce 1, AI4S (MLHPC) 2, PyHPC 1, XLOOP 1, ACSOS (ICAC) 2, FederatedClouds 1, ICS 2, NeurIPS (NIPS) 2, ML4PS (DLPS) 1 | 45 | joined across conferences: dblp |
 | Joel S. Emer | DAC 2, ICCAD 3, FPL 3, ISCAS 1, SC (Supercomputing) 1, ICS 1, ISFPGA 5, MICRO (Microprogramming Workshop) 28, CWIDCA (CWWMCA) 2, SPICE 2, HASP 1, DOSSA 1 | 45 | joined across conferences: dblp |
 | Stuart Russell | NeurIPS (NIPS) 33, Behavioral ML 1, Broader Impacts 1, Deep RL 2, FMDM 1, Instruction 1, M3L 1, ML Safety 1, NeurReps 1, PERLS 3, R0-FoMo 1, System-2 Reasoning 1, FPI 1, GenPlan 1, SPIGM 1 | 45 | joined across conferences: dblp |
@@ -1106,7 +1112,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiangtai Li | CVPR 26, NTIRE 1, NeurIPS (NIPS) 18 | 45 | joined across conferences: dblp |
 | Ya Zhang | CVPR 26, CVMB 1, NTIRE 1, L3D-IVU 1, NeurIPS (NIPS) 15, Efficient Reasoning 1 | 45 | joined across conferences: dblp |
 | Yu Zhang | ARITH 1, DAC 1, ICCAD 2, FPL 4, ISCAS 7, SAC 1, VLSI-SoC (IFIP VLSI) 1, VHPC 2, ICS 1, CVPR 11, NTIRE 2, WAD 1, NeurIPS (NIPS) 8, ML4PS (DLPS) 1, AI4Mat 1, ISFPGA 1 | 45 | joined across conferences: dblp, same name |
-| Todd Gamblin | SC (Supercomputing) 39, CANOPIE-HPC 1, HPCTESTS 1, HUST 2, P3HPC 1, ProTools (ESPT, VPA) 5, WACCPD 1, WOLFHPC 1, ICS 7 | 44 | joined across conferences: dblp |
 | Rose Yu | NeurIPS (NIPS) 21, AIDrugX 1, CML4Impact 1, CRL 1, D3S3 1, Diffusion Models 1, DLDE 1, GPSMDMS 2, ML4Eng 1, ML4PS (DLPS) 4, MLSB 1, NeurReps 3, Inductive Biases 1, QTNML 1, SEA 1, SFLLM 1, UniReps 2, AI for Earth Sciences 1, AI4Science 1, Climate Change AI 1, MATH-AI 1, ML4AD (MLITS) 2, SciForDL 1, TS4H 1, WiML 2 | 44 | joined across conferences: dblp |
 | Adrian Weller | CVPR 2, NeurIPS (NIPS) 31, Behavioral ML 1, HCAI 1, LAW 2, LLM Evaluation 1, Med-NeurIPS 1, PriML 4, System-2 Reasoning 1, XAIA 2, AI4Science 1, HiLL 1, MATH-AI 3, SPIGM 1, WiML 1 | 44 | joined across conferences: dblp |
 | Stamatis Vassiliadis | ARITH 1, DATE 10, FPL 11, ISCAS 3, DSD 9, SEAA 3, SAC 3, VLSI-SoC (IFIP VLSI) 2, SC (Supercomputing) 1, ISFPGA 2, MICRO (Microprogramming Workshop) 5 | 44 | joined across conferences: dblp |
@@ -1149,7 +1154,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Davide Bertozzi | DATE 31, DAC 1, ICCAD 3, ASP-DAC 2, ISCAS 2, DSD 2, VLSI-SoC (IFIP VLSI) 5, OPTICS 8, NoCArc 5 | 43 | joined across conferences: dblp |
 | Patrick Schaumont | IWLS 1, DATE 25, DAC 13, ASP-DAC 2, FPL 6, ISCAS 1, DSD 1, ISFPGA 1, HASP 2, CARRV 1 | 43 | joined across conferences: dblp, same name |
 | Lars Bauer | DATE 26, DAC 9, ICCAD 7, ASP-DAC 2, FPL 2, SASO 1, ISFPGA 2, ARCS (Architektur von Rechensystemen) 1 | 43 | joined across conferences: dblp |
-| Andreas Gerstlauer | ARITH 1, DATE 18, DAC 6, ICCAD 4, ASP-DAC 12, ISCAS 1, VLSI-SoC (IFIP VLSI) 2, ICS 1, SCOPES 1, AxC 1, ISFPGA 1, HASP 1 | 43 | joined across conferences: dblp |
+| Abhinav Bhatele | SC (Supercomputing) 26, HPDC 2, PMBS 1, ProTools (ESPT, VPA) 4, ICS 8, NeurIPS (NIPS) 5, MATH-AI 1, PADS 1 | 43 | joined across conferences: dblp |
 | Christian Müller-Schloer | DATE 1, ACSOS (ICAC) 4, ESOS 1, SISSY 6, SASO 9, TSOS 3, SASO^ST (SocioAware) 4, AWARE (AWARENESS) 1, ARCS (Architektur von Rechensystemen) 13, LIFELIKE (SAOS) 6 | 43 | joined across conferences: dblp |
 | Ramesh Raskar | CVPR 30, PBVS (OTCBVS) 1, PROCAMS 2, V4HCI (CVPRHCI, RTV4HCI) 1, Internet Vision 1, VSM 1, EarthVision 3, VOCVALC 1, FedVision 1, NeurIPS (NIPS) 3, INTERPOLATE 1, MASEC 1, Web3 ML 1, ALOE 1 | 43 | joined across conferences: dblp |
 | Cong Hao | IWLS 1, ARITH 2, DATE 3, DAC 10, ICCAD 6, ASP-DAC 4, FPL 4, ICS 1, NeurIPS (NIPS) 5, ISFPGA 3, DS-FPGA 1, MICRO (Microprogramming Workshop) 2, NSF GenAI-HW 1, WDDSA 2, DOSSA 2 | 43 | joined across conferences: same name |
@@ -1204,7 +1209,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ahmed Hemani | IWSBP 1, DATE 10, DAC 4, ICCAD 1, ASP-DAC 3, FPL 2, ISCAS 3, DSD 19, VLSI-SoC (IFIP VLSI) 1, Emerging Memory Solutions 3, PARMA-DITAM (PARMA) 1 | 42 | joined across conferences: dblp, same name |
 | Andrew A. Chien | DATE 1, SC (Supercomputing) 17, HPDC 16, CLADE 1, HiPS 1, FTXS 2, E2SC 1, PAW-ATM (PAW) 1, PMBS 2, ICS 2, MICRO (Microprogramming Workshop) 4 | 42 | joined across conferences: dblp |
 | Michael Glaß | DATE 20, DAC 11, ICCAD 1, ASP-DAC 1, FPL 1, DSD 2, VLSI-SoC (IFIP VLSI) 1, ESPM2 1, SCOPES 3, ARCS (Architektur von Rechensystemen) 4, MOMAC 3 | 42 | joined across conferences: dblp |
-| Abhinav Bhatele | SC (Supercomputing) 26, HPDC 2, PMBS 1, ProTools (ESPT, VPA) 4, ICS 8, NeurIPS (NIPS) 5, MATH-AI 1 | 42 | joined across conferences: dblp |
 | David Krueger | NeurIPS (NIPS) 9, ATTRIB 2, BUGS 1, DistShift 2, Deep RL 2, FMDM 1, GCRL 1, Instruction 1, Med-NeurIPS 1, MINT 4, ML Safety 6, Offline RL 1, R0-FoMo 2, RegML 1, SoLaR 3, UniReps 2, AdvML-Frontiers 1, ALOE 1, HiLL 1, ICBINB 1, MATH-AI 1, SciForDL 2 | 42 | joined across conferences: dblp |
 | Erich Barke | DATE 19, DAC 7, ICCAD 4, ASP-DAC 6, FPL 7, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 42 | joined across conferences: dblp |
 | Daniel Mueller-Gritschneder | DATE 22, DAC 7, ICCAD 2, ASP-DAC 4, ISCAS 1, DSD 2, ESIIT 2, 3D Integration 1, SAIAD 1, MAI 1, ML and Compression 1, PARMA-DITAM (PARMA) 1 | 42 | joined across conferences: dblp |
@@ -1253,6 +1257,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Francesco Regazzoni | DATE 39, DAC 6, ICCAD 3, ASP-DAC 4, FPL 2, ISCAS 4, DSD 2, SAC 1, NanoSec 4, Sustainability in Security 2, TRUDEVICE 4, ISFPGA 3, SCCM 1 | 41 | joined across conferences: dblp |
 | Marco Platzner | DATE 10, DAC 1, FPL 31, DSD 2, DSD/SEAA WiP 1, VLSI-SoC (IFIP VLSI) 3, AxC 3, ISFPGA 1, ARCS (Architektur von Rechensystemen) 3, Many-Cores Workshop 1 | 41 | joined across conferences: dblp, same name |
 | Suvrit Sra | CVPR 2, NeurIPS (NIPS) 39, M3L 1, OPT 12 | 41 | joined across conferences: dblp |
+| David M. Nicol | ICS 1, PADS 52 | 41 | joined across conferences: dblp |
 | John Wawrzynek | IWLS 5, DATE 2, DAC 4, ICCAD 2, ASP-DAC 3, FPL 7, SC (Supercomputing) 1, ICS 1, NeurIPS (NIPS) 4, EMC2 1, ISFPGA 18, OLAF 3 | 41 | joined across conferences: dblp, same name |
 | Kamalika Chaudhuri | NeurIPS (NIPS) 38, ATTRIB 1, FL-NeurIPS 1, Interpretable AI 1, PriML 3, RegML 2, TSRML 3, XAIA 2 | 41 | joined across conferences: dblp |
 | Francisco V. Fernández | DATE 21, ICCAD 2, ISCAS 24, VLSI-SoC (IFIP VLSI) 1 | 41 | joined across conferences: dblp |
@@ -1332,6 +1337,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Derek Hoiem | CVPR 32, SLAM (multimedia) 1, ACVHL 1, NeurIPS (NIPS) 7 | 40 | joined across conferences: dblp |
 | Emanuele Rodolà | CVPR 16, VL3 (LLID) 1, NeurIPS (NIPS) 10, AI4Music 1, AI for Animal Communication 1, GenProCC 1, NeurReps 5, UniReps 4, WiML 2 | 40 | joined across conferences: dblp |
 | Ohad Shamir | ACSOS (ICAC) 1, CVPR 1, NeurIPS (NIPS) 33, OPT 6 | 40 | joined across conferences: dblp |
+| Philip H. Carns | SC (Supercomputing) 10, HPDC 3, ROSS 1, WORKS 2, REX-IO 1, PDSW (PDSW-DISCS) 12, PMBS 4, ProTools (ESPT, VPA) 3, IPDRM 1, ICS 1, PADS 3 | 40 | joined across conferences: dblp |
 | Shaohua Kevin Zhou | CVPR 30, EVW 1, MCV 1, NeurIPS (NIPS) 8, AIM-FM 1 | 40 | joined across conferences: dblp |
 | Wai-Kei Mak | DAC 4, ICCAD 13, ASP-DAC 19, FPL 2, ISCAS 1, ISFPGA 2 | 40 | joined across conferences: dblp |
 | Weidi Xie | CVPR 25, L3D-IVU 3, WFM 1, VGBE 1, GRAIL-V 1, NeurIPS (NIPS) 9, AI4Science 1 | 40 | joined across conferences: dblp |
@@ -1348,6 +1354,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ismail Ben Ayed | CVPR 26, MULA 1, Prompting in Vision 1, NeurIPS (NIPS) 12 | 40 | joined across conferences: dblp |
 | Jaesik Park | CVPR 22, LFNAT (Light Fields) 1, NeurIPS (NIPS) 14, ML4Eng 1, NeurReps 1, AI4Science 1 | 40 | joined across conferences: dblp |
 | Jiayi Ma | CVPR 24, PBVS (OTCBVS) 1, NTIRE 2, NeurIPS (NIPS) 13 | 40 | joined across conferences: dblp |
+| Jing Zhang | ICCAD 1, ISCAS 12, AI4S (MLHPC) 1, CVPR 14, CVPM 1, NeurIPS (NIPS) 6, D3S3 1, ML4Eng 1, MLPH 1, PADS 2 | 40 | joined across conferences: dblp, same name |
 | Kartikeya Mayaram | DATE 2, DAC 3, ICCAD 7, ASP-DAC 2, ISCAS 26 | 40 | joined across conferences: dblp |
 | Kostas Siozios | DATE 8, ICCAD 2, ASP-DAC 1, FPL 13, ISCAS 3, VLSI-SoC (IFIP VLSI) 5, VHPC 1, 3D Integration 2, ISFPGA 1, VERFE 1, PARMA-DITAM (PARMA) 3 | 40 | joined across conferences: dblp |
 | Li Shang | DATE 11, DAC 13, ICCAD 5, ASP-DAC 5, ISCAS 1, ICS 1, CVPR 1, ISFPGA 1, MICRO (Microprogramming Workshop) 2 | 40 | joined across conferences: dblp |
@@ -1459,6 +1466,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bryan Catanzaro | ARITH 1, DAC 3, ICCAD 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 2, CVPR 6, MAR 1, NeurIPS (NIPS) 20, AI4Music 1, ML for Systems 1, ReALML 1, WANT 1, ISFPGA 1 | 38 | joined across conferences: dblp, same name |
 | Greg Mori | CVPR 27, Group and Crowd Behavior 1, NeurIPS (NIPS) 10, SSL-TP 1, XAI4Debugging 1 | 38 | joined across conferences: dblp |
 | Kartik Mohanram | IWLS 1, DATE 18, DAC 11, ICCAD 7, ASP-DAC 1, ISCAS 1, PACS 1 | 38 | joined across conferences: dblp, same name |
+| Nael B. Abu-Ghazaleh | DAC 5, ICCAD 1, SAC 1, HPDC 1, ICS 2, CVPR 1, NeurIPS (NIPS) 1, ResponsibleFM 1, MICRO (Microprogramming Workshop) 12, HASP 1, PADS 14 | 38 | joined across conferences: dblp, same name |
 | Priyank Kalla | IWLS 13, IWSBP 2, DATE 8, DAC 1, ICCAD 7, ASP-DAC 2, ISMVL 2, ULSIWS 1, VLSI-SoC (IFIP VLSI) 3, DUHDe 1 | 38 | joined across conferences: dblp, same name |
 | Ruigang Yang | CVPR 34, Biometrics 1, PROCAMS 3, Real-Time 3-D Sensors 1, WAD 1 | 38 | joined across conferences: dblp |
 | Samuel Kaski | CVPR 1, NeurIPS (NIPS) 24, AI4D3 1, CML4Impact 1, DLDE 1, GLFrontiers 2, GPSMDMS 2, AI4Mat 1, AI4Science 1, HiLL 3, LatinX in AI 1, ReALML 2 | 38 | joined across conferences: dblp |
@@ -1489,7 +1497,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Isao Shirakawa | DAC 3, ASP-DAC 8, ISCAS 23, VLSI-SoC (IFIP VLSI) 3, ICS 1 | 38 | joined across conferences: dblp |
 | Jan Schmidt | IWLS 5, IWSBP 12, FPL 2, DSD 15, DSD/SEAA WiP 2, TRUDEVICE 2 | 38 | joined across conferences: same name |
 | Jiaying Liu | ISCAS 17, CVPR 18, CLIC 1, NeurIPS (NIPS) 2 | 38 | joined across conferences: dblp |
-| Jing Zhang | ICCAD 1, ISCAS 12, AI4S (MLHPC) 1, CVPR 14, CVPM 1, NeurIPS (NIPS) 6, D3S3 1, ML4Eng 1, MLPH 1 | 38 | joined across conferences: dblp, same name |
 | Jinhu Lu | ISCAS 34, CVPR 4 | 38 | joined across conferences: dblp |
 | Jinn-Shyan Wang | DATE 2, DAC 2, ICCAD 1, ASP-DAC 8, ISCAS 24, VLSI-SoC (IFIP VLSI) 1 | 38 | joined across conferences: dblp |
 | Jongeun Lee | DATE 11, DAC 9, ICCAD 6, ASP-DAC 11, CVPR 1 | 38 | joined across conferences: dblp |
@@ -1528,6 +1535,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Katherine A. Yelick | ICCAD 1, SC (Supercomputing) 28, HPDC 1, IA3 1, PAW-ATM (PAW) 2, PMBS 1, ICS 8, HotCloudPerf 1, ARCS (Architektur von Rechensystemen) 1 | 37 | joined across conferences: dblp |
 | Russell Tessier | IWLS 1, DATE 7, DAC 4, ICCAD 3, FPL 12, ISCAS 1, VLSI-SoC (IFIP VLSI) 1, ICS 1, ISFPGA 12, OLAF 1, SCCM 1 | 37 | joined across conferences: dblp, same name |
 | Maurizio Palesi | DATE 10, DAC 3, ASP-DAC 3, ISCAS 4, DSD 10, VLSI-SoC (IFIP VLSI) 4, 3D Integration 1, AxC 1, NoCArc 7 | 37 | joined across conferences: dblp |
+| Francesco Quaglia | SAC 1, ACSOS (ICAC) 1, ICS 1, SASO 1, PADS 38 | 37 | joined across conferences: dblp |
 | Joan Bruna | CVPR 8, NeurIPS (NIPS) 31, DL and Inverse Problems 1, Offline RL 1, FPI 1 | 37 | joined across conferences: dblp |
 | Nathan Kallus | CVPR 1, NeurIPS (NIPS) 31, CauScien 2, Consequential Decisions 1, Causal Sequential 1, Efficient Reasoning 1, AI in Finance 2, Offline RL 1, SFLLM 1, ReALML 1 | 37 | joined across conferences: dblp |
 | Christoph Meinel | IWLS 17, IWSBP 1, RM 8, DATE 3, DAC 3, ASP-DAC 3, ISMVL 1, SAC 2, NeurIPS (NIPS) 1, DistShift 1, TSRML 1 | 37 | joined across conferences: same name |
@@ -1548,8 +1556,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Georgios Piliouras | NeurIPS (NIPS) 28, DynaFront 2, MASEC 1, OPT 1, Strategic Behavior 3, StratML 3 | 37 | joined across conferences: dblp |
 | Hao Dong | CVPR 19, CV4Metaverse 1, NeurIPS (NIPS) 16, FMDM 1, HiLL 1 | 37 | joined across conferences: dblp |
 | Jan Peters | CVPR 1, NeurIPS (NIPS) 24, FMDM 1, GCRL 1, ML4Eng 1, OTML 1, Score-Based Methods 1, Touch Processing 4, RL4RealLife 1, Robot Learning 3 | 37 | joined across conferences: dblp |
+| Janak H. Patel | DATE 1, DAC 15, ICCAD 18, ISCAS 1, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1, PADS 1 | 37 | joined across conferences: dblp |
 | Maneesh Sahani | NeurIPS (NIPS) 37, DistShift 1 | 37 | joined across conferences: dblp |
-| Philip H. Carns | SC (Supercomputing) 10, HPDC 3, ROSS 1, WORKS 2, REX-IO 1, PDSW (PDSW-DISCS) 12, PMBS 4, ProTools (ESPT, VPA) 3, IPDRM 1, ICS 1 | 37 | joined across conferences: dblp |
 | Piotr Koniusz | CVPR 24, SyntaGen 1, NeurIPS (NIPS) 13 | 37 | joined across conferences: dblp |
 | Baoyong Chi | ASP-DAC 4, ISCAS 33 | 37 | joined across conferences: dblp |
 | Ce Zhu | ISCAS 17, CVPR 10, NTIRE 4, MAI 2, NeurIPS (NIPS) 4 | 37 | joined across conferences: dblp |
@@ -1589,6 +1597,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andrea Bartolini | DATE 29, DAC 1, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1, ESHPS 1, IA3 1, RISC-V HPC 1, ICS 1, PARMA-DITAM (PARMA) 1 | 36 | joined across conferences: dblp |
 | Marian Verhelst | DATE 17, DAC 5, ICCAD 3, ASP-DAC 2, ISCAS 8, VLSI-SoC (IFIP VLSI) 2, NAS 1, NeurIPS (NIPS) 1, EMC2 1, MICRO (Microprogramming Workshop) 1 | 36 | joined across conferences: dblp |
 | Matthew R. Guthaus | IWLS 2, DAC 6, ICCAD 6, ASP-DAC 3, ISCAS 9, VLSI-SoC (IFIP VLSI) 12, OSDA 1, ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 36 | joined across conferences: dblp, same name |
+| Rajkumar Kettimuthu | SC (Supercomputing) 10, HPDC 8, AI-Science 3, DIDC (DADC) 1, SNTA 1, AI4S (MLHPC) 1, DLS 1, INDIS 6, NDM 1, PDSW (PDSW-DISCS) 1, PHOTONICS 1, XLOOP 2, ICS 2, PADS 3 | 36 | joined across conferences: dblp |
 | Rex Ying | CVPR 1, NeurIPS (NIPS) 27, GLFrontiers 6, MLSB 1, NEGEL 1, Physical Reasoning 1, XAIA 1, AI4Science 1, TGL 1, WiML 1 | 36 | joined across conferences: dblp |
 | Semeen Rehman | DATE 20, DAC 13, ICCAD 2, ASP-DAC 1, DSD 3, SCOPES 1, REES 1 | 36 | joined across conferences: dblp |
 | Steven M. Nowick | IWLS 11, DATE 9, DAC 10, ICCAD 8, ASP-DAC 2, VLSI-SoC (IFIP VLSI) 1 | 36 | joined across conferences: dblp, same name |
@@ -1604,7 +1613,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ashok Veeraraghavan | ISCAS 1, CVPR 27, CCD 1, CVPM 4, UG2+ 1, NeurIPS (NIPS) 3 | 36 | joined across conferences: dblp |
 | Benjamin Van Roy | NeurIPS (NIPS) 34, EcoRL 1, InfoCog 1, M3L 1 | 36 | joined across conferences: dblp |
 | Jan-Michael Frahm | CVPR 31, S3D 1, CVGPU 1, CV-COPS 1, ECV 1, Precognition 1, SUMO 1 | 36 | joined across conferences: dblp |
-| Janak H. Patel | DATE 1, DAC 15, ICCAD 18, ISCAS 1, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1 | 36 | joined across conferences: dblp |
 | Joey Tianyi Zhou | DAC 1, CVPR 14, NeurIPS (NIPS) 22 | 36 | joined across conferences: dblp |
 | Mohammad Hassan Najafi | IWLS 3, DATE 9, DAC 10, ICCAD 3, ASP-DAC 3, ISCAS 7, CIM 1, ISFPGA 1 | 36 | joined across conferences: dblp, same name |
 | Nathan Jacobs | CVPR 15, POCV 1, Internet Vision 1, EarthVision 6, NTIRE 1, Sight and Sound 1, Long-Term Visual Localization 1, OmniCV 1, SyntaGen 1, LIMIT 1, CV4Metaverse 2, NeurIPS (NIPS) 4, SSL-TP 1, Climate Change AI 1 | 36 | joined across conferences: dblp |
@@ -1691,7 +1699,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Biwei Huang | CVPR 1, NeurIPS (NIPS) 25, CDML 1, CauScien 3, CDS 1, CRL 4, EWM 1, NPGML 1, ARLET 1 | 35 | joined across conferences: dblp |
 | Katerina Fragkiadaki | CVPR 19, VUHCS (Look Into Person) 1, Minds vs. Machines 1, NeurIPS (NIPS) 11, DistShift 1, Meta-Learning 1, Physical Reasoning 1, SSL-TP 2, SPIGM 1 | 35 | joined across conferences: dblp |
 | Min-hwan Oh | NeurIPS (NIPS) 30, MLxOR 7, GenPlan 1 | 35 | joined across conferences: dblp |
-| Rajkumar Kettimuthu | SC (Supercomputing) 10, HPDC 8, AI-Science 3, DIDC (DADC) 1, SNTA 1, AI4S (MLHPC) 1, DLS 1, INDIS 6, NDM 1, PDSW (PDSW-DISCS) 1, PHOTONICS 1, XLOOP 2, ICS 2 | 35 | joined across conferences: dblp |
 | Aaron Roth | CVPR 1, NeurIPS (NIPS) 20, Collective Action 2, COML 1, MTI-LLM 2, OPT 3, PriML 2, RegML 1, SFLLM 1, TSRML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, ARLET 1, Pluralistic Alignment 1 | 35 | joined across conferences: dblp |
 | John Dickerson | NeurIPS (NIPS) 17, BUGS 1, Dataset Curation 1, DistShift 1, GCRL 1, Industrial Graphs 1, HCAI 1, Meta-Learning 1, MLPH 1, ML Safety 1, OTML 2, SFLLM 1, TSRML 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 4, DMML 1, WiML 1 | 35 | joined across conferences: dblp |
 | John M. Mellor-Crummey | SC (Supercomputing) 18, HPDC 2, PMBS 2, ProTools (ESPT, VPA) 1, ICS 14 | 35 | joined across conferences: dblp |
@@ -1916,7 +1923,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Youn-Long Lin | DATE 2, DAC 10, ICCAD 8, ASP-DAC 9, ISCAS 4, CVsports 1 | 33 | joined across conferences: dblp |
 | Yu Hu | IWLS 7, DATE 11, DAC 2, ICCAD 1, ASP-DAC 6, FPL 2, ISCAS 1, CVPR 2, NeurIPS (NIPS) 1, ISFPGA 1 | 33 | joined across conferences: dblp, same name |
 | Alexander G. Hauptmann | CVPR 20, ANM 1, CVPR4HB 1, Robust Features 1, Open Domain Action Recognition 1, AI City 2, Precognition 1, NeurIPS (NIPS) 6 | 33 | joined across conferences: dblp |
-| Alois C. Knoll | DATE 9, DAC 3, ASP-DAC 2, ISCAS 2, DSD 2, SAC 1, REES 1, CVPR 5, SAIAD 3, DriveX 1, NeurIPS (NIPS) 4 | 33 | joined across conferences: dblp |
 | Bhavya Kailkhura | DATE 2, SC (Supercomputing) 1, CVPR 2, Diff-CVML 1, NeurIPS (NIPS) 17, AI Virtual Cells 1, Biosecurity Safeguards 1, Efficient Reasoning 1, ENLSP 1, ML4PS (DLPS) 1, ML Safety 1, DL4C 1, FM4LS 1, MATH-AI 1, Time Series 1 | 33 | joined across conferences: dblp |
 | Chang Wen Chen | ISCAS 18, CVPR 11, NeurIPS (NIPS) 2, LAW 1, MTI-LLM 1 | 33 | joined across conferences: dblp |
 | Chen Chen | DAC 2, ICCAD 1, ISCAS 2, CVPR 6, MMBIA 1, FedVision 1, MTF 1, CV4Smalls 1, NeurIPS (NIPS) 13, RBFM 1, SafeGenAI 1, SFLLM 1, SoLaR 1, ISFPGA 1 | 33 | joined across conferences: dblp |
@@ -2025,6 +2031,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alyssa B. Apsel | ISCAS 29, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 2 | 32 | joined across conferences: dblp |
 | Amit Acharyya | DATE 2, ISCAS 30 | 32 | joined across conferences: dblp |
 | Barnabás Póczos | CVPR 4, NeurIPS (NIPS) 22, AI Virtual Cells 1, ML4PS (DLPS) 1, MLSB 1, OPT 1, SyntheticData4ML 1, SPIGM 1 | 32 | joined across conferences: dblp |
+| Bo Zhang | DATE 1, DAC 3, ASP-DAC 1, FPL 1, ISCAS 9, SC (Supercomputing) 1, CVPR 8, NTIRE 2, NeurIPS (NIPS) 4, IWQoS 1, PADS 1 | 32 | joined across conferences: dblp |
 | Changxin Gao | CVPR 23, WBCV 1, NeurIPS (NIPS) 8 | 32 | joined across conferences: dblp |
 | Chia-Wen Lin | ASP-DAC 1, ISCAS 19, CVPR 8, NeurIPS (NIPS) 4 | 32 | joined across conferences: dblp |
 | Chita R. Das | DAC 6, ICCAD 2, SAC 1, SC (Supercomputing) 6, HPDC 1, ICS 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 14 | 32 | joined across conferences: dblp |
@@ -2097,6 +2104,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michail Maniatakos | DATE 14, DAC 5, ICCAD 4, ASP-DAC 3, ISCAS 2, VLSI-SoC (IFIP VLSI) 6, CVPR 1, JOBS 1 | 31 | joined across conferences: dblp |
 | Oliver Keszöcze | IWSBP 10, DATE 6, DAC 3, ICCAD 2, ASP-DAC 4, FPL 1, ISMVL 2, DSD 3, SAC 1, DUHDe 3, OPTICS 1 | 31 | joined across conferences: dblp, same name |
 | Paolo Prinetto | DATE 19, DAC 2, FPL 3, ISCAS 1, DSD 1, SAC 1, VLSI-SoC (IFIP VLSI) 2, Dependable GPU Computing 1, TRUDEVICE 4, MICRO (Microprogramming Workshop) 2 | 31 | joined across conferences: dblp, same name |
+| Rakesh Kumar | IWLS 2, DATE 5, DAC 8, ICCAD 5, ASP-DAC 1, SC (Supercomputing) 2, MICRO (Microprogramming Workshop) 10, dasCMP 1, HiPChips 1, PADS 1 | 31 | joined across conferences: dblp, same name |
 | Stephen W. Keckler | DATE 1, DAC 3, ICCAD 1, SC (Supercomputing) 3, ICS 2, ML for Systems 1, MICRO (Microprogramming Workshop) 23, NoCArc 2 | 31 | joined across conferences: dblp, initials |
 | Barbara Caputo | CVPR 19, OLCV 1, SAIAD 1, EventVision 1, IMW 2, Agriculture-Vision 1, CLVision 1, VL3 (LLID) 2, NeurIPS (NIPS) 6, FL@FM (SpicyFL) 1 | 31 | joined across conferences: dblp |
 | David Rolnick | CVPR 1, EarthVision 1, NeurIPS (NIPS) 13, CompSust 1, UrbanAI 1, AI4Mat 3, Climate Change AI 12, WiML 3 | 31 | joined across conferences: dblp |
@@ -2138,7 +2146,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Akshay Krishnamurthy | NeurIPS (NIPS) 26, M3L 1, Offline RL 2, AKBC 1, LatinX in AI 1 | 31 | joined across conferences: dblp |
 | Anshumali Shrivastava | DATE 2, NeurIPS (NIPS) 24, FL-NeurIPS 1, Med-NeurIPS 1, MTI-LLM 1, Time Series 1, ViGIL 1 | 31 | joined across conferences: dblp |
 | Benton H. Calhoun | DATE 4, DAC 3, FPL 2, ISCAS 18, VLSI-SoC (IFIP VLSI) 1, ISFPGA 3 | 31 | joined across conferences: dblp |
-| Bo Zhang | DATE 1, DAC 3, ASP-DAC 1, FPL 1, ISCAS 9, SC (Supercomputing) 1, CVPR 8, NTIRE 2, NeurIPS (NIPS) 4, IWQoS 1 | 31 | joined across conferences: dblp |
 | Cheong-Fat Chan | ASP-DAC 3, ISCAS 27, DSD 1 | 31 | joined across conferences: dblp |
 | Chi Jin | NeurIPS (NIPS) 24, Collective Action 1, DistShift 1, GenAI in Finance 1, Language Gamification 1, LAW 1, M3L 1, SEA 1 | 31 | joined across conferences: dblp |
 | Chong Luo | CVPR 20, GCV 1, NeurIPS (NIPS) 9, SSL-TP 1 | 31 | joined across conferences: dblp |
@@ -2149,6 +2156,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | De-Chuan Zhan | CVPR 11, NeurIPS (NIPS) 16, R0-FoMo 1, UniReps 1, TRL 2 | 31 | joined across conferences: dblp |
 | Diego Cabello | FPL 4, ISCAS 27 | 31 | joined across conferences: dblp |
 | Difan Zou | CVPR 2, NeurIPS (NIPS) 21, CRL 1, M3L 1, OPT 3, ResponsibleFM 1, SSL-TP 1, SciForDL 1 | 31 | joined across conferences: dblp |
+| Dong Wang | DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 11, SC (Supercomputing) 1, CVPR 7, PROCAMS 1, FAS 1, NeurIPS (NIPS) 5, Efficient Reasoning 1, PADS 1 | 31 | joined across conferences: dblp |
 | Fan Yang | DATE 2, DAC 4, ISCAS 2, AI4S (MLHPC) 1, CVPR 11, NTIRE 1, NeurIPS (NIPS) 6, NeurReps 1, ML4AD (MLITS) 1, IWQoS 2 | 31 | joined across conferences: dblp |
 | Fei Huang | CVPR 6, MAR 1, NeurIPS (NIPS) 21, Efficient Reasoning 1, MINT 1, SEA 1 | 31 | joined across conferences: dblp |
 | Florian Bernard | CVPR 27, NeurIPS (NIPS) 4 | 31 | joined across conferences: dblp |
@@ -2167,6 +2175,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John P. Cunningham | NeurIPS (NIPS) 28, ICBINB 2, SPIGM 1 | 31 | joined across conferences: dblp |
 | Kun Gai | CVPR 11, NeurIPS (NIPS) 19, Good Video 1 | 31 | joined across conferences: dblp |
 | Laurent Itti | VLSI-SoC (IFIP VLSI) 1, CVPR 13, FPIV 1, WAPCV 2, EgoVis (EPIC, Egocentric Vision) 1, NeurIPS (NIPS) 11, ML Safety 1, Robot Learning 1 | 31 | joined across conferences: dblp |
+| Lei Zhang | ISCAS 3, SC (Supercomputing) 1, CVPR 8, PBVS (OTCBVS) 1, FPIV 1, EarthVision 1, NTIRE 1, NeurIPS (NIPS) 12, ALOE 1, MICRO (Microprogramming Workshop) 1, PADS 1 | 31 | joined across conferences: dblp |
 | Linchao Zhu | CVPR 23, FoundGen-Bio 1, NeurIPS (NIPS) 7 | 31 | joined across conferences: dblp |
 | Liqing Zhang | ISCAS 1, CVPR 16, NeurIPS (NIPS) 10, Efficient Reasoning 1, GenAI4Health 1, AI4Science 2 | 31 | joined across conferences: dblp |
 | Liyuan Pan | CVPR 19, NTIRE 6, NeurIPS (NIPS) 6 | 31 | joined across conferences: dblp |
@@ -2219,7 +2228,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Kim | DATE 1, DAC 3, SC (Supercomputing) 5, ICS 2, MICRO (Microprogramming Workshop) 19, CAMS 1, NoCArc 2, WoNDP 1, HASP 1 | 30 | joined across conferences: dblp |
 | Laurent Fesquet | IWLS 2, DATE 10, FPL 3, ISCAS 4, DSD 1, VLSI-SoC (IFIP VLSI) 14, AxC 1 | 30 | joined across conferences: dblp, same name |
 | Norman P. Jouppi | ARITH 1, DATE 3, DAC 2, ICCAD 4, SC (Supercomputing) 8, ICS 1, CVPR 1, MICRO (Microprogramming Workshop) 12, dasCMP 2, DOSSA 1 | 30 | joined across conferences: dblp, same name |
-| Rakesh Kumar | IWLS 2, DATE 5, DAC 8, ICCAD 5, ASP-DAC 1, SC (Supercomputing) 2, MICRO (Microprogramming Workshop) 10, dasCMP 1, HiPChips 1 | 30 | joined across conferences: dblp, same name |
 | Ehsan Elhamifar | CVPR 27, MULA 1, NeurIPS (NIPS) 6 | 30 | joined across conferences: dblp |
 | Richard G. Baraniuk | ISCAS 2, CVPR 4, NeurIPS (NIPS) 16, DL and Inverse Problems 3, GAIED 1, ML4ED 1, NeuroAI 1, NeurReps 1, UniReps 1, AI4Science 1, LatinX in AI 2, WiML 1 | 30 | joined across conferences: dblp |
 | Sebastian Nowozin | CVPR 13, VCL-ViSU 1, NeurIPS (NIPS) 14, Meta-Learning 2, OPT 4 | 30 | joined across conferences: dblp |
@@ -2245,6 +2253,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matei A Zaharia | SC (Supercomputing) 2, NeurIPS (NIPS) 10, AFM 1, CCFM 1, DistShift 1, FMDM 2, Instruction 1, LLM Evaluation 3, MTI-LLM 1, R0-FoMo 2, SSL-TP 1, ALOE 1, MATH-AI 3, ML for Systems 1, TRL 1 | 30 | joined across conferences: dblp |
 | Nicholas D. Lane | DAC 1, ICCAD 1, ASP-DAC 1, NeurIPS (NIPS) 12, LLM Evaluation 1, Lock-LLM 2, MLSB 1, RegML 3, Reliable ML 1, FL@FM (SpicyFL) 5, ISFPGA 1, MICRO (Microprogramming Workshop) 2 | 30 | joined across conferences: dblp |
 | Stefano Mattoccia | DATE 1, CVPR 16, EVW 6, IWMV 1, NTIRE 4, LPCV 1, MDEC 1, E2EAD 1 | 30 | joined across conferences: dblp |
+| Stephen John Turner | SC (Supercomputing) 1, PADS 30 | 30 | joined across conferences: dblp |
 | Tirthak Patel | DATE 1, DAC 4, ICCAD 3, SC (Supercomputing) 17, HPDC 2, PERMAVOST 1, ICS 3 | 30 | joined across conferences: dblp |
 | Xin Liang | SC (Supercomputing) 18, HPDC 9, DRBSD 2, ICS 2 | 30 | joined across conferences: dblp |
 | Alon Ascoli | DATE 1, ISCAS 28, VLSI-SoC (IFIP VLSI) 1 | 30 | joined across conferences: dblp |
@@ -2262,7 +2271,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chenchen Liu | DATE 3, DAC 9, ICCAD 3, ASP-DAC 6, ISCAS 5, VLSI-SoC (IFIP VLSI) 1, CVPR 2, NeurIPS (NIPS) 1 | 30 | joined across conferences: dblp |
 | Daniel Rueckert | FPL 1, CVPR 5, MMBIA 2, MCV 1, WBIR 2, NeurIPS (NIPS) 10, BrainBodyFM 1, DL and Inverse Problems 1, GenAI4Health 1, GLFrontiers 1, Med-NeurIPS 1, MLINI 1, NFFL 1, PriML 2 | 30 | joined across conferences: dblp |
 | David B. Lindell | CVPR 19, LoViF 1, APAI 1, NeurIPS (NIPS) 8, MLSB 1 | 30 | joined across conferences: dblp |
-| Dong Wang | DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 11, SC (Supercomputing) 1, CVPR 7, PROCAMS 1, FAS 1, NeurIPS (NIPS) 5, Efficient Reasoning 1 | 30 | joined across conferences: dblp |
+| Dmitry Ponomarev | DATE 1, DAC 5, ICCAD 2, ASP-DAC 1, ICS 2, MICRO (Microprogramming Workshop) 6, HASP 2, PACS 1, PADS 10 | 30 | joined across conferences: dblp |
 | Fangyun Wei | CVPR 17, BEAM 1, NeurIPS (NIPS) 12 | 30 | joined across conferences: dblp |
 | Feng Liu | CVPR 2, NeurIPS (NIPS) 28 | 30 | joined across conferences: dblp |
 | Forrest Brewer | IWLS 4, DATE 3, DAC 12, ICCAD 6, ISCAS 3, MICRO (Microprogramming Workshop) 2 | 30 | joined across conferences: dblp, same name |
@@ -2285,7 +2294,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kuo-Hsing Cheng | DATE 1, ASP-DAC 1, ISCAS 28 | 30 | joined across conferences: dblp |
 | Kwang Moo Yi | CVPR 22, IWMV 1, Learning 3D Generative Models 1, NeurIPS (NIPS) 6 | 30 | joined across conferences: dblp |
 | Kwanghoon Sohn | ISCAS 1, CVPR 24, DL4VSLAM 1, NeurIPS (NIPS) 4 | 30 | joined across conferences: dblp |
-| Lei Zhang | ISCAS 3, SC (Supercomputing) 1, CVPR 8, PBVS (OTCBVS) 1, FPIV 1, EarthVision 1, NTIRE 1, NeurIPS (NIPS) 12, ALOE 1, MICRO (Microprogramming Workshop) 1 | 30 | joined across conferences: dblp |
 | Leonid Karlinsky | CVPR 14, MAR 1, eLVM 1, NeurIPS (NIPS) 13, RBFM 1 | 30 | joined across conferences: dblp |
 | Lihong Zhang | DATE 1, ICCAD 1, ASP-DAC 4, ISCAS 24 | 30 | joined across conferences: dblp |
 | Lu Yu | ISCAS 26, CVPR 3, MSF 1 | 30 | joined across conferences: dblp |
@@ -2334,6 +2342,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zia Abbas | ISCAS 28, VLSI-SoC (IFIP VLSI) 1, ML for Systems 1 | 30 | joined across conferences: dblp |
 | Yervant Zorian | DATE 36, DAC 9, ICCAD 5, FPL 1, VLSI-SoC (IFIP VLSI) 4, eARTS (ARTe) 1, Emerging Memory Solutions 1 | 29 | joined across conferences: dblp |
 | Jay F. Lofstead | SC (Supercomputing) 8, HPDC 14, CLADE 1, FlexScience (ScienceCloud) 1, ROSS 1, WORKS 1, REX-IO 7, AI4S (MLHPC) 1, PDSW (PDSW-DISCS) 9, IPDRM 1, VHPC 1, WOCC 1 | 29 | joined across conferences: dblp |
+| Babak Falsafi | DATE 4, DSD 1, SC (Supercomputing) 1, ICS 2, NeurIPS (NIPS) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 25, Euro-RV 1, RETRIEVE 1, PACS 4, IWQoS 1, PADS 1 | 29 | joined across conferences: dblp |
 | Sébastien Le Beux | DATE 20, DAC 2, ASP-DAC 2, FPL 1, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 6, OPTICS 9 | 29 | joined across conferences: dblp |
 | Rudy Lauwereins | DATE 17, DAC 3, ASP-DAC 3, FPL 9, DSD 2, SEAA 2, SCOPES 1, MEDIAN 1, PACS 1 | 29 | joined across conferences: dblp |
 | Marie-Minerve Louërat | DATE 17, ASP-DAC 2, ISCAS 13, VLSI-SoC (IFIP VLSI) 1, DUHDe 4, WUPS 1 | 29 | joined across conferences: dblp |
@@ -2442,6 +2451,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mingxing Tan | IWLS 1, DATE 1, DAC 2, ICCAD 2, ICS 1, CVPR 16, NeurIPS (NIPS) 3, ISFPGA 2, MICRO (Microprogramming Workshop) 1 | 29 | joined across conferences: dblp, same name |
 | Nicolas Heess | CVPR 1, NeurIPS (NIPS) 22, Causal Learning 1, Deep RL 1, Offline RL 1, SSL-TP 1, Robot Learning 2 | 29 | joined across conferences: dblp |
 | Nikos Komodakis | CVPR 22, EarthVision 1, NeurIPS (NIPS) 6 | 29 | joined across conferences: dblp |
+| Ninghui Sun | DATE 2, DAC 4, ISCAS 1, SC (Supercomputing) 4, HPDC 2, ICS 8, CVPR 1, ISFPGA 1, MICRO (Microprogramming Workshop) 4, CARRV 1, PADS 1 | 29 | joined across conferences: dblp |
 | Paul-Peter Sotiriadis | DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 26 | 29 | joined across conferences: dblp |
 | Peer-Timo Bremer | SC (Supercomputing) 14, HPDC 1, ESPM2 1, ProTools (ESPT, VPA) 3, ICS 1, CVPR 2, Diff-CVML 1, NeurIPS (NIPS) 3, DistShift 1, ML4PS (DLPS) 2 | 29 | joined across conferences: dblp |
 | Peng Hu | CVPR 17, NeurIPS (NIPS) 12 | 29 | joined across conferences: dblp |
@@ -2481,7 +2491,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yu Li | DATE 1, DAC 2, ASP-DAC 1, ISCAS 1, CVPR 13, PBVS (OTCBVS) 1, NTIRE 1, PBDL 1, NeurIPS (NIPS) 7, AI4Science 1 | 29 | joined across conferences: dblp |
 | Yueqi Duan | CVPR 24, NeurIPS (NIPS) 4, Good Video 1 | 29 | joined across conferences: dblp |
 | Zhaopeng Cui | CVPR 24, NeurIPS (NIPS) 5 | 29 | joined across conferences: dblp |
-| Babak Falsafi | DATE 4, DSD 1, SC (Supercomputing) 1, ICS 2, NeurIPS (NIPS) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 25, Euro-RV 1, RETRIEVE 1, PACS 4, IWQoS 1 | 28 | joined across conferences: dblp |
+| Michela Taufer | SC (Supercomputing) 14, HPDC 17, FlexScience (ScienceCloud) 1, P-RECS 2, WORKS 2, REX-IO 1, EduHPC 2, P3HPC 2, ProTools (ESPT, VPA) 1, PADS 2 | 28 | joined across conferences: dblp |
 | Rosa M. Badia | DATE 1, FPL 3, DSD 1, SEAA 1, SC (Supercomputing) 12, HPDC 4, WORKS 4, PyHPC 2, Quantum-HPC Software Frameworks 1, ScalAH (ScalA) 1, WACCPD 3, ICS 7, MICRO (Microprogramming Workshop) 1, PARMA-DITAM (PARMA) 1 | 28 | joined across conferences: dblp |
 | Erik Jan Marinissen | DATE 30, DAC 2, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, 3D Integration 6, SDD 1 | 28 | joined across conferences: dblp |
 | Lukas Esterle | DATE 2, ACSOS (ICAC) 9, AI4AS 1, SISSY 18, SOCO 1, SASO 6, CNWASA 1, AIMS 1, ARCS (Architektur von Rechensystemen) 1, LIFELIKE (SAOS) 1 | 28 | joined across conferences: dblp |
@@ -2593,7 +2603,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Morteza Saheb Zamani | IWLS 3, DATE 1, ICCAD 1, ASP-DAC 6, FPL 1, ISCAS 1, DSD 11, VLSI-SoC (IFIP VLSI) 2, ISFPGA 2 | 28 | joined across conferences: dblp, same name |
 | Naoya Onizawa | DATE 3, DAC 1, ISMVL 17, ISCAS 7 | 28 | joined across conferences: dblp |
 | Ngai-Man Cheung | ISCAS 2, CVPR 14, EgoVis (EPIC, Egocentric Vision) 1, CLIC 1, VAND 1, NeurIPS (NIPS) 9 | 28 | joined across conferences: dblp |
-| Ninghui Sun | DATE 2, DAC 4, ISCAS 1, SC (Supercomputing) 4, HPDC 2, ICS 8, CVPR 1, ISFPGA 1, MICRO (Microprogramming Workshop) 4, CARRV 1 | 28 | joined across conferences: dblp |
 | Peter Pirsch | IWLS 1, DATE 1, DAC 2, FPL 3, ISCAS 13, DSD 1, VLSI-SoC (IFIP VLSI) 3, ARCS (Architektur von Rechensystemen) 4 | 28 | joined across conferences: dblp, same name |
 | Pranam Chatterjee | NeurIPS (NIPS) 6, AIDrugX 3, AI Virtual Cells 1, MLSB 3, AI4Science 3, FPI 5, GenBio 1, FM4LS 1, SPIGM 5 | 28 | joined across conferences: dblp |
 | Qian Wang | ISCAS 1, SC (Supercomputing) 1, CVPR 9, NTIRE 5, AIS 1, NeurIPS (NIPS) 9, Meta-Learning 1, MICRO (Microprogramming Workshop) 1 | 28 | joined across conferences: dblp |
@@ -2626,7 +2635,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zihan Wang | CVPR 9, NTIRE 1, NeurIPS (NIPS) 10, CogInterp 1, EWM 1, GenAI4Health 1, Instruction 1, R0-FoMo 1, DL4C 1, MATH-AI 1, IWQoS 1 | 28 | joined across conferences: dblp |
 | Zvonko G. Vranesic | IWLS 3, DAC 4, ICCAD 2, FPL 3, ISMVL 8, ISCAS 2, SC (Supercomputing) 1, HPDC 1, ISFPGA 3, MICRO (Microprogramming Workshop) 1 | 28 | joined across conferences: dblp, initials, same name |
 | Kirstie L. Bellman | ACSOS (ICAC) 6, SaSSO 1, SeAC (MRT-SeAC) 1, SISSY 28, SASO 5, LIFELIKE (SAOS) 3 | 27 | joined across conferences: dblp |
-| Michela Taufer | SC (Supercomputing) 14, HPDC 17, FlexScience (ScienceCloud) 1, P-RECS 2, WORKS 2, REX-IO 1, EduHPC 2, P3HPC 2, ProTools (ESPT, VPA) 1 | 27 | joined across conferences: dblp |
 | Pavan Balaji | DAC 1, SC (Supercomputing) 27, HPDC 4, ExaMPI 2, ICS 7 | 27 | joined across conferences: dblp |
 | Lukás Sekanina | IWLS 1, DATE 24, DAC 2, ICCAD 4, FPL 4, DSD 2, VLSI-SoC (IFIP VLSI) 1, AxC 1 | 27 | joined across conferences: dblp, same name |
 | Carl Ebeling | IWLS 2, DAC 2, ICCAD 4, FPL 10, VLSI-SoC (IFIP VLSI) 1, ISFPGA 18 | 27 | joined across conferences: dblp, same name |
@@ -2687,6 +2695,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin Burtscher | ICCAD 1, SAC 1, SC (Supercomputing) 12, HPDC 1, EduHPC 1, IA3 3, MCHPC 1, ProTools (ESPT, VPA) 1, DRBSD 4, ICS 2, MICRO (Microprogramming Workshop) 1 | 27 | joined across conferences: dblp |
 | Matthew B. Blaschko | CVPR 7, LCVPR 1, NeurIPS (NIPS) 17, Bayesian Deep Learning 1, FL-NeurIPS 1, GPSMDMS 1 | 27 | joined across conferences: dblp |
 | Mingsong Chen | DATE 13, DAC 7, CVPR 3, NeurIPS (NIPS) 5 | 27 | joined across conferences: dblp |
+| Mingyu Chen | DATE 3, DAC 3, ASP-DAC 2, FPL 4, HPDC 1, ICS 5, ISFPGA 4, CARRV 1, CBP 1, IWQoS 3, PADS 1 | 27 | joined across conferences: dblp |
 | Rameswar Panda | CVPR 13, CLVision 1, NeurIPS (NIPS) 12, DistShift 1, AMHN 1 | 27 | joined across conferences: dblp |
 | Richard Wolski | SC (Supercomputing) 13, HPDC 8, FlexScience (ScienceCloud) 2, VTDC 1, XLOOP 1, ICS 1, MICRO (Microprogramming Workshop) 1, PACS 1 | 27 | joined across conferences: dblp |
 | Rongjian Liang | DATE 2, DAC 7, ICCAD 13, ASP-DAC 4, MATH-AI 1, MICRO (Microprogramming Workshop) 1 | 27 | joined across conferences: dblp |
@@ -2840,6 +2849,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Molei Tao | DDDAS 2, NeurIPS (NIPS) 22, Diffusion Models 1, DynaFront 2, M3L 1, ML4PS (DLPS) 1, SPIGM 1 | 26 | joined across conferences: dblp, same name |
 | Richard W. Vuduc | SC (Supercomputing) 16, HPDC 1, FTXS 2, IA3 2, ScalAH (ScalA) 1, ICS 6, MICRO (Microprogramming Workshop) 2 | 26 | joined across conferences: dblp |
 | Tatsunori Hashimoto | NeurIPS (NIPS) 15, CtrlGen 1, DistShift 7, FMDM 1, AI and Morals 1, PriML 1, RegML 1, SFLLM 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, WiML 1 | 26 | joined across conferences: dblp |
+| Zhiling Lan | SC (Supercomputing) 10, HPDC 4, ROSS 1, MCHPC 1, ACSOS (ICAC) 1, ICS 2, DDDAS 1, PADS 10 | 26 | joined across conferences: dblp |
 | Ali Raza Butt | SC (Supercomputing) 7, HPDC 8, HiPS 1, LSAP 1, REX-IO 1, INDIS 1, NDM 1, PDSW (PDSW-DISCS) 4, ICS 3, MICRO (Microprogramming Workshop) 2 | 26 | joined across conferences: dblp |
 | Chang Meng | IWLS 6, DATE 8, DAC 4, ICCAD 8, ISCAS 1, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 1 | 26 | joined across conferences: dblp, same name |
 | Colin Raffel | NeurIPS (NIPS) 20, Broader Impacts 1, BRC 1, DistShift 1, ENLSP 1, R0-FoMo 2, TL4NLP 1, GenBio 1, ICBINB 1 | 26 | joined across conferences: dblp |
@@ -2882,7 +2892,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maurizio Martina | DATE 9, DAC 4, ICCAD 1, ASP-DAC 1, FPL 3, ISCAS 5, DSD 2, VLSI-SoC (IFIP VLSI) 1, ISFPGA 1 | 26 | joined across conferences: dblp |
 | Michael Felsberg | CVPR 17, PBVS (OTCBVS) 1, CV for the Nano-Scale 1, IWMV 1, Ground Truth 1, PETS 1, WAD 1, NeurIPS (NIPS) 3, L2S 1 | 26 | joined across conferences: dblp |
 | Michael Lang | SC (Supercomputing) 8, HPDC 2, ROSS 8, E2SC 2, MCHPC 2, PDSW (PDSW-DISCS) 2, PMBS 1, ICS 1, FHPM 1 | 26 | joined across conferences: dblp |
-| Mingyu Chen | DATE 3, DAC 3, ASP-DAC 2, FPL 4, HPDC 1, ICS 5, ISFPGA 4, CARRV 1, CBP 1, IWQoS 3 | 26 | joined across conferences: dblp |
 | Mrinmaya Sachan | NeurIPS (NIPS) 14, MATHAI4ED 1, CaLM 1, CauScien 3, M3L 1, Safe Agents 1, UniReps 1, AI4Science 1, MATH-AI 3, Pluralistic Alignment 1 | 26 | joined across conferences: dblp |
 | Pallab Dasgupta | ARITH 1, DATE 10, DAC 4, ICCAD 2, ASP-DAC 5, ISCAS 3, EVW 1, NeurIPS (NIPS) 1 | 26 | joined across conferences: dblp, same name |
 | Patrick C. McGeer | IWLS 12, DAC 9, ICCAD 5, ISCAS 1 | 26 | joined across conferences: dblp, initials |
@@ -2960,7 +2969,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Min-Ling Zhang | CVPR 7, NeurIPS (NIPS) 17, CRL 1, SEA 1 | 26 | joined across conferences: dblp |
 | Mohammad Rastegari | CVPR 17, eLVM 1, NeurIPS (NIPS) 2, ML and Compression 1, ENLSP 2, UniReps 2, ML for Audio 1 | 26 | joined across conferences: dblp |
 | Mohan M. Trivedi | CVPR 5, PBVS (OTCBVS) 1, EVW 3, Biometrics 1, AMFG 1, V4HCI (CVPRHCI, RTV4HCI) 2, MVIV 2, FRGC 1, CVPR4HB 1, VCL-ViSU 2, IWMV 2, HAU3D 1, HANDS 1, Automatic Traffic Surveillance 1, Human Pose, Motion, Activities and Shape in 3D 1, Joint Detection, Tracking and Prediction 1 | 26 | joined across conferences: dblp |
-| Nael B. Abu-Ghazaleh | DAC 5, ICCAD 1, SAC 1, HPDC 1, ICS 2, CVPR 1, NeurIPS (NIPS) 1, ResponsibleFM 1, MICRO (Microprogramming Workshop) 12, HASP 1 | 26 | joined across conferences: dblp, same name |
 | Negar Kiyavash | NeurIPS (NIPS) 23, CRL 2, OTML 1 | 26 | joined across conferences: dblp |
 | Ney Laert Vilar Calazans | DATE 5, ICCAD 1, ASP-DAC 1, FPL 2, ISCAS 8, DSD 2, VLSI-SoC (IFIP VLSI) 6, 3D Integration 1 | 26 | joined across conferences: dblp |
 | Pascal Vincent | CVPR 4, Brave New Ideas 1, NeurIPS (NIPS) 14, CRL 1, DistShift 1, FMDM 1, SSL-TP 1, ALOE 1, Compositional Learning 1, SciForDL 1 | 26 | joined across conferences: dblp |
@@ -2998,10 +3006,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xun Liu | IWLS 1, DATE 4, DAC 6, ICCAD 2, ASP-DAC 2, ISCAS 3, NeurIPS (NIPS) 7, ResponsibleFM 1 | 26 | joined across conferences: dblp, same name |
 | Yabiao Wang | CVPR 19, NeurIPS (NIPS) 7 | 26 | joined across conferences: dblp |
 | Yelong Shen | CVPR 3, NeurIPS (NIPS) 17, CoCo 1, ML and Compression 1, ENLSP 1, Instruction 1, ALOE 1, SPIGM 1 | 26 | joined across conferences: dblp |
+| Yi Zhang | ASP-DAC 1, ISCAS 4, SC (Supercomputing) 1, ICS 1, CVPR 7, AI City 1, NeurIPS (NIPS) 9, MATH-AI 1, PADS 1 | 26 | joined across conferences: dblp |
 | Yike Guo | DATE 2, SC (Supercomputing) 1, HPDC 1, ECMLS 1, CVPR 6, NeurIPS (NIPS) 11, ENLSP 2, ML4H 1, LLM Persona 1 | 26 | joined across conferences: dblp |
 | Yong-Lu Li | CVPR 21, NeurIPS (NIPS) 5 | 26 | joined across conferences: dblp |
 | Younghyun Kim | DATE 5, DAC 6, ICCAD 3, ASP-DAC 9, ISCAS 1, EVW 1, NeurIPS (NIPS) 1 | 26 | joined across conferences: dblp |
 | Yu Jiang | DATE 4, DAC 16, ICCAD 3, ASP-DAC 1, SAC 1, MICRO (Microprogramming Workshop) 1 | 26 | joined across conferences: dblp |
+| Yuan Cheng | DATE 3, DAC 3, ICCAD 2, CVPR 6, NeurIPS (NIPS) 9, M3L 1, OPT 1, PADS 1 | 26 | joined across conferences: dblp |
 | Yuchun Ma | DAC 2, ICCAD 2, ASP-DAC 17, ISCAS 5 | 26 | joined across conferences: dblp |
 | Yue Wang | DATE 1, DAC 1, ASP-DAC 1, ISCAS 4, SC (Supercomputing) 1, CVPR 5, VGBE 1, NeurIPS (NIPS) 8, Climate Change AI 1, IWQoS 3 | 26 | joined across conferences: dblp, same name |
 | Yukang Chen | CVPR 15, ECV 1, NeurIPS (NIPS) 9, Efficient Reasoning 1 | 26 | joined across conferences: dblp |
@@ -3074,6 +3084,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Depei Qian | SC (Supercomputing) 13, ACSOS (ICAC) 1, ICS 7, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 1, IWQoS 3 | 25 | joined across conferences: dblp |
 | Dirk Timmermann | DATE 1, FPL 4, ISCAS 5, DSD 4, SAC 1, VLSI-SoC (IFIP VLSI) 1, ACSOS (ICAC) 1, SelfMan 1, ISFPGA 1, ARCS (Architektur von Rechensystemen) 3, DRS 1, CoSDEO 1, Energy-aware Systems 2 | 25 | joined across conferences: dblp, same name |
 | Domenic Forte | DATE 4, DAC 7, ICCAD 9, ASP-DAC 1, ISCAS 3, SCCM 1, HASP 1 | 25 | joined across conferences: dblp |
+| Farshad Moradi | ISCAS 16, VLSI-SoC (IFIP VLSI) 4, PADS 6 | 25 | joined across conferences: dblp |
 | Fuxin Li | CVPR 15, Explainable AI 1, Minds vs. Machines 1, NeurIPS (NIPS) 9 | 25 | joined across conferences: dblp |
 | Günter Klambauer | NeurIPS (NIPS) 9, AI4D3 1, ENLSP 1, GLFrontiers 1, LLM Evaluation 1, ML4Molecules 1, MLSB 2, OWA 1, AI4Mat 1, AI4Science 2, FM4Science 1, FM4LS 1, WiML 4 | 25 | joined across conferences: dblp |
 | Hanbyul Joo | CVPR 21, NeurIPS (NIPS) 5 | 25 | joined across conferences: dblp |
@@ -3208,14 +3219,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yao Mu | CVPR 10, MEIS 1, GigaBrain Challenge 1, NeurIPS (NIPS) 8, Diffusion Models 1, Deep RL 2, OWA 1, Robot Learning 1 | 25 | joined across conferences: dblp, same name |
 | Yen-Yu Lin | DAC 1, CVPR 18, NeurIPS (NIPS) 6 | 25 | joined across conferences: dblp |
 | Yi Wang | DATE 1, DAC 2, ICCAD 1, ISCAS 5, SC (Supercomputing) 2, HPDC 1, PDSW (PDSW-DISCS) 1, CVPR 3, NeurIPS (NIPS) 7, FM4Science 1, ISFPGA 1 | 25 | joined across conferences: dblp |
-| Yi Zhang | ASP-DAC 1, ISCAS 4, SC (Supercomputing) 1, ICS 1, CVPR 7, AI City 1, NeurIPS (NIPS) 9, MATH-AI 1 | 25 | joined across conferences: dblp |
 | Yifei Wang | CVPR 2, NeurIPS (NIPS) 19, NeurReps 1, NPGML 1, SSL-TP 1, MATH-AI 1 | 25 | joined across conferences: dblp |
 | Yong Guo | ISCAS 1, CVPR 10, NAS 1, NeurIPS (NIPS) 13 | 25 | joined across conferences: dblp |
 | Yong Jiang | CVPR 1, NeurIPS (NIPS) 10, FITML 1, ML Safety 1, IWQoS 12 | 25 | joined across conferences: dblp, same name |
 | Yonggang Zhang | CVPR 5, NeurIPS (NIPS) 19, FL@FM (SpicyFL) 1 | 25 | joined across conferences: dblp |
 | Yongxin Yang | CVPR 16, CV4Metaverse 1, NeurIPS (NIPS) 5, Meta-Learning 1, OPT 1, R0-FoMo 1 | 25 | joined across conferences: dblp |
 | Youfang Lin | CVPR 3, NTIRE 3, LFNAT (Light Fields) 1, NeurIPS (NIPS) 17, NeurReps 1 | 25 | joined across conferences: dblp |
-| Yuan Cheng | DATE 3, DAC 3, ICCAD 2, CVPR 6, NeurIPS (NIPS) 9, M3L 1, OPT 1 | 25 | joined across conferences: dblp |
 | Yuanqi Hu | DAC 3, ICCAD 2, ISCAS 19, VLSI-SoC (IFIP VLSI) 1 | 25 | joined across conferences: dblp |
 | Yukihiro Iguchi | IWLS 4, RM 3, DATE 1, ASP-DAC 4, ISMVL 10, ULSIWS 1, DSD 2 | 25 | joined across conferences: same name |
 | Yung-Yu Chuang | CVPR 23, CVsports 1, NeurIPS (NIPS) 1 | 25 | joined across conferences: dblp |
@@ -3268,6 +3277,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Reihaneh Rabbany | NeurIPS (NIPS) 7, FL-NeurIPS 1, NPGML 2, RBFM 1, Red Teaming GenAI 1, Safe Agents 1, SafeGenAI 4, SoLaR 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, LatinX in AI 1, TGL 2, WiML 4 | 24 | joined across conferences: dblp |
 | Robert Kirk | DAC 2, NeurIPS (NIPS) 8, Biosecurity Safeguards 1, DistShift 1, Deep RL 1, FMDM 2, Instruction 2, LLM Evaluation 1, MASEC 1, Offline RL 1, R0-FoMo 1, SoLaR 2, UniReps 2, ARLET 1 | 24 | joined across conferences: dblp |
 | Ruiqi Gao | ACSOS (ICAC) 1, CVPR 13, NeurIPS (NIPS) 9, NeurReps 1, OWA 1, Score-Based Methods 1 | 24 | joined across conferences: dblp |
+| Smruti R. Sarangi | DATE 7, DAC 1, ICCAD 1, ASP-DAC 4, ISCAS 1, SAC 1, ICS 2, OPTICS 2, MICRO (Microprogramming Workshop) 6, PADS 1 | 24 | joined across conferences: dblp |
 | Tri Dao | NeurIPS (NIPS) 22, Efficient Reasoning 1, ENLSP 1, FITML 1, Black in AI 1 | 24 | joined across conferences: dblp |
 | Vishnu Naresh Boddeti | CVPR 19, TCV 1, NRI 1, NeurIPS (NIPS) 3, D3S3 1, GenAI4Health 1 | 24 | joined across conferences: dblp |
 | Wee Sun Lee | CVPR 2, NeurIPS (NIPS) 18, Deep RL 1, FMDM 1, GLFrontiers 1, Language Gamification 1, MTI-LLM 1, SEA 1 | 24 | joined across conferences: dblp |
@@ -3308,6 +3318,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bin Wang | DATE 1, ISCAS 5, SC (Supercomputing) 2, HPDC 2, CVPR 4, EVW 1, CDW 1, NeurIPS (NIPS) 8 | 24 | joined across conferences: dblp |
 | Brent Maundy | ISMVL 1, ISCAS 23 | 24 | joined across conferences: dblp |
 | Changxing Ding | CVPR 19, NeurIPS (NIPS) 5 | 24 | joined across conferences: dblp |
+| Chen Liu | DATE 2, DAC 2, ISCAS 3, CVPR 4, NeurIPS (NIPS) 9, GenAI in Finance 1, FM4LS 1, Robot Learning 1, PADS 1 | 24 | joined across conferences: dblp, same name |
 | Chris Russell | CVPR 9, MDEC 3, NeurIPS (NIPS) 11, SafeGenAI 1 | 24 | joined across conferences: dblp |
 | Christopher Zach | CVPR 18, MMBIA 1, CVGPU 1, NeurIPS (NIPS) 1, MLNCP 2, NeuroAI 1 | 24 | joined across conferences: dblp |
 | Chuan Zhang | DATE 1, ISCAS 23 | 24 | joined across conferences: dblp |
@@ -3435,8 +3446,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yifan Wang | DATE 2, DAC 1, ISCAS 1, CVPR 9, NTIRE 2, A4VM 1, NeurIPS (NIPS) 7, UrbanAI 1 | 24 | joined across conferences: dblp, same name |
 | Yingyu Liang | NeurIPS (NIPS) 16, AFM 1, ML and Compression 1, DistShift 1, ML Safety 1, OPT 1, R0-FoMo 1, SafeGenAI 1, Extreme Classification 1 | 24 | joined across conferences: dblp |
 | Yong Li | CVPR 2, NeurIPS (NIPS) 21, IWQoS 1 | 24 | joined across conferences: dblp |
+| Yong Wang | ISCAS 7, SC (Supercomputing) 1, CVPR 9, CLIC 1, NeurIPS (NIPS) 4, IWQoS 1, PADS 1 | 24 | joined across conferences: dblp |
 | Youngjae Kim | SAC 3, SC (Supercomputing) 6, MCHPC 1, NDM 1, PDSW (PDSW-DISCS) 4, DRBSD 1, AMGCC 5, Feedback Computing (FeBID) 1, ICS 2 | 24 | joined across conferences: dblp |
 | Yu Bai | NeurIPS (NIPS) 15, Collective Action 1, FMDM 1, GenAI in Finance 1, LAW 1, M3L 3, Meta-Learning 1, SEA 1 | 24 | joined across conferences: dblp |
+| Yu Liu | DATE 1, DAC 3, ICCAD 1, ASP-DAC 1, ISCAS 2, SAC 1, CVPR 5, CV4Clinic 1, NeurIPS (NIPS) 4, AI4Science 1, IWQoS 2, PADS 2 | 24 | joined across conferences: dblp |
 | Yu Su | CVPR 7, NeurIPS (NIPS) 13, Efficient Reasoning 1, MTI-LLM 1, AI4Science 1, FM4LS 1 | 24 | joined across conferences: dblp |
 | Yu Wu | CVPR 16, NeurIPS (NIPS) 6, AI4Music 1, FPI 1 | 24 | joined across conferences: dblp |
 | Yuliang Liu | SC (Supercomputing) 1, CVPR 14, NeurIPS (NIPS) 8, ENLSP 1 | 24 | joined across conferences: dblp |
@@ -3451,6 +3464,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zongming Guo | ISCAS 19, CVPR 5 | 24 | joined across conferences: dblp |
 | Hari Subramoni | SC (Supercomputing) 25, AI4S (MLHPC) 2, COMHPC 1, D-HPC 1, DLS 1, ExaMPI 1, PMBS 1, IPDRM 4, ICS 3, Imageomics 1, MICRO (Microprogramming Workshop) 1 | 23 | joined across conferences: dblp |
 | Christopher Stewart | ACSOS (ICAC) 27, AI4AS 1, SISSY 3, Feedback Computing (FeBID) 3, SASO 1, Imageomics 1, MICRO (Microprogramming Workshop) 2, IWQoS 1 | 23 | joined across conferences: dblp |
+| Alessandro Pellegrini | PECS 2, PADS 33 | 23 | joined across conferences: same name |
 | Christoph Hagleitner | DATE 12, DAC 1, FPL 13, ISCAS 4, SC (Supercomputing) 2, MICRO (Microprogramming Workshop) 1 | 23 | joined across conferences: dblp |
 | Lesley Shannon | DATE 2, ICCAD 1, FPL 12, DSD 2, ISFPGA 14, MICRO (Microprogramming Workshop) 1, CARRV 1 | 23 | joined across conferences: dblp |
 | Michel Berkelaar | IWLS 20, DATE 8, ICCAD 5 | 23 | joined across conferences: dblp, same name |
@@ -3461,6 +3475,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | James E. Smith | ARITH 1, DAC 1, SC (Supercomputing) 2, ICS 7, MICRO (Microprogramming Workshop) 18, PACS 1 | 23 | joined across conferences: dblp |
 | Anthony Stein | ACSOS (ICAC) 2, SeAC (MRT-SeAC) 1, SISSY 5, SASO 2, ARCS (Architektur von Rechensystemen) 9, LIFELIKE (SAOS) 10 | 23 | joined across conferences: dblp |
 | Giovanni Ansaloni | DATE 16, DAC 4, ICCAD 2, ASP-DAC 2, ISCAS 2, VLSI-SoC (IFIP VLSI) 2, PARMA-DITAM (PARMA) 1 | 23 | joined across conferences: dblp, same name |
+| Jason Liu | FlexScience (ScienceCloud) 1, PADS 28 | 23 | joined across conferences: dblp |
 | José Flich | DATE 10, DAC 1, ICCAD 1, FPL 1, DSD 6, SC (Supercomputing) 2, WACCPD 1, ICS 1, OPTICS 2, MICRO (Microprogramming Workshop) 1, NoCArc 1, ARCS (Architektur von Rechensystemen) 1, PARMA-DITAM (PARMA) 1 | 23 | joined across conferences: dblp |
 | Manling Li | CVPR 9, NeurIPS (NIPS) 12, GLFrontiers 2, LAW 4, MTI-LLM 1, ResponsibleFM 1 | 23 | joined across conferences: dblp |
 | Mohammad Norouzi | CVPR 5, L3D-IVU 1, NeurIPS (NIPS) 16, DGMs Applications 1, ENLSP 2, ML4CD 1, Score-Based Methods 1, Muslims in ML 2 | 23 | joined across conferences: dblp |
@@ -3496,7 +3511,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nicolas Papernot | CVPR 2, NeurIPS (NIPS) 17, Collective Action 1, PriML 2, RegML 2, MICRO (Microprogramming Workshop) 1 | 23 | joined across conferences: dblp |
 | Patrick G. Bridges | SC (Supercomputing) 9, HPDC 2, FTXS 1, ROSS 8, CANOPIE-HPC 1, ExaMPI 2, PMBS 1, ProTools (ESPT, VPA) 1 | 23 | joined across conferences: dblp |
 | Qibin Zhao | CVPR 5, VL3 (LLID) 1, NeurIPS (NIPS) 12, QTNML 7 | 23 | joined across conferences: dblp |
-| Smruti R. Sarangi | DATE 7, DAC 1, ICCAD 1, ASP-DAC 4, ISCAS 1, SAC 1, ICS 2, OPTICS 2, MICRO (Microprogramming Workshop) 6 | 23 | joined across conferences: dblp |
 | Zdenek Vasícek | IWLS 1, DATE 9, DAC 2, ICCAD 5, FPL 2, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 1, AxC 2 | 23 | joined across conferences: dblp, same name |
 | Zhiyi Yu | DATE 5, DAC 1, ICCAD 2, ASP-DAC 4, ISCAS 13 | 23 | joined across conferences: dblp, same name |
 | Alexander V. Veidenbaum | DATE 4, DAC 2, SC (Supercomputing) 4, ICS 10, ISFPGA 1, MICRO (Microprogramming Workshop) 2, PACS 1 | 23 | joined across conferences: dblp |
@@ -3527,6 +3541,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Patrizio Dazzi | SAC 2, HPDC 1, FlexScience (ScienceCloud) 1, FRAME 15, ORMaCloud 1, VHPC 1, SASO 3 | 23 | joined across conferences: dblp |
 | Peihao Wang | CVPR 8, NRI 1, LIMIT 1, NeurIPS (NIPS) 12, NEGEL 1, Compositional Learning 1 | 23 | joined across conferences: dblp |
 | Peng Cui | ISCAS 1, CVPR 10, Visual Surveillance 1, NeurIPS (NIPS) 10, DistShift 1, Red Teaming GenAI 1 | 23 | joined across conferences: dblp |
+| Qi Liu | DAC 7, ISCAS 12, CVPR 1, NeurIPS (NIPS) 2, AI4Science 1, PADS 1 | 23 | joined across conferences: dblp, same name |
 | Rasit Onur Topaloglu | DATE 5, DAC 3, ICCAD 10, ASP-DAC 5, HASP 1 | 23 | joined across conferences: dblp |
 | Sandip Ray | DATE 5, DAC 9, ICCAD 5, ASP-DAC 3, ISCAS 1, DUHDe 1 | 23 | joined across conferences: dblp |
 | Satyen Kale | NeurIPS (NIPS) 23, ENLSP 1 | 23 | joined across conferences: dblp |
@@ -3560,8 +3575,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Carmine Gravino | SEAA 18, SAC 5 | 23 | joined across conferences: dblp |
 | Changhu Wang | CVPR 17, CVsports 1, NeurIPS (NIPS) 5 | 23 | joined across conferences: dblp |
 | Chao Chen | CVPR 9, CVMI 1, SAIAD 1, NeurIPS (NIPS) 9, Imageomics 1, Med-NeurIPS 1, NeurReps 1 | 23 | joined across conferences: dblp |
+| Chao Wang | ISCAS 4, CVPR 8, AI4RWC 1, NeurIPS (NIPS) 8, IWQoS 1, PADS 1 | 23 | joined across conferences: dblp |
 | Charles H.-P. Wen | DATE 4, DAC 5, ICCAD 6, ASP-DAC 6, ISCAS 1, IWQoS 1 | 23 | joined across conferences: dblp |
-| Chen Liu | DATE 2, DAC 2, ISCAS 3, CVPR 4, NeurIPS (NIPS) 9, GenAI in Finance 1, FM4LS 1, Robot Learning 1 | 23 | joined across conferences: dblp, same name |
 | Chen Zhang | DAC 7, ICCAD 2, ASP-DAC 1, SC (Supercomputing) 2, ICS 1, CVPR 1, NeurIPS (NIPS) 1, ISFPGA 3, MICRO (Microprogramming Workshop) 5 | 23 | joined across conferences: dblp |
 | Cheng Liu | DATE 3, DAC 8, ICCAD 5, ASP-DAC 4, FPL 1, SC (Supercomputing) 1, OLAF 1 | 23 | joined across conferences: dblp, same name |
 | Chin-Long Wey | IWLS 1, DATE 1, DAC 3, ISCAS 17, ISFPGA 1 | 23 | joined across conferences: dblp, same name |
@@ -3576,6 +3591,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dezun Dong | DATE 1, ISCAS 1, SC (Supercomputing) 6, HPDC 1, ICS 10, CVPR 1, MICRO (Microprogramming Workshop) 1, IWQoS 2 | 23 | joined across conferences: dblp |
 | Di Zhang | CVPR 11, NeurIPS (NIPS) 10, Good Video 1, AI4Science 1 | 23 | joined across conferences: dblp |
 | Dinesh Pamunuwa | DATE 3, ICCAD 4, ISCAS 11, VLSI-SoC (IFIP VLSI) 2, 3D Integration 3 | 23 | joined across conferences: dblp |
+| Dongrui Fan | DATE 4, DAC 5, ICCAD 2, ISCAS 4, ICS 1, Weakly Supervised Learning 1, MICRO (Microprogramming Workshop) 4, ARCS (Architektur von Rechensystemen) 1, PADS 1 | 23 | joined across conferences: dblp |
 | Feiping Nie | CVPR 11, Component Analysis 1, NeurIPS (NIPS) 10, NEGEL 1 | 23 | joined across conferences: dblp |
 | Feng Liu | DATE 1, DAC 1, FPL 1, ISCAS 2, SC (Supercomputing) 3, CVPR 4, ABAW 1, NeurIPS (NIPS) 6, MLxOR 1, ML4AD (MLITS) 1, MICRO (Microprogramming Workshop) 1, IWQoS 1 | 23 | joined across conferences: dblp, same name |
 | Feng Liu | CVPR 21, 3DCINE 1, CVEU 1 | 23 | joined across conferences: dblp |
@@ -3634,7 +3650,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Peter Meer | CVPR 19, LCVPR 1, EEMCV 1, MVIV 1, 25 Years of RANSAC 1 | 23 | joined across conferences: dblp |
 | Piotr Milos | CVPR 1, NeurIPS (NIPS) 12, CML4Impact 1, CRL 1, Deep RL 4, UniReps 1, MATH-AI 1, ML4AD (MLITS) 1, WiML 1 | 23 | joined across conferences: dblp |
 | Praneeth Netrapalli | NeurIPS (NIPS) 21, DistShift 1, TRL 1 | 23 | joined across conferences: dblp |
-| Qi Liu | DAC 7, ISCAS 12, CVPR 1, NeurIPS (NIPS) 2, AI4Science 1 | 23 | joined across conferences: dblp, same name |
+| Qiang Guan | DATE 1, DAC 1, SC (Supercomputing) 4, HPDC 2, FTXS 1, AI4S (MLHPC) 2, Quantum-HPC Software Frameworks 1, ICS 1, QCCC 8, NeurIPS (NIPS) 1, PADS 1 | 23 | joined across conferences: dblp |
 | Qiang Liu | FPL 1, ISCAS 5, DSD 1, CVPR 6, NeurIPS (NIPS) 8, OPT 1, OTML 1 | 23 | joined across conferences: dblp |
 | Qing Guo | CVPR 12, AdvML (Art of Robustness) 1, NeurIPS (NIPS) 10 | 23 | joined across conferences: dblp |
 | Rahul Sarpeshkar | ISCAS 22, NeurIPS (NIPS) 1 | 23 | joined across conferences: dblp |
@@ -3644,6 +3660,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ravi Prakash Ramachandran | ISCAS 22, NeurIPS (NIPS) 1 | 23 | joined across conferences: dblp |
 | Resve A. Saleh | IWLS 1, DAC 6, ICCAD 4, ISCAS 12 | 23 | joined across conferences: dblp, same name |
 | Robert Pless | CVPR 14, POCV 1, MMBIA 1, ANM 1, Real-Time 3-D Sensors 1, Internet Vision 1, CCD 1, SyntaGen 1, NeurIPS (NIPS) 2 | 23 | joined across conferences: dblp |
+| Roger D. Chamberlain | DAC 3, ICCAD 1, FPL 2, ISCAS 1, SAC 1, SC (Supercomputing) 1, AI4S (MLHPC) 1, EPSOUQ-HPC 1, HPRCTA 1, RSDHA 1, UrgentHPC 1, Interactive HPC (Interactive and Urgent HPC) 1, ICS 1, ISFPGA 2, PADS 5 | 23 | joined across conferences: dblp |
 | Roman L. Lysecky | DATE 7, DAC 6, ICCAD 4, ASP-DAC 5, ISFPGA 1 | 23 | joined across conferences: dblp |
 | Ron Meir | NeurIPS (NIPS) 22, InfoCog 1 | 23 | joined across conferences: dblp |
 | Rui Chen | DATE 1, DAC 1, ISCAS 1, ICS 1, CVPR 8, NTIRE 2, UG2+ 2, NeurIPS (NIPS) 4, Bayesian Deep Learning 1, IWQoS 2 | 23 | joined across conferences: dblp, same name |
@@ -3684,10 +3701,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yijun Cui | DATE 1, DAC 1, ICCAD 2, FPL 1, ISCAS 17, CARRV 1 | 23 | joined across conferences: dblp, same name |
 | Yin Cui | CVPR 16, SUMO 1, NeurIPS (NIPS) 5, Video-Language Models 1 | 23 | joined across conferences: dblp |
 | Yiyi Liao | ISCAS 1, CVPR 17, NeurIPS (NIPS) 5 | 23 | joined across conferences: dblp |
-| Yong Wang | ISCAS 7, SC (Supercomputing) 1, CVPR 9, CLIC 1, NeurIPS (NIPS) 4, IWQoS 1 | 23 | joined across conferences: dblp |
 | Yong-Jin Liu | CVPR 18, HuMoGen 1, NeurIPS (NIPS) 4 | 23 | joined across conferences: dblp |
 | Youguang Zhang | DATE 5, DAC 1, ICCAD 2, ASP-DAC 1, ISCAS 14 | 23 | joined across conferences: dblp |
 | Yu-Min Lee | DATE 5, DAC 1, ICCAD 2, ASP-DAC 14, ISCAS 1 | 23 | joined across conferences: dblp |
+| Yuan Liu | ISCAS 2, QCCC 2, CVPR 5, ISIC 1, NeurIPS (NIPS) 5, Language Gamification 2, ML4H 2, WiML 1, ISFPGA 1, IWQoS 1, PADS 1 | 23 | joined across conferences: dblp, same name |
 | Yuan Zhang | DAC 1, ISCAS 1, CVPR 5, CVFAD 1, NeurIPS (NIPS) 9, GenAI in Finance 1, LLM Evaluation 1, VISA 1, IWQoS 3 | 23 | joined across conferences: dblp, same name |
 | Yunheung Paek | DATE 9, DAC 4, ICCAD 2, ASP-DAC 1, ISCAS 1, DSD 1, SCOPES 2, HASP 2, CARRV 1 | 23 | joined across conferences: dblp |
 | Zhan Ma | ISCAS 3, CVPR 13, NTIRE 1, CLIC 4, NeurIPS (NIPS) 2 | 23 | joined across conferences: dblp |
@@ -3710,13 +3727,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andy D. Pimentel | DATE 11, DAC 5, ASP-DAC 1, DSD 5, SAC 3, ICS 1, WOCC 1, PARMA-DITAM (PARMA) 2 | 22 | joined across conferences: dblp |
 | Benny Akesson | DATE 17, DAC 2, DSD 6, SEAA 1, WOCC 1, SCOPES 1 | 22 | joined across conferences: dblp |
 | Steve B. Furber | ARITH 1, DATE 5, FPL 2, ISCAS 12, DSD 2, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 1, ICS 1, NeuComp 2, Designing with Uncertainty 1 | 22 | joined across conferences: dblp |
+| Adolfy Hoisie | SC (Supercomputing) 13, ROSS 1, AI4S (MLHPC) 1, E2SC 2, PMBS 3, DRBSD 1, IPDRM 1, ICS 4, PADS 1 | 22 | joined across conferences: dblp |
 | Arnaud Virazel | DATE 16, DAC 2, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 4, AxC 3, SDD 1 | 22 | joined across conferences: dblp |
 | Chang Liu | DATE 2, CVPR 1, NeurIPS (NIPS) 13, AFM 1, Efficient Reasoning 1, FITML 1, LLM Evaluation 1, OWA 1, UniReps 1, LMRL 5 | 22 | joined across conferences: same name |
 | Christian Hochberger | IWLS 1, DATE 1, DAC 1, ICCAD 1, FPL 9, DSD 1, DSD/SEAA WiP 1, XLOOP 1, ARCS (Architektur von Rechensystemen) 10, DRS 1 | 22 | joined across conferences: dblp, initials, same name |
 | Henri E. Bal | SC (Supercomputing) 8, HPDC 13, Astro-HPC 1, MapReduce 1, 3DAPAS 1, ICS 1, SASO 1, PASA 1 | 22 | joined across conferences: dblp |
 | Martha White | NeurIPS (NIPS) 24, Deep RL 2, ARLET 1 | 22 | joined across conferences: dblp |
 | Sara Beery | CVPR 6, FGVC 1, NeurIPS (NIPS) 12, CompSust 2, DistShift 2, Imageomics 1, SafeGenAI 1, AI4Science 1, Climate Change AI 1 | 22 | joined across conferences: dblp |
-| Adolfy Hoisie | SC (Supercomputing) 13, ROSS 1, AI4S (MLHPC) 1, E2SC 2, PMBS 3, DRBSD 1, IPDRM 1, ICS 4 | 22 | joined across conferences: dblp |
 | Ernesto Sánchez | DATE 13, FPL 1, ISCAS 1, DSD 1, SAC 1, VLSI-SoC (IFIP VLSI) 6, AxC 2, SDD 1 | 22 | joined across conferences: dblp |
 | Gabriel Peyré | CVPR 4, S3D 1, NeurIPS (NIPS) 15, OTML 6 | 22 | joined across conferences: dblp |
 | Georgios Karakonstantis | ARITH 1, DATE 14, DAC 4, ICCAD 2, FPL 1, ISCAS 3, MICRO (Microprogramming Workshop) 1 | 22 | joined across conferences: dblp |
@@ -3799,6 +3816,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qian Zhang | ISCAS 12, CVPR 2, NeurIPS (NIPS) 2, IWQoS 7 | 22 | joined across conferences: dblp |
 | Rainer G. Spallek | ARITH 1, DATE 1, FPL 14, DSD 2, ARCS (Architektur von Rechensystemen) 3, DRS 2 | 22 | joined across conferences: dblp |
 | Rajiv V. Joshi | DATE 2, DAC 6, ICCAD 6, ISCAS 6, VLSI-SoC (IFIP VLSI) 2, CARRV 1 | 22 | joined across conferences: dblp |
+| Rajive L. Bagrodia | DAC 1, SC (Supercomputing) 3, PADS 19 | 22 | joined across conferences: dblp |
 | Ray C. C. Cheung | DATE 3, DAC 1, FPL 11, ISCAS 4, CVPR 1, ISFPGA 3 | 22 | joined across conferences: dblp |
 | Sheila McIlraith | SAC 1, NeurIPS (NIPS) 9, Deep RL 4, FMDM 2, GCRL 1, KR2ML 1, ML Safety 1, SafeRL Control 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, Pluralistic Alignment 2 | 22 | joined across conferences: dblp |
 | Shiyan Hu | DATE 2, DAC 8, ICCAD 13 | 22 | joined across conferences: dblp |
@@ -3825,7 +3843,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Biplab Banerjee | CVPR 6, PBVS (OTCBVS) 2, EarthVision 4, ECV 1, CEFRL 1, DIRA 1, L3D-IVU 2, MORSE 1, DG-EBF 1, NeurIPS (NIPS) 2, New in ML 1 | 22 | joined across conferences: dblp |
 | Chandu Visweswariah | IWLS 1, DATE 3, DAC 10, ICCAD 7, ASP-DAC 1 | 22 | joined across conferences: checked, dblp |
 | Chanyoung Park | ICCAD 1, CVPR 1, MAR 1, NeurIPS (NIPS) 13, AIDrugX 1, Efficient Reasoning 1, Reliable ML 1, AI4Science 3 | 22 | joined across conferences: dblp |
-| Chao Wang | ISCAS 4, CVPR 8, AI4RWC 1, NeurIPS (NIPS) 8, IWQoS 1 | 22 | joined across conferences: dblp |
 | Chen Bai | DATE 3, DAC 4, ICCAD 11, ASP-DAC 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 2 | 22 | joined across conferences: dblp, same name |
 | Chen Feng | CVPR 18, Deep Learning for Robotic Vision 1, NeurIPS (NIPS) 3 | 22 | joined across conferences: dblp |
 | Chen Wang | DAC 2, ICCAD 2, ASP-DAC 2, ISCAS 3, CVPR 4, CVMI 1, AI City 1, WDFM 1, NeurIPS (NIPS) 6 | 22 | joined across conferences: dblp |
@@ -3840,7 +3857,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Deheng Ye | SAC 2, CVPR 3, NeurIPS (NIPS) 14, Offline RL 1, LLM Persona 1, ISFPGA 1 | 22 | joined across conferences: dblp |
 | Dinggang Shen | CVPR 10, MMBIA 7, NeurIPS (NIPS) 4, Gaze Meets ML 1 | 22 | joined across conferences: dblp |
 | Djamila Aouada | CVPR 6, NORDIA 1, HAU3D 1, MSF 1, EarthVision 1, VUHCS (Look Into Person) 1, ECV 2, MULA 1, AI4Space 2, StruCo3D 1, NeurIPS (NIPS) 5 | 22 | joined across conferences: dblp |
-| Dongrui Fan | DATE 4, DAC 5, ICCAD 2, ISCAS 4, ICS 1, Weakly Supervised Learning 1, MICRO (Microprogramming Workshop) 4, ARCS (Architektur von Rechensystemen) 1 | 22 | joined across conferences: dblp |
 | Dongyoon Han | CVPR 12, NeurIPS (NIPS) 7, AFM 2, Efficient Reasoning 1 | 22 | joined across conferences: dblp |
 | Douglas L. Maskell | DATE 2, ICCAD 1, ASP-DAC 2, FPL 3, ISCAS 6, ISFPGA 4, OLAF 2, ARCS (Architektur von Rechensystemen) 2 | 22 | joined across conferences: dblp |
 | Ehsan Abbasnejad | CVPR 12, NTIRE 1, NeurIPS (NIPS) 9 | 22 | joined across conferences: dblp |
@@ -3908,7 +3924,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Partha Pratim Chakrabarti | DATE 6, DAC 2, ICCAD 3, ASP-DAC 3, ISCAS 5, EVW 1, GCV 1, ML Safety 1 | 22 | joined across conferences: dblp |
 | Polina Golland | CVPR 4, MMBIA 3, CVMI 1, NeurIPS (NIPS) 8, DGMs Applications 1, Med-NeurIPS 2, ML4PS (DLPS) 1, MLINI 1, NeurReps 1 | 22 | joined across conferences: dblp |
 | Prashant J. Shenoy | SC (Supercomputing) 2, HPDC 5, ACSOS (ICAC) 7, BERT2S 1, TS4H 2, IWQoS 5 | 22 | joined across conferences: dblp, same name |
-| Qiang Guan | DATE 1, DAC 1, SC (Supercomputing) 4, HPDC 2, FTXS 1, AI4S (MLHPC) 2, Quantum-HPC Software Frameworks 1, ICS 1, QCCC 8, NeurIPS (NIPS) 1 | 22 | joined across conferences: dblp |
 | Qin Wang | DATE 3, DAC 4, ASP-DAC 6, FPL 1, ISCAS 7, NeurIPS (NIPS) 1 | 22 | joined across conferences: dblp, same name |
 | Rabi N. Mahapatra | IWLS 1, DATE 3, DAC 8, ICCAD 4, ASP-DAC 3, ISCAS 1, DSD 1, ISFPGA 1 | 22 | joined across conferences: dblp, initials |
 | Raghavendra Ramachandra | CVPR 2, PBVS (OTCBVS) 5, Biometrics 5, NTIRE 7, WMF 1, SAFE 1, ML4AD (MLITS) 1 | 22 | joined across conferences: dblp |
@@ -3961,6 +3976,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xinyu Zhang | DATE 2, DAC 3, FPL 1, CVPR 8, NeurIPS (NIPS) 6, GenAI4Health 1, LLM Persona 1 | 22 | joined across conferences: dblp |
 | Xu Tan | CVPR 2, NeurIPS (NIPS) 19, OWA 1 | 22 | joined across conferences: dblp |
 | Xuan Zhang | DATE 1, ICCAD 2, ISCAS 3, CVPR 2, NTIRE 1, NeurIPS (NIPS) 11, OPT 1, AI4Science 1 | 22 | joined across conferences: dblp |
+| Xueqi Cheng | DATE 1, SAC 5, CVPR 5, NeurIPS (NIPS) 9, ResponsibleFM 1, PADS 1 | 22 | joined across conferences: dblp |
 | Yali Li | CVPR 17, NeurIPS (NIPS) 5 | 22 | joined across conferences: dblp |
 | Yan Lu | DATE 1, ICCAD 1, ASP-DAC 3, ISCAS 16, VLSI-SoC (IFIP VLSI) 1 | 22 | joined across conferences: dblp, same name |
 | Yang Zhao | DATE 1, ICCAD 1, ISCAS 7, CVPR 6, NTIRE 1, ECV 1, VL3 (LLID) 1, AISTORY 1, NeurIPS (NIPS) 2, MTI-LLM 1 | 22 | joined across conferences: dblp, same name |
@@ -3969,10 +3985,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yifan Zhang | CVPR 7, NeurIPS (NIPS) 11, ML Safety 1, nCSI 1, DL4C 1, ICBINB 1 | 22 | joined across conferences: dblp |
 | Yihan Wang | ICCAD 1, VLSI-SoC (IFIP VLSI) 1, CVPR 5, NTIRE 1, NeurIPS (NIPS) 10, DistShift 1, ML Safety 1, Reliable ML 2 | 22 | joined across conferences: dblp, same name |
 | Yiren Zhao | FPL 2, CVPR 2, NeurIPS (NIPS) 9, AFM 1, All Things Attention 1, OPT 1, AI4Science 1, ICBINB 1, ML for Systems 2, WiML 2 | 22 | joined across conferences: dblp |
-| Yu Liu | DATE 1, DAC 3, ICCAD 1, ASP-DAC 1, ISCAS 2, SAC 1, CVPR 5, CV4Clinic 1, NeurIPS (NIPS) 4, AI4Science 1, IWQoS 2 | 22 | joined across conferences: dblp |
 | Yu Liu | CVPR 14, HiGen 1, NeurIPS (NIPS) 7 | 22 | joined across conferences: dblp |
 | Yuan Gao | ISCAS 1, SAC 1, CVPR 4, AI City 1, NeurIPS (NIPS) 13, OWA 1, ARCS (Architektur von Rechensystemen) 1 | 22 | joined across conferences: dblp |
-| Yuan Liu | ISCAS 2, QCCC 2, CVPR 5, ISIC 1, NeurIPS (NIPS) 5, Language Gamification 2, ML4H 2, WiML 1, ISFPGA 1, IWQoS 1 | 22 | joined across conferences: dblp, same name |
 | Yuan Zhou | DATE 1, DAC 3, CVPR 10, NeurIPS (NIPS) 2, ResponsibleFM 1, ISFPGA 4, MICRO (Microprogramming Workshop) 1 | 22 | joined across conferences: dblp |
 | Yuchen Fan | DATE 1, CVPR 6, NTIRE 10, CLIC 1, NeurIPS (NIPS) 4 | 22 | joined across conferences: dblp |
 | Yuhang Zang | CVPR 12, NeurIPS (NIPS) 10 | 22 | joined across conferences: dblp |
@@ -3995,6 +4009,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kees A. Vissers | DATE 8, DAC 2, ICCAD 2, FPL 4, VLSI-SoC (IFIP VLSI) 1, IA3 1, ISFPGA 10, MICRO (Microprogramming Workshop) 1, PARMA-DITAM (PARMA) 1 | 21 | joined across conferences: dblp |
 | Andy M. Tyrrell | DATE 8, ASP-DAC 1, FPL 2, ISCAS 1, DSD 1, SEAA 9, VLSI-SoC (IFIP VLSI) 1, AWARE (AWARENESS) 1, PerAda 1, Designing with Uncertainty 3 | 21 | joined across conferences: dblp |
 | Paolo Bernardi | IWLS 1, DATE 18, VLSI-SoC (IFIP VLSI) 3, eARTS (ARTe) 2, AxC 1, SDD 3 | 21 | joined across conferences: dblp, same name |
+| Walid A. Najjar | DATE 3, DAC 1, ICCAD 2, FPL 12, IA3 1, ICS 2, ISFPGA 2, MICRO (Microprogramming Workshop) 4, PADS 1 | 21 | joined across conferences: dblp |
 | Michael J. Flynn | ARITH 7, ICCAD 1, FPL 4, ISCAS 2, DSD 1, SEAA 1, ICS 1, ISFPGA 2, MICRO (Microprogramming Workshop) 7, ARCS (Architektur von Rechensystemen) 1 | 21 | joined across conferences: dblp |
 | Thilo Pionteck | DATE 1, ASP-DAC 1, FPL 12, ISCAS 1, VLSI-SoC (IFIP VLSI) 2, ISFPGA 1, ARCS (Architektur von Rechensystemen) 7, DRS 2 | 21 | joined across conferences: dblp |
 | Satrajit Chatterjee | IWLS 15, DATE 1, DAC 2, ICCAD 6, ISCAS 1, ISFPGA 1 | 21 | joined across conferences: dblp, same name |
@@ -4021,6 +4036,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hongce Zhang | IWLS 3, DATE 4, DAC 6, ICCAD 7, ASP-DAC 3 | 21 | joined across conferences: dblp, same name |
 | Julien Ryckaert | DATE 7, DAC 3, ICCAD 3, ISCAS 7, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 21 | joined across conferences: dblp |
 | Jun Ohta | ASP-DAC 5, ISCAS 14, VLSI-SoC (IFIP VLSI) 4 | 21 | joined across conferences: dblp |
+| Jörg Keller | SAC 1, PECS 1, SCOPES 2, ARCS (Architektur von Rechensystemen) 3, VERFE 7, PASA 6, PARS 2, PADS 1 | 21 | joined across conferences: dblp, same name |
 | Mahantesh Halappanavar | DATE 1, SC (Supercomputing) 9, WORKS 1, HiPCNA-PG 2, IA3 2, PMBS 1, ICS 4, NeurIPS (NIPS) 3 | 21 | joined across conferences: dblp |
 | Margret Keuper | AI4S (MLHPC) 1, CVPR 5, AdvML (Art of Robustness) 1, FGVC 1, NeurIPS (NIPS) 5, DistShift 2, Interpretable AI 1, L2S 2, Lock-LLM 1, Meta-Learning 1, Reliable ML 1, UniReps 1, Climate Change AI 1 | 21 | joined across conferences: dblp |
 | Nuno Horta | DATE 9, DAC 1, ASP-DAC 1, ISCAS 11, VLSI-SoC (IFIP VLSI) 1 | 21 | joined across conferences: dblp |
@@ -4244,7 +4260,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xing Huang | DATE 6, DAC 6, ICCAD 4, ASP-DAC 3, VLSI-SoC (IFIP VLSI) 2 | 21 | joined across conferences: dblp |
 | Xingang Pan | CVPR 13, NeurIPS (NIPS) 8 | 21 | joined across conferences: dblp |
 | Xinge Zhu | CVPR 15, OmniCV 1, NeurIPS (NIPS) 5 | 21 | joined across conferences: dblp |
-| Xueqi Cheng | DATE 1, SAC 5, CVPR 5, NeurIPS (NIPS) 9, ResponsibleFM 1 | 21 | joined across conferences: dblp |
 | Yali Wang | CVPR 19, NeurIPS (NIPS) 2 | 21 | joined across conferences: dblp |
 | Yang Guo | IWLS 1, DATE 4, DAC 3, ICCAD 1, ASP-DAC 4, ISCAS 4, DSD 2, CVPR 1, MICRO (Microprogramming Workshop) 1 | 21 | joined across conferences: dblp, same name |
 | Yang Liu | CVPR 6, MAR 2, NeurIPS (NIPS) 11, AI4D3 1, MATH-AI 1 | 21 | joined across conferences: dblp |
@@ -4281,6 +4296,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhongzhi Luan | SC (Supercomputing) 10, HPDC 1, ICS 6, MICRO (Microprogramming Workshop) 1, IWQoS 3 | 21 | joined across conferences: dblp |
 | Zilong Huang | CVPR 13, Agriculture-Vision 1, MAI 1, NeurIPS (NIPS) 6 | 21 | joined across conferences: dblp |
 | Ivo Bolsens | DATE 18, DAC 9, ICCAD 2, ASP-DAC 2, FPL 3, ISCAS 1, SC (Supercomputing) 1, ISFPGA 1 | 20 | joined across conferences: dblp, same name |
+| Hong Va Leong | SAC 33, HPDC 1, MUCS 1, PADS 1 | 20 | joined across conferences: dblp |
 | John W. Lockwood | DAC 1, FPL 14, ISCAS 2, ISFPGA 15, DS-FPGA 1 | 20 | joined across conferences: dblp, initials |
 | Paul D. Franzon | DATE 1, DAC 9, ICCAD 5, ASP-DAC 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 2, Emerging Memory Solutions 3, 3D Integration 5, ISFPGA 2 | 20 | joined across conferences: dblp |
 | Hartmut Schmeck | FPL 1, SAC 2, VLSI-SoC (IFIP VLSI) 1, ACSOS (ICAC) 5, BADS 1, OC 1, SISSY 2, SOAR 1, SASO 7, ARCS (Architektur von Rechensystemen) 8 | 20 | joined across conferences: dblp |
@@ -4291,7 +4307,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Samuel Kounev | PECS 1, ACSOS (ICAC) 15, EMSAC 1, SeAC (MRT-SeAC) 1, SPS 1, SASO 5, HotCloudPerf 3, IWQoS 1 | 20 | joined across conferences: dblp |
 | Yves Robert | ARITH 1, SC (Supercomputing) 13, HPDC 1, FTXS 5, PMBS 4, ScalAH (ScalA) 1, ICS 3 | 20 | joined across conferences: dblp |
 | Dorsa Sadigh | DAC 1, CVPR 1, NeurIPS (NIPS) 13, Cooperative AI 1, FMDM 2, LaReL 1, TSRML 2, HiLL 1, Robot Learning 5 | 20 | joined across conferences: dblp |
-| Walid A. Najjar | DATE 3, DAC 1, ICCAD 2, FPL 12, IA3 1, ICS 2, ISFPGA 2, MICRO (Microprogramming Workshop) 4 | 20 | joined across conferences: dblp |
+| Philip A. Wilsey | SEAA 1, VLSI-SoC (IFIP VLSI) 2, PADS 24 | 20 | joined across conferences: dblp |
 | Kento Sato | SC (Supercomputing) 11, HPDC 3, FlexScience (ScienceCloud) 1, FTXS 1, ROSS 1, REX-IO 2, AI4S (MLHPC) 1, CIOS 1, EPSOUQ-HPC 1, PDSW (PDSW-DISCS) 1, SuperCheck 1, ICS 1, NeurIPS (NIPS) 1 | 20 | joined across conferences: dblp |
 | Antonio Miele | DATE 16, DAC 1, ICCAD 1, ASP-DAC 2, FPL 2, DSD 3 | 20 | joined across conferences: dblp |
 | David E. Keyes | SC (Supercomputing) 15, IA3 1, PAW-ATM (PAW) 1, ProTools (ESPT, VPA) 1, ICS 3, NeurIPS (NIPS) 1, AFM 2, MLNCP 1 | 20 | joined across conferences: dblp, same name |
@@ -4334,11 +4350,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dustin Tran | Uncertainty and Robustness 1, NeurIPS (NIPS) 16, Bayesian Deep Learning 3, DistShift 2 | 20 | joined across conferences: dblp |
 | Jonathan Tompson | CVPR 5, Brave New Ideas 1, NeurIPS (NIPS) 5, Deep RL 2, FMDM 1, Instruction 1, Offline RL 1, GenPlan 1, Robot Learning 5 | 20 | joined across conferences: dblp |
 | João F. Henriques | CVPR 8, CVsports 1, NRI 1, NeurIPS (NIPS) 9, Pre-registration 2, WiML 1 | 20 | joined across conferences: dblp |
-| Jörg Keller | SAC 1, PECS 1, SCOPES 2, ARCS (Architektur von Rechensystemen) 3, VERFE 7, PASA 6, PARS 2 | 20 | joined across conferences: dblp, same name |
 | Kanad Basu | DATE 6, DAC 10, ISCAS 2, VLSI-SoC (IFIP VLSI) 1, Sustainability in Security 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 20 | joined across conferences: dblp |
 | Neil D. Lawrence | CVPR 2, NeurIPS (NIPS) 19, Pre-registration 1 | 20 | joined across conferences: dblp |
 | Nick van der Meijs | DATE 6, DAC 6, ICCAD 6, ASP-DAC 2, ISCAS 2 | 20 | joined across conferences: dblp |
 | Niloofar Mireshghallah | NeurIPS (NIPS) 6, BRC 1, ENLSP 1, LLM Evaluation 2, PriML 2, Red Teaming GenAI 3, RegML 2, Safe Agents 1, SafeGenAI 1, SoLaR 2, MATH-AI 1 | 20 | joined across conferences: dblp |
+| Paolo Faraboschi | DATE 1, ICCAD 1, ASP-DAC 1, DSD 1, SEAA 1, HPDC 1, AI4S (MLHPC) 1, PDSW (PDSW-DISCS) 1, PEHC 1, XLOOP 1, Red Teaming GenAI 1, ISFPGA 1, MICRO (Microprogramming Workshop) 9, PADS 1 | 20 | joined across conferences: dblp |
 | Randy H. Katz | DAC 12, ICCAD 3, SC (Supercomputing) 2, CARRV 1, IWQoS 4 | 20 | joined across conferences: dblp |
 | Valerio Pascucci | SAC 1, SC (Supercomputing) 12, HPDC 5, EduHPC 1, ISAV 1, ICS 1, GLFrontiers 1 | 20 | joined across conferences: dblp |
 | Vipin Kumar | DAC 2, SC (Supercomputing) 17, ICS 1, NeurIPS (NIPS) 1, AI for Earth Sciences 1 | 20 | joined across conferences: dblp, same name |
@@ -4373,12 +4389,14 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Krishnamurthy Dvijotham | CVPR 3, NeurIPS (NIPS) 10, DistShift 3, Lock-LLM 1, RBFM 1, FL@FM (SpicyFL) 1, HiLL 1, WiML 1 | 20 | joined across conferences: dblp |
 | Kwan-Liu Ma | SAC 2, SC (Supercomputing) 11, LSAP 1, MapReduce 1, PMBS 1, ProTools (ESPT, VPA) 1, UltraVis 2, XAI4CV 2 | 20 | joined across conferences: dblp |
 | Laurent Charlin | NeurIPS (NIPS) 13, All Things Attention 1, Instruction 1, MTI-LLM 1, NeurReps 1, UniReps 1, Compositional Learning 1, LatinX in AI 1, WiML 1 | 20 | joined across conferences: dblp |
+| Lei Zhao | DAC 2, ICCAD 2, ASP-DAC 2, FPL 2, ISCAS 2, ICS 1, CVPR 1, NeurIPS (NIPS) 4, Bayesian Deep Learning 1, MLNCP 1, ISFPGA 1, ARCS (Architektur von Rechensystemen) 1, PADS 1 | 20 | joined across conferences: dblp, same name |
 | Mahdi Soltanolkotabi | CVPR 1, TMM-OpenWorld 1, NeurIPS (NIPS) 13, AIM-FM 1, DL and Inverse Problems 2, M3L 1, MLSB 1, RBFM 1 | 20 | joined across conferences: dblp |
 | Miles Cranmer | NeurIPS (NIPS) 8, D3S3 1, ML4PS (DLPS) 7, Pre-registration 2, AI4Science 3 | 20 | joined across conferences: dblp |
 | Minjia Zhang | DAC 1, SC (Supercomputing) 3, CVPR 1, MAR 1, NeurIPS (NIPS) 9, ENLSP 3, AI4Science 1, WANT 1, MICRO (Microprogramming Workshop) 1 | 20 | joined across conferences: dblp |
 | Muhammad Hassan | IWLS 2, IWSBP 3, DATE 7, DAC 2, ICCAD 1, ASP-DAC 3, DSD 2, RegML 1 | 20 | joined across conferences: same name |
 | Orazio Gallo | CVPR 13, EVW 3, TOF-CV 1, IWMV 1, ACVHL 1, NeurIPS (NIPS) 2 | 20 | joined across conferences: dblp |
 | Paul N. Whatmough | DATE 2, DAC 3, ASP-DAC 1, FPL 1, ISCAS 3, EDGE 1, NeurIPS (NIPS) 5, MICRO (Microprogramming Workshop) 5 | 20 | joined across conferences: dblp |
+| Pen-Chung Yew | DAC 1, SC (Supercomputing) 4, ICS 9, MICRO (Microprogramming Workshop) 5, PADS 2 | 20 | joined across conferences: dblp |
 | Pratik Chaudhari | CVPR 1, PHAROS (DEF-AI-MIA) 1, NeurIPS (NIPS) 8, DGM4H 1, DistShift 2, DL-IG 1, Med-NeurIPS 4, NeuroAI 1, AdvML-Frontiers 1, AI4Science 1 | 20 | joined across conferences: dblp |
 | Quan Chen | DATE 2, DAC 1, ICCAD 11, ASP-DAC 5, ISCAS 1, NeurIPS (NIPS) 1 | 20 | joined across conferences: dblp, same name |
 | Renjie Liao | CVPR 11, NTIRE 1, NeurIPS (NIPS) 7, AFM 1, MATH-AI 1 | 20 | joined across conferences: dblp |
@@ -4438,7 +4456,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Di Lin | CVPR 13, NeurIPS (NIPS) 7 | 20 | joined across conferences: dblp |
 | Ding Liu | CVPR 7, NTIRE 9, NeurIPS (NIPS) 4 | 20 | joined across conferences: dblp |
 | Dmitry B. Goldgof | SAC 1, CVPR 15, Biometrics 1, V4HCI (CVPRHCI, RTV4HCI) 1, ANM 1, PHAROS (DEF-AI-MIA) 1 | 20 | joined across conferences: dblp |
-| Dmitry Ponomarev | DATE 1, DAC 5, ICCAD 2, ASP-DAC 1, ICS 2, MICRO (Microprogramming Workshop) 6, HASP 2, PACS 1 | 20 | joined across conferences: dblp |
 | Dongbo Min | ISCAS 1, CVPR 14, NeurIPS (NIPS) 5 | 20 | joined across conferences: dblp |
 | Edgar Dobriban | NeurIPS (NIPS) 15, Efficient Reasoning 1, M3L 1, OPT 1, R0-FoMo 1, SPIGM 1 | 20 | joined across conferences: dblp |
 | Ediz Çetin | FPL 3, ISCAS 17 | 20 | joined across conferences: dblp |
@@ -4641,7 +4658,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhiyang Dou | CVPR 9, NeurIPS (NIPS) 11 | 20 | joined across conferences: dblp |
 | Zhuang Liu | CVPR 13, NeurIPS (NIPS) 7 | 20 | joined across conferences: dblp |
 | Zirui Wang | DATE 1, DAC 1, ICCAD 1, CVPR 5, GCV 1, MAR 1, NeurIPS (NIPS) 7, Deep RL 1, FMDM 1, Video-Language Models 1 | 20 | joined across conferences: dblp, same name |
-| Hong Va Leong | SAC 33, HPDC 1, MUCS 1 | 19 | joined across conferences: dblp |
 | Ataberk Olgun | DATE 1, ASP-DAC 1, ICS 1, Ramulator & DRAM Bender 15, MCCSys 4, MICRO (Microprogramming Workshop) 11, A3 1 | 19 | joined across conferences: dblp, same name |
 | Scott Pakin | SC (Supercomputing) 22, HPDC 2, E2SC 2, HUST 1, LLVM-HPC 1, PAW-ATM (PAW) 1, PMBS 1, ICS 1, CBP 1 | 19 | joined across conferences: dblp |
 | Doug Burger | DATE 2, FPL 2, SC (Supercomputing) 1, ICS 2, NeurIPS (NIPS) 1, OOD Brains 1, ISFPGA 1, MICRO (Microprogramming Workshop) 19 | 19 | joined across conferences: dblp, same name |
@@ -4664,13 +4680,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chenlin Meng | CVPR 5, Agriculture-Vision 1, NeurIPS (NIPS) 12, CompSust 1, Diffusion Models 2, Score-Based Methods 2 | 19 | joined across conferences: dblp |
 | Dan Klein | CVPR 2, NeurIPS (NIPS) 18, Language Gamification 1, LLM Evaluation 1, MIC 1 | 19 | joined across conferences: dblp |
 | Evgenia Smirni | SC (Supercomputing) 3, HPDC 2, ACSOS (ICAC) 8, ICS 6, WOCC 1, HotCloudPerf 1, MICRO (Microprogramming Workshop) 1, IWQoS 1 | 19 | joined across conferences: dblp |
+| Hal Finkel | FPL 1, SC (Supercomputing) 8, IA3 1, LLVM-HPC 4, P3HPC 1, PMBS 1, SE-HPCCSE 1, UltraVis 1, DRBSD 1, ISFPGA 3, PADS 1 | 19 | joined across conferences: dblp |
 | José E. Moreira | SC (Supercomputing) 10, ICS 11, SCOPES 1, MICRO (Microprogramming Workshop) 1 | 19 | joined across conferences: dblp |
 | Niki Kilbertus | NeurIPS (NIPS) 11, CDS 1, Consequential Decisions 1, CML4Impact 1, CRL 1, D3S3 1, ML4PS (DLPS) 1, MLECON 1, NeurReps 1, PriML 1, Reliable ML 1, AI4Science 1, LMRL 1 | 19 | joined across conferences: dblp |
 | Alessio Burrello | DATE 15, DAC 3, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 1, EVW 1 | 19 | joined across conferences: dblp |
 | Daniel McDuff | CVPR 2, PBVS (OTCBVS) 1, AMFG 2, CVPM 5, NeurIPS (NIPS) 9, AIM-FM 1, ML4AD (MLITS) 1, TS4H 1 | 19 | joined across conferences: dblp |
 | Edward Choi | CVPR 2, NeurIPS (NIPS) 16, DGMs Applications 1, SyntheticData4ML 2, TS4H 1 | 19 | joined across conferences: dblp |
 | Guillaume Rabusseau | NeurIPS (NIPS) 12, Meta-Learning 1, ML4PS (DLPS) 1, NPGML 1, QTNML 7 | 19 | joined across conferences: dblp |
-| Hal Finkel | FPL 1, SC (Supercomputing) 8, IA3 1, LLVM-HPC 4, P3HPC 1, PMBS 1, SE-HPCCSE 1, UltraVis 1, DRBSD 1, ISFPGA 3 | 19 | joined across conferences: dblp |
 | Justin M. Solomon | CVPR 3, NeurIPS (NIPS) 15, DistShift 2, OTML 2 | 19 | joined across conferences: dblp |
 | Max Tegmark | MAR 1, NeurIPS (NIPS) 9, ATTRIB 1, ML4PS (DLPS) 2, NeurReps 2, ResponsibleFM 2, UniReps 2, AI4Science 2, MATH-AI 1 | 19 | joined across conferences: dblp |
 | Mengye Ren | CVPR 6, NeurIPS (NIPS) 9, AFM 2, EWM 1, MemARI 1, Meta-Learning 1, Compositional Learning 1, MATH-AI 1 | 19 | joined across conferences: dblp |
@@ -4692,7 +4708,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kaifeng Lyu | NeurIPS (NIPS) 11, DynaFront 1, ENLSP 1, M3L 3, OPT 2, ResponsibleFM 1, MATH-AI 1, WANT 1 | 19 | joined across conferences: dblp |
 | Karthikeyan Natesan Ramamurthy | CVPR 1, Diff-CVML 2, NeurIPS (NIPS) 12, ATTRIB 1, SoLaR 1, TDA and Beyond 2, Pluralistic Alignment 2 | 19 | joined across conferences: dblp |
 | Nathan DeBardeleben | DATE 2, SC (Supercomputing) 4, HPDC 4, FTXS 4, AI4S (MLHPC) 2, DRBSD 1, ICS 1, Dependable GPU Computing 1, ML4PS (DLPS) 1, MICRO (Microprogramming Workshop) 1 | 19 | joined across conferences: dblp |
-| Paolo Faraboschi | DATE 1, ICCAD 1, ASP-DAC 1, DSD 1, SEAA 1, HPDC 1, AI4S (MLHPC) 1, PDSW (PDSW-DISCS) 1, PEHC 1, XLOOP 1, Red Teaming GenAI 1, ISFPGA 1, MICRO (Microprogramming Workshop) 9 | 19 | joined across conferences: dblp |
 | Pi-Cheng Hsiu | DAC 10, ICCAD 4, SAC 7 | 19 | joined across conferences: dblp |
 | Ron O. Dror | ARITH 2, DAC 1, SC (Supercomputing) 9, CVPR 1, NeurIPS (NIPS) 3, MLSB 5 | 19 | joined across conferences: dblp |
 | Sam T. Roweis | CVPR 1, NeurIPS (NIPS) 20 | 19 | joined across conferences: dblp |
@@ -4714,7 +4729,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dinesh Bhatia | DAC 1, ASP-DAC 3, FPL 13, ISCAS 3 | 19 | joined across conferences: dblp |
 | Eva L. Dyer | DAC 1, NeurIPS (NIPS) 13, BrainBodyFM 4, NPGML 2 | 19 | joined across conferences: dblp |
 | Fang Wang | DATE 7, DAC 1, SC (Supercomputing) 4, HPDC 2, IWQoS 6 | 19 | joined across conferences: dblp |
-| Farshad Moradi | ISCAS 16, VLSI-SoC (IFIP VLSI) 4 | 19 | joined across conferences: dblp |
 | Gerald Tesauro | ACSOS (ICAC) 4, NeurIPS (NIPS) 15, InfoCog 1 | 19 | joined across conferences: dblp |
 | Gokul Swamy | NeurIPS (NIPS) 9, Causal Sequential 1, DDM 1, Deep RL 1, EWM 1, Offline RL 2, SafeRL Control 1, ARLET 2, Robot Learning 2 | 19 | joined across conferences: dblp |
 | Haoran Zhang | NeurIPS (NIPS) 6, DistShift 2, Med-NeurIPS 2, ML4H 1, RBFM 1, Reliable ML 1, RoSMo 1, TS4H 1, WiML 5 | 19 | joined across conferences: dblp |
@@ -4726,7 +4740,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinghui Chen | CVPR 1, NeurIPS (NIPS) 14, FL-NeurIPS 2, GLFrontiers 2, FL@FM (SpicyFL) 1 | 19 | joined across conferences: dblp |
 | Jose Renau | IWLS 2, DAC 2, ISCAS 3, VLSI-SoC (IFIP VLSI) 1, ICS 2, ISFPGA 2, MICRO (Microprogramming Workshop) 7, CARRV 1 | 19 | joined across conferences: dblp, same name |
 | Juan A. Montiel-Nelson | DATE 8, ISCAS 8, DSD 4 | 19 | joined across conferences: dblp |
-| Lei Zhao | DAC 2, ICCAD 2, ASP-DAC 2, FPL 2, ISCAS 2, ICS 1, CVPR 1, NeurIPS (NIPS) 4, Bayesian Deep Learning 1, MLNCP 1, ISFPGA 1, ARCS (Architektur von Rechensystemen) 1 | 19 | joined across conferences: dblp, same name |
 | Liang-Yan Gui | CVPR 13, Precognition 1, DLGC (SkelNetOn) 1, NeurIPS (NIPS) 5 | 19 | joined across conferences: dblp |
 | Luciano Ost | DATE 2, DAC 2, ASP-DAC 2, ISCAS 4, DSD 1, VLSI-SoC (IFIP VLSI) 9 | 19 | joined across conferences: dblp |
 | Mathieu Aubry | CVPR 10, EarthVision 2, IMW 1, CVFAD 1, NeurIPS (NIPS) 5, OPT 1 | 19 | joined across conferences: dblp |
@@ -4745,6 +4758,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaojian (Shawn) Ma | CVPR 4, NeurIPS (NIPS) 10, FMDM 1, GCRL 1, OWA 3, ALOE 1 | 19 | joined across conferences: dblp |
 | Xiaoqing Xu | IWLS 2, DATE 2, DAC 6, ICCAD 4, ASP-DAC 5, MICRO (Microprogramming Workshop) 1 | 19 | joined across conferences: dblp, same name |
 | Xiaoye S. Li | ARITH 3, SC (Supercomputing) 12, FTXS 1, Correctness 1, IA3 1, PMBS 1, ICS 1 | 19 | joined across conferences: dblp |
+| Yan Xu | DAC 2, FPL 1, ISCAS 1, CVPR 4, NICE 1, NeurIPS (NIPS) 7, HOO 1, ICBINB 1, PADS 2 | 19 | joined across conferences: dblp |
 | Yannis Avrithis | CVPR 16, XAI4CV 1, NeurIPS (NIPS) 2, INTERPOLATE 1 | 19 | joined across conferences: dblp |
 | Yi Ren | DAC 1, ICCAD 2, ASP-DAC 1, NTIRE 2, SketchDL 1, O-DRUM 1, NeurIPS (NIPS) 3, INTERPOLATE 1, Language Gamification 2, AI4Mat 1, AI4Science 1, Compositional Learning 1, MICRO (Microprogramming Workshop) 3 | 19 | joined across conferences: dblp, same name |
 | Yu Feng | DAC 2, ICCAD 4, CVPR 2, NeurIPS (NIPS) 2, MICRO (Microprogramming Workshop) 10 | 19 | joined across conferences: dblp |
@@ -4908,6 +4922,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Moontae Lee | CVPR 2, MMFM 1, NeurIPS (NIPS) 13, AFM 1, FMDM 2 | 19 | joined across conferences: dblp |
 | Nanxuan Zhao | CVPR 15, WFM 1, NeurIPS (NIPS) 3 | 19 | joined across conferences: dblp |
 | Nick Barnes | CVPR 12, Beyond Multiview Geometry 1, EventVision 1, Learning 3D Generative Models 1, L3D-IVU 1, NeurIPS (NIPS) 3 | 19 | joined across conferences: dblp |
+| Nikhil Jain | SC (Supercomputing) 11, ICS 6, PADS 2 | 19 | joined across conferences: dblp |
 | Ning Lin | DAC 10, ICCAD 6, ASP-DAC 1, NeurIPS (NIPS) 2 | 19 | joined across conferences: dblp |
 | Nitesh V. Chawla | SC (Supercomputing) 1, HPDC 1, CVPR 3, NeurIPS (NIPS) 10, GLFrontiers 1, ResponsibleFM 2, SafeGenAI 1 | 19 | joined across conferences: dblp |
 | Noel E. O'Connor | ISCAS 3, SAC 1, CVPR 6, PBVS (OTCBVS) 2, Agriculture-Vision 1, VAND 1, PHAROS (DEF-AI-MIA) 3, NeurIPS (NIPS) 1, WiML 1 | 19 | joined across conferences: dblp |
@@ -5106,7 +5121,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yibo Yang | CVPR 7, NeurIPS (NIPS) 10, ML and Compression 3 | 18 | joined across conferences: dblp |
 | Yixuan Yuan | CVPR 12, NeurIPS (NIPS) 6, AIM-FM 2 | 18 | joined across conferences: dblp |
 | Youssef Mroueh | CVPR 2, NeurIPS (NIPS) 12, OTML 4, SoLaR 1, AI4Mat 1 | 18 | joined across conferences: dblp |
-| Zhiling Lan | SC (Supercomputing) 10, HPDC 4, ROSS 1, MCHPC 1, ACSOS (ICAC) 1, ICS 2, DDDAS 1 | 18 | joined across conferences: dblp |
 | Aggelos K. Katsaggelos | ISCAS 5, CVPR 6, PBVS (OTCBVS) 1, CCD 1, TCV 1, AI4Space 1, NeurIPS (NIPS) 2, Black in AI 1, ISFPGA 1 | 18 | joined across conferences: dblp |
 | Ali Borji | CVPR 16, EgoVis (EPIC, Egocentric Vision) 1, NeurIPS (NIPS) 1, ICBINB 1 | 18 | joined across conferences: dblp |
 | Bin Yu | NeurIPS (NIPS) 12, CML4Impact 1, Instruction 1, Med Datasets 1, Offline RL 1, OPT 1, XAIA 2 | 18 | joined across conferences: dblp |
@@ -5141,7 +5155,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Natalie D. Enright Jerger | DATE 2, SC (Supercomputing) 1, ICS 1, MICRO (Microprogramming Workshop) 13, HASP 1, CBP 1 | 18 | joined across conferences: dblp |
 | Nuno Roma | DATE 1, FPL 5, ISCAS 5, DSD 3, VLSI-SoC (IFIP VLSI) 1, RISC-V HPC 2, ICS 1, CAMS 1 | 18 | joined across conferences: dblp |
 | Olivier Coudert | IWLS 4, DATE 1, DAC 9, ICCAD 4, ASP-DAC 1 | 18 | joined across conferences: dblp, initials |
-| Pen-Chung Yew | DAC 1, SC (Supercomputing) 4, ICS 9, MICRO (Microprogramming Workshop) 5 | 18 | joined across conferences: dblp |
 | Piotr Indyk | CVPR 1, NeurIPS (NIPS) 17, OTML 1 | 18 | joined across conferences: dblp |
 | Prithviraj Ammanabrolu | CVPR 1, NeurIPS (NIPS) 9, AFM 1, GenProCC 1, InterNLP 1, LAW 1, MTI-LLM 1, MATH-AI 1, Pluralistic Alignment 1, Wordplay 2 | 18 | joined across conferences: dblp |
 | Purnamrita Sarkar | NeurIPS (NIPS) 18, DynaFront 1 | 18 | joined across conferences: dblp |
@@ -5299,6 +5312,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junyu Han | CVPR 13, NTIRE 1, NeurIPS (NIPS) 4 | 18 | joined across conferences: dblp |
 | Jörg Velten | FPL 1, ISCAS 17 | 18 | joined across conferences: dblp |
 | K. J. Ray Liu | ISCAS 16, NeurIPS (NIPS) 2 | 18 | joined across conferences: dblp |
+| Kai Shu | NeurIPS (NIPS) 3, ENLSP 1, GenAI4Health 1, Instruction 1, Lock-LLM 2, R0-FoMo 1, RegML 1, SafeGenAI 2, TSRML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, ICBINB 1, PADS 3 | 18 | joined across conferences: dblp |
+| Kai Yang | DATE 1, ASP-DAC 3, ISCAS 3, CVPR 1, NeurIPS (NIPS) 7, ENLSP 1, AI4Mat 1, PADS 1 | 18 | joined across conferences: dblp |
 | Kaleem Siddiqi | CVPR 15, MMBIA 1, Diff-CVML 1, NeurIPS (NIPS) 1 | 18 | joined across conferences: dblp |
 | Kamakoti Veezhinathan | DATE 6, ICCAD 1, ASP-DAC 3, FPL 2, 3D Integration 1, REES 1, ISFPGA 2, HASP 1, CBP 1 | 18 | joined across conferences: dblp |
 | Kanad Ghose | DATE 1, DAC 2, ICCAD 2, SEAA 2, SAC 3, SC (Supercomputing) 1, ICS 2, MICRO (Microprogramming Workshop) 4, PACS 1 | 18 | joined across conferences: dblp |
@@ -5331,6 +5346,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | María C. Molina | DATE 9, DAC 1, ICCAD 2, ASP-DAC 1, FPL 1, DSD 4 | 18 | joined across conferences: dblp |
 | Masayuki Hiromoto | DATE 4, DAC 3, ICCAD 1, ASP-DAC 3, FPL 2, ISCAS 1, CVPR 1, EVW 3 | 18 | joined across conferences: dblp |
 | Matteo Pirotta | NeurIPS (NIPS) 15, FMDM 1, OWA 1, PriML 1 | 18 | joined across conferences: dblp |
+| Mauro Olivieri | DATE 2, ISCAS 10, DSD 3, MICRO (Microprogramming Workshop) 2, PADS 1 | 18 | joined across conferences: dblp |
 | Michael F. P. O'Boyle | DATE 1, DAC 2, ASP-DAC 1, SC (Supercomputing) 2, ICS 6, NeurIPS (NIPS) 1, AIPLANS 1, MICRO (Microprogramming Workshop) 4 | 18 | joined across conferences: dblp |
 | Michael Gössel | IWSBP 2, DATE 5, ASP-DAC 2, DSD 2, VLSI-SoC (IFIP VLSI) 1, ARCS (Architektur von Rechensystemen) 1, VERFE 5 | 18 | joined across conferences: dblp, same name |
 | Michael Hersche | DATE 3, ISCAS 1, CVPR 1, NeurIPS (NIPS) 6, BrainBodyFM 1, ENLSP 1, MLNCP 1, System-2 Reasoning 1, TSRML 1, MATH-AI 2 | 18 | joined across conferences: dblp |
@@ -5375,7 +5391,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Reid R. Harrison | ISCAS 16, NeurIPS (NIPS) 2 | 18 | joined across conferences: dblp |
 | Rene van Leuken | DATE 2, DAC 3, FPL 1, ISCAS 8, DSD 3, SCOPES 1 | 18 | joined across conferences: dblp |
 | Robert W. Brodersen | DAC 5, ICCAD 4, FPL 3, ISCAS 3, CVPR 1, ISFPGA 2 | 18 | joined across conferences: dblp |
-| Roger D. Chamberlain | DAC 3, ICCAD 1, FPL 2, ISCAS 1, SAC 1, SC (Supercomputing) 1, AI4S (MLHPC) 1, EPSOUQ-HPC 1, HPRCTA 1, RSDHA 1, UrgentHPC 1, Interactive HPC (Interactive and Urgent HPC) 1, ICS 1, ISFPGA 2 | 18 | joined across conferences: dblp |
 | Roland Memisevic | CVPR 3, Brave New Ideas 1, NeurIPS (NIPS) 12, FMDM 1, System-2 Reasoning 1 | 18 | joined across conferences: dblp |
 | Ron Kimmel | CVPR 15, CVPPP 1, NeurIPS (NIPS) 2 | 18 | joined across conferences: dblp |
 | Ronald Clark | CVPR 5, Explainable AI 1, NeurIPS (NIPS) 6, EWM 1, SEA 1, ARLET 1, WiML 3 | 18 | joined across conferences: dblp |
@@ -5556,6 +5571,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daguang Xu | CVPR 10, NeurIPS (NIPS) 6, FL-NeurIPS 1, GenAI4Health 2 | 17 | joined across conferences: dblp |
 | Daniel Ménard | DATE 6, ICCAD 2, ISCAS 6, DSD 1, SCOPES 1, WUPS 2, PARMA-DITAM (PARMA) 1 | 17 | joined across conferences: dblp |
 | Dominik Janzing | NeurIPS (NIPS) 11, CDML 1, CauScien 2, CDS 1, Causality 2008 3, AI4Science 1 | 17 | joined across conferences: dblp |
+| Georgios Theodoropoulos | SEAA 1, SAC 1, DDDAS 3, FMGALS 1, PADS 13 | 17 | joined across conferences: dblp |
 | Haim Sompolinsky | NeurIPS (NIPS) 15, NeurReps 1, System-2 Reasoning 1, AMHN 1, SciForDL 1 | 17 | joined across conferences: dblp |
 | Han Yu | CVPR 3, NeurIPS (NIPS) 13, FL-NeurIPS 1, FL@FM (SpicyFL) 2 | 17 | joined across conferences: dblp, same name |
 | Khaled Z. Ibrahim | SC (Supercomputing) 7, HPDC 1, ML with Graphs 1, P3HPC 1, PMBS 3, ProTools (ESPT, VPA) 1, ICS 3, WDDSA 1, PARMA-DITAM (PARMA) 1 | 17 | joined across conferences: dblp |
@@ -5580,6 +5596,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Arman Cohan | CVPR 1, NeurIPS (NIPS) 6, ATTRIB 1, BUGS 1, FITML 2, MINT 1, ResponsibleFM 1, SafeGenAI 1, SFLLM 1, TL4NLP 1, FM4Science 1, MATH-AI 1 | 17 | joined across conferences: dblp |
 | Ashish Khisti | NeurIPS (NIPS) 12, ML and Compression 3, DGMs Applications 1, OTML 1, AI4NextG 1 | 17 | joined across conferences: dblp |
 | Bryan Perozzi | NeurIPS (NIPS) 13, GLFrontiers 5 | 17 | joined across conferences: dblp |
+| Carl Tropper | ASP-DAC 1, PADS 17 | 17 | joined across conferences: dblp |
 | Chen Tang | DATE 1, ICCAD 1, ASP-DAC 2, ISCAS 1, HPDC 1, CVPR 9, NeurIPS (NIPS) 2, TEA 1 | 17 | joined across conferences: dblp, same name |
 | Chen-Yong Cher | DATE 3, DAC 4, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 4, REES 1, MICRO (Microprogramming Workshop) 3, ARCS (Architektur von Rechensystemen) 1 | 17 | joined across conferences: dblp |
 | Daniel E. Holcomb | DATE 10, DAC 1, ICCAD 1, FPL 3, ISCAS 2, ISFPGA 1 | 17 | joined across conferences: dblp |
@@ -5620,6 +5637,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Philippe Olivier Alexandre Navaux | DATE 1, FPL 1, ISCAS 2, SAC 5, SC (Supercomputing) 1, HPDC 1, FTXS 2, PDSW (PDSW-DISCS) 1, PMBS 1, ProTools (ESPT, VPA) 1, ICS 1, Many-Cores Workshop 1 | 17 | joined across conferences: dblp |
 | Pramod Viswanath | NeurIPS (NIPS) 15, Lock-LLM 2, Reliable ML 1 | 17 | joined across conferences: dblp |
 | Qiang Yang | MUCS 1, CVPR 6, NeurIPS (NIPS) 8, FL@FM (SpicyFL) 3 | 17 | joined across conferences: dblp |
+| Rami Bahsoon | SEAA 1, SAC 5, ACSOS (ICAC) 3, SASO 2, AWARE (AWARENESS) 1, DDDAS 3, PADS 3 | 17 | joined across conferences: dblp |
 | Ramya Korlakai Vinayak | NeurIPS (NIPS) 7, AFM 1, Behavioral ML 1, FITML 1, SFLLM 2, SoLaR 1, SSL-TP 2, Pluralistic Alignment 1, ReALML 2 | 17 | joined across conferences: dblp |
 | Roland Kwitt | CVPR 7, MMBIA 1, Point Cloud Processing 1, NeurIPS (NIPS) 8, TDA and Beyond 1 | 17 | joined across conferences: dblp |
 | Seiji Kajihara | IWLS 1, DATE 2, DAC 3, ICCAD 6, ASP-DAC 4, ISCAS 2 | 17 | joined across conferences: dblp, same name |
@@ -5640,7 +5658,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xin Yuan | SAC 1, SC (Supercomputing) 6, HPDC 1, PMBS 1, ICS 7, SCOPES 1, IWQoS 1 | 17 | joined across conferences: dblp |
 | Xinyi Li | ICCAD 2, ASP-DAC 1, ISCAS 3, SC (Supercomputing) 1, HPDC 1, FTXS 2, CVPR 1, NeurIPS (NIPS) 5, ML4PS (DLPS) 1, IWQoS 1 | 17 | joined across conferences: dblp, same name |
 | Xudong Wang | CVPR 14, NeurIPS (NIPS) 3, SSL-TP 1 | 17 | joined across conferences: dblp |
-| Yan Xu | DAC 2, FPL 1, ISCAS 1, CVPR 4, NICE 1, NeurIPS (NIPS) 7, HOO 1, ICBINB 1 | 17 | joined across conferences: dblp |
 | Yifei Zhou | DATE 1, DAC 1, ICCAD 2, ASP-DAC 1, NeurIPS (NIPS) 7, LAW 1, MTI-LLM 2, Offline RL 1, SEA 1, ARLET 1 | 17 | joined across conferences: dblp |
 | Yihua Zhang | ASP-DAC 1, ISCAS 2, CVPR 3, AdvML (Art of Robustness) 1, NeurIPS (NIPS) 9, Lock-LLM 1, AdvML-Frontiers 1 | 17 | joined across conferences: dblp |
 | Yiyou Sun | CVPR 2, NeurIPS (NIPS) 11, DistShift 1, ResponsibleFM 1, MATH-AI 3 | 17 | joined across conferences: dblp |
@@ -5775,6 +5792,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jin-Fu Li | DATE 4, ICCAD 1, ASP-DAC 6, ISCAS 2, Emerging Memory Solutions 2, 3D Integration 2 | 17 | joined across conferences: dblp |
 | Jinbo Bi | DAC 1, ICCAD 1, CVPR 7, MMBIA 1, NeurIPS (NIPS) 7 | 17 | joined across conferences: dblp |
 | Jingjing Chen | CVPR 15, MMFM 1, NeurIPS (NIPS) 1 | 17 | joined across conferences: dblp |
+| John Jose | DATE 3, ICCAD 1, VLSI-SoC (IFIP VLSI) 7, AxC 1, NoCArc 4, PADS 1 | 17 | joined across conferences: dblp |
 | John M. Winn | CVPR 9, NeurIPS (NIPS) 8 | 17 | joined across conferences: dblp |
 | John Sartori | IWLS 1, DATE 3, DAC 6, ICCAD 3, ASP-DAC 2, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1 | 17 | joined across conferences: dblp, same name |
 | John Wright | CVPR 8, NeurIPS (NIPS) 8, DiffGeo4DL 1 | 17 | joined across conferences: dblp |
@@ -5791,7 +5809,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junsheng Zhou | ASP-DAC 1, CVPR 7, NeurIPS (NIPS) 9 | 17 | joined across conferences: dblp |
 | Ka Chun Cheung | CVPR 8, NeurIPS (NIPS) 5, CauScien 1, NEGEL 1, NPGML 1, TS4H 1 | 17 | joined across conferences: dblp |
 | Ka Nang Leung | ASP-DAC 1, ISCAS 16 | 17 | joined across conferences: dblp |
-| Kai Yang | DATE 1, ASP-DAC 3, ISCAS 3, CVPR 1, NeurIPS (NIPS) 7, ENLSP 1, AI4Mat 1 | 17 | joined across conferences: dblp |
 | Karsten M. Borgwardt | NeurIPS (NIPS) 16, AI Virtual Cells 1 | 17 | joined across conferences: dblp |
 | Katarzyna Radecka | ARITH 1, RM 1, DATE 1, DAC 1, ICCAD 2, ASP-DAC 3, ISMVL 3, ULSIWS 1, ISCAS 4 | 17 | joined across conferences: dblp, same name |
 | Kavita Bala | CVPR 12, L3D-IVU 1, NeurIPS (NIPS) 4 | 17 | joined across conferences: dblp |
@@ -5824,7 +5841,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marvin Onabajo | ISCAS 16, ISFPGA 1 | 17 | joined across conferences: dblp |
 | Marwan A. Jabri | DAC 3, ICCAD 1, ISMVL 1, ISCAS 3, NeurIPS (NIPS) 9 | 17 | joined across conferences: dblp |
 | Matt Fredrikson | CVPR 2, TCV 1, NeurIPS (NIPS) 11, Red Teaming GenAI 1, ResponsibleFM 2 | 17 | joined across conferences: dblp |
-| Mauro Olivieri | DATE 2, ISCAS 10, DSD 3, MICRO (Microprogramming Workshop) 2 | 17 | joined across conferences: dblp |
 | Mehdi Kamal | DATE 10, ASP-DAC 4, VLSI-SoC (IFIP VLSI) 2, NeurIPS (NIPS) 1 | 17 | joined across conferences: dblp |
 | Miao Yin | ICCAD 1, HPDC 1, FlexScience (ScienceCloud) 1, DRBSD 1, ICS 1, CVPR 6, NeurIPS (NIPS) 6 | 17 | joined across conferences: dblp |
 | Miao Zhang | CVPR 6, NeurIPS (NIPS) 11 | 17 | joined across conferences: dblp |
@@ -5840,7 +5856,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nicklas Hansen | NeurIPS (NIPS) 5, DDM 2, Deep RL 6, FMDM 2, Robot Learning 2 | 17 | joined across conferences: dblp |
 | Nicolas Courty | Ground Truth 1, NeurIPS (NIPS) 11, DLDE 1, OTML 4 | 17 | joined across conferences: dblp |
 | Nicolas Usunier | NeurIPS (NIPS) 15, Lock-LLM 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 17 | joined across conferences: dblp |
-| Nikhil Jain | SC (Supercomputing) 11, ICS 6 | 17 | joined across conferences: dblp |
 | Niki Trigoni | SAC 1, CVPR 7, DL4VSLAM 1, NeurIPS (NIPS) 8 | 17 | joined across conferences: dblp |
 | Nikola Simidjievski | NeurIPS (NIPS) 6, AIM-FM 1, ML to Clinical Practice 1, DLDE 1, GLFrontiers 1, Med-NeurIPS 2, UniReps 3, TRL 2 | 17 | joined across conferences: dblp |
 | Paolo Motto Ros | DATE 1, ISCAS 13, DSD 3 | 17 | joined across conferences: dblp |
@@ -6049,6 +6064,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ender Konukoglu | CVPR 5, Compositionality 1, CV4Clinic 1, NeurIPS (NIPS) 8, Med-NeurIPS 4, ML4PS (DLPS) 1 | 16 | joined across conferences: dblp |
 | Ivan V. Oseledets | CVPR 4, NeurIPS (NIPS) 11, PriML 1, QTNML 3, AI4Science 1 | 16 | joined across conferences: dblp |
 | Patrick Vuillod | IWLS 6, DATE 6, DAC 5, ICCAD 2, ASP-DAC 1 | 16 | joined across conferences: dblp, same name |
+| Sudhakar Yalamanchili | DATE 1, DAC 1, ICCAD 2, ISCAS 1, SC (Supercomputing) 1, HPDC 1, E2SC 1, LLVM-HPC 1, PMBS 1, Dependable GPU Computing 2, MICRO (Microprogramming Workshop) 4, CARRV 1, ARCS (Architektur von Rechensystemen) 2, PADS 1 | 16 | joined across conferences: dblp, initials |
 | Yakun Sophia Shao | DAC 3, ICCAD 1, ISCAS 2, NeurIPS (NIPS) 2, ENLSP 1, ML for Systems 1, MICRO (Microprogramming Workshop) 8, WDDSA 1, CARRV 1 | 16 | joined across conferences: dblp |
 | Aleksandra Faust | CVPR 1, NeurIPS (NIPS) 6, Deep RL 3, FMDM 2, SafeRL Control 3, ML4AD (MLITS) 1, ML for Systems 1, MICRO (Microprogramming Workshop) 2 | 16 | joined across conferences: dblp |
 | Alexander D'Amour | CVPR 1, NeurIPS (NIPS) 8, CauScien 1, DistShift 3, Instruction 1, SFLLM 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 3, WiML 1 | 16 | joined across conferences: dblp |
@@ -6056,6 +6072,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | André Ivanov | DATE 4, ICCAD 2, ASP-DAC 1, ISCAS 11, VLSI-SoC (IFIP VLSI) 1 | 16 | joined across conferences: dblp, same name |
 | Christian Becker | ACSOS (ICAC) 10, MRT-ICAC 1, SeAC (MRT-SeAC) 1, SISSY 2, SASO 2, IWQoS 3 | 16 | joined across conferences: dblp |
 | David H. Bailey | ARITH 2, DAC 1, SC (Supercomputing) 15, Correctness 1 | 16 | joined across conferences: dblp |
+| Edward A. Lee | DATE 3, DAC 9, ICCAD 1, ASP-DAC 1, ISCAS 1, SAC 1, ReCPS 2, PADS 1 | 16 | joined across conferences: dblp |
 | Frédéric Suter | HPDC 1, PERMAVOST 1, WORKS 5, REX-IO 2, AI4S (MLHPC) 1, EduHPC 1, PMBS 5, DRBSD 1, IPDRM 1, Interactive HPC (Interactive and Urgent HPC) 1 | 16 | joined across conferences: dblp |
 | Geert Van der Plas | DATE 7, DAC 5, ICCAD 1, ASP-DAC 1, ISCAS 1, 3D Integration 4 | 16 | joined across conferences: dblp |
 | Hannah Kerner | CVPR 3, EarthVision 4, TCV 1, NeurIPS (NIPS) 5, CompSust 1, ML4PS (DLPS) 2, AI for Earth Sciences 1, Climate Change AI 2 | 16 | joined across conferences: dblp |
@@ -6137,6 +6154,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marco Mondelli | NeurIPS (NIPS) 14, Diffusion Models 1, M3L 1, OPT 1 | 16 | joined across conferences: dblp |
 | Mauro Conti | DATE 2, ISCAS 1, SAC 12, HPDC 1, IWQoS 1 | 16 | joined across conferences: dblp |
 | Michela Becchi | DATE 1, SC (Supercomputing) 6, HPDC 4, ICS 5, MICRO (Microprogramming Workshop) 1 | 16 | joined across conferences: dblp |
+| Misbah Mubarak | SC (Supercomputing) 2, PMBS 5, PADS 10 | 16 | joined across conferences: dblp |
 | Neil Zhenqiang Gong | DAC 1, CVPR 6, AdvML (Art of Robustness) 1, FedVision 1, SAFE 1, NeurIPS (NIPS) 6, Lock-LLM 1 | 16 | joined across conferences: dblp |
 | Parikshit Ram | NeurIPS (NIPS) 12, ML and Compression 1, Meta-Learning 1, NFFL 1, AMHN 1, MATH-AI 1 | 16 | joined across conferences: dblp |
 | Peter Langendörfer | DATE 3, DSD 7, DSD/SEAA WiP 2, NanoSec 3, RESCUE 2 | 16 | joined across conferences: dblp, same name |
@@ -6150,6 +6168,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Steven Swanson | DAC 2, ASP-DAC 1, FPL 1, SC (Supercomputing) 4, HPDC 1, ISFPGA 1, MICRO (Microprogramming Workshop) 6, WoNDP 1 | 16 | joined across conferences: dblp |
 | Sébastien Bubeck | NeurIPS (NIPS) 16, MATH-AI 1 | 16 | joined across conferences: dblp |
 | Tao Yang | DATE 3, DAC 6, ICCAD 2, ASP-DAC 3, FPL 1, ISCAS 1, CVPR 1 | 16 | joined across conferences: dblp, same name |
+| Tucker Balch | WHPCF 1, SelfMan 1, CVPR 2, NeurIPS (NIPS) 1, AFM 1, Behavioral ML 1, GenAI in Finance 2, OPT 1, SyntheticData4ML 4, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, TSALM 1, PADS 1 | 16 | joined across conferences: dblp |
 | Vatsal Sharan | NeurIPS (NIPS) 14, M3L 2, OPT 1 | 16 | joined across conferences: dblp |
 | Vojin G. Oklobdzija | ARITH 9, ISMVL 1, ISCAS 7 | 16 | joined across conferences: dblp |
 | Wenjing Rao | DATE 7, DAC 2, ICCAD 2, ASP-DAC 3, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 16 | joined across conferences: dblp |
@@ -6347,7 +6366,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiwu Huang | ISCAS 13, CVPR 1, NeurIPS (NIPS) 2 | 16 | joined across conferences: dblp |
 | Johan A. K. Suykens | ISCAS 9, CVPR 1, VL3 (LLID) 1, NeurIPS (NIPS) 5 | 16 | joined across conferences: dblp |
 | John Bent | SC (Supercomputing) 5, HPDC 4, CLADE 1, DIDC (DADC) 1, FTXS 1, PDSW (PDSW-DISCS) 4 | 16 | joined across conferences: dblp |
-| John Jose | DATE 3, ICCAD 1, VLSI-SoC (IFIP VLSI) 7, AxC 1, NoCArc 4 | 16 | joined across conferences: dblp |
 | Jonas Mueller | ECV 1, NeurIPS (NIPS) 13, SafeRL Control 1, HiLL 1 | 16 | joined across conferences: dblp |
 | Jonathan Tremblay | CVPR 10, Deep Learning for Robotic Vision 1, WAD 1, CV2 1, NeurIPS (NIPS) 2, LaReL 1 | 16 | joined across conferences: dblp |
 | Jong Youl Choi | DAC 1, HPDC 3, DIDC (DADC) 1, ECMLS 1, WORKS 1, AI4S (MLHPC) 1, ISAV 1, ML with Graphs 2, UrgentHPC 1, DRBSD 3, AI4Mat 1 | 16 | joined across conferences: dblp |
@@ -6474,6 +6492,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sen Wang | ISCAS 2, SC (Supercomputing) 1, CVPR 7, PBVS (OTCBVS) 2, AI City 1, NeurIPS (NIPS) 2, Climate Change AI 1 | 16 | joined across conferences: dblp |
 | Senyan Xu | CVPR 3, NTIRE 11, MIPI 2 | 16 | joined across conferences: dblp |
 | Seong-Ook Jung | DATE 1, DAC 2, ISCAS 13 | 16 | joined across conferences: dblp |
+| Sergei Gorlatch | SAC 2, SC (Supercomputing) 1, HPDC 2, LSAP 1, LLVM-HPC 2, PMBS 1, WACCPD 1, VHPC 1, ICS 1, Many-Cores Workshop 2, PADS 2 | 16 | joined across conferences: dblp |
 | Seungone Kim | NeurIPS (NIPS) 8, AFM 1, Efficient Reasoning 2, Instruction 2, MTI-LLM 1, New in ML 1, Pluralistic Alignment 1 | 16 | joined across conferences: dblp |
 | Sewon Min | NeurIPS (NIPS) 7, DistShift 2, ENLSP 1, Instruction 1, Red Teaming GenAI 1, RegML 2, MATH-AI 2 | 16 | joined across conferences: dblp |
 | Seyed Ghassem Miremadi | DATE 5, DAC 1, ASP-DAC 1, FPL 2, ISCAS 3, DSD 4 | 16 | joined across conferences: dblp |
@@ -6510,6 +6529,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tianyu He | ISCAS 1, CVPR 7, NeurIPS (NIPS) 5, Good Video 1, M3L 1, SciForDL 1 | 16 | joined across conferences: dblp |
 | Tim Verbelen | NeurIPS (NIPS) 4, Deep RL 1, EWM 1, GPSMDMS 1, IMOL 2, InfoCog 1, Med-NeurIPS 1, ML4PS (DLPS) 1, NeuroAI 1, Offline RL 1, SSL-TP 1, SVRHM 1 | 16 | joined across conferences: dblp |
 | Toby P. Breckon | CVPR 6, PBVS (OTCBVS) 5, DeepVision 1, TCV 1, VAND 2, GenRecon3D 1 | 16 | joined across conferences: dblp |
+| Tom Holvoet | SAC 2, ACSOS (ICAC) 2, SOAR 2, SASO 6, ECOSOA 1, SARC 1, PADS 2 | 16 | joined across conferences: dblp |
 | Tomoyuki Yokogawa | SEAA 13, DSD/SEAA WiP 3 | 16 | joined across conferences: same name |
 | Tong Jing | ICCAD 1, ASP-DAC 11, ISCAS 4 | 16 | joined across conferences: dblp |
 | Tong Lu | CVPR 11, NeurIPS (NIPS) 5 | 16 | joined across conferences: dblp |
@@ -6550,6 +6570,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xinfei Guo | DATE 1, DAC 3, ICCAD 2, ASP-DAC 2, ISCAS 4, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 2, CARRV 1 | 16 | joined across conferences: dblp |
 | Xinghao Ding | CVPR 12, NeurIPS (NIPS) 4 | 16 | joined across conferences: dblp |
 | Xingyu Liu | DATE 2, ICCAD 1, ISCAS 1, SEAA 1, CVPR 7, NeurIPS (NIPS) 4 | 16 | joined across conferences: dblp, same name |
+| Xinyu Liu | DAC 1, ISCAS 1, AI-Science 1, SNTA 1, CVPR 2, NTIRE 1, NeurIPS (NIPS) 6, MLxOR 1, WiML 1, PADS 1 | 16 | joined across conferences: dblp, same name |
 | Xinyun Zhang | DATE 3, DAC 5, ICCAD 5, ASP-DAC 1, CVPR 1, NTIRE 1 | 16 | joined across conferences: dblp, same name |
 | Xipeng Qiu | CVPR 5, NeurIPS (NIPS) 10, MATH-AI 1 | 16 | joined across conferences: dblp |
 | Xitong Yang | DATE 1, CVPR 13, SG2RL 1, NeurIPS (NIPS) 1 | 16 | joined across conferences: dblp |
@@ -6641,6 +6662,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Hérault | SC (Supercomputing) 13, FTXS 1, ESPM2 1, PAW-ATM (PAW) 1, PMBS 1, ProTools (ESPT, VPA) 1, ScalAH (ScalA) 2, WOLFHPC 1, ICS 1 | 15 | joined across conferences: dblp |
 | Brian Nord | ML4PS (DLPS) 20, Pre-registration 1 | 15 | joined across conferences: dblp |
 | Caroline Uhler | CVPR 1, NeurIPS (NIPS) 10, AI4D3 1, CDML 1, CauScien 1, CML4Impact 2, CRL 1, MLSB 1, OTML 1, UniReps 1, GenBio 1 | 15 | joined across conferences: dblp |
+| Gerhard Wellein | SC (Supercomputing) 10, PMBS 7, ICS 1, ARCS (Architektur von Rechensystemen) 1, PASA 1, PADS 1 | 15 | joined across conferences: dblp |
 | Jasper Snoek | CVPR4HB 1, NeurIPS (NIPS) 14, Bayesian Deep Learning 1, GPSMDMS 3, ML4H 1, LMRL 1 | 15 | joined across conferences: dblp |
 | Ronaldo Menezes | SAC 18, SASO 3 | 15 | joined across conferences: dblp |
 | Tarek F. Abdelzaher | DATE 2, ACSOS (ICAC) 6, Feedback Computing (FeBID) 4, NeurIPS (NIPS) 5, IWQoS 4 | 15 | joined across conferences: dblp |
@@ -6657,7 +6679,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michele Lora | DATE 16, ICCAD 1, ASP-DAC 1, DSD 1 | 15 | joined across conferences: dblp |
 | Orlando Moreira | DATE 8, FPL 1, DSD 5, SAC 2, SCOPES 1, CVPR 1, ECV 1 | 15 | joined across conferences: dblp |
 | Rosa Filgueira | SC (Supercomputing) 2, DIDC (DADC) 2, WORKS 11, REX-IO 2, PDSW (PDSW-DISCS) 1, PyHPC 1 | 15 | joined across conferences: dblp |
-| Sudhakar Yalamanchili | DATE 1, DAC 1, ICCAD 2, ISCAS 1, SC (Supercomputing) 1, HPDC 1, E2SC 1, LLVM-HPC 1, PMBS 1, Dependable GPU Computing 2, MICRO (Microprogramming Workshop) 4, CARRV 1, ARCS (Architektur von Rechensystemen) 2 | 15 | joined across conferences: dblp, initials |
 | Winston Haaswijk | IWLS 9, DATE 2, DAC 2, ASP-DAC 3, ISMVL 1, ISCAS 2 | 15 | joined across conferences: dblp, same name |
 | Alexander Kirillov | CVPR 14, NeurIPS (NIPS) 4 | 15 | joined across conferences: dblp |
 | Ali Ghodsi | CVPR 1, NeurIPS (NIPS) 3, ENLSP 12, Feature Extraction 1, SSL-TP 1 | 15 | joined across conferences: dblp |
@@ -6670,7 +6691,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christian Herglotz | DATE 1, ISCAS 6, DSD 1, DSD/SEAA WiP 1, 3PMCES 1, ARCS (Architektur von Rechensystemen) 8 | 15 | joined across conferences: dblp, same name |
 | David Hély | DATE 10, ICCAD 1, ISCAS 1, DSD 2, VLSI-SoC (IFIP VLSI) 1, TRUDEVICE 3 | 15 | joined across conferences: dblp |
 | Dmitry Krotov | NeurIPS (NIPS) 6, ML and Compression 1, DLDE 1, MemARI 1, MLNCP 2, NeuroAI 1, AMHN 4, SciForDL 2 | 15 | joined across conferences: dblp |
-| Edward A. Lee | DATE 3, DAC 9, ICCAD 1, ASP-DAC 1, ISCAS 1, SAC 1, ReCPS 2 | 15 | joined across conferences: dblp |
 | Ghassan Al-Falouji | ACSOS (ICAC) 3, SISSY 9, ARCS (Architektur von Rechensystemen) 6 | 15 | joined across conferences: dblp |
 | Guillaume Prenat | DATE 10, DAC 1, ICCAD 1, ASP-DAC 1, DSD 1, VLSI-SoC (IFIP VLSI) 3, Emerging Memory Solutions 1 | 15 | joined across conferences: dblp |
 | João Paulo Teixeira | DATE 8, FPL 5, ISCAS 2, MEDIAN 3 | 15 | joined across conferences: dblp |
@@ -6787,7 +6807,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stephen McAleer | NeurIPS (NIPS) 8, Deep RL 4, FMDM 2, ML4PS (DLPS) 1, MATH-AI 1 | 15 | joined across conferences: dblp |
 | Sunil Gupta | NeurIPS (NIPS) 11, DistShift 1, INTERPOLATE 1, Offline RL 1, AI4Mat 1, HiPChips 1 | 15 | joined across conferences: dblp, same name |
 | Tim Fingscheidt | CVMI 2, WAD 2, CLIC 1, SAIAD 9, DataCV (VDU) 1, NeurIPS (NIPS) 1 | 15 | joined across conferences: dblp |
-| Tucker Balch | WHPCF 1, SelfMan 1, CVPR 2, NeurIPS (NIPS) 1, AFM 1, Behavioral ML 1, GenAI in Finance 2, OPT 1, SyntheticData4ML 4, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, TSALM 1 | 15 | joined across conferences: dblp |
 | William E. Allcock | SC (Supercomputing) 7, HPDC 6, HPCTESTS 1, ISAV 1, XLOOP 1 | 15 | joined across conferences: dblp |
 | Xiaoming Liu | ISCAS 11, CVPR 1, PhysHuman 1, NeurIPS (NIPS) 3 | 15 | joined across conferences: same name |
 | Yair Carmon | NeurIPS (NIPS) 14, DistShift 1, OPT 1 | 15 | joined across conferences: dblp |
@@ -6858,7 +6877,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chenlin Ma | DATE 4, DAC 11 | 15 | joined across conferences: dblp |
 | Chih-Jen Hsu | ICCAD 14, ASP-DAC 1 | 15 | joined across conferences: dblp |
 | Christian Leistner | CVPR 12, EVW 2, CNWASA 1 | 15 | joined across conferences: dblp |
-| Christopher D. Carothers | SC (Supercomputing) 2, ROSS 2, IA3 1, PMBS 6, ScalAH (ScalA) 2, Interactive HPC (Interactive and Urgent HPC) 1, ICS 1 | 15 | joined across conferences: dblp |
 | Christopher M. Bishop | CVPR 2, NeurIPS (NIPS) 13 | 15 | joined across conferences: dblp |
 | Christopher Morris | NeurIPS (NIPS) 12, M3L 1, NPGML 2 | 15 | joined across conferences: dblp |
 | Cicilia C. Lozano | ISMVL 6, ULSIWS 2, ISCAS 7 | 15 | joined across conferences: dblp, same name |
@@ -6996,7 +7014,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Junwei Zhu | CVPR 11, NeurIPS (NIPS) 4 | 15 | joined across conferences: dblp |
 | Junzhong Shen | DATE 3, DAC 2, ISCAS 5, ISFPGA 3, MICRO (Microprogramming Workshop) 2 | 15 | joined across conferences: dblp |
 | Kaamran Raahemifar | DAC 1, ISCAS 12, NoCArc 1, ARCS (Architektur von Rechensystemen) 1 | 15 | joined across conferences: dblp |
-| Kai Shu | NeurIPS (NIPS) 3, ENLSP 1, GenAI4Health 1, Instruction 1, Lock-LLM 2, R0-FoMo 1, RegML 1, SafeGenAI 2, TSRML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, ICBINB 1 | 15 | joined across conferences: dblp |
 | Kai Zhang | CVPR 12, NeurIPS (NIPS) 3 | 15 | joined across conferences: dblp |
 | Kaihao Zhang | CVPR 9, NeurIPS (NIPS) 6 | 15 | joined across conferences: dblp |
 | Kamal Nasrollahi | CVPR 1, CVsports 1, ChaLearn LAP 3, Automatic Traffic Surveillance 1, VUHCS (Look Into Person) 1, TCV 1, PVUW 1, MMFM 1, TMM-OpenWorld 1, AIMS 2, NeurIPS (NIPS) 2 | 15 | joined across conferences: dblp |
@@ -7223,7 +7240,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xing Li | DATE 1, DAC 5, ICCAD 3, ASP-DAC 2, NeurIPS (NIPS) 4 | 15 | joined across conferences: dblp |
 | Xing Wen | ISCAS 9, CVPR 1, NTIRE 3, CLIC 2 | 15 | joined across conferences: dblp |
 | Xintao Wu | SAC 2, NeurIPS (NIPS) 3, MATHAI4ED 1, BUGS 1, CRL 1, GLFrontiers 1, Imageomics 2, Lock-LLM 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, AI4Mat 1, FM4LS 1 | 15 | joined across conferences: dblp |
-| Xinyu Liu | DAC 1, ISCAS 1, AI-Science 1, SNTA 1, CVPR 2, NTIRE 1, NeurIPS (NIPS) 6, MLxOR 1, WiML 1 | 15 | joined across conferences: dblp, same name |
 | Xinyuan Chen | CVPR 12, NeurIPS (NIPS) 3 | 15 | joined across conferences: dblp |
 | Xiuhong Li | DATE 2, DAC 2, ICCAD 2, ASP-DAC 1, HPDC 1, ICS 1, CVPR 2, NeurIPS (NIPS) 2, ENLSP 1, MICRO (Microprogramming Workshop) 1 | 15 | joined across conferences: dblp |
 | Xu Cheng | DATE 2, DAC 2, ICCAD 1, ASP-DAC 4, ISCAS 2, SAC 1, NTIRE 1, NeurIPS (NIPS) 2 | 15 | joined across conferences: dblp |
@@ -7297,7 +7313,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Katherine Compton | FPL 11, ICS 1, ISFPGA 9 | 14 | joined across conferences: dblp |
 | Arvind Ramanathan | DATE 1, SC (Supercomputing) 6, AI4S (MLHPC) 2, DLS 1, Frontiers in Generative AI 1, XLOOP 2, NeurIPS (NIPS) 1, AIDrugX 1, MLSB 1, AI4Mat 1, AI4Science 2, FM4Science 1 | 14 | joined across conferences: dblp |
 | David Bol | DATE 7, ISCAS 10, VLSI-SoC (IFIP VLSI) 1, Eco-ES 1, Sustainability in Security 1 | 14 | joined across conferences: dblp |
-| Gerhard Wellein | SC (Supercomputing) 10, PMBS 7, ICS 1, ARCS (Architektur von Rechensystemen) 1, PASA 1 | 14 | joined across conferences: dblp |
 | Marco Ciccone | CVPR 4, DeepVision 1, EventVision 2, VL3 (LLID) 1, NeurIPS (NIPS) 8, Cooperative AI 1, NeurReps 1, Reliable ML 1, FL@FM (SpicyFL) 1 | 14 | joined across conferences: dblp |
 | Pedro Valero-Lara | SC (Supercomputing) 5, WORKS 1, AI4S (MLHPC) 1, Correctness 1, IA3 1, P3HPC 1, RSDHA 1, ScalAH (ScalA) 1, WACCPD 3, XLOOP 1, NeurIPS (NIPS) 1, CPHPCA 3 | 14 | joined across conferences: dblp |
 | Jennifer Wortman Vaughan | NeurIPS (NIPS) 10, ML to Clinical Practice 1, EvalEval 2, HCAI 3, SFLLM 1, Strategic Behavior 1, WiML 1 | 14 | joined across conferences: dblp |
@@ -7315,6 +7330,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hoda Heidari | NeurIPS (NIPS) 6, Behavioral ML 1, WHMD 1, AI and Morals 1, RegML 3, Strategic Behavior 1, StratML 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 3 | 14 | joined across conferences: dblp |
 | Kaiyu Yang | CVPR 1, NeurIPS (NIPS) 8, ImageNet PPF 1, MATH-AI 8 | 14 | joined across conferences: dblp |
 | Keren Bergman | DATE 3, DAC 1, ISCAS 4, SC (Supercomputing) 9, IA3 1 | 14 | joined across conferences: dblp |
+| Madhav V. Marathe | SAC 2, SC (Supercomputing) 5, HPDC 1, ICS 3, EarthVision 1, Agriculture-Vision 1, NeurIPS (NIPS) 2, MLPH 1, PADS 2 | 14 | joined across conferences: dblp |
 | Marc-Alexandre Côté | NeurIPS (NIPS) 13, LaReL 1, SEA 1, Wordplay 3 | 14 | joined across conferences: dblp |
 | Michael Dennis | NeurIPS (NIPS) 7, Deep RL 4, MASEC 1, ML Safety 1, PERLS 3, ALOE 2 | 14 | joined across conferences: dblp |
 | Robert W. Wisniewski | SC (Supercomputing) 5, HPDC 2, FlexScience (ScienceCloud) 1, ROSS 7, PEHC 1, ICS 2 | 14 | joined across conferences: dblp |
@@ -7331,6 +7347,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jens Domke | SC (Supercomputing) 9, HPDC 2, AI4S (MLHPC) 1, ESHPS 1, HPCTESTS 1, LLVM-HPC 1, ICS 2 | 14 | joined across conferences: dblp |
 | Jiajia Li | SC (Supercomputing) 8, EduHPC 1, IA3 1, LLVM-HPC 1, ICS 6 | 14 | joined across conferences: dblp |
 | Joel Z. Leibo | NeurIPS (NIPS) 15, MASEC 1, AI and Morals 1 | 14 | joined across conferences: dblp |
+| Kazutomo Yoshii | FPL 1, SC (Supercomputing) 5, ROSS 1, Co-HPC 1, PMBS 1, XLOOP 2, DRBSD 2, RISC-V HPC 1, ISFPGA 1, PADS 2 | 14 | joined across conferences: dblp |
 | Lihong Li | NeurIPS (NIPS) 14, Offline RL 2, RL4RealLife 1 | 14 | joined across conferences: dblp |
 | Naofumi Takagi | ARITH 15, ISMVL 1, ISCAS 1 | 14 | joined across conferences: dblp |
 | Noam Brown | NeurIPS (NIPS) 9, Cooperative AI 1, Deep RL 4, ScaleOpt 1, MATH-AI 2 | 14 | joined across conferences: dblp |
@@ -7364,7 +7381,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Juanjo Noguera | DATE 4, DAC 1, FPL 7, SEAA 1, VLSI-SoC (IFIP VLSI) 2, ISFPGA 1 | 14 | joined across conferences: dblp |
 | Karthik Pattabiraman | DATE 2, SAC 2, SC (Supercomputing) 7, HPDC 1, MapReduce 1, FTXS 1, ICS 1, FITML 1 | 14 | joined across conferences: dblp |
 | Kuan-Chuan Peng | CVPR 8, WAD 1, MAR 2, WDFM 1, DG-EBF 1, NeurIPS (NIPS) 3 | 14 | joined across conferences: dblp |
-| Madhav V. Marathe | SAC 2, SC (Supercomputing) 5, HPDC 1, ICS 3, EarthVision 1, Agriculture-Vision 1, NeurIPS (NIPS) 2, MLPH 1 | 14 | joined across conferences: dblp |
 | Manoj Sachdev | DATE 3, DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 7, VLSI-SoC (IFIP VLSI) 2, ISFPGA 1 | 14 | joined across conferences: dblp |
 | Marco Ottavi | DATE 9, ISCAS 3, DSD 1, CIM 1, MEDIAN 1, ARCS (Architektur von Rechensystemen) 1 | 14 | joined across conferences: dblp |
 | Mariam Kiran | SC (Supercomputing) 2, WORKS 1, SNTA 3, AI4S (MLHPC) 1, INDIS 8, XLOOP 1 | 14 | joined across conferences: dblp |
@@ -7447,11 +7463,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Paolo Meloni | DATE 8, ICCAD 1, ISCAS 1, DSD 3, VLSI-SoC (IFIP VLSI) 2 | 14 | joined across conferences: dblp |
 | Patrick H. Madden | DATE 1, DAC 3, ICCAD 3, ASP-DAC 6, ISCAS 2 | 14 | joined across conferences: dblp |
 | Patrick M. Dewilde | DATE 2, DAC 2, ICCAD 1, ISCAS 10 | 14 | joined across conferences: dblp, same name |
+| Peter I. Frazier | NeurIPS (NIPS) 10, GPSMDMS 1, MLxOR 2, ReALML 1, PADS 1 | 14 | joined across conferences: dblp |
 | Peyman Milanfar | CVPR 9, VCL-ViSU 1, IWMV 1, NTIRE 1, NeurIPS (NIPS) 2, DL and Inverse Problems 1 | 14 | joined across conferences: dblp |
 | Philip C. Roth | SC (Supercomputing) 5, HPDC 1, Co-HPC 1, P3HPC 1, PDSW (PDSW-DISCS) 2, PMBS 2, ProTools (ESPT, VPA) 2, ICS 1 | 14 | joined across conferences: dblp |
 | Ping Yang | DAC 3, ICCAD 9, ISCAS 2, NeurIPS (NIPS) 1 | 14 | joined across conferences: dblp, same name |
 | Pratyusha Sharma | CVPR 2, NeurIPS (NIPS) 6, AI for Animal Communication 5, LaReL 1, AI4Science 1 | 14 | joined across conferences: dblp |
-| Rami Bahsoon | SEAA 1, SAC 5, ACSOS (ICAC) 3, SASO 2, AWARE (AWARENESS) 1, DDDAS 3 | 14 | joined across conferences: dblp |
 | Rolf Riesen | SC (Supercomputing) 7, HPDC 1, ROSS 6, E2SC 1 | 14 | joined across conferences: dblp |
 | Sanghyuk Chun | CVPR 5, CV4MR 1, NeurIPS (NIPS) 7, ImageNet PPF 1, Video-Language Models 1 | 14 | joined across conferences: dblp |
 | Sanjay J. Patel | DATE 2, DAC 2, ICCAD 1, MICRO (Microprogramming Workshop) 9, dasCMP 1 | 14 | joined across conferences: dblp |
@@ -7552,6 +7568,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chunfeng Song | CVPR 11, NeurIPS (NIPS) 3 | 14 | joined across conferences: dblp |
 | Chunhong Pan | CVPR 9, AMFG 1, Robust Features 1, NeurIPS (NIPS) 3 | 14 | joined across conferences: dblp |
 | Chunming Wu | NeurIPS (NIPS) 1, IWQoS 13 | 14 | joined across conferences: same name |
+| Chunyan Miao | SAC 1, ACSOS (ICAC) 1, CVPR 6, NeurIPS (NIPS) 5, PADS 1 | 14 | joined across conferences: dblp |
 | Chunyuan Zhang | DATE 2, DAC 2, ICCAD 1, ASP-DAC 1, FPL 1, ISCAS 2, DSD 1, ISFPGA 4 | 14 | joined across conferences: dblp |
 | Chuxu Zhang | NeurIPS (NIPS) 10, GLFrontiers 4 | 14 | joined across conferences: dblp |
 | Clare Lyle | NeurIPS (NIPS) 9, Bayesian Deep Learning 1, Deep RL 1, Meta-Learning 1, SSL-TP 1, ALOE 1 | 14 | joined across conferences: dblp |
@@ -7566,6 +7583,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daniel Ritchie | CVPR 10, NeurIPS (NIPS) 4 | 14 | joined across conferences: dblp |
 | Daniel Russo | NeurIPS (NIPS) 8, Causal Sequential 1, DistShift 1, GPSMDMS 1, MLxOR 1, ReALML 1, RL4RealLife 1 | 14 | joined across conferences: dblp |
 | Daochen Zha | CVPR 1, NeurIPS (NIPS) 10, BERT2S 1, Instruction 1, AI4Science 1 | 14 | joined across conferences: dblp |
+| David A. Wood | SC (Supercomputing) 3, ICS 2, MICRO (Microprogramming Workshop) 8, PADS 1 | 14 | joined across conferences: dblp |
 | David Acuna | CVPR 6, WAD 1, NeurIPS (NIPS) 6, ICBINB 1 | 14 | joined across conferences: dblp |
 | David Beymer | DAC 1, CVPR 7, MMBIA 3, ML4H 1, UniReps 1, ViGIL 1 | 14 | joined across conferences: dblp |
 | David Brandfonbrener | NeurIPS (NIPS) 5, ATTRIB 1, Efficient Reasoning 1, M3L 1, Offline RL 2, OPT 2, MATH-AI 1, Robot Learning 1 | 14 | joined across conferences: dblp |
@@ -7592,6 +7610,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Edouard Oyallon | CVPR 2, NeurIPS (NIPS) 7, OPT 4, TRL 1 | 14 | joined across conferences: dblp |
 | Eduard Cerny | IWLS 1, DATE 1, DAC 3, ICCAD 2, ASP-DAC 1, ISCAS 5, DSD 1 | 14 | joined across conferences: dblp, same name |
 | Einar J. Aas | DAC 3, ICCAD 1, ISCAS 5, DSD 5 | 14 | joined across conferences: dblp, initials |
+| Elizabeth M. Rudnick | DATE 4, DAC 5, ICCAD 4, PADS 1 | 14 | joined across conferences: dblp |
 | Elyse Rosenbaum | DATE 1, DAC 4, ICCAD 1, ISCAS 6, NeurIPS (NIPS) 2 | 14 | joined across conferences: dblp |
 | Emmanouil V. Vlatakis-Gkaragkounis | NeurIPS (NIPS) 13, OPT 1 | 14 | joined across conferences: dblp |
 | Enyi Yao | DATE 1, DAC 2, ASP-DAC 1, ISCAS 10 | 14 | joined across conferences: dblp |
@@ -7897,7 +7916,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Seokju Cho | CVPR 9, NeurIPS (NIPS) 5 | 14 | joined across conferences: dblp |
 | Seong Jae Hwang | CVPR 11, NTIRE 1, NeurIPS (NIPS) 2 | 14 | joined across conferences: dblp |
 | Sercan Ö. Arik | CVPR 2, NeurIPS (NIPS) 9, TSRML 1, TRL 1, WiML 1 | 14 | joined across conferences: dblp |
-| Sergei Gorlatch | SAC 2, SC (Supercomputing) 1, HPDC 2, LSAP 1, LLVM-HPC 2, PMBS 1, WACCPD 1, VHPC 1, ICS 1, Many-Cores Workshop 2 | 14 | joined across conferences: dblp |
 | Sergey G. Rusakov | DATE 4, ICCAD 3, ASP-DAC 4, ISCAS 3 | 14 | joined across conferences: dblp |
 | Sergey L. Ulyanov | DATE 4, ICCAD 3, ASP-DAC 4, ISCAS 3 | 14 | joined across conferences: dblp |
 | Shafiq Joty | CVPR 2, NeurIPS (NIPS) 11, SEA 1 | 14 | joined across conferences: dblp |
@@ -7923,6 +7941,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sivasankaran Rajamanickam | SC (Supercomputing) 7, IA3 1, LLVM-HPC 1, PMBS 1, WACCPD 2, NeurIPS (NIPS) 1, AI4Science 1 | 14 | joined across conferences: dblp |
 | Size Zheng | DATE 2, DAC 7, ICCAD 2, HPDC 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 14 | joined across conferences: dblp |
 | Soo-Mook Moon | DATE 1, ISCAS 1, SAC 2, ICS 4, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 5 | 14 | joined across conferences: dblp |
+| Stephan J. Eidenbenz | SAC 1, SC (Supercomputing) 2, PMBS 1, ICS 1, IWQoS 2, PADS 7 | 14 | joined across conferences: dblp |
 | Stephen Jang | IWLS 7, DATE 1, ICCAD 2, ISFPGA 4 | 14 | joined across conferences: dblp, same name |
 | Subhasis Chaudhuri | CVPR 9, PBVS (OTCBVS) 1, ECV 1, CEFRL 1, L3D-IVU 1, MORSE 1 | 14 | joined across conferences: dblp |
 | Sudarshan K. Srinivasan | DATE 3, ICCAD 4, ISCAS 7 | 14 | joined across conferences: dblp |
@@ -7951,7 +7970,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Timur M. Bagautdinov | CVPR 11, NeurIPS (NIPS) 3 | 14 | joined across conferences: dblp |
 | Tingyuan Liang | DATE 3, DAC 3, ICCAD 3, FPL 2, ISFPGA 3 | 14 | joined across conferences: dblp |
 | Tom Drummond | FPL 1, CVPR 8, Feature Detectors 1, NeurIPS (NIPS) 4 | 14 | joined across conferences: dblp |
-| Tom Holvoet | SAC 2, ACSOS (ICAC) 2, SOAR 2, SASO 6, ECOSOA 1, SARC 1 | 14 | joined across conferences: dblp |
 | Tong Xiao | CVPR 13, ABAW 1 | 14 | joined across conferences: dblp |
 | Trung Bui | CVPR 8, Sight and Sound 1, MAR 1, NeurIPS (NIPS) 4 | 14 | joined across conferences: dblp |
 | Truyen Tran | CVPR 4, Precognition 1, NeurIPS (NIPS) 6, MLSB 1, AI4Mat 1, TGL 1 | 14 | joined across conferences: dblp |
@@ -8042,6 +8060,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yu Deng | CVPR 9, AMFG 1, NeurIPS (NIPS) 4 | 14 | joined across conferences: dblp |
 | Yu Kong | CVPR 7, 3D Information from Video 1, WiCV 1, eLVM 1, NeurIPS (NIPS) 4 | 14 | joined across conferences: dblp |
 | Yuan Cao | CVPR 1, NeurIPS (NIPS) 12, NFFL 1 | 14 | joined across conferences: dblp |
+| Yuan Chen | DAC 2, ISCAS 2, CVPR 1, CLIC 1, NeurIPS (NIPS) 3, VLM4RWD 1, PADS 4 | 14 | joined across conferences: dblp |
 | Yuan Deng | NeurIPS (NIPS) 10, DynaFront 1, FITML 1, OPT 2 | 14 | joined across conferences: dblp |
 | Yuan Dong | ISCAS 1, CVPR 6, NTIRE 1, NeurIPS (NIPS) 6 | 14 | joined across conferences: dblp |
 | Yuan Du | DATE 1, ICCAD 3, ISCAS 10 | 14 | joined across conferences: dblp |
@@ -8093,6 +8112,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zongzhang Zhang | NeurIPS (NIPS) 13, Deep RL 1 | 14 | joined across conferences: dblp |
 | Zuobai Zhang | NeurIPS (NIPS) 6, AI4D3 1, AIDrugX 1, AIM-FM 1, MLSB 2, AI4Science 2, FM4Science 1 | 14 | joined across conferences: dblp |
 | Steve Trimberger | DAC 9, ICCAD 2, ASP-DAC 1, FPL 2, ISFPGA 17, OLAF 1 | 13 | joined across conferences: dblp |
+| Georg Hager | SC (Supercomputing) 15, PMBS 7, ICS 1, ARCS (Architektur von Rechensystemen) 1, PASA 1, PADS 1 | 13 | joined across conferences: dblp |
 | Kyle Cranmer | SC (Supercomputing) 1, CVPR 1, NeurIPS (NIPS) 6, HEPML 1, ML4PS (DLPS) 15, Physical Reasoning 1 | 13 | joined across conferences: dblp |
 | Nisa Bostanci | Ramulator & DRAM Bender 12, MCCSys 3, MICRO (Microprogramming Workshop) 8, A3 1 | 13 | joined across conferences: dblp |
 | Geraldo F. Oliveira | DATE 2, DAC 2, ICS 3, Ramulator & DRAM Bender 1, MCCSys 10, Emerging Memory Solutions 1, MICRO (Microprogramming Workshop) 4 | 13 | joined across conferences: dblp |
@@ -8169,6 +8189,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lixin Fan | CVPR 5, EVW 1, Large Scale 3D Data 2, NeurIPS (NIPS) 5, FL@FM (SpicyFL) 2 | 13 | joined across conferences: dblp |
 | Manuel Le Gallo | DATE 1, ISCAS 9, Emerging Memory Solutions 2, NeurIPS (NIPS) 1, MLNCP 2 | 13 | joined across conferences: dblp |
 | Marco Mamei | SAC 3, ACSOS (ICAC) 2, BADS 1, SOAR 1, SelfMan 1, SASO 3, SASO^ST (SocioAware) 1, AWARE (AWARENESS) 1, ASENSIS 1, PerAda 1 | 13 | joined across conferences: dblp |
+| Mark D. Hill | SC (Supercomputing) 1, ICS 3, MICRO (Microprogramming Workshop) 10, PADS 1 | 13 | joined across conferences: dblp |
+| Martin Swany | SC (Supercomputing) 6, HPDC 3, HiPS 1, NDM 1, IPDRM 1, ICS 2, PADS 1 | 13 | joined across conferences: dblp |
 | Matteo Casadei | SAC 10, SOAR 1, SASO 2, ASENSIS 1, SCW 1 | 13 | joined across conferences: dblp |
 | Matthias Hiller | DATE 6, DAC 1, DSD 1, NanoSec 6, TRUDEVICE 1 | 13 | joined across conferences: dblp |
 | Mennatullah Siam | CVPR 3, EVW 1, WAD 1, NeurIPS (NIPS) 1, NeuroAI 1, Black in AI 3, ML4AD (MLITS) 2, WiML 3 | 13 | joined across conferences: dblp |
@@ -8262,7 +8284,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Or Patashnik | CVPR 10, VL3 (LLID) 1, NeurIPS (NIPS) 2, CtrlGen 1 | 13 | joined across conferences: dblp |
 | Pascal Grosset | SC (Supercomputing) 6, HPDC 2, AI4S (MLHPC) 1, ISAV 2, DRBSD 3 | 13 | joined across conferences: dblp |
 | Peng Sun | DATE 2, DAC 1, ISCAS 1, ICS 1, CVPR 3, NeurIPS (NIPS) 6 | 13 | joined across conferences: dblp |
-| Peter I. Frazier | NeurIPS (NIPS) 10, GPSMDMS 1, MLxOR 2, ReALML 1 | 13 | joined across conferences: dblp |
 | Philipp Niemann | IWSBP 1, DATE 4, ASP-DAC 1, ISMVL 5, DSD 3 | 13 | joined across conferences: dblp, same name |
 | Philippe Rigollet | NeurIPS (NIPS) 12, DynaFront 2 | 13 | joined across conferences: dblp |
 | Premek Brada | SEAA 11, DSD/SEAA WiP 1, SAC 1, FORMUS3IC 1 | 13 | joined across conferences: dblp, same name |
@@ -8344,6 +8365,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Beomsup Kim | ASP-DAC 4, ISCAS 9 | 13 | joined across conferences: dblp |
 | Bernhard Egger | CVPR 6, PBVS (OTCBVS) 1, AMFG 1, BEFA 1, NRI 1, NeurIPS (NIPS) 2, UniReps 1 | 13 | joined across conferences: dblp |
 | Bill Yuchen Lin | CVPR 1, NeurIPS (NIPS) 5, AFM 1, Instruction 1, R0-FoMo 1, Safe Agents 1, SafeGenAI 1, AKBC 1, MATH-AI 1 | 13 | joined across conferences: dblp |
+| Bin Liu | DATE 1, FPL 1, ISCAS 1, SASO 1, CVPR 2, NTIRE 1, NeurIPS (NIPS) 5, PADS 1 | 13 | joined across conferences: dblp |
 | Bin Wang | CVPR 8, NeurIPS (NIPS) 5 | 13 | joined across conferences: dblp |
 | Bin Wu | DAC 2, ICCAD 2, ISCAS 3, DSD 1, VLSI-SoC (IFIP VLSI) 2, CVPR 1, NeurIPS (NIPS) 2 | 13 | joined across conferences: dblp |
 | Bing Liu | CVPR 1, CLVision 1, NeurIPS (NIPS) 11 | 13 | joined across conferences: dblp |
@@ -8387,7 +8409,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chuanguang Yang | CVPR 8, NTIRE 2, NeurIPS (NIPS) 3 | 13 | joined across conferences: dblp |
 | Chung-Chih Hung | DATE 1, ISCAS 12 | 13 | joined across conferences: dblp |
 | Chunming Qiao | SC (Supercomputing) 1, CVPR 1, NeurIPS (NIPS) 2, IWQoS 9 | 13 | joined across conferences: dblp |
-| Chunyan Miao | SAC 1, ACSOS (ICAC) 1, CVPR 6, NeurIPS (NIPS) 5 | 13 | joined across conferences: dblp |
 | Clinton Fookes | CVPR 6, EVW 2, Biometrics 1, CVsports 1, GCV 1, 3DMV 1, NeurIPS (NIPS) 1 | 13 | joined across conferences: dblp |
 | Clément L. Canonne | NeurIPS (NIPS) 12, PriML 1 | 13 | joined across conferences: initials |
 | Cong Lu | NeurIPS (NIPS) 4, AFM 1, IMOL 1, Language Gamification 2, OWA 2, System-2 Reasoning 1, ALOE 1, Robot Learning 1 | 13 | joined across conferences: dblp |
@@ -8398,7 +8419,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Danghui Wang | DAC 7, ICCAD 3, ASP-DAC 3 | 13 | joined across conferences: dblp |
 | Daniel Mossé | DATE 2, ICCAD 1, SAC 3, P-RECS 3, ACSOS (ICAC) 1, Feedback Computing (FeBID) 1, PACS 1, IWQoS 1 | 13 | joined across conferences: dblp |
 | Daniele Calandriello | NeurIPS (NIPS) 11, SFLLM 1, ALOE 1 | 13 | joined across conferences: dblp |
-| David A. Wood | SC (Supercomputing) 3, ICS 2, MICRO (Microprogramming Workshop) 8 | 13 | joined across conferences: dblp |
 | Debjit Pal | DATE 4, DAC 2, ICCAD 4, ASP-DAC 1, ISFPGA 2 | 13 | joined across conferences: dblp |
 | Dhamin Al-Khalili | DATE 1, DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 8, VLSI-SoC (IFIP VLSI) 1 | 13 | joined across conferences: dblp |
 | Dharmendra S. Modha | ICCAD 1, ISCAS 2, SC (Supercomputing) 5, CVPR 1, NeurIPS (NIPS) 2, EMC2 1, IWQoS 1 | 13 | joined across conferences: dblp, same name |
@@ -8421,7 +8441,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eduardo Soares | AI4Mat 9, FM4Science 4 | 13 | joined across conferences: dblp |
 | Edward A. Stott | DAC 1, FPL 7, ISFPGA 5 | 13 | joined across conferences: dblp |
 | Edward M. Riseman | ARITH 1, CVPR 12 | 13 | joined across conferences: dblp |
-| Elizabeth M. Rudnick | DATE 4, DAC 5, ICCAD 4 | 13 | joined across conferences: dblp |
 | Emmanuel Boutillon | DATE 4, ULSIWS 1, ISCAS 6, DSD 2 | 13 | joined across conferences: dblp, same name |
 | Enrique S. Quintana-Ortí | DSD 1, PECS 1, E2SC 1, IA3 1, ScalAH (ScalA) 2, RISC-V HPC 3, VHPC 1, eLVM 1, NeurIPS (NIPS) 1, ARCS (Architektur von Rechensystemen) 1 | 13 | joined across conferences: dblp |
 | Eric Mjolsness | CVPR 1, CVMB 1, NeurIPS (NIPS) 11 | 13 | joined across conferences: dblp |
@@ -8607,6 +8626,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kazuhiro Hotta | CVMI 5, IMW 1, VAND 1, MAT 1, DG-EBF 2, DataMFM 1, SAUAFG 2 | 13 | joined across conferences: dblp |
 | Ke Zhang | ISCAS 1, SAC 1, CVPR 4, NeurIPS (NIPS) 6, LLM Evaluation 1 | 13 | joined across conferences: dblp |
 | Kelvin C. K. Chan | CVPR 8, NTIRE 3, NeurIPS (NIPS) 2 | 13 | joined across conferences: dblp |
+| Kenneth Chiu | SC (Supercomputing) 3, HPDC 4, NeurIPS (NIPS) 1, AI4Mat 1, AI4Science 1, SPIGM 1, PADS 2 | 13 | joined across conferences: dblp |
 | Kevin Scaman | NeurIPS (NIPS) 12, NeurReps 1 | 13 | joined across conferences: dblp |
 | Kfir Aberman | CVPR 10, NTIRE 1, NeurIPS (NIPS) 2 | 13 | joined across conferences: dblp |
 | Khaled Salah | ASP-DAC 1, ISCAS 6, ACCO 1, ACS 1, 3D Integration 4 | 13 | joined across conferences: dblp |
@@ -8660,6 +8680,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Markus Heinonen | CVPR 1, NeurIPS (NIPS) 8, Diffusion Models 1, DLDE 1, GLFrontiers 1, ML4PS (DLPS) 1 | 13 | joined across conferences: dblp |
 | Markus Nagel | ECV 4, NeurIPS (NIPS) 7, OPT 1, SPIGM 1 | 13 | joined across conferences: dblp |
 | Martin Höst | SEAA 11, SAC 2 | 13 | joined across conferences: dblp |
+| Martina Baiardi | ACSOS (ICAC) 7, ASMECC 1, SISSY 4, PADS 1 | 13 | joined across conferences: dblp |
 | Massimo Caccia | NeurIPS (NIPS) 7, AFM 1, FMDM 1, MTI-LLM 1, OWA 1, DL4C 1, LatinX in AI 1 | 13 | joined across conferences: dblp |
 | Matt Thomson | NeurIPS (NIPS) 2, BrainBodyFM 1, Data on the Brain & Mind 1, DiffGeo4DL 1, ENLSP 1, InfoCog 1, MemARI 1, NeurReps 1, AI4Science 3, GenBio 1 | 13 | joined across conferences: dblp |
 | Matteo Ferrante | NeurIPS (NIPS) 3, Audio Imagination 1, BrainBodyFM 1, DGM4H 1, Diffusion Models 1, UniReps 6 | 13 | joined across conferences: dblp |
@@ -8727,6 +8748,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pengyi Li | NeurIPS (NIPS) 9, Deep RL 3, SEA 1 | 13 | joined across conferences: dblp |
 | Peter M. Maurer | DATE 4, DAC 4, ICCAD 5 | 13 | joined across conferences: dblp |
 | Peter Schlicht | DATE 2, WAD 1, SAIAD 9, ML4AD (MLITS) 1 | 13 | joined across conferences: dblp |
+| Philip Heidelberger | SC (Supercomputing) 4, HPDC 1, PMBS 1, ICS 3, PADS 4 | 13 | joined across conferences: dblp |
 | Philippe Collet | SEAA 2, SAC 7, ACSOS (ICAC) 3, GMAC 1 | 13 | joined across conferences: dblp |
 | Pierre Langlois | ISCAS 6, CVPR 1, PBVS (OTCBVS) 1, ISFPGA 5 | 13 | joined across conferences: dblp |
 | Pim de Haan | NeurIPS (NIPS) 7, Causal Learning 1, Deep RL 1, FMDM 1, ML4PS (DLPS) 1, NeurReps 2 | 13 | joined across conferences: dblp |
@@ -8998,7 +9020,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ziyi Wang | ISCAS 1, CVPR 1, NTIRE 2, NeurIPS (NIPS) 6, Efficient Reasoning 1, Imageomics 1, MLNCP 1 | 13 | joined across conferences: dblp |
 | Glenn K. Lockwood | SC (Supercomputing) 16, HPDC 2, PERMAVOST 1, WORKS 2, PDSW (PDSW-DISCS) 4, ProTools (ESPT, VPA) 1 | 12 | joined across conferences: dblp |
 | Christian Terboven | SEAA 1, SC (Supercomputing) 13, ROSS 1, AI4S (MLHPC) 1, Correctness 4, E2SC 1, PDSW (PDSW-DISCS) 1, ProTools (ESPT, VPA) 1, WACCPD 1, ARCS (Architektur von Rechensystemen) 1 | 12 | joined across conferences: dblp |
-| Georg Hager | SC (Supercomputing) 15, PMBS 7, ICS 1, ARCS (Architektur von Rechensystemen) 1, PASA 1 | 12 | joined across conferences: dblp |
 | Ismail Emir Yuksel | FPL 1, ICS 2, Ramulator & DRAM Bender 6, MCCSys 7, MICRO (Microprogramming Workshop) 7 | 12 | joined across conferences: dblp |
 | Chris Wilkerson | DAC 1, ICCAD 1, ASP-DAC 1, MICRO (Microprogramming Workshop) 12, DISCC 4, CBP 3 | 12 | joined across conferences: dblp |
 | Dominique Borrione | IWLS 1, DATE 7, DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 10, DUHDe 2 | 12 | joined across conferences: dblp, same name |
@@ -9043,7 +9064,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jaume Segura | DATE 11, DAC 1, ICCAD 1, ISCAS 2 | 12 | joined across conferences: dblp |
 | Jelena Diakonikolas | NeurIPS (NIPS) 12, OPT 2, HOO 1 | 12 | joined across conferences: dblp |
 | Judah Goldfeder | CVPR 1, NeurIPS (NIPS) 9, Imageomics 1, SSL-TP 1, UrbanAI 1, ARLET 1, Compositional Learning 1 | 12 | joined across conferences: dblp |
-| Kazutomo Yoshii | FPL 1, SC (Supercomputing) 5, ROSS 1, Co-HPC 1, PMBS 1, XLOOP 2, DRBSD 2, RISC-V HPC 1, ISFPGA 1 | 12 | joined across conferences: dblp |
 | Malcolm P. Atkinson | SC (Supercomputing) 1, HPDC 3, DIDC (DADC) 4, ROSS 1, WORKS 3, PDSW (PDSW-DISCS) 1, PyHPC 1, ARCS (Architektur von Rechensystemen) 1 | 12 | joined across conferences: dblp, same name |
 | Pak K. Chan | ARITH 2, DAC 4, ICCAD 2, ISCAS 1, ISFPGA 6 | 12 | joined across conferences: dblp |
 | Robert J. Harrison | SC (Supercomputing) 10, HPDC 1, EduHPC 1, ESPM2 1, HPCTESTS 1, WOLFHPC 1 | 12 | joined across conferences: dblp |
@@ -9076,8 +9096,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | M. Haykel Ben Jamaa | DATE 3, DAC 3, ICCAD 1, ASP-DAC 1, ISCAS 4, 3D Integration 2 | 12 | joined across conferences: dblp |
 | Marcin Copik | SC (Supercomputing) 5, HPDC 1, CANOPIE-HPC 1, CIOS 1, SuperCompCloud 1, Interactive HPC (Interactive and Urgent HPC) 1, ICS 2, HotCloudPerf 1, MICRO (Microprogramming Workshop) 1 | 12 | joined across conferences: dblp |
 | Maria K. Michael | DATE 6, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 3, ReCPS 1, MEDIAN 1 | 12 | joined across conferences: dblp |
-| Mark D. Hill | SC (Supercomputing) 1, ICS 3, MICRO (Microprogramming Workshop) 10 | 12 | joined across conferences: dblp |
-| Martin Swany | SC (Supercomputing) 6, HPDC 3, HiPS 1, NDM 1, IPDRM 1, ICS 2 | 12 | joined across conferences: dblp |
 | Maximilian Nickel | CVPR 1, NeurIPS (NIPS) 10, DiffGeo4DL 2, AKBC 1 | 12 | joined across conferences: dblp |
 | Maying Shen | CVPR 9, DataMFM 1, NeurIPS (NIPS) 2, DistShift 1, M3L 1 | 12 | joined across conferences: dblp |
 | Mehdi Azabou | NeurIPS (NIPS) 9, BrainBodyFM 4, NPGML 1 | 12 | joined across conferences: dblp |
@@ -9224,7 +9242,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wenhao Zhang | ISCAS 2, CVPR 1, CLIC 1, NeurIPS (NIPS) 8, NeurReps 1 | 12 | joined across conferences: dblp |
 | Wenqi Zhu | ISCAS 10, CVPR 1, HOO 1, WiML 1 | 12 | joined across conferences: dblp |
 | Xiaotie Deng | NeurIPS (NIPS) 7, Strategic Behavior 1, StratML 1, Pluralistic Alignment 1, IWQoS 3 | 12 | joined across conferences: dblp |
+| Xin Wang | SC (Supercomputing) 2, HPDC 1, PADS 10 | 12 | joined across conferences: dblp |
 | Yiorgos Tsiatouhas | DATE 7, ISCAS 3, VLSI-SoC (IFIP VLSI) 3 | 12 | joined across conferences: dblp |
+| Yiping Yao | NeurIPS (NIPS) 1, PADS 12 | 12 | joined across conferences: dblp |
 | Yong Lin | CVPR 1, NeurIPS (NIPS) 5, CogInterp 1, Efficient Reasoning 1, Language Gamification 1, Reliable ML 1, Score-Based Methods 1, MATH-AI 2 | 12 | joined across conferences: dblp |
 | Yoonho Park | DATE 1, DAC 1, SC (Supercomputing) 5, ROSS 2, CANOPIE-HPC 2, E2SC 1, WHPCF 1 | 12 | joined across conferences: dblp |
 | Yuichi Nakamura | DAC 4, ICCAD 1, ASP-DAC 2, FPL 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1, PHOTONICS 1 | 12 | joined across conferences: dblp |
@@ -9301,7 +9321,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bernd Bischl | NeurIPS (NIPS) 6, ML to Clinical Practice 1, ML and Compression 1, DGMs Applications 1, XAIA 1, LMRL 2 | 12 | joined across conferences: dblp |
 | Bevan M. Baas | DAC 1, ASP-DAC 1, ISCAS 7, VLSI-SoC (IFIP VLSI) 3 | 12 | joined across conferences: dblp |
 | Biao Wang | ISCAS 2, CVPR 7, NTIRE 1, L3D-IVU 1, NeurIPS (NIPS) 1 | 12 | joined across conferences: dblp |
-| Bin Liu | DATE 1, FPL 1, ISCAS 1, SASO 1, CVPR 2, NTIRE 1, NeurIPS (NIPS) 5 | 12 | joined across conferences: dblp |
 | Bin Ren | CVPR 3, NTIRE 6, LoViF 1, NeurIPS (NIPS) 2 | 12 | joined across conferences: dblp |
 | Bingchen Li | CVPR 5, NTIRE 7 | 12 | joined across conferences: dblp |
 | Bingpeng Ma | CVPR 7, TRMTMCT 1, NeurIPS (NIPS) 4 | 12 | joined across conferences: dblp |
@@ -9353,6 +9372,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chun Chen | ISCAS 1, CVPR 7, NeurIPS (NIPS) 3, IWQoS 1 | 12 | joined across conferences: dblp |
 | Chung-Len Lee | DATE 3, DAC 1, ASP-DAC 3, ISMVL 4, ISCAS 1 | 12 | joined across conferences: dblp |
 | Chung-Wei Lee | CVPR 1, NeurIPS (NIPS) 8, DynaFront 2, OPT 1 | 12 | joined across conferences: dblp |
+| Claudia Szabo | SASO 1, PADS 11 | 12 | joined across conferences: dblp |
 | Costas Efstathiou | ARITH 1, ISCAS 2, DSD 5, VLSI-SoC (IFIP VLSI) 2, TRUDEVICE 2 | 12 | joined across conferences: dblp |
 | Cuong Pham | CVPR 9, NeurIPS (NIPS) 3 | 12 | joined across conferences: dblp |
 | Curtis Langlotz | CVPR 2, NeurIPS (NIPS) 8, FMDM 1, GenAI4Health 1 | 12 | joined across conferences: dblp |
@@ -9453,6 +9473,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guoliang Xue | ISCAS 7, SC (Supercomputing) 1, ICS 2, IWQoS 2 | 12 | joined across conferences: dblp |
 | Guolin Ke | NeurIPS (NIPS) 9, FM4Science 1, GenBio 2 | 12 | joined across conferences: dblp |
 | Guosheng Hu | ISCAS 2, CVPR 8, Prompting in Vision 1, NeurIPS (NIPS) 1 | 12 | joined across conferences: dblp |
+| Hai Huang | DAC 1, ICCAD 1, ISCAS 2, NeurIPS (NIPS) 3, LLM Evaluation 1, SSL-TP 1, UniReps 1, DL4C 1, PADS 1 | 12 | joined across conferences: dblp, same name |
 | Haiyang Wang | ASP-DAC 1, CVPR 3, NeurIPS (NIPS) 5, ML4PS (DLPS) 2, IWQoS 1 | 12 | joined across conferences: dblp |
 | Hamid Palangi | CVPR 2, NeurIPS (NIPS) 8, RoSMo 1, SFLLM 1 | 12 | joined across conferences: dblp |
 | Han Shao | NeurIPS (NIPS) 10, Strategic Behavior 1, StratML 1 | 12 | joined across conferences: dblp |
@@ -9650,7 +9671,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mark J. Clement | SC (Supercomputing) 3, HPDC 9 | 12 | joined across conferences: dblp |
 | Martin C. Rinard | DAC 2, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, SC (Supercomputing) 2, ICS 2, NeurIPS (NIPS) 4 | 12 | joined across conferences: dblp |
 | Martin Vetterli | DAC 1, ISCAS 10, NeurIPS (NIPS) 1 | 12 | joined across conferences: dblp |
-| Martina Baiardi | ACSOS (ICAC) 7, ASMECC 1, SISSY 4 | 12 | joined across conferences: dblp |
 | Mary Inaba | FPL 3, SC (Supercomputing) 4, ICS 2, ISFPGA 1, CBP 2 | 12 | joined across conferences: dblp |
 | Masamichi Takagi | FPL 2, SC (Supercomputing) 2, HPDC 2, ROSS 2, ExaMPI 1, ICS 2, MICRO (Microprogramming Workshop) 1 | 12 | joined across conferences: dblp |
 | Masato Edahiro | DAC 4, ICCAD 2, ASP-DAC 4, ISCAS 1, ROSS 1 | 12 | joined across conferences: dblp, same name |
@@ -9810,6 +9830,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shengqiong Wu | CVPR 6, NeurIPS (NIPS) 6 | 12 | joined across conferences: dblp |
 | Shengxi Li | CVPR 4, NTIRE 3, Brave New Ideas 1, NeurIPS (NIPS) 3, QTNML 1 | 12 | joined across conferences: dblp |
 | Shengyi Qian | CVPR 7, OpenSUN3D 1, NeurIPS (NIPS) 1, AFM 1, Efficient Reasoning 1, OWA 1 | 12 | joined across conferences: dblp |
+| Shivkumar Kalyanaraman | NeurIPS (NIPS) 1, System-2 Reasoning 1, IWQoS 7, PADS 3 | 12 | joined across conferences: dblp |
 | Shiyang Li | DATE 1, DAC 2, ICS 1, NeurIPS (NIPS) 4, BUGS 1, FMDM 1, Instruction 1, MICRO (Microprogramming Workshop) 1 | 12 | joined across conferences: dblp |
 | Shiyi Lan | CVPR 10, L3D-IVU 1, NeurIPS (NIPS) 1 | 12 | joined across conferences: dblp |
 | Shoji Kawahito | ASP-DAC 2, FPL 1, ISMVL 2, ISCAS 6, VLSI-SoC (IFIP VLSI) 1 | 12 | joined across conferences: dblp |
@@ -9860,6 +9881,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Taehyeon Kim | NeurIPS (NIPS) 8, ENLSP 1, FL-NeurIPS 1, HITY 1, Instruction 1 | 12 | joined across conferences: dblp |
 | Tai-Chen Chen | DATE 1, DAC 2, ICCAD 2, ASP-DAC 6, ISCAS 1 | 12 | joined across conferences: dblp |
 | Tamar Rott Shaham | CVPR 5, CLIC 1, GCV 1, NeurIPS (NIPS) 4, CogInterp 1 | 12 | joined across conferences: dblp |
+| Tanwi Mallick | SC (Supercomputing) 1, AI4S (MLHPC) 1, Frontiers in Generative AI 1, NeurIPS (NIPS) 1, Efficient Reasoning 1, LAW 1, ResponsibleFM 1, SFLLM 1, AI4Science 1, Climate Change AI 1, DL4C 1, PADS 1 | 12 | joined across conferences: dblp |
 | Tao Dai | CVPR 6, NTIRE 1, NeurIPS (NIPS) 5 | 12 | joined across conferences: dblp |
 | Tao Lin | CVPR 2, CLVision 1, NeurIPS (NIPS) 7, OPT 2 | 12 | joined across conferences: dblp |
 | Tao Luo | DATE 1, DAC 1, ICCAD 3, ASP-DAC 1, FPL 2, SC (Supercomputing) 2, NeurIPS (NIPS) 1, ISFPGA 1 | 12 | joined across conferences: dblp |
@@ -9900,6 +9922,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Venkataramana Runkana | DLDE 1, Industrial Graphs 1, Instruction 2, ML4PS (DLPS) 2, OWA 1, R0-FoMo 3, AI4Mat 1, AI4Science 1 | 12 | joined across conferences: dblp |
 | Vicky Kalogeiton | CVPR 5, CVFAD 1, GCV 1, PVUW 1, NeurIPS (NIPS) 4 | 12 | joined across conferences: dblp |
 | Vijay Mahadevan | CVPR 8, WBCV 1, NeurIPS (NIPS) 3 | 12 | joined across conferences: dblp |
+| Vikram S. Adve | SC (Supercomputing) 3, NeurIPS (NIPS) 3, OWA 1, ISFPGA 1, MICRO (Microprogramming Workshop) 2, DOSSA 1, PADS 1 | 12 | joined across conferences: dblp |
 | Vincent W. Freeh | SC (Supercomputing) 5, HPDC 1, ACSOS (ICAC) 2, ICS 3, PACS 1 | 12 | joined across conferences: dblp |
 | Vinit Jakhetiya | ISCAS 3, NTIRE 7, WiCV 1, QSP-AI-MetaTwin 1 | 12 | joined across conferences: dblp |
 | Vishal M. Chudasama | CVPR 3, PBVS (OTCBVS) 4, NTIRE 2, ECV 1, MULA 2 | 12 | joined across conferences: dblp |
@@ -9992,6 +10015,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yi Hu | FPL 1, ISCAS 4, SAC 2, CVPR 1, AI City 1, NeurIPS (NIPS) 2, Efficient Reasoning 1 | 12 | joined across conferences: dblp |
 | Yi Zhang | DAC 4, SC (Supercomputing) 1, CVPR 2, NeurIPS (NIPS) 3, Med-NeurIPS 1, SVRHM 1 | 12 | joined across conferences: dblp, same name |
 | Yi-Ting Chen | DATE 1, ICCAD 1, ISCAS 4, CVPR 4, NeurIPS (NIPS) 1, ML4AD (MLITS) 1 | 12 | joined across conferences: dblp |
+| Yichi Zhang | DAC 2, CVPR 2, NeurIPS (NIPS) 5, LLM Persona 1, PADS 2 | 12 | joined across conferences: dblp |
 | Yiding Jiang | NeurIPS (NIPS) 10, Deep RL 1, GenAI Creativity 1 | 12 | joined across conferences: dblp |
 | Yifan Hao | CVPR 2, NeurIPS (NIPS) 3, MICRO (Microprogramming Workshop) 7 | 12 | joined across conferences: dblp |
 | Yifan Hu | NeurIPS (NIPS) 9, MLxOR 1, OPT 1, ReALML 1 | 12 | joined across conferences: dblp |
@@ -10129,6 +10153,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Silvio Rizzi | SC (Supercomputing) 4, EduHPC 3, EPSOUQ-HPC 2, ISAV 5, P3HPC 1 | 11 | joined across conferences: dblp, same name |
 | Xinyun Chen | CVPR 1, NeurIPS (NIPS) 9, CAP 2, FMDM 1, MATH-AI 1, TRL 1 | 11 | joined across conferences: dblp |
 | Ahmad Beirami | CVPR 1, NeurIPS (NIPS) 6, DistShift 1, NFFL 1, OTML 2, R0-FoMo 1, SoLaR 1, TSRML 1 | 11 | joined across conferences: dblp |
+| Alois Ferscha | ACSOS (ICAC) 1, SASO 2, ASENSIS 1, L2S 1, ARCS (Architektur von Rechensystemen) 1, CoSDEO 1, PADS 7 | 11 | joined across conferences: dblp |
 | Betty H. C. Cheng | SC (Supercomputing) 2, ACSOS (ICAC) 10, SPS 1, SASO 1 | 11 | joined across conferences: dblp |
 | Chris Lavin | ICCAD 1, FPL 7, OSDA 1, ISFPGA 3, DS-FPGA 2 | 11 | joined across conferences: dblp |
 | Christopher Torng | DAC 3, ICCAD 1, MICRO (Microprogramming Workshop) 3, WDDSA 6, CARRV 1 | 11 | joined across conferences: dblp, same name |
@@ -10158,6 +10183,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Albert Q. Jiang | NeurIPS (NIPS) 7, Bayesian Deep Learning 1, MATH-AI 5 | 11 | joined across conferences: dblp |
 | Alex Gu | NeurIPS (NIPS) 4, M3L 1, MTI-LLM 1, ResponsibleFM 1, System-2 Reasoning 1, MATH-AI 4, ML4AD (MLITS) 1 | 11 | joined across conferences: dblp |
 | Bita Darvish Rouhani | DAC 4, ICCAD 3, ISCAS 1, NeurIPS (NIPS) 2, ISFPGA 3 | 11 | joined across conferences: dblp |
+| Boleslaw K. Szymanski | SAC 1, HPDC 1, ICS 1, NeurIPS (NIPS) 1, PADS 9 | 11 | joined across conferences: dblp |
 | Boyi Li | CVPR 6, CVFAD 1, NeurIPS (NIPS) 2, INTERPOLATE 1, Video-Language Models 1, WiML 2 | 11 | joined across conferences: dblp |
 | C. Bayan Bruss | NeurIPS (NIPS) 3, BERT2S 1, AI in Finance 2, Industrial Graphs 1, ML Safety 1, NPGML 1, TRL 3, WiML 1 | 11 | joined across conferences: dblp |
 | Caleb Robinson | CVPR 3, PBVS (OTCBVS) 1, EarthVision 2, NeurIPS (NIPS) 2, CompSust 1, DistShift 1, AI+HADR 1, Climate Change AI 2 | 11 | joined across conferences: dblp |
@@ -10198,6 +10224,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rachata Ausavarungnirun | DAC 2, ICCAD 2, MICRO (Microprogramming Workshop) 8, Virtuoso 1 | 11 | joined across conferences: dblp |
 | Ronan Collobert | CVPR 2, NeurIPS (NIPS) 9, OPT 1, ICBINB 1 | 11 | joined across conferences: dblp |
 | Ryan E. Grant | SC (Supercomputing) 4, E2SC 1, ExaMPI 6, IPDRM 2 | 11 | joined across conferences: dblp |
+| Sajal K. Das | SAC 1, SC (Supercomputing) 1, HPDC 1, CLADE 1, IA3 1, MUCS 1, ICS 3, IWQoS 2, PADS 2 | 11 | joined across conferences: dblp |
 | Saman P. Amarasinghe | SC (Supercomputing) 4, ICS 1, NeurIPS (NIPS) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 5, SPICE 1 | 11 | joined across conferences: dblp |
 | Samory Kpotufe | NeurIPS (NIPS) 10, M3L 2, ML for Systems 1 | 11 | joined across conferences: dblp |
 | Shinobu Fujita | DATE 3, DAC 2, ICCAD 1, ASP-DAC 1, ISCAS 3, 3D Integration 1, ISFPGA 2 | 11 | joined across conferences: dblp |
@@ -10377,6 +10404,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alyosha C. Molnar | ISCAS 9, CVPR 1, CCD 1 | 11 | joined across conferences: dblp |
 | Amanpreet Singh | CVPR 4, NeurIPS (NIPS) 4, ENLSP 1, SafeGenAI 1, TL4NLP 1 | 11 | joined across conferences: dblp |
 | Amauri H. Souza | NeurIPS (NIPS) 9, GLFrontiers 1, NEGEL 1 | 11 | joined across conferences: dblp |
+| Ambuj K. Singh | SAC 1, HPDC 1, NeurIPS (NIPS) 6, SVRHM 1, AMHN 1, PADS 1 | 11 | joined across conferences: dblp |
 | Amirali Baniasadi | DATE 1, ISCAS 1, DSD 2, SAC 2, WACCPD 1, ICS 1, MICRO (Microprogramming Workshop) 1, WNTC 1, ARCS (Architektur von Rechensystemen) 1 | 11 | joined across conferences: dblp |
 | Amit Sethi | BMTT (MOTChallenge) 1, WiCV 1, FedVision 1, NeurIPS (NIPS) 1, NeurReps 1, SafeGenAI 1, FL@FM (SpicyFL) 1, Muslims in ML 3, WiML 1 | 11 | joined across conferences: dblp |
 | Amy Greenwald | NeurIPS (NIPS) 9, BERT2S 1, ARLET 1 | 11 | joined across conferences: dblp |
@@ -10607,7 +10635,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guy Rosman | CVPR 5, EarthVision 1, HCIS 1, NeurIPS (NIPS) 2, MTI-LLM 1, Robot Learning 1 | 11 | joined across conferences: dblp |
 | H. Jin Kim | CVPR 1, NeurIPS (NIPS) 10 | 11 | joined across conferences: dblp |
 | Hagai Attias | CVPR 1, NeurIPS (NIPS) 10 | 11 | joined across conferences: dblp |
-| Hai Huang | DAC 1, ICCAD 1, ISCAS 2, NeurIPS (NIPS) 3, LLM Evaluation 1, SSL-TP 1, UniReps 1, DL4C 1 | 11 | joined across conferences: dblp, same name |
 | Haisheng Zheng | DATE 2, DAC 3, ICCAD 3, ASP-DAC 2, NeurIPS (NIPS) 1 | 11 | joined across conferences: dblp |
 | Haiyang Mei | CVPR 7, EventVision 1, NeurIPS (NIPS) 3 | 11 | joined across conferences: dblp |
 | Hamid R. Sheikh | NTIRE 4, UG2+ 1, MAI 3, MIPI 1, EDGE 1, P13N 1 | 11 | joined across conferences: dblp |
@@ -10653,6 +10680,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Houxiang Ji | DATE 1, DAC 1, ASP-DAC 1, MICRO (Microprogramming Workshop) 8 | 11 | joined across conferences: dblp |
 | Hratch Mangassarian | DATE 4, ICCAD 3, ASP-DAC 2, SDD 2 | 11 | joined across conferences: dblp |
 | Hua Fan | DAC 1, ISCAS 10 | 11 | joined across conferences: dblp |
+| Hua Wei | CVPR 1, GRAIL-V 1, NeurIPS (NIPS) 4, SafeGenAI 1, UrbanAI 1, RL4RealLife 2, PADS 1 | 11 | joined across conferences: dblp |
 | Huan Liu | CVPR 4, NTIRE 7 | 11 | joined across conferences: dblp |
 | Huan Zhang | CVPR 2, LoViF 1, NeurIPS (NIPS) 8 | 11 | joined across conferences: dblp |
 | Huanran Chen | CVPR 1, NeurIPS (NIPS) 7, R0-FoMo 1, Reliable ML 1, SafeGenAI 1 | 11 | joined across conferences: dblp |
@@ -10689,6 +10717,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jayanta Bhadra | DATE 2, DAC 3, ICCAD 4, ASP-DAC 2 | 11 | joined across conferences: dblp |
 | Jaydeep P. Kulkarni | DATE 1, DAC 5, ASP-DAC 1, ISCAS 3, ISFPGA 1 | 11 | joined across conferences: dblp |
 | Jean-Baptiste Alayrac | CVPR 7, NeurIPS (NIPS) 4 | 11 | joined across conferences: dblp |
+| Jeremy S. Meredith | SC (Supercomputing) 3, HPDC 1, Co-HPC 1, PMBS 2, UltraVis 1, ICS 2, PADS 1 | 11 | joined across conferences: dblp |
 | Jerry Yao-Chieh Hu | NeurIPS (NIPS) 10, ML4PS (DLPS) 1 | 11 | joined across conferences: dblp |
 | Ji Zhang | CVPR 6, NeurIPS (NIPS) 4, SEA 1 | 11 | joined across conferences: dblp |
 | Ji-Hoon Kim | DATE 1, ASP-DAC 1, ISCAS 7, NTIRE 1, MICRO (Microprogramming Workshop) 1 | 11 | joined across conferences: dblp, same name |
@@ -10727,6 +10756,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jilin Hu | CVPR 2, NeurIPS (NIPS) 8, AI4Mat 1 | 11 | joined across conferences: dblp |
 | Jilin Li | CVPR 10, NTIRE 1 | 11 | joined across conferences: dblp |
 | Jilles Vreeken | NeurIPS (NIPS) 10, CauScien 1 | 11 | joined across conferences: dblp |
+| Jin Li | ISCAS 1, CVPR 2, NeurIPS (NIPS) 6, IWQoS 1, PADS 1 | 11 | joined across conferences: dblp |
 | Jin Liu | DATE 1, ICCAD 1, ISCAS 9 | 11 | joined across conferences: dblp |
 | Jing Gu | ISCAS 1, SC (Supercomputing) 1, CVPR 1, PBVS (OTCBVS) 1, WDFM 1, NeurIPS (NIPS) 3, NeurReps 1, Video-Language Models 2 | 11 | joined across conferences: dblp |
 | Jingfeng Zhang | CVPR 2, NeurIPS (NIPS) 7, Deep RL 1, ML Safety 1 | 11 | joined across conferences: dblp |
@@ -10790,7 +10820,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ke Yan | CVPR 9, NeurIPS (NIPS) 2 | 11 | joined across conferences: dblp |
 | Kean Liu | CVPR 4, NTIRE 7 | 11 | joined across conferences: dblp |
 | Kenji Yoshihira | SAC 2, ACSOS (ICAC) 6, SASO 2, IWQoS 1 | 11 | joined across conferences: dblp |
-| Kenneth Chiu | SC (Supercomputing) 3, HPDC 4, NeurIPS (NIPS) 1, AI4Mat 1, AI4Science 1, SPIGM 1 | 11 | joined across conferences: dblp |
 | Kent W. Nixon | DATE 1, DAC 2, ICCAD 4, ASP-DAC 3, ISFPGA 1 | 11 | joined across conferences: dblp |
 | Kentaro Yoshioka | ICCAD 1, ASP-DAC 4, ISCAS 2, CVPR 2, NeurIPS (NIPS) 2 | 11 | joined across conferences: dblp |
 | Kenza Amara | NeurIPS (NIPS) 1, ATTRIB 1, CaLM 1, GLFrontiers 2, Interpretable AI 1, Red Teaming GenAI 1, SafeGenAI 1, SFLLM 1, XAIA 1, WiML 1 | 11 | joined across conferences: dblp |
@@ -11057,6 +11086,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sameer Agarwal | CVPR 10, NeurIPS (NIPS) 1 | 11 | joined across conferences: dblp |
 | Sameh Khamis | CVPR 8, Structured Prediction 1, Group and Crowd Behavior 1, NeurIPS (NIPS) 1 | 11 | joined across conferences: dblp |
 | Sami Khawam | DATE 2, ASP-DAC 4, FPL 3, ISCAS 2 | 11 | joined across conferences: dblp |
+| Samir R. Das | ISCAS 6, IWQoS 2, PADS 3 | 11 | joined across conferences: dblp |
 | Sanchit Misra | DATE 1, ICCAD 1, SAC 1, SC (Supercomputing) 4, ECMLS 1, NeurIPS (NIPS) 1, AI4D3 1, MLSB 1 | 11 | joined across conferences: dblp |
 | Sandeep Chinchali | CVPR 1, EDGE 1, NeurIPS (NIPS) 7, Good Video 1, Robot Learning 1 | 11 | joined across conferences: dblp |
 | Sanjay Chawla | SAC 1, CVPR 2, NeurIPS (NIPS) 3, FMDM 1, ML4PS (DLPS) 3, Reliable ML 1 | 11 | joined across conferences: dblp |
@@ -11142,7 +11172,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Takeshi Fujino | ISCAS 6, DSD 2, ISFPGA 2, HASP 1 | 11 | joined across conferences: dblp |
 | Takeshi Matsumoto | ICCAD 2, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 4, DUHDe 2, ISFPGA 1 | 11 | joined across conferences: dblp |
 | Tali Treibitz | CVPR 9, AAMVEM 1, NeurIPS (NIPS) 1 | 11 | joined across conferences: dblp |
-| Tanwi Mallick | SC (Supercomputing) 1, AI4S (MLHPC) 1, Frontiers in Generative AI 1, NeurIPS (NIPS) 1, Efficient Reasoning 1, LAW 1, ResponsibleFM 1, SFLLM 1, AI4Science 1, Climate Change AI 1, DL4C 1 | 11 | joined across conferences: dblp |
 | Tanya Marwah | NeurIPS (NIPS) 4, AFM 1, ML and Compression 1, FITML 1, M3L 1, SEA 1, AI4Science 1, HOO 1 | 11 | joined across conferences: dblp |
 | Tao Han | CVPR 4, NeurIPS (NIPS) 6, FM4Science 1 | 11 | joined across conferences: dblp |
 | Tao Sun | CVPR 1, NTIRE 4, NeurIPS (NIPS) 6 | 11 | joined across conferences: dblp |
@@ -11153,6 +11182,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Terence D. Sanger | NeurIPS (NIPS) 10, New in ML 1 | 11 | joined across conferences: dblp |
 | Teresa H. Meng | DAC 4, ICCAD 2, ISCAS 3, ICS 1, ISFPGA 1 | 11 | joined across conferences: dblp |
 | Terry J. Lyons | EVW 1, NeurIPS (NIPS) 9, AI4Science 1 | 11 | joined across conferences: dblp |
+| Teruo Higashino | DAC 2, ASP-DAC 1, FPL 2, SAC 1, IWQoS 2, PADS 3 | 11 | joined across conferences: dblp |
 | Thibault Groueix | CVPR 9, NeurIPS (NIPS) 2 | 11 | joined across conferences: dblp |
 | Thomas Dalgaty | DATE 1, ISCAS 6, CVPR 1, EventVision 1, MLNCP 2 | 11 | joined across conferences: dblp |
 | Tian Gao | CVPR 2, NeurIPS (NIPS) 5, CRL 1, ResponsibleFM 2, SafeGenAI 1 | 11 | joined across conferences: dblp |
@@ -11186,7 +11216,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vasileios Argyriou | CVPR 2, Biometrics 1, CVCG 3, WBCV 1, Behavior Analysis in Games 1, Deep Learning for Robotic Vision 1, Uncertainty and Robustness 1, VAND 1 | 11 | joined across conferences: dblp |
 | Victor C. M. Leung | ISCAS 5, IWQoS 6 | 11 | joined across conferences: dblp |
 | Vijay S. Pai | DATE 1, DAC 1, SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1, ICS 4, MICRO (Microprogramming Workshop) 2 | 11 | joined across conferences: dblp |
-| Vikram S. Adve | SC (Supercomputing) 3, NeurIPS (NIPS) 3, OWA 1, ISFPGA 1, MICRO (Microprogramming Workshop) 2, DOSSA 1 | 11 | joined across conferences: dblp |
 | Vilas Sridharan | DATE 1, DAC 1, SC (Supercomputing) 4, Dependable GPU Computing 1, MICRO (Microprogramming Workshop) 4 | 11 | joined across conferences: dblp |
 | Vincent Meyers | DATE 5, ICCAD 1, ASP-DAC 1, FPL 4 | 11 | joined across conferences: dblp |
 | Vinodkumar Prabhakaran | NeurIPS (NIPS) 5, Broader Impacts 1, DistShift 1, HEGM 1, AI and Morals 1, SafeGenAI 1, SoLaR 1 | 11 | joined across conferences: dblp |
@@ -11243,6 +11272,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaojun Jia | CVPR 5, AdvML (Art of Robustness) 1, NeurIPS (NIPS) 4, Reliable ML 1 | 11 | joined across conferences: dblp |
 | Xiaoke Huang | CVPR 7, NeurIPS (NIPS) 2, GenAI4Health 2 | 11 | joined across conferences: dblp |
 | Xiaole Cui | DATE 2, DAC 1, ICCAD 1, ASP-DAC 1, FPL 1, ISCAS 5 | 11 | joined across conferences: dblp |
+| Xiaolin Hu | CVPR 6, NeurIPS (NIPS) 3, ResponsibleFM 1, PADS 1 | 11 | joined across conferences: dblp |
 | Xiaolong Liu | ISCAS 1, CVPR 4, ABAW 4, NeurIPS (NIPS) 2 | 11 | joined across conferences: dblp |
 | Xiaolue Lai | DAC 2, ICCAD 4, ASP-DAC 5 | 11 | joined across conferences: dblp |
 | Xiaoning Nie | DATE 1, ISCAS 9, SCOPES 1 | 11 | joined across conferences: dblp |
@@ -11506,6 +11536,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Omer Gottesman | NeurIPS (NIPS) 7, ML to Clinical Practice 1, MLxOR 1, MTI-LLM 1, RWRL 2, RL4RealLife 1 | 10 | joined across conferences: dblp |
 | Paola Grosso | DATE 2, SC (Supercomputing) 1, WORKS 2, INDIS 6, PDSW (PDSW-DISCS) 1, Sustainability in Security 1 | 10 | joined across conferences: dblp |
 | Romain Lopez | CVMI 1, NeurIPS (NIPS) 6, AIDrugX 1, CML4Impact 1, DGMs Applications 1, GenBio 1, LMRL 2 | 10 | joined across conferences: dblp |
+| Romolo Marotta | PECS 3, PADS 10 | 10 | joined across conferences: dblp |
 | S. Malik | IWLS 11, ISCAS 2 | 10 | joined across conferences: same name |
 | Sarita V. Adve | DATE 2, ICS 3, MICRO (Microprogramming Workshop) 7, DOSSA 1 | 10 | joined across conferences: dblp |
 | Stefano Cherubin | DAC 1, FPL 1, DSD 3, SAC 1, PARMA-DITAM (PARMA) 7 | 10 | joined across conferences: dblp |
@@ -11530,6 +11561,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jerzy Tyszer | DATE 2, DAC 5, ICCAD 4, ISCAS 1 | 10 | joined across conferences: dblp, initials |
 | John D. Owens | IWLS 1, SC (Supercomputing) 3, HPGP 1, MapReduce 1, IA3 1, PAW-ATM (PAW) 1, ICS 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 2 | 10 | joined across conferences: dblp, initials |
 | Jost Tobias Springenberg | CVPR 1, NeurIPS (NIPS) 9, RWRL 2 | 10 | joined across conferences: dblp |
+| Kaoutar El Maghraoui | DATE 1, ICCAD 1, DSD 1, SC (Supercomputing) 1, NeurIPS (NIPS) 4, Imageomics 1, MLNCP 2, PADS 1 | 10 | joined across conferences: dblp |
 | Ken Eguro | DATE 1, DAC 2, FPL 6, ISFPGA 3 | 10 | joined across conferences: dblp |
 | Leshem Choshen | NeurIPS (NIPS) 8, LLM Evaluation 2, MTI-LLM 1, SFLLM 1 | 10 | joined across conferences: dblp |
 | Linyi Li | NeurIPS (NIPS) 8, TSRML 2, AdvML-Frontiers 1, FL@FM (SpicyFL) 1 | 10 | joined across conferences: dblp |
@@ -11635,7 +11667,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | José Pereira | SAC 10, CIOS 1 | 10 | joined across conferences: dblp |
 | Junjie Hu | CVPR 4, NeurIPS (NIPS) 2, Behavioral ML 2, DistShift 1, SafeGenAI 1, SEA 1 | 10 | joined across conferences: dblp |
 | Kanishk Gandhi | NeurIPS (NIPS) 4, CogInterp 1, Efficient Reasoning 1, FMDM 1, AI and Morals 1, SEA 1, SoLaR 1, AI4Science 1 | 10 | joined across conferences: dblp |
-| Kaoutar El Maghraoui | DATE 1, ICCAD 1, DSD 1, SC (Supercomputing) 1, NeurIPS (NIPS) 4, Imageomics 1, MLNCP 2 | 10 | joined across conferences: dblp |
 | Konstantin Mishchenko | NeurIPS (NIPS) 6, FL-NeurIPS 1, OPT 3, FL@FM (SpicyFL) 1 | 10 | joined across conferences: dblp |
 | Kyuho Lee | DATE 1, DAC 1, ISCAS 8, ML4PS (DLPS) 1 | 10 | joined across conferences: dblp, same name |
 | Liu Liu | DATE 1, DAC 1, ICCAD 2, ASP-DAC 1, SC (Supercomputing) 1, ICS 1, MCCSys 1, MICRO (Microprogramming Workshop) 3 | 10 | joined across conferences: dblp |
@@ -11645,6 +11676,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Manu Perumkunnil | DATE 5, DAC 1, ISCAS 4, Euro-RV 1 | 10 | joined across conferences: dblp |
 | Manuel E. Acacio | DATE 1, SC (Supercomputing) 1, ICS 3, MICRO (Microprogramming Workshop) 4, ARCS (Architektur von Rechensystemen) 2 | 10 | joined across conferences: dblp |
 | Mark Hereld | SC (Supercomputing) 9, HPDC 1, PROCAMS 1 | 10 | joined across conferences: dblp |
+| Markus Schordan | SC (Supercomputing) 4, Correctness 4, PADS 3 | 10 | joined across conferences: dblp |
 | Martino Ruggiero | DATE 8, ICCAD 1, DSD 1, EVW 1 | 10 | joined across conferences: dblp |
 | Matthias Fey | ICS 1, CVPR 1, NeurIPS (NIPS) 7, TRL 2 | 10 | joined across conferences: dblp |
 | Matus Telgarsky | NeurIPS (NIPS) 9, M3L 2 | 10 | joined across conferences: dblp |
@@ -11704,6 +11736,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Weihua Hu | NeurIPS (NIPS) 8, DistShift 1, TRL 2 | 10 | joined across conferences: dblp |
 | Weiqi Li | Arch4Health 1, CVPR 4, NTIRE 3, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
 | Weiyan Shi | CVPR 1, NeurIPS (NIPS) 6, MTI-LLM 2, RegML 1, SEA 1 | 10 | joined across conferences: dblp, same name |
+| Wen Jun Tan | SC (Supercomputing) 1, GMAC 1, PADS 9 | 10 | joined across conferences: dblp |
 | Wenhao Yu | CVPR 1, NeurIPS (NIPS) 2, AFM 1, DistShift 1, Efficient Reasoning 1, GLFrontiers 1, MATH-AI 2, Robot Learning 2 | 10 | joined across conferences: dblp, same name |
 | Wolfram Burgard | DATE 1, CVPR 5, CLVision 1, NeurIPS (NIPS) 1, Deep RL 1, Robot Learning 2 | 10 | joined across conferences: dblp |
 | Xiang Yue | CVPR 2, NeurIPS (NIPS) 7, EvalEval 1, GenAI4Health 1 | 10 | joined across conferences: dblp |
@@ -11763,7 +11796,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alireza Makhzani | NeurIPS (NIPS) 5, DGMs Applications 1, Meta-Learning 1, OPT 1, OTML 1, Score-Based Methods 1 | 10 | joined across conferences: dblp |
 | Allan Porterfield | SC (Supercomputing) 1, HPDC 1, ROSS 3, E2SC 2, LLVM-HPC 1, ICS 2 | 10 | joined across conferences: dblp |
 | Allon Adir | DATE 1, DAC 7, SDD 2 | 10 | joined across conferences: dblp |
-| Ambuj K. Singh | SAC 1, HPDC 1, NeurIPS (NIPS) 6, SVRHM 1, AMHN 1 | 10 | joined across conferences: dblp |
 | Amir Barati Farimani | CVPR 1, NeurIPS (NIPS) 3, ML4Eng 2, MLSB 1, AI4Science 3 | 10 | joined across conferences: dblp |
 | Amit H. Bermano | CVPR 8, HiGen 1, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | Amith Singhee | DATE 2, DAC 4, ICCAD 4 | 10 | joined across conferences: dblp |
@@ -11814,6 +11846,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Assaf Schuster | SC (Supercomputing) 1, HPDC 4, ICS 3, NeurIPS (NIPS) 2 | 10 | joined across conferences: dblp |
 | Atsuto Maki | CVPR 6, CVsports 1, DeepVision 1, VISION 1, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | B. Ramakrishna Rau | DAC 1, MICRO (Microprogramming Workshop) 9 | 10 | joined across conferences: dblp |
+| Babak Daneshrad | ISCAS 9, PADS 1 | 10 | joined across conferences: dblp |
 | Bahram Zonooz | DATE 1, DSD 1, CVPR 1, IMW 1, VL3 (LLID) 1, L3D-IVU 1, NeurIPS (NIPS) 2, ML4AD (MLITS) 2 | 10 | joined across conferences: dblp |
 | Baibhab Chatterjee | DATE 1, DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 6 | 10 | joined across conferences: dblp, same name |
 | Baigui Sun | CVPR 5, NeurIPS (NIPS) 5 | 10 | joined across conferences: dblp |
@@ -12164,7 +12197,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hossein Azizpour | DeepVision 2, NeurIPS (NIPS) 3, Heavy Tails 1, INTERPOLATE 1, MLSB 1, NeurReps 1, SSL-TP 1 | 10 | joined across conferences: dblp |
 | Hsiang Hsu | TCV 1, NeurIPS (NIPS) 6, ML4PS (DLPS) 1, SoLaR 2 | 10 | joined across conferences: dblp |
 | Hu Han | CVPR 7, CVPM 1, Fashion and Subjective Search 1, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
-| Hua Wei | CVPR 1, GRAIL-V 1, NeurIPS (NIPS) 4, SafeGenAI 1, UrbanAI 1, RL4RealLife 2 | 10 | joined across conferences: dblp |
 | Huajin Tang | CVPR 7, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
 | Hubert Kaeslin | DATE 1, DAC 2, ISCAS 5, VLSI-SoC (IFIP VLSI) 1, FMGALS 1 | 10 | joined across conferences: dblp |
 | Hui Liu | NeurIPS (NIPS) 6, Diffusion Models 1, GLFrontiers 1, M3L 1, SFLLM 1 | 10 | joined across conferences: dblp |
@@ -12217,7 +12249,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jeffrey Ho | ACSOS (ICAC) 1, CVPR 9 | 10 | joined across conferences: dblp |
 | Jens Sjölund | NTIRE 7, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
 | Jens-Peter Kaps | DATE 2, FPL 5, DSD 3 | 10 | joined across conferences: dblp |
-| Jeremy S. Meredith | SC (Supercomputing) 3, HPDC 1, Co-HPC 1, PMBS 2, UltraVis 1, ICS 2 | 10 | joined across conferences: dblp |
 | Jesse Hoey | CVPR 2, HAU3D 1, DL-UIA 1, NeurIPS (NIPS) 1, Med-NeurIPS 1, ML Safety 1, SSL-TP 2, Climate Change AI 1 | 10 | joined across conferences: dblp |
 | Jesse Thomason | CVPR 2, O-DRUM 1, NeurIPS (NIPS) 4, CtrlGen 1, LaReL 1, OWA 1 | 10 | joined across conferences: dblp |
 | Jesus Carretero | SAC 2, FlexScience (ScienceCloud) 1, WORKS 3, PDSW (PDSW-DISCS) 2, ICS 2 | 10 | joined across conferences: dblp |
@@ -12262,13 +12293,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiemin Fang | CVPR 8, NeurIPS (NIPS) 2 | 10 | joined across conferences: dblp |
 | Jiequan Cui | CVPR 7, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
 | Jin Hu | DAC 2, ICCAD 8 | 10 | joined across conferences: dblp |
-| Jin Li | ISCAS 1, CVPR 2, NeurIPS (NIPS) 6, IWQoS 1 | 10 | joined across conferences: dblp |
 | Jin Zheng | CVPR 6, NeurIPS (NIPS) 4 | 10 | joined across conferences: dblp |
 | Jinfeng Kang | DATE 2, DAC 1, ASP-DAC 1, ISCAS 6 | 10 | joined across conferences: dblp |
 | Jing Bi | CVPR 6, AISTORY 2, NeurIPS (NIPS) 2 | 10 | joined across conferences: dblp |
 | Jing Feng | DATE 2, ICCAD 1, ISCAS 6, CVPR 1 | 10 | joined across conferences: dblp, same name |
 | Jing Wang | DATE 1, SAC 1, SC (Supercomputing) 1, CVPR 1, MULA 1, CompSust 1, MICRO (Microprogramming Workshop) 3, IWQoS 1 | 10 | joined across conferences: dblp, same name |
 | Jing Wang | DAC 5, ICCAD 5 | 10 | joined across conferences: dblp |
+| Jingjing Wang | DATE 1, ISCAS 1, NeurIPS (NIPS) 3, PADS 5 | 10 | joined across conferences: dblp |
 | Jinglei Cheng | DAC 5, ICCAD 2, ISCAS 1, ScaleOpt 1, MICRO (Microprogramming Workshop) 1 | 10 | joined across conferences: dblp |
 | Jingtuo Liu | CVPR 9, NTIRE 1 | 10 | joined across conferences: dblp |
 | Jinguo Zhu | CVPR 5, NeurIPS (NIPS) 5 | 10 | joined across conferences: dblp |
@@ -12280,6 +12311,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinlong Peng | CVPR 4, ADFM 1, NeurIPS (NIPS) 5 | 10 | joined across conferences: dblp |
 | Joao Monteiro | NeurIPS (NIPS) 5, DistShift 1, ENLSP 1, ML Safety 1, RBFM 1, XAI4Debugging 1 | 10 | joined across conferences: dblp, same name |
 | Jochen Triesch | V4HCI (CVPRHCI, RTV4HCI) 1, EventVision 2, NeurIPS (NIPS) 3, IMOL 1, InfoCog 1, SVRHM 1, New in ML 1 | 10 | joined across conferences: dblp |
+| Johan Montagnat | HPDC 2, WORKS 5, GMAC 1, CVPR 1, PADS 1 | 10 | joined across conferences: dblp |
 | Johann Brehmer | NeurIPS (NIPS) 5, Deep RL 1, FMDM 1, ML4PS (DLPS) 1, NeurReps 2 | 10 | joined across conferences: dblp |
 | Johann-Christoph Scheytt | ISCAS 5, VLSI-SoC (IFIP VLSI) 1, ESIIT 1, REES 3 | 10 | joined across conferences: dblp |
 | Johannes von Oswald | NeurIPS (NIPS) 9, OPT 1 | 10 | joined across conferences: dblp |
@@ -12351,6 +12383,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kermin Fleming | FPL 3, ISFPGA 7 | 10 | joined across conferences: dblp |
 | Kerstin Eder | DATE 1, DAC 1, SAC 2, VLSI-SoC (IFIP VLSI) 2, SCOPES 3, PARMA-DITAM (PARMA) 1 | 10 | joined across conferences: dblp |
 | Keval Doshi | CVPR 1, AI City 3, AdvML (Art of Robustness) 1, CLVision 2, VL3 (LLID) 1, L3D-IVU 1, CV4Smalls 1 | 10 | joined across conferences: dblp |
+| Kevin A. Brown | PMBS 1, DDDAS 1, PADS 8 | 10 | joined across conferences: dblp |
 | Kevin J. M. Martin | DATE 2, DAC 2, ASP-DAC 1, ISCAS 2, DSD 2, PARMA-DITAM (PARMA) 1 | 10 | joined across conferences: dblp |
 | Kevin O'Brien | SC (Supercomputing) 2, LLVM-HPC 5, PMBS 2, ICS 1 | 10 | joined across conferences: dblp |
 | Kevin Yang | NeurIPS (NIPS) 2, MLSB 6, AI4Science 1, GenBio 1 | 10 | joined across conferences: dblp, same name |
@@ -12400,6 +12433,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lin Wang | DATE 2, DAC 1, ISCAS 1, CVPR 2, NeurIPS (NIPS) 4 | 10 | joined across conferences: dblp |
 | Linfeng Du | DATE 2, DAC 2, ICCAD 2, FPL 1, ISCAS 1, ISFPGA 2 | 10 | joined across conferences: dblp |
 | Linghao Chen | CVPR 6, NeurIPS (NIPS) 4 | 10 | joined across conferences: dblp |
+| Lingjia Tang | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 8, PADS 1 | 10 | joined across conferences: dblp |
 | Lingzhi Zhang | CVPR 6, ATTRIB 2, MINT 1, SafeGenAI 1 | 10 | joined across conferences: dblp |
 | Linli Xu | CVPR 5, NeurIPS (NIPS) 5 | 10 | joined across conferences: dblp |
 | Linpeng Huang | DATE 2, DAC 7, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
@@ -12589,6 +12623,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Raoul de Charette | CVPR 7, Deep Learning for Robotic Vision 1, USM3D 1, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | Rasool Fakoor | NeurIPS (NIPS) 8, FMDM 1, SafeRL Control 1 | 10 | joined across conferences: dblp |
 | Rehan Hafiz | DATE 3, DAC 5, ICCAD 1, ISCAS 1 | 10 | joined across conferences: dblp |
+| Reinhard German | DATE 1, DSD 1, SEAA 4, SAC 1, HIS 1, Organic Computing Workshop 1, PADS 1 | 10 | joined across conferences: dblp |
 | Rekha Singhal | DSD 1, FlexScience (ScienceCloud) 1, HiPS 3, HotCloudPerf 3, LLM Evaluation 1, Vision Transformers 1 | 10 | joined across conferences: dblp |
 | Relja Arandjelovic | CVPR 7, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
 | Ren Ng | CVPR 9, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
@@ -12771,6 +12806,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas H. Lee | DAC 1, ICCAD 3, ISCAS 6 | 10 | joined across conferences: dblp |
 | Thomas Olsson | DAC 1, ISCAS 7, SEAA 2 | 10 | joined across conferences: dblp |
 | Thomas Probst | CVPR 9, Vision Meets Cognition 1 | 10 | joined across conferences: dblp |
+| Thomas Rauber | SAC 3, SC (Supercomputing) 3, ICS 2, PADS 2 | 10 | joined across conferences: dblp |
 | Thomas Schmied | NeurIPS (NIPS) 3, AFM 1, DGMs Applications 1, Deep RL 2, ENLSP 1, FITML 1, OWA 1 | 10 | joined across conferences: dblp |
 | Thomas Steinke | NeurIPS (NIPS) 9, FL@FM (SpicyFL) 1 | 10 | joined across conferences: dblp |
 | Thorben Prein | NeurIPS (NIPS) 1, AI4Mat 6, AI4Science 1, Climate Change AI 1, MATH-AI 1 | 10 | joined across conferences: dblp |
@@ -12882,7 +12918,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaohan Qin | SC (Supercomputing) 1, CVPR 3, NeurIPS (NIPS) 6 | 10 | joined across conferences: dblp |
 | Xiaohe Wu | CVPR 7, NTIRE 2, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | Xiaojie Li | ISCAS 1, CVPR 4, NeurIPS (NIPS) 4, MICRO (Microprogramming Workshop) 1 | 10 | joined across conferences: dblp |
-| Xiaolin Hu | CVPR 6, NeurIPS (NIPS) 3, ResponsibleFM 1 | 10 | joined across conferences: dblp |
 | Xiaolu Zhang | CVPR 5, NeurIPS (NIPS) 5 | 10 | joined across conferences: dblp |
 | Xiaoming Fu | NeurIPS (NIPS) 2, IWQoS 8 | 10 | joined across conferences: dblp |
 | Xiaoqiang Zhou | CVPR 2, NTIRE 3, NeurIPS (NIPS) 5 | 10 | joined across conferences: dblp |
@@ -12915,6 +12950,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xinwei Fang | DAC 5, ICCAD 4, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | Xinyu Zhu | DAC 1, ISCAS 1, NeurIPS (NIPS) 5, AFM 1, FL@FM (SpicyFL) 1, MICRO (Microprogramming Workshop) 1 | 10 | joined across conferences: dblp |
 | Xiong Zhou | ISCAS 6, CVPR 1, OpenSUN3D 1, NeurIPS (NIPS) 1, OPT 1 | 10 | joined across conferences: dblp |
+| Xiongxiao Xu | NeurIPS (NIPS) 1, Lock-LLM 1, SafeGenAI 2, TSRML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, PADS 4 | 10 | joined across conferences: dblp |
 | Xiuwen Liu | CVPR 2, LCVPR 2, SACV 1, 3D Information from Video 2, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
 | Xu Liu | DAC 1, ISCAS 3, SC (Supercomputing) 1, CVPR 1, NTIRE 1, VGBE 1, MaCVi 1, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp, same name |
 | Xu Zou | CVPR 7, NeurIPS (NIPS) 3 | 10 | joined across conferences: dblp |
@@ -12926,6 +12962,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xue Wang | CVPR 2, NeurIPS (NIPS) 8 | 10 | joined across conferences: dblp |
 | Xuemei Hu | CVPR 9, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | Xueru Zhang | NeurIPS (NIPS) 9, FM4Science 1 | 10 | joined across conferences: dblp |
+| Xueyan Tang | SC (Supercomputing) 1, HPDC 1, NeurIPS (NIPS) 2, PADS 6 | 10 | joined across conferences: dblp |
 | Xueyi Zou | ICS 1, CVPR 2, NTIRE 7 | 10 | joined across conferences: dblp |
 | Xufang Luo | CVPR 2, NeurIPS (NIPS) 4, AFM 1, ENLSP 1, SSL-TP 1, ALOE 1 | 10 | joined across conferences: dblp |
 | Xufeng Yao | DAC 2, ICCAD 4, ASP-DAC 2, CVPR 2 | 10 | joined across conferences: dblp |
@@ -12973,7 +13010,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yi Zhou | CVPR 6, NeurIPS (NIPS) 4 | 10 | joined across conferences: dblp |
 | Yi Zhu | ISCAS 1, CVPR 2, NTIRE 1, MMFM 1, NeurIPS (NIPS) 4, TRL 1 | 10 | joined across conferences: dblp |
 | Yi-Ting Li | DATE 3, DAC 2, ICCAD 2, ASP-DAC 3 | 10 | joined across conferences: dblp |
-| Yichi Zhang | DAC 2, CVPR 2, NeurIPS (NIPS) 5, LLM Persona 1 | 10 | joined across conferences: dblp |
 | Yidi Liu | ASP-DAC 1, CVPR 2, NTIRE 6, NeurIPS (NIPS) 1 | 10 | joined across conferences: dblp |
 | Yifan Zhou | ISCAS 2, CVPR 1, NeurIPS (NIPS) 4, Safe Agents 1, DL4C 1, Robot Learning 1 | 10 | joined across conferences: dblp |
 | Yifei Ming | TCV 1, NeurIPS (NIPS) 7, DistShift 1, SEA 1 | 10 | joined across conferences: dblp |
@@ -13029,7 +13065,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yu-Jie Zhang | NeurIPS (NIPS) 9, ARLET 1 | 10 | joined across conferences: dblp |
 | Yu-Pei Liang | DATE 1, DAC 2, ICCAD 2, ASP-DAC 3, SAC 2 | 10 | joined across conferences: dblp |
 | Yu-Te Liao | DAC 1, ISCAS 9 | 10 | joined across conferences: dblp |
-| Yuan Chen | DAC 2, ISCAS 2, CVPR 1, CLIC 1, NeurIPS (NIPS) 3, VLM4RWD 1 | 10 | joined across conferences: dblp |
 | Yuan-Chun Chiang | CVPR 1, NTIRE 9 | 10 | joined across conferences: dblp |
 | Yuan-Fang Wang | SAC 1, CVPR 7, Tensors in Image Processing 1, NORDIA 1 | 10 | joined across conferences: dblp |
 | Yuanchao Xu | DATE 1, SC (Supercomputing) 1, HPDC 2, MICRO (Microprogramming Workshop) 6 | 10 | joined across conferences: dblp |
@@ -13248,11 +13283,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Piyush Sao | SC (Supercomputing) 4, HPDC 1, FTXS 2, ScalAH (ScalA) 1, ICS 2, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
 | Rui Ponte Costa | NeurIPS (NIPS) 8, BARL 3 | 9 | joined across conferences: dblp |
 | Sainbayar Sukhbaatar | NeurIPS (NIPS) 7, MemARI 3, ICBINB 1 | 9 | joined across conferences: dblp |
-| Sajal K. Das | SAC 1, SC (Supercomputing) 1, HPDC 1, CLADE 1, IA3 1, MUCS 1, ICS 3, IWQoS 2 | 9 | joined across conferences: dblp |
 | Satish Narayanasamy | DATE 2, SC (Supercomputing) 1, ICS 1, MICRO (Microprogramming Workshop) 7 | 9 | joined across conferences: dblp |
 | Shane Canon | SC (Supercomputing) 3, HPDC 2, FlexScience (ScienceCloud) 2, CANOPIE-HPC 3, Interactive HPC (Interactive and Urgent HPC) 1 | 9 | joined across conferences: dblp |
 | Shubhendu Trivedi | NeurIPS (NIPS) 8, ML4PS (DLPS) 2, NeurReps 1 | 9 | joined across conferences: dblp |
 | Vlad Mihai Sima | DATE 1, ICCAD 1, ASP-DAC 1, FPL 7, ARCS (Architektur von Rechensystemen) 1 | 9 | joined across conferences: dblp |
+| Wesley Brewer | SC (Supercomputing) 2, AI4S (MLHPC) 5, ISAV 2, NeurIPS (NIPS) 1, PADS 1 | 9 | joined across conferences: dblp |
 | Yilong Zhao | DATE 3, DAC 2, ICCAD 2, ASP-DAC 1, MCCSys 2, MICRO (Microprogramming Workshop) 1 | 9 | joined across conferences: dblp, same name |
 | Yueying Li | CVPR 1, NeurIPS (NIPS) 5, MLxOR 1, Offline RL 1, WiML 1, JOBS 2 | 9 | joined across conferences: dblp |
 | Yunhao Liu | CVPR 1, NeurIPS (NIPS) 1, Efficient Reasoning 1, IWQoS 8 | 9 | joined across conferences: dblp, same name |
@@ -13317,6 +13352,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jason Oberg | IWLS 1, DATE 1, DAC 2, ICCAD 2, FPL 1, ISFPGA 1, SCCM 1, MICRO (Microprogramming Workshop) 1 | 9 | joined across conferences: dblp, same name |
 | Jean Christophe Madre | IWLS 2, DAC 6, ICCAD 2 | 9 | joined across conferences: dblp, initials |
 | Jiaming Liang | CVPR 5, NeurIPS (NIPS) 4, DynaFront 1 | 9 | joined across conferences: dblp |
+| Jiaqi Yan | ISCAS 1, DDDAS 1, NTIRE 1, PADS 7 | 9 | joined across conferences: dblp |
 | Jim M. Brandt | SC (Supercomputing) 5, HPDC 1, AI4Sys 1, ISAV 1, PMBS 1, ICS 1 | 9 | joined across conferences: dblp |
 | Jimmy Lin | SAC 1, MapReduce 1, NeurIPS (NIPS) 6, ENLSP 1, MTI-LLM 1 | 9 | joined across conferences: dblp |
 | John C. Gyllenhaal | SC (Supercomputing) 3, MICRO (Microprogramming Workshop) 7 | 9 | joined across conferences: dblp |
@@ -13328,6 +13364,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Juan Nathaniel | EarthVision 1, NeurIPS (NIPS) 4, CauScien 1, ML4PS (DLPS) 1, AI for Earth Sciences 1, Climate Change AI 2 | 9 | joined across conferences: dblp |
 | Jun Luo | ISCAS 2, CVPR 4, NeurIPS (NIPS) 3, MICRO (Microprogramming Workshop) 1 | 9 | joined across conferences: dblp, same name |
 | Kailash Gopalakrishnan | ARITH 1, DATE 1, DAC 2, NeurIPS (NIPS) 5, MLNCP 1 | 9 | joined across conferences: dblp |
+| Kamil Iskra | SC (Supercomputing) 3, HPDC 2, LSAP 1, ISAV 1, MCHPC 1, SHDA 1, PADS 1 | 9 | joined across conferences: dblp |
 | Karen A. Tomko | DATE 1, ASP-DAC 1, SC (Supercomputing) 1, HPDC 1, HUST 1, PAW-ATM (PAW) 2, ICS 3 | 9 | joined across conferences: dblp |
 | Keith A. Bowman | DATE 1, DAC 3, ICCAD 3, ASP-DAC 2, MICRO (Microprogramming Workshop) 1 | 9 | joined across conferences: dblp |
 | Kenji Kise | FPL 4, ICS 1, FTAC 3, ISFPGA 1, NoCArc 1 | 9 | joined across conferences: dblp |
@@ -13416,6 +13453,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Spencer Frei | NeurIPS (NIPS) 6, M3L 2, OPT 1, R0-FoMo 1 | 9 | joined across conferences: dblp |
 | Sreejit Chakravarty | DATE 1, DAC 5, ICCAD 1, ASP-DAC 2, DISCC 1 | 9 | joined across conferences: dblp |
 | Sujay Deb | DATE 1, ASP-DAC 1, ISCAS 5, NoCArc 2, SPICE 1 | 9 | joined across conferences: dblp |
+| Tan Nguyen | SC (Supercomputing) 4, LLVM-HPC 1, PMBS 2, WOLFHPC 1, ISFPGA 1, PADS 1 | 9 | joined across conferences: dblp |
 | Taylor W. Webb | NeurIPS (NIPS) 7, CogInterp 1, Metacognition 2 | 9 | joined across conferences: dblp |
 | Tianpei Yang | NeurIPS (NIPS) 7, GenPlan 2, ML for Systems 1 | 9 | joined across conferences: dblp |
 | Tim Todman | DATE 1, DAC 1, FPL 6, DSD 2 | 9 | joined across conferences: dblp |
@@ -13430,7 +13468,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vivek Tiwari | IWLS 2, DAC 3, ICCAD 3, ASP-DAC 2 | 9 | joined across conferences: dblp, same name |
 | Wei-Chung Hsu | DATE 1, SAC 1, SC (Supercomputing) 2, ICS 2, MICRO (Microprogramming Workshop) 4 | 9 | joined across conferences: dblp |
 | Weinan E | SC (Supercomputing) 1, NeurIPS (NIPS) 8, DLDE 1 | 9 | joined across conferences: dblp |
-| Wesley Brewer | SC (Supercomputing) 2, AI4S (MLHPC) 5, ISAV 2, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
 | Wolfgang Lehner | IWSBP 1, DATE 2, DSD 1, SAC 4, MapReduce 1, ISFPGA 1 | 9 | joined across conferences: dblp, same name |
 | Xuan Wang | IWLS 1, DATE 3, DAC 1, ASP-DAC 1, ISCAS 1, CVPR 1, NeurIPS (NIPS) 2 | 9 | joined across conferences: dblp, same name |
 | Yacine Jernite | NeurIPS (NIPS) 6, BRC 2, EvalEval 1, WiML 1 | 9 | joined across conferences: dblp |
@@ -13442,6 +13479,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yimu Wang | ISCAS 1, CVPR 2, NICE 1, NeurIPS (NIPS) 3, SSL-TP 1, TSRML 1, VLM4RWD 1 | 9 | joined across conferences: dblp |
 | Yoav Wald | NeurIPS (NIPS) 8, DistShift 1, Reliable ML 1 | 9 | joined across conferences: dblp |
 | Zejiang Shen | Text and Documents 1, NeurIPS (NIPS) 2, Efficient Reasoning 2, MTI-LLM 1, ResponsibleFM 2, FM4Science 1, MATH-AI 1 | 9 | joined across conferences: dblp |
+| Zengxiang Li | FM4LS 1, PADS 9 | 9 | joined across conferences: dblp |
 | Zheming Jin | SC (Supercomputing) 2, ExHetAI 1, IA3 1, WACCPD 1, DRBSD 1, ISFPGA 4 | 9 | joined across conferences: dblp |
 | Zhenyu Xu | DATE 1, FPL 2, ISFPGA 6, DS-FPGA 1 | 9 | joined across conferences: dblp |
 | Zhi Gao | CVPR 5, NeurIPS (NIPS) 4, OWA 1 | 9 | joined across conferences: dblp |
@@ -13465,6 +13503,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alberto Rodrigues da Silva | SEAA 4, SAC 5 | 9 | joined across conferences: dblp |
 | Alberto Sillitti | SEAA 2, SAC 7 | 9 | joined across conferences: dblp |
 | Alec Lu | DATE 1, DAC 2, FPL 3, ICS 1, ISFPGA 2 | 9 | joined across conferences: dblp |
+| Alessandro De Gloria | ISCAS 1, DSD 3, SEAA 1, MICRO (Microprogramming Workshop) 3, PADS 1 | 9 | joined across conferences: dblp |
 | Alessandro Forin | DATE 1, DAC 1, FPL 1, NeurIPS (NIPS) 1, ISFPGA 5 | 9 | joined across conferences: dblp |
 | Alessandro Lonardo | DSD 8, WACCPD 1 | 9 | joined across conferences: dblp |
 | Alessio Bucaioni | DATE 1, SEAA 6, DSD/SEAA WiP 1, SAC 1 | 9 | joined across conferences: dblp, same name |
@@ -13791,6 +13830,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Enric Pastor | IWLS 1, DATE 3, DAC 2, ICCAD 2, DSD 1 | 9 | joined across conferences: dblp, same name |
 | Eojin Lee | HPDC 1, ICS 3, ISFPGA 1, MICRO (Microprogramming Workshop) 4 | 9 | joined across conferences: dblp |
 | Eric Armengaud | DATE 4, DSD 2, SEAA 3 | 9 | joined across conferences: dblp |
+| Eric Darve | SC (Supercomputing) 4, PAW-ATM (PAW) 1, XLOOP 1, VAND 1, DL and Inverse Problems 1, PADS 1 | 9 | joined across conferences: dblp |
 | Eric Eaton | CVPR 1, PBVS (OTCBVS) 1, NeurIPS (NIPS) 5, ARLET 1, Climate Change AI 1 | 9 | joined across conferences: dblp |
 | Eric N. Mortensen | CVPR 7, POCV 1, Beyond Patches 1 | 9 | joined across conferences: dblp |
 | Erik Brockmeyer | DATE 5, DAC 3, ASP-DAC 1 | 9 | joined across conferences: dblp |
@@ -14146,7 +14186,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jizhong Han | DAC 1, CVPR 7, IWQoS 1 | 9 | joined across conferences: dblp |
 | Joey Hong | CVPR 1, NeurIPS (NIPS) 4, Deep RL 2, FMDM 1, Offline RL 1 | 9 | joined across conferences: dblp |
 | Johan Edstedt | CVPR 5, IMW 3, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
-| Johan Montagnat | HPDC 2, WORKS 5, GMAC 1, CVPR 1 | 9 | joined across conferences: dblp |
 | Johann Großschädl | DATE 3, DAC 1, ISCAS 2, DSD 2, HASP 1 | 9 | joined across conferences: dblp |
 | Johanni Brea | NeurIPS (NIPS) 7, Physical Reasoning 1, UniReps 1 | 9 | joined across conferences: dblp |
 | John Bronskill | NeurIPS (NIPS) 6, Meta-Learning 2, ICBINB 1 | 9 | joined across conferences: dblp |
@@ -14235,6 +14274,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kecheng Hao | DATE 4, DAC 4, DSD 1 | 9 | joined across conferences: dblp |
 | Kei Davis | SC (Supercomputing) 6, HPDC 1, LLVM-HPC 1, WOLFHPC 1 | 9 | joined across conferences: dblp |
 | Keigo Nitadori | SC (Supercomputing) 5, ESPM2 1, IA3 1, ScalAH (ScalA) 1, WOLFHPC 1 | 9 | joined across conferences: dblp |
+| Keiichi Yasumoto | DAC 1, FPL 2, ISFPGA 1, IWQoS 3, PADS 2 | 9 | joined across conferences: dblp |
 | Kejie Li | CVPR 8, INRV 1 | 9 | joined across conferences: dblp |
 | Kenji Tei | SAC 1, ACSOS (ICAC) 5, MRT-ICAC 1, Self-IoT 1, SASO 1 | 9 | joined across conferences: dblp |
 | Kenneth Holstein | NeurIPS (NIPS) 4, CML4Impact 1, AI+HADR 1, LLM Evaluation 1, RegML 2 | 9 | joined across conferences: dblp |
@@ -14300,6 +14340,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Licong Lin | NeurIPS (NIPS) 5, FMDM 1, M3L 1, SafeGenAI 2 | 9 | joined across conferences: dblp |
 | Licong Zhang | DATE 2, DAC 3, ICCAD 3, ASP-DAC 1 | 9 | joined across conferences: dblp |
 | Lihua Xie | ISCAS 1, CVPR 7, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
+| Lijun Li | CVPR 2, NeurIPS (NIPS) 4, PADS 3 | 9 | joined across conferences: dblp |
 | Limin Wang | ISCAS 7, SAC 1, CVPR 1 | 9 | joined across conferences: dblp, same name |
 | Liming Jiang | CVPR 7, DataCV (VDU) 1, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
 | Lin Chen | DAC 2, ICCAD 1, SAC 1, CVPR 1, MULA 1, VAND 1, EDGE 1, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
@@ -14313,7 +14354,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lina J. Karam | ISCAS 6, CVPR 2, NTIRE 1 | 9 | joined across conferences: dblp |
 | Linfeng Li | CVPR 3, NTIRE 5, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
 | Ling Pei | ISCAS 4, CVPR 5 | 9 | joined across conferences: dblp |
-| Lingjia Tang | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 8 | 9 | joined across conferences: dblp |
 | Lingjiao Chen | NeurIPS (NIPS) 7, DistShift 1, R0-FoMo 1 | 9 | joined across conferences: dblp |
 | Lingling Zhang | CVPR 5, NeurIPS (NIPS) 4 | 9 | joined across conferences: dblp |
 | Linxiao Shen | DATE 1, DAC 2, ASP-DAC 1, ISCAS 5 | 9 | joined across conferences: dblp |
@@ -14368,6 +14408,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marina M.-C. Höhne | NeurIPS (NIPS) 6, Interpretable AI 1, XAIA 1, AI4Science 1 | 9 | joined across conferences: dblp |
 | Mario Schölzel | DATE 2, DSD 1, Emerging Memory Solutions 1, MEDIAN 2, REES 1, ARCS (Architektur von Rechensystemen) 1, VERFE 1 | 9 | joined across conferences: dblp |
 | Mark A. Davenport | CVPR 1, NeurIPS (NIPS) 6, AI4Science 1, HiLL 1 | 9 | joined across conferences: dblp |
+| Mark A. Franklin | DAC 1, ICCAD 1, SAC 1, SC (Supercomputing) 1, HPDC 1, ICS 1, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 1, PADS 1 | 9 | joined across conferences: dblp |
 | Mark K. Ho | NeurIPS (NIPS) 6, IMOL 1, InfoCog 1, LaReL 1 | 9 | joined across conferences: dblp |
 | Mark Kozdoba | NeurIPS (NIPS) 5, OPT 1, Reliable ML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, TRL 1 | 9 | joined across conferences: dblp |
 | Mark Niklas Müller | NeurIPS (NIPS) 7, DLDE 1, TSRML 1 | 9 | joined across conferences: dblp, same name |
@@ -14473,6 +14514,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Naishan Zheng | CVPR 5, NTIRE 1, NeurIPS (NIPS) 3 | 9 | joined across conferences: dblp |
 | Nakamasa Inoue | CVPR 4, CVsports 1, CV4Edu 1, NeurIPS (NIPS) 3 | 9 | joined across conferences: dblp |
 | Nan Chen | DAC 3, CVPR 1, NeurIPS (NIPS) 3, ML4PS (DLPS) 1, NEGEL 1 | 9 | joined across conferences: dblp |
+| Nandakishore Santhi | SC (Supercomputing) 1, PMBS 1, RISC-V HPC 1, ICS 1, PADS 5 | 9 | joined across conferences: dblp |
 | Nasir Rajpoot | CVPR 2, DLGC (SkelNetOn) 1, VL3 (LLID) 1, Med-NeurIPS 5 | 9 | joined across conferences: dblp, initials |
 | Natalia Martinez | ISCAS 3, NeurIPS (NIPS) 1, DistShift 1, AI in Finance 1, FL-NeurIPS 1, NFFL 1, XAIA 1 | 9 | joined across conferences: dblp |
 | Necati Cihan Camgöz | CVPR 6, ChaLearn LAP 2, CiV 1 | 9 | joined across conferences: dblp |
@@ -14543,7 +14585,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Peter Jamieson | FPL 4, ISCAS 1, ISFPGA 4 | 9 | joined across conferences: dblp |
 | Peter Welinder | CVPR 2, Internet Vision 1, ACVHL 1, NeurIPS (NIPS) 4, Deep RL 1 | 9 | joined across conferences: dblp |
 | Petros Daras | ISCAS 1, CVPR 2, ECV 1, MULA 2, OmniCV 2, DistShift 1 | 9 | joined across conferences: dblp |
-| Philip Heidelberger | SC (Supercomputing) 4, HPDC 1, PMBS 1, ICS 3 | 9 | joined across conferences: dblp |
 | Philip Treleaven | Behavioral ML 1, CogInterp 1, LLM Evaluation 3, SafeGenAI 1, SoLaR 3 | 9 | joined across conferences: dblp |
 | Philipp Seidl | NeurIPS (NIPS) 1, ENLSP 1, LLM Evaluation 1, MLSB 1, AI4Mat 1, AI4Science 2, FM4Science 1, FM4LS 1 | 9 | joined across conferences: dblp |
 | Piero Vicini | DSD 8, WACCPD 1 | 9 | joined across conferences: dblp |
@@ -14611,7 +14652,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rares Ambrus | CVPR 8, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
 | Rebecca Pelke | DATE 3, DAC 3, VLSI-SoC (IFIP VLSI) 2, NanoSec 1 | 9 | joined across conferences: dblp |
 | Reiner Kolla | DATE 1, DAC 2, FPL 3, ARCS (Architektur von Rechensystemen) 2, ARCS'99 Processor Workshop 1 | 9 | joined across conferences: dblp |
-| Reinhard German | DATE 1, DSD 1, SEAA 4, SAC 1, HIS 1, Organic Computing Workshop 1 | 9 | joined across conferences: dblp |
 | Reinhard von Hanxleden | DATE 6, SAC 2, M-BED 1 | 9 | joined across conferences: dblp |
 | Renato J. Cintra | ARITH 1, ISCAS 8 | 9 | joined across conferences: dblp |
 | Renjie Li | CVPR 1, NTIRE 2, ECV 1, DataCV (VDU) 1, NeurIPS (NIPS) 3, AI4Music 1 | 9 | joined across conferences: dblp |
@@ -14626,6 +14666,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Richard S. Weiss | IWLS 2, DAC 1, ICS 1, CVPR 4, CVAVI 1 | 9 | joined across conferences: dblp, same name |
 | Richard Souvenir | CVPR 5, MMBIA 1, CVCG 1, FGVC 1, NeurIPS (NIPS) 1 | 9 | joined across conferences: dblp |
 | Rishika Bhagwatkar | NeurIPS (NIPS) 1, LLM Evaluation 1, Lock-LLM 1, Pre-registration 1, R0-FoMo 1, Reliable ML 1, WiML 3 | 9 | joined across conferences: dblp |
+| Rizos Sakellariou | DSD 1, SC (Supercomputing) 1, WORKS 2, ACSOS (ICAC) 1, ICS 2, PARMA-DITAM (PARMA) 1, PADS 1 | 9 | joined across conferences: dblp |
 | Robert C. Armstrong | DAC 1, ICCAD 1, HPDC 5, FTXS 2 | 9 | joined across conferences: dblp |
 | Robert Geirhos | CVPR 1, NeurIPS (NIPS) 7, SVRHM 1 | 9 | joined across conferences: dblp |
 | Robert Giterman | DATE 1, ISCAS 8 | 9 | joined across conferences: dblp |
@@ -14721,6 +14762,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sharath Raghvendra | NeurIPS (NIPS) 8, OTML 1 | 9 | joined across conferences: dblp |
 | Shashank Singh | NeurIPS (NIPS) 8, Gaze Meets ML 1 | 9 | joined across conferences: dblp |
 | Shashikanth Bobba | DATE 2, DAC 3, ASP-DAC 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 9 | joined across conferences: dblp |
+| Shell-Ying Huang | SAC 2, PADS 7 | 9 | joined across conferences: dblp |
 | Sheng Xu | CVPR 5, NeurIPS (NIPS) 4 | 9 | joined across conferences: dblp |
 | Sheng Zhou | CVPR 1, NeurIPS (NIPS) 8 | 9 | joined across conferences: dblp |
 | Sheng-Guo Wang | DATE 1, DAC 4, ICCAD 4 | 9 | joined across conferences: dblp |
@@ -14733,7 +14775,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shiqi Yu | CVPR 5, Biometrics 1, Visual Surveillance 1, NeurIPS (NIPS) 2 | 9 | joined across conferences: dblp |
 | Shishir K. Shah | CVPR 5, Group and Crowd Behavior 1, CLVision 1, GCV 1, DG-EBF 1 | 9 | joined across conferences: dblp |
 | Shitong Shao | CVPR 5, NeurIPS (NIPS) 4 | 9 | joined across conferences: dblp |
-| Shivkumar Kalyanaraman | NeurIPS (NIPS) 1, System-2 Reasoning 1, IWQoS 7 | 9 | joined across conferences: dblp |
 | Shixi Chen | DATE 4, DAC 1, ICCAD 3, PHOTONICS 1 | 9 | joined across conferences: dblp |
 | Shixuan Sun | SC (Supercomputing) 3, HPDC 1, ICS 1, NeurIPS (NIPS) 2, MICRO (Microprogramming Workshop) 2 | 9 | joined across conferences: dblp |
 | Shoubin Yu | CVPR 4, NeurIPS (NIPS) 4, Video-Language Models 1 | 9 | joined across conferences: dblp |
@@ -14819,6 +14860,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tao Gong | SASO 1, CVPR 8 | 9 | joined across conferences: dblp |
 | Tao Gui | CVPR 2, NeurIPS (NIPS) 6, Instruction 1 | 9 | joined across conferences: dblp |
 | Tao He | ASP-DAC 1, ISCAS 3, CVPR 2, CVPM 1, NeurIPS (NIPS) 2 | 9 | joined across conferences: dblp |
+| Tao Huang | IWQoS 8, PADS 1 | 9 | joined across conferences: dblp |
 | Tao Jiang | ASP-DAC 1, CVPR 3, NeurIPS (NIPS) 5 | 9 | joined across conferences: dblp |
 | Tarik Graba | FPL 1, ISCAS 1, DSD 5, ES4CPS 1, HASP 1 | 9 | joined across conferences: dblp |
 | Taylor Groves | SC (Supercomputing) 2, NDM 1, P3HPC 1, PMBS 3, XLOOP 1, SuperCompCloud 1 | 9 | joined across conferences: dblp |
@@ -15120,6 +15162,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yixin Liu | CVPR 1, NeurIPS (NIPS) 2, ATTRIB 1, FITML 2, MINT 1, SafeGenAI 1, SFLLM 1 | 9 | joined across conferences: dblp |
 | Yizhi Wang | ISCAS 1, CVPR 4, NeurIPS (NIPS) 3, CRL 1 | 9 | joined across conferences: dblp, same name |
 | Yogesh Balaji | CVPR 7, NeurIPS (NIPS) 2 | 9 | joined across conferences: dblp |
+| Yoke-Hean Low | SAC 1, PADS 8 | 9 | joined across conferences: dblp |
 | Yong Chen | DATE 1, ISCAS 1, CVPR 3, SVC 1, NeurIPS (NIPS) 1, LLM Persona 1, FL@FM (SpicyFL) 1 | 9 | joined across conferences: dblp |
 | Yong Hoon Lee | DAC 1, ISCAS 8 | 9 | joined across conferences: dblp |
 | Yong Li | CVPR 6, ABAW 1, NeurIPS (NIPS) 2 | 9 | joined across conferences: dblp |
@@ -15456,6 +15499,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Assaf Zeevi | NeurIPS (NIPS) 8, MLxOR 1 | 8 | joined across conferences: dblp |
 | Barret Zoph | CVPR 3, ECV 1, NeurIPS (NIPS) 4, SSL-TP 1 | 8 | joined across conferences: dblp |
 | Bernhard Vogginger | DATE 1, ISCAS 6, MLNCP 2 | 8 | joined across conferences: dblp |
+| Bertram Ludäscher | SC (Supercomputing) 1, P-RECS 1, WORKS 6, PADS 1 | 8 | joined across conferences: dblp |
 | Biagio Cosenza | SC (Supercomputing) 2, PECS 1, ESHPS 1, ICS 3, SCOPES 2 | 8 | joined across conferences: dblp |
 | Bipul Chandra Paul | DATE 4, DAC 2, ASP-DAC 2, ISCAS 1 | 8 | joined across conferences: dblp |
 | Boyana Norris | SC (Supercomputing) 3, Correctness 1, PMBS 2, SE-HPCCSE 1, ICS 2 | 8 | joined across conferences: dblp |
@@ -15475,6 +15519,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David Picard | CVPR 6, NeurIPS (NIPS) 2, ML Safety 1 | 8 | joined across conferences: dblp |
 | Davide Giri | DATE 2, ICCAD 2, ASP-DAC 1, MICRO (Microprogramming Workshop) 2, CARRV 2 | 8 | joined across conferences: dblp |
 | Dmitry Baranchuk | CVPR 2, NeurIPS (NIPS) 6, BRC 1 | 8 | joined across conferences: dblp |
+| Donald F. Towsley | HPDC 3, ACSOS (ICAC) 1, NeurIPS (NIPS) 2, IWQoS 1, PADS 2 | 8 | joined across conferences: dblp |
 | Edith C. H. Ngai | NeurIPS (NIPS) 2, IWQoS 7 | 8 | joined across conferences: initials |
 | Edward Lee | DATE 1, DAC 2, ICCAD 1, ISCAS 4, GenAI Creativity 1 | 8 | joined across conferences: dblp, same name |
 | Edward Seidel | SC (Supercomputing) 3, HPDC 6 | 8 | joined across conferences: dblp |
@@ -15519,7 +15564,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jun Zhu | DATE 2, ASP-DAC 1, CVPR 1, NeurIPS (NIPS) 4, ICBINB 1 | 8 | joined across conferences: dblp, same name |
 | János Horváth | WMF 5, MTF 1, ReGenAI 1, AI4RWC 1, OPT 1 | 8 | joined across conferences: dblp |
 | Kadangode K. Ramakrishnan | HPDC 3, Feedback Computing (FeBID) 1, MICRO (Microprogramming Workshop) 1, IWQoS 4 | 8 | joined across conferences: dblp |
-| Kamil Iskra | SC (Supercomputing) 3, HPDC 2, LSAP 1, ISAV 1, MCHPC 1, SHDA 1 | 8 | joined across conferences: dblp |
 | Kangrui Wang | NeurIPS (NIPS) 7, LAW 2 | 8 | joined across conferences: dblp |
 | Katrin Heitmann | SC (Supercomputing) 7, ISAV 1, UltraVis 1 | 8 | joined across conferences: dblp |
 | Kees van Berkel | DATE 7, FPL 1, DSD 1 | 8 | joined across conferences: dblp |
@@ -15555,6 +15599,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mohsen Fayyaz | CVPR 3, Brave New Ideas 1, TCV 1, HVU 2, NeurIPS (NIPS) 1, ENLSP 1 | 8 | joined across conferences: dblp |
 | Nagu R. Dhanwada | DATE 1, DAC 1, ICCAD 3, ASP-DAC 2, ISCAS 2 | 8 | joined across conferences: dblp |
 | Naoya Takeishi | NeurIPS (NIPS) 7, DGMs Applications 1, ML4PS (DLPS) 1 | 8 | joined across conferences: dblp |
+| Natasa Miskov-Zivanov | IWLS 1, DATE 1, DAC 3, ICCAD 2, ISCAS 1, PADS 1 | 8 | joined across conferences: dblp, initials |
 | Nathan Hanford | SC (Supercomputing) 4, ExaMPI 1, HPCTESTS 1, INDIS 1, NDM 2 | 8 | joined across conferences: dblp |
 | Nathan Wiebe | IWLS 1, DATE 2, DAC 1, ASP-DAC 1, QCCC 3, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp, same name |
 | Neil Thompson | SC (Supercomputing) 1, NeurIPS (NIPS) 4, DistShift 1, LLM Evaluation 2, DL4C 1 | 8 | joined across conferences: dblp |
@@ -15608,7 +15653,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sébastien Lachapelle | NeurIPS (NIPS) 2, CRL 4, UniReps 1, WHY 1, Compositional Learning 1 | 8 | joined across conferences: dblp |
 | Süleyman Sirri Demirsoy | FPL 1, ISCAS 7, ISFPGA 1 | 8 | joined across conferences: dblp, middle name |
 | Taesung Park | CVPR 6, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
-| Tan Nguyen | SC (Supercomputing) 4, LLVM-HPC 1, PMBS 2, WOLFHPC 1, ISFPGA 1 | 8 | joined across conferences: dblp |
 | Tao Huang | DAC 2, ICCAD 4, CVPR 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 8 | joined across conferences: dblp, same name |
 | Tao Xiong | ISCAS 6, CVPR 2, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Theodoros Tsiligkaridis | CVPR 2, NeurIPS (NIPS) 5, DistShift 1, Med-NeurIPS 1 | 8 | joined across conferences: dblp |
@@ -15616,6 +15660,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tian Han | CVPR 5, NeurIPS (NIPS) 3, DL-IG 1 | 8 | joined across conferences: dblp |
 | Tiziano De Matteis | ICCAD 1, SAC 1, SC (Supercomputing) 5, HPDC 1, HotCloudPerf 1 | 8 | joined across conferences: dblp |
 | Tomas Henriksson | DATE 6, DAC 1, ASP-DAC 2 | 8 | joined across conferences: dblp |
+| Tomas Oppelstrup | SC (Supercomputing) 6, PADS 3 | 8 | joined across conferences: dblp |
 | Tongda Xu | CVPR 4, CLIC 1, NeurIPS (NIPS) 3, FPI 1 | 8 | joined across conferences: dblp |
 | Unmesh D. Bordoloi | DATE 3, DAC 5, ICCAD 1 | 8 | joined across conferences: dblp |
 | Valérie Hayot-Sasson | SC (Supercomputing) 5, FTXS 1, WORKS 2, ICS 1 | 8 | joined across conferences: dblp |
@@ -15698,7 +15743,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alec Koppel | NeurIPS (NIPS) 3, COML 1, LAW 1, Score-Based Methods 1, ARLET 1, ReALML 1 | 8 | joined across conferences: dblp |
 | Alejandro J. Calderón | DATE 2, ICCAD 1, DSD 3, ARCS (Architektur von Rechensystemen) 1, PARMA-DITAM (PARMA) 1 | 8 | joined across conferences: dblp |
 | Alessandro Bissacco | CVPR 7, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
-| Alessandro De Gloria | ISCAS 1, DSD 3, SEAA 1, MICRO (Microprogramming Workshop) 3 | 8 | joined across conferences: dblp |
 | Alex Costanzino | CVPR 2, NTIRE 4, VAND 1, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Alex Fang | NeurIPS (NIPS) 7, DistShift 1 | 8 | joined across conferences: dblp |
 | Alex Jinpeng Wang | CVPR 2, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
@@ -15869,6 +15913,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bruce Hendrickson | SC (Supercomputing) 7, ICS 1 | 8 | joined across conferences: dblp |
 | Bruno Correia | CVPR 1, AI4D3 1, MLSB 3, AI4Mat 1, AI4Science 2 | 8 | joined across conferences: dblp, same name |
 | Bruno Scherrer | SAC 1, NeurIPS (NIPS) 7 | 8 | joined across conferences: dblp |
+| Bu-Sung Lee | ISCAS 1, SAC 1, HPDC 1, CLADE 1, ICS 1, PADS 3 | 8 | joined across conferences: dblp |
 | Burak Uzkent | CVPR 3, PBVS (OTCBVS) 1, Moving Cameras 1, Agriculture-Vision 1, L3D-IVU 1, CV4Smalls 1 | 8 | joined across conferences: dblp |
 | Burak Varici | NeurIPS (NIPS) 6, CRL 1, EWM 1 | 8 | joined across conferences: dblp |
 | Byungjun Kim | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
@@ -15998,6 +16043,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cristian Turetta | DATE 7, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
 | Cristiano Lazzari | DATE 1, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 4 | 8 | joined across conferences: dblp |
 | Cunjian Chen | CVPR 3, Biometrics 1, NeurIPS (NIPS) 4 | 8 | joined across conferences: dblp |
+| Cy P. Chan | SC (Supercomputing) 1, COMHPC 1, IA3 1, PAW-ATM (PAW) 1, WOLFHPC 1, PADS 3 | 8 | joined across conferences: dblp |
 | Cyriel Minkenberg | ISCAS 1, SC (Supercomputing) 2, HPDC 1, PMBS 1, ICS 2, IWQoS 1 | 8 | joined across conferences: dblp |
 | Cyrus Rashtchian | NeurIPS (NIPS) 6, DistShift 1, MATH-AI 1 | 8 | joined across conferences: dblp |
 | Cédric Malherbe | DATE 1, NeurIPS (NIPS) 2, AIDrugX 2, Meta-Learning 1, MLSB 1, FM4Science 1 | 8 | joined across conferences: dblp |
@@ -16108,6 +16154,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Elias Vansteenkiste | FPL 6, NeurIPS (NIPS) 1, ISFPGA 1 | 8 | joined across conferences: dblp |
 | Elizabeth G. Campolongo | ACSOS (ICAC) 1, CVPR 3, Agriculture-Vision 1, NeurIPS (NIPS) 2, FM4LS 1 | 8 | joined across conferences: dblp, same name |
 | Elke A. Rundensteiner | DAC 1, ICCAD 2, SAC 2, CVPR 1, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
+| Elsa Gonsiorowski | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1, PADS 5 | 8 | joined across conferences: dblp |
 | Emanuele Marconato | NeurIPS (NIPS) 7, nCSI 1 | 8 | joined across conferences: dblp |
 | Emiel Hoogeboom | CVPR 1, NeurIPS (NIPS) 7 | 8 | joined across conferences: dblp |
 | Emilia Mendes | SEAA 7, SAC 1 | 8 | joined across conferences: dblp |
@@ -16125,7 +16172,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Erfan Yazdandoost Hamedani | NeurIPS (NIPS) 7, OPT 1 | 8 | joined across conferences: dblp |
 | Eric A. Vittoz | ISCAS 5, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
 | Eric D. Marsman | DATE 1, DAC 1, ASP-DAC 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
-| Eric Darve | SC (Supercomputing) 4, PAW-ATM (PAW) 1, XLOOP 1, VAND 1, DL and Inverse Problems 1 | 8 | joined across conferences: dblp |
 | Eric Guthmuller | ARITH 1, DATE 3, ISCAS 1, VLSI-SoC (IFIP VLSI) 1, OSSMPIC 1, ARCS (Architektur von Rechensystemen) 1 | 8 | joined across conferences: dblp |
 | Eric Petit | ARITH 7, ICS 1 | 8 | joined across conferences: dblp |
 | Eric Ryan Chan | CVPR 6, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
@@ -16200,8 +16246,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gabriele Cesa | NeurIPS (NIPS) 4, NeurReps 2, AI4NextG 1, SPIGM 1 | 8 | joined across conferences: dblp |
 | Gabriele Moreno Berton | CVPR 3, IMW 4, FedVision 1 | 8 | joined across conferences: dblp |
 | Gang Li | NeurIPS (NIPS) 3, AFM 2, Efficient Reasoning 1, Med-NeurIPS 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 8 | joined across conferences: dblp |
+| Gang Liu | ISCAS 1, VLSI-SoC (IFIP VLSI) 1, CVPR 2, NeurIPS (NIPS) 2, AI4Science 1, PADS 1 | 8 | joined across conferences: dblp |
 | Gary R. Bradski | CVPR 4, NeurIPS (NIPS) 4 | 8 | joined across conferences: dblp |
 | Ge Gao | NeurIPS (NIPS) 6, FMDM 1, ARLET 1 | 8 | joined across conferences: dblp |
+| Ge Li | CVPR 1, NeurIPS (NIPS) 6, PADS 1 | 8 | joined across conferences: dblp |
 | Ge Wu | ISCAS 1, CVPR 3, NeurIPS (NIPS) 4 | 8 | joined across conferences: dblp |
 | Geethan Karunaratne | DATE 2, ISCAS 2, CVPR 1, NeurIPS (NIPS) 1, ENLSP 1, MLNCP 1 | 8 | joined across conferences: dblp |
 | Gennette Gill | IWLS 3, ICCAD 2, ASP-DAC 1, SC (Supercomputing) 2 | 8 | joined across conferences: dblp, same name |
@@ -16221,6 +16269,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Go Irie | CVPR 4, NeurIPS (NIPS) 3, LLM Evaluation 1 | 8 | joined across conferences: dblp |
 | Gongjie Zhang | CVPR 7, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Gopalakrishnan Vijayan | DAC 3, ICCAD 3, ISCAS 2 | 8 | joined across conferences: dblp, initials |
+| Gopinath Chennupati | SC (Supercomputing) 1, PMBS 1, ICS 1, NeurIPS (NIPS) 1, HITY 1, HiLL 1, PADS 2 | 8 | joined across conferences: dblp |
 | Gordon B. Steven | DSD 3, SEAA 4, ARCS (Architektur von Rechensystemen) 1 | 8 | joined across conferences: dblp |
 | Gozde B. Unal | CVPR 6, PixFoundation 1, FL-NeurIPS 1 | 8 | joined across conferences: dblp |
 | Grant Schindler | CVPR 6, Internet Vision 1, NRI 1 | 8 | joined across conferences: dblp |
@@ -16234,6 +16283,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guanghui Wang | CVPR 1, WDFM 1, NeurIPS (NIPS) 5, DynaFront 1 | 8 | joined across conferences: dblp |
 | Guangxing Han | CVPR 7, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Guangyao Zhai | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
+| Gudula Rünger | SAC 3, SC (Supercomputing) 2, ICS 2, PADS 1 | 8 | joined across conferences: dblp |
 | Gueesang Lee | RM 3, ASP-DAC 2, DSD 1, Precognition 1, ABAW 1 | 8 | joined across conferences: dblp, same name |
 | Guido Gerig | CVPR 3, MMBIA 2, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
 | Guilherme Paim | DATE 1, DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 3, AxC 1 | 8 | joined across conferences: dblp |
@@ -16336,6 +16386,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hmrishav Bandyopadhyay | CVPR 6, L3D-IVU 1, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Ho-fung Leung | SAC 2, SASO 2, NeurIPS (NIPS) 2, Efficient Reasoning 1, M3L 1 | 8 | joined across conferences: dblp |
 | Hojung Jung | NeurIPS (NIPS) 6, ENLSP 1, SPIGM 1 | 8 | joined across conferences: dblp |
+| Hokeun Kim | DATE 2, DAC 1, ReCPS 4, PADS 1 | 8 | joined across conferences: dblp |
 | Holger Boche | ISCAS 5, NeurIPS (NIPS) 1, AI4NextG 1, ARLET 1 | 8 | joined across conferences: dblp |
 | Hong Chen | CVPR 2, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
 | Hong Li | CVPR 4, GCV 1, MIPI 1, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
@@ -16520,6 +16571,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jikai Jin | NeurIPS (NIPS) 6, AI4Science 1, MATH-AI 1 | 8 | joined across conferences: dblp |
 | Jilin Zhang | DAC 2, ISCAS 4, NeurIPS (NIPS) 1, IWQoS 1 | 8 | joined across conferences: dblp |
 | Jim Austin | DSD 2, HPDC 1, CLADE 2, Point Cloud Processing 1, NeurIPS (NIPS) 1, Hybrid Neural Systems 1 | 8 | joined across conferences: dblp |
+| Jin Chen | FPL 1, ISCAS 2, CVPR 2, Weakly Supervised Learning 1, IWQoS 1, PADS 1 | 8 | joined across conferences: dblp |
 | Jin Luo | DAC 1, ICCAD 1, CVPR 1, NeurIPS (NIPS) 3, ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 8 | joined across conferences: dblp |
 | Jin Shi | DAC 1, ICCAD 1, ASP-DAC 4, CVPR 1, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Jin Wang | SAC 1, SC (Supercomputing) 2, CVPR 2, AI City 1, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
@@ -16570,6 +16622,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Johan W. Verjans | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
 | John A. Nestor | DAC 3, ICCAD 1, FPL 2, ISCAS 1, MICRO (Microprogramming Workshop) 1 | 8 | joined across conferences: dblp |
 | John Backes | IWLS 5, DATE 1, ICCAD 2 | 8 | joined across conferences: dblp, initials |
+| John Jenkins | SC (Supercomputing) 3, HPDC 2, ProTools (ESPT, VPA) 1, IPDRM 1, PADS 1 | 8 | joined across conferences: dblp |
 | John Lambert | CVPR 4, NeurIPS (NIPS) 4 | 8 | joined across conferences: dblp |
 | John R. Hershey | CVPR 1, GMBV 1, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
 | John T. Stonick | DAC 1, ISCAS 7 | 8 | joined across conferences: dblp |
@@ -16578,6 +16631,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jonathan D. Chang | NeurIPS (NIPS) 5, FMDM 1, Instruction 1, Pluralistic Alignment 1 | 8 | joined across conferences: dblp |
 | Jonathan Masci | CVPR 3, NeurIPS (NIPS) 5 | 8 | joined across conferences: dblp |
 | Jonathan P. How | CVPR 2, Precognition 1, NeurIPS (NIPS) 5 | 8 | joined across conferences: dblp |
+| Jonathan Passerat-Palmbach | NeurIPS (NIPS) 1, MASEC 1, Med-NeurIPS 1, MLPH 1, NFFL 2, PADS 2 | 8 | joined across conferences: dblp |
 | Jonathan Warrell | CVPR 7, OPT 1 | 8 | joined across conferences: dblp |
 | Jonathon Luiten | CVPR 7, ReGen4D 1 | 8 | joined across conferences: dblp |
 | Jong-Seok Lee | ISCAS 1, CVPR 3, NTIRE 1, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
@@ -16614,6 +16668,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jun Sato | DAC 1, ASP-DAC 1, CVPR 4, PROCAMS 1, CCD 1 | 8 | joined across conferences: dblp |
 | Jun Shirako | ASP-DAC 1, SC (Supercomputing) 1, ESPM2 1, IA3 1, ProTools (ESPT, VPA) 1, WACCPD 1, ICS 2 | 8 | joined across conferences: dblp |
 | Jun Xiao | CVPR 6, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
+| Jun Yu | DATE 1, ASP-DAC 1, CVPR 1, ABAW 1, NeurIPS (NIPS) 3, PADS 1 | 8 | joined across conferences: dblp |
 | Jun Zhou | CVPR 7, PBVS (OTCBVS) 1 | 8 | joined across conferences: dblp |
 | Junfeng Jiao | WDFM 1, NeurIPS (NIPS) 1, UrbanAI 5, AI4Science 1 | 8 | joined across conferences: dblp |
 | Junfeng Luo | CVPR 5, PVUW 2, Good Video 1 | 8 | joined across conferences: dblp |
@@ -16822,14 +16877,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marek Szyprowski | IWLS 3, IWSBP 3, RM 2 | 8 | joined across conferences: initials, same name |
 | Margrit Gelautz | CVPR 5, EVW 3 | 8 | joined across conferences: dblp |
 | Marin Soljacic | NeurIPS (NIPS) 6, AI4Science 2 | 8 | joined across conferences: dblp |
-| Mark A. Franklin | DAC 1, ICCAD 1, SAC 1, SC (Supercomputing) 1, HPDC 1, ICS 1, MICRO (Microprogramming Workshop) 1, ARCS (Architektur von Rechensystemen) 1 | 8 | joined across conferences: dblp |
 | Mark Boss | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
 | Mark J. F. Gales | NeurIPS (NIPS) 6, RBFM 1, ML4AD (MLITS) 1 | 8 | joined across conferences: dblp |
 | Mark J. Schnitzer | NeurIPS (NIPS) 4, Data on the Brain & Mind 1, NeurReps 1, AMHN 1, ReALML 1 | 8 | joined across conferences: dblp |
 | Mark Johnson | CVPR 2, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
 | Mark Sandler | CVPR 5, NeurIPS (NIPS) 1, SafeGenAI 1, SciForDL 1 | 8 | joined across conferences: dblp |
 | Mark W. Koch | PBVS (OTCBVS) 6, FRGC 2 | 8 | joined across conferences: dblp |
-| Markus Schordan | SC (Supercomputing) 4, Correctness 4 | 8 | joined across conferences: dblp |
 | Martin S. Schmookler | ARITH 7, DAC 1 | 8 | joined across conferences: dblp |
 | Martin Sundermeyer | CVPR 5, CV4MR 2, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Martin Vogels | DATE 2, DAC 1, ICCAD 1, ISCAS 4 | 8 | joined across conferences: dblp |
@@ -16966,7 +17019,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Narayanan Sundaram | SC (Supercomputing) 6, IA3 1, MICRO (Microprogramming Workshop) 1 | 8 | joined across conferences: dblp |
 | Narine Kokhlikyan | NeurIPS (NIPS) 4, SVRHM 1, XAI4Debugging 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 8 | joined across conferences: dblp |
 | Natalie Collina | NeurIPS (NIPS) 1, Collective Action 3, MTI-LLM 2, OPT 1, Pluralistic Alignment 1 | 8 | joined across conferences: dblp |
-| Natasa Miskov-Zivanov | IWLS 1, DATE 1, DAC 3, ICCAD 2, ISCAS 1 | 8 | joined across conferences: dblp, initials |
 | Nate Gruver | NeurIPS (NIPS) 6, AIDrugX 1, AI4Mat 1 | 8 | joined across conferences: dblp |
 | Nathalie Bochard | DATE 1, FPL 4, ISCAS 2, ISFPGA 1 | 8 | joined across conferences: dblp |
 | Nathan Stromberg | NeurIPS (NIPS) 3, UniReps 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, SPIGM 1, WiML 2 | 8 | joined across conferences: dblp |
@@ -16993,6 +17045,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ning Zhang | DAC 3, ICCAD 1, CVPR 2, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
 | Nir A. Sochen | CVPR 5, POCV 2, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Niru Maheswaranathan | ECV 1, NeurIPS (NIPS) 6, Meta-Learning 1 | 8 | joined across conferences: dblp |
+| Noah Wolfe | SC (Supercomputing) 2, IA3 1, P3HPC 1, PMBS 1, PADS 3 | 8 | joined across conferences: dblp |
 | Numair Khan | CVPR 5, ReGen4D 1, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
 | Nuno Neves | DATE 1, FPL 1, ISCAS 2, RISC-V HPC 2, ICS 1, CAMS 1 | 8 | joined across conferences: dblp |
 | Olivia Wiles | CVPR 2, NeurIPS (NIPS) 3, DistShift 1, ML Safety 1, SoLaR 1 | 8 | joined across conferences: dblp |
@@ -17097,6 +17150,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qingchen Zhai | DATE 2, ISCAS 6 | 8 | joined across conferences: dblp |
 | Qingguo Chen | CVPR 2, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
 | Qinghang Zhao | DATE 2, DAC 1, ICCAD 1, ASP-DAC 2, ISCAS 2 | 8 | joined across conferences: dblp |
+| Qinghua Zheng | SAC 2, VLSI-SoC (IFIP VLSI) 1, HPDC 1, CVPR 2, NeurIPS (NIPS) 1, PADS 1 | 8 | joined across conferences: dblp |
 | Qingjian Yu | DATE 2, DAC 1, ICCAD 2, ASP-DAC 1, ISCAS 2 | 8 | joined across conferences: dblp |
 | Qingqing Ye | CVPR 2, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
 | Qingshan Xu | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
@@ -17132,6 +17186,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Raul Ramos-Pollán | NeurIPS (NIPS) 1, DistShift 1, AI+HADR 1, R0-FoMo 1, Climate Change AI 2, FM4Science 1, ICBINB 1 | 8 | joined across conferences: dblp |
 | Redouane Lguensat | AI+HADR 1, ML4PS (DLPS) 2, AI4Science 1, Climate Change AI 4 | 8 | joined across conferences: dblp |
 | Reiji Suda | ARITH 1, ASP-DAC 2, SAC 1, SC (Supercomputing) 1, IA3 1, ICS 1, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
+| Reiner Hähnle | ISMVL 7, PADS 1 | 8 | joined across conferences: dblp |
 | Remi Tachet des Combes | NeurIPS (NIPS) 7, Offline RL 1 | 8 | joined across conferences: dblp |
 | Renhai Chen | DATE 1, DAC 2, ASP-DAC 2, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 2 | 8 | joined across conferences: dblp |
 | Renze Chen | DATE 1, DAC 2, ICCAD 4, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
@@ -17147,7 +17202,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rin-Ichiro Taniguchi | ICS 1, CVPR 5, V4HCI (CVPRHCI, RTV4HCI) 1, CDW 1 | 8 | joined across conferences: dblp |
 | Rishabh Kabra | CVPR 1, GenRecon3D 1, NeurIPS (NIPS) 5, SyntheticData4ML 1 | 8 | joined across conferences: dblp |
 | Rishubh Parihar | CVPR 5, NTIRE 1, NeurIPS (NIPS) 1, Diffusion Models 1 | 8 | joined across conferences: dblp |
-| Rizos Sakellariou | DSD 1, SC (Supercomputing) 1, WORKS 2, ACSOS (ICAC) 1, ICS 2, PARMA-DITAM (PARMA) 1 | 8 | joined across conferences: dblp |
 | Rizwan Qureshi | MULA 1, MAR 1, DG-EBF 1, Med-Reasoner 1, NeurIPS (NIPS) 1, GenProCC 1, Muslims in ML 1, WiML 1 | 8 | joined across conferences: dblp |
 | Robert A. Mueller | DAC 1, MICRO (Microprogramming Workshop) 7 | 8 | joined across conferences: dblp |
 | Robert Heinrich | SEAA 6, SAC 1, ARCS (Architektur von Rechensystemen) 1 | 8 | joined across conferences: dblp, initials |
@@ -17214,7 +17268,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Salman Habib | SC (Supercomputing) 6, ISAV 1, UltraVis 1 | 8 | joined across conferences: dblp |
 | Samer Al-Kiswany | HPDC 5, PDSW (PDSW-DISCS) 2, ICS 1 | 8 | joined across conferences: dblp |
 | Sami Abu-El-Haija | CVPR 1, NeurIPS (NIPS) 7 | 8 | joined across conferences: dblp |
-| Samir R. Das | ISCAS 6, IWQoS 2 | 8 | joined across conferences: dblp |
 | Samir Yitzhak Gadre | CVPR 2, NeurIPS (NIPS) 6 | 8 | joined across conferences: dblp |
 | Samuel Sokota | NeurIPS (NIPS) 6, Deep RL 1, ScaleOpt 1 | 8 | joined across conferences: dblp |
 | Samuel Spetalnick | DATE 1, DAC 2, ASP-DAC 1, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 8 | joined across conferences: dblp |
@@ -17295,6 +17348,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shiqing Li | DATE 2, DAC 1, ICCAD 1, ASP-DAC 2, FPL 1, SAC 1 | 8 | joined across conferences: dblp |
 | Shirley Wu | NeurIPS (NIPS) 6, GLFrontiers 1, MATH-AI 1 | 8 | joined across conferences: dblp |
 | Shiv Govind Singh | DATE 1, ISCAS 5, VLSI-SoC (IFIP VLSI) 1, 3D Integration 1 | 8 | joined across conferences: dblp |
+| Shiva Prasad Kasiviswanathan | CV-COPS 1, NeurIPS (NIPS) 4, PriML 1, Score-Based Methods 1, PADS 1 | 8 | joined across conferences: dblp |
 | Shixin Chen | DATE 2, DAC 2, ICCAD 2, ASP-DAC 2 | 8 | joined across conferences: dblp, same name |
 | Shiyi Cao | SC (Supercomputing) 1, ExaMPI 1, CVPR 1, NeurIPS (NIPS) 4, MTI-LLM 1 | 8 | joined across conferences: dblp |
 | Shiyu Li | DAC 1, ICCAD 2, ASP-DAC 1, ISCAS 1, NAS 1, MICRO (Microprogramming Workshop) 2 | 8 | joined across conferences: dblp |
@@ -17425,7 +17479,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tejas Gokhale | CVPR 1, Vision Meets Cognition 1, DataCV (VDU) 1, NeurIPS (NIPS) 1, Diffusion Models 1, GenProCC 1, INTERPOLATE 1, nCSI 1 | 8 | joined across conferences: dblp |
 | Teng Xiao | PCV 1, NeurIPS (NIPS) 7 | 8 | joined across conferences: dblp |
 | Tennison Liu | NeurIPS (NIPS) 5, FITML 1, System-2 Reasoning 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 8 | joined across conferences: dblp |
-| Teruo Higashino | DAC 2, ASP-DAC 1, FPL 2, SAC 1, IWQoS 2 | 8 | joined across conferences: dblp |
 | Teun van der Weij | NeurIPS (NIPS) 2, Safe Agents 3, SoLaR 3 | 8 | joined across conferences: dblp |
 | Thaddäus Wiedemer | CVPR 1, L3D-IVU 1, NeurIPS (NIPS) 3, ATTRIB 1, DistShift 1, Compositional Learning 1 | 8 | joined across conferences: dblp |
 | Theofanis Orphanoudakis | DATE 1, ISCAS 2, DSD 5 | 8 | joined across conferences: dblp |
@@ -17434,7 +17487,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Kleine Buening | NeurIPS (NIPS) 3, Cooperative AI 1, OPT 2, ARLET 1, HiLL 1 | 8 | joined across conferences: dblp |
 | Thomas Nolte | ASP-DAC 3, DSD 1, SEAA 1, SAC 2, 3PMCES 1 | 8 | joined across conferences: dblp |
 | Thomas P. Parnell | ISCAS 2, SC (Supercomputing) 1, NeurIPS (NIPS) 4, PriML 1 | 8 | joined across conferences: dblp |
-| Thomas Rauber | SAC 3, SC (Supercomputing) 3, ICS 2 | 8 | joined across conferences: dblp |
 | Thomas Tanay | CVPR 6, NTIRE 1, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Thomas Unterthiner | CVPR 1, NeurIPS (NIPS) 7 | 8 | joined across conferences: dblp |
 | Tiago Marques | DSD 1, NeurIPS (NIPS) 3, SVRHM 4 | 8 | joined across conferences: dblp |
@@ -17506,6 +17558,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vitaliy Kinakh | AdvML (Art of Robustness) 1, Bayesian Deep Learning 2, FITML 1, ML4PS (DLPS) 2, FM4Science 1, TRL 1 | 8 | joined across conferences: dblp |
 | Vivek Mishra | DATE 1, DAC 4, ICCAD 2, ReALML 1 | 8 | joined across conferences: dblp |
 | Vivek Sarin | DAC 2, ICCAD 1, SC (Supercomputing) 3, ICS 1, ISFPGA 1 | 8 | joined across conferences: dblp |
+| Vladimir Vlassov | SAC 1, HPDC 1, ACSOS (ICAC) 1, SASO 1, SELFMAN 2, PADS 2 | 8 | joined across conferences: dblp |
 | Vojtech Miskovský | DSD 7, TRUDEVICE 1 | 8 | joined across conferences: dblp |
 | Von Welch | HPDC 2, CLADE 1, CLHS 1, P-RECS 2, SCREAM 2 | 8 | joined across conferences: dblp |
 | Vu Nguyen | CVPR 1, NeurIPS (NIPS) 6, GPSMDMS 1 | 8 | joined across conferences: dblp |
@@ -17553,6 +17606,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wen Li | CVPR 4, AIS 1, NeurIPS (NIPS) 2, IWQoS 1 | 8 | joined across conferences: dblp |
 | Wen Wang | ISCAS 2, CVPR 5, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
 | Wen Yang | CVPR 4, EarthVision 1, EventVision 2, V4AS 1 | 8 | joined across conferences: dblp |
+| Wen-Jing Hsu | SAC 1, PADS 7 | 8 | joined across conferences: dblp |
 | Wen-Jong Fang | DAC 3, ICCAD 1, ASP-DAC 3, ISFPGA 1 | 8 | joined across conferences: dblp |
 | Wenbin Li | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
 | Wenbo Su | CVPR 1, NeurIPS (NIPS) 6, Efficient Reasoning 1 | 8 | joined across conferences: dblp |
@@ -17718,6 +17772,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yanbo Wang | CVPR 1, NeurIPS (NIPS) 4, ResponsibleFM 1, SafeGenAI 1, SFLLM 1 | 8 | joined across conferences: dblp |
 | Yang He | CVPR 2, NeurIPS (NIPS) 4, NFFL 1, AI4Mat 1 | 8 | joined across conferences: dblp |
 | Yang Liu | CVPR 5, NeurIPS (NIPS) 3 | 8 | joined across conferences: dblp |
+| Yang Lu | ISCAS 1, CVPR 1, NTIRE 1, MAI 1, NeurIPS (NIPS) 1, ML4Eng 1, PADS 2 | 8 | joined across conferences: dblp |
 | Yang Shen | ISCAS 2, NeurIPS (NIPS) 2, AIDrugX 1, D3S3 1, MLSB 1, FM4LS 1 | 8 | joined across conferences: dblp, same name |
 | Yang Wang | CVPR 6, ANM 1, IWMV 1 | 8 | joined across conferences: dblp |
 | Yang Wang | CVPR 1, NeurIPS (NIPS) 6, AI4Music 1 | 8 | joined across conferences: dblp |
@@ -17973,6 +18028,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhenke Wu | NeurIPS (NIPS) 7, TS4H 1 | 8 | joined across conferences: dblp |
 | Zhenlin Xu | CVPR 4, MMFM 1, NeurIPS (NIPS) 2, SEA 1 | 8 | joined across conferences: dblp |
 | Zhenxing Niu | CVPR 7, NeurIPS (NIPS) 1 | 8 | joined across conferences: dblp |
+| Zhenyu Cui | CVPR 3, NeurIPS (NIPS) 4, PADS 1 | 8 | joined across conferences: dblp |
 | Zhenyu He | CVPR 7, NeurIPS (NIPS) 1 | 8 | joined across conferences: same name |
 | Zhenyu Xie | CVPR 4, AI City 2, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp |
 | Zhenyu Zhao | IWLS 1, DATE 2, ICCAD 1, NTIRE 1, EvGenFM 1, NeurIPS (NIPS) 2 | 8 | joined across conferences: dblp, same name |
@@ -18113,6 +18169,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Danilo Pau | DATE 3, ISCAS 1, DSD 4, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Ehsaneddin Asgari | ENLSP 1, Muslims in ML 9 | 7 | joined across conferences: dblp |
 | Elisabetta Di Nitto | SAC 1, ACSOS (ICAC) 2, BADS 1, SOSeMC 1, SOAR 1, SASO 4 | 7 | joined across conferences: dblp |
+| Enlu Zhou | NeurIPS (NIPS) 5, MLxOR 4, PADS 1 | 7 | joined across conferences: dblp |
 | Eric S. Chung | NeurIPS (NIPS) 1, ISFPGA 7, MICRO (Microprogramming Workshop) 2 | 7 | joined across conferences: dblp |
 | Esha Choukse | SC (Supercomputing) 1, ML for Systems 1, MICRO (Microprogramming Workshop) 7, CWIDCA (CWWMCA) 1 | 7 | joined across conferences: dblp |
 | Frank Oppenheimer | DATE 5, FPL 2, DSD 3 | 7 | joined across conferences: dblp |
@@ -18132,7 +18189,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nathalie Baracaldo | HPDC 1, CVPR 1, NeurIPS (NIPS) 2, BUGS 1, Dataset Curation 1, FL-NeurIPS 1, NFFL 1, SoLaR 1, TSRML 1 | 7 | joined across conferences: dblp |
 | Nathan Lambert | CVPR 1, NeurIPS (NIPS) 4, ENLSP 1, FITML 1, Robot Learning 2, WiML 1 | 7 | joined across conferences: dblp |
 | Pablo Pavón-Mariño | ARCS (Architektur von Rechensystemen) 1, ELASTICNETS 9 | 7 | joined across conferences: dblp |
+| Peter D. Barnes Jr. | SC (Supercomputing) 1, PADS 9 | 7 | joined across conferences: dblp |
+| Priya Chandran | SAC 9, PADS 1 | 7 | joined across conferences: dblp |
 | Sana Tonekaboni | NeurIPS (NIPS) 3, BrainBodyFM 1, UniReps 1, TS4H 4, TSALM 1 | 7 | joined across conferences: dblp |
+| Srikanth B. Yoginath | ISCAS 1, PADS 9 | 7 | joined across conferences: dblp |
 | Srilatha Manne | DAC 3, ICCAD 1, SC (Supercomputing) 1, E2SC 1, MICRO (Microprogramming Workshop) 3, HiPChips 1 | 7 | joined across conferences: dblp |
 | Stefano Martiniani | NeurIPS (NIPS) 4, AI4Mat 6 | 7 | joined across conferences: dblp |
 | Subhankar Pal | DAC 2, ISCAS 1, ICS 1, MICRO (Microprogramming Workshop) 1, DOSSA 1, DISCC 4 | 7 | joined across conferences: dblp |
@@ -18164,7 +18224,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Emile Richard | NeurIPS (NIPS) 7, M3L 1, MATH-AI 1 | 7 | joined across conferences: dblp |
 | Emily Alsentzer | NeurIPS (NIPS) 1, GenAI4Health 1, ML4H 5, TSRML 1, DMML 1 | 7 | joined across conferences: dblp |
 | Engin Ipek | ISCAS 1, ICS 1, MICRO (Microprogramming Workshop) 7 | 7 | joined across conferences: dblp |
-| Enlu Zhou | NeurIPS (NIPS) 5, MLxOR 4 | 7 | joined across conferences: dblp |
 | Eric Van Hensbergen | SC (Supercomputing) 3, FlexScience (ScienceCloud) 1, ROSS 2, ICS 2, PACS 1 | 7 | joined across conferences: dblp |
 | Ernest Mwebaze | CVMI 1, Agriculture-Vision 1, Causality 2008 1, DistShift 2, ML4D 1, AI for Earth Sciences 2, Black in AI 1 | 7 | joined across conferences: dblp |
 | Franz J. Rammig | DAC 2, FPL 2, VLSI-SoC (IFIP VLSI) 2, ACSOS (ICAC) 1, ARCS (Architektur von Rechensystemen) 2 | 7 | joined across conferences: dblp, initials |
@@ -18183,6 +18242,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiayuan Ding | NeurIPS (NIPS) 6, GenAI4Health 1, AI4Science 2 | 7 | joined across conferences: dblp |
 | Jie Chen | DATE 1, SC (Supercomputing) 2, NeurIPS (NIPS) 1, GLFrontiers 1, Industrial Graphs 1, ML Safety 1, XAIA 1, AI4Mat 1 | 7 | joined across conferences: same name |
 | Jitendra Bhandari | DATE 1, DAC 1, ICCAD 5, ISCAS 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
+| Joaquin Chung | SC (Supercomputing) 1, HPDC 1, INDIS 4, PHOTONICS 1, PADS 2 | 7 | joined across conferences: dblp |
 | Jody Maick Matos | IWLS 7, ICCAD 1, ISCAS 1 | 7 | joined across conferences: dblp, same name |
 | John R. Gurd | ICS 8, MICRO (Microprogramming Workshop) 1 | 7 | joined across conferences: dblp |
 | Jorge Castro-Godínez | DATE 2, ICCAD 1, ASP-DAC 1, ISCAS 1, AxC 4 | 7 | joined across conferences: dblp |
@@ -18245,7 +18305,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Benjamin Feuer | NeurIPS (NIPS) 4, ATTRIB 1, SafeGenAI 1, SFLLM 1, TRL 1 | 7 | joined across conferences: dblp |
 | Benjamin Scellier | NeurIPS (NIPS) 3, MLNCP 5 | 7 | joined across conferences: dblp |
 | Benoît Miramond | DATE 1, ISCAS 1, DSD 2, VLSI-SoC (IFIP VLSI) 2, NeuComp 2 | 7 | joined across conferences: dblp |
-| Bertram Ludäscher | SC (Supercomputing) 1, P-RECS 1, WORKS 6 | 7 | joined across conferences: dblp |
 | Bettina Schnor | SEAA 1, PECS 2, WOLFHPC 1, ARCS (Architektur von Rechensystemen) 2, PASA 2 | 7 | joined across conferences: dblp |
 | Bhanu Kapoor | IWLS 3, DATE 2, DAC 1, ISCAS 2 | 7 | joined across conferences: initials, same name |
 | Brinnae Bent | XAI4CV 2, NeurIPS (NIPS) 1, GenAI Creativity 1, Imageomics 2, Instruction 1, WiML 1 | 7 | joined across conferences: dblp |
@@ -18269,6 +18328,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christopher Meek | NeurIPS (NIPS) 7, CDML 1 | 7 | joined across conferences: dblp |
 | Claudio Pinello | DATE 5, DAC 2, ICCAD 1 | 7 | joined across conferences: dblp |
 | Cole L. Hurwitz | NeurIPS (NIPS) 7, BrainBodyFM 1 | 7 | joined across conferences: dblp |
+| Craig A. Lee | SC (Supercomputing) 2, HPDC 1, FlexScience (ScienceCloud) 1, SISSY 1, IWQoS 2, PADS 1 | 7 | joined across conferences: dblp |
 | Daniel Brown | NeurIPS (NIPS) 3, ML Safety 1, SafeRL Control 3, HiLL 1 | 7 | joined across conferences: dblp |
 | Daniel Lee | CVPR 1, NeurIPS (NIPS) 4, Data on the Brain & Mind 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, AMHN 1 | 7 | joined across conferences: dblp, same name |
 | Danielle Maddix | NeurIPS (NIPS) 2, All Things Attention 1, CDS 1, ML4PS (DLPS) 1, AI4Science 1, FM4Science 1, ICBINB 1 | 7 | joined across conferences: dblp |
@@ -18281,6 +18341,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Denny Zhou | CVPR 2, NeurIPS (NIPS) 6 | 7 | joined across conferences: dblp |
 | Derek Nowrouzezahrai | CVPR 2, Learning 3D Generative Models 1, NeurIPS (NIPS) 4, DiffCVGP 1 | 7 | joined across conferences: dblp |
 | Didier Lattard | DATE 5, ISCAS 3 | 7 | joined across conferences: dblp |
+| Diego Perez-Palacin | SEAA 2, SAC 2, ACSOS (ICAC) 3, PADS 1 | 7 | joined across conferences: dblp |
 | Diego Puschini | DATE 2, DAC 2, FPL 1, ISCAS 1, MiFi 1, PARMA-DITAM (PARMA) 1 | 7 | joined across conferences: dblp |
 | Dimitri A. Antoniadis | DATE 4, DAC 3, ASP-DAC 1 | 7 | joined across conferences: dblp |
 | Dina Bashkirova | CVPR 2, NTIRE 1, NeurIPS (NIPS) 4, ML4CD 1 | 7 | joined across conferences: dblp |
@@ -18307,6 +18368,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Francesco Tiezzi | SAC 7, AWARE (AWARENESS) 1 | 7 | joined across conferences: dblp |
 | Gabriel Tseng | CVPR 1, EarthVision 2, TCV 1, NeurIPS (NIPS) 2, Climate Change AI 2 | 7 | joined across conferences: dblp |
 | Geonhwa Jeong | DAC 2, ICCAD 1, ASP-DAC 1, ENLSP 1, MICRO (Microprogramming Workshop) 2, CAMS 1 | 7 | joined across conferences: dblp, same name |
+| George Kesidis | SAC 1, ACSOS (ICAC) 1, Feedback Computing (FeBID) 1, DDDAS 2, NeurIPS (NIPS) 2, PADS 1 | 7 | joined across conferences: dblp |
 | Gideon Frieder | DAC 1, HPDC 1, MICRO (Microprogramming Workshop) 6 | 7 | joined across conferences: dblp |
 | Graham Schelle | DAC 1, FPL 4, ISFPGA 3 | 7 | joined across conferences: dblp |
 | Guillaume Revy | ARITH 7, FPL 1 | 7 | joined across conferences: dblp |
@@ -18327,6 +18389,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jason Lau | DAC 1, ICCAD 2, ISFPGA 5 | 7 | joined across conferences: dblp |
 | Javier González | NeurIPS (NIPS) 7, ICBINB 1 | 7 | joined across conferences: dblp |
 | Javier S. Turek | CVPR 1, NeurIPS (NIPS) 4, MemARI 1, LatinX in AI 2 | 7 | joined across conferences: dblp |
+| Jean François Santucci | DAC 3, ISCAS 1, PADS 4 | 7 | joined across conferences: dblp |
 | Jean-Yves Audibert | CVPR 4, NeurIPS (NIPS) 4 | 7 | joined across conferences: dblp |
 | Jeff Larkin | SC (Supercomputing) 6, WACCPD 2 | 7 | joined across conferences: dblp |
 | Jessica Hullman | NeurIPS (NIPS) 3, Behavioral ML 1, Broader Impacts 1, SFLLM 1, SoLaR 1, Pluralistic Alignment 1 | 7 | joined across conferences: dblp |
@@ -18347,6 +18410,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kevin Frans | NeurIPS (NIPS) 6, OPT 1, ARLET 1 | 7 | joined across conferences: dblp |
 | Kevin Klyman | NeurIPS (NIPS) 4, EvalEval 1, RegML 3 | 7 | joined across conferences: dblp |
 | Kim Guldstrand Larsen | DATE 5, SAC 2, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
+| Kishwar Ahmed | ICCAD 1, HPDC 1, EduHPC 1, ACSOS (ICAC) 1, PADS 4 | 7 | joined across conferences: dblp |
+| Klaus Wehrle | SAC 1, Energy-aware Systems 1, IWQoS 2, PADS 4 | 7 | joined across conferences: dblp |
 | Konrad Lai | FPL 1, SC (Supercomputing) 1, ICS 2, MICRO (Microprogramming Workshop) 3, dasCMP 1 | 7 | joined across conferences: dblp |
 | Krzysztof Dembczynski | NeurIPS (NIPS) 7, Extreme Classification 1 | 7 | joined across conferences: dblp |
 | Kundan Nepal | IWLS 2, DATE 3, DAC 1, ICCAD 1, DISCC 1 | 7 | joined across conferences: dblp, same name |
@@ -18589,6 +18654,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Henrich | SAC 5, MDDE 1, ARCS (Architektur von Rechensystemen) 1 | 7 | joined across conferences: dblp |
 | Andreas Kolb | CVPR 2, TOF-CV 2, NeurIPS (NIPS) 2, UniReps 1 | 7 | joined across conferences: dblp |
 | Andreas Plesner | ICS 1, NeurIPS (NIPS) 2, Good Video 1, Reliable ML 2, SPIGM 1 | 7 | joined across conferences: dblp |
+| Andreas Uhl | SAC 3, Biometrics 1, MMBIA 1, NeurIPS (NIPS) 1, PADS 1 | 7 | joined across conferences: dblp |
 | Andreea Anghel | DATE 1, ISCAS 1, SC (Supercomputing) 1, NeurIPS (NIPS) 3, WoNDP 1 | 7 | joined across conferences: dblp |
 | Andrei Sergeevich Terechko | DATE 3, DSD 3, SCOPES 1 | 7 | joined across conferences: dblp |
 | Andrej Trost | FPL 4, DSD 3 | 7 | joined across conferences: dblp |
@@ -18826,6 +18892,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chenchen Fu | DATE 2, DAC 3, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Chenchen Ye | NeurIPS (NIPS) 1, LAW 3, SEA 2, AI4Science 1 | 7 | joined across conferences: dblp |
 | Cheng Han | CVPR 2, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
+| Cheng Liu | CVPR 2, NeurIPS (NIPS) 3, PADS 2 | 7 | joined across conferences: dblp |
 | Cheng Zhong | CVPR 3, NTIRE 2, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Chengcheng Tang | DATE 1, CVPR 4, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Chenglei Wu | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
@@ -19004,6 +19071,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dimitrios Kagaris | DAC 1, ICCAD 1, ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Dipkamal Bhusal | CVPR 1, NeurIPS (NIPS) 2, ATTRIB 1, CogInterp 2, Reliable ML 1 | 7 | joined across conferences: dblp |
 | Dirk Groeneveld | CVPR 1, NeurIPS (NIPS) 4, ATTRIB 1, ENLSP 1 | 7 | joined across conferences: dblp |
+| Divyakant Agrawal | SAC 2, HPDC 2, ACSOS (ICAC) 1, NeurIPS (NIPS) 1, PADS 1 | 7 | joined across conferences: dblp |
 | Divyansh Garg | CVPR 2, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
 | Diyang Li | NeurIPS (NIPS) 6, OPT 1 | 7 | joined across conferences: dblp |
 | Djones Lettnin | DATE 5, VLSI-SoC (IFIP VLSI) 2 | 7 | joined across conferences: dblp |
@@ -19013,7 +19081,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Domenic Rosati | NeurIPS (NIPS) 3, Lock-LLM 1, ML Safety 1, SafeGenAI 1, LatinX in AI 1 | 7 | joined across conferences: dblp |
 | Domingo Mery | CVPR 1, PBVS (OTCBVS) 4, Biometrics 1, TCV 1 | 7 | joined across conferences: dblp |
 | Dominick Reilly | CVPR 2, ABAW 1, MAR 1, NeurIPS (NIPS) 1, Video-Language Models 2 | 7 | joined across conferences: dblp |
-| Don Towsley | HPDC 3, ACSOS (ICAC) 1, NeurIPS (NIPS) 2, IWQoS 1 | 7 | joined across conferences: dblp |
 | Donald A. Adjeroh | SAC 1, CVPR 3, WiCV 1, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Dong Wei | CVPR 6, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Dong-Ki Kim | CVPR 1, NeurIPS (NIPS) 3, ENLSP 1, FMDM 1, GLFrontiers 1 | 7 | joined across conferences: dblp |
@@ -19058,6 +19125,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Elena Nardini | SAC 4, SOAR 1, SASO 1, AWARE (AWARENESS) 1 | 7 | joined across conferences: dblp |
 | Elisa Marenzi | DATE 1, DSD 6 | 7 | joined across conferences: dblp |
 | Elizabeth J. Brauer | ISCAS 6, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
+| Elkin Cruz-Camacho | DDDAS 1, PADS 6 | 7 | joined across conferences: same name |
 | Elliot J. Crowley | CVPR 1, MORSE 1, NeurIPS (NIPS) 4, Diffusion Models 1 | 7 | joined across conferences: dblp |
 | Elvira-Maria Arvanitou | SEAA 5, SAC 2 | 7 | joined across conferences: dblp |
 | Emanuele Del Sozzo | DATE 2, ICCAD 1, ASP-DAC 1, ISCAS 1, ISFPGA 2 | 7 | joined across conferences: dblp |
@@ -19115,6 +19183,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Fatih Ilhan | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Faycal Bensaali | FPL 2, ISCAS 2, DSD 2, EVW 1 | 7 | joined across conferences: dblp |
 | Fazal Hameed | DATE 5, DAC 2 | 7 | joined across conferences: dblp |
+| Federica Montesano | HPDC 1, PADS 6 | 7 | joined across conferences: dblp |
 | Federico Raue | CVPR 3, IMW 1, NAS 1, NeurIPS (NIPS) 1, CoCo 1 | 7 | joined across conferences: dblp |
 | Federico Terraneo | DATE 1, DSD 4, ARCS (Architektur von Rechensystemen) 1, PARMA-DITAM (PARMA) 1 | 7 | joined across conferences: dblp |
 | Fei Gao | DATE 1, HPDC 1, CVPR 2, NeurIPS (NIPS) 2, IWQoS 1 | 7 | joined across conferences: dblp, same name |
@@ -19168,7 +19237,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gal Novik | NeurIPS (NIPS) 4, DDM 1, FMDM 2 | 7 | joined across conferences: dblp |
 | Ganesh Venkataraman | DATE 1, ICCAD 4, ASP-DAC 2 | 7 | joined across conferences: dblp |
 | Gang Liu | DAC 1, NeurIPS (NIPS) 2, AIDrugX 1, GLFrontiers 2, XAIA 1 | 7 | joined across conferences: dblp |
-| Gang Liu | ISCAS 1, VLSI-SoC (IFIP VLSI) 1, CVPR 2, NeurIPS (NIPS) 2, AI4Science 1 | 7 | joined across conferences: dblp |
 | Gangyan Zeng | CVPR 5, MULA 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Garng M. Huang | DAC 1, ICCAD 2, ISCAS 4 | 7 | joined across conferences: dblp |
 | Gaurang Sriramanan | CVPR 1, SAIAD 1, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
@@ -19178,9 +19246,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gauthaman Murali | DATE 1, DAC 1, ICCAD 4, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Gavin McCracken | NeurIPS (NIPS) 1, NeurReps 2, UniReps 1, LatinX in AI 2, WiML 1 | 7 | joined across conferences: dblp |
 | Gaël Richard | Sight and Sound 1, NeurIPS (NIPS) 6 | 7 | joined across conferences: dblp |
-| Ge Li | CVPR 1, NeurIPS (NIPS) 6 | 7 | joined across conferences: dblp |
 | Ge Yan | CVPR 2, NeurIPS (NIPS) 4, MATH-AI 1 | 7 | joined across conferences: dblp |
 | Geert Jan Schrijen | DATE 3, FPL 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
+| Gengbin Zheng | SC (Supercomputing) 5, ROSS 1, PADS 1 | 7 | joined across conferences: dblp |
 | Geon Yeong Park | CVPR 6, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | George H. Chen | NeurIPS (NIPS) 5, MLINI 1, TSALM 1 | 7 | joined across conferences: dblp |
 | George Papadimitriou | SC (Supercomputing) 1, WORKS 3, INDIS 3 | 7 | joined across conferences: dblp |
@@ -19200,6 +19268,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gianluca Brilli | DATE 4, DAC 1, DSD 2 | 7 | joined across conferences: dblp |
 | Gianluigi Zavattaro | SAC 6, FRAME 1 | 7 | joined across conferences: dblp |
 | Gila Kamhi | DATE 1, DAC 5, ICCAD 1 | 7 | joined across conferences: dblp |
+| Gilbert Hendry | DATE 2, ISCAS 1, SC (Supercomputing) 1, IA3 2, PADS 1 | 7 | joined across conferences: dblp |
 | Giorgio Casinovi | DAC 1, ICCAD 3, ISCAS 3 | 7 | joined across conferences: dblp |
 | Giorgio Scorzelli | SAC 1, SC (Supercomputing) 2, HPDC 3, EduHPC 1 | 7 | joined across conferences: dblp |
 | Giovanni Maria Farinella | CVPR 5, Precognition 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
@@ -19223,7 +19292,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guangyao Chen | CVPR 2, VAND 1, NeurIPS (NIPS) 4 | 7 | joined across conferences: dblp |
 | Guangyi Chen | ISCAS 6, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Guannan Guo | DATE 1, DAC 5, ICCAD 1 | 7 | joined across conferences: dblp |
-| Gudula Rünger | SAC 3, SC (Supercomputing) 2, ICS 2 | 7 | joined across conferences: dblp |
 | Guillaume Couairon | CVPR 3, MULA 1, O-DRUM 1, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Guillaume Obozinski | CVPR 2, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
 | Guillaume Pallez | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1, PMBS 2, ScalAH (ScalA) 1, ICS 2 | 7 | joined across conferences: dblp |
@@ -19350,7 +19418,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hitoshi Kitazawa | DAC 2, ICCAD 1, ISCAS 2, ISFPGA 2 | 7 | joined across conferences: dblp |
 | Hoda S. Abdel-Aty-Zohdy | ARITH 1, ISCAS 6 | 7 | joined across conferences: dblp |
 | Hokchhay Tann | DATE 2, DAC 2, AxC 1, NeurIPS (NIPS) 1, ML for Systems 1 | 7 | joined across conferences: dblp |
-| Hokeun Kim | DATE 2, DAC 1, ReCPS 4 | 7 | joined across conferences: dblp |
 | Holger Fröning | FPL 2, E2SC 1, PMBS 2, ICS 1, PARMA-DITAM (PARMA) 1 | 7 | joined across conferences: dblp |
 | Homer Gamil | DATE 3, DAC 1, ICCAD 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Hong Chen | CVPR 1, NeurIPS (NIPS) 6 | 7 | joined across conferences: dblp |
@@ -19591,7 +19658,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jihyung Kil | CVPR 5, MAR 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Jilong Wang | NeurIPS (NIPS) 1, IWQoS 6 | 7 | joined across conferences: dblp |
 | Jimin Huang | NeurIPS (NIPS) 6, GenAI in Finance 1 | 7 | joined across conferences: dblp |
-| Jin Chen | FPL 1, ISCAS 2, CVPR 2, Weakly Supervised Learning 1, IWQoS 1 | 7 | joined across conferences: dblp |
 | Jin Liu | ISCAS 5, CVPR 2 | 7 | joined across conferences: dblp |
 | Jin Ouyang | DAC 2, ICCAD 1, ASP-DAC 2, ICS 1, MICRO (Microprogramming Workshop) 1 | 7 | joined across conferences: dblp |
 | Jin Sun | CVPR 5, Agriculture-Vision 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
@@ -19642,8 +19708,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Johannes Schimunek | ENLSP 1, LLM Evaluation 1, MLSB 1, AI4Mat 1, AI4Science 1, FM4Science 1, FM4LS 1 | 7 | joined across conferences: dblp |
 | Johannes Zeppenfeld | DATE 2, DSD 1, VLSI-SoC (IFIP VLSI) 1, ACSOS (ICAC) 1, ARCS (Architektur von Rechensystemen) 2 | 7 | joined across conferences: dblp |
 | John A. Stankovic | DAC 1, SEAA 1, Feedback Computing (FeBID) 1, NeurIPS (NIPS) 2, IWQoS 2 | 7 | joined across conferences: dblp |
+| John Bachan | SC (Supercomputing) 2, COMHPC 1, PAW-ATM (PAW) 2, PADS 2 | 7 | joined across conferences: dblp |
 | John J. Granacki | DAC 3, ISCAS 2, SC (Supercomputing) 1, ICS 1 | 7 | joined across conferences: dblp |
-| John Jenkins | SC (Supercomputing) 3, HPDC 2, ProTools (ESPT, VPA) 1, IPDRM 1 | 7 | joined across conferences: dblp |
 | John L. Hennessy | DAC 2, SC (Supercomputing) 3, MICRO (Microprogramming Workshop) 2 | 7 | joined across conferences: dblp |
 | John M. Dennis | SC (Supercomputing) 4, HPDC 1, Correctness 1, PMBS 1 | 7 | joined across conferences: dblp |
 | John Marty Emmert | DAC 1, FPL 4, ISCAS 1, ISFPGA 1 | 7 | joined across conferences: dblp |
@@ -19692,9 +19758,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Julita Corbalán | SC (Supercomputing) 1, PMBS 1, ICS 5 | 7 | joined across conferences: dblp |
 | Jun Chen | ICCAD 1, ASP-DAC 2, CVPR 1, NeurIPS (NIPS) 2, DOSSA 1 | 7 | joined across conferences: dblp, same name |
 | Jun Hu | ICCAD 1, ISCAS 2, CVPR 1, EVW 1, PHAROS (DEF-AI-MIA) 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp, same name |
+| Jun Li | ICCAD 1, IWQoS 5, PADS 1 | 7 | joined across conferences: dblp |
 | Jun Xu | CVPR 5, NTIRE 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Jun Yin | ISCAS 2, CVPR 2, CVPR4HB 1, OWA 1, MICRO (Microprogramming Workshop) 1 | 7 | joined across conferences: dblp |
-| Jun Yu | DATE 1, ASP-DAC 1, CVPR 1, ABAW 1, NeurIPS (NIPS) 3 | 7 | joined across conferences: dblp |
 | Jun-Yan He | CVPR 2, NTIRE 1, NeXD 1, NeurIPS (NIPS) 2, ML4CD 1 | 7 | joined across conferences: dblp |
 | Junbo Li | AdvML (Art of Robustness) 1, NeurIPS (NIPS) 3, Language Gamification 1, ML Safety 1, WANT 1 | 7 | joined across conferences: dblp, same name |
 | Juncheng Li | CVPR 1, NTIRE 6 | 7 | joined across conferences: dblp |
@@ -19787,7 +19853,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Keda Tao | ISCAS 1, CVPR 4, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Keerthiram Murugesan | NeurIPS (NIPS) 4, LaReL 1, SoLaR 1, GenPlan 1 | 7 | joined across conferences: dblp |
 | Kefan Chen | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
-| Keiichi Yasumoto | DAC 1, FPL 2, ISFPGA 1, IWQoS 3 | 7 | joined across conferences: dblp |
 | Keiji Kishine | ASP-DAC 4, ISCAS 3 | 7 | joined across conferences: dblp |
 | Keisuke Tateno | CVPR 3, VOCVALC 1, NeurIPS (NIPS) 3 | 7 | joined across conferences: dblp |
 | Keita Iwabuchi | SC (Supercomputing) 2, IA3 4, MCHPC 1 | 7 | joined across conferences: dblp |
@@ -19916,6 +19981,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liang Chen | ISCAS 1, CVPR 2, NTIRE 4 | 7 | joined across conferences: dblp |
 | Liang Liu | DAC 1, ACSOS (ICAC) 1, CVPR 1, Biometrics 1, NeurIPS (NIPS) 2, Language Gamification 1 | 7 | joined across conferences: dblp, same name |
 | Liang Ma | ISCAS 1, CVPR 3, MIPI 1, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
+| Liang Xu | ISCAS 1, ICS 1, DDDAS 1, IMW 1, VISION 1, NeurIPS (NIPS) 1, PADS 1 | 7 | joined across conferences: dblp, same name |
 | Liang Yang | DATE 1, ISCAS 2, VOCVALC 2, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Liang Zhao | DATE 1, DAC 3, ICCAD 1, ASP-DAC 1, ISCAS 1 | 7 | joined across conferences: dblp |
 | Liang-Chi Chen | DATE 1, DAC 3, ICCAD 1, SAC 2 | 7 | joined across conferences: dblp |
@@ -20033,6 +20099,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marco Macchetti | ARITH 1, DATE 2, ISCAS 2, SAC 1, ISFPGA 1 | 7 | joined across conferences: dblp |
 | Marcos M. Raimundo | NeurIPS (NIPS) 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 3, Queer in AI 2 | 7 | joined across conferences: dblp |
 | Margarita Osadchy | CVPR 4, Biometrics 1, NeurIPS (NIPS) 1, FM4Science 1 | 7 | joined across conferences: dblp |
+| Maria Hybinette | GenAI in Finance 1, PADS 6 | 7 | joined across conferences: dblp |
 | Maria Pantoja | ISCAS 2, EduHPC 3, EPSOUQ-HPC 2 | 7 | joined across conferences: dblp |
 | Mariano López-García | FPL 6, PASA 1 | 7 | joined across conferences: dblp |
 | Marie-Pierre Gervais | SEAA 1, SAC 6 | 7 | joined across conferences: dblp |
@@ -20084,6 +20151,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mattis Hasler | DATE 1, DAC 2, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 7 | joined across conferences: dblp |
 | Maurice Jamieson | LLVM-HPC 1, UrgentHPC 1, RISC-V HPC 4, ISFPGA 1 | 7 | joined across conferences: dblp |
 | Mauricio Delbracio | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
+| Mauro Caporuscio | SEAA 3, SAC 1, eCAS 2, PADS 1 | 7 | joined across conferences: dblp |
 | Mausoom Sarkar | CVPR 3, Subjective Attributes 1, CVFAD 1, L3D-IVU 1, Deep RL 1 | 7 | joined across conferences: dblp |
 | Max Ehrlich | CVPR 2, ChaLearn LAP 1, EarthVision 1, CBAR 1, NeurIPS (NIPS) 1, Video-Language Models 1 | 7 | joined across conferences: dblp |
 | Maxime Cordy | SAC 2, NeurIPS (NIPS) 4, HITY 1 | 7 | joined across conferences: dblp |
@@ -20188,7 +20256,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Minwook Ahn | DATE 2, ICCAD 1, ASP-DAC 2, DSD 1, SCOPES 1 | 7 | joined across conferences: dblp |
 | Minyue Jiang | AI City 6, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Mirah Shi | NeurIPS (NIPS) 1, Collective Action 2, MLxOR 1, MTI-LLM 2, OPT 1 | 7 | joined across conferences: dblp |
-| Misbah Mubarak | SC (Supercomputing) 2, PMBS 5 | 7 | joined across conferences: dblp |
 | Mislav Balunovic | NeurIPS (NIPS) 6, NFFL 1 | 7 | joined across conferences: dblp |
 | Mitaro Namiki | DATE 1, ASP-DAC 3, FPL 2, ROSS 1 | 7 | joined across conferences: dblp |
 | Mitra Purandare | DATE 1, DAC 4, FPL 2 | 7 | joined across conferences: dblp |
@@ -20214,6 +20281,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Moritz Fieback | DATE 5, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 7 | joined across conferences: dblp |
 | Moslem Didehban | DATE 3, DAC 3, ICCAD 1 | 7 | joined across conferences: dblp |
 | Mostafa Elhoushi | CVPR 2, MAI 3, NeurIPS (NIPS) 1, ENLSP 1 | 7 | joined across conferences: dblp |
+| Mostafa H. Ammar | HPDC 2, PADS 5 | 7 | joined across conferences: dblp |
 | Muawiz Chaudhary | CVPR 3, Prompting in Vision 1, DistShift 1, DL4C 1, SciForDL 1 | 7 | joined across conferences: dblp |
 | Muhammad Ferjad Naeem | CVPR 4, MMFM 1, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Muhammad Haris | CVPR 3, NTIRE 4 | 7 | joined across conferences: dblp |
@@ -20283,6 +20351,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nikos Athanasiou | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Nikos Deligiannis | ISCAS 1, CVPR 2, MAR 1, WDFM 1, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
 | Nikos Karampatziakis | NeurIPS (NIPS) 4, ENLSP 1, R0-FoMo 1, Extreme Classification 1 | 7 | joined across conferences: dblp |
+| Nikos Tziritas | DDDAS 3, PADS 4 | 7 | joined across conferences: same name |
 | Niladrish Chatterjee | SC (Supercomputing) 3, MICRO (Microprogramming Workshop) 4 | 7 | joined across conferences: dblp |
 | Nilan Udayanga | ARITH 1, ISCAS 6 | 7 | joined across conferences: dblp |
 | Nilesh Tripuraneni | NeurIPS (NIPS) 4, DistShift 2, Heavy Tails 1 | 7 | joined across conferences: dblp |
@@ -20448,6 +20517,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qian Jin | DAC 3, ICCAD 4 | 7 | joined across conferences: dblp |
 | Qian Yu | CVPR 4, NeurIPS (NIPS) 3 | 7 | joined across conferences: dblp |
 | Qian Zhang | DATE 1, ICCAD 1, FPL 1, ISCAS 1, CVPR 1, NeurIPS (NIPS) 1, ISFPGA 1 | 7 | joined across conferences: dblp |
+| Qian Zhang | ISCAS 1, CVPR 2, NeurIPS (NIPS) 3, PADS 1 | 7 | joined across conferences: dblp |
 | Qian Zhao | FPL 3, VLSI-SoC (IFIP VLSI) 2, FM4Science 1, ISFPGA 1 | 7 | joined across conferences: dblp, same name |
 | Qian Zhao | ISCAS 4, SAC 2, EMC2 1 | 7 | joined across conferences: dblp |
 | Qiang Gao | ICCAD 1, ASP-DAC 2, CVPR 2, NTIRE 1, ISFPGA 1 | 7 | joined across conferences: dblp |
@@ -20468,7 +20538,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qing Shuai | CVPR 6, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Qing Wang | DATE 1, LoViF 1, NeurIPS (NIPS) 4, MICRO (Microprogramming Workshop) 1 | 7 | joined across conferences: same name |
 | Qinghao Ye | CVPR 4, NeurIPS (NIPS) 2, Efficient Reasoning 1 | 7 | joined across conferences: dblp |
-| Qinghua Zheng | SAC 2, VLSI-SoC (IFIP VLSI) 1, HPDC 1, CVPR 2, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Qinglin Wang | ICCAD 1, ISCAS 1, DSD 1, ICS 3, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp, same name |
 | Qingming Jonathan Wu | DAC 1, ISCAS 3, CVPR 1, EVW 1, BDCV 1 | 7 | joined across conferences: dblp |
 | Qingyao Wu | CVPR 2, NeurIPS (NIPS) 4, Climate Change AI 1 | 7 | joined across conferences: dblp |
@@ -20510,6 +20579,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rajarsi Gupta | CVPR 4, CVMI 2, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Rajesh Bordawekar | SC (Supercomputing) 1, HPDC 1, ICS 5 | 7 | joined across conferences: dblp |
 | Rajiv Ranjan | SAC 5, HPDC 2 | 7 | joined across conferences: dblp |
+| Raju Rangaswami | HPDC 1, ACSOS (ICAC) 4, AMLCS 1, PADS 1 | 7 | joined across conferences: dblp |
 | Ralph Hasholzner | DATE 1, DAC 1, SASO 1, SCOPES 2, ARCS (Architektur von Rechensystemen) 2 | 7 | joined across conferences: dblp |
 | Ramazan Gokberk Cinbis | CVPR 5, AI4Space 1, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
 | Rameen Abdal | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
@@ -20752,7 +20822,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shiquan Fan | DATE 1, ISCAS 6 | 7 | joined across conferences: dblp |
 | Shirshendu Das | DATE 3, SAC 4 | 7 | joined across conferences: dblp |
 | Shitong Luo | CVPR 2, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
-| Shiva Prasad Kasiviswanathan | CV-COPS 1, NeurIPS (NIPS) 4, PriML 1, Score-Based Methods 1 | 7 | joined across conferences: dblp |
 | Shivam Gupta | NeurIPS (NIPS) 5, AI4Mat 1, AI4Science 1 | 7 | joined across conferences: dblp |
 | Shiyang Chen | DAC 1, ICCAD 1, SC (Supercomputing) 4, AI4Science 1 | 7 | joined across conferences: dblp |
 | Shiyu Hu | CVPR 1, DataCV (VDU) 1, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
@@ -20843,7 +20912,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Steffen Köhler | FPL 4, ARCS (Architektur von Rechensystemen) 1, DRS 2 | 7 | joined across conferences: dblp |
 | Stella Li | NeurIPS (NIPS) 3, MTI-LLM 1, RegML 1, SafeGenAI 1, SFLLM 1 | 7 | joined across conferences: dblp |
 | Stephan Henker | DATE 2, DAC 2, ISCAS 3 | 7 | joined across conferences: dblp |
-| Stephan J. Eidenbenz | SAC 1, SC (Supercomputing) 2, PMBS 1, ICS 1, IWQoS 2 | 7 | joined across conferences: dblp |
 | Stephan Liwicki | CVPR 3, CVPR4HB 1, NeurIPS (NIPS) 3 | 7 | joined across conferences: dblp |
 | Stephen Casper | NeurIPS (NIPS) 2, Biosecurity Safeguards 1, ML Safety 1, Red Teaming GenAI 1, SafeGenAI 1, SoLaR 1 | 7 | joined across conferences: dblp |
 | Stephen Tyree | CVPR 5, NeurIPS (NIPS) 2 | 7 | joined across conferences: dblp |
@@ -20861,6 +20929,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Subhro Das | NeurIPS (NIPS) 3, D3S3 1, Instruction 1, ML Safety 1, MLSB 1 | 7 | joined across conferences: dblp |
 | Subin Kim | CVPR 2, NeurIPS (NIPS) 3, nCSI 1, TRL 1 | 7 | joined across conferences: dblp, same name |
 | Sudhanshu Agrawal | NeurIPS (NIPS) 1, AI4D3 1, ENLSP 1, FMDM 1, AI4Mat 1, AI4Science 1, ReALML 1 | 7 | joined across conferences: dblp |
+| Sudheer Chunduri | SC (Supercomputing) 3, ROSS 1, PMBS 2, PADS 1 | 7 | joined across conferences: dblp |
 | Suhong Moon | DAC 1, ASP-DAC 1, CVPR 1, NeurIPS (NIPS) 1, Behavioral ML 2, Pluralistic Alignment 1 | 7 | joined across conferences: dblp |
 | Suhyun Kim | ICS 2, CVPR 1, NeurIPS (NIPS) 4 | 7 | joined across conferences: dblp |
 | Sujan K. Gonugondla | DATE 1, ICCAD 2, ISCAS 2, NeurIPS (NIPS) 1, ENLSP 1 | 7 | joined across conferences: dblp |
@@ -21635,7 +21704,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhenhong Sun | CVPR 1, CLIC 1, NeurIPS (NIPS) 5 | 7 | joined across conferences: dblp |
 | Zhenjun Han | CVPR 5, Robust Features 1, DLGC (SkelNetOn) 1 | 7 | joined across conferences: dblp |
 | Zhenwei Miao | ISCAS 2, CVPR 4, NeurIPS (NIPS) 1 | 7 | joined across conferences: dblp |
-| Zhenyu Cui | CVPR 3, NeurIPS (NIPS) 4 | 7 | joined across conferences: dblp |
 | Zhenyu Liu | ASP-DAC 1, ISCAS 6 | 7 | joined across conferences: dblp |
 | Zhenyu Qi | DATE 1, DAC 2, ICCAD 2, ASP-DAC 2 | 7 | joined across conferences: dblp |
 | Zhepei Wei | NeurIPS (NIPS) 4, AFM 2, MTI-LLM 1 | 7 | joined across conferences: dblp |
@@ -21921,7 +21989,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yuankai Huo | SC (Supercomputing) 1, ACSOS (ICAC) 1, CVPR 2, NeurIPS (NIPS) 2, Med-NeurIPS 2 | 6 | joined across conferences: dblp |
 | Zhikui Wang | ACSOS (ICAC) 2, Feedback Computing (FeBID) 6 | 6 | joined across conferences: dblp |
 | Aashiq Muhamed | CVPR 1, ATTRIB 1, Efficient Reasoning 1, ENLSP 2, LLM Evaluation 1, ML4CD 1 | 6 | joined across conferences: dblp |
+| Abdel-Hameed A. Badawy | SC (Supercomputing) 2, PMBS 1, ICS 2, NoCArc 1, PADS 1 | 6 | joined across conferences: dblp |
 | Abdul Fatir Ansari | CVPR 1, NeurIPS (NIPS) 5, TSALM 1 | 6 | joined across conferences: dblp |
+| Abhishek Gupta | SC (Supercomputing) 2, HPDC 1, VTDC 1, ROSS 1, Offline RL 1, PADS 1 | 6 | joined across conferences: dblp |
 | Achilleas Tzenetopoulos | DATE 1, HPDC 1, VHPC 2, WOCC 1, SCOPES 1, PARMA-DITAM (PARMA) 1 | 6 | joined across conferences: dblp |
 | Aditya Kashi | SC (Supercomputing) 3, AI4S (MLHPC) 3, ScalAH (ScalA) 1 | 6 | joined across conferences: dblp |
 | Ahcène Bounceur | DATE 2, VLSI-SoC (IFIP VLSI) 4, QSP-AI-MetaTwin 1 | 6 | joined across conferences: dblp |
@@ -21931,7 +22001,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alexander Buhmann | ISCAS 6, ESIIT 1 | 6 | joined across conferences: dblp |
 | Alexander Keller | ACSOS (ICAC) 1, CVPR 2, ECV 1, NeurIPS (NIPS) 2, EMC2 1 | 6 | joined across conferences: dblp, same name |
 | Ali Hajiabadi | DAC 2, ICCAD 2, ISCAS 1, MICRO (Microprogramming Workshop) 2 | 6 | joined across conferences: dblp |
-| Alois Ferscha | ACSOS (ICAC) 1, SASO 2, ASENSIS 1, L2S 1, ARCS (Architektur von Rechensystemen) 1, CoSDEO 1 | 6 | joined across conferences: dblp |
 | Alon Amid | DAC 3, ISCAS 1, MICRO (Microprogramming Workshop) 1, CARRV 2 | 6 | joined across conferences: dblp |
 | Amelie Hagelauer | DATE 1, ISCAS 5, RISC-V HPC 1 | 6 | joined across conferences: dblp |
 | Amr Ahmed | NeurIPS (NIPS) 6, Pluralistic Alignment 1 | 6 | joined across conferences: dblp |
@@ -21950,6 +22019,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Anne Siemon | DATE 1, ISCAS 5, Emerging Memory Solutions 1 | 6 | joined across conferences: dblp |
 | Anoop Deoras | NeurIPS (NIPS) 4, GLFrontiers 1, NFFL 1, HiLL 1 | 6 | joined across conferences: dblp |
 | Anshuman Chhabra | NeurIPS (NIPS) 5, AFC (AFCI, AFCP, AFCR, AFT, AFME) 2 | 6 | joined across conferences: dblp |
+| Antoine Spicher | SCW 6, PADS 1 | 6 | joined across conferences: dblp |
 | Antonio Alfredo Ferreira Loureiro | SAC 3, VLSI-SoC (IFIP VLSI) 1, ACSOS (ICAC) 2, IWQoS 1 | 6 | joined across conferences: dblp |
 | Anuroop Sriram | CVPR 1, NeurIPS (NIPS) 5, AI4Mat 1 | 6 | joined across conferences: dblp |
 | Arian Maleki | NeurIPS (NIPS) 5, DL and Inverse Problems 2 | 6 | joined across conferences: dblp |
@@ -21989,16 +22059,15 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Clay Hughes | SC (Supercomputing) 1, MCHPC 1, RISC-V HPC 2, ICS 2, MICRO (Microprogramming Workshop) 1 | 6 | joined across conferences: dblp |
 | Constantin Seibold | CVPR 5, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Costas Bekas | SC (Supercomputing) 3, HPDC 1, WHPCF 1, ICS 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
-| Craig A. Lee | SC (Supercomputing) 2, HPDC 1, FlexScience (ScienceCloud) 1, SISSY 1, IWQoS 2 | 6 | joined across conferences: dblp |
 | Craig A. Stewart | SC (Supercomputing) 4, FlexScience (ScienceCloud) 1, SCREAM 2 | 6 | joined across conferences: dblp |
 | Cécile Germain-Renaud | SC (Supercomputing) 1, ACSOS (ICAC) 1, GMAC 2, ICS 1, HEPML 2 | 6 | joined across conferences: dblp |
 | Damek Davis | CVPR 2, NeurIPS (NIPS) 3, OPT 2 | 6 | joined across conferences: dblp |
+| Daniel J. Quinlan | SAC 1, SC (Supercomputing) 1, WOLFHPC 1, ICS 2, PADS 2 | 6 | joined across conferences: dblp |
 | Daniela Ushizima | SC (Supercomputing) 2, PyHPC 1, XLOOP 2, DRBSD 1, WBIR 1 | 6 | joined across conferences: dblp |
 | Danilo Ardagna | SEAA 1, SAC 2, SOCP 1, ACSOS (ICAC) 2, AI4AS 1 | 6 | joined across conferences: dblp |
 | David A. Bader | ISCAS 1, SAC 1, SC (Supercomputing) 3, IA3 1, ICS 1 | 6 | joined across conferences: dblp |
 | David A. Papa | IWLS 2, DAC 1, ICCAD 3, ASP-DAC 1 | 6 | joined across conferences: dblp, same name |
 | David L. Donoho | NeurIPS (NIPS) 5, ATTRIB 1, M3L 1 | 6 | joined across conferences: dblp |
-| Diego Perez-Palacin | SEAA 2, SAC 2, ACSOS (ICAC) 3 | 6 | joined across conferences: dblp |
 | Dingling Yao | NeurIPS (NIPS) 2, CauScien 1, CRL 3, UniReps 1 | 6 | joined across conferences: dblp |
 | Dmitry Storcheus | NeurIPS (NIPS) 4, Feature Extraction 3 | 6 | joined across conferences: dblp |
 | Edward Hughes | NeurIPS (NIPS) 5, Cooperative AI 1, MASEC 1 | 6 | joined across conferences: dblp |
@@ -22018,7 +22087,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Frank Reichenbach | DATE 2, DSD 4, SelfMan 1 | 6 | joined across conferences: dblp |
 | Fuxiao Liu | CVPR 3, TMM-OpenWorld 1, NeurIPS (NIPS) 1, LLM Evaluation 1, SciForDL 1 | 6 | joined across conferences: dblp |
 | Geoffroy Vallée | SC (Supercomputing) 2, FTXS 1, ROSS 1, NDM 1, VHPC 2 | 6 | joined across conferences: dblp |
-| George Kesidis | SAC 1, ACSOS (ICAC) 1, Feedback Computing (FeBID) 1, DDDAS 2, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Georgia Chalvatzaki | CVPR 1, NeurIPS (NIPS) 3, OTML 1, Touch Processing 1, Robot Learning 1 | 6 | joined across conferences: dblp |
 | Georgios N. Selimis | DATE 3, ISCAS 1, DSD 1, VLSI-SoC (IFIP VLSI) 1, RESCUE 1 | 6 | joined across conferences: dblp |
 | Gert Goossens | IWLS 1, DAC 1, ICCAD 4, MICRO (Microprogramming Workshop) 1 | 6 | joined across conferences: dblp, initials |
@@ -22032,6 +22100,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Haiyu Mao | DATE 1, DAC 1, ICS 1, Arch4Health 1, MICRO (Microprogramming Workshop) 3 | 6 | joined across conferences: dblp |
 | Hana Mekonen Tamiru | Global South in AI 2, WiML 5 | 6 | joined across conferences: dblp |
 | Hanie Sedghi | NeurIPS (NIPS) 2, DistShift 2, Feature Extraction 1, MATH-AI 1, SciForDL 1 | 6 | joined across conferences: dblp |
+| Hans-Joachim Bungartz | SC (Supercomputing) 2, ScalAH (ScalA) 1, WHPCF 1, WOLFHPC 1, ML4PS (DLPS) 1, PADS 1 | 6 | joined across conferences: dblp |
 | Hao Wang | SC (Supercomputing) 2, ICS 5 | 6 | joined across conferences: dblp |
 | Hao-Wen Dong | NeurIPS (NIPS) 1, AI4Music 5, GenProCC 1 | 6 | joined across conferences: dblp |
 | Harald P. E. Vranken | DATE 3, DAC 1, DSD 2, SAC 1 | 6 | joined across conferences: dblp |
@@ -22057,7 +22126,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiarui Liu | NeurIPS (NIPS) 4, MTI-LLM 1, LLM Persona 1, Pluralistic Alignment 1 | 6 | joined across conferences: dblp |
 | Jiashuo Jiang | NeurIPS (NIPS) 3, MLxOR 3, SFLLM 1 | 6 | joined across conferences: dblp |
 | Jihun Kim | ICCAD 1, CVPR 2, MTF 1, NeurIPS (NIPS) 2, OPT 1 | 6 | joined across conferences: dblp, same name |
-| Joaquin Chung | SC (Supercomputing) 1, HPDC 1, INDIS 4, PHOTONICS 1 | 6 | joined across conferences: dblp |
 | John Krumm | MUCS 1, CVPR 5, UrbanAI 1 | 6 | joined across conferences: dblp |
 | John Willes | NeurIPS (NIPS) 2, AFM 1, FITML 1, GPSMDMS 1, Meta-Learning 1, SoLaR 1 | 6 | joined across conferences: dblp |
 | Jonathan Lifflander | SC (Supercomputing) 2, HPDC 1, ROSS 1, ESPM2 1, ExaMPI 1, ICS 1 | 6 | joined across conferences: dblp |
@@ -22066,6 +22134,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joseph A. Bank | DAC 1, SC (Supercomputing) 6 | 6 | joined across conferences: dblp |
 | Judy Hanwen Shen | NeurIPS (NIPS) 2, ATTRIB 2, PriML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, WiML 1 | 6 | joined across conferences: dblp |
 | Justin Fu | NeurIPS (NIPS) 5, Offline RL 1, ML4AD (MLITS) 1 | 6 | joined across conferences: dblp |
+| Jörn W. Janneck | DATE 1, ISCAS 3, SCOPES 1, ISFPGA 1, PADS 1 | 6 | joined across conferences: dblp, initials |
 | Karolis Ramanauskas | NeurIPS (NIPS) 6, ATTRIB 1 | 6 | joined across conferences: dblp |
 | Katrin Franke | SAC 1, NeurIPS (NIPS) 5, NeurReps 1 | 6 | joined across conferences: dblp |
 | Ke Zhang | FPL 3, ISFPGA 4 | 6 | joined across conferences: dblp |
@@ -22109,6 +22178,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Massimo Bombana | DATE 3, DAC 1, ASP-DAC 2, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Mathieu Carrière | NeurIPS (NIPS) 6, TDA and Beyond 1 | 6 | joined across conferences: dblp |
 | Matt Jones | NeurIPS (NIPS) 5, MemARI 2 | 6 | joined across conferences: dblp |
+| Matthew Caesar | SAC 2, IWQoS 1, PADS 4 | 6 | joined across conferences: dblp |
 | Matthew D. Sinclair | SC (Supercomputing) 2, ICS 1, MICRO (Microprogramming Workshop) 3, ChipletNet 1 | 6 | joined across conferences: dblp |
 | Maura Turolla | DATE 4, VLSI-SoC (IFIP VLSI) 2, ISFPGA 1 | 6 | joined across conferences: dblp |
 | Max Xu | NeurIPS (NIPS) 4, AI4Mat 1, TS4H 1, TSALM 1 | 6 | joined across conferences: dblp |
@@ -22177,6 +22247,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shaojie Xiang | DAC 1, ICCAD 1, ISFPGA 5 | 6 | joined across conferences: dblp |
 | Shaz Qadeer | IWLS 3, DAC 1, ICCAD 3 | 6 | joined across conferences: dblp, same name |
 | Shipeng Yu | CVPR 1, NeurIPS (NIPS) 5, ML4H 1 | 6 | joined across conferences: dblp |
+| Shirley Moore | SC (Supercomputing) 2, HPDC 1, Correctness 1, VHPC 1, PASA 1, PADS 1 | 6 | joined across conferences: dblp |
 | Shreya Saxena | NeurIPS (NIPS) 5, RoSMo 1, WiML 1 | 6 | joined across conferences: dblp |
 | Shusuke Yoshimoto | DATE 1, ASP-DAC 3, ISCAS 2, Emerging Memory Solutions 1 | 6 | joined across conferences: dblp |
 | Shuyan Zhou | NeurIPS (NIPS) 4, FMDM 1, SEA 1, ALOE 1 | 6 | joined across conferences: dblp |
@@ -22188,6 +22259,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sophia Han | NeurIPS (NIPS) 2, Efficient Reasoning 2, MATH-AI 3 | 6 | joined across conferences: dblp |
 | Stefan Frehse | IWSBP 1, DATE 2, ASP-DAC 1, ISMVL 1, DSD 2 | 6 | joined across conferences: dblp, same name |
 | Stephen C. Simms | SC (Supercomputing) 2, HPDC 1, CLADE 2, DIDC (DADC) 1, SOCP 1 | 6 | joined across conferences: dblp |
+| Sudip K. Seal | SC (Supercomputing) 1, AI4S (MLHPC) 1, IA3 1, NeurIPS (NIPS) 1, PADS 3 | 6 | joined across conferences: dblp |
 | Svitlana Vyetrenko | NeurIPS (NIPS) 1, DistShift 2, AI in Finance 1, OPT 1, SyntheticData4ML 1, TSALM 1 | 6 | joined across conferences: dblp |
 | Sébastien Gérard | DATE 1, SEAA 5, M-BED 1 | 6 | joined across conferences: dblp |
 | Sören Arlt | NeurIPS (NIPS) 1, Interpretable AI 1, ML4PS (DLPS) 4, AI4Science 1 | 6 | joined across conferences: dblp |
@@ -22211,6 +22283,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Toshihiro Hattori | DAC 3, ASP-DAC 3, ISCAS 1 | 6 | joined across conferences: dblp |
 | Toshiyuki Shibuya | DATE 1, DAC 1, ICCAD 2, ASP-DAC 3 | 6 | joined across conferences: dblp |
 | Tribhuvanesh Orekondy | CVPR 2, TCV 1, NeurIPS (NIPS) 1, D3S3 1, DL and Inverse Problems 1, ReALML 1 | 6 | joined across conferences: dblp |
+| Trilce Estrada | SC (Supercomputing) 4, EduHPC 1, PMBS 1, PADS 1 | 6 | joined across conferences: dblp |
 | Tzanio V. Kolev | SC (Supercomputing) 4, PMBS 2, ScalAH (ScalA) 1 | 6 | joined across conferences: dblp |
 | Valentin Puente | DSD 1, SC (Supercomputing) 1, ICS 5 | 6 | joined across conferences: dblp |
 | Vitus Benson | CVPR 1, EarthVision 1, NeurIPS (NIPS) 1, AI+HADR 2, Climate Change AI 2 | 6 | joined across conferences: dblp |
@@ -22229,6 +22302,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yao Liu | DATE 1, CVPR 1, NTIRE 1, NeurIPS (NIPS) 3, RL4RealLife 1 | 6 | joined across conferences: dblp, same name |
 | Yasaman Bahri | NeurIPS (NIPS) 4, ML4PS (DLPS) 2, SciForDL 1 | 6 | joined across conferences: dblp |
 | Yasser Dahou | CVPR 4, NeurIPS (NIPS) 2, Deep RL 1 | 6 | joined across conferences: dblp |
+| Yi-Min Wang | DAC 1, ISCAS 1, ACSOS (ICAC) 4, PADS 1 | 6 | joined across conferences: dblp |
 | Yixin Diao | ACSOS (ICAC) 2, Feedback Computing (FeBID) 3, IWQoS 2 | 6 | joined across conferences: dblp |
 | YooJung Choi | NeurIPS (NIPS) 5, OPT 1, SafeGenAI 1 | 6 | joined across conferences: dblp |
 | Yue Song | CVPR 2, NeurIPS (NIPS) 4, NeurReps 1 | 6 | joined across conferences: dblp |
@@ -22250,13 +22324,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abbas BanaiyanMofrad | DATE 2, DAC 2, ASP-DAC 1, ISCAS 1 | 6 | joined across conferences: dblp |
 | Abbavaram Gowtham Reddy | NeurIPS (NIPS) 1, AFM 1, CaLM 2, CML4Impact 1, NPGML 1 | 6 | joined across conferences: dblp |
 | Abdelrahman Eldesokey | CVPR 2, SAIAD 1, GCV 1, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
+| Abdelsalam Helal | SAC 4, PADS 2 | 6 | joined across conferences: dblp |
 | Abdul Bais | WiCV 1, Agriculture-Vision 3, DG-EBF 1, WiML 1 | 6 | joined across conferences: dblp |
 | Abdulmotaleb El Saddik | CVPR 3, ABAW 1, VAND 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Abe Davis | CVPR 4, Sight and Sound 1, CVFAD 1 | 6 | joined across conferences: dblp |
 | Abeer Matar A. Almalky | DATE 1, ICCAD 3, CVPR 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Abel Gonzalez-Garcia | CVPR 5, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Abelardo Pardo | DAC 3, ICCAD 3 | 6 | joined across conferences: dblp |
-| Abhay Puri | SAC 1, CVPR 1, NeurIPS (NIPS) 2, Lock-LLM 1, RBFM 1 | 6 | joined across conferences: dblp, initials |
 | Abhinav Dhall | CVPR 2, AMFG 1, DFW 1, ABAW 1, DGM4H 1 | 6 | joined across conferences: dblp |
 | Abhinav Java | CVPR 1, CVFAD 1, Efficient Reasoning 1, ML4PS (DLPS) 1, SEA 1, UniReps 1 | 6 | joined across conferences: dblp |
 | Abhisek Pan | DATE 1, DAC 1, SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1, MICRO (Microprogramming Workshop) 1 | 6 | joined across conferences: dblp |
@@ -22401,6 +22475,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Anders Jonsson | NeurIPS (NIPS) 5, GCRL 1 | 6 | joined across conferences: dblp |
 | Andong Deng | CVPR 4, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Andrea Pilzer | CVPR 4, GenRecon3D 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
+| Andrea Santoro | ICS 1, PADS 5 | 6 | joined across conferences: dblp |
 | Andrea Tacchetti | NeurIPS (NIPS) 4, FMDM 1, ALOE 1 | 6 | joined across conferences: dblp |
 | Andreas Dandalis | FPL 5, ISFPGA 1 | 6 | joined across conferences: dblp |
 | Andreas Grimmer | DATE 1, DAC 1, ASP-DAC 3, ISCAS 1 | 6 | joined across conferences: dblp |
@@ -22409,7 +22484,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas M. Lehrmann | CVPR 2, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
 | Andreas Møgelmose | PBVS (OTCBVS) 1, Automatic Traffic Surveillance 2, PVUW 1, USM3D 1, DriveX 1 | 6 | joined across conferences: dblp |
 | Andreas Pyttel | DATE 2, FPL 4 | 6 | joined across conferences: dblp |
-| Andreas Uhl | SAC 3, Biometrics 1, MMBIA 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Andreas Vlachos | NeurIPS (NIPS) 4, NPGML 1, AKBC 1 | 6 | joined across conferences: dblp |
 | Andres M Bran | AI4Mat 3, AI4Science 2, FM4Science 1 | 6 | joined across conferences: dblp |
 | Andres Munoz-Jaramillo | NeurIPS (NIPS) 1, ML4PS (DLPS) 4, AI4Science 1 | 6 | joined across conferences: dblp |
@@ -22524,6 +22598,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Aymeric Histace | DSD 4, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Ayush Jaiswal | CVPR 3, WMF 1, NeurIPS (NIPS) 1, Pre-registration 1 | 6 | joined across conferences: dblp |
 | Ayzaan Wahid | NeurIPS (NIPS) 1, Deep RL 1, FMDM 1, Robot Learning 3 | 6 | joined across conferences: dblp |
+| Azzedine Boukerche | IWQoS 1, PADS 5 | 6 | joined across conferences: dblp |
 | Baeseong Park | DAC 1, SC (Supercomputing) 1, CVPR 1, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Bahri Batuhan Bilecen | CVPR 1, EVW 1, NTIRE 2, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Baiang Li | NTIRE 5, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
@@ -22602,6 +22677,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bojian Wu | CVPR 4, Explainable AI 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Bolun Zheng | CVPR 4, NTIRE 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Bon Woong Ku | DAC 3, ICCAD 3 | 6 | joined across conferences: dblp |
+| Boon-Ping Gan | SAC 1, PADS 5 | 6 | joined across conferences: dblp |
 | Boris Knyazev | NeurIPS (NIPS) 3, OPT 1, AI4Mat 1, FL@FM (SpicyFL) 1 | 6 | joined across conferences: same name |
 | Boulbaba Ben Amor | CVPR 1, Diff-CVML 1, NeurIPS (NIPS) 1, AI Virtual Cells 3 | 6 | joined across conferences: dblp |
 | Bowen Chen | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
@@ -22727,6 +22803,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cheng Zhang | CVPR 2, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
 | Cheng Zhao | CVPR 5, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Cheng-Hao Tu | CVPR 2, CEFRL 1, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
+| Cheng-Hong Li | DATE 1, ICCAD 1, HPDC 3, PADS 1 | 6 | joined across conferences: dblp |
 | Cheng-Tsung Hwang | DAC 2, ICCAD 1, ASP-DAC 2, MICRO (Microprogramming Workshop) 1 | 6 | joined across conferences: dblp |
 | Chengfeng Zhao | CVPR 4, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Chenggang Chen | NeurIPS (NIPS) 1, NeuroAI 1, NeurReps 1, SSL-TP 2, UniReps 1 | 6 | joined across conferences: dblp |
@@ -22912,6 +22989,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David Grant | FPL 1, ISCAS 2, SC (Supercomputing) 1, ISAV 1, ISFPGA 1 | 6 | joined across conferences: dblp |
 | David J. Heeger | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | David Kanter | AI4S (MLHPC) 1, NeurIPS (NIPS) 5 | 6 | joined across conferences: dblp |
+| David Kotz | SC (Supercomputing) 1, HPDC 1, ACSOS (ICAC) 1, ICS 1, HASP 1, PADS 1 | 6 | joined across conferences: dblp |
 | David Kramer | DSD 1, SASO 1, ARCS (Architektur von Rechensystemen) 3, PASA 1 | 6 | joined across conferences: dblp |
 | David L. Page | CVPR 4, PBVS (OTCBVS) 1, POCV 1 | 6 | joined across conferences: dblp |
 | David Lewis | SAC 1, ACSOS (ICAC) 2, MUCS 3 | 6 | joined across conferences: dblp |
@@ -22995,7 +23073,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dingfu Zhou | CVPR 5, WAD 1 | 6 | joined across conferences: dblp |
 | Dingshuo Chen | NeurIPS (NIPS) 5, MLSB 1 | 6 | joined across conferences: dblp |
 | Dipam Goswami | CVPR 2, CLVision 1, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
-| Divyakant Agrawal | SAC 2, HPDC 2, ACSOS (ICAC) 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Divyanshu Kumar | LLM Evaluation 1, Red Teaming GenAI 1, Reliable ML 2, SafeGenAI 1, Pluralistic Alignment 1 | 6 | joined across conferences: dblp |
 | Dmitriy S. Vatolin | NTIRE 3, NeurIPS (NIPS) 2, Reliable ML 1 | 6 | joined across conferences: dblp |
 | Dmytro Petryk | DATE 1, DSD 2, DSD/SEAA WiP 1, NanoSec 1, RESCUE 1 | 6 | joined across conferences: dblp, same name |
@@ -23242,7 +23319,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gen Fujita | ASP-DAC 2, ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Gene Li | NeurIPS (NIPS) 4, Deep RL 1, OPT 1 | 6 | joined across conferences: dblp |
 | Geng Zhang | ISCAS 1, CVPR 1, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
-| Gengbin Zheng | SC (Supercomputing) 5, ROSS 1 | 6 | joined across conferences: dblp |
 | Geof H. Givens | CVPR 2, Biometrics 2, SACV 1, EEMCV 1 | 6 | joined across conferences: dblp |
 | Geoffrey Irving | NeurIPS (NIPS) 4, Biosecurity Safeguards 1, MATH-AI 1 | 6 | joined across conferences: dblp |
 | Geoffrey Sanders | SC (Supercomputing) 2, IA3 4 | 6 | joined across conferences: dblp |
@@ -23253,7 +23329,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | George Provelengios | FPL 2, DSD 3, ISFPGA 1 | 6 | joined across conferences: dblp |
 | George Vosselman | CVPR 3, MULA 2, PCV 1 | 6 | joined across conferences: dblp |
 | Georgios Theocharous | NeurIPS (NIPS) 4, Causal Sequential 1, Offline RL 1 | 6 | joined across conferences: dblp |
-| Georgios Theodoropoulos | SEAA 1, SAC 1, DDDAS 3, FMGALS 1 | 6 | joined across conferences: dblp |
 | Gerald Hempel | FPL 3, DSD 1, DSD/SEAA WiP 1, SCOPES 1 | 6 | joined across conferences: dblp, same name |
 | Gerald Schaefer | SAC 1, CVPR 4, MDDE 1 | 6 | joined across conferences: dblp |
 | Gerald Sommer | CVPR 5, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
@@ -23276,9 +23351,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gianluca Tempesti | FPL 2, ISCAS 2, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | Gianluigi Zanetti | MapReduce 3, VHPC 3 | 6 | joined across conferences: dblp |
 | Gianmarco Genalti | NeurIPS (NIPS) 4, Heavy Tails 1, ARLET 1 | 6 | joined across conferences: dblp |
+| Gianni Antichi | DAC 1, DSD 1, HPPN 2, IWQoS 1, PADS 1 | 6 | joined across conferences: dblp |
 | Gihun Lee | CVPR 1, NeurIPS (NIPS) 2, Instruction 1, FL@FM (SpicyFL) 2 | 6 | joined across conferences: dblp |
 | Gil Shurek | DATE 2, DAC 3, SDD 1 | 6 | joined across conferences: dblp |
-| Gilbert Hendry | DATE 2, ISCAS 1, SC (Supercomputing) 1, IA3 2 | 6 | joined across conferences: dblp |
 | Giorgos Kordopatis-Zilos | CVPR 3, WMF 1, L3D-IVU 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Giovanni Neglia | NeurIPS (NIPS) 4, FL-NeurIPS 1, PriML 1 | 6 | joined across conferences: dblp |
 | Giovanni de Felice | NeurIPS (NIPS) 4, AI4Mat 1, AI4Science 1 | 6 | joined across conferences: dblp |
@@ -23294,7 +23369,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gopal Sharma | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Gopala Anumanchipalli | CVPR 1, NeurIPS (NIPS) 4, LLM Evaluation 1 | 6 | joined across conferences: dblp |
 | Gopalakrishnan Srinivasan | DATE 3, DAC 1, CVPR 1, MICRO (Microprogramming Workshop) 1 | 6 | joined across conferences: dblp |
-| Gopinath Chennupati | SC (Supercomputing) 1, PMBS 1, ICS 1, NeurIPS (NIPS) 1, HITY 1, HiLL 1 | 6 | joined across conferences: dblp |
 | Govind Thattai | CVPR 3, NeurIPS (NIPS) 1, CtrlGen 1, TSRML 1 | 6 | joined across conferences: dblp |
 | Graham D. Finlayson | CVPR 4, NTIRE 2 | 6 | joined across conferences: dblp |
 | Graham M. Megson | FPL 3, DSD 3 | 6 | joined across conferences: dblp |
@@ -23503,6 +23577,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hiroshi Nakada | ASP-DAC 1, FPL 4, ISCAS 1 | 6 | joined across conferences: dblp |
 | Hiroshi Sasaki | ASP-DAC 3, HPGDMP 1, MICRO (Microprogramming Workshop) 1, dasCMP 1 | 6 | joined across conferences: dblp |
 | Hirotaka Ogawa | SC (Supercomputing) 4, VTDC 1, ICS 1 | 6 | joined across conferences: dblp |
+| Hirozumi Yamaguchi | IWQoS 3, PADS 3 | 6 | joined across conferences: dblp |
 | Hitoshi Murai | SC (Supercomputing) 1, Correctness 1, PAW-ATM (PAW) 2, WACCPD 1, ICS 1 | 6 | joined across conferences: dblp |
 | Ho Kei Cheng | CVPR 4, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Ho-Cheung Ng | FPL 3, ISFPGA 2, OLAF 1 | 6 | joined across conferences: dblp |
@@ -23944,7 +24019,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jonathan Lorraine | NeurIPS (NIPS) 4, FMDM 1, OTML 1 | 6 | joined across conferences: dblp |
 | Jonathan Mark Bull | SC (Supercomputing) 1, IA3 1, WHPCF 2, ICS 2 | 6 | joined across conferences: dblp |
 | Jonathan N. Lee | NeurIPS (NIPS) 5, GPSMDMS 1 | 6 | joined across conferences: dblp |
-| Jonathan Passerat-Palmbach | NeurIPS (NIPS) 1, MASEC 1, Med-NeurIPS 1, MLPH 1, NFFL 2 | 6 | joined across conferences: dblp |
 | Jonathan Uesato | CVPR 1, NeurIPS (NIPS) 4, MATH-AI 1 | 6 | joined across conferences: dblp |
 | Jong Taek Lee | SAC 1, CVPR 2, WAVP 1, Automatic Traffic Surveillance 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Jong-Ru Guo | FPL 3, ISFPGA 3 | 6 | joined across conferences: dblp |
@@ -24020,7 +24094,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jun Guo | DAC 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp, same name |
 | Jun Huang | DAC 2, ISCAS 1, CVPR 2, MUV 1 | 6 | joined across conferences: dblp, same name |
 | Jun Jiang | FPL 2, CVPR 1, CCD 1, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
-| Jun Li | ICCAD 1, IWQoS 5 | 6 | joined across conferences: dblp |
 | Jun Li | SC (Supercomputing) 2, IWQoS 4 | 6 | joined across conferences: dblp |
 | Jun Liu | DAC 2, NeurIPS (NIPS) 1, ISFPGA 1, IWQoS 2 | 6 | joined across conferences: dblp |
 | Jun Yao | ICCAD 1, CVPR 1, NeurIPS (NIPS) 1, IWQoS 3 | 6 | joined across conferences: dblp |
@@ -24305,7 +24378,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liang Li | CVPR 1, VOCVALC 1, Anti-UAV 1, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Liang Qiu | NeurIPS (NIPS) 3, MATHAI4ED 2, MATH-AI 1 | 6 | joined across conferences: dblp |
 | Liang Wu | ISCAS 2, REES 2, CVPR 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
-| Liang Xu | ISCAS 1, ICS 1, DDDAS 1, IMW 1, VISION 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp, same name |
 | Liangbin Xie | CVPR 2, NTIRE 2, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Liangyan Li | CVPR 1, NTIRE 5 | 6 | joined across conferences: dblp |
 | Liao Shen | CVPR 4, NTIRE 2 | 6 | joined across conferences: dblp |
@@ -24320,7 +24392,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lijie Wen | SAC 1, CVPR 2, NeurIPS (NIPS) 2, FM4Science 1 | 6 | joined across conferences: dblp, same name |
 | Lijuan Luo | DAC 2, ASP-DAC 3, ISCAS 1 | 6 | joined across conferences: dblp |
 | Lijun Jiang | DATE 1, ICCAD 3, ISCAS 1, SAC 1 | 6 | joined across conferences: dblp |
-| Lijun Li | CVPR 2, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
 | Lijun Sun | NeurIPS (NIPS) 5, GPSMDMS 1 | 6 | joined across conferences: dblp |
 | Lili Pan | CVPR 4, Anti-UAV 1, JRDB 1 | 6 | joined across conferences: dblp |
 | Limei Wang | NeurIPS (NIPS) 3, LLM Evaluation 1, NPGML 1, AI4Science 1 | 6 | joined across conferences: dblp |
@@ -24355,6 +24426,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liyan Xie | NeurIPS (NIPS) 5, DLDE 1 | 6 | joined across conferences: dblp |
 | Lizhang Chen | NeurIPS (NIPS) 5, OPT 1 | 6 | joined across conferences: dblp |
 | Lizhao You | NTIRE 1, IWQoS 5 | 6 | joined across conferences: dblp |
+| Llang-Gee Chen | ISCAS 5, PADS 1 | 6 | joined across conferences: same name |
 | Lluís Castrejón | CVPR 3, MAR 1, Compositional Learning 1, ICBINB 1 | 6 | joined across conferences: dblp |
 | Loic Matthey | CVPR 1, NeurIPS (NIPS) 4, SyntheticData4ML 1 | 6 | joined across conferences: dblp |
 | Loka Li | MAR 1, NeurIPS (NIPS) 4, CauScien 1 | 6 | joined across conferences: dblp, same name |
@@ -24386,6 +24458,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lucas Deutschmann | DATE 1, DAC 3, ICCAD 2 | 6 | joined across conferences: dblp |
 | Lucas Theis | CVPR 2, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
 | Lucian N. Vintan | DATE 1, DSD 3, SEAA 1, ARCS (Architektur von Rechensystemen) 1 | 6 | joined across conferences: dblp |
+| Luciano Bononi | DATE 3, DSD 1, PADS 2 | 6 | joined across conferences: dblp |
 | Lucio M Dery | CVPR 2, NeurIPS (NIPS) 1, ENLSP 1, FMDM 1, SSL-TP 1 | 6 | joined across conferences: dblp |
 | Ludovic Denoyer | CVPR 1, NeurIPS (NIPS) 3, Deep RL 2 | 6 | joined across conferences: dblp |
 | Luigi Nardi | NeurIPS (NIPS) 5, Meta-Learning 1 | 6 | joined across conferences: dblp |
@@ -24492,6 +24565,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin Jägersand | CVPR 2, EVW 1, MMBIA 1, WAD 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Martin Kampel | PBVS (OTCBVS) 1, ACVA 1, SISM 1, LPCV 1, OpenSUN3D 1, WiML 1 | 6 | joined across conferences: dblp |
 | Martin Omaña | DATE 4, DSD 1, MEDIAN 1 | 6 | joined across conferences: dblp |
+| Martin Quinson | HPDC 1, Correctness 2, EduHPC 1, PMBS 1, PADS 1 | 6 | joined across conferences: dblp |
 | Martin Szummer | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Martin Wistuba | CLVision 1, NeurIPS (NIPS) 4, DistShift 1 | 6 | joined across conferences: dblp |
 | Marzieh Tahaei | NeurIPS (NIPS) 1, ENLSP 5 | 6 | joined across conferences: dblp |
@@ -24536,7 +24610,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maurizio Drocco | DATE 1, SC (Supercomputing) 1, HPDC 1, CANOPIE-HPC 2, ICS 1 | 6 | joined across conferences: dblp |
 | Maurizio Gabbrielli | SAC 5, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Maurizio Giordano | SEAA 1, SAC 1, SOAR 1, ICS 2, CDW 1 | 6 | joined across conferences: dblp |
-| Mauro Caporuscio | SEAA 3, SAC 1, eCAS 2 | 6 | joined across conferences: dblp |
 | Maurício Breternitz Jr. | DAC 1, SC (Supercomputing) 2, ISFPGA 1, MICRO (Microprogramming Workshop) 2 | 6 | joined across conferences: dblp |
 | Max Vladymyrov | CVPR 2, NeurIPS (NIPS) 3, SafeGenAI 1 | 6 | joined across conferences: dblp |
 | Maxime Zanella | CVPR 2, MULA 2, Prompting in Vision 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
@@ -24626,6 +24699,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Minbeom Kim | ISCAS 2, NTIRE 1, NeurIPS (NIPS) 2, SafeGenAI 1 | 6 | joined across conferences: dblp |
 | Ming Gao | DATE 1, ASP-DAC 2, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Ming Ma | ACSOS (ICAC) 1, CVPR 1, NeurIPS (NIPS) 3, IWQoS 1 | 6 | joined across conferences: dblp |
+| Ming Sun | CVPR 2, NTIRE 2, CLIC 1, PADS 1 | 6 | joined across conferences: dblp |
 | Ming Xu | ISCAS 2, DeepVision 1, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Ming-Ter Kuo | DAC 3, ICCAD 1, ASP-DAC 1, ISCAS 1 | 6 | joined across conferences: dblp |
 | Mingdong Wu | CVPR 1, NeurIPS (NIPS) 5 | 6 | joined across conferences: dblp |
@@ -24969,7 +25043,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qi Zhu | CVPR 2, NTIRE 3, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Qian Chen | DATE 1, ISCAS 4, AI4Science 1 | 6 | joined across conferences: dblp, same name |
 | Qian Wang | CVPR 5, Gaze Meets ML 1 | 6 | joined across conferences: dblp |
-| Qian Zhang | ISCAS 1, CVPR 2, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Qianchuan Zhao | NeurIPS (NIPS) 3, IMOL 1, MATH-AI 2 | 6 | joined across conferences: dblp |
 | Qiang Huang | CVPR 1, NeurIPS (NIPS) 2, CauScien 1, GenAI in Finance 2 | 6 | joined across conferences: dblp, same name |
 | Qiang Meng | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
@@ -25046,7 +25119,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rajesh C. Panicker | FPL 1, ISCAS 5 | 6 | joined across conferences: dblp |
 | Rajiv Ratn Shah | NeurIPS (NIPS) 4, GAIED 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 6 | joined across conferences: dblp |
 | Rajshekhar Sunderraman | SAC 3, HPGP 1, WiCV 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
-| Raju Rangaswami | HPDC 1, ACSOS (ICAC) 4, AMLCS 1 | 6 | joined across conferences: dblp |
 | Ralph K. Cavin III | DAC 2, ISCAS 2, VLSI-SoC (IFIP VLSI) 1, CVPR 1 | 6 | joined across conferences: dblp |
 | Ramin Hojati | IWLS 2, DAC 4 | 6 | joined across conferences: initials |
 | Ramya Hebbalaguppe | CVPR 2, EVW 1, CVMI 1, CLVision 1, EvGenFM 1 | 6 | joined across conferences: dblp |
@@ -25313,6 +25385,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shaocong Ma | NeurIPS (NIPS) 5, ML4PS (DLPS) 1 | 6 | joined across conferences: dblp |
 | Shaojie Zhang | DAC 2, ASP-DAC 2, ISCAS 2 | 6 | joined across conferences: dblp |
 | Shaojing Fan | CVPR 5, PPMisDet 1 | 6 | joined across conferences: dblp |
+| Shaoliang Peng | IWQoS 3, PADS 3 | 6 | joined across conferences: dblp |
 | Shaolin Su | CVPR 3, NTIRE 2, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Shaoshuai Zhang | SC (Supercomputing) 1, HPDC 2, ScalAH (ScalA) 1, ICS 2 | 6 | joined across conferences: dblp |
 | Sharad Saxena | DATE 3, DAC 3 | 6 | joined across conferences: dblp |
@@ -25525,7 +25598,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Subhabrata Majumdar | NeurIPS (NIPS) 3, ML Safety 1, TSRML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 6 | joined across conferences: dblp |
 | Subho S. Banerjee | FPL 1, SC (Supercomputing) 1, DIDC (DADC) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 1, CWIDCA (CWWMCA) 1 | 6 | joined across conferences: dblp, initials |
 | Subramanian K. Iyer | IWLS 5, DAC 1 | 6 | joined across conferences: checked |
-| Sudheer Chunduri | SC (Supercomputing) 3, ROSS 1, PMBS 2 | 6 | joined across conferences: dblp |
 | Sudipta Chattopadhyay | DATE 1, DAC 1, ASP-DAC 1, DSD 1, SAC 1, SCOPES 1 | 6 | joined across conferences: dblp |
 | Sudipta Kundu | IWLS 1, ARITH 1, DATE 1, DAC 1, ICCAD 1, ASP-DAC 1 | 6 | joined across conferences: dblp, same name |
 | Sudong Wang | CVPR 2, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
@@ -25806,7 +25878,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vivek B. S. | CVPR 2, CV-COPS 1, TCV 2, PHAROS (DEF-AI-MIA) 1 | 6 | joined across conferences: dblp |
 | Vivek Pradeep | CVPR 2, CVAVI 1, NTIRE 2, Joint Detection, Tracking and Prediction 1 | 6 | joined across conferences: dblp |
 | Vladimir Podolskiy | ACSOS (ICAC) 2, SeAC (MRT-SeAC) 1, SASO 2, HotCloudPerf 1 | 6 | joined across conferences: dblp |
-| Vladimir Vlassov | SAC 1, HPDC 1, ACSOS (ICAC) 1, SASO 1, SELFMAN 2 | 6 | joined across conferences: dblp |
 | Vladimir Yugay | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
 | Volkan Esen | DATE 4, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
 | W. James MacLean | ISCAS 1, CVPR 1, EVW 3, ANM 1 | 6 | joined across conferences: dblp |
@@ -26070,7 +26141,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xinyu Lin | CVPR 2, NeurIPS (NIPS) 2, ML Safety 1, SVRHM 1 | 6 | joined across conferences: dblp |
 | Xinyu Liu | CVPR 4, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Xinyu Tian | ISCAS 1, CVPR 4, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
-| Xiongxiao Xu | NeurIPS (NIPS) 1, Lock-LLM 1, SafeGenAI 2, TSRML 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 6 | joined across conferences: dblp |
 | Xiulian Peng | ISCAS 3, CVPR 2, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Xiuping Cui | DATE 3, DAC 1, ICCAD 2 | 6 | joined across conferences: dblp |
 | Xiuye Gu | CVPR 5, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
@@ -26138,7 +26208,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yang Du | DAC 4, ICCAD 1, ASP-DAC 1 | 6 | joined across conferences: dblp |
 | Yang Liu | ISCAS 3, CVPR 1, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
 | Yang Liu | CVPR 4, NeurIPS (NIPS) 2 | 6 | joined across conferences: dblp |
-| Yang Lu | ISCAS 1, CVPR 1, NTIRE 1, MAI 1, NeurIPS (NIPS) 1, ML4Eng 1 | 6 | joined across conferences: dblp |
 | Yang Shen | CVPR 1, NeurIPS (NIPS) 3, MLSB 2 | 6 | joined across conferences: dblp |
 | Yang Song | CVPR 1, NeurIPS (NIPS) 3, GLFrontiers 1, ML4PS (DLPS) 1 | 6 | joined across conferences: dblp |
 | Yang Tang | CVPR 1, MDEC 1, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
@@ -26186,6 +26255,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yazhe Niu | CVPR 1, NeurIPS (NIPS) 4, AI4Music 1 | 6 | joined across conferences: dblp |
 | Ye Li | DAC 1, ISCAS 2, CVPR 2, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Ye Wang | NeurIPS (NIPS) 3, AI4Music 1, ATTRIB 1, SafeGenAI 1 | 6 | joined across conferences: dblp |
+| Ye Zhang | ISCAS 1, CVPR 4, PADS 1 | 6 | joined across conferences: dblp |
 | Yean-Yow Hwang | DAC 2, ICCAD 1, ISFPGA 3 | 6 | joined across conferences: dblp |
 | Yeming Wen | NeurIPS (NIPS) 2, Bayesian Deep Learning 1, Instruction 1, MATH-AI 1, WANT 1 | 6 | joined across conferences: dblp |
 | Yen-Hsiang Chen | ISCAS 5, VLSI-SoC (IFIP VLSI) 1 | 6 | joined across conferences: dblp |
@@ -26609,6 +26679,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhilong Zhang | CVPR 1, NeurIPS (NIPS) 4, EWM 1 | 6 | joined across conferences: dblp |
 | Zhimin Tang | DATE 1, DAC 1, HPDC 2, NTIRE 1, CLIC 1 | 6 | joined across conferences: dblp |
 | Zhipeng Wang | ISCAS 1, CVPR 2, NeurIPS (NIPS) 1, Efficient Reasoning 1, SPIGM 1 | 6 | joined across conferences: dblp |
+| Zhiqi Shen | CVPR 2, NeurIPS (NIPS) 3, PADS 1 | 6 | joined across conferences: dblp |
 | Zhiqi Zhang | CVPR 3, MSF 1, AI4RWC 1, NeurIPS (NIPS) 1 | 6 | joined across conferences: dblp |
 | Zhiqiang Li | DAC 1, ISCAS 2, NeurIPS (NIPS) 2, IWQoS 1 | 6 | joined across conferences: dblp |
 | Zhiqiang Zhao | DATE 1, DAC 2, ICCAD 3 | 6 | joined across conferences: dblp |
@@ -26619,6 +26690,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhiwei Xu | HPDC 1, ISFPGA 1, MICRO (Microprogramming Workshop) 4 | 6 | joined across conferences: dblp |
 | Zhiyong Feng | DAC 1, CVPR 2, NeurIPS (NIPS) 2, MICRO (Microprogramming Workshop) 1 | 6 | joined across conferences: dblp |
 | Zhiyong Lu | CVPR 3, NeurIPS (NIPS) 3 | 6 | joined across conferences: dblp |
+| Zhiyu Huang | CVPR 1, NeurIPS (NIPS) 4, PADS 1 | 6 | joined across conferences: dblp |
 | Zhiyu Pan | CVPR 4, NTIRE 2 | 6 | joined across conferences: dblp |
 | Zhiyu Zhao | CVPR 2, NeurIPS (NIPS) 4 | 6 | joined across conferences: dblp |
 | Zhiyuan Huang | CVPR 3, NeurIPS (NIPS) 2, OWA 1 | 6 | joined across conferences: dblp |
@@ -26730,6 +26802,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jessica Forde | NeurIPS (NIPS) 5, ML Retrospectives 2, PERLS 1, ICBINB 2 | 5 | joined across conferences: dblp |
 | Jörg Liebeherr | HPDC 4, IWQoS 6 | 5 | joined across conferences: dblp |
 | Marta Skreta | NeurIPS (NIPS) 3, ML4H 2, AI4Mat 4, Climate Change AI 1 | 5 | joined across conferences: dblp |
+| Ravi Nair | DAC 1, ICCAD 1, MICRO (Microprogramming Workshop) 3, WoNDP 4, PADS 1 | 5 | joined across conferences: dblp |
 | Roshan Rao | MULA 1, NeurIPS (NIPS) 2, MLSB 7 | 5 | joined across conferences: dblp |
 | Rumi Chunara | CV4GC 1, TCV 1, Efficient Reasoning 1, MLPH 4, RegML 1, ResponsibleFM 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 5 | joined across conferences: dblp |
 | Yixin Wang | CVPR 1, NeurIPS (NIPS) 2, CaLM 1, GenAI4Health 1, Your Model is Wrong 1, LMRL 3, Pluralistic Alignment 1 | 5 | joined across conferences: dblp, same name |
@@ -26768,6 +26841,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Laura Ruis | NeurIPS (NIPS) 3, CogInterp 1, LaReL 1, MINT 1, SoLaR 2 | 5 | joined across conferences: dblp |
 | Masha Itkina | NeurIPS (NIPS) 4, Robot Learning 3, WiML 1 | 5 | joined across conferences: dblp |
 | Massimiliano Di Ventra | IWLS 1, DATE 3, ISCAS 3, NanoSec 1 | 5 | joined across conferences: dblp, same name |
+| Michael Muller | ARITH 1, NeurIPS (NIPS) 4, HCAI 2, PADS 1 | 5 | joined across conferences: same name |
 | Márk Jelasity | SASO 6, SELFMAN 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Pascal Lamblin | NeurIPS (NIPS) 4, Differentiable Programming 3, SafeGenAI 1 | 5 | joined across conferences: dblp |
 | Rein Houthooft | NeurIPS (NIPS) 6, Deep RL 2 | 5 | joined across conferences: dblp |
@@ -26793,6 +26867,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andrea Madotto | NeurIPS (NIPS) 5, AI4Mat 1, ViGIL 1 | 5 | joined across conferences: dblp |
 | Andreas Mauthe | SEAA 4, SAC 2, IWQoS 1 | 5 | joined across conferences: dblp |
 | Antoine Cully | NeurIPS (NIPS) 1, Deep RL 1, IMOL 1, ALOE 4 | 5 | joined across conferences: dblp |
+| Anwar Walid | Deep RL 1, QTNML 4, IWQoS 1, PADS 1 | 5 | joined across conferences: dblp |
 | Asser N. Tantawi | DAC 1, ACSOS (ICAC) 6 | 5 | joined across conferences: dblp |
 | Augustus Odena | CVPR 1, NeurIPS (NIPS) 3, CAP 3 | 5 | joined across conferences: dblp |
 | Azade Nova | ICCAD 1, NeurIPS (NIPS) 3, MATH-AI 1, ML for Systems 2 | 5 | joined across conferences: dblp |
@@ -26801,6 +26876,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Beyza Ermis | CLVision 1, NeurIPS (NIPS) 3, LLM Evaluation 1, SafeGenAI 1, Continual FoMo 1 | 5 | joined across conferences: dblp |
 | Bianca Zadrozny | NeurIPS (NIPS) 2, Climate Change AI 3, LatinX in AI 1, WiML 1 | 5 | joined across conferences: dblp |
 | Brandyn White | CVPR 1, CVAVI 1, NeurIPS (NIPS) 2, Offline RL 1, ML4AD (MLITS) 2 | 5 | joined across conferences: dblp |
+| Caitlin Ross | SC (Supercomputing) 2, ISAV 1, PMBS 1, PADS 3 | 5 | joined across conferences: dblp |
 | Charles Mackin | DATE 2, DAC 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Chejian Xu | CVPR 1, NeurIPS (NIPS) 5, Web3 ML 1 | 5 | joined across conferences: dblp |
 | Cheng-Zhi Anna Huang | NeurIPS (NIPS) 3, AI4Music 1, CtrlGen 1, ENLSP 1, ML4CD 1 | 5 | joined across conferences: dblp |
@@ -26850,13 +26926,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matthew French | DATE 1, ASP-DAC 1, FPL 1, ISFPGA 2, SCCM 2 | 5 | joined across conferences: dblp |
 | Matthew Johnson-Roberson | CVPR 1, LFNAT (Light Fields) 1, NeurIPS (NIPS) 1, AFM 1, Language Gamification 1, ML4AD (MLITS) 1, Robot Learning 1 | 5 | joined across conferences: dblp |
 | Max Doblas | DSD 1, ICS 1, Arch4Health 1, MICRO (Microprogramming Workshop) 2, DOSSA 1, CARRV 1 | 5 | joined across conferences: dblp |
-| Michael Muller | ARITH 1, NeurIPS (NIPS) 4, HCAI 2 | 5 | joined across conferences: same name |
 | Michael Zink | SEAA 3, INDIS 1, DDDAS 1, IWQoS 2 | 5 | joined across conferences: dblp |
 | Miles Cranmer | NeurIPS (NIPS) 4, ML4PS (DLPS) 1, AI4Science 2 | 5 | joined across conferences: same name |
 | Mohammad Lotfollahi | NeurIPS (NIPS) 5, AIDrugX 1, LMRL 1 | 5 | joined across conferences: dblp |
 | Mohammad Reza Mousavi | DATE 2, SAC 5 | 5 | joined across conferences: dblp |
 | Nan Wu | DAC 3, ICCAD 2, ISCAS 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp, same name |
 | Nathan Kitchen | IWLS 5, DAC 1, ICCAD 1 | 5 | joined across conferences: dblp, same name |
+| Neil McGlohon | PMBS 1, PADS 6 | 5 | joined across conferences: dblp |
 | Nikhilesh Singh | DATE 4, DAC 2, ICCAD 1 | 5 | joined across conferences: dblp, same name |
 | Ognjen Glamocanin | DATE 4, ISFPGA 1, SCCM 1, CARRV 1 | 5 | joined across conferences: dblp |
 | Oliver Pell | ARITH 1, FPL 5, DSD 1 | 5 | joined across conferences: dblp |
@@ -26887,6 +26963,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sourav Chakraborty | SC (Supercomputing) 5, IPDRM 2 | 5 | joined across conferences: dblp |
 | Steven J. Beaty | CLHS 1, MICRO (Microprogramming Workshop) 6 | 5 | joined across conferences: dblp |
 | Stone Tao | NeurIPS (NIPS) 5, Deep RL 2 | 5 | joined across conferences: dblp |
+| Toyotaro Suzumura | SC (Supercomputing) 3, HPDC 1, HPGP 1, MLNCP 1, PADS 1 | 5 | joined across conferences: dblp |
 | Tushar M. Athawale | SC (Supercomputing) 5, EPSOUQ-HPC 1, QCCC 1 | 5 | joined across conferences: dblp |
 | Utz-Uwe Haus | FPL 1, SC (Supercomputing) 1, REX-IO 2, SuperCompCloud 1, WOCC 1, ISFPGA 1 | 5 | joined across conferences: dblp |
 | Vidhya Navalpakkam | CVPR 2, NeurIPS (NIPS) 3, All Things Attention 1, Gaze Meets ML 1 | 5 | joined across conferences: dblp |
@@ -26897,8 +26974,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yawen Duan | CVPR 1, Deep RL 2, ML Safety 2, SoLaR 2 | 5 | joined across conferences: dblp |
 | Yi R. (May) Fung | NeurIPS (NIPS) 5, SEA 2 | 5 | joined across conferences: dblp |
 | Zhen Xu | SAC 1, CVPR 1, NeurIPS (NIPS) 1, New in ML 2, IWQoS 2 | 5 | joined across conferences: dblp, same name |
-| Abdel-Hameed A. Badawy | SC (Supercomputing) 2, PMBS 1, ICS 2, NoCArc 1 | 5 | joined across conferences: dblp |
-| Abhishek Gupta | SC (Supercomputing) 2, HPDC 1, VTDC 1, ROSS 1, Offline RL 1 | 5 | joined across conferences: dblp |
 | Adeel Razi | NeurIPS (NIPS) 1, InfoCog 1, NeuroAI 1, NeurReps 1, GenBio 1, ReALML 1 | 5 | joined across conferences: dblp |
 | Adithyavairavan Murali | CVPR 3, NeurIPS (NIPS) 2, FMDM 1 | 5 | joined across conferences: dblp |
 | Adrian M. Caulfield | FPL 1, SC (Supercomputing) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 3 | 5 | joined across conferences: dblp |
@@ -26928,6 +27003,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Annapaola Marconi | SEAA 1, SAC 1, eCAS 1, SASO 2, FoCAS 1 | 5 | joined across conferences: dblp |
 | Anne-Marie Fouilliart | DATE 2, FPL 1, DSD 3 | 5 | joined across conferences: dblp |
 | Antoine Moulin | NeurIPS (NIPS) 4, CRL 1, ARLET 1 | 5 | joined across conferences: dblp |
+| Anurag Kumar | IWQoS 3, PADS 3 | 5 | joined across conferences: dblp |
 | Anwesha Das | SC (Supercomputing) 2, HPDC 1, ACSOS (ICAC) 3 | 5 | joined across conferences: dblp |
 | Ao Zhang | ISCAS 1, CVPR 1, NeurIPS (NIPS) 2, IWQoS 2 | 5 | joined across conferences: dblp |
 | Arinbjörn Kolbeinsson | DGM4H 1, DiffGeo4DL 1, GenAI4Health 2, MLPH 1, Red Teaming GenAI 1 | 5 | joined across conferences: dblp |
@@ -26941,6 +27017,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bahjat Kawar | CVPR 2, NeurIPS (NIPS) 2, Diffusion Models 1, Score-Based Methods 1 | 5 | joined across conferences: dblp |
 | Bailey Miller | DATE 1, DAC 1, ASP-DAC 1, CVPR 2, ISFPGA 1 | 5 | joined across conferences: dblp |
 | Bartolomeo Stellato | NeurIPS (NIPS) 4, ScaleOpt 1, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
+| Benno J. Overeinder | SAC 3, ACSOS (ICAC) 2, PADS 1 | 5 | joined across conferences: dblp |
+| Bernard Pottier | IWLS 1, FPL 3, DSD 1, PADS 1 | 5 | joined across conferences: dblp, same name |
 | Beverly A. Sanders | SAC 1, SC (Supercomputing) 1, SE-HPCCSE 1, WOLFHPC 1, ICS 2 | 5 | joined across conferences: dblp |
 | Blaise Agüera y Arcas | NeurIPS (NIPS) 5, AMHN 1 | 5 | joined across conferences: dblp |
 | Brannon Batson | DAC 1, SC (Supercomputing) 5 | 5 | joined across conferences: dblp |
@@ -26963,6 +27041,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cong Wang | SC (Supercomputing) 1, ROSS 1, WORKS 1, INDIS 3 | 5 | joined across conferences: dblp |
 | Connor Scully-Allison | SC (Supercomputing) 1, HPDC 2, PERMAVOST 2, ProTools (ESPT, VPA) 1 | 5 | joined across conferences: dblp |
 | Cristiano Malossi | DATE 1, SC (Supercomputing) 1, AxC 1, eLVM 1, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
+| D. K. Arvind | DAC 1, DSD 3, PADS 2 | 5 | joined across conferences: dblp |
 | Dan Lu | SC (Supercomputing) 5, AI4S (MLHPC) 1 | 5 | joined across conferences: dblp |
 | Daniel Polani | NeurIPS (NIPS) 2, InfoCog 1, NeurReps 2, ARLET 1 | 5 | joined across conferences: dblp |
 | Daniele Bortolotti | DATE 5, DSD 1 | 5 | joined across conferences: dblp |
@@ -26982,6 +27061,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Elise van der Pol | NeurIPS (NIPS) 4, EcoRL 1, WiML 1 | 5 | joined across conferences: dblp |
 | Elizaveta Semenova | NeurIPS (NIPS) 3, GPSMDMS 1, LLM Evaluation 1, FPI 1 | 5 | joined across conferences: dblp |
 | Eloy Geenjaar | DGM4H 1, Med-NeurIPS 4, UniReps 1 | 5 | joined across conferences: dblp |
+| Emiliano Casalicchio | SOSeMC 1, SPS 3, AMLCS 1, PADS 1 | 5 | joined across conferences: dblp |
 | Emmanuel Simeu | DATE 1, DAC 1, VLSI-SoC (IFIP VLSI) 4 | 5 | joined across conferences: dblp |
 | Emmett Witchel | ACSOS (ICAC) 3, MICRO (Microprogramming Workshop) 3 | 5 | joined across conferences: dblp |
 | Ephrem Wu | DAC 1, FPL 3, ISFPGA 2 | 5 | joined across conferences: dblp |
@@ -26991,6 +27071,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Erol Gelenbe | DATE 1, ACSOS (ICAC) 2, SASO 2, SCW 1 | 5 | joined across conferences: dblp |
 | Estela Suarez | SC (Supercomputing) 2, PMBS 1, FutureHPC 1, ARCS (Architektur von Rechensystemen) 2 | 5 | joined across conferences: dblp |
 | Eugene Bagdasarian | NeurIPS (NIPS) 4, BUGS 1, SEA 1 | 5 | joined across conferences: dblp |
+| Ezio Bartocci | DATE 1, DAC 2, SASO 1, NeurIPS (NIPS) 1, PADS 1 | 5 | joined across conferences: dblp |
 | Fabian Falck | NeurIPS (NIPS) 3, ML4H 3 | 5 | joined across conferences: dblp |
 | Fabien Baradel | CVPR 4, RHOBIN 1, HuMoGen 1 | 5 | joined across conferences: dblp |
 | Fabio Kon | SEAA 1, SAC 3, SC (Supercomputing) 1, HPDC 1 | 5 | joined across conferences: dblp |
@@ -27012,8 +27093,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guido Nolte | NeurIPS (NIPS) 3, Causality 2008 2, MLINI 1 | 5 | joined across conferences: dblp |
 | Guoli Song | SC (Supercomputing) 1, CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Hajar Falahati | DAC 1, MICRO (Microprogramming Workshop) 3, SPICE 2 | 5 | joined across conferences: dblp |
+| Haklin Kimm | SAC 5, PADS 1 | 5 | joined across conferences: dblp |
 | Hamsa Bastani | NeurIPS (NIPS) 2, Consequential Decisions 1, WHMD 1, DMML 1, RL4RealLife 1 | 5 | joined across conferences: dblp |
-| Hans-Joachim Bungartz | SC (Supercomputing) 2, ScalAH (ScalA) 1, WHPCF 1, WOLFHPC 1, ML4PS (DLPS) 1 | 5 | joined across conferences: dblp |
 | Haoyue Bai | CVPR 2, NeurIPS (NIPS) 1, ResponsibleFM 1, MATH-AI 2 | 5 | joined across conferences: dblp, same name |
 | Harald Köstler | SC (Supercomputing) 4, WOLFHPC 2 | 5 | joined across conferences: dblp |
 | Harlin Lee | ICS 1, AI4Science 1, Queer in AI 1, TS4H 2, WiML 1 | 5 | joined across conferences: dblp |
@@ -27063,7 +27144,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Julien Langou | SC (Supercomputing) 5, Correctness 1 | 5 | joined across conferences: dblp |
 | Jun Yi | ISCAS 3, SC (Supercomputing) 1, NDM 1, AI4Mat 1 | 5 | joined across conferences: dblp |
 | Junwen Bai | NeurIPS (NIPS) 2, DGMs Applications 1, SAS 1, AI4Science 1, Climate Change AI 1 | 5 | joined across conferences: dblp |
-| Jörn W. Janneck | DATE 1, ISCAS 3, SCOPES 1, ISFPGA 1 | 5 | joined across conferences: dblp, initials |
 | Kai Zhang | DATE 1, NeurIPS (NIPS) 3, DGMs Applications 1, MTI-LLM 1 | 5 | joined across conferences: same name |
 | Kam-Fai Wong | SAC 2, NeurIPS (NIPS) 2, LAW 1, MINT 1 | 5 | joined across conferences: dblp |
 | Karen Livescu | CVPR 1, Sight and Sound 1, NeurIPS (NIPS) 1, ENLSP 1, OPT 1, SAS 1 | 5 | joined across conferences: dblp |
@@ -27122,6 +27202,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mingqi Yuan | CVPR 2, NeurIPS (NIPS) 2, Deep RL 1, EWM 1 | 5 | joined across conferences: dblp |
 | Misha Mahowald | ISCAS 2, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Mohammed AlQuraishi | SC (Supercomputing) 1, NeurIPS (NIPS) 1, MLSB 2, AI4Science 1, TSALM 1 | 5 | joined across conferences: dblp, same name |
+| Moo-Kyoung Chung | DATE 1, DAC 1, ISCAS 2, DOSSA 1, PADS 1 | 5 | joined across conferences: dblp |
 | Muchao Ye | CVPR 2, AdvML (Art of Robustness) 1, NeurIPS (NIPS) 2, Reliable ML 1 | 5 | joined across conferences: dblp |
 | Murray Shanahan | NeurIPS (NIPS) 5, Deep RL 1 | 5 | joined across conferences: dblp |
 | Naga K. Govindaraju | SC (Supercomputing) 5, ICS 1 | 5 | joined across conferences: dblp |
@@ -27137,7 +27218,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nyalleng Moorosi | NeurIPS (NIPS) 2, Broader Impacts 1, CompSust 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1, WiML 1 | 5 | joined across conferences: dblp |
 | Olivia Watkins | NeurIPS (NIPS) 3, Deep RL 1, Instruction 1, R0-FoMo 1 | 5 | joined across conferences: dblp |
 | Olivier Beaumont | DSD 1, SC (Supercomputing) 1, HPDC 1, NeurIPS (NIPS) 2, WANT 1 | 5 | joined across conferences: dblp |
+| Olivier Michel | SCW 4, PADS 2 | 5 | joined across conferences: dblp |
 | Partha P. Pal | ACSOS (ICAC) 1, SPS 1, eCAS 1, SASO 1, AHANS 2 | 5 | joined across conferences: dblp |
+| Patrick Lange | HEGM 1, PADS 5 | 5 | joined across conferences: dblp |
 | Patrick Reynaert | DATE 1, ICCAD 1, ISCAS 3, EduHPC 1 | 5 | joined across conferences: dblp, initials |
 | Paul Vernaza | CVPR 5, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Paul Vicol | CVPR 3, NeurIPS (NIPS) 2, AFM 1 | 5 | joined across conferences: dblp |
@@ -27153,6 +27236,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Piotr Mirowski | NeurIPS (NIPS) 1, ML4CD 3, SVRHM 2 | 5 | joined across conferences: dblp |
 | Prakash Panangaden | NeurIPS (NIPS) 5, AIPLANS 1 | 5 | joined across conferences: dblp |
 | Puneet Singla | DDDAS 5, VOCVALC 1 | 5 | joined across conferences: same name |
+| Péter Kacsuk | SEAA 1, WORKS 4, PADS 1 | 5 | joined across conferences: dblp |
 | Qazi Arbab Ahmed | DATE 1, DSD 1, VLSI-SoC (IFIP VLSI) 1, Muslims in ML 1, ARCS (Architektur von Rechensystemen) 2 | 5 | joined across conferences: dblp |
 | Qineng Wang | NeurIPS (NIPS) 4, LAW 2 | 5 | joined across conferences: dblp |
 | Qiong Luo | SAC 1, SC (Supercomputing) 2, CVPR 1, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
@@ -27184,7 +27268,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sheng Wang | ISCAS 1, NeurIPS (NIPS) 3, AIM-FM 1, Efficient Reasoning 1 | 5 | joined across conferences: dblp, same name |
 | Shenyuan Gao | CVPR 3, NeurIPS (NIPS) 2, EWM 1 | 5 | joined across conferences: dblp |
 | Shinji Shimojo | SAC 3, SC (Supercomputing) 1, NDM 1, IWQoS 1 | 5 | joined across conferences: dblp |
-| Shirley Moore | SC (Supercomputing) 2, HPDC 1, Correctness 1, VHPC 1, PASA 1 | 5 | joined across conferences: dblp |
 | Shoumeng Yan | DAC 2, MICRO (Microprogramming Workshop) 3, HASP 1 | 5 | joined across conferences: dblp |
 | Shresth Verma | NeurIPS (NIPS) 1, GenAI4Health 1, LaReL 1, Reliable ML 1, SoLaR 1, TSRML 1 | 5 | joined across conferences: dblp |
 | Shrikanth Narayanan | SAIAD 1, FedVision 1, PHAROS (DEF-AI-MIA) 1, NeurIPS (NIPS) 1, GenAI4Health 1, ML for Audio 1 | 5 | joined across conferences: dblp |
@@ -27217,7 +27300,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Timo Sandmann | DATE 2, DSD 4 | 5 | joined across conferences: dblp |
 | Tinglue Wang | DAC 4, MICRO (Microprogramming Workshop) 1, Euro-RV 1 | 5 | joined across conferences: dblp |
 | Tomás Mikolov | NeurIPS (NIPS) 5, AKBC 1 | 5 | joined across conferences: dblp |
-| Trilce Estrada | SC (Supercomputing) 4, EduHPC 1, PMBS 1 | 5 | joined across conferences: dblp |
 | Trisha Mittal | CVPR 3, CV4Edu 1, NeurIPS (NIPS) 1, WiML 1 | 5 | joined across conferences: dblp |
 | Tsung-Yen Yang | NeurIPS (NIPS) 3, AFM 1, Language Gamification 1, ALOE 1 | 5 | joined across conferences: dblp |
 | Tyler David Sheaves | DAC 4, ICCAD 1, FPL 1 | 5 | joined across conferences: dblp, same name |
@@ -27243,7 +27325,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yangfeng Ji | NeurIPS (NIPS) 2, SoLaR 1, TSRML 1, WiML 2 | 5 | joined across conferences: dblp |
 | Yangjun Ruan | NeurIPS (NIPS) 3, DistShift 1, FMDM 1, LLM Evaluation 1 | 5 | joined across conferences: dblp |
 | Yao Qin | ISCAS 3, NeurIPS (NIPS) 1, AIM-FM 1, GenProCC 1 | 5 | joined across conferences: dblp, same name |
-| Yi-Min Wang | DAC 1, ISCAS 1, ACSOS (ICAC) 4 | 5 | joined across conferences: dblp |
 | Yilun Zhao | CVPR 1, NeurIPS (NIPS) 3, BUGS 1, ResponsibleFM 1 | 5 | joined across conferences: dblp |
 | Ying Li | DAC 1, NeurIPS (NIPS) 4, SEA 1 | 5 | joined across conferences: same name |
 | Yingchen Xu | NeurIPS (NIPS) 3, FMDM 1, OWA 1, ALOE 1 | 5 | joined across conferences: dblp |
@@ -27288,6 +27369,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abdullah Hamdi | CVPR 2, CVsports 2, R0-FoMo 1 | 5 | joined across conferences: dblp |
 | Abdullah M. Zyarah | ISCAS 4, ECV 1 | 5 | joined across conferences: dblp |
 | Abel A. Reyes Angulo | PBVS (OTCBVS) 3, LXCV 1, AI4Space 1 | 5 | joined across conferences: dblp |
+| Abhay Puri | CVPR 1, NeurIPS (NIPS) 2, Lock-LLM 1, RBFM 1 | 5 | joined across conferences: dblp |
 | Abhijit Bendale | CVPR 2, Biometrics 3 | 5 | joined across conferences: dblp |
 | Abhijit Davare | DATE 1, DAC 3, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Abhijit K. Deb | DATE 3, DAC 1, ERMAVSS 1 | 5 | joined across conferences: dblp |
@@ -27516,6 +27598,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Radler | Deep RL 1, FMDM 1, LaReL 1, MemARI 1, AI4Science 1 | 5 | joined across conferences: dblp |
 | Andreas Sailer | DATE 2, FPL 1, FORMUS3IC 2 | 5 | joined across conferences: dblp |
 | Andreas Stathopoulos | SC (Supercomputing) 1, HPDC 2, ICS 2 | 5 | joined across conferences: dblp |
+| Andreas Terzis | SAC 1, NeurIPS (NIPS) 2, IWQoS 1, PADS 1 | 5 | joined across conferences: dblp |
 | Andreas Wortmann | DATE 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Andrei Dmitrenko | NeurIPS (NIPS) 3, AI4Mat 2 | 5 | joined across conferences: dblp |
 | Andrei Hagiescu | DAC 2, SC (Supercomputing) 2, ISFPGA 1 | 5 | joined across conferences: dblp |
@@ -27532,6 +27615,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andrew Hunter | SAC 1, CVPR 1, EVW 3 | 5 | joined across conferences: dblp |
 | Andrew R. Willis | CVPR 1, PBVS (OTCBVS) 1, ACVA 3 | 5 | joined across conferences: dblp |
 | Andrew Rau-Chaplin | SAC 2, FlexScience (ScienceCloud) 1, WHPCF 2 | 5 | joined across conferences: dblp |
+| Andrew Stephen McGough | SC (Supercomputing) 1, WORKS 1, CVPR 1, NAS 1, PADS 1 | 5 | joined across conferences: dblp |
 | Andrew W. Senior | CVPR 1, NeurIPS (NIPS) 3, MLSB 1 | 5 | joined across conferences: dblp |
 | Andrew Westbury | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Andrey Kuzmin | ECV 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
@@ -27861,7 +27945,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bruno Michel | DATE 4, ICCAD 1 | 5 | joined across conferences: dblp |
 | Bryan L. Jackson | ISCAS 2, SC (Supercomputing) 3 | 5 | joined across conferences: dblp |
 | Bryan McCann | NeurIPS (NIPS) 3, Broader Impacts 1, MLSB 1 | 5 | joined across conferences: dblp |
-| Bu-Sung Lee | ISCAS 1, SAC 1, HPDC 1, CLADE 1, ICS 1 | 5 | joined across conferences: dblp |
 | Byeongjun Park | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Byeongwook Kim | SC (Supercomputing) 1, CVPR 1, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Byoungwoo Park | NeurIPS (NIPS) 2, GPSMDMS 1, FPI 2 | 5 | joined across conferences: dblp |
@@ -27888,6 +27971,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cangyuan Li | DATE 1, DAC 3, ICCAD 1 | 5 | joined across conferences: dblp |
 | Cansu Korkmaz | CVPR 1, NTIRE 4 | 5 | joined across conferences: dblp |
 | Canyu Zhao | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
+| Carey Williamson | IWQoS 3, PADS 2 | 5 | joined across conferences: dblp |
 | Carl Hvarfner | NeurIPS (NIPS) 4, Meta-Learning 1 | 5 | joined across conferences: dblp |
 | Carl-Johann Simon-Gabriel | NeurIPS (NIPS) 4, Score-Based Methods 1 | 5 | joined across conferences: dblp |
 | Carla Roesch | NeurIPS (NIPS) 3, CauScien 1, ML4PS (DLPS) 1 | 5 | joined across conferences: dblp |
@@ -27969,7 +28053,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Chenchen Ding | DATE 3, DAC 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Cheng Cheng | CVPR 2, Menpo Challenge 1, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Cheng Gong | ISCAS 2, CVPR 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
-| Cheng Liu | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Cheng Qian | NeurIPS (NIPS) 3, LAW 1, SEA 1 | 5 | joined across conferences: dblp |
 | Cheng Tang | ASP-DAC 1, NeurIPS (NIPS) 3, MLxOR 1 | 5 | joined across conferences: dblp |
 | Cheng Wan | NTIRE 3, MIPI 1, AIS 1 | 5 | joined across conferences: dblp |
@@ -27979,7 +28062,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cheng-En Wu | CVPR 1, L3D-IVU 1, NeurIPS (NIPS) 2, SEA 1 | 5 | joined across conferences: dblp |
 | Cheng-Fu Yang | CVPR 3, NeurIPS (NIPS) 1, OWA 1 | 5 | joined across conferences: dblp |
 | Cheng-Hao Liu | NeurIPS (NIPS) 3, AI4Mat 1, ReALML 1 | 5 | joined across conferences: dblp |
-| Cheng-Hong Li | DATE 1, ICCAD 1, HPDC 3 | 5 | joined across conferences: dblp |
 | Cheng-Hung Lin | DATE 1, ASP-DAC 2, ISCAS 2 | 5 | joined across conferences: dblp |
 | Cheng-Lin Liu | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Cheng-Yang Chang | DATE 1, DAC 1, ASP-DAC 1, ISCAS 2 | 5 | joined across conferences: dblp |
@@ -28093,6 +28175,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christophe Diot | HPDC 1, IWQoS 4 | 5 | joined across conferences: dblp |
 | Christopher Beckham | NeurIPS (NIPS) 4, UrbanAI 1 | 5 | joined across conferences: dblp |
 | Christopher D. Krieger | DATE 1, IA3 3, MCHPC 1 | 5 | joined across conferences: dblp |
+| Christopher Hannon | NeurIPS (NIPS) 1, PADS 4 | 5 | joined across conferences: dblp |
 | Christopher J. Rossbach | SC (Supercomputing) 1, CVPR 1, ML for Systems 1, MICRO (Microprogramming Workshop) 2 | 5 | joined across conferences: dblp |
 | Christopher Mutschler | Long-Term Visual Localization 1, NeurIPS (NIPS) 1, ML and Compression 1, ML4PS (DLPS) 1, Safe Agents 1 | 5 | joined across conferences: dblp |
 | Christopher Rozell | NeurIPS (NIPS) 4, WiML 1 | 5 | joined across conferences: dblp |
@@ -28182,7 +28265,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Cullen E. Bash | DAC 1, ISAV 1, Feedback Computing (FeBID) 1, NeurIPS (NIPS) 1, Climate Change AI 1 | 5 | joined across conferences: dblp |
 | Cunjun Yu | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Cuong V. Nguyen | NeurIPS (NIPS) 4, DistShift 1 | 5 | joined across conferences: dblp |
-| Cy P. Chan | SC (Supercomputing) 1, COMHPC 1, IA3 1, PAW-ATM (PAW) 1, WOLFHPC 1 | 5 | joined across conferences: dblp |
 | Céline Hudelot | CVPR 3, DataCV (VDU) 1, ARCS (Architektur von Rechensystemen) 1 | 5 | joined across conferences: dblp |
 | Céline Marquet | AI4D3 1, Diffusion Models 1, MLSB 3 | 5 | joined across conferences: dblp |
 | César Albenes Zeferino | DATE 2, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
@@ -28207,6 +28289,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Damien Ernst | NeurIPS (NIPS) 1, D3S3 1, Data on the Brain & Mind 1, Deep RL 1, Climate Change AI 1 | 5 | joined across conferences: dblp |
 | Damien Joubert | DATE 1, CVPR 1, EventVision 3 | 5 | joined across conferences: dblp |
 | Damien Vincent | CVPR 2, NeurIPS (NIPS) 2, Deep RL 1 | 5 | joined across conferences: dblp |
+| Dan C. Marinescu | ISCAS 1, SASO 2, PerAda 1, PADS 1 | 5 | joined across conferences: dblp, initials |
 | Dan Mikulincer | NeurIPS (NIPS) 4, OPT 1 | 5 | joined across conferences: dblp |
 | Dan Pelleg | ACSOS (ICAC) 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Dan Schonfeld | ISCAS 1, CVPR 4 | 5 | joined across conferences: dblp |
@@ -28228,7 +28311,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daniel Hackenberg | SC (Supercomputing) 2, E2SC 2, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
 | Daniel Haimovich | NeurIPS (NIPS) 3, DMML 1, RL4RealLife 1 | 5 | joined across conferences: dblp |
 | Daniel I. Rubenstein | ACSOS (ICAC) 2, CVPR 1, NeurIPS (NIPS) 1, FM4LS 1 | 5 | joined across conferences: dblp |
-| Daniel J. Quinlan | SAC 1, SC (Supercomputing) 1, WOLFHPC 1, ICS 2 | 5 | joined across conferences: dblp |
 | Daniel Jarne Ornia | NeurIPS (NIPS) 2, D3S3 1, Reliable ML 2 | 5 | joined across conferences: dblp |
 | Daniel K. Beece | DAC 4, SC (Supercomputing) 1 | 5 | joined across conferences: dblp |
 | Daniel Litaize | SEAA 1, SC (Supercomputing) 1, ICS 2, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
@@ -28280,7 +28362,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David J. Weiss | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | David Kammler | DATE 3, ASP-DAC 1, SCOPES 1 | 5 | joined across conferences: dblp |
 | David Klee | NeurIPS (NIPS) 2, NeurReps 3 | 5 | joined across conferences: dblp |
-| David Kotz | SC (Supercomputing) 1, HPDC 1, ACSOS (ICAC) 1, ICS 1, HASP 1 | 5 | joined across conferences: dblp |
 | David L. Standley | ISCAS 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: initials |
 | David M. Binkley | DATE 2, DAC 1, ISCAS 2 | 5 | joined across conferences: dblp |
 | David M. Bull | DAC 3, ASP-DAC 1, ISCAS 1 | 5 | joined across conferences: dblp |
@@ -28509,10 +28590,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eric Cheng | DATE 1, DAC 2, IA3 1, REES 1 | 5 | joined across conferences: dblp |
 | Eric Gilbert | NeurIPS (NIPS) 3, Pluralistic Alignment 1, WiML 1 | 5 | joined across conferences: dblp |
 | Eric I-Chao Chang | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
+| Eric J. Bohm | SC (Supercomputing) 4, PADS 1 | 5 | joined across conferences: dblp |
 | Eric Keller | FPL 4, ISFPGA 1 | 5 | joined across conferences: dblp |
+| Eric Mikida | SC (Supercomputing) 1, PADS 4 | 5 | joined across conferences: dblp |
 | Eric Saund | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Erica Tena-Sánchez | ISCAS 2, DSD 3 | 5 | joined across conferences: dblp |
 | Erich F. Haratsch | DATE 2, ISCAS 2, ISFPGA 1 | 5 | joined across conferences: dblp |
+| Erik F. Dirkx | FPL 3, VLSI-SoC (IFIP VLSI) 1, PADS 1 | 5 | joined across conferences: dblp |
 | Erik Lauwers | DATE 2, DAC 1, ICCAD 1, ISCAS 1 | 5 | joined across conferences: dblp |
 | Erik Sandström | CVPR 2, VOCVALC 1, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Erman Tjiputra | CVPR 2, MULA 1, CLVision 1, GCV 1 | 5 | joined across conferences: dblp |
@@ -28536,7 +28620,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Everett H. Phillips | SC (Supercomputing) 2, PMBS 2, WHPCF 1 | 5 | joined across conferences: dblp |
 | Evgeny Bolotin | DATE 2, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 2 | 5 | joined across conferences: dblp |
 | Ewa Kijak | CVPR 2, NeurIPS (NIPS) 1, CtrlGen 1, INTERPOLATE 1 | 5 | joined across conferences: dblp |
-| Ezio Bartocci | DATE 1, DAC 2, SASO 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Ezra Edelman | NeurIPS (NIPS) 3, Reliable ML 1, SciForDL 1 | 5 | joined across conferences: dblp |
 | Fabian Jogl | NeurIPS (NIPS) 1, GLFrontiers 1, NeurReps 1, New in ML 1, SciForDL 1 | 5 | joined across conferences: dblp |
 | Fabian Kempf | DATE 2, ISCAS 1, DSD 1, NoCArc 1 | 5 | joined across conferences: dblp |
@@ -28690,7 +28773,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ga Wu | NeurIPS (NIPS) 3, SSL-TP 1, TRL 1 | 5 | joined across conferences: dblp |
 | Gabriel C. Tavares | DATE 1, ISCAS 4 | 5 | joined across conferences: initials |
 | Gabriel Sarch | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
+| Gabriel Zachmann | DATE 2, PADS 3 | 5 | joined across conferences: dblp |
 | Gabriele Ciravegna | NeurIPS (NIPS) 3, HiLL 2 | 5 | joined across conferences: dblp |
+| Gabriele D'Angelo | SAC 2, PADS 3 | 5 | joined across conferences: dblp |
 | Gang Li | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Gang Wang | DAC 1, ICCAD 3, ISFPGA 1 | 5 | joined across conferences: dblp |
 | Ganlong Zhao | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
@@ -28749,7 +28834,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gerold Fink | DATE 2, ASP-DAC 2, DSD 1 | 5 | joined across conferences: dblp |
 | Giacomo D'Amicantonio | CVPR 2, USM3D 2, AI4RWC 1 | 5 | joined across conferences: dblp |
 | Giang Nguyen | XAI4CV 1, NeurIPS (NIPS) 3, Interpretable AI 1 | 5 | joined across conferences: dblp |
-| Gianni Antichi | DAC 1, DSD 1, HPPN 2, IWQoS 1 | 5 | joined across conferences: dblp |
 | Gideon P. Stein | CVPR 4, EVW 1 | 5 | joined across conferences: dblp |
 | Gil Bloch | SC (Supercomputing) 2, CIOS 1, COMHPC 1, ExaMPI 1 | 5 | joined across conferences: dblp |
 | Gilles Privat | ISCAS 4, Feedback Computing (FeBID) 1 | 5 | joined across conferences: dblp |
@@ -28769,6 +28853,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Giuseppe Venchi | ISCAS 4, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | Giuseppe Vietri | NeurIPS (NIPS) 2, PriML 1, LatinX in AI 2 | 5 | joined across conferences: dblp |
 | Gnana Praveen Rajasekhar | ABAW 3, ENLSP 2 | 5 | joined across conferences: dblp |
+| Godmar Back | SAC 1, EduHPC 1, ICS 2, PADS 1 | 5 | joined across conferences: dblp |
 | Goichi Ono | ASP-DAC 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Gong Cheng | ISCAS 1, CVPR 2, URVIS 2 | 5 | joined across conferences: dblp, same name |
 | Gongshen Liu | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
@@ -29292,6 +29377,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | James D. Warnock | DATE 1, DAC 2, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | James Fox | IA3 1, NeurIPS (NIPS) 2, SoLaR 1, AI4Science 1 | 5 | joined across conferences: dblp |
 | James Gornet | NeurIPS (NIPS) 1, BrainBodyFM 1, Data on the Brain & Mind 1, InfoCog 1, MemARI 1 | 5 | joined across conferences: dblp |
+| James Gross | IWQoS 2, PADS 3 | 5 | joined across conferences: dblp |
 | James H. Rogers | SC (Supercomputing) 4, ICS 1 | 5 | joined across conferences: dblp |
 | James Liang | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | James M. Ferryman | PETS 3, BMTT (MOTChallenge) 2 | 5 | joined across conferences: dblp |
@@ -29307,6 +29393,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jan Held | CVPR 2, CVsports 3 | 5 | joined across conferences: dblp |
 | Jan Kleinekathöfer | ARITH 1, RM 1, DATE 2, DSD 1 | 5 | joined across conferences: dblp, same name |
 | Jan Langer | DATE 2, VLSI-SoC (IFIP VLSI) 2, ISFPGA 1 | 5 | joined across conferences: dblp |
+| Jan Lemeire | FPL 1, SC (Supercomputing) 1, Causality 2008 1, ISFPGA 1, PADS 1 | 5 | joined across conferences: dblp |
 | Jan Lucas | DATE 3, SCOPES 1, ARCS (Architektur von Rechensystemen) 1 | 5 | joined across conferences: dblp |
 | Jan Neumann | CVPR 4, TRL 1 | 5 | joined across conferences: dblp |
 | Jan Niklas Kolf | CVPR 1, Biometrics 2, GCV 1, FRCSyn 1 | 5 | joined across conferences: dblp |
@@ -29461,6 +29548,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiankun Li | DAC 1, ICCAD 1, ISCAS 1, CVPR 2 | 5 | joined across conferences: dblp |
 | Jianlin Cheng | AI4S (MLHPC) 1, NeurIPS (NIPS) 3, MLSB 1 | 5 | joined across conferences: dblp |
 | Jianmin Ji | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
+| Jianming Lv | CVPR 4, PADS 1 | 5 | joined across conferences: dblp |
 | Jiannan Wu | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Jianping Jiang | ICS 1, CVPR 3, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Jianping Wu | CVPR 3, IWQoS 2 | 5 | joined across conferences: dblp |
@@ -29577,7 +29665,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinghuai Zhang | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Jinghui Qin | NTIRE 2, SVC 1, NeurIPS (NIPS) 1, MATHAI4ED 1 | 5 | joined across conferences: dblp |
 | Jingjing Hu | ISCAS 3, CVPR 2 | 5 | joined across conferences: dblp |
-| Jingjing Wang | DATE 1, ISCAS 1, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Jinglan Liu | ICCAD 4, TCV 1 | 5 | joined across conferences: dblp |
 | Jingli Lin | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Jingqi Liu | ISCAS 2, CVPR 1, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
@@ -29650,7 +29737,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Johannes Meier | CVPR 1, DriveX 1, NeurIPS (NIPS) 1, XAI4Debugging 2 | 5 | joined across conferences: dblp, middle name |
 | Johannes Treutlein | NeurIPS (NIPS) 3, Strategic Behavior 1, StratML 1 | 5 | joined across conferences: dblp |
 | John B. Drake | SAC 1, SC (Supercomputing) 4 | 5 | joined across conferences: dblp |
-| John Bachan | SC (Supercomputing) 2, COMHPC 1, PAW-ATM (PAW) 2 | 5 | joined across conferences: dblp |
 | John Dolan | CVPR 1, WAD 1, Offline RL 1, SafeRL Control 1, Robot Learning 1 | 5 | joined across conferences: dblp |
 | John F. Croix | DAC 2, ICCAD 2, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | John Keith Rush | FedVision 1, NeurIPS (NIPS) 2, NFFL 1, FL@FM (SpicyFL) 1 | 5 | joined across conferences: dblp |
@@ -29704,6 +29790,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jorge Ejarque | WORKS 3, PyHPC 2 | 5 | joined across conferences: dblp |
 | Jorma Laaksonen | CVPR 4, DeepVision 1 | 5 | joined across conferences: dblp |
 | Josechu J. Guerrero | CVPR 1, EgoVis (EPIC, Egocentric Vision) 1, OmniCV 2, L3D-IVU 1 | 5 | joined across conferences: dblp |
+| Josef Fleischmann | DATE 2, DAC 1, PADS 2 | 5 | joined across conferences: dblp |
 | Josep Carmona | DAC 1, ICCAD 2, SAC 2 | 5 | joined across conferences: dblp |
 | Joseph A. Spahr | SC (Supercomputing) 2, HPDC 3 | 5 | joined across conferences: dblp |
 | Joseph Cotnareanu | IWLS 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: same name |
@@ -29715,6 +29802,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Joshua Suetterlein | DATE 1, SC (Supercomputing) 1, ESPM2 1, IPDRM 1, RegML 1 | 5 | joined across conferences: dblp |
 | José Cubero-Cascante | DATE 3, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
 | José Luis Pino | DATE 1, DAC 3, ISCAS 1 | 5 | joined across conferences: dblp, initials |
+| José Luis Risco-Martín | DATE 2, DSD 2, PADS 1 | 5 | joined across conferences: dblp |
 | José M. García | SEAA 2, SC (Supercomputing) 1, ICS 2 | 5 | joined across conferences: dblp |
 | José Manuel Martins Ferreira | DATE 2, FPL 1, ISCAS 2 | 5 | joined across conferences: dblp |
 | José Rodrigo Azambuja | DATE 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 2 | 5 | joined across conferences: dblp |
@@ -29921,6 +30009,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ke Li | CVPR 4, L3D-IVU 1 | 5 | joined across conferences: dblp |
 | Ke Li | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Ke Meng | SC (Supercomputing) 3, ICS 2 | 5 | joined across conferences: dblp |
+| Ke Pan | PBVS (OTCBVS) 1, PADS 4 | 5 | joined across conferences: dblp |
 | Ke Wang | DAC 2, ASP-DAC 1, PMBS 1, ICS 1 | 5 | joined across conferences: dblp |
 | Ke Wang | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Ke Wu | CVPR 1, NTIRE 1, NeurIPS (NIPS) 2, NFFL 1 | 5 | joined across conferences: dblp |
@@ -29993,6 +30082,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kivanç Köse | CVMI 1, NeurIPS (NIPS) 2, Med-NeurIPS 1, WiML 1 | 5 | joined across conferences: dblp |
 | Kjetil Svarstad | DATE 1, ASP-DAC 1, FPL 2, ISCAS 1 | 5 | joined across conferences: dblp, initials |
 | Klajd Zyla | DATE 2, DSD 1, VLSI-SoC (IFIP VLSI) 1, ARCS (Architektur von Rechensystemen) 1 | 5 | joined across conferences: dblp |
+| Klaus Herrmann | SAC 1, SASO 1, PerAda 1, ARCS (Architektur von Rechensystemen) 1, PADS 1 | 5 | joined across conferences: dblp |
 | Klea Ziu | AdvML (Art of Robustness) 1, AI4Science 1, HOO 1, WiML 2 | 5 | joined across conferences: dblp |
 | Kohei Miyase | DATE 1, DAC 1, ICCAD 3 | 5 | joined across conferences: dblp |
 | Kohji Hosokawa | ASP-DAC 1, ISCAS 4 | 5 | joined across conferences: dblp |
@@ -30028,6 +30118,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kun Zeng | CVPR 1, NTIRE 3, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Kundan Krishna | NeurIPS (NIPS) 1, ML Safety 1, RoSMo 1, SafeGenAI 1, TL4NLP 1 | 5 | joined across conferences: dblp |
 | Kundan Kumar | ISCAS 2, NeurIPS (NIPS) 2, ML4CD 1 | 5 | joined across conferences: dblp |
+| Kurt Rothermel | SAC 1, PerAda 1, ARCS (Architektur von Rechensystemen) 2, PADS 1 | 5 | joined across conferences: dblp |
 | Kushagra Pandey | NeurIPS (NIPS) 3, DGMs Applications 1, Diffusion Models 1 | 5 | joined across conferences: dblp |
 | Kwangho Kim | NeurIPS (NIPS) 3, CML4Impact 2 | 5 | joined across conferences: dblp |
 | Kwangok Jeong | DATE 1, DAC 1, ICCAD 1, ASP-DAC 2 | 5 | joined across conferences: dblp |
@@ -30141,6 +30232,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liang Xiang | NeurIPS (NIPS) 2, AI4Science 2, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
 | Liang Xie | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Liang Yin | ASP-DAC 1, ISCAS 2, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
+| Liang Yu | CVPR 4, PADS 1 | 5 | joined across conferences: dblp |
 | Liangbo Lei | DATE 1, DAC 1, ISCAS 3 | 5 | joined across conferences: dblp |
 | Liangqi Yuan | DDDAS 1, AI City 2, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp, same name |
 | Liangwei Yang | NeurIPS (NIPS) 3, MTI-LLM 1, NeuroAI 1 | 5 | joined across conferences: dblp |
@@ -30154,6 +30246,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ligong Zhang | DATE 1, DAC 1, ICCAD 1, CVPR 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp, same name |
 | Lihong Feng | DATE 3, ISCAS 2 | 5 | joined across conferences: dblp |
 | Lihuo He | ISCAS 1, CVPR 2, NTIRE 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
+| Lili Chen | SAC 1, CVPR 1, NeurIPS (NIPS) 2, PADS 1 | 5 | joined across conferences: dblp |
 | Liliana Andrade | DATE 3, ASP-DAC 1, DUHDe 1 | 5 | joined across conferences: dblp |
 | Limei Liu | CVPR 2, NTIRE 2, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Limeng Qiao | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
@@ -30357,6 +30450,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mariia Drozdova | Bayesian Deep Learning 2, FITML 1, ML4PS (DLPS) 1, FM4Science 1 | 5 | joined across conferences: dblp |
 | Marika Swanberg | NeurIPS (NIPS) 4, RegML 1 | 5 | joined across conferences: dblp |
 | Mario Garrido | ARITH 1, ISCAS 4 | 5 | joined across conferences: dblp |
+| Mario Gerla | IWQoS 3, PADS 2 | 5 | joined across conferences: dblp |
 | Mario J. Gonzalez | FPL 2, SAC 1, HPDC 1, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
 | Mario Leiva | NeurIPS (NIPS) 1, CaLM 1, CogInterp 1, MTI-LLM 1, LatinX in AI 1 | 5 | joined across conferences: dblp, same name |
 | Mario Tokoro | DAC 1, ICS 1, MICRO (Microprogramming Workshop) 3 | 5 | joined across conferences: dblp |
@@ -30376,6 +30470,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Markus Endler | SAC 3, MUCS 2 | 5 | joined across conferences: dblp |
 | Markus Lienkamp | CVPR 1, WAD 1, LXCV 1, DriveX 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Marta Kryven | NeurIPS (NIPS) 4, LAW 1 | 5 | joined across conferences: dblp |
+| Marten Lohstroh | DATE 2, DAC 1, SAC 1, PADS 1 | 5 | joined across conferences: dblp |
 | Martin A. Giese | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Martin Andraud | DATE 1, DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Martin Becker | DATE 1, DAC 1, ASP-DAC 1, SCOPES 2 | 5 | joined across conferences: dblp |
@@ -30389,7 +30484,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin Klissarov | NeurIPS (NIPS) 3, FMDM 1, ALOE 1 | 5 | joined across conferences: dblp |
 | Martin Litzenberger | ISCAS 4, EVW 1 | 5 | joined across conferences: dblp |
 | Martin Mundt | CVPR 1, CLVision 2, NeurIPS (NIPS) 1, Pre-registration 1 | 5 | joined across conferences: dblp |
-| Martin Quinson | HPDC 1, Correctness 2, EduHPC 1, PMBS 1 | 5 | joined across conferences: dblp |
 | Martin Styner | CVPR 2, MMBIA 1, WBIR 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Martin Zabel | ARITH 1, FPL 2, DSD 1, DRS 1 | 5 | joined across conferences: dblp |
 | Maruan Al-Shedivat | ISCAS 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
@@ -30518,6 +30612,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michael Kirby | CVPR 3, TAG-PRA 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Michael Kruse | LLVM-HPC 2, PMBS 2, ICS 1 | 5 | joined across conferences: dblp |
 | Michael LeBeane | SC (Supercomputing) 3, MICRO (Microprogramming Workshop) 2 | 5 | joined across conferences: dblp |
+| Michael Lees | ISCAS 1, PADS 4 | 5 | joined across conferences: initials |
 | Michael Li | NeurIPS (NIPS) 2, LLM Evaluation 1, SEA 1, MATH-AI 1 | 5 | joined across conferences: same name |
 | Michael Lo | ICCAD 1, ISFPGA 4 | 5 | joined across conferences: dblp |
 | Michael Milford | CVPR 1, CVVT 1, Deep Learning for Robotic Vision 1, DL4VSLAM 1, DDM 1 | 5 | joined across conferences: dblp |
@@ -30596,7 +30691,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ming Fan | DATE 4, ASP-DAC 1 | 5 | joined across conferences: dblp |
 | Ming Gui | CVPR 3, NeurIPS (NIPS) 1, Bayesian Deep Learning 1 | 5 | joined across conferences: dblp |
 | Ming Liu | DATE 1, DAC 1, FPL 2, DSD 1 | 5 | joined across conferences: dblp |
-| Ming Sun | CVPR 2, NTIRE 2, CLIC 1 | 5 | joined across conferences: dblp |
 | Ming Tan | NTIRE 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Ming Xu | CVPR 1, IWQoS 4 | 5 | joined across conferences: dblp |
 | Ming Yan | NeurIPS (NIPS) 4, ISFPGA 1 | 5 | joined across conferences: dblp |
@@ -30698,6 +30792,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mona Gandhi | CVPR 3, NeurIPS (NIPS) 1, AIM-FM 1 | 5 | joined across conferences: dblp |
 | Monika Biener | VISION 1, NeurIPS (NIPS) 2, ML4PS (DLPS) 2 | 5 | joined across conferences: dblp |
 | Monodeep Kar | DATE 3, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
+| Moon Gi Seok | ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, PADS 3 | 5 | joined across conferences: dblp |
 | Moritz Böhle | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Moritz Neukirchner | DATE 2, DAC 2, ACSOS (ICAC) 1 | 5 | joined across conferences: dblp |
 | Moritz Scherer | DATE 4, VLSI-SoC (IFIP VLSI) 1 | 5 | joined across conferences: dblp |
@@ -30768,6 +30863,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Naser Sedaghati | ISCAS 1, SC (Supercomputing) 1, E2SC 1, ICS 2 | 5 | joined across conferences: dblp |
 | Nastaran Darabi | DATE 3, ISCAS 1, CVPR 1 | 5 | joined across conferences: dblp |
 | Natalie Harris | NeurIPS (NIPS) 2, DistShift 1, Med Datasets 1, WiML 1 | 5 | joined across conferences: dblp |
+| Nathalie Furmento | SC (Supercomputing) 4, PADS 1 | 5 | joined across conferences: dblp |
 | Nathan D. Cahill | CVPR 2, MMBIA 1, Image Registration and Fusion 1, Deep Learning for Robotic Vision 1 | 5 | joined across conferences: dblp |
 | Nathan Fabian | SC (Supercomputing) 3, ISAV 1, ICS 1 | 5 | joined across conferences: dblp |
 | Nathan Vance | CVPR 1, CVPM 4 | 5 | joined across conferences: dblp |
@@ -30842,6 +30938,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nils Wistoff | DATE 1, DSD 1, DSD/SEAA WiP 1, MICRO (Microprogramming Workshop) 1, CARRV 1 | 5 | joined across conferences: dblp, same name |
 | Nimisha Limaye | DATE 3, DAC 1, ICCAD 1 | 5 | joined across conferences: dblp |
 | Ning Kang | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
+| Ning Liu | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1, PADS 2 | 5 | joined across conferences: dblp |
 | Ning Wang | DAC 1, CVPR 1, AI City 1, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
 | Ning Zhang | ISCAS 1, CVPR 4 | 5 | joined across conferences: dblp |
 | Ninghao Liu | CVPR 2, NeurIPS (NIPS) 2, RegML 1 | 5 | joined across conferences: dblp |
@@ -30857,9 +30954,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nitin Aravind Birur | LLM Evaluation 1, Red Teaming GenAI 1, Reliable ML 2, Pluralistic Alignment 1 | 5 | joined across conferences: dblp |
 | Nitish Srivastava | NeurIPS (NIPS) 4, Deep RL 1 | 5 | joined across conferences: dblp |
 | Nizar Msadek | SASO 1, ARCS (Architektur von Rechensystemen) 2, LIFELIKE (SAOS) 2 | 5 | joined across conferences: dblp |
-| Noah Wolfe | SC (Supercomputing) 2, IA3 1, P3HPC 1, PMBS 1 | 5 | joined across conferences: dblp |
 | Noam Elata | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Noam Kolt | NeurIPS (NIPS) 4, RegML 1 | 5 | joined across conferences: dblp |
+| Nobuyuki Ohba | DAC 1, ASP-DAC 2, FPL 1, PADS 1 | 5 | joined across conferences: dblp |
 | Nobuyuki Tanaka | FPL 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Noel Loo | NeurIPS (NIPS) 4, CRL 1 | 5 | joined across conferences: dblp |
 | Nolan Dey | NeurIPS (NIPS) 3, ML and Compression 1, ENLSP 1 | 5 | joined across conferences: dblp |
@@ -30972,6 +31069,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pavel Benácek | FPL 2, DSD 1, ISFPGA 2 | 5 | joined across conferences: dblp |
 | Pavel Laskov | SAC 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Pavlos Malakonakis | DATE 2, FPL 2, DSD 1 | 5 | joined across conferences: dblp |
+| Pavol Bauer | ISCAS 2, PADS 3 | 5 | joined across conferences: dblp |
 | Pawan Goyal | SAC 1, NeurIPS (NIPS) 1, SFLLM 1, SoLaR 1, Global South in AI 1 | 5 | joined across conferences: dblp, same name |
 | Pawan Kumar | DATE 1, ReCPS 1, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp, same name |
 | Pedram MohajerAnsari | AdvML (Art of Robustness) 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
@@ -31105,7 +31203,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Puhua Jiang | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Pulak Purkait | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Pushi Zhang | NeurIPS (NIPS) 4, Robot Learning 1 | 5 | joined across conferences: dblp |
-| Péter Kacsuk | SEAA 1, WORKS 4 | 5 | joined across conferences: dblp |
 | Qi Huang | ISCAS 1, SC (Supercomputing) 1, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Qi Jia | CVPR 1, NTIRE 1, MIPI 2, AIS 1 | 5 | joined across conferences: dblp |
 | Qi Li | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
@@ -31302,6 +31399,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Robert Wang | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Robert Wittig | DATE 2, DSD 1, VLSI-SoC (IFIP VLSI) 2 | 5 | joined across conferences: dblp |
 | Roberto Baldoni | SEAA 1, SAC 1, HPDC 2, ACSOS (ICAC) 1 | 5 | joined across conferences: dblp |
+| Roberto Beraldi | SAC 1, HPDC 1, ACSOS (ICAC) 1, Agriculture-Vision 1, PADS 1 | 5 | joined across conferences: dblp |
 | Roberto Bondesan | NeurIPS (NIPS) 3, ML4PS (DLPS) 1, ML for Systems 1 | 5 | joined across conferences: dblp |
 | Roberto Colomboni | NeurIPS (NIPS) 4, MLECON 1 | 5 | joined across conferences: dblp |
 | Roberto Gómez-Espinosa Martín | D3S3 1, ML4PS (DLPS) 1, AI4Mat 2, FL@FM (SpicyFL) 1 | 5 | joined across conferences: dblp |
@@ -31574,6 +31672,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shabnam Hakimi | ISCAS 2, HCIS 1, CML4Impact 1, Imperfect Decision Makers 1 | 5 | joined across conferences: dblp, initials |
 | Shady Hegazy | SEAA 3, DSD/SEAA WiP 2 | 5 | joined across conferences: same name |
 | Shafin Rahman | CVPR 2, NeurIPS (NIPS) 1, WiML 2 | 5 | joined across conferences: dblp |
+| Shafiur Rahman | MICRO (Microprogramming Workshop) 4, PADS 1 | 5 | joined across conferences: dblp |
 | Shahid Masud | FPL 1, ISCAS 4 | 5 | joined across conferences: dblp |
 | Shahriar Negahdaripour | CVPR 3, BenCOS 1, Beyond Multiview Geometry 1 | 5 | joined across conferences: dblp |
 | Shakarim Soltanayev | CVPR 1, NTIRE 2, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
@@ -31918,6 +32017,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sungwoo Park | NeurIPS (NIPS) 4, NeurReps 1 | 5 | joined across conferences: dblp |
 | Sungyong Jung | ISCAS 4, EVW 1 | 5 | joined across conferences: dblp |
 | Sunil Shukla | DAC 3, ASP-DAC 1, FPL 1 | 5 | joined across conferences: dblp |
+| Sunil Thulasidasan | HPDC 1, PMBS 1, NeurIPS (NIPS) 1, ML4Eng 1, PADS 1 | 5 | joined across conferences: dblp |
 | Sunny Panchal | MAI 1, NeurIPS (NIPS) 2, FMDM 1, System-2 Reasoning 1 | 5 | joined across conferences: dblp |
 | Supreeth Narasimhaswamy | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Suprosanna Shit | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
@@ -31956,6 +32056,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Taeoh Kim | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Taewook Nam | Deep RL 2, Meta-Learning 1, Offline RL 1, ALOE 1 | 5 | joined across conferences: dblp |
 | Taeyoung Park | NeurIPS (NIPS) 1, SSL-TP 2, TSALM 2 | 5 | joined across conferences: dblp |
+| Tag Gon Kim | DAC 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, PADS 2 | 5 | joined across conferences: dblp |
 | Taha A. Kass-Hout | CVPR 1, NeurIPS (NIPS) 3, R0-FoMo 1 | 5 | joined across conferences: dblp |
 | Tai-Hung Liu | IWLS 4, DAC 1 | 5 | joined across conferences: same name |
 | Taixin Li | DATE 1, DAC 1, ICCAD 3 | 5 | joined across conferences: dblp |
@@ -32211,6 +32312,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Venkata Gandikota | NeurIPS (NIPS) 4, OPT 1 | 5 | joined across conferences: dblp |
 | Venkatasubramanian Viswanathan | AI4Science 1, Climate Change AI 1, FM4Science 1, ISFPGA 2 | 5 | joined across conferences: dblp |
 | Venkatesan T. Chakaravarthy | SC (Supercomputing) 2, ICS 2, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
+| Venkatram Krishnaswamy | DAC 1, ASP-DAC 1, ICS 2, PADS 1 | 5 | joined across conferences: dblp |
 | Veronika Cheplygina | CVPR 1, NeurIPS (NIPS) 1, Med-NeurIPS 1, WiML 2 | 5 | joined across conferences: dblp |
 | Victor A. Mateevitsi | EduHPC 1, ISAV 2, P3HPC 1, UltraVis 1 | 5 | joined across conferences: dblp |
 | Victor Delaluz | DATE 1, DAC 2, ICCAD 1, ASP-DAC 1 | 5 | joined across conferences: dblp |
@@ -32254,6 +32356,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vitchyr Pong | NeurIPS (NIPS) 3, Deep RL 1, Meta-Learning 1 | 5 | joined across conferences: dblp |
 | Vito Paolo Pastore | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Vitor V. Bandeira | DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 3 | 5 | joined across conferences: dblp |
+| Vittorio Cortellessa | SEAA 3, SAC 1, PADS 1 | 5 | joined across conferences: dblp |
 | Vivek Miglani | NeurIPS (NIPS) 1, SVRHM 1, XAI4Debugging 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 5 | joined across conferences: dblp |
 | Vivek Nallur | SAC 1, SASO 1, SASO^ST (SocioAware) 2, FoCAS 1 | 5 | joined across conferences: dblp |
 | Vivek Natarajan | CVPR 1, NeurIPS (NIPS) 1, ML4H 2, WiML 1 | 5 | joined across conferences: dblp |
@@ -32288,6 +32391,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wassim Hamidouche | DATE 1, ISCAS 3, NTIRE 1 | 5 | joined across conferences: dblp |
 | Wataru Kumagai | NeurIPS (NIPS) 4, ReALML 1 | 5 | joined across conferences: dblp |
 | Wayne Chi | NeurIPS (NIPS) 2, MTI-LLM 1, OWA 1, ResponsibleFM 1 | 5 | joined across conferences: dblp |
+| Wayne M. Loucks | SAC 1, PADS 4 | 5 | joined across conferences: dblp |
 | Wayne Treible | CVPR 1, BIC 1, EarthVision 1, CVMI 1, V4AS 1 | 5 | joined across conferences: dblp |
 | Wei Bi | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Wei Chang | ISCAS 2, IWQoS 3 | 5 | joined across conferences: same name |
@@ -32534,6 +32638,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoli Tang | NeurIPS (NIPS) 4, FL@FM (SpicyFL) 1 | 5 | joined across conferences: dblp |
 | Xiaoliang Bai | DAC 4, ICCAD 1 | 5 | joined across conferences: dblp |
 | Xiaoliang Wang | DAC 2, HPDC 1, IWQoS 2 | 5 | joined across conferences: dblp |
+| Xiaoliang Wu | PHOTONICS 1, PADS 4 | 5 | joined across conferences: dblp |
 | Xiaolin He | DAC 2, ICCAD 2, ASP-DAC 1 | 5 | joined across conferences: dblp, same name |
 | Xiaoling Luo | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Xiaolong Zheng | CVPR 3, MATH-AI 1, IWQoS 1 | 5 | joined across conferences: dblp |
@@ -32668,6 +32773,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xu Liu | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Xu Ma | CVPR 2, NeurIPS (NIPS) 2, ISFPGA 1 | 5 | joined across conferences: dblp |
 | Xu Xu | DATE 1, ICCAD 3, ASP-DAC 1 | 5 | joined across conferences: dblp |
+| Xu Yan | CVPR 3, ML for Systems 1, PADS 1 | 5 | joined across conferences: dblp |
 | Xu Zheng | CVPR 4, PriML 1 | 5 | joined across conferences: dblp |
 | Xuan Gong | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Xuan Li | GLFrontiers 1, ResponsibleFM 1, SafeGenAI 1, MATH-AI 2 | 5 | joined across conferences: dblp |
@@ -32823,7 +32929,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ye Qiao | DATE 1, DAC 1, ICCAD 2, ISFPGA 1 | 5 | joined across conferences: dblp |
 | Ye Ren | ISCAS 1, CVPR 3, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
 | Ye Seul Sim | NeurIPS (NIPS) 1, SyntheticData4ML 1, TRL 3 | 5 | joined across conferences: dblp |
-| Ye Zhang | ISCAS 1, CVPR 4 | 5 | joined across conferences: dblp |
 | Ye Zhang | CVPR 4, NTIRE 1 | 5 | joined across conferences: dblp |
 | Ye Zhang | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Yecheng Lyu | ISCAS 4, CVPR 1 | 5 | joined across conferences: dblp |
@@ -33402,7 +33507,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhimeng Stephen Jiang | NeurIPS (NIPS) 4, GenAI in Finance 1 | 5 | joined across conferences: dblp |
 | Zhiming Zhao | WORKS 4, PDSW (PDSW-DISCS) 1 | 5 | joined across conferences: dblp |
 | Zhipeng Wei | CVPR 4, NeurIPS (NIPS) 1 | 5 | joined across conferences: same name |
-| Zhiqi Shen | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Zhiqiang Hu | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Zhiqiang Ma | P3HPC 1, CVPR 1, GenProCC 1, DL4C 1, MICRO (Microprogramming Workshop) 1 | 5 | joined across conferences: dblp |
 | Zhiqiang Wu | CVPR 1, NTIRE 2, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
@@ -33419,7 +33523,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhixiong Nan | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Zhixuan Liu | CVPR 1, NeurIPS (NIPS) 2, ML4CD 2 | 5 | joined across conferences: dblp |
 | Zhiyong Huang | SAC 1, CVPR 1, NeurIPS (NIPS) 1, GenAI in Finance 2 | 5 | joined across conferences: dblp |
-| Zhiyu Huang | CVPR 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
 | Zhiyu Tan | CVPR 3, NeurIPS (NIPS) 2 | 5 | joined across conferences: dblp |
 | Zhiyu Xiang | CVPR 2, NeurIPS (NIPS) 3 | 5 | joined across conferences: dblp |
 | Zhiyuan Chen | DATE 1, DAC 1, ISCAS 1, CVPR 1, NeurIPS (NIPS) 1 | 5 | joined across conferences: dblp |
@@ -33542,7 +33645,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | peyman najafirad | PBVS (OTCBVS) 1, NeurIPS (NIPS) 1, Safe Agents 2, SoLaR 1 | 5 | joined across conferences: dblp |
 | zhengyao Jiang | NeurIPS (NIPS) 1, Deep RL 1, FMDM 1, Offline RL 2 | 5 | joined across conferences: dblp |
 | Éric Gaussier | SC (Supercomputing) 1, NeurIPS (NIPS) 4 | 5 | joined across conferences: dblp |
-| Frederica Darema | SC (Supercomputing) 3, MRT-ICAC 1, ICS 6, DDDAS 5 | 4 | joined across conferences: dblp |
+| Frederica Darema | SC (Supercomputing) 3, MRT-ICAC 1, ICS 6, DDDAS 5, PADS 1 | 4 | joined across conferences: dblp |
+| Paola Lecca | SAC 12, PADS 1 | 4 | joined across conferences: dblp |
 | Bernd Straube | IWSBP 1, DATE 9, FPL 1, DSD 1 | 4 | joined across conferences: dblp, same name |
 | Chiara Sandionigi | DATE 7, FPL 1, VLSI-SoC (IFIP VLSI) 1, Eco-ES 3 | 4 | joined across conferences: dblp |
 | Christoph Heer | DATE 10, ISCAS 2 | 4 | joined across conferences: dblp |
@@ -33570,7 +33674,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Olivier Héron | IWLS 1, DATE 1, FPL 2, 3PMCES 1, MEDIAN 2, VERFE 2 | 4 | joined across conferences: dblp, same name |
 | Peter Coveney | SC (Supercomputing) 6, HPDC 1, CLADE 1, ECMLS 1 | 4 | joined across conferences: dblp |
 | Rajesh Galivanche | DATE 8, DAC 1 | 4 | joined across conferences: dblp |
-| Ravi Nair | DAC 1, ICCAD 1, MICRO (Microprogramming Workshop) 3, WoNDP 4 | 4 | joined across conferences: dblp |
 | Adam Roberts | NeurIPS (NIPS) 4, ML4CD 4 | 4 | joined across conferences: dblp |
 | Alhad Daftardar | ICCAD 1, ISCAS 1, ZKArch 4, HASP 2 | 4 | joined across conferences: dblp, same name |
 | Amir Shanehsazzadeh | AI4D3 3, MLSB 3, GenBio 2 | 4 | joined across conferences: dblp |
@@ -33637,7 +33740,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Anthony M. Hill | DAC 3, ICCAD 1, ACSOS (ICAC) 2 | 4 | joined across conferences: dblp |
 | Antoine Bordes | CVPR 1, NeurIPS (NIPS) 4, CoCo 1 | 4 | joined across conferences: dblp |
 | Anton Cervin | DATE 2, DAC 1, Feedback Computing (FeBID) 3 | 4 | joined across conferences: dblp |
-| Anwar Walid | Deep RL 1, QTNML 4, IWQoS 1 | 4 | joined across conferences: dblp |
 | Arijit Biswas | DATE 1, Dependable GPU Computing 2, CVPR 2, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
 | Arno Blaas | NeurIPS (NIPS) 3, MINT 1, ICBINB 2 | 4 | joined across conferences: dblp |
 | Augusto Neutzling | IWLS 4, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp, same name |
@@ -33736,7 +33838,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tim Kraska | NeurIPS (NIPS) 3, ML for Systems 3 | 4 | joined across conferences: dblp |
 | Tin-Fook Ngai | ARITH 1, ASP-DAC 1, ICS 1, MICRO (Microprogramming Workshop) 3 | 4 | joined across conferences: dblp |
 | Tom Beucler | NeurIPS (NIPS) 1, ML4PS (DLPS) 1, AI for Earth Sciences 2, Climate Change AI 2 | 4 | joined across conferences: dblp |
-| Toyotaro Suzumura | SC (Supercomputing) 3, HPDC 1, HPGP 1, MLNCP 1 | 4 | joined across conferences: dblp |
 | Uros Seljak | NeurIPS (NIPS) 5, FPI 1 | 4 | joined across conferences: dblp |
 | Valentyn Boreiko | NeurIPS (NIPS) 2, ATTRIB 1, Interpretable AI 1, Red Teaming GenAI 1, XAIA 1 | 4 | joined across conferences: dblp |
 | Vikram Sharma Mailthody | DAC 1, FPL 1, SC (Supercomputing) 2, NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
@@ -33796,9 +33897,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Barbara Plank | NeurIPS (NIPS) 2, ML and Compression 1, ENLSP 1, Robot Learning 1 | 4 | joined across conferences: dblp |
 | Barbara Simons | SAC 1, ICS 4 | 4 | joined across conferences: dblp |
 | Benjamin Wild | NeurIPS (NIPS) 4, Inductive Biases 1 | 4 | joined across conferences: dblp |
-| Benno J. Overeinder | SAC 3, ACSOS (ICAC) 2 | 4 | joined across conferences: dblp |
 | Bernard Dieny | DATE 1, DAC 1, ICCAD 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
-| Bernard Pottier | IWLS 1, FPL 3, DSD 1 | 4 | joined across conferences: dblp, same name |
 | Bert Moons | DATE 2, DAC 1, ISCAS 1, ML4AD (MLITS) 1 | 4 | joined across conferences: dblp |
 | Bharat Sukhwani | FPL 1, HPRCTA 1, ISFPGA 1, MICRO (Microprogramming Workshop) 1, DISCC 1 | 4 | joined across conferences: dblp |
 | Bharath Ramesh | SC (Supercomputing) 2, ExaMPI 1, IPDRM 1, ICS 1 | 4 | joined across conferences: dblp |
@@ -33857,7 +33956,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Efstathia Soufleri | DATE 1, WiCV 1, NeurIPS (NIPS) 1, WiML 2 | 4 | joined across conferences: dblp |
 | Eli Arbel | DATE 1, DAC 1, ICCAD 1, DUHDe 1, CVPR 1 | 4 | joined across conferences: dblp |
 | Elizabeth Bondi-Kelly | NeurIPS (NIPS) 2, Climate Change AI 1, WiML 2 | 4 | joined across conferences: dblp |
-| Emiliano Casalicchio | SOSeMC 1, SPS 3, AMLCS 1 | 4 | joined across conferences: dblp |
 | Emilio Parrado-Hernández | NeurIPS (NIPS) 3, Bayesian Deep Learning 1, MLINI 1 | 4 | joined across conferences: dblp |
 | Emmanuel Grolleau | DATE 4, SEAA 1 | 4 | joined across conferences: dblp |
 | Enrico Gobbetti | CVPR 2, CVMI 1, OmniCV 1, USM3D 1 | 4 | joined across conferences: dblp |
@@ -34021,7 +34119,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mirella Lapata | NeurIPS (NIPS) 4, ENLSP 1 | 4 | joined across conferences: dblp |
 | Mohammad Yaqub | CVPR 1, CLVision 1, FedVision 1, LAW 1, Med-NeurIPS 1 | 4 | joined across conferences: dblp |
 | Monojit Choudhury | DATE 1, CVPR 1, AI4Music 1, AI and Morals 1, Global South in AI 1 | 4 | joined across conferences: dblp |
-| Moo-Kyoung Chung | DATE 1, DAC 1, ISCAS 2, DOSSA 1 | 4 | joined across conferences: dblp |
 | Morteza Ziyadi | CVPR 1, NeurIPS (NIPS) 3, MTI-LLM 1 | 4 | joined across conferences: dblp |
 | Motahhare Eslami | NeurIPS (NIPS) 1, LLM Evaluation 1, RegML 2, Muslims in ML 1 | 4 | joined across conferences: dblp |
 | Motoi Okuda | ISCAS 4, SC (Supercomputing) 1 | 4 | joined across conferences: initials |
@@ -34049,6 +34146,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Paolo Amato | DATE 2, ISCAS 2, DSD 1 | 4 | joined across conferences: dblp |
 | Partha P. Talukdar | NeurIPS (NIPS) 2, AKBC 3 | 4 | joined across conferences: dblp |
 | Pashootan Vaezipoor | NeurIPS (NIPS) 2, Deep RL 1, KR2ML 1, SoLaR 1 | 4 | joined across conferences: dblp |
+| Patrick Crowley | ISCAS 1, SC (Supercomputing) 1, ICS 1, MICRO (Microprogramming Workshop) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Patrick Le Callet | ISCAS 2, CVPR 1, NeurIPS (NIPS) 1, Global South in AI 1 | 4 | joined across conferences: dblp |
 | Patrick Schwab | NeurIPS (NIPS) 2, ML to Clinical Practice 1, WHY 1, FM4LS 1 | 4 | joined across conferences: dblp |
 | Paul T. Lin | SC (Supercomputing) 3, PMBS 2 | 4 | joined across conferences: dblp |
@@ -34451,6 +34549,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ali Ahari | DATE 1, FPL 2, SEAA 1 | 4 | joined across conferences: dblp |
 | Ali Athar | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Ali Dasdan | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
+| Ali Eker | SC (Supercomputing) 1, PADS 3 | 4 | joined across conferences: dblp |
 | Ali Emre Pusane | DATE 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Ali Fazli Yeknami | ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Ali Hariri | NeurIPS (NIPS) 2, ML4PS (DLPS) 1, AI4Science 1 | 4 | joined across conferences: dblp |
@@ -34588,10 +34687,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Oberweis | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
 | Andreas Polze | SEAA 1, SAC 1, ROSS 1, PARMA-DITAM (PARMA) 1 | 4 | joined across conferences: dblp |
 | Andreas Reiter | SAC 2, ScalAH (ScalA) 1, ICS 1 | 4 | joined across conferences: dblp |
+| Andreas Riener | ASENSIS 1, ARCS (Architektur von Rechensystemen) 1, CoSDEO 1, PADS 1 | 4 | joined across conferences: dblp |
 | Andreas Robinson | ISCAS 1, CVPR 2, IWMV 1 | 4 | joined across conferences: dblp, initials |
 | Andreas Schallenberg | DATE 1, FPL 3 | 4 | joined across conferences: dblp |
 | Andreas Schäfer | ExaMPI 1, IA3 1, ScalAH (ScalA) 1, WOLFHPC 1 | 4 | joined across conferences: dblp |
-| Andreas Terzis | SAC 1, NeurIPS (NIPS) 2, IWQoS 1 | 4 | joined across conferences: dblp |
 | Andreas Wassatsch | ISCAS 3, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | Andreas Wieser | CVPR 3, PCV 1 | 4 | joined across conferences: dblp |
 | Andreas Ziegler | CVsports 3, EventVision 1 | 4 | joined across conferences: dblp |
@@ -34624,7 +34723,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andrew R. Siegel | SC (Supercomputing) 2, Co-HPC 1, PMBS 1 | 4 | joined across conferences: dblp |
 | Andrew Rosen | NeurIPS (NIPS) 1, Diffusion Models 1, AI4Mat 1, AI4Science 1 | 4 | joined across conferences: dblp |
 | Andrew Rouditchenko | CVPR 3, MMLV 1 | 4 | joined across conferences: dblp |
-| Andrew Stephen McGough | SC (Supercomputing) 1, WORKS 1, CVPR 1, NAS 1 | 4 | joined across conferences: dblp |
 | Andrew W. Nagle | DAC 3, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
 | Andrew Williams | NeurIPS (NIPS) 1, BERT2S 1, R0-FoMo 1, TSALM 1 | 4 | joined across conferences: dblp |
 | Andrzej Buller | IWLS 1, IWSBP 1, RM 1, DSD 1 | 4 | joined across conferences: initials, same name |
@@ -34943,11 +35041,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bernhard Alois Moser | ISCAS 2, NeurIPS (NIPS) 1, NeurReps 1 | 4 | joined across conferences: dblp |
 | Bernhard Fischer | DATE 2, DSD 1, SAC 1 | 4 | joined across conferences: dblp |
 | Bernhard Hoppe | DAC 1, FPL 1, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp |
+| Bernhard Rumpe | SEAA 2, ES4CPS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Bernhard Scholz | ICS 1, SCOPES 3 | 4 | joined across conferences: dblp |
 | Bernhard Schäfl | NeurIPS (NIPS) 1, AMHN 1, TRL 1, WiML 1 | 4 | joined across conferences: dblp |
 | Bert Gyselinckx | DAC 1, ASP-DAC 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Bert Huang | Structured Prediction 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Bertrand Granado | FPL 1, DSD 1, VLSI-SoC (IFIP VLSI) 1, ISFPGA 1 | 4 | joined across conferences: dblp |
+| Betis Baheri | QCCC 3, PADS 1 | 4 | joined across conferences: dblp |
 | Bhakti Baheti | WAD 1, WiCV 1, Agriculture-Vision 2 | 4 | joined across conferences: dblp |
 | Bhalaji Nagarajan | CVPR 2, Agriculture-Vision 1, MTF 1 | 4 | joined across conferences: dblp |
 | Bharat Prakash | NeurIPS (NIPS) 1, FMDM 1, LaReL 1, Robot Learning 1 | 4 | joined across conferences: dblp |
@@ -35001,7 +35101,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Biswajit Khara | SC (Supercomputing) 2, AI4S (MLHPC) 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Bivas Mitra | SAC 3, SASO 1 | 4 | joined across conferences: dblp |
 | Bixin Li | SAC 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
-| Björn Þór Jónsson | ISCAS 2, IViSE 2 | 4 | joined across conferences: initials |
 | Blake Martin | AIM-FM 1, Imageomics 1, Strategic Behavior 1, StratML 1 | 4 | joined across conferences: dblp |
 | Blesson Varghese | DIDC (DADC) 1, FlexScience (ScienceCloud) 1, WHPCF 2 | 4 | joined across conferences: dblp |
 | Bo Bai | CVPR 1, CLIC 1, NeurIPS (NIPS) 1, ML and Compression 1 | 4 | joined across conferences: dblp, same name |
@@ -35100,6 +35199,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bruce H. Krogh | DATE 2, ICCAD 2 | 4 | joined across conferences: dblp |
 | Bruce Yen | IWLS 2, ULSIWS 2 | 4 | joined across conferences: same name |
 | Bruno Andreis | NeurIPS (NIPS) 3, ML4AD (MLITS) 1 | 4 | joined across conferences: dblp |
+| Bruno Ciciani | SASO 1, PADS 3 | 4 | joined across conferences: dblp |
 | Bruno Mirbach | PBVS (OTCBVS) 2, HAU3D 1, MSF 1 | 4 | joined across conferences: dblp |
 | Bruno Robisson | DATE 1, VLSI-SoC (IFIP VLSI) 2, DUHDe 1 | 4 | joined across conferences: dblp |
 | Bryan G. Hickerson | DATE 1, DAC 3 | 4 | joined across conferences: dblp |
@@ -35404,6 +35504,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christian Lehner | ACSOS (ICAC) 2, SISSY 1, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | Christian S. Jensen | SAC 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Christian Schmidt | CVPR 1, OpenSUN3D 1, NeurIPS (NIPS) 1, AFM 1 | 4 | joined across conferences: dblp |
+| Christian Sporrer | DATE 1, VLSI-SoC (IFIP VLSI) 1, PADS 2 | 4 | joined across conferences: dblp |
 | Christian Tenllado | DATE 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Christian Vogt | DATE 2, ISCAS 1, EventVision 1 | 4 | joined across conferences: dblp |
 | Christian Zebelein | DATE 3, SCOPES 1 | 4 | joined across conferences: dblp |
@@ -35530,6 +35631,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Corey W. Arnold | CVMI 1, Weakly Supervised Learning 1, DCAMI 1, NeXD 1 | 4 | joined across conferences: dblp |
 | Corinna G. Lee | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 3 | 4 | joined across conferences: dblp |
 | Cormac Herley | ISCAS 3, SAC 1 | 4 | joined across conferences: dblp |
+| Corrado Priami | SAC 3, PADS 1 | 4 | joined across conferences: dblp |
 | Cory McLean | NeurIPS (NIPS) 1, AIM-FM 1, LMRL 2 | 4 | joined across conferences: dblp |
 | Craig D. Ulmer | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, INDIS 1, PDSW (PDSW-DISCS) 1 | 4 | joined across conferences: dblp |
 | Cristian Buc Calderon | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
@@ -35559,6 +35661,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dae Young Park | SAC 1, CVPR 1, NeurIPS (NIPS) 1, GenAI in Finance 1 | 4 | joined across conferences: dblp |
 | Daehong Kim | DAC 2, ICCAD 1, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Daehyun Ji | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
+| Daejin Park | ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Daeyoung Kim | DAC 1, NeurIPS (NIPS) 1, UniReps 1, AdvML-Frontiers 1 | 4 | joined across conferences: dblp, same name |
 | Daeyun Shin | CVPR 3, SUMO 1 | 4 | joined across conferences: dblp |
 | Dag Johansen | SAC 2, VTDC 2 | 4 | joined across conferences: dblp |
@@ -35573,8 +35676,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dajie Zeng | ASP-DAC 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Dakshina Dasari | DATE 1, ASP-DAC 1, DSD 2 | 4 | joined across conferences: dblp |
 | Dale E. Hocevar | DAC 1, ICCAD 1, ISCAS 2 | 4 | joined across conferences: dblp, initials |
+| Damian Dechev | SAC 1, EduHPC 1, PMBS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Dan Bao | ASP-DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
-| Dan C. Marinescu | ISCAS 1, SASO 2, PerAda 1 | 4 | joined across conferences: dblp, initials |
 | Dan Friedman | NeurIPS (NIPS) 3, UniReps 1 | 4 | joined across conferences: dblp |
 | Dan Fu | NeurIPS (NIPS) 3, ENLSP 1 | 4 | joined across conferences: dblp |
 | Dan Jiao | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
@@ -35598,6 +35701,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daniel D'souza | CVPR 1, NeurIPS (NIPS) 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 4 | joined across conferences: dblp |
 | Daniel Daza | NeurIPS (NIPS) 3, GLFrontiers 1 | 4 | joined across conferences: dblp |
 | Daniel Eckerbert | ASP-DAC 1, ISCAS 2, DSD 1 | 4 | joined across conferences: dblp |
+| Daniel F. Huber | CVPR 3, PADS 1 | 4 | joined across conferences: initials |
 | Daniel Gallo Fernández | NeurIPS (NIPS) 1, AFM 1, AI4Music 1, SSL-TP 1 | 4 | joined across conferences: dblp |
 | Daniel Geist | DAC 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Daniel Gracia Pérez | DATE 2, DSD 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
@@ -35828,7 +35932,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Diego Latella | SAC 2, SCOPES 1, FoCAS 1 | 4 | joined across conferences: dblp |
 | Diego Reforgiato Recupero | DSD 1, SAC 2, ISFPGA 1 | 4 | joined across conferences: dblp |
 | Diego Romeres | EWM 1, GPSMDMS 1, Instruction 1, ReALML 1 | 4 | joined across conferences: dblp |
-| Dikpal Reddy | ISCAS 1, CVPR 3 | 4 | joined across conferences: initials |
 | Dilara Gokay | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Dileep A. Divekar | ICCAD 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Dima Kilani | ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
@@ -36069,7 +36172,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eric Weigle | SC (Supercomputing) 1, HPDC 3 | 4 | joined across conferences: dblp |
 | Erick Lavoie | SASO 3, FL-NeurIPS 1 | 4 | joined across conferences: dblp |
 | Erik Börjeson | ARITH 2, ISCAS 2 | 4 | joined across conferences: dblp |
-| Erik F. Dirkx | FPL 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Erik Gärtner | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Erik Jenner | NeurIPS (NIPS) 2, ML Safety 1, System-2 Reasoning 1 | 4 | joined across conferences: dblp |
 | Erik Pautsch | EduHPC 2, EPSOUQ-HPC 2 | 4 | joined across conferences: dblp |
@@ -36089,6 +36191,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eshika Saxena | NeurIPS (NIPS) 3, MATH-AI 1 | 4 | joined across conferences: dblp |
 | Esmond G. Ng | SC (Supercomputing) 2, IA3 1, PAW-ATM (PAW) 1 | 4 | joined across conferences: dblp |
 | Essaid Bensoudane | DATE 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
+| Esteban Clua | SAC 2, Robot Learning 1, PADS 1 | 4 | joined across conferences: dblp |
 | Estelle Lauga-Larroze | DATE 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
 | Esther Guerra | SEAA 1, SAC 3 | 4 | joined across conferences: dblp |
 | Esther Rodriguez | NeurIPS (NIPS) 1, UniReps 1, SPIGM 1, WiML 1 | 4 | joined across conferences: dblp |
@@ -36102,6 +36205,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Etienne Pot | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Euan Ong | NeurIPS (NIPS) 2, ATTRIB 1, SoLaR 1 | 4 | joined across conferences: dblp |
 | Eugen Brenner | DATE 1, DSD 2, DSD/SEAA WiP 1 | 4 | joined across conferences: dblp, same name |
+| Eugen Schenfeld | SC (Supercomputing) 2, ICS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Eugene Gorbatov | ACSOS (ICAC) 2, ICS 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
 | Eugene Syriani | SEAA 1, SAC 3 | 4 | joined across conferences: dblp |
 | Eungyeup Kim | CVPR 1, NeurIPS (NIPS) 2, DistShift 1 | 4 | joined across conferences: dblp |
@@ -36206,6 +36310,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Feng Tang | CVPR 3, S3D 1 | 4 | joined across conferences: dblp |
 | Feng Wang | ICCAD 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Feng Xue | ISCAS 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
+| Feng Ye | ISCAS 1, CVPR 1, NeurIPS (NIPS) 1, PADS 1 | 4 | joined across conferences: dblp, same name |
 | Feng Yu | DAC 1, NeurIPS (NIPS) 1, AI4Science 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp, same name |
 | Feng Yu | ICCAD 2, CVPR 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Feng Zhang | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
@@ -36265,7 +36370,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Francesco Lo Presti | FRAME 1, ACSOS (ICAC) 1, AI4AS 1, IWQoS 1 | 4 | joined across conferences: dblp |
 | Francesco Nex | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Francesco Pappalardo | DATE 1, ISCAS 2, DSD 1 | 4 | joined across conferences: dblp |
-| Francesco Quaglia | SAC 1, ACSOS (ICAC) 1, ICS 1, SASO 1 | 4 | joined across conferences: dblp |
 | Francesco Ratto | DATE 2, ISCAS 1, PARMA-DITAM (PARMA) 1 | 4 | joined across conferences: dblp |
 | Francis Anghinolfi | ISCAS 3, DSD 1 | 4 | joined across conferences: dblp |
 | Francis C. M. Lau | HPDC 1, IWQoS 3 | 4 | joined across conferences: dblp |
@@ -36396,6 +36500,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | George Papamakarios | NeurIPS (NIPS) 3, Score-Based Methods 1 | 4 | joined across conferences: dblp |
 | George Razvan Voicu | DATE 1, ISCAS 2, 3D Integration 1 | 4 | joined across conferences: dblp |
 | George Ungureanu | DATE 3, DSD 1 | 4 | joined across conferences: dblp |
+| George Varghese | NeurIPS (NIPS) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 1, PADS 1 | 4 | joined across conferences: dblp |
 | George York | ISCAS 1, DDDAS 1, PBVS (OTCBVS) 2 | 4 | joined across conferences: dblp |
 | George Zagaris | SC (Supercomputing) 3, UltraVis 1 | 4 | joined across conferences: dblp |
 | Georgia Giannopoulou | DATE 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
@@ -36403,6 +36508,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Georgios Albanis | CVPR 1, OmniCV 2, DistShift 1 | 4 | joined across conferences: dblp |
 | Georgios Alexandris | DATE 2, ICCAD 1, PARMA-DITAM (PARMA) 1 | 4 | joined across conferences: dblp, same name |
 | Georgios Arvanitidis | NeurIPS (NIPS) 3, NeurReps 1 | 4 | joined across conferences: dblp |
+| Georgios Diamantopoulos | DDDAS 2, PADS 2 | 4 | joined across conferences: same name |
 | Georgios Kyriazidis | DATE 1, DAC 1, ICCAD 2 | 4 | joined across conferences: dblp |
 | Georgios Papoudakis | NeurIPS (NIPS) 3, OWA 1 | 4 | joined across conferences: dblp |
 | Georgios Passalis | CVPR 3, FRGC 1 | 4 | joined across conferences: dblp |
@@ -36458,7 +36564,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gizem Yüce | CVPR 1, NeurIPS (NIPS) 2, SSL-TP 1 | 4 | joined across conferences: dblp |
 | Glenn S. Wasson | SC (Supercomputing) 1, HPDC 3 | 4 | joined across conferences: dblp |
 | Gloria Haro | CVPR 1, Component Analysis 1, CVsports 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
-| Godmar Back | SAC 1, EduHPC 1, ICS 2 | 4 | joined across conferences: dblp |
 | Gokul Soundararajan | ACSOS (ICAC) 3, ICS 1 | 4 | joined across conferences: dblp |
 | Gong Zhang | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1, IWQoS 2 | 4 | joined across conferences: dblp |
 | Gonzalo Carvajal | DATE 2, VLSI-SoC (IFIP VLSI) 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -36515,6 +36620,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guangzhi Qu | SAC 1, ACSOS (ICAC) 2, GLFrontiers 1 | 4 | joined across conferences: dblp |
 | Guanhua Chen | ICCAD 1, ISCAS 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Guanhua Wang | DATE 1, ISCAS 1, ICS 1, ML for Systems 1 | 4 | joined across conferences: dblp |
+| Guanhua Yan | IWQoS 2, PADS 2 | 4 | joined across conferences: dblp |
 | Guanhua Zhang | NeurIPS (NIPS) 2, LLM Evaluation 2 | 4 | joined across conferences: dblp |
 | Guansong Lu | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Guantao Liu | DAC 1, ASP-DAC 2, SCOPES 1 | 4 | joined across conferences: dblp |
@@ -36822,6 +36928,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hengshan Yue | DATE 1, DAC 2, SC (Supercomputing) 1 | 4 | joined across conferences: dblp |
 | Hengtong Hu | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Hengxing Cai | NeurIPS (NIPS) 3, FM4Science 1 | 4 | joined across conferences: dblp |
+| Henning S. Mortveit | FPL 1, SC (Supercomputing) 1, ICS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Henning Sahlbach | DATE 3, FPL 1 | 4 | joined across conferences: dblp |
 | Henok Biadglign Ademtew | CVPR 1, NeurIPS (NIPS) 1, Black in AI 1, Global South in AI 1 | 4 | joined across conferences: dblp |
 | Henrik Kretzschmar | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -36833,6 +36940,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hermann Meuth | IWSBP 1, DAC 1, FPL 1, ISCAS 1 | 4 | joined across conferences: dblp, same name |
 | Hervé Delingette | CVPR 3, Diffusion Models 1 | 4 | joined across conferences: dblp |
 | Hervé Petit | ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: initials |
+| Hessam S. Sarjoughian | ASP-DAC 1, PADS 3 | 4 | joined across conferences: dblp |
 | Heung-Kyu Lee | ISCAS 3, SAC 1 | 4 | joined across conferences: dblp |
 | Heyan Huang | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Heyue Li | ISCAS 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -36985,6 +37093,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hugo Yèche | NeurIPS (NIPS) 1, AIM-FM 1, TS4H 1, TSALM 1 | 4 | joined across conferences: dblp |
 | Hui Cai | NeurIPS (NIPS) 1, IWQoS 3 | 4 | joined across conferences: dblp |
 | Hui Ding | Feedback Computing (FeBID) 1, CVPR 3 | 4 | joined across conferences: same name |
+| Hui Fang | DATE 1, ASP-DAC 1, NeurIPS (NIPS) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Hui Jin | ISCAS 1, NeurIPS (NIPS) 1, AFM 1, Bayesian Deep Learning 1 | 4 | joined across conferences: dblp |
 | Hui Kang | HPDC 1, ACSOS (ICAC) 1, SASO 1, CVPR 1 | 4 | joined across conferences: dblp |
 | Hui Li | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -37207,7 +37316,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jan Kotera | CVPR 3, NeurReps 1 | 4 | joined across conferences: dblp |
 | Jan Kybic | CVPR 2, MMBIA 1, BIC 1 | 4 | joined across conferences: dblp |
 | Jan Lappas | DATE 1, ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
-| Jan Lemeire | FPL 1, SC (Supercomputing) 1, Causality 2008 1, ISFPGA 1 | 4 | joined across conferences: dblp |
 | Jan Marco Leimeister | SISSY 1, CoSDEO 1, LIFELIKE (SAOS) 2 | 4 | joined across conferences: dblp |
 | Jan Philipp Thoma | DATE 2, NanoSec 2 | 4 | joined across conferences: dblp |
 | Jan Reznícek | DSD 3, RESCUE 1 | 4 | joined across conferences: dblp |
@@ -37220,6 +37328,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jana M. Weber | NeurIPS (NIPS) 1, MLSB 1, AI4Mat 1, GenBio 1 | 4 | joined across conferences: dblp |
 | Janakiraman Viraraghavan | DAC 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Jane H. Lee | NeurIPS (NIPS) 3, OPT 1 | 4 | joined across conferences: dblp |
+| Jane Hillston | SAC 1, FoCAS 1, PADS 2 | 4 | joined across conferences: dblp |
 | Janet Olson | DATE 3, ICCAD 1 | 4 | joined across conferences: dblp |
 | JangHyeon Lee | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Janghwan Lee | DAC 1, NeurIPS (NIPS) 2, ML4PS (DLPS) 1 | 4 | joined across conferences: dblp |
@@ -37260,7 +37369,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Je Won Yeom | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Jea Kwon | NeurIPS (NIPS) 2, MemARI 1, WiML 1 | 4 | joined across conferences: dblp |
 | Jean Feydy | CVPR 1, NeurIPS (NIPS) 2, MLSB 1 | 4 | joined across conferences: dblp |
-| Jean François Santucci | DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Jean-Baptiste Poline | MMBIA 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Jean-Bernard Hayet | CVPR 1, PBVS (OTCBVS) 1, VOCVALC 1, Precognition 1 | 4 | joined across conferences: dblp |
 | Jean-Christophe Le Lann | DATE 2, DSD 1, OSDA 1 | 4 | joined across conferences: dblp |
@@ -37582,6 +37690,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinghao Zhou | CVPR 2, MMBIA 1, SSL-TP 1 | 4 | joined across conferences: dblp |
 | Jinghui Lu | ISCAS 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Jinghui Zhang | DATE 1, CVPR 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp, same name |
+| Jinghui Zhong | NeurIPS (NIPS) 2, PADS 2 | 4 | joined across conferences: dblp |
 | Jingjing Guo | ICCAD 1, ISCAS 2, SAC 1 | 4 | joined across conferences: dblp |
 | Jingjing Jiang | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Jingjing Qian | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
@@ -37652,6 +37761,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinyong Jung | DATE 3, ICCAD 1 | 4 | joined across conferences: dblp |
 | Jinyu Zhan | DAC 1, ICCAD 1, ASP-DAC 1, SAC 1 | 4 | joined across conferences: dblp, same name |
 | Jinyu Zhang | ICCAD 1, ASP-DAC 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
+| Jinyuan Jia | CVPR 2, NeurIPS (NIPS) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Jinzhao Li | CVPR 2, NeurIPS (NIPS) 1, CompSust 1 | 4 | joined across conferences: dblp |
 | Jinzhi Zhang | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Jinzhou Tang | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -37827,7 +37937,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | José C. Costa | IWLS 1, DATE 1, ICCAD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp, same name |
 | José Carlos S. Palma | DATE 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
 | José Luis Núñez | FPL 2, DSD 1, ISFPGA 1 | 4 | joined across conferences: dblp |
-| José Luis Risco-Martín | DATE 2, DSD 2 | 4 | joined across conferences: dblp |
 | José Martinez | SAC 3, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: same name |
 | José Miguel Buenaposada | CVPR 1, ANM 1, VLMP 1, ABAW 1 | 4 | joined across conferences: dblp, initials |
 | José R. Zubizarreta | NeurIPS (NIPS) 2, CML4Impact 2 | 4 | joined across conferences: dblp |
@@ -38097,6 +38206,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Karthik Rajagopal | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
 | Kartik Thakral | CVPR 3, TCV 1 | 4 | joined across conferences: dblp |
 | Kary A. C. S. Ocaña | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, WORKS 2 | 4 | joined across conferences: dblp |
+| Kashif Zia | SASO 1, PADS 3 | 4 | joined across conferences: dblp |
 | Kaspar Märtens | NeurIPS (NIPS) 2, Efficient Reasoning 1, SEA 1 | 4 | joined across conferences: dblp |
 | Katayoun Neshatpour | DATE 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Katerina Slaninová | DATE 3, DSD 1 | 4 | joined across conferences: dblp |
@@ -38161,6 +38271,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kengo Nakata | ASP-DAC 2, ISCAS 2 | 4 | joined across conferences: dblp |
 | Kenichi Hagihara | ISCAS 1, SAC 1, WACCPD 1, PARMA-DITAM (PARMA) 1 | 4 | joined across conferences: dblp, initials |
 | Kenichi Kurihara | ISCAS 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: initials |
+| Kenichi Taniguchi | DAC 1, ASP-DAC 1, IWQoS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Kenichiro Anjo | ASP-DAC 1, FPL 2, DRS 1 | 4 | joined across conferences: dblp |
 | Kenji Enomoto | CVPR 3, EarthVision 1 | 4 | joined across conferences: dblp |
 | Kenji Iwata | DAC 1, CVPR 2, ChaLearn LAP 1 | 4 | joined across conferences: dblp |
@@ -38226,14 +38337,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kisaburo Nakazawa | ASP-DAC 1, SC (Supercomputing) 1, ICS 2 | 4 | joined across conferences: dblp |
 | Kishan Mehrotra | ICCAD 1, SAC 1, SC (Supercomputing) 2 | 4 | joined across conferences: dblp |
 | Kishor Jothimurugan | NeurIPS (NIPS) 2, Deep RL 1, SafeRL Control 1 | 4 | joined across conferences: dblp |
-| Kishwar Ahmed | ICCAD 1, HPDC 1, EduHPC 1, ACSOS (ICAC) 1 | 4 | joined across conferences: dblp |
 | Kisung Lee | SC (Supercomputing) 3, HPDC 1 | 4 | joined across conferences: dblp |
 | Kivanc Dincer | SC (Supercomputing) 2, HPDC 2 | 4 | joined across conferences: dblp |
 | Kiwon Yun | CVPR 1, HAU3D 1, Vision Meets Cognition 1, ChaLearn LAP 1 | 4 | joined across conferences: dblp |
 | Kiyohiro Nakayama | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Kiyoung Kim | ASP-DAC 1, Imageomics 1, Med-NeurIPS 1, MLSB 1 | 4 | joined across conferences: same name |
 | Klaus Diepold | ISCAS 1, NeurIPS (NIPS) 1, SVRHM 1, TS4H 1 | 4 | joined across conferences: dblp |
-| Klaus Herrmann | SAC 1, SASO 1, PerAda 1, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | Klaus Marius Hansen | SAC 1, VTDC 1, SASO 2 | 4 | joined across conferences: dblp |
 | Ko Yoshikawa | DAC 3, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Koduvayur (Suba) Subbalakshmi | ISCAS 1, NeurIPS (NIPS) 1, All Things Attention 1, GenAI in Finance 1 | 4 | joined across conferences: dblp |
@@ -38306,7 +38415,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kuo-Chiang Chang | ASP-DAC 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Kuo-Chin Fan | ISCAS 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Kuo-Liang Cheng | DAC 1, ICCAD 2, ASP-DAC 1 | 4 | joined across conferences: dblp |
-| Kurt Rothermel | SAC 1, PerAda 1, ARCS (Architektur von Rechensystemen) 2 | 4 | joined across conferences: dblp |
 | Kwang Sub Yoon | ISMVL 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Kwang-Ting Cheng | IWLS 2, ISCAS 2 | 4 | joined across conferences: same name |
 | Kwok-Shing Leung | DAC 1, ICCAD 2, ISCAS 1 | 4 | joined across conferences: dblp |
@@ -38357,6 +38465,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lauritz Thamsen | SAC 1, WORKS 1, PECS 1, ACSOS (ICAC) 1 | 4 | joined across conferences: dblp |
 | Lauro Beltrão Costa | IA3 1, PDSW (PDSW-DISCS) 1, SE-HPCCSE 1, ICS 1 | 4 | joined across conferences: dblp |
 | Lavanya Subramanian | DAC 1, MICRO (Microprogramming Workshop) 3 | 4 | joined across conferences: dblp |
+| Lavinia Egidi | SAC 3, PADS 1 | 4 | joined across conferences: dblp |
 | Lawrence Meadows | SC (Supercomputing) 2, PMBS 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Laya Rafiee Sevyeri | Bayesian Deep Learning 1, TSRML 1, XAIA 1, WiML 1 | 4 | joined across conferences: dblp |
 | Lazaros Nalpantidis | ISCAS 2, NTIRE 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -38424,6 +38533,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liang Guang | DSD 2, NoCArc 1, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | Liang Han | ICS 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Liang Hu | NeurIPS (NIPS) 3, SSL-TP 1 | 4 | joined across conferences: same name |
+| Liang Liang | WORKS 2, CVPR 1, PADS 1 | 4 | joined across conferences: dblp |
 | Liang Liu | CVPR 2, IWQoS 2 | 4 | joined across conferences: dblp |
 | Liang Lu | FPL 1, ISCAS 3 | 4 | joined across conferences: dblp |
 | Liang Shi | ISCAS 1, CVPR 1, WAD 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -38451,7 +38561,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lihui Jiang | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Lijun Ding | NeurIPS (NIPS) 3, OPT 1 | 4 | joined across conferences: dblp |
 | Likai Pei | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
-| Lili Chen | SAC 1, CVPR 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Lilian Calvet | CVPR 2, DCAMI 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Liliane Momeni | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Lily Goli | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
@@ -38581,7 +38690,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lucas Nunes | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Lucas Nussbaum | SC (Supercomputing) 1, CLADE 1, P-RECS 1, VHPC 1 | 4 | joined across conferences: dblp |
 | Lucas Teixeira | SAC 1, VUHCS (Look Into Person) 1, NeurIPS (NIPS) 1, NeurReps 1 | 4 | joined across conferences: dblp |
-| Luciano Bononi | DATE 3, DSD 1 | 4 | joined across conferences: dblp |
 | Lucie Charlotte Magister | NeurIPS (NIPS) 1, GLFrontiers 1, UniReps 1, HiLL 1 | 4 | joined across conferences: dblp |
 | Lucien Walewski | AI4Mat 2, AI4Science 2 | 4 | joined across conferences: same name |
 | Ludovic Dos Santos | NeurIPS (NIPS) 3, Meta-Learning 1 | 4 | joined across conferences: dblp |
@@ -38667,6 +38775,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Malek Safieh | ARITH 2, DATE 2 | 4 | joined across conferences: dblp |
 | Malgorzata Gwiazda | BERT2S 1, GenAI in Finance 1, TS4H 1, WiML 1 | 4 | joined across conferences: dblp |
 | Malgorzata Steinder | SC (Supercomputing) 1, HPDC 1, ACSOS (ICAC) 2 | 4 | joined across conferences: dblp |
+| Malolan Chetlur | IWQoS 2, PADS 2 | 4 | joined across conferences: dblp |
 | Man-Chung Yue | NeurIPS (NIPS) 3, OPT 1 | 4 | joined across conferences: dblp |
 | Man-Ki Yoon | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
 | Manabu Kotani | ASP-DAC 2, FPL 1, ISCAS 1 | 4 | joined across conferences: dblp, initials |
@@ -38774,6 +38883,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mark Heimann | NeurIPS (NIPS) 2, GLFrontiers 2 | 4 | joined across conferences: dblp |
 | Mark Milward | DATE 1, ASP-DAC 1, FPL 2 | 4 | joined across conferences: dblp |
 | Mark Muir | DATE 1, FPL 3 | 4 | joined across conferences: dblp |
+| Mark Plagge | PMBS 1, MLNCP 1, PADS 2 | 4 | joined across conferences: dblp |
 | Mark Raugas | PAW-ATM (PAW) 1, IPDRM 1, MATH-AI 2 | 4 | joined across conferences: dblp |
 | Mark Roberts | DAC 2, SC (Supercomputing) 1, GenPlan 1 | 4 | joined across conferences: dblp |
 | Markus Fritscher | DATE 1, DSD 1, RISC-V HPC 1, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
@@ -38794,7 +38904,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maroun Ojail | DATE 1, FPL 1, DSD 1, PARMA-DITAM (PARMA) 1 | 4 | joined across conferences: dblp |
 | Marta Andronic | FPL 2, ISFPGA 2 | 4 | joined across conferences: dblp |
 | Marta Mrak | ISCAS 1, NTIRE 1, CLIC 2 | 4 | joined across conferences: dblp |
-| Marten Lohstroh | DATE 2, DAC 1, SAC 1 | 4 | joined across conferences: dblp |
 | Martha Schnieber | IWLS 1, RM 1, DSD 2 | 4 | joined across conferences: same name |
 | Martin Bauer | Diff-CVML 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Martin Bichler | NeurIPS (NIPS) 2, Strategic Behavior 1, StratML 1 | 4 | joined across conferences: dblp |
@@ -38827,6 +38936,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martina Seidl | DATE 2, SAC 2 | 4 | joined across conferences: dblp |
 | Marvin Schmitt | NeurIPS (NIPS) 1, GPSMDMS 2, UniReps 1 | 4 | joined across conferences: dblp |
 | Marwan A. Mattar | LCVPR 1, CVAVI 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
+| Mary L. Bailey | DAC 1, ICCAD 1, HPDC 1, PADS 1 | 4 | joined across conferences: dblp |
 | Mary L. Comer | ISCAS 1, CVMI 1, AI4Space 2 | 4 | joined across conferences: dblp |
 | Maryam Ashouei | DATE 1, DAC 1, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp |
 | Maryam Fatemi | CVPR 2, WAD 2 | 4 | joined across conferences: dblp |
@@ -38894,6 +39004,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matthew Hong | ML4CD 2, DL4C 1, FM4Science 1 | 4 | joined across conferences: dblp |
 | Matthew J. Hoffman | PBVS (OTCBVS) 3, Moving Cameras 1 | 4 | joined across conferences: dblp |
 | Matthew J. Koop | SC (Supercomputing) 2, ICS 2 | 4 | joined across conferences: dblp |
+| Matthew J. Sottile | SC (Supercomputing) 2, WORKS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Matthew J. Vowels | CVPR 2, CiV 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Matthew Jacob Thazhuthaveetil | SC (Supercomputing) 1, ICS 2, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
 | Matthew Kowal | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -38919,6 +39030,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maurice van Keulen | SAC 1, CVPR 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Mauricio Barahona | ISCAS 1, NeurIPS (NIPS) 1, AI Virtual Cells 1, AI4Science 1 | 4 | joined across conferences: dblp |
 | Mauricio Marcano | ISCAS 1, DSD 3 | 4 | joined across conferences: dblp |
+| Mauricio Marín | HPDC 1, PADS 3 | 4 | joined across conferences: dblp |
 | Mauricio Reyes | CVPR 1, Med-NeurIPS 3 | 4 | joined across conferences: same name |
 | Maurizio Morisio | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
 | Max Austin | IWLS 2, DATE 1, ICCAD 1 | 4 | joined across conferences: dblp, same name |
@@ -39023,6 +39135,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michael Hirsch | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Michael Hu | CVPR 1, NeurIPS (NIPS) 2, Vision Transformers 1 | 4 | joined across conferences: dblp |
 | Michael J Smith | NeurIPS (NIPS) 1, ML4PS (DLPS) 1, Climate Change AI 2 | 4 | joined across conferences: dblp |
+| Michael J. Hartman | DAC 1, ICCAD 1, ISCAS 1, PADS 1 | 4 | joined across conferences: dblp, initials |
 | Michael J. Liebelt | ARITH 2, ISCAS 1, DSD 1 | 4 | joined across conferences: dblp |
 | Michael James | ISCAS 1, SC (Supercomputing) 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp, initials |
 | Michael Kirchhof | NeurIPS (NIPS) 2, SafeGenAI 2 | 4 | joined across conferences: same name |
@@ -39083,6 +39196,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michał Sadowski | NeurIPS (NIPS) 1, AI4Science 3 | 4 | joined across conferences: dblp |
 | Michel Cosnard | ARITH 1, ICS 2, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | Michel Devy | FPL 2, DSD 1, CVPR 1 | 4 | joined across conferences: dblp |
+| Michel Diaz | DAC 1, SEAA 1, HPDC 1, PADS 1 | 4 | joined across conferences: dblp |
 | Michel Langevin | DATE 2, ASP-DAC 1, ISCAS 1 | 4 | joined across conferences: dblp, initials |
 | Michele Albano | SEAA 1, DSD/SEAA WiP 1, SAC 1, ESHPS 1 | 4 | joined across conferences: dblp, same name |
 | Michele Borgatti | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
@@ -39185,6 +39299,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mingyang Xie | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Mingye Song | DATE 2, ASP-DAC 2 | 4 | joined across conferences: dblp |
 | Mingyu Jin | SAC 1, CVPR 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
+| Mingyu Yang | NeurIPS (NIPS) 3, PADS 1 | 4 | joined across conferences: dblp |
 | Mingyuan Fan | CVPR 2, NTIRE 2 | 4 | joined across conferences: dblp |
 | Mingyuan Tao | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Mingzhe Li | SC (Supercomputing) 1, CVPR 3 | 4 | joined across conferences: dblp |
@@ -39337,6 +39452,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Munkhjargal Gochoo | AI City 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Muralikrishnan Gopalakrishnan Meena | SC (Supercomputing) 1, AI4S (MLHPC) 1, Quantum-HPC Software Frameworks 1, SFWQHPC 1 | 4 | joined across conferences: dblp |
 | Murari Mani | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
+| Murat Yuksel | IWQoS 2, PADS 2 | 4 | joined across conferences: dblp |
 | Murray Campbell | ICS 1, CVPR 1, NeurIPS (NIPS) 1, Meta-Learning 1 | 4 | joined across conferences: dblp |
 | Mustafa M. Tikir | SC (Supercomputing) 3, ICS 1 | 4 | joined across conferences: dblp |
 | Muxi Chen | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
@@ -39386,11 +39502,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nancy Ying Zhou | DAC 2, ICCAD 1, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Nanda Gopal | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
 | Nanda K. Unnikrishnan | ICCAD 1, ISCAS 3 | 4 | joined across conferences: dblp |
-| Nandakishore Santhi | SC (Supercomputing) 1, PMBS 1, RISC-V HPC 1, ICS 1 | 4 | joined across conferences: dblp |
 | Nandan Kumar Jha | ICCAD 1, NeurIPS (NIPS) 1, ATTRIB 1, OPT 1 | 4 | joined across conferences: dblp |
 | Nandish Chattopadhyay | DATE 1, DAC 2, DSD 1 | 4 | joined across conferences: dblp |
 | Nanditha P. Rao | ISCAS 1, DSD 3 | 4 | joined across conferences: dblp |
 | Naoyuki Onodera | SC (Supercomputing) 1, ScalAH (ScalA) 3 | 4 | joined across conferences: dblp |
+| Naraig Manjikian | DATE 1, DAC 2, PADS 1 | 4 | joined across conferences: dblp |
+| Narayan B. Mandayam | DAC 1, PROCAMS 1, WiML 1, PADS 1 | 4 | joined across conferences: dblp |
 | Narayanan Kasthuri | AI-Science 1, DLS 1, XLOOP 1, CVPR 1 | 4 | joined across conferences: dblp |
 | Narjes Nourzad | NeurIPS (NIPS) 1, LAW 1, SEA 1, AI4NextG 1 | 4 | joined across conferences: dblp |
 | Naser MohammadZadeh | DATE 2, DSD 2 | 4 | joined across conferences: dblp |
@@ -39559,7 +39676,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Noam Shental | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Noboru Koshizuka | ASP-DAC 1, SAC 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Nobuyoshi Nomizu | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
-| Nobuyuki Ohba | DAC 1, ASP-DAC 2, FPL 1 | 4 | joined across conferences: dblp |
 | Noemie Beringuier-Boher | DATE 1, DSD 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Norbert Abel | DATE 1, FPL 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Norbert Fortin | NeurIPS (NIPS) 3, AI4Science 1 | 4 | joined across conferences: dblp |
@@ -39732,6 +39848,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pavel Parízek | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
 | Pavel Zaykov | DATE 1, DAC 1, DSD 2 | 4 | joined across conferences: dblp |
 | Pavlo Lutsik | NeurIPS (NIPS) 3, CRL 1 | 4 | joined across conferences: dblp |
+| Pavlos Konas | DAC 2, PADS 2 | 4 | joined across conferences: dblp |
 | Pavlos M. Mattheakis | IWLS 1, DATE 1, DAC 1, FPL 1 | 4 | joined across conferences: dblp, same name |
 | Pawel Tomaszewicz | FPL 1, DSD 3 | 4 | joined across conferences: dblp |
 | Payal Mohapatra | CVPR 1, NeurIPS (NIPS) 2, TS4H 1 | 4 | joined across conferences: dblp |
@@ -39805,6 +39922,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Peter Hallschmid | DAC 1, FPL 2, ISFPGA 1 | 4 | joined across conferences: dblp |
 | Peter I. Corke | FPL 1, DeepVision 1, Deep Learning for Robotic Vision 2 | 4 | joined across conferences: dblp |
 | Peter Kollig | DATE 1, ASP-DAC 1, ISCAS 1, ISFPGA 1 | 4 | joined across conferences: dblp |
+| Peter L. Reiher | SAC 2, PADS 2 | 4 | joined across conferences: dblp |
+| Peter M. A. Sloot | FPL 1, HPRCTA 1, PADS 2 | 4 | joined across conferences: dblp |
 | Peter M. W. Knijnenburg | DATE 1, DSD 1, ICS 2 | 4 | joined across conferences: dblp |
 | Peter Mandl | SEAA 2, MUCS 2 | 4 | joined across conferences: dblp |
 | Peter Mendygral | SC (Supercomputing) 2, HPPSS 2 | 4 | joined across conferences: dblp |
@@ -39837,6 +39956,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Philippe Preux | NeurIPS (NIPS) 2, Deep RL 1, Robot Learning 1 | 4 | joined across conferences: dblp |
 | Philippe Tanguy | DSD 3, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | Phill-Kyu Rhee | ICCAD 1, ISCAS 3 | 4 | joined across conferences: initials |
+| Phillip M. Dickens | HPDC 2, PADS 2 | 4 | joined across conferences: dblp |
 | Phillip Pope | CVPR 2, NeurIPS (NIPS) 1, DiffGeo4DL 1 | 4 | joined across conferences: dblp |
 | Phu Hong Nguyen | SEAA 2, SAC 2 | 4 | joined across conferences: dblp |
 | Phuong Ha Nguyen | DATE 1, DSD 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
@@ -39853,6 +39973,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pieter De Wit | DATE 2, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Pieter Maris | SC (Supercomputing) 1, P3HPC 1, PMBS 1, WACCPD 1 | 4 | joined across conferences: dblp |
 | Pieter Palmers | DATE 1, DAC 1, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
+| Pietro Manzoni | DSD 1, SEAA 1, SAC 1, PADS 1 | 4 | joined across conferences: dblp |
 | Pietro Sittoni | NeurIPS (NIPS) 1, ML4PS (DLPS) 1, AI4Science 1, FM4Science 1 | 4 | joined across conferences: dblp |
 | Pilar Cossio | NeurIPS (NIPS) 2, Imageomics 1, MLSB 1 | 4 | joined across conferences: dblp |
 | Pim Tuyls | DATE 1, FPL 1, ISCAS 2 | 4 | joined across conferences: dblp |
@@ -39988,6 +40109,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qing Ping | CVPR 3, Subjective Attributes 1 | 4 | joined across conferences: dblp |
 | Qing Song | CVPR 2, NTIRE 2 | 4 | joined across conferences: dblp |
 | Qing Su | DAC 1, ICCAD 1, ASP-DAC 1, ISCAS 1 | 4 | joined across conferences: dblp |
+| Qing Xu | ASP-DAC 1, AIM-FM 1, PADS 2 | 4 | joined across conferences: dblp, same name |
 | Qing Yang | DAC 1, ASP-DAC 1, ISCAS 2 | 4 | joined across conferences: dblp |
 | Qing Ye | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Qing Yu | CVPR 3, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: same name |
@@ -40086,7 +40208,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rajdeep Mukherjee | DATE 2, DAC 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Rajhans Singh | CVPR 1, DLGC (SkelNetOn) 1, Agriculture-Vision 1, GCV 1 | 4 | joined across conferences: dblp |
 | Rajiv Gupta | ICCAD 2, CVPR 2 | 4 | joined across conferences: dblp |
-| Rajive L. Bagrodia | DAC 1, SC (Supercomputing) 3 | 4 | joined across conferences: dblp |
 | Rajkishore Barik | SC (Supercomputing) 2, ML for Systems 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
 | Rakesh M. Verma | SAC 3, ACSOS (ICAC) 1 | 4 | joined across conferences: dblp |
 | Rakin Muhammad Shadab | DAC 1, ICCAD 1, ISFPGA 2 | 4 | joined across conferences: dblp |
@@ -40233,7 +40354,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Robert Tamburo | FPL 1, CVPR 3 | 4 | joined across conferences: dblp |
 | Robertas Damasevicius | DATE 1, DAC 1, ASP-DAC 1, WiML 1 | 4 | joined across conferences: dblp |
 | Roberto Azevedo | CVPR 3, ML and Compression 1 | 4 | joined across conferences: dblp |
-| Roberto Beraldi | SAC 1, HPDC 1, ACSOS (ICAC) 1, Agriculture-Vision 1 | 4 | joined across conferences: dblp |
 | Roberto Cordone | DATE 1, ASP-DAC 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Roberto Covino | Imageomics 1, ML4PS (DLPS) 1, MLSB 1, AI4Science 1 | 4 | joined across conferences: dblp |
 | Roberto Giorgio Rizzo | DATE 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 4 | joined across conferences: dblp |
@@ -40664,6 +40784,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shail Dave | DATE 3, DAC 1 | 4 | joined across conferences: dblp |
 | Shailja Thakur | DATE 2, ICCAD 1, R0-FoMo 1 | 4 | joined across conferences: dblp |
 | Shalev Lifshitz | NeurIPS (NIPS) 1, FMDM 1, GCRL 1, Language Gamification 1 | 4 | joined across conferences: dblp |
+| Shaloo Rakheja | DATE 1, DAC 1, ICCAD 1, PADS 1 | 4 | joined across conferences: dblp |
 | Shan Du | CVPR 1, NeurIPS (NIPS) 1, GenProCC 1, ML4AD (MLITS) 1 | 4 | joined across conferences: dblp, same name |
 | Shan Gao | ISCAS 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Shan Huang | SC (Supercomputing) 1, ICS 1, CVPR 2 | 4 | joined across conferences: dblp |
@@ -40998,6 +41119,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Siyuan Bian | CVPR 3, AI4Mat 1 | 4 | joined across conferences: dblp |
 | Siyuan Jiang | NTIRE 3, ML4PS (DLPS) 1 | 4 | joined across conferences: dblp |
 | Siyuan Miao | DAC 2, ICCAD 1, FPL 1 | 4 | joined across conferences: dblp, same name |
+| Siyuan Qian | GigaBrain Challenge 1, NeurIPS (NIPS) 2, PADS 1 | 4 | joined across conferences: dblp |
 | Siyuan Zhang | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Siyue Teng | ISCAS 1, NTIRE 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Sizhe Liu | DAC 1, NeurIPS (NIPS) 2, AIDrugX 1 | 4 | joined across conferences: dblp |
@@ -41077,6 +41199,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sri Harsha Gade | DATE 1, DAC 1, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
 | Srikanth Malla | ICS 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Srini W. Seetharam | ISCAS 3, HPDC 1 | 4 | joined across conferences: dblp |
+| Srinidhi Varadarajan | SAC 1, SC (Supercomputing) 1, PADS 2 | 4 | joined across conferences: dblp |
 | Srinivas Ravishankar | NeurIPS (NIPS) 2, BrainBodyFM 1, AKBC 1 | 4 | joined across conferences: dblp |
 | Srinivas Soumitri Miriyala | CVPR 1, WiCV 1, MAI 2 | 4 | joined across conferences: dblp |
 | Srinivas Sridharan | SC (Supercomputing) 3, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: same name |
@@ -41224,7 +41347,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sungwoong Yune | DAC 1, ICCAD 1, ASP-DAC 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
 | Sungyoung Lee | SEAA 1, SAC 2, HPDC 1 | 4 | joined across conferences: dblp |
 | Sunil D. Sherlekar | DAC 1, ICCAD 1, ASP-DAC 2 | 4 | joined across conferences: dblp |
-| Sunil Thulasidasan | HPDC 1, PMBS 1, NeurIPS (NIPS) 1, ML4Eng 1 | 4 | joined across conferences: dblp |
 | Sunjae Yoon | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Sunny Raj | ICCAD 1, ISCAS 1, CVPM 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Sunwoo Kim | DAC 1, ICS 1, CVPR 1, ISFPGA 1 | 4 | joined across conferences: dblp |
@@ -41433,6 +41555,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Naselaris | CVPR 1, NeurIPS (NIPS) 1, BrainBodyFM 1, Data on the Brain & Mind 1 | 4 | joined across conferences: dblp |
 | Thomas Ott | ISCAS 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Thomas Perschke | FPL 3, ISCAS 1 | 4 | joined across conferences: dblp |
+| Thomas Plagemann | SEAA 2, ACSOS (ICAC) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Thomas R. Furlani | SC (Supercomputing) 1, HUST 1, PMBS 1, FederatedClouds 1 | 4 | joined across conferences: dblp |
 | Thomas Ropars | SC (Supercomputing) 1, FTXS 2, SNTA 1 | 4 | joined across conferences: dblp |
 | Thomas Schmickl | SASO 2, AWARE (AWARENESS) 1, FoCAS 1 | 4 | joined across conferences: dblp |
@@ -41603,6 +41726,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Toshitsugu Sakamoto | DATE 1, FPL 1, ISFPGA 2 | 4 | joined across conferences: dblp |
 | Tracy Zhu | ATTRIB 1, RegML 1, SafeGenAI 1, SFLLM 1 | 4 | joined across conferences: dblp |
 | Travis N. Blalock | DAC 1, ISCAS 3 | 4 | joined across conferences: dblp |
+| Travis S. Humble | SFWQHPC 1, MICRO (Microprogramming Workshop) 2, PADS 1 | 4 | joined across conferences: dblp |
 | Trenton Chang | NeurIPS (NIPS) 2, CauScien 1, SafeGenAI 1 | 4 | joined across conferences: dblp |
 | Trevor McInroe | NeurIPS (NIPS) 2, Deep RL 2 | 4 | joined across conferences: dblp |
 | Trevor Steil | SC (Supercomputing) 2, IA3 2 | 4 | joined across conferences: dblp |
@@ -41701,10 +41825,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vedant Shah | CVPR 2, CRL 1, MATH-AI 1 | 4 | joined across conferences: dblp |
 | Veit Hagenmeyer | SEAA 2, Climate Change AI 1, WiML 1 | 4 | joined across conferences: dblp |
 | Venkata Chaitanya Krishna Chekuri | DATE 1, DAC 1, ICCAD 1, ISCAS 1 | 4 | joined across conferences: dblp |
-| Venkatram Krishnaswamy | DAC 1, ASP-DAC 1, ICS 2 | 4 | joined across conferences: dblp |
 | Vera Demberg | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Verena Ingrid Martinez Outschoorn | AI4S (MLHPC) 1, PMBS 1, DRBSD 1, IPDRM 1 | 4 | joined across conferences: dblp |
 | Verena Rieser | NeurIPS (NIPS) 2, SafeGenAI 1, SoLaR 1 | 4 | joined across conferences: dblp |
+| Veronica Gil-Costa | HPDC 1, PADS 3 | 4 | joined across conferences: dblp |
 | Vibhore Kumar | HPDC 1, ACSOS (ICAC) 3 | 4 | joined across conferences: dblp |
 | Victor Besnier | CVPR 2, NeurIPS (NIPS) 1, ML Safety 1 | 4 | joined across conferences: dblp |
 | Victor Javier Kartsch | DATE 1, ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
@@ -41718,6 +41842,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vighnesh Birodkar | CVPR 2, NeurIPS (NIPS) 1, HITY 1 | 4 | joined across conferences: dblp |
 | Vignesh Manjunath | DSD 1, DSD/SEAA WiP 1, SAC 2 | 4 | joined across conferences: dblp, same name |
 | Vijay Degalahal | DATE 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1, MICRO (Microprogramming Workshop) 1 | 4 | joined across conferences: dblp |
+| Vijay K. Garg | ICS 1, PADS 3 | 4 | joined across conferences: dblp |
 | Vikas Aggarwal | ISCAS 1, HPRCTA 2, ISFPGA 1 | 4 | joined across conferences: dblp |
 | Vikramkumar Pudi | ISCAS 3, VLSI-SoC (IFIP VLSI) 1 | 4 | joined across conferences: dblp |
 | Viktor Havel | DATE 1, ISCAS 3 | 4 | joined across conferences: dblp |
@@ -41758,7 +41883,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vitomir Struc | CVPR 1, Biometrics 2, FRCSyn 1 | 4 | joined across conferences: dblp |
 | Vitor Albiero | CVPR 1, Biometrics 1, BEFA 1, TCV 1 | 4 | joined across conferences: dblp |
 | Vittoria Gianuzzi | SEAA 1, SAC 3 | 4 | joined across conferences: dblp |
-| Vittorio Cortellessa | SEAA 3, SAC 1 | 4 | joined across conferences: dblp |
 | Vitus J. Leung | SC (Supercomputing) 1, AI4Sys 1, Co-HPC 1, ICS 1 | 4 | joined across conferences: dblp |
 | Vivek Chickermane | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
 | Vivek Gopalakrishnan | CVPR 1, CVMI 1, NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 4 | joined across conferences: dblp |
@@ -41838,6 +41962,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wei-Ting Jonas Chan | DATE 1, DAC 1, ICCAD 1, ASP-DAC 1 | 4 | joined across conferences: dblp |
 | Wei-Yun Yau | CVPR 1, PBVS (OTCBVS) 1, Biometrics 2 | 4 | joined across conferences: dblp |
 | Weibin Meng | NeurIPS (NIPS) 1, IWQoS 3 | 4 | joined across conferences: dblp |
+| Weibo Gong | CVPR 1, NeurIPS (NIPS) 1, IWQoS 1, PADS 1 | 4 | joined across conferences: dblp |
 | Weichao Mao | NeurIPS (NIPS) 3, ML for Systems 1 | 4 | joined across conferences: dblp |
 | Weichao Zhao | CVPR 1, SLRTP 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Weicheng Kuo | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -41845,6 +41970,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Weicheng Zhu | CVPR 3, SSL-TP 1 | 4 | joined across conferences: dblp |
 | Weida Wang | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Weidong Guo | ISCAS 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
+| Weidong Shi | DAC 1, HASP 2, PADS 1 | 4 | joined across conferences: dblp |
 | Weiguang Pang | DATE 1, DAC 2, CVPR 1 | 4 | joined across conferences: dblp |
 | Weiguo Pian | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Weihang Tan | DAC 1, ICCAD 1, ISCAS 1, ISFPGA 1 | 4 | joined across conferences: dblp |
@@ -41975,7 +42101,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | William Arnold | PMBS 1, ML4PS (DLPS) 1, SFLLM 1, Climate Change AI 1 | 4 | joined across conferences: dblp |
 | William B. Toms | ASP-DAC 1, FPL 1, DSD 1, ARCS (Architektur von Rechensystemen) 1 | 4 | joined across conferences: dblp |
 | William Brendel | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
+| William D. Smith | DAC 2, ICCAD 1, PADS 1 | 4 | joined across conferences: dblp |
 | William Diehl | FPL 2, DSD 2 | 4 | joined across conferences: dblp |
+| William E. Weihl | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1, PADS 2 | 4 | joined across conferences: dblp |
 | William Hebgen Guss | NeurIPS (NIPS) 3, Deep RL 1 | 4 | joined across conferences: dblp |
 | William J. Grundmann | DAC 2, ICCAD 2 | 4 | joined across conferences: dblp |
 | William K. C. Lam | DAC 3, ICCAD 1 | 4 | joined across conferences: dblp |
@@ -42111,6 +42239,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoqiang Li | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Xiaoqiang Lu | CVPR 3, NTIRE 1 | 4 | joined across conferences: dblp |
 | Xiaoqing Luo | ProTools (ESPT, VPA) 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
+| Xiaorong Li | VTDC 1, CVPR 1, PADS 2 | 4 | joined across conferences: dblp |
 | Xiaorong Pu | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Xiaoshi Wu | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Xiaotao Chen | DATE 1, DAC 1, ICCAD 1, SCOPES 1 | 4 | joined across conferences: dblp |
@@ -42135,6 +42264,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoyong Jin | NeurIPS (NIPS) 2, All Things Attention 1, AI4Science 1 | 4 | joined across conferences: dblp |
 | Xiaoyong Tang | DAC 2, ISFPGA 1, IWQoS 1 | 4 | joined across conferences: dblp |
 | Xiaoyu Feng | DATE 1, ASP-DAC 1, ISCAS 2 | 4 | joined across conferences: dblp |
+| Xiaoyu Guo | CVPR 1, NeurIPS (NIPS) 1, PADS 2 | 4 | joined across conferences: dblp, same name |
 | Xiaoyu Hao | DATE 1, DAC 1, SC (Supercomputing) 1, ICS 1 | 4 | joined across conferences: dblp |
 | Xiaoyu Ma | ISCAS 1, NeurIPS (NIPS) 1, ResponsibleFM 1, ISFPGA 1 | 4 | joined across conferences: dblp |
 | Xiaoyu Wu | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
@@ -42267,7 +42397,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xu Pan | CVPR 1, NeurIPS (NIPS) 2, MTI-LLM 1 | 4 | joined across conferences: dblp |
 | Xu Shi | ISCAS 1, CVPR 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Xu Tang | ISCAS 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
-| Xu Yan | CVPR 3, ML for Systems 1 | 4 | joined across conferences: dblp |
 | Xu Yang | SC (Supercomputing) 3, FlexScience (ScienceCloud) 1 | 4 | joined across conferences: dblp |
 | Xu Zhang | CVPR 2, EarthVision 1, GAZE 1 | 4 | joined across conferences: dblp |
 | Xu Zhao | CVPR 2, ECV 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -42301,7 +42430,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xuesong Wang | HPDC 1, DataCV (VDU) 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Xuetao Feng | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Xueyan Li | NeurIPS (NIPS) 3, AI4Music 1 | 4 | joined across conferences: dblp |
-| Xueyan Tang | SC (Supercomputing) 1, HPDC 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Xueyan Zhao | ICCAD 1, ASP-DAC 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp, same name |
 | Xueyang Yu | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Xueyi Zhang | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
@@ -42319,6 +42447,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xuying Zhang | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Xuyuan Xu | ISCAS 3, CVPR 1 | 4 | joined across conferences: dblp |
 | Xuzhe Zhao | NeurIPS (NIPS) 1, ML4PS (DLPS) 2, AI4Science 1 | 4 | joined across conferences: dblp |
+| Ya Li | CVPR 2, NeurIPS (NIPS) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Yabo Chen | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Yachun Li | CVPR 3, VUHCS (Look Into Person) 1 | 4 | joined across conferences: dblp |
 | Yadong Liu | DAC 1, CVPR 1, NeurIPS (NIPS) 1, IWQoS 1 | 4 | joined across conferences: dblp, same name |
@@ -42364,6 +42493,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yandan Zhao | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Yandan Zheng | NeurIPS (NIPS) 2, WiML 2 | 4 | joined across conferences: dblp |
 | Yanfeng Li | DATE 1, ICCAD 1, ISCAS 1, CVPR 1 | 4 | joined across conferences: dblp, same name |
+| Yanfeng Qu | DDDAS 1, PADS 3 | 4 | joined across conferences: same name |
 | Yanfeng Yang | DATE 1, DAC 1, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Yang Bai | CVPR 2, NeurIPS (NIPS) 2 | 4 | joined across conferences: dblp |
 | Yang Cao | CVPR 1, Subjective Attributes 1, NeurIPS (NIPS) 1, IWQoS 1 | 4 | joined across conferences: dblp |
@@ -42430,6 +42560,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yanzheng Wang | NeurIPS (NIPS) 2, AI4D3 1, AI4Science 1 | 4 | joined across conferences: dblp |
 | Yao Gao | CVPR 2, NTIRE 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Yao He | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: same name |
+| Yao Kang | SC (Supercomputing) 1, HPDC 1, PADS 2 | 4 | joined across conferences: dblp |
 | Yao Ma | DAC 1, NeurIPS (NIPS) 2, NPGML 1 | 4 | joined across conferences: dblp, same name |
 | Yao Shen | DATE 1, Agriculture-Vision 1, IWQoS 2 | 4 | joined across conferences: dblp |
 | Yao Wu | NeurIPS (NIPS) 2, IWQoS 2 | 4 | joined across conferences: dblp |
@@ -42513,6 +42644,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yi Wei | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Yi Xin | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Yi Xu | CVPR 2, NTIRE 1, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
+| Yi Zeng | ISCAS 1, CVPR 1, NeurIPS (NIPS) 1, PADS 1 | 4 | joined across conferences: dblp |
 | Yi Zhang | ASP-DAC 3, ISCAS 1 | 4 | joined across conferences: dblp |
 | Yi Zhong | CVPR 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Yi Zhou | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
@@ -42917,6 +43049,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yuhang Hu | NTIRE 1, NeurIPS (NIPS) 2, Robot Learning 1 | 4 | joined across conferences: dblp |
 | Yuhang Li | ISCAS 2, NeurIPS (NIPS) 1, ResponsibleFM 1 | 4 | joined across conferences: dblp |
 | Yuhao Wu | DAC 1, CVPR 2, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp, same name |
+| Yuhao Zheng | NeurIPS (NIPS) 1, PADS 3 | 4 | joined across conferences: dblp |
 | Yuhe Jin | CVPR 3, NeurIPS (NIPS) 1 | 4 | joined across conferences: dblp |
 | Yuheng Chen | ProTools (ESPT, VPA) 1, NeurIPS (NIPS) 3 | 4 | joined across conferences: dblp |
 | Yuho Jin | ICS 1, MICRO (Microprogramming Workshop) 1, NoCArc 2 | 4 | joined across conferences: dblp |
@@ -43688,6 +43821,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jerry Rolia | ACSOS (ICAC) 1, Feedback Computing (FeBID) 1, SASO 2, IWQoS 1 | 3 | joined across conferences: dblp |
 | Jianqiao Mo | ICCAD 1, ZKArch 2, HASP 1, DISCC 1 | 3 | joined across conferences: dblp, same name |
 | Jiong Lin | CVPR 1, NeurIPS (NIPS) 4 | 3 | joined across conferences: dblp |
+| Joachim Denil | DSD 1, SEAA 2, PADS 2 | 3 | joined across conferences: dblp |
 | John McAllister | FPL 4, ISCAS 1 | 3 | joined across conferences: dblp |
 | Joseph Borel | DATE 4, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Joshua Yao-Yu Lin | AI4D3 1, ML4PS (DLPS) 1, SSL-TP 2, AI4Science 1 | 3 | joined across conferences: dblp |
@@ -43795,6 +43929,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Amanda Duarte | CVPR 1, Climate Change AI 2, LatinX in AI 1 | 3 | joined across conferences: dblp |
 | Ambroise Odonnat | NeurIPS (NIPS) 2, BERT2S 1, Efficient Reasoning 1 | 3 | joined across conferences: dblp |
 | Amit Rege | ML4PS (DLPS) 1, SafeGenAI 1, SSL-TP 1, ARLET 1 | 3 | joined across conferences: same name |
+| Anand R. Tripathi | HPDC 2, ACSOS (ICAC) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Andreas F. Tillack | SC (Supercomputing) 1, IA3 2, WACCPD 1 | 3 | joined across conferences: dblp |
 | Andreas Mauderer | DATE 2, DAC 1, REES 1 | 3 | joined across conferences: dblp |
 | Andreas Wicenec | SC (Supercomputing) 1, Astro-HPC 1, FlexScience (ScienceCloud) 1, DRBSD 1 | 3 | joined across conferences: dblp |
@@ -43842,7 +43977,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bo-Wei Chen | ISCAS 3, SAC 1 | 3 | joined across conferences: dblp |
 | Bob Walkup | SC (Supercomputing) 3, ScalAH (ScalA) 1 | 3 | joined across conferences: dblp |
 | Bogdan Robu | AI-Science 1, ACSOS (ICAC) 2, Feedback Computing (FeBID) 1 | 3 | joined across conferences: dblp |
-| Boleslaw K. Szymanski | SAC 1, HPDC 1, ICS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Bowen Xu | CVPR 2, NeurIPS (NIPS) 1, OWA 1 | 3 | joined across conferences: dblp |
 | Boyu Zhang | DATE 1, DAC 1, ASP-DAC 1, MLPH 1 | 3 | joined across conferences: dblp, same name |
 | Bram van Ginneken | CVPR 1, Med-NeurIPS 3 | 3 | joined across conferences: dblp |
@@ -43880,7 +44014,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Corentin Delacour | DATE 3, ISCAS 1 | 3 | joined across conferences: dblp |
 | Craig B. Stunkel | SC (Supercomputing) 2, PMBS 1, ICS 1 | 3 | joined across conferences: dblp |
 | Cristian Klein | FPL 1, ACSOS (ICAC) 1, FMEC/ISCW 1, HotCloudPerf 1 | 3 | joined across conferences: dblp |
-| D. K. Arvind | DAC 1, DSD 3 | 3 | joined across conferences: dblp |
 | Dan Morris | CVPR 2, ML4PS (DLPS) 1, AI for Earth Sciences 1 | 3 | joined across conferences: dblp, same name |
 | Daniel Fremont | DAC 1, CVPR 1, NeurIPS (NIPS) 1, ML4AD (MLITS) 1 | 3 | joined across conferences: dblp, same name |
 | Daniel Herbst | NeurIPS (NIPS) 2, NeurReps 1, New in ML 1 | 3 | joined across conferences: dblp |
@@ -43898,6 +44031,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Deborah Estrin | CVPR 2, VCL-ViSU 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Deepesh Data | NeurIPS (NIPS) 3, PriML 1 | 3 | joined across conferences: dblp |
 | Dimitar Georgiev | NeurIPS (NIPS) 1, AI Virtual Cells 1, Imageomics 1, AI4Science 1 | 3 | joined across conferences: dblp |
+| Dimitri Papadimitriou | OPT 2, PADS 2 | 3 | joined across conferences: dblp |
 | Dmitrii Usynin | NeurIPS (NIPS) 1, Med-NeurIPS 1, PriML 2 | 3 | joined across conferences: dblp |
 | Donald G. Bailey | FPL 3, EVW 1 | 3 | joined across conferences: dblp |
 | Donald J. Becker | SC (Supercomputing) 2, HPDC 2 | 3 | joined across conferences: dblp |
@@ -44001,6 +44135,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jincong Lu | ICCAD 3, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Jinkwon Kim | DATE 1, MICRO (Microprogramming Workshop) 2, RETRIEVE 1 | 3 | joined across conferences: dblp |
 | Jithin Jose | SC (Supercomputing) 3, ICS 1 | 3 | joined across conferences: dblp |
+| Joao P. A. Dantas | LatinX in AI 1, PADS 3 | 3 | joined across conferences: initials |
 | John Augustine | DATE 3, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | John Gustafson | ARITH 1, DATE 1, ISCAS 1, DSD 1 | 3 | joined across conferences: dblp |
 | John M. Fonner | SC (Supercomputing) 1, CANOPIE-HPC 2, EduHPC 1 | 3 | joined across conferences: dblp, initials |
@@ -44039,7 +44174,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kim M. Hazelwood | DAC 1, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 2 | 3 | joined across conferences: dblp |
 | Kisaru Liyanage | DATE 2, DAC 1, Arch4Health 1 | 3 | joined across conferences: dblp |
 | Kishore K. Reddy | DDDAS 1, CVPR 1, PBVS (OTCBVS) 2 | 3 | joined across conferences: dblp, same name |
-| Klaus Wehrle | SAC 1, Energy-aware Systems 1, IWQoS 2 | 3 | joined across conferences: dblp |
 | Konrad Czechowski | NeurIPS (NIPS) 2, Deep RL 1, LMCA 1 | 3 | joined across conferences: dblp |
 | Konstantin Popov | DSD 1, SASO 1, SELFMAN 1, 3PMCES 1 | 3 | joined across conferences: dblp |
 | Kristina N Toutanova | NeurIPS (NIPS) 2, SSL-TP 1, System-2 Reasoning 1 | 3 | joined across conferences: dblp |
@@ -44134,7 +44268,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Parisa Kordjamshidi | NeurIPS (NIPS) 1, DBAI 2, Pluralistic Alignment 1 | 3 | joined across conferences: dblp |
 | Paroma Varma | NeurIPS (NIPS) 3, DBAI 1 | 3 | joined across conferences: dblp |
 | Patricia Derler | DATE 1, DAC 3 | 3 | joined across conferences: dblp |
-| Patrick Crowley | ISCAS 1, SC (Supercomputing) 1, ICS 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Patrick Emami | NeurIPS (NIPS) 1, MLSB 1, Inductive Biases 1, FM4Science 1 | 3 | joined across conferences: dblp |
 | Patrizia Cavalloro | DATE 1, DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Paul Levi | SAC 1, PerAda 1, CVPR 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
@@ -44162,6 +44295,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Raluca Stevenson | ISCAS 2, LAW 1, Climate Change AI 1 | 3 | joined across conferences: initials, same name |
 | Rami Sheikh | MICRO (Microprogramming Workshop) 3, CBP 1 | 3 | joined across conferences: dblp |
 | Ramiro Voicu | SC (Supercomputing) 1, INDIS 1, NDM 1, ACSOS (ICAC) 1 | 3 | joined across conferences: dblp |
+| Ranjan Pal | IWQoS 1, PADS 3 | 3 | joined across conferences: dblp |
 | Ranjani Narayan | FPL 2, ISCAS 1, PARMA-DITAM (PARMA) 1 | 3 | joined across conferences: dblp |
 | Ricards Marcinkevics | NeurIPS (NIPS) 2, Inductive Biases 1, XAIA 1 | 3 | joined across conferences: dblp |
 | Richard Cavanaugh | SC (Supercomputing) 1, HPDC 1, NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 3 | joined across conferences: dblp |
@@ -44238,7 +44372,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Stephen Marsh | SAC 3, SASO^ST (SocioAware) 1 | 3 | joined across conferences: dblp |
 | Steven J. Wallach | IWLS 1, SC (Supercomputing) 2, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp, initials |
 | Steven N. MacEachern | Diff-CVML 1, NeurIPS (NIPS) 1, Your Model is Wrong 2 | 3 | joined across conferences: dblp |
-| Sudip Seal | SC (Supercomputing) 1, AI4S (MLHPC) 1, IA3 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Sujay Nagaraj | ATTRIB 1, Industrial Graphs 1, TS4H 1, TSALM 1 | 3 | joined across conferences: dblp |
 | Suraj Nair | CVPR 2, Deep RL 1, SafeRL Control 1 | 3 | joined across conferences: dblp, same name |
 | Suranga Handagala | ASP-DAC 1, FPL 2, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -44475,6 +44608,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Adrian Bayer | NeurIPS (NIPS) 1, ML4PS (DLPS) 2 | 3 | joined across conferences: dblp |
 | Adrian Florea | DATE 1, Med-NeurIPS 1, TSRML 1 | 3 | joined across conferences: dblp |
 | Adrian J. Isles | IWLS 1, ICCAD 2 | 3 | joined across conferences: initials |
+| Adrian Lew | NeurIPS (NIPS) 1, ML4PS (DLPS) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Adrian Munera | DATE 1, P3HPC 1, PARMA-DITAM (PARMA) 1 | 3 | joined across conferences: dblp |
 | Adrian Munteanu | ISCAS 1, WDFM 1, SPIGM 1 | 3 | joined across conferences: dblp, same name |
 | Adrian Serio | ESPM2 2, ScalAH (ScalA) 1 | 3 | joined across conferences: dblp |
@@ -44562,6 +44696,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Akihiro Musa | SC (Supercomputing) 2, MCHPC 1 | 3 | joined across conferences: dblp |
 | Akihiro Nomura | SC (Supercomputing) 1, Interactive HPC (Interactive and Urgent HPC) 2 | 3 | joined across conferences: dblp |
 | Akihiro Uehara | ASP-DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| Akihito Hiromori | IWQoS 1, PADS 2 | 3 | joined across conferences: dblp |
 | Akio Hayakawa | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Akio Kosaka | ISCAS 1, SAC 1, CVPR 1 | 3 | joined across conferences: dblp, initials |
 | Akio Nakata | DAC 1, FPL 2 | 3 | joined across conferences: dblp |
@@ -44769,6 +44904,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alexis Thual | NeurIPS (NIPS) 2, BrainBodyFM 1 | 3 | joined across conferences: dblp |
 | Alfio Ferrara | NeurIPS (NIPS) 2, Collective Action 1 | 3 | joined across conferences: dblp |
 | Alfredo Bochicchio | CVPR 2, NTIRE 1 | 3 | joined across conferences: dblp |
+| Alfredo Garro | SAC 1, UPGRADE-CN 1, PADS 1 | 3 | joined across conferences: dblp |
 | Alfredo Petrosino | CDW 1, Symmetry Detection 1, LTDT 1 | 3 | joined across conferences: dblp |
 | Alham Fikri Aji | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Ali Abbasinasab | DAC 1, ULSIWS 1, DSD 1 | 3 | joined across conferences: dblp, initials |
@@ -44915,6 +45051,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ana Regina Rocha | SEAA 2, SAC 1 | 3 | joined across conferences: dblp |
 | Ana Veroneze Solorzano | HPDC 1, PERMAVOST 2 | 3 | joined across conferences: dblp |
 | Anaelia Ovalle | Queer in AI 2, WiML 1 | 3 | joined across conferences: dblp |
+| Anak Agung Julius | NeurIPS (NIPS) 2, PADS 1 | 3 | joined across conferences: dblp |
 | Anand Brahmbhatt | NeurIPS (NIPS) 2, DynaFront 1 | 3 | joined across conferences: dblp |
 | Anand Louis | NeurIPS (NIPS) 1, OPT 1, ARLET 1 | 3 | joined across conferences: dblp |
 | Anand Mishra | CVPR 2, NTIRE 1 | 3 | joined across conferences: dblp |
@@ -44979,7 +45116,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andreas Müller | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Andreas Oeldemann | FPL 1, DSD 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
 | Andreas Pietzowski | SAC 1, SASO 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
-| Andreas Riener | ASENSIS 1, ARCS (Architektur von Rechensystemen) 1, CoSDEO 1 | 3 | joined across conferences: dblp |
 | Andreas Sandberg | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 2 | 3 | joined across conferences: dblp |
 | Andreas Savvides | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Andreas Schilling | CVPR 1, MIV (HOW) 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp, same name |
@@ -45401,12 +45537,14 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Axel Kern | ICS 1, ARCS (Architektur von Rechensystemen) 2 | 3 | joined across conferences: dblp |
 | Axel Laborieux | DAC 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Axel Schneider | DATE 2, FPL 1 | 3 | joined across conferences: dblp |
+| Ayal Zaks | LLVM-HPC 2, PADS 1 | 3 | joined across conferences: dblp |
 | Ayan Banerjee | MULA 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Ayan Mandal | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Ayan Sar | Agriculture-Vision 1, PHAROS (DEF-AI-MIA) 1, DataMFM 1 | 3 | joined across conferences: dblp |
 | Ayana Ghosh | AI4S (MLHPC) 1, XLOOP 1, AI4Mat 1 | 3 | joined across conferences: dblp |
 | Aydan R. Yumerefendi | SC (Supercomputing) 1, VTDC 1, ACSOS (ICAC) 1 | 3 | joined across conferences: dblp |
 | Aydin Varol | CVPR 2, NORDIA 1 | 3 | joined across conferences: dblp |
+| Ayesha Afzal | PMBS 2, PADS 1 | 3 | joined across conferences: dblp |
 | Aymen Mir | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Ayo Akinkugbe | CogInterp 1, GenProCC 1, Lock-LLM 1 | 3 | joined across conferences: dblp |
 | Ayodeji Ijishakin | DGM4H 1, Med-NeurIPS 1, SafeGenAI 1 | 3 | joined across conferences: dblp |
@@ -45564,6 +45702,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bernard Benson | Bayesian Deep Learning 1, ML4PS (DLPS) 2 | 3 | joined across conferences: dblp |
 | Bernard Delyon | ISCAS 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Bernard Ng | CVPR 2, MMBIA 1 | 3 | joined across conferences: dblp |
+| Bernard P. Zeigler | CLADE 1, PADS 2 | 3 | joined across conferences: dblp |
 | Bernard Tourancheau | SC (Supercomputing) 1, HPDC 1, ICS 1 | 3 | joined across conferences: dblp |
 | Bernardino Romera-Paredes | NeurIPS (NIPS) 2, MATH-AI 1 | 3 | joined across conferences: dblp |
 | Bernardo B. Gatto | Diff-CVML 2, DataCV (VDU) 1 | 3 | joined across conferences: dblp |
@@ -45578,7 +45717,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bernhard Josko | DATE 2, FPL 1 | 3 | joined across conferences: dblp |
 | Bernhard Kohn | ISCAS 1, EVW 1, Gesture Recognition 1 | 3 | joined across conferences: dblp |
 | Bernhard M. Riess | DAC 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
-| Bernhard Rumpe | SEAA 2, ES4CPS 1 | 3 | joined across conferences: dblp |
 | Bert De Brabandere | CVPR 1, Deep Learning for Robotic Vision 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Bert-Jan van Beijnum | SAC 2, IWQoS 1 | 3 | joined across conferences: dblp |
 | Bertha Guijarro-Berdiñas | SAC 2, CVsports 1 | 3 | joined across conferences: dblp |
@@ -45910,6 +46048,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Carlos Ruiz-Gonzalez | Interpretable AI 1, ML4PS (DLPS) 2 | 3 | joined across conferences: dblp |
 | Carme Quer | SEAA 1, SAC 2 | 3 | joined across conferences: dblp |
 | Carmelo Sferrazza | NeurIPS (NIPS) 2, ARLET 1 | 3 | joined across conferences: dblp |
+| Carmen M. Pancerella | SC (Supercomputing) 1, CLADE 1, PADS 1 | 3 | joined across conferences: dblp |
 | Carola Doerr | NeurIPS (NIPS) 1, GPSMDMS 1, Meta-Learning 1 | 3 | joined across conferences: dblp |
 | Carolina Wählby | NeurIPS (NIPS) 1, LMRL 2 | 3 | joined across conferences: dblp |
 | Caroline Choi | NeurIPS (NIPS) 1, DistShift 1, WiML 1 | 3 | joined across conferences: dblp |
@@ -46307,6 +46446,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christian Bodenstein | AI4S (MLHPC) 1, ACE 2 | 3 | joined across conferences: dblp |
 | Christian Brugger | DATE 1, FPL 1, WHPCF 1 | 3 | joined across conferences: dblp |
 | Christian Ewert | ICCAD 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp, same name |
+| Christian Gehrmann | SAC 1, IWQoS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Christian Genz | DATE 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Christian Haas | FlexScience (ScienceCloud) 2, SuperCompCloud 1 | 3 | joined across conferences: dblp |
 | Christian Koevesdi | NeurIPS (NIPS) 1, ATTRIB 1, Gaze Meets ML 1 | 3 | joined across conferences: dblp |
@@ -46350,6 +46490,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christoph Sohrmann | DATE 2, 3D Integration 1 | 3 | joined across conferences: dblp |
 | Christoph W. Ueberhuber | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
 | Christoph von der Malsburg | CVPR 2, FRGC 1 | 3 | joined across conferences: dblp |
+| Christophe Beaumont | FPL 2, PADS 1 | 3 | joined across conferences: dblp |
 | Christophe Delaveaud | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Christophe Deleuze | DATE 1, DSD 2 | 3 | joined across conferences: dblp |
 | Christophe Guillon | DAC 1, SCOPES 2 | 3 | joined across conferences: dblp |
@@ -46470,6 +46611,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Clarisa Sanchez | CVPR 1, GenAI4Health 1, Med-NeurIPS 1 | 3 | joined across conferences: initials, same name |
 | Claude R. Gauthier | DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Claudia Rusu | DATE 1, ISCAS 1, 3D Integration 1 | 3 | joined across conferences: dblp |
+| Claudia S. Frydman | DAC 1, PADS 2 | 3 | joined across conferences: dblp |
 | Claudio Antares Mezzina | SAC 1, SASO 1, FoCAS 1 | 3 | joined across conferences: dblp |
 | Claudio Battiloro | NeurIPS (NIPS) 2, Collective Action 1 | 3 | joined across conferences: dblp |
 | Claudio Favi | DAC 1, ISFPGA 2 | 3 | joined across conferences: dblp |
@@ -46573,7 +46715,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Daehun Kim | CVPR 1, PETS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Daehyeok Kim | NeurIPS (NIPS) 1, ML for Systems 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Daehyun Kim | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
-| Daejin Park | ASP-DAC 1, ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Daesik Kim | ISCAS 1, CVPR 2 | 3 | joined across conferences: dblp |
 | Daesin Kim | DAC 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Daewoo Kim | DATE 1, ASP-DAC 1, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
@@ -46600,7 +46741,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dalal Sukkari | SC (Supercomputing) 1, P3HPC 1, ScalAH (ScalA) 1 | 3 | joined across conferences: dblp |
 | Dali Wang | ISCAS 1, SC (Supercomputing) 1, WACCPD 1 | 3 | joined across conferences: dblp |
 | Dalton Martini Colombo | ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
-| Damian Dechev | SAC 1, EduHPC 1, PMBS 1 | 3 | joined across conferences: dblp |
 | Damian Hazen | SC (Supercomputing) 1, SNTA 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Damian Podareanu | SC (Supercomputing) 1, DLS 1, ML4PS (DLPS) 1 | 3 | joined across conferences: dblp |
 | Damian Rovara | DATE 2, ISMVL 1 | 3 | joined across conferences: dblp |
@@ -46963,6 +47103,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Diego Botache | ACSOS (ICAC) 1, SAIAD 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
 | Diego Cerretti | NeurIPS (NIPS) 1, NeurReps 2 | 3 | joined across conferences: dblp |
 | Diego Dall'Alba | DGM4H 1, Diffusion Models 1, Med-NeurIPS 1 | 3 | joined across conferences: dblp |
+| Diego Didona | ACSOS (ICAC) 1, SASO 1, PADS 1 | 3 | joined across conferences: dblp |
 | Diego Melpignano | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Diego Minatel | SAC 2, NPGML 1 | 3 | joined across conferences: dblp |
 | Diego Ortiz Barbosa | DDDAS 2, AdvML (Art of Robustness) 1 | 3 | joined across conferences: same name |
@@ -46972,6 +47113,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dighanchal Banerjee | ML4PS (DLPS) 1, MLNCP 1, TS4H 1 | 3 | joined across conferences: dblp |
 | Dihan Zheng | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Dik Lun Lee | SAC 1, HPDC 2 | 3 | joined across conferences: dblp |
+| Dilip Krishnaswamy | DATE 1, SC (Supercomputing) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Dillon Chen | NeurIPS (NIPS) 1, GenPlan 2 | 3 | joined across conferences: dblp |
 | Dillon Mehta | GenAI4Health 1, RegML 1, SEA 1 | 3 | joined across conferences: dblp |
 | Dilxat Muhtar | CVPR 1, NeurIPS (NIPS) 1, Efficient Reasoning 1 | 3 | joined across conferences: dblp |
@@ -46985,6 +47127,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dimitrios Tsourounis | CVPR 1, Biometrics 2 | 3 | joined across conferences: dblp |
 | Dimitrios Vytiniotis | CVPR 1, NeurIPS (NIPS) 1, ML for Systems 1 | 3 | joined across conferences: dblp |
 | Dimitris Stripelis | NeurIPS (NIPS) 2, FL-NeurIPS 1 | 3 | joined across conferences: dblp |
+| Dimosthenis Anagnostopoulos | DSD 1, SAC 1, PADS 1 | 3 | joined across conferences: dblp |
 | Dina A. Moussa | DATE 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Dina Hussein | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Dinei A. F. Florêncio | ISCAS 1, CVPR 2 | 3 | joined across conferences: dblp |
@@ -47264,7 +47407,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Elmira Moussavi | DATE 1, VLSI-SoC (IFIP VLSI) 1, NanoSec 1 | 3 | joined across conferences: dblp |
 | Eloi Alonso | NeurIPS (NIPS) 2, Deep RL 1 | 3 | joined across conferences: dblp |
 | Elona Dupont | CVPR 1, StruCo3D 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
-| Elsa Gonsiorowski | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Elth Ogston | SAC 1, HPDC 1, SASO 1 | 3 | joined across conferences: dblp |
 | Elvis Hsieh | NeurIPS (NIPS) 1, Climate Change AI 1, MATH-AI 1 | 3 | joined across conferences: dblp |
 | Elynn Wu | SC (Supercomputing) 1, Climate Change AI 2 | 3 | joined across conferences: dblp |
@@ -47378,7 +47520,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eshta Bhardwaj | NeurIPS (NIPS) 1, WiML 2 | 3 | joined across conferences: dblp |
 | Eshwar Ram Arunachaleswaran | Collective Action 1, OPT 2 | 3 | joined across conferences: dblp |
 | Esra Sahin | DATE 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
-| Esteban Clua | SAC 2, Robot Learning 1 | 3 | joined across conferences: dblp |
 | Esteban Real | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Esteban Rivera | CVPR 1, LXCV 1, DriveX 1 | 3 | joined across conferences: dblp |
 | Estelle Aflalo | CVPR 1, XAI4CV 1, Diffusion Models 1 | 3 | joined across conferences: dblp |
@@ -47398,7 +47539,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Etienne Perot | Deep Learning for Robotic Vision 1, EventVision 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Etrit Haxholli | Med-Reasoner 1, Diffusion Models 1, DLDE 1 | 3 | joined across conferences: dblp |
 | Ettore Tiotto | WACCPD 1, ICS 2 | 3 | joined across conferences: dblp |
-| Eugen Schenfeld | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
 | Eugene Byrne | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Eugene Ie | SFLLM 1, ViGIL 2 | 3 | joined across conferences: dblp |
 | Eugene Lee | ISCAS 1, CVPR 1, MMFM 1 | 3 | joined across conferences: dblp |
@@ -47599,7 +47739,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Feng Qiao | CVPR 2, OmniCV 1 | 3 | joined across conferences: dblp |
 | Feng Shi | ICCAD 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Feng Wei | ISCAS 1, CVPR 1, Reliable ML 1 | 3 | joined across conferences: dblp |
-| Feng Ye | ISCAS 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: same name |
 | Fenggen Yu | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Fengjun Zhang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Fengming Zhang | ISCAS 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -47620,7 +47759,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Fermín Travi | NeurIPS (NIPS) 1, SVRHM 1, LatinX in AI 1 | 3 | joined across conferences: dblp |
 | Fernando Alonso-Fernandez | Biometrics 2, Reliable ML 1 | 3 | joined across conferences: dblp |
 | Fernando Castro | DATE 1, SAC 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
+| Fernando Díaz-del-Río | ISCAS 2, PADS 1 | 3 | joined across conferences: dblp |
 | Fernando Gonzalez Adauto | NeurIPS (NIPS) 2, Pluralistic Alignment 1 | 3 | joined across conferences: dblp |
+| Fernando J. Barros | SAC 1, PADS 2 | 3 | joined across conferences: dblp |
 | Fernando Rosas | NeurIPS (NIPS) 2, InfoCog 1 | 3 | joined across conferences: dblp |
 | Fevziye Irem Eyiokur | Biometrics 1, NTIRE 2 | 3 | joined across conferences: dblp |
 | Fidel Omar Tito Cruz | CVsports 1, NeurIPS (NIPS) 1, LatinX in AI 1 | 3 | joined across conferences: dblp |
@@ -47777,6 +47918,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gabriel Takacs | CVPR 2, IWMV 1 | 3 | joined across conferences: dblp |
 | Gabriel Torrens | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Gabriela Ben Melech Stan | CVPR 1, XAI4CV 1, Diffusion Models 1 | 3 | joined across conferences: dblp |
+| Gabriela M. Marinescu | SASO 1, PerAda 1, PADS 1 | 3 | joined across conferences: dblp |
 | Gabriele Giordana | DATE 1, DSD 1, SAC 1 | 3 | joined across conferences: dblp |
 | Gabriele Gut | OTML 1, AI4Science 1, LMRL 1 | 3 | joined across conferences: dblp |
 | Gabriele Magrini | CVPR 1, EventVision 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -47906,7 +48048,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | George Iosifidis | NeurIPS (NIPS) 2, IWQoS 1 | 3 | joined across conferences: dblp |
 | George Kantor | CVPPP 1, Agriculture-Vision 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | George Saon | AI4S (MLHPC) 1, NeurIPS (NIPS) 1, ENLSP 1 | 3 | joined across conferences: dblp |
-| George Varghese | NeurIPS (NIPS) 1, ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | George W. Turner | SC (Supercomputing) 1, FlexScience (ScienceCloud) 1, SuperCompCloud 1 | 3 | joined across conferences: dblp |
 | George-Marios Fragkoulis | CAMS 1, CARRV 2 | 3 | joined across conferences: dblp |
 | Georgia Fargetta | WiCV 1, AIGENS 1, MSLR 1 | 3 | joined across conferences: dblp |
@@ -47989,6 +48130,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gisan Ji | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Gita Sukthankar | CVPR 2, ML4AD (MLITS) 1 | 3 | joined across conferences: dblp |
 | Giulia Beanato | DATE 1, VLSI-SoC (IFIP VLSI) 1, 3D Integration 1 | 3 | joined across conferences: dblp |
+| Giuliana Franceschinis | ISCAS 1, PADS 2 | 3 | joined across conferences: initials |
 | Giulio Stramondo | ICCAD 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Giuseppa Muscianisi | WORKS 1, VHPC 1, PARMA-DITAM (PARMA) 1 | 3 | joined across conferences: dblp |
 | Giuseppe Di Modica | DSD 1, SEAA 1, WORKS 1 | 3 | joined across conferences: dblp |
@@ -48143,6 +48285,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guoji Fu | CVPR 1, NeurIPS (NIPS) 1, GLFrontiers 1 | 3 | joined across conferences: dblp |
 | Guojiang Shen | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Guojing Ge | DATE 1, ChaLearn LAP 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
+| Guojun Chen | NeurIPS (NIPS) 2, PADS 1 | 3 | joined across conferences: dblp |
 | Guojun Dai | CVPR 1, IWQoS 2 | 3 | joined across conferences: dblp |
 | Guoming Lu | FTXS 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Guoqiang Liang | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
@@ -48154,6 +48297,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guoxian Dai | ISCAS 1, CVPR 2 | 3 | joined across conferences: dblp |
 | Guoxiang Li | DAC 2, ICCAD 1 | 3 | joined across conferences: same name |
 | Guoxin Zhang | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Guoyuan Wu | AI City 1, UG2+ 1, PADS 1 | 3 | joined across conferences: dblp |
 | Gurhan Kucuk | DATE 1, ICS 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Gurpreet Singh Hora | DLDE 1, ML4PS (DLPS) 1, AI4Science 1 | 3 | joined across conferences: dblp |
 | Guruprasad Raghavan | NeurIPS (NIPS) 1, DiffGeo4DL 1, AI4Science 1 | 3 | joined across conferences: dblp |
@@ -48215,6 +48359,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Haibo Wang | AMFG 1, NeurIPS (NIPS) 1, AIDrugX 1 | 3 | joined across conferences: dblp |
 | Haichao Zhu | OmniCV 1, NeurIPS (NIPS) 1, OWA 1 | 3 | joined across conferences: dblp |
 | Haidong Tian | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
+| Haifeng Shen | CVPR 1, NeurIPS (NIPS) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Haifeng Wang | GigaBrain Challenge 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Haigeng Wang | DAC 1, ICS 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Haihua Yang | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
@@ -48323,6 +48468,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hannah Lee | APAI 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Hannah Sheahan | NeurIPS (NIPS) 1, Gaze Meets ML 1, WiML 1 | 3 | joined across conferences: dblp |
 | Hannan Lu | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Hannes Hartenstein | ARCS (Architektur von Rechensystemen) 1, PADS 2 | 3 | joined across conferences: dblp |
 | Hannes Payer | DAC 1, SAC 1, ICS 1 | 3 | joined across conferences: dblp |
 | Hannes Plank | DATE 2, DSD 1 | 3 | joined across conferences: dblp |
 | Hanno Lieske | DAC 1, ICS 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
@@ -48493,6 +48639,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hariharasudhan Viswanathan | ACSOS (ICAC) 2, DAS 1 | 3 | joined across conferences: dblp |
 | Haris Isakovic | DAC 1, DSD 2 | 3 | joined across conferences: dblp |
 | Harish Patil | ICS 1, MICRO (Microprogramming Workshop) 1, CAMS 1 | 3 | joined across conferences: dblp |
+| Harish Sethu | ACSOS (ICAC) 1, IWQoS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Harita Dellaporta | NeurIPS (NIPS) 1, GPSMDMS 1, Your Model is Wrong 1 | 3 | joined across conferences: dblp |
 | Harman Singh | CVPR 1, NeurIPS (NIPS) 1, nCSI 1 | 3 | joined across conferences: dblp |
 | Harmander Deogun | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -48572,6 +48719,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Heng Yang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Hengfei Wang | CVPR 1, GAZE 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Henggang Cui | Precognition 1, NeurIPS (NIPS) 1, ML4AD (MLITS) 1 | 3 | joined across conferences: dblp |
+| Hengjie Song | CVPR 1, NeurIPS (NIPS) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Hengkang Wang | CVPR 1, NeurIPS (NIPS) 1, DL and Inverse Problems 1 | 3 | joined across conferences: dblp |
 | Henglin Liu | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Hengning Cao | NeurIPS (NIPS) 1, DGMs Applications 1, AI4Science 1 | 3 | joined across conferences: dblp |
@@ -48583,7 +48731,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hengyuan Zhao | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Hengzhi Pei | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Henning Petzka | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
-| Henning S. Mortveit | FPL 1, SC (Supercomputing) 1, ICS 1 | 3 | joined across conferences: dblp |
 | Henri Meeß | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Henri Rebecq | CVPR 2, EventVision 1 | 3 | joined across conferences: dblp |
 | Henrik Aanaes | CVPR 1, Internet Vision 1, TOF-CV 1 | 3 | joined across conferences: dblp |
@@ -48604,6 +48751,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Henry van den Bedem | NeurIPS (NIPS) 1, MLSB 1, GenBio 1 | 3 | joined across conferences: dblp |
 | Heon-Chang Yu | SAC 1, ARCS (Architektur von Rechensystemen) 1, VERFE 1 | 3 | joined across conferences: dblp |
 | Heorhi Raik | SASO 1, FoCAS 2 | 3 | joined across conferences: dblp |
+| Herbert Bauer | VLSI-SoC (IFIP VLSI) 1, PADS 2 | 3 | joined across conferences: dblp |
 | Herbert Cai | NeurIPS (NIPS) 2, SPIGM 1 | 3 | joined across conferences: same name |
 | Herbert Walder | DATE 1, FPL 2 | 3 | joined across conferences: dblp |
 | Hermann Schloss | SAC 1, SOCP 1, SASO 1 | 3 | joined across conferences: dblp |
@@ -48847,7 +48995,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hugo Flores García | NeurIPS (NIPS) 2, ML4CD 1 | 3 | joined across conferences: dblp |
 | Hui Cheng | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Hui Dong | ISCAS 1, IWQoS 2 | 3 | joined across conferences: dblp |
-| Hui Fang | DATE 1, ASP-DAC 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Hui Feng | DAC 1, ISCAS 1, SAC 1 | 3 | joined across conferences: dblp |
 | Hui Huang | ASP-DAC 1, CVPR 2 | 3 | joined across conferences: dblp |
 | Hui Kou | ICCAD 1, ASP-DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -49264,6 +49411,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jana G Delfino | DataCV (VDU) 1, NeurIPS (NIPS) 1, SyntheticData4ML 1 | 3 | joined across conferences: dblp |
 | Jana Schaich Borg | NeurIPS (NIPS) 2, SoLaR 1 | 3 | joined across conferences: dblp |
 | Jane Cleland-Huang | SEAA 1, SAC 2 | 3 | joined across conferences: dblp |
+| Jane MacFarlane | HPDC 1, Point Cloud Processing 1, PADS 1 | 3 | joined across conferences: dblp |
 | Janet Wang | PHAROS (DEF-AI-MIA) 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Janett Mohnke | IWLS 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp, initials |
 | Janghaeng Lee | SAC 1, HPPSS 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
@@ -49572,6 +49720,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jianfei Zhao | CVPR 1, AI City 2 | 3 | joined across conferences: dblp |
 | Jianfeng Gu | DATE 1, DAC 1, SAC 1 | 3 | joined across conferences: dblp |
 | Jianfeng Luo | DAC 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
+| Jiang Liu | IWQoS 2, PADS 1 | 3 | joined across conferences: dblp |
 | Jiang Tian | CVPR 1, AI City 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Jiang Wan | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Jiangcheng Song | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -49642,7 +49791,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jiaqi Shang | NeuroAI 1, System-2 Reasoning 1, AI4Science 1 | 3 | joined across conferences: dblp |
 | Jiaqi Su | AI4RWC 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Jiaqi Wu | CVPR 1, NeurIPS (NIPS) 1, NORA 1 | 3 | joined across conferences: dblp |
-| Jiaqi Yan | ISCAS 1, DDDAS 1, NTIRE 1 | 3 | joined across conferences: dblp |
 | Jiaqi Yao | NeurIPS (NIPS) 1, IWQoS 2 | 3 | joined across conferences: dblp |
 | Jiaqi Zhai | DAC 1, Meta-Learning 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Jiaqian Yu | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
@@ -49847,6 +49995,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jingwei Xu | ISCAS 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: same name |
 | Jingwei Xu | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Jingwen Chen | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
+| Jingxiang Chen | NTIRE 2, PADS 1 | 3 | joined across conferences: dblp |
 | Jingxiang Qu | NTIRE 2, SPIGM 1 | 3 | joined across conferences: dblp |
 | Jingxiang Tian | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Jingxiao Chen | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
@@ -49924,7 +50073,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jinyi Xu | CVPR 1, NTIRE 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Jinyoung Choi | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Jinyoung Park | NeurIPS (NIPS) 2, Climate Change AI 1 | 3 | joined across conferences: dblp |
-| Jinyuan Jia | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Jinyung Hong | Behavioral ML 1, UniReps 2 | 3 | joined across conferences: dblp |
 | Jinze Zhao | CVPR 1, NeurIPS (NIPS) 1, Compositional Learning 1 | 3 | joined across conferences: dblp |
 | Jinzhang Peng | FPL 1, ISCAS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp, same name |
@@ -49976,7 +50124,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jizhou Han | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Jo Laufenberg | DATE 1, REES 2 | 3 | joined across conferences: dblp |
 | Jo-Anne Ting | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
-| Joachim Denil | DSD 1, SEAA 2 | 3 | joined across conferences: dblp |
 | Joachim Knoch | DATE 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Joachim Wabnig | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Joakim Urdahl | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
@@ -50186,7 +50333,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jose Geraldo Fernandes | LatinX in AI 2, TS4H 1 | 3 | joined across conferences: dblp |
 | Jose Luis Tecpanecatl-Xihuitl | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Jose Sotelo | NeurIPS (NIPS) 2, ML4CD 1 | 3 | joined across conferences: dblp |
-| Josef Fleischmann | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Josef Scharinger | ISCAS 1, EVW 2 | 3 | joined across conferences: initials |
 | Josef Skrzypek | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Josefa Stoisser | NeurIPS (NIPS) 1, Efficient Reasoning 1, SEA 1 | 3 | joined across conferences: dblp |
@@ -50674,6 +50820,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Katsumi Okuda | DATE 1, ASP-DAC 1, SAC 1 | 3 | joined across conferences: dblp |
 | Katsuya Matsubara | ISCAS 1, SAC 2 | 3 | joined across conferences: initials |
 | Kattamuri Ekanadham | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
+| Kaushik Ghosh | ICS 1, PADS 2 | 3 | joined across conferences: dblp |
 | Kaushik Lakshminarasimhan | NeurIPS (NIPS) 1, Gaze Meets ML 1, SVRHM 1 | 3 | joined across conferences: dblp |
 | Kaushik Patel | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Kaushik Rajan | ICS 1, MICRO (Microprogramming Workshop) 2 | 3 | joined across conferences: dblp |
@@ -50729,6 +50876,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kehua Su | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Keisuke Kinoshita | ULSIWS 1, ISCAS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp, same name |
 | Keisuke Maeda | DD-CV 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Keisuke Nakata | NeurIPS (NIPS) 1, PADS 2 | 3 | joined across conferences: dblp |
 | Keith Battocchi | NeurIPS (NIPS) 2, Causal Sequential 1 | 3 | joined across conferences: dblp |
 | Keith G. Mills | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Keith L. Kraver | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
@@ -50755,7 +50903,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kendong Liu | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Kendrick N. Kay | CVPR 1, NeurIPS (NIPS) 1, SVRHM 1 | 3 | joined across conferences: dblp |
 | Kengo Uchida | HuMoGen 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
-| Kenichi Taniguchi | DAC 1, ASP-DAC 1, IWQoS 1 | 3 | joined across conferences: dblp |
 | Kenji Hata | CVPR 2, ReALML 1 | 3 | joined across conferences: dblp |
 | Kenji Kono | SAC 2, ACSOS (ICAC) 1 | 3 | joined across conferences: dblp |
 | Kenji Mii | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -50794,6 +50941,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kevin Foster | CVPR 1, EarthVision 1, Climate Change AI 1 | 3 | joined across conferences: dblp |
 | Kevin G. McCarthy | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Kevin G. Yager | SAC 1, AI-Science 1, GenAI Creativity 1 | 3 | joined across conferences: dblp, initials |
+| Kevin Glass | HiPCNA-PG 1, WOLFHPC 1, PADS 1 | 3 | joined across conferences: dblp |
 | Kevin Gott | SC (Supercomputing) 2, PMBS 1 | 3 | joined across conferences: dblp |
 | Kevin Harer | ICCAD 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Kevin Hsieh | SC (Supercomputing) 1, DistShift 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
@@ -50871,6 +51019,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Klas Josephson | CVPR 2, BenCOS 1 | 3 | joined across conferences: dblp |
 | Klaudia Bałazy | NeurIPS (NIPS) 1, ENLSP 1, LLM Evaluation 1 | 3 | joined across conferences: dblp |
 | Klaus Dietmayer | CVPR 2, V4AS 1 | 3 | joined across conferences: dblp |
+| Klaus Hering | DATE 2, PADS 1 | 3 | joined across conferences: dblp |
 | Klaus Illgner-Fehns | NTIRE 2, VISION 1 | 3 | joined across conferences: dblp |
 | Klaus Mueller | ProTools (ESPT, VPA) 1, NTIRE 1, Pluralistic Alignment 1 | 3 | joined across conferences: dblp, same name |
 | Klaus Schertler | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -51194,7 +51343,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liang Du | CVPR 1, Moving Cameras 1, IWQoS 1 | 3 | joined across conferences: dblp |
 | Liang Huang | DAC 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Liang Liang | DATE 1, DAC 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
-| Liang Liang | WORKS 2, CVPR 1 | 3 | joined across conferences: dblp |
 | Liang Pang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Liang Xiao | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Liang Xiong | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -51270,6 +51418,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lincoln Spencer | CVPR 1, CV4Smalls 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Lincon Sales de Souza | Diff-CVML 2, DataCV (VDU) 1 | 3 | joined across conferences: dblp |
 | Linda B. Smith | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Linda F. Wilson | HPDC 1, PADS 2 | 3 | joined across conferences: dblp |
 | Lindsay A. Warrenburg | NeurIPS (NIPS) 2, CauScien 1 | 3 | joined across conferences: dblp |
 | Linfang Zheng | CVPR 2, GAZE 1 | 3 | joined across conferences: dblp |
 | Linfei Li | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -51586,6 +51735,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Manil Maskey | NeurIPS (NIPS) 2, LLM Evaluation 1 | 3 | joined across conferences: dblp |
 | Manish Bhatt | ISCAS 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: initials |
 | Manish Goel | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| Manish Gupta | ACSOS (ICAC) 1, PADS 2 | 3 | joined across conferences: dblp |
 | Manish Kumar Govind | CVPR 1, MAR 1, Video-Language Models 1 | 3 | joined across conferences: dblp |
 | Manish Nagireddy | Instruction 1, XAIA 1, Pluralistic Alignment 1 | 3 | joined across conferences: dblp |
 | Manish Sharma | ISCAS 1, SDD 1, Global South in AI 1 | 3 | joined across conferences: dblp, same name |
@@ -51826,6 +51976,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin Spitznagel | CVPR 1, NeurIPS (NIPS) 1, UrbanAI 1 | 3 | joined across conferences: dblp |
 | Martin Stoufer | SC (Supercomputing) 1, HPDC 2 | 3 | joined across conferences: dblp |
 | Martin Streubühr | DATE 2, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
+| Martin Suchara | DAC 1, PHOTONICS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Martin Weiss | NeurIPS (NIPS) 2, AI+HADR 1 | 3 | joined across conferences: dblp |
 | Martin Weißbach | SAC 1, MRT-ICAC 1, SASO 1 | 3 | joined across conferences: dblp |
 | Martin Zimmermann | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -51838,7 +51989,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Marvin da Silva | NeurIPS (NIPS) 1, AI4Music 2 | 3 | joined across conferences: same name |
 | Mary K. Vernon | ICS 2, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Mary Kiemb | DATE 2, ISCAS 1 | 3 | joined across conferences: dblp |
-| Mary L. Bailey | DAC 1, ICCAD 1, HPDC 1 | 3 | joined across conferences: dblp |
 | Mary R. Thompson | HPDC 2, CLADE 1 | 3 | joined across conferences: dblp |
 | Maryam Soltanolkotabi | NeurIPS (NIPS) 1, AIM-FM 1, RBFM 1 | 3 | joined across conferences: dblp |
 | Marçal Rusiñol | CVPR 2, Text and Documents 1 | 3 | joined across conferences: dblp |
@@ -51924,7 +52074,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matthew Banks | SAC 1, Med-NeurIPS 1, NeurReps 1 | 3 | joined across conferences: initials, same name |
 | Matthew Bowers | Deep RL 1, IMOL 2 | 3 | joined across conferences: same name |
 | Matthew Brown | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
-| Matthew C. Caesar | SAC 2, IWQoS 1 | 3 | joined across conferences: dblp |
 | Matthew D. Piggott | NeurIPS (NIPS) 2, Climate Change AI 1 | 3 | joined across conferences: dblp |
 | Matthew DeLorenzo | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp, same name |
 | Matthew Faw | NeurIPS (NIPS) 2, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 3 | joined across conferences: dblp |
@@ -51933,7 +52082,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matthew Haines | SAC 1, SC (Supercomputing) 1, ICS 1 | 3 | joined across conferences: dblp |
 | Matthew Ho | NeurIPS (NIPS) 1, System-2 Reasoning 1, AI4Science 1 | 3 | joined across conferences: dblp |
 | Matthew J. Leotta | CVPR 2, EarthVision 1 | 3 | joined across conferences: dblp |
-| Matthew J. Sottile | SC (Supercomputing) 2, WORKS 1 | 3 | joined across conferences: dblp |
 | Matthew Jerry | DATE 1, ICCAD 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Matthew Johnson | CVPR 1, NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 3 | joined across conferences: dblp |
 | Matthew Le | WOLFHPC 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -51997,6 +52145,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maxime Lecomte | DATE 1, DSD 1, SAC 1 | 3 | joined across conferences: dblp |
 | Maxime Pietrantoni | CVPR 2, IMW 1 | 3 | joined across conferences: dblp |
 | Maximilian Alber | NeurIPS (NIPS) 2, Extreme Classification 1 | 3 | joined across conferences: dblp |
+| Maximilian H. Bremer | PAW-ATM (PAW) 1, PADS 2 | 3 | joined across conferences: dblp |
 | Maximilian Kirschner | DATE 2, SEAA 1 | 3 | joined across conferences: dblp |
 | Maximilian Mueller | CCFM 1, HITY 1, ML4PS (DLPS) 1 | 3 | joined across conferences: same name |
 | Maximilian Springenberg | NeurIPS (NIPS) 2, Diffusion Models 1 | 3 | joined across conferences: dblp |
@@ -52157,7 +52306,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michael H. Goldbaum | CVPR 1, Precognition 2 | 3 | joined across conferences: dblp |
 | Michael Hanna | NeurIPS (NIPS) 2, CogInterp 1 | 3 | joined across conferences: dblp |
 | Michael Hull | DATE 2, Diff-CVML 1 | 3 | joined across conferences: dblp |
-| Michael J. Hartman | DAC 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp, initials |
 | Michael J. Levenhagen | SC (Supercomputing) 1, PMBS 1, RISC-V HPC 1 | 3 | joined across conferences: dblp |
 | Michael J. Thul | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Michael J. Tsuk | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
@@ -52217,7 +52365,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michal Shmueli-Scheuer | NeurIPS (NIPS) 2, LLM Evaluation 1 | 3 | joined across conferences: dblp |
 | Michaël Goffioul | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
 | Michał Krutul | NeurIPS (NIPS) 1, ENLSP 1, OPT 1 | 3 | joined across conferences: dblp |
-| Michel Diaz | DAC 1, SEAA 1, HPDC 1 | 3 | joined across conferences: dblp |
 | Michel Riveill | SEAA 2, SAC 1 | 3 | joined across conferences: dblp |
 | Michel Schanen | SC (Supercomputing) 2, WACCPD 1 | 3 | joined across conferences: dblp |
 | Michela Antonelli | SAC 1, NeurIPS (NIPS) 1, Med-NeurIPS 1 | 3 | joined across conferences: dblp |
@@ -52254,6 +52401,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Miguel Ángel Carvajal | FPL 1, DSD 2 | 3 | joined across conferences: dblp |
 | Mihai Anitescu | SC (Supercomputing) 1, OPT 1, ScaleOpt 1 | 3 | joined across conferences: dblp |
 | Mihai Bâce | GAZE 1, HiGen 1, Gaze Meets ML 1 | 3 | joined across conferences: dblp |
+| Mihail L. Sichitiu | ISCAS 2, PADS 1 | 3 | joined across conferences: dblp |
 | Mihalis Yannakakis | NeurIPS (NIPS) 1, Strategic Behavior 1, StratML 1 | 3 | joined across conferences: dblp |
 | Mihir Patel | CVPR 1, Diffusion Models 1, ML4CD 1 | 3 | joined across conferences: dblp |
 | Mikael Högqvist | HPDC 1, SELFMAN 2 | 3 | joined across conferences: dblp |
@@ -52656,9 +52804,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Naoyoshi Toshine | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: initials |
 | Naoyuki Onoe | SAC 1, ECV 1, MULA 1 | 3 | joined across conferences: dblp |
 | Naoyuki Shida | SC (Supercomputing) 2, ESPM2 1 | 3 | joined across conferences: dblp |
-| Naraig Manjikian | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
 | Narasimha B. Bhat | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
-| Narayan B. Mandayam | DAC 1, PROCAMS 1, WiML 1 | 3 | joined across conferences: dblp |
 | Narayanan Ramanathan | CVPR 2, HAU3D 1 | 3 | joined across conferences: dblp |
 | Narcís Rodas | DSD 1, MICRO (Microprogramming Workshop) 1, DOSSA 1 | 3 | joined across conferences: dblp |
 | Narendra Chaudhary | SC (Supercomputing) 1, AI4D3 1, MLSB 1 | 3 | joined across conferences: dblp |
@@ -52856,7 +53002,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ning Ding | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Ning Dong | DAC 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Ning Hu | CVPR 1, NeurIPS (NIPS) 1, IWQoS 1 | 3 | joined across conferences: dblp |
-| Ning Liu | SC (Supercomputing) 2, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Ning Lu | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Ning Lyu | ASP-DAC 1, A4VM 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Ning Ma | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
@@ -53059,6 +53204,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Panpan Zhang | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Pantelis Vafidis | NeuroAI 1, NeurReps 1, UniReps 1 | 3 | joined across conferences: dblp |
 | Panupong Pasupat | NeurIPS (NIPS) 2, R0-FoMo 1 | 3 | joined across conferences: dblp |
+| Paola Quaglia | SAC 2, PADS 1 | 3 | joined across conferences: dblp |
 | Paola Vitolo | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
 | Paolo Bennati | ISCAS 1, DSD 1, SAC 1 | 3 | joined across conferences: dblp |
 | Paolo Del Giudice | ISCAS 1, NeuComp 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -53105,12 +53251,12 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Patanjali SLPSK | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Patric Jensfelt | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Patricia Ellen Grant | CVPR 1, MMBIA 1, Med-NeurIPS 1 | 3 | joined across conferences: dblp |
+| Patricia J. Teller | SC (Supercomputing) 2, PADS 1 | 3 | joined across conferences: dblp |
 | Patricia Paskov | NeurIPS (NIPS) 1, RegML 1, SoLaR 1 | 3 | joined across conferences: dblp |
 | Patrick Amadeus Irawan | CVPR 2, MMFM 1 | 3 | joined across conferences: dblp |
 | Patrick Blöbaum | NeurIPS (NIPS) 2, Score-Based Methods 1 | 3 | joined across conferences: dblp |
 | Patrick Bordes | NeurIPS (NIPS) 1, MLSB 1, AI4Science 1 | 3 | joined across conferences: dblp |
 | Patrick Bryant | ISCAS 1, NeurIPS (NIPS) 1, MLSB 1 | 3 | joined across conferences: dblp, initials |
-| Patrick C. Teo | ISCAS 1, CVPR 2 | 3 | joined across conferences: initials |
 | Patrick H. Corr | FPL 1, SEAA 2 | 3 | joined across conferences: initials |
 | Patrick Healy | AdvML (Art of Robustness) 1, WiML 2 | 3 | joined across conferences: dblp |
 | Patrick Hsu | NeurIPS (NIPS) 1, AI Virtual Cells 1, FM4LS 1 | 3 | joined across conferences: dblp |
@@ -53127,6 +53273,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Paul Bergmann | CVPR 2, VAND 1 | 3 | joined across conferences: dblp |
 | Paul Berube | FPL 1, ISCAS 1, ISFPGA 1 | 3 | joined across conferences: dblp |
 | Paul Bodesheim | CVPR 2, ISIC 1 | 3 | joined across conferences: dblp |
+| Paul D. Gader | PBVS (OTCBVS) 1, EarthVision 1, PADS 1 | 3 | joined across conferences: dblp |
 | Paul Davidsson | SEAA 1, SAC 2 | 3 | joined across conferences: dblp |
 | Paul Hurley | NeurIPS (NIPS) 1, IWQoS 2 | 3 | joined across conferences: dblp |
 | Paul Jiménez | DATE 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
@@ -53191,6 +53338,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pei-Yuan Wu | NTIRE 1, OPT 1, OWA 1 | 3 | joined across conferences: dblp |
 | PeiZong Lee | SAC 2, SC (Supercomputing) 1 | 3 | joined across conferences: dblp |
 | Peide Huang | NeurIPS (NIPS) 1, Bayesian Deep Learning 1, FMDM 1 | 3 | joined across conferences: dblp |
+| Peihan Liu | NeurIPS (NIPS) 2, PADS 1 | 3 | joined across conferences: dblp |
 | Peihao Li | NeurIPS (NIPS) 1, LAW 1, MATH-AI 1 | 3 | joined across conferences: dblp |
 | Peiheng Zhang | HPDC 1, HPRCTA 1, ISFPGA 1 | 3 | joined across conferences: dblp |
 | Peihuan Ni | DATE 1, DAC 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
@@ -53305,11 +53453,11 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Phalguni Gupta | SAC 1, Biometrics 2 | 3 | joined across conferences: dblp |
 | Phil Ayres | ISCAS 1, SOCO 2 | 3 | joined across conferences: dblp |
 | Phil Sallee | PBVS (OTCBVS) 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
-| Philip A. Wilsey | SEAA 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
 | Philip C. H. Chan | ASP-DAC 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Philip C. Woodland | NeurIPS (NIPS) 2, RBFM 1 | 3 | joined across conferences: dblp |
 | Philip Kim | ICCAD 1, MLSB 2 | 3 | joined across conferences: dblp |
 | Philip M. Papadopoulos | SC (Supercomputing) 1, HPDC 2 | 3 | joined across conferences: dblp |
+| Philip Machanick | FPL 2, PADS 1 | 3 | joined across conferences: dblp |
 | Philip Mayer | SAC 2, AWARE (AWARENESS) 1 | 3 | joined across conferences: dblp |
 | Philip N. Strenski | DAC 2, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Philip Ostrovskyy | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
@@ -53331,6 +53479,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Philipp Wanko | DATE 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Philipp Wiesner | SAC 1, PECS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Philipp Witte | OPT 1, Climate Change AI 2 | 3 | joined across conferences: dblp |
+| Philipp Zech | SEAA 2, PADS 1 | 3 | joined across conferences: dblp |
 | Philipp van Kempen | DATE 1, DSD 2 | 3 | joined across conferences: dblp |
 | Philippe BLANC | OmniCV 1, XAIA 1, Climate Change AI 1 | 3 | joined across conferences: dblp |
 | Philippe Brouillard | NeurIPS (NIPS) 2, WHY 1 | 3 | joined across conferences: dblp |
@@ -53379,7 +53528,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pietro Bonazzi | EventVision 1, AIS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Pietro Fezzardi | DAC 1, ASP-DAC 1, FPL 1 | 3 | joined across conferences: dblp |
 | Pietro Gori | CVFAD 1, NeurIPS (NIPS) 1, Med-NeurIPS 1 | 3 | joined across conferences: dblp |
-| Pietro Manzoni | DSD 1, SEAA 1, SAC 1 | 3 | joined across conferences: dblp |
 | Pilsung Kang | NICE 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Pim H. W. Buurman | IWLS 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp, initials |
 | Pin Chen | SC (Supercomputing) 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: same name |
@@ -53748,6 +53896,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rajmohan Rajaraman | DAC 1, NeurIPS (NIPS) 1, Reliable ML 1 | 3 | joined across conferences: dblp |
 | Rajmonda Caceres | NeurIPS (NIPS) 1, NeurReps 1, LatinX in AI 1 | 3 | joined across conferences: dblp |
 | Rajna Fani | NeurIPS (NIPS) 2, TS4H 1 | 3 | joined across conferences: dblp |
+| Rajshekar Kalayappan | DATE 1, ASP-DAC 1, PADS 1 | 3 | joined across conferences: dblp |
 | Rakesh B. Bobba | DATE 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Rakesh Kumar | DATE 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Rakesh Malik | ISCAS 2, DSD 1 | 3 | joined across conferences: dblp |
@@ -53981,6 +54130,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Roberto Trotta | NeurIPS (NIPS) 2, ML4PS (DLPS) 1 | 3 | joined across conferences: dblp |
 | Roberto Vargas | DATE 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Roberto Vezzani | CVPR 2, CNWASA 1 | 3 | joined across conferences: dblp |
+| Roberto Zunino | SAC 2, PADS 1 | 3 | joined across conferences: dblp |
 | Robi Polikar | ISCAS 2, CVPR 1 | 3 | joined across conferences: dblp |
 | Robin Chan | DATE 1, SAIAD 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Robin Danilo | DATE 1, FPL 1, ISCAS 1 | 3 | joined across conferences: dblp |
@@ -54022,6 +54172,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rolando Brondolin | DATE 1, ACSOS (ICAC) 2 | 3 | joined across conferences: dblp |
 | Rolf Kassa | FPL 1, ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Rolf Meyer | DATE 1, VLSI-SoC (IFIP VLSI) 1, NoCArc 1 | 3 | joined across conferences: dblp |
+| Rolf Schlagenhaft | EVW 1, PADS 2 | 3 | joined across conferences: dblp |
 | Romain Dolbeau | PMBS 1, ARCS (Architektur von Rechensystemen) 2 | 3 | joined across conferences: dblp |
 | Romain Lacombe | NeurIPS (NIPS) 1, AI4Mat 1, Climate Change AI 1 | 3 | joined across conferences: dblp |
 | Romain Pirracchio | RegML 2, TS4H 1 | 3 | joined across conferences: dblp |
@@ -54062,6 +54213,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rosa Rodríguez-Montañés | DATE 2, TRUDEVICE 1 | 3 | joined across conferences: dblp |
 | Rosario Pronsato | DATE 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
 | Rose George Kunthara | VLSI-SoC (IFIP VLSI) 2, NoCArc 1 | 3 | joined across conferences: dblp |
+| Roselyne Tchoua | SAC 1, AI4S (MLHPC) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Roshanak Zilouchian Moghaddam | LAW 1, OWA 1, SEA 1 | 3 | joined across conferences: dblp |
 | Ross Baldick | ICCAD 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Ross Maciejewski | MLSB 1, NeurReps 1, SciForDL 1 | 3 | joined across conferences: dblp |
@@ -54341,6 +54493,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sandeep S. Kumar | FPL 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Sandeepa Bhuyan | ICCAD 1, MICRO (Microprogramming Workshop) 2 | 3 | joined across conferences: dblp |
 | Sandip Pradhan | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Sandipan Mishra | DDDAS 2, PADS 1 | 3 | joined across conferences: same name |
 | Sandra Sajeev | CVPR 2, CV4GC 1 | 3 | joined across conferences: dblp |
 | Sandrine Vaton | DATE 1, DSD 1, HPPN 1 | 3 | joined across conferences: dblp |
 | Sandro Fiorini | AI4Mat 2, AI4Science 1 | 3 | joined across conferences: same name |
@@ -54378,6 +54531,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sangyeon Kim | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Sangyun Kim | CVPR 1, NICE 2 | 3 | joined across conferences: dblp |
 | Sangyun Oh | DATE 2, CVPR 1 | 3 | joined across conferences: dblp |
+| Sanja Lazarova-Molnar | SAC 1, PADS 2 | 3 | joined across conferences: dblp |
 | Sanjana Ramprasad | NeurIPS (NIPS) 2, SafeGenAI 1 | 3 | joined across conferences: dblp |
 | Sanjana Srivastava | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Sanjat Kanjilal | RL4RealLife 1, WiML 2 | 3 | joined across conferences: dblp |
@@ -54639,7 +54793,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shalaleh Rismani | NeurIPS (NIPS) 1, ML Safety 2 | 3 | joined across conferences: dblp |
 | Shalev Shaer | NeurIPS (NIPS) 2, SFLLM 1 | 3 | joined across conferences: dblp |
 | Shalini Gupta | CVPR 2, HANDS 1 | 3 | joined across conferences: dblp |
-| Shaloo Rakheja | DATE 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp |
 | Shamanthak Hegde | O-DRUM 2, EvGenFM 1 | 3 | joined across conferences: dblp |
 | Shamik D. Sharma | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
 | Shamiul Alam | DATE 2, DAC 1 | 3 | joined across conferences: dblp |
@@ -54992,6 +55145,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shuxin Chen | NTIRE 2, IWQoS 1 | 3 | joined across conferences: dblp |
 | Shuxuan Guo | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Shuyang Li | ASP-DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
+| Shuyi Chen | NeurIPS (NIPS) 1, GLFrontiers 1, PADS 1 | 3 | joined across conferences: dblp |
 | Shuyi Li | NeurIPS (NIPS) 1, ML4PS (DLPS) 2 | 3 | joined across conferences: dblp |
 | Shuyi Pei | DAC 1, ICS 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Shuyin Jiao | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
@@ -55064,6 +55218,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Simon Friedrich | DATE 1, DSD 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Simon Hollis | DATE 1, ISCAS 1, DSD 1 | 3 | joined across conferences: dblp |
 | Simon Jones | ACSOS (ICAC) 1, CVPR 2 | 3 | joined across conferences: dblp |
+| Simon Kahan | ICCAD 1, SC (Supercomputing) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Simon Mak | NeurIPS (NIPS) 2, AI4Music 1 | 3 | joined across conferences: dblp |
 | Simon Narduzzi | ISCAS 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Simon Ott | NeurIPS (NIPS) 2, Climate Change AI 1 | 3 | joined across conferences: dblp |
@@ -55124,7 +55279,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Siyuan Feng | SC (Supercomputing) 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Siyuan He | ICCAD 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Siyuan Ouyang | DAC 1, ISCAS 2 | 3 | joined across conferences: dblp |
-| Siyuan Qian | GigaBrain Challenge 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Siyuan Song | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Siyuan Wang | CVPR 1, NeurIPS (NIPS) 1, System-2 Reasoning 1 | 3 | joined across conferences: dblp |
 | Siyuan Yang | CVPR 1, NeurIPS (NIPS) 1, IWQoS 1 | 3 | joined across conferences: dblp |
@@ -55137,6 +55291,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Skyler D. Speakman | SoLaR 1, TSRML 1, UniReps 1 | 3 | joined across conferences: same name |
 | Slavisa Jovanovic | FPL 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Slavomír Hanzely | NeurIPS (NIPS) 2, HOO 1 | 3 | joined across conferences: dblp |
+| Slim Abdellatif | SEAA 1, SAC 1, PADS 1 | 3 | joined across conferences: dblp |
 | Slinger Jansen | SEAA 2, SAC 1 | 3 | joined across conferences: dblp |
 | Smitha Kavallur Pisharath Gopi | ISCAS 2, SAC 1 | 3 | joined across conferences: dblp |
 | Sneh Saurabh | DATE 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: same name |
@@ -55298,6 +55453,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Steffen Rothkugel | SAC 1, SASO^ST (SocioAware) 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp |
 | Steffen Stein | DATE 2, ACSOS (ICAC) 1 | 3 | joined across conferences: dblp |
 | Steffen Tarnick | DATE 1, ICCAD 2 | 3 | joined across conferences: dblp |
+| Steffen Zschaler | SEAA 2, PADS 1 | 3 | joined across conferences: dblp |
 | Stella Frank | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Stepan Vanecek | ProTools (ESPT, VPA) 2, ICS 1 | 3 | joined across conferences: dblp |
 | Stephan De Castro | VLSI-SoC (IFIP VLSI) 1, TRUDEVICE 2 | 3 | joined across conferences: dblp |
@@ -55516,6 +55672,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Swagato Chakraborty | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Swaminathan Gurumurthy | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Swantje Plambeck | ASP-DAC 1, DSD 1, SEAA 1 | 3 | joined across conferences: dblp |
+| Swapneel C. Mhatre | SAC 2, PADS 1 | 3 | joined across conferences: dblp |
 | Swapnil Gandhi | WICERT 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Swarnadeep Saha | NeurIPS (NIPS) 2, Efficient Reasoning 1 | 3 | joined across conferences: dblp |
 | Swathikiran Sudhakaran | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -55562,7 +55719,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Taejoon Song | SAC 2, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | Taekyun Lee | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Taeyoung Hong | SAC 1, PDSW (PDSW-DISCS) 2 | 3 | joined across conferences: dblp |
-| Tag Gon Kim | DAC 1, ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
 | Taha Belkhouja | ICCAD 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Tahira Kazimi | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Tai-Hua Lu | ASP-DAC 1, ISCAS 1, SAC 1 | 3 | joined across conferences: dblp |
@@ -55784,7 +55940,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Moschny | DSD 1, IPDRM 1, ICS 1 | 3 | joined across conferences: dblp |
 | Thomas Oommen | PBVS (OTCBVS) 2, AI4Space 1 | 3 | joined across conferences: dblp |
 | Thomas P. Karnowski | SC (Supercomputing) 1, AI4S (MLHPC) 2 | 3 | joined across conferences: dblp |
-| Thomas Plagemann | SEAA 2, ACSOS (ICAC) 1 | 3 | joined across conferences: dblp |
 | Thomas Preisler | DAS 2, Eval4SASO 1 | 3 | joined across conferences: dblp |
 | Thomas Pöppelmann | DATE 1, DAC 1, ISCAS 1 | 3 | joined across conferences: dblp |
 | Thomas R. Quinn | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
@@ -55797,6 +55952,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Sikora | ISCAS 2, POCV 1 | 3 | joined across conferences: dblp |
 | Thomas T. Kwan | SC (Supercomputing) 2, ICS 1 | 3 | joined across conferences: dblp |
 | Thomas Tumiel | NeurIPS (NIPS) 2, AI+HADR 1 | 3 | joined across conferences: dblp |
+| Thomas Villmann | NeurIPS (NIPS) 2, PADS 1 | 3 | joined across conferences: dblp |
 | Thomas Weng | DATE 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Thomas Wilhelm | DATE 2, FPL 1 | 3 | joined across conferences: dblp |
 | Thomas Zeitlhofer | ISCAS 2, SCOPES 1 | 3 | joined across conferences: dblp |
@@ -55835,6 +55991,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tianli Ding | FMDM 1, Robot Learning 2 | 3 | joined across conferences: dblp |
 | Tianli Zhang | ISCAS 2, CVPR 1 | 3 | joined across conferences: dblp |
 | Tianliang Zhang | CVPR 2, Robust Features 1 | 3 | joined across conferences: dblp |
+| Tianlin Li | CVPR 1, NeurIPS (NIPS) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Tianlu Mao | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Tianlu Zhang | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Tianming Zhao | SAC 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
@@ -56007,6 +56164,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tong He | ICCAD 1, CVPR 1, HEPML 1 | 3 | joined across conferences: dblp |
 | Tong Lu | ISCAS 1, CVPR 2 | 3 | joined across conferences: dblp |
 | Tong Xiao | DAC 1, ASP-DAC 1, UrbanAI 1 | 3 | joined across conferences: dblp, same name |
+| Tong Zhan | Quantum-HPC Software Frameworks 1, WDFM 1, PADS 1 | 3 | joined across conferences: dblp |
 | Tong-Yu Hsieh | DATE 1, ISCAS 1, AxC 1 | 3 | joined across conferences: dblp |
 | Tonglin Li | FlexScience (ScienceCloud) 1, ROSS 1, PDSW (PDSW-DISCS) 1 | 3 | joined across conferences: dblp |
 | Tongtong Liang | NeurIPS (NIPS) 2, OPT 1 | 3 | joined across conferences: dblp |
@@ -56037,7 +56195,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Trang H. Tran | NeurIPS (NIPS) 2, OPT 1 | 3 | joined across conferences: dblp |
 | Travis Haroldsen | FPL 2, ISFPGA 1 | 3 | joined across conferences: dblp |
 | Travis Labrum | AIM-FM 1, FM-Assess 1, GenAI4Health 1 | 3 | joined across conferences: dblp |
-| Travis S. Humble | SFWQHPC 1, MICRO (Microprogramming Workshop) 2 | 3 | joined across conferences: dblp |
 | Trent Weiss | DATE 1, NeurIPS (NIPS) 1, ML4AD (MLITS) 1 | 3 | joined across conferences: dblp |
 | Trevor Gale | SC (Supercomputing) 1, CVPR 1, CVMI 1 | 3 | joined across conferences: dblp |
 | Tri Caohuu | FPL 1, ISCAS 1, ARCS (Architektur von Rechensystemen) 1 | 3 | joined across conferences: dblp, initials |
@@ -56168,6 +56325,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vasileios Mezaris | MULA 1, HVU 1, IViSE 1 | 3 | joined across conferences: dblp |
 | Vasileios Porpodas | DATE 1, LLVM-HPC 1, ICS 1 | 3 | joined across conferences: dblp |
 | Vasiliy Karasev | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
+| Vasily V. Bulatov | SC (Supercomputing) 1, ICS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Vassilios A. Chouliaras | FPL 2, PARMA-DITAM (PARMA) 1 | 3 | joined across conferences: dblp |
 | Vasudeva Varma | SAC 1, NDM 1, ML4H 1 | 3 | joined across conferences: dblp |
 | Vazgen Melikyan | DATE 2, VLSI-SoC (IFIP VLSI) 1 | 3 | joined across conferences: dblp |
@@ -56178,6 +56336,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Venkatesh Srinivasan | SAC 1, NeurIPS (NIPS) 1, IWQoS 1 | 3 | joined across conferences: dblp |
 | Venkatraman Narayanan | CVPR 1, OmniCV 2 | 3 | joined across conferences: dblp |
 | Venkatramanan Siva Subrahmanian | ISMVL 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Vera Goebel | SEAA 2, PADS 1 | 3 | joined across conferences: dblp |
 | Vera M. Kettnaker | CVPR 2, Event Mining 1 | 3 | joined across conferences: dblp |
 | Vera Yuk Ying Chung | NTIRE 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Veronika Eyring | NeurIPS (NIPS) 2, WiML 1 | 3 | joined across conferences: dblp |
@@ -56281,6 +56440,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vithursan Thangarasa | NeurIPS (NIPS) 1, ML and Compression 1, WANT 1 | 3 | joined across conferences: dblp |
 | Vitjan Zavrtanik | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Vittorio Dante | ISCAS 1, NeuComp 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
+| Vittorio Scarano | SAC 2, PADS 1 | 3 | joined across conferences: dblp |
 | Viveck R. Cadambe | NeurIPS (NIPS) 2, WiML 1 | 3 | joined across conferences: dblp |
 | Vivek Garg | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Vivek Hebbar | NeurIPS (NIPS) 2, SoLaR 1 | 3 | joined across conferences: dblp |
@@ -56405,7 +56565,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wei-Lin Wang | DAC 2, ASP-DAC 1 | 3 | joined across conferences: dblp |
 | Wei-Sheng Huang | ASP-DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Wei-Yi Hu | DAC 1, ICCAD 1, ISCAS 1 | 3 | joined across conferences: dblp |
-| Weibo Gong | CVPR 1, NeurIPS (NIPS) 1, IWQoS 1 | 3 | joined across conferences: dblp |
 | Weichao Shen | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Weichen Wang | ISCAS 2, AI4NextG 1 | 3 | joined across conferences: same name |
 | Weichi Yao | NeurIPS (NIPS) 2, ML4PS (DLPS) 1 | 3 | joined across conferences: dblp |
@@ -56413,7 +56572,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Weidi Xu | CVPR 1, NeurIPS (NIPS) 1, Efficient Reasoning 1 | 3 | joined across conferences: dblp |
 | Weidong Bao | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Weidong Chen | DAC 1, CVPR 1, NeuroAI 1 | 3 | joined across conferences: dblp, same name |
-| Weidong Shi | DAC 1, HASP 2 | 3 | joined across conferences: dblp |
 | Weidong Tang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Weidong Yang | DATE 1, ASP-DAC 2 | 3 | joined across conferences: dblp |
 | Weigang Wang | SEAA 1, NTIRE 2 | 3 | joined across conferences: dblp |
@@ -56526,6 +56684,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wenjie Xu | ISCAS 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Wenjie Zhang | DATE 1, NTIRE 2 | 3 | joined across conferences: dblp |
 | Wenjin Zheng | NeurIPS (NIPS) 1, AIDrugX 1, FM4Science 1 | 3 | joined across conferences: dblp |
+| Wenjing Wang | ISCAS 1, CVPR 1, PADS 1 | 3 | joined across conferences: dblp, same name |
 | Wenjing Wu | NeurIPS (NIPS) 2, NeurReps 1 | 3 | joined across conferences: dblp |
 | Wenju Sun | CVPR 1, CLVision 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Wenju Zhao | DAC 1, MICRO (Microprogramming Workshop) 2 | 3 | joined across conferences: dblp |
@@ -56557,7 +56716,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wentian Zhao | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Wenting Shen | FPL 1, NeurIPS (NIPS) 1, ML for Systems 1 | 3 | joined across conferences: dblp |
 | Wenting Wang | ISCAS 2, ACSOS (ICAC) 1 | 3 | joined across conferences: dblp |
-| Wentong Cai | HPDC 1, CLADE 1, CVPR 1 | 3 | joined across conferences: dblp |
 | Wenwei Han | AI City 2, CLIC 1 | 3 | joined across conferences: dblp |
 | Wenxi Chen | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Wenxi Gao | DAC 1, NeurIPS (NIPS) 1, ML and Compression 1 | 3 | joined across conferences: dblp |
@@ -56598,9 +56756,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | William Avery | CVPR 1, MAI 2 | 3 | joined across conferences: dblp |
 | William B. March | SC (Supercomputing) 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | William Clement Karl | DATE 1, CVPR 2 | 3 | joined across conferences: dblp |
-| William D. Smith | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | William E. Dougherty | IWLS 1, DAC 1, ICCAD 1 | 3 | joined across conferences: dblp, initials |
 | William E. Higgins | ISCAS 1, CVPR 1, V4HCI (CVPRHCI, RTV4HCI) 1 | 3 | joined across conferences: dblp |
+| William Fong | ISCAS 2, PADS 1 | 3 | joined across conferences: initials |
 | William Goddard | ML4PS (DLPS) 1, MLSB 1, AI4Science 1 | 3 | joined across conferences: dblp |
 | William Hasenplaugh | ARITH 1, SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1 | 3 | joined across conferences: dblp |
 | William Lee | DATE 1, DAC 2 | 3 | joined across conferences: dblp |
@@ -56881,6 +57039,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoyang Chen | FPL 1, CVPR 2 | 3 | joined across conferences: dblp |
 | Xiaoyang Huang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Xiaoyang Li | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Xiaoyang Lu | DATE 1, MICRO (Microprogramming Workshop) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Xiaoyang Zhang | SC (Supercomputing) 1, INDIS 1, ICS 1 | 3 | joined across conferences: dblp |
 | Xiaoye Zhu | CVPR 1, AIM-FM 1, FM4Science 1 | 3 | joined across conferences: dblp |
 | Xiaoyi Yu | SAC 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -56893,6 +57052,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoyong Yuan | CVPR 1, NeurIPS (NIPS) 1, BUGS 1 | 3 | joined across conferences: dblp |
 | Xiaoyu Hu | ISCAS 1, NeurIPS (NIPS) 1, LLM Persona 1 | 3 | joined across conferences: dblp |
 | Xiaoyu Kong | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
+| Xiaoyu Li | CVPR 1, IWQoS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Xiaoyu Lian | ISCAS 1, VLSI-SoC (IFIP VLSI) 2 | 3 | joined across conferences: dblp |
 | Xiaoyu Tian | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Xiaoyu Wen | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
@@ -57171,9 +57331,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xuyuan Liu | NeurIPS (NIPS) 2, UniReps 1 | 3 | joined across conferences: dblp |
 | Xuyuan Xiong | NeurIPS (NIPS) 2, MATH-AI 1 | 3 | joined across conferences: dblp |
 | Ya Gao | DAC 1, ICCAD 1, ASP-DAC 1 | 3 | joined across conferences: dblp |
-| Ya Li | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Ya Wen | DAC 1, ISCAS 1, CVPR 1 | 3 | joined across conferences: dblp |
 | Ya-Shih Huang | ASP-DAC 2, ISFPGA 1 | 3 | joined across conferences: dblp |
+| Ya-Shuai Lü | DAC 1, MICRO (Microprogramming Workshop) 1, PADS 1 | 3 | joined across conferences: dblp |
 | Yabo Liu | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Yachyang Sun | DAC 1, ICCAD 2 | 3 | joined across conferences: dblp |
 | Yading Yuan | CauScien 1, AI4Science 1, TS4H 1 | 3 | joined across conferences: dblp |
@@ -57390,6 +57550,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yee Jern Chong | DATE 1, DAC 1, ISFPGA 1 | 3 | joined across conferences: dblp |
 | Yee-Ting Li | SC (Supercomputing) 1, NDM 1, CVMI 1 | 3 | joined across conferences: dblp |
 | Yefu Wang | HPDC 1, IWQoS 2 | 3 | joined across conferences: dblp |
+| Yehia Arafa | SC (Supercomputing) 1, ICS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Yehia Elkhatib | DIDC (DADC) 1, PECS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yehia Taher | SAC 1, ACCO 1, ASBDA 1 | 3 | joined across conferences: dblp |
 | Yehuda Dar | CVPR 1, NeurIPS (NIPS) 1, WiML 1 | 3 | joined across conferences: dblp |
@@ -57434,7 +57595,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yi Xiao | DAC 2, ISCAS 1 | 3 | joined across conferences: dblp |
 | Yi Xiao | CVPR 1, NTIRE 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yi Xing | AIDrugX 2, MLSB 1 | 3 | joined across conferences: same name |
-| Yi Zeng | ISCAS 1, CVPR 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yi Zhan | ISCAS 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Yi Zhang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yi Zhang | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -58167,6 +58327,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yunshan Zhu | DAC 2, ICCAD 1 | 3 | joined across conferences: dblp |
 | Yunshi Lan | CVPR 1, NeurIPS (NIPS) 1, MATH-AI 1 | 3 | joined across conferences: dblp |
 | Yunshu Wu | NeurIPS (NIPS) 2, FPI 1 | 3 | joined across conferences: dblp |
+| Yunsick Sung | CVPR 1, PADS 2 | 3 | joined across conferences: dblp |
 | Yuntae Jeon | AI City 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yuntao Han | FPL 1, ISCAS 2 | 3 | joined across conferences: dblp |
 | Yunxiao Zhang | CVPR 1, ReGen4D 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp, same name |
@@ -58178,6 +58339,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yunzhuo Liu | SC (Supercomputing) 1, ICS 1, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yupei Chen | CVPR 1, MBCCV 1, GAZE 1 | 3 | joined across conferences: dblp |
 | Yupeng Zhuo | MAR 1, EWM 1, GenAI4Health 1 | 3 | joined across conferences: dblp |
+| Yuping Fan | HPDC 1, ROSS 1, PADS 1 | 3 | joined across conferences: dblp |
 | Yuping Qiu | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
 | Yuqi Feng | CVPR 1, NeurIPS (NIPS) 2 | 3 | joined across conferences: dblp |
 | Yuqi Lin | CVPR 2, NeurIPS (NIPS) 1 | 3 | joined across conferences: dblp |
@@ -59030,6 +59192,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Subhadeep Banik | DATE 4, Sustainability in Security 1 | 2 | joined across conferences: dblp |
 | Terrence Sejnowski | NeurIPS (NIPS) 3, Behavioral ML 1, Med-NeurIPS 1 | 2 | joined across conferences: dblp |
 | Victor Silva | FPL 1, DSD 1, Black in AI 3 | 2 | joined across conferences: dblp, same name |
+| Young-Jun Son | VLSI-SoC (IFIP VLSI) 1, DDDAS 1, PADS 3 | 2 | joined across conferences: dblp |
 | Aakanksha Chowdhery | NeurIPS (NIPS) 3, HITY 1 | 2 | joined across conferences: dblp |
 | Abel Reyes-Angulo | PBVS (OTCBVS) 1, LatinX in AI 2, WiML 1 | 2 | joined across conferences: same name |
 | Ada Fang | NeurIPS (NIPS) 1, AI4Science 3 | 2 | joined across conferences: dblp |
@@ -59037,6 +59200,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alan Sill | SC (Supercomputing) 2, SNTA 1, AMLCS 1 | 2 | joined across conferences: dblp |
 | Albert M. K. Cheng | SAC 2, UrgentHPC 1, REES 1 | 2 | joined across conferences: dblp |
 | Alborz Geramifard | NeurIPS (NIPS) 1, GCRL 1, HLDS 1, RL4RealLife 1 | 2 | joined across conferences: dblp |
+| Alexander Kolar | PHOTONICS 1, PADS 3 | 2 | joined across conferences: dblp |
 | Allan Silburt | DATE 2, DAC 2 | 2 | joined across conferences: dblp |
 | Amir Shehata | SC (Supercomputing) 1, Quantum-HPC Software Frameworks 1, SFWQHPC 2 | 2 | joined across conferences: dblp |
 | Andrew Patterson | NeurIPS (NIPS) 3, Deep RL 1 | 2 | joined across conferences: dblp |
@@ -59050,7 +59214,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Brent C. Gorda | SC (Supercomputing) 2, BigSystem 1, VTDC 1 | 2 | joined across conferences: dblp |
 | Bruce L. Jacob | ASP-DAC 1, Emerging Memory Solutions 2, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Bryce Goodman | CV4GC 1, NeurIPS (NIPS) 1, AI+HADR 2 | 2 | joined across conferences: dblp |
-| Caitlin Ross | SC (Supercomputing) 2, ISAV 1, PMBS 1 | 2 | joined across conferences: dblp |
 | Carlos Delgado Kloos | DATE 3, SAC 1 | 2 | joined across conferences: dblp |
 | Cathal Hoare | SEAA 1, VLSI-SoC (IFIP VLSI) 3 | 2 | joined across conferences: initials |
 | Chenghui Yu | NeurIPS (NIPS) 3, Deep RL 1 | 2 | joined across conferences: dblp |
@@ -59215,7 +59378,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ali Ghodsi | HPDC 1, SASO 2 | 2 | joined across conferences: dblp |
 | Allan D. Knies | SC (Supercomputing) 1, ICS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Ana-Maria Cretu | MASEC 1, PriML 2 | 2 | joined across conferences: dblp |
-| Anand R. Tripathi | HPDC 2, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
 | Andrea Delgado | ICCAD 1, SC (Supercomputing) 1, Muslims in ML 1 | 2 | joined across conferences: same name |
 | Andrea Loreggia | Metacognition 1, SafeRL Control 1, GenPlan 1 | 2 | joined across conferences: dblp |
 | Andrea Tocchetti | XAI4CV 1, Crowd Science 2 | 2 | joined across conferences: dblp |
@@ -59714,6 +59876,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Philip J. Ball | NeurIPS (NIPS) 2, EWM 1 | 2 | joined across conferences: dblp |
 | Phuc H. Le-Khac | CVPR 2, NeurIPS (NIPS) 1 | 2 | joined across conferences: initials |
 | Phuong Nguyen | SC (Supercomputing) 2, P3HPC 1 | 2 | joined across conferences: dblp |
+| Pierangelo di Sanzo | PECS 1, SASO 1, PADS 1 | 2 | joined across conferences: dblp |
 | Pierre Guerrier | DATE 2, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Pierre-Axel Lagadec | DATE 2, DSD 1 | 2 | joined across conferences: dblp |
 | Ping K. Ko | ISCAS 2, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -59843,6 +60006,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas Christie | NeurIPS (NIPS) 2, GLFrontiers 1 | 2 | joined across conferences: dblp |
 | Thomas Daniel | IWLS 2, DAC 1 | 2 | joined across conferences: same name |
 | Thomas Eickermann | SC (Supercomputing) 2, HPDC 1 | 2 | joined across conferences: dblp |
+| Thomas Kuhn | DATE 1, ESIIT 1, PADS 1 | 2 | joined across conferences: dblp |
 | Thomas Ludwig | DATE 1, HPDC 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: same name |
 | Thomas Wright | ACSOS (ICAC) 2, SISSY 1 | 2 | joined across conferences: dblp |
 | Thuy T Nguyen | NeurIPS (NIPS) 2, WiML 1 | 2 | joined across conferences: dblp |
@@ -59895,7 +60059,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xavier Bouthillier | NeurIPS (NIPS) 2, ML Retrospectives 1 | 2 | joined across conferences: dblp |
 | Xenia Miscouridou | NeurIPS (NIPS) 1, Bayesian Deep Learning 1, WiML 1 | 2 | joined across conferences: dblp |
 | Xiang Ma | FPL 1, CVPR 1, CDW 1 | 2 | joined across conferences: dblp, same name |
-| Xin Wang | SC (Supercomputing) 2, HPDC 1 | 2 | joined across conferences: dblp |
 | Xinxin Wang | DATE 1, ISCAS 2 | 2 | joined across conferences: same name |
 | Xudong Shen | NeurIPS (NIPS) 1, RegML 2 | 2 | joined across conferences: dblp |
 | Y. C. Tay | HPDC 1, ICS 1, IWQoS 1 | 2 | joined across conferences: dblp |
@@ -60041,6 +60204,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Abhirup Ghosh | NeurIPS (NIPS) 1, FITML 1 | 2 | joined across conferences: dblp |
 | Abhisek Chakraborty | DAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Abhisek Kundu | SC (Supercomputing) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Abhishek Agarwal | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Abhishek Basu | CVPR 1, VLM4RWD 1 | 2 | joined across conferences: dblp |
 | Abhishek Hanchate | VISION 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Abhishek Joshi | NeurIPS (NIPS) 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -60136,6 +60300,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Adnan Agbaria | SEAA 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Adnan Al-Anbuky | ACSOS (ICAC) 1, LIFELIKE (SAOS) 1 | 2 | joined across conferences: dblp |
 | Adnan Faruq | FPI 1, SPIGM 1 | 2 | joined across conferences: same name |
+| Adnan Haider | Muslims in ML 1, PADS 1 | 2 | joined across conferences: dblp |
 | Adokiye D Okoro | Africa in AI 1, Global South in AI 1 | 2 | joined across conferences: same name |
 | Adolfo López-Mendez | CVCG 1, HAU3D 1 | 2 | joined across conferences: dblp |
 | Adolfo Recio | ISCAS 1, DSD 1 | 2 | joined across conferences: initials |
@@ -60148,7 +60313,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Adrian Hill | WACCPD 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Adrian Ion | S3D 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Adrian Johnston | CVPR 1, Causality 2008 1 | 2 | joined across conferences: dblp |
-| Adrian Lew | NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Adrian M. Whatley | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Adrian Mirza | NeurIPS (NIPS) 1, AI4Mat 1 | 2 | joined across conferences: dblp |
 | Adrian Mos | SAC 1, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
@@ -60198,6 +60362,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Agus Gunawan | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Agustin Martin Picard | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Agustín Fernández | ICS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
+| Ah-Hwee Tan | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Ah-Reum Kim | ISCAS 1, SAC 1 | 2 | joined across conferences: dblp |
 | Ahatsham Hayat | NeurIPS (NIPS) 1, GAIED 1 | 2 | joined across conferences: dblp |
 | Ahcene Boubekki | NeurIPS (NIPS) 1, Interpretable AI 1 | 2 | joined across conferences: dblp |
@@ -60369,6 +60534,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Albert Baichorov | NeurIPS (NIPS) 1, FM4LS 1 | 2 | joined across conferences: dblp |
 | Albert Chern | DAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Albert Chu | SC (Supercomputing) 1, WORKS 1 | 2 | joined across conferences: dblp |
+| Albert G. Greenberg | LSAP 1, PADS 1 | 2 | joined across conferences: initials |
 | Albert Lazzarini | SAC 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Albert Lee | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Albert Liu | IWLS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
@@ -60445,6 +60611,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alessa Hering | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Alessandra Bonetto | FPL 1, DSD 1 | 2 | joined across conferences: dblp |
 | Alessandra Camassa | Behavioral ML 1, Med-NeurIPS 1 | 2 | joined across conferences: dblp |
+| Alessandra Costa | MICRO (Microprogramming Workshop) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Alessandro Aimar | DSD 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Alessandro Annechini | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Alessandro Balboni | FPL 1, ISCAS 1 | 2 | joined across conferences: initials |
@@ -60636,7 +60803,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alfred L. Burress | ISCAS 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Alfred V. Gomes | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Alfredo Costilla Reyes | ISCAS 1, BERT2S 1 | 2 | joined across conferences: dblp |
-| Alfredo Garro | SAC 1, UPGRADE-CN 1 | 2 | joined across conferences: dblp |
 | Ali A. Ghorbani | NDM 1, DL4C 1 | 2 | joined across conferences: dblp |
 | Ali A. Minai | DAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Ali Abbasi | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -60705,6 +60871,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Alireza Khadem | DATE 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Alireza Khotanzad | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Alireza Majidi | ASP-DAC 1, ICS 1 | 2 | joined across conferences: dblp |
+| Alireza Mehrnia | ISCAS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Alireza Rezazadeh | SEA 1, System-2 Reasoning 1 | 2 | joined across conferences: dblp |
 | Alireza Rezvanifar | PBVS (OTCBVS) 1, Text and Documents 1 | 2 | joined across conferences: dblp |
 | Alireza Vahdatpour | DATE 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -60720,6 +60887,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Allen Bolourchi | EgoVis (EPIC, Egocentric Vision) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Allen Goodman | CVPR 1, MLSB 1 | 2 | joined across conferences: dblp |
 | Allen Wang | AI4Science 1, Climate Change AI 1 | 2 | joined across conferences: dblp |
+| Allen Zang | DAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Allen-Jasmin Farcas | ISCAS 1, LPCV 1 | 2 | joined across conferences: dblp |
 | Allison Berke | NeurIPS (NIPS) 1, Biosecurity Safeguards 1 | 2 | joined across conferences: dblp |
 | Allison Cohen | SoLaR 1, Pluralistic Alignment 1 | 2 | joined across conferences: dblp |
@@ -60849,6 +61017,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Amrita Bhattacharjee | OWA 1, SafeGenAI 1 | 2 | joined across conferences: dblp |
 | Amritpal Singh | AI4D3 1, Med-NeurIPS 1 | 2 | joined across conferences: dblp |
 | Amro Abbas | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Amruth Rudraiah Dakshinamurthy | ICS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Amulya Bhattaram | ISCAS 1, ML for Systems 1 | 2 | joined across conferences: dblp |
 | Amulya Yadav | NeurIPS (NIPS) 1, XAIA 1 | 2 | joined across conferences: dblp |
 | Amy N. Yates | Biometrics 1, WMF 1 | 2 | joined across conferences: dblp |
@@ -60870,7 +61039,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Anamaria Roberta Hartl | NeurIPS (NIPS) 1, WiML 1 | 2 | joined across conferences: dblp |
 | Anand Jayarajan | SEA 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Anand Kumar | DATE 1, DL4C 1 | 2 | joined across conferences: dblp |
+| Anand Natrajan | HPDC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Anand Padmanabhan | FlexScience (ScienceCloud) 1, EduHPC 1 | 2 | joined across conferences: dblp |
+| Anand Sastry | MLSB 1, PADS 1 | 2 | joined across conferences: same name |
 | Anand Shah | NeurIPS (NIPS) 1, Behavioral ML 1 | 2 | joined across conferences: dblp |
 | Anand Siththaranajn | Instruction 1, SoLaR 1 | 2 | joined across conferences: same name |
 | Anand Sriraman | CVMI 1, AIPLANS 1 | 2 | joined across conferences: dblp |
@@ -60915,6 +61086,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Andong Tan | DAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Andras Ferencz | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Andre Goncalves | AIDrugX 1, MLSB 1 | 2 | joined across conferences: same name |
+| Andre Kerstens | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Andre Luckow | ECMLS 1, MapReduce 1 | 2 | joined across conferences: dblp |
 | Andre Manoel | NeurIPS (NIPS) 1, FL-NeurIPS 1 | 2 | joined across conferences: dblp |
 | Andre Ye | CVPR 1, AI and Morals 1 | 2 | joined across conferences: dblp |
@@ -61291,6 +61463,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Anthony Stephenson | NeurIPS (NIPS) 1, GPSMDMS 1 | 2 | joined across conferences: dblp |
 | Anthony Tompkins | NeurIPS (NIPS) 1, MATH-AI 1 | 2 | joined across conferences: dblp |
 | Anthony Tzes | Sense of Space 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Anthony Ventresque | SASO 1, PADS 1 | 2 | joined across conferences: dblp |
 | Anthony Xu | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Anthony Zhang | CVPR 1, ResponsibleFM 1 | 2 | joined across conferences: dblp |
 | Antia Lamas-Linares | HUST 1, IPDRM 1 | 2 | joined across conferences: dblp |
@@ -61707,6 +61880,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Avik Pal | DataCV (VDU) 1, SciForDL 1 | 2 | joined across conferences: dblp |
 | Avik W. Ghosh | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Avimita Chatterjee | ASP-DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
+| Avinash C. Palaniswamy | VLSI-SoC (IFIP VLSI) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Avinash Gopal | AIM-FM 1, R0-FoMo 1 | 2 | joined across conferences: dblp |
 | Avinash Paliwal | CVPR 1, ReGen4D 1 | 2 | joined across conferences: dblp |
 | Avinash Singh | NeurIPS (NIPS) 1, GenAI in Finance 1 | 2 | joined across conferences: same name |
@@ -62396,6 +62570,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Bruce Torres Fischer | NeurIPS (NIPS) 1, ENLSP 1 | 2 | joined across conferences: dblp |
 | Bruno Brandão | Offline RL 1, OWA 1 | 2 | joined across conferences: dblp |
 | Bruno Figliuzzi | MORSE 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Bruno Gaujal | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Bruno González-Baixauli | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Bruno Lang | SAC 1, ICS 1 | 2 | joined across conferences: dblp |
 | Bruno Macchiavello | ISCAS 1, CLIC 1 | 2 | joined across conferences: dblp |
@@ -62549,6 +62724,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Carlos Hitoshi Morimoto | SAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Carlos J. Becker | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Carlos Martin | NeurIPS (NIPS) 1, ReALML 1 | 2 | joined across conferences: dblp |
+| Carlos Miguel Tavares Calafate | SEAA 1, PADS 1 | 2 | joined across conferences: dblp |
 | Carlos Orrite | CVPR 1, Open Domain Action Recognition 1 | 2 | joined across conferences: dblp |
 | Carlos Ribeiro | ISCAS 1, SAC 1 | 2 | joined across conferences: dblp |
 | Carlos Rodriguez | DSD 1, SafeRL Control 1 | 2 | joined across conferences: same name |
@@ -62557,8 +62733,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Carlos de la Torre-Ortiz | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Carmelo di Nolfo | SC (Supercomputing) 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Carmen Bartic | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
-| Carmen M. Pancerella | SC (Supercomputing) 1, CLADE 1 | 2 | joined across conferences: dblp |
 | Carmine Cappetta | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Carmine Spagnuolo | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Carmine Ventre | SAC 1, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
 | Carol A. Fields | FPL 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Carol Jingyi Li | FPL 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
@@ -63173,10 +63349,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christian Brehm | VLSI-SoC (IFIP VLSI) 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Christian Cunningham | LMRL 1, TS4H 1 | 2 | joined across conferences: same name |
 | Christian F. Doeller | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Christian Facchi | FORMUS3IC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Christian Faerber | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Christian Fraboul | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
 | Christian Galke | DSD 1, VERFE 1 | 2 | joined across conferences: dblp |
-| Christian Gehrmann | SAC 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Christian Gerth | ACSOS (ICAC) 1, Eval4SASO 1 | 2 | joined across conferences: dblp |
 | Christian Gontrand | FPL 1, 3D Integration 1 | 2 | joined across conferences: dblp |
 | Christian Gumbsch | NeurIPS (NIPS) 1, IMOL 1 | 2 | joined across conferences: dblp |
@@ -63206,7 +63382,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Christian Simmendinger | PAW-ATM (PAW) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Christian Sormann | CVPR 1, 3DMV 1 | 2 | joined across conferences: dblp |
 | Christian Spagnol | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
-| Christian Sporrer | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Christian Stary | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Christian Tietjen | CVPR 1, MCV 1 | 2 | joined across conferences: dblp |
 | Christian Toinard | VHPC 1, ESOS 1 | 2 | joined across conferences: dblp |
@@ -63470,7 +63645,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Clement Creusot | Point Cloud Processing 1, Ground Truth 1 | 2 | joined across conferences: dblp |
 | Clement Gehring | NeurIPS (NIPS) 1, SSL-TP 1 | 2 | joined across conferences: dblp |
 | Clement Türck | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
+| Cliff Changchun Zou | CV-COPS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Clijo Jose | CauScien 1, MATH-AI 1 | 2 | joined across conferences: same name |
+| Clint Dawson | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Clinton Wang | Med-NeurIPS 1, NeurReps 1 | 2 | joined across conferences: dblp |
 | Cláudia Brito | SAC 1, REX-IO 1 | 2 | joined across conferences: dblp |
 | Clémentine Fourrier | AI4Mat 1, WiML 1 | 2 | joined across conferences: dblp |
@@ -63848,6 +64025,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David A. Barmherzig | CVPR 1, DL and Inverse Problems 1 | 2 | joined across conferences: dblp |
 | David A. Carlson | ARITH 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | David A. Edwards | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
+| David A. Flores | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | David A. Greene | ICS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | David A. Ham | WOLFHPC 1, Differentiable Programming 1 | 2 | joined across conferences: dblp |
 | David A. Knol | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
@@ -63970,6 +64148,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | David Prober | BrainBodyFM 1, Data on the Brain & Mind 1 | 2 | joined across conferences: same name |
 | David R. Bellamy | NeurIPS (NIPS) 1, CRL 1 | 2 | joined across conferences: dblp |
 | David R. Bild | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
+| David R. Cheriton | ICS 1, PADS 1 | 2 | joined across conferences: dblp |
 | David R. Surma | ISCAS 1, SAC 1 | 2 | joined across conferences: initials |
 | David R. Swanson | PDSW (PDSW-DISCS) 1, ICS 1 | 2 | joined across conferences: dblp |
 | David Recasens | 3DMV 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -64229,7 +64408,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Diego Caballero | LLVM-HPC 1, ICS 1 | 2 | joined across conferences: dblp |
 | Diego Calanzone | COML 1, System-2 Reasoning 1 | 2 | joined across conferences: dblp |
 | Diego Castro Elvira | LatinX in AI 1, WiML 1 | 2 | joined across conferences: dblp |
-| Diego Didona | ACSOS (ICAC) 1, SASO 1 | 2 | joined across conferences: dblp |
 | Diego F. Nehab | SAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Diego Fernandez Slezak | MLINI 1, LatinX in AI 1 | 2 | joined across conferences: dblp |
 | Diego Giuliani | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -64251,7 +64429,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dijana Petrovska-Delacrétaz | CVPR 1, Biometrics 1 | 2 | joined across conferences: dblp |
 | Diksha Sharma | NeurIPS (NIPS) 1, SyntheticData4ML 1 | 2 | joined across conferences: dblp |
 | Dileep Kurian | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
-| Dilip Krishnaswamy | DATE 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Dillon Bowen | NeurIPS (NIPS) 1, Lock-LLM 1 | 2 | joined across conferences: dblp |
 | Dillon Dupont | OWA 1, Safe Agents 1 | 2 | joined across conferences: dblp |
 | Dillon Huff | DAC 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -64276,7 +64453,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dimitris K. Fotakis | ICS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Dimitris Skourtis | HPDC 1, AMLCS 1 | 2 | joined across conferences: dblp |
 | Dimitris Valiantzas | DSD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
-| Dimosthenis Anagnostopoulos | DSD 1, SAC 1 | 2 | joined across conferences: dblp |
 | Dina Demner-Fushman | CVPR 1, ViGIL 1 | 2 | joined across conferences: dblp |
 | Dina Kamel | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Dinanath Sulakhe | HPDC 1, WORKS 1 | 2 | joined across conferences: dblp |
@@ -64800,6 +64976,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Emil Talpes | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Emilia Silvas | DATE 1, TSALM 1 | 2 | joined across conferences: dblp |
 | Emiliano Morini | IWLS 1, ARITH 1 | 2 | joined across conferences: same name |
+| Emilio Incerto | ACSOS (ICAC) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Emilio J. Padrón | ISAV 1, CVsports 1 | 2 | joined across conferences: dblp |
 | Emily Bourne | P3HPC 1, WACCPD 1 | 2 | joined across conferences: dblp |
 | Emily J. Herron | SC (Supercomputing) 1, AI4S (MLHPC) 1 | 2 | joined across conferences: initials |
@@ -64895,6 +65072,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Eric G. Stephan | HPDC 1, CLADE 1 | 2 | joined across conferences: dblp |
 | Eric J Seibel | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Eric J. Golin | ICCAD 1, SAC 1 | 2 | joined across conferences: dblp |
+| Eric J. Tyson | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Eric Jenn | DATE 1, FPL 1 | 2 | joined across conferences: dblp |
 | Eric K. Oermann | GenAI4Health 1, ML4H 1 | 2 | joined across conferences: dblp |
 | Eric K. Patterson | CVPR 1, AMFG 1 | 2 | joined across conferences: dblp |
@@ -65112,6 +65290,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Fabrizio Angiulli | SAC 1, UPGRADE-CN 1 | 2 | joined across conferences: dblp |
 | Fabrizio Antonio | DSD/SEAA WiP 1, WORKS 1 | 2 | joined across conferences: initials |
 | Fabrizio Dominici | SAC 1, USM3D 1 | 2 | joined across conferences: dblp |
+| Fabrizio Fornari | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Fabrizio Gabbiani | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Fabrizio Mulas | DATE 1, SAC 1 | 2 | joined across conferences: dblp |
 | Fabrizio Smeraldi | ANM 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -65211,6 +65390,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Faroq AL-Tam | Gaze Meets ML 1, Climate Change AI 1 | 2 | joined across conferences: dblp |
 | Farrukh Hijaz | WNTC 1, HASP 1 | 2 | joined across conferences: dblp |
 | Farshid Hajati | NeurIPS (NIPS) 1, WiML 1 | 2 | joined across conferences: dblp |
+| Farzad Kamrani | CVPM 1, PADS 1 | 2 | joined across conferences: dblp |
 | Farzad Niknia | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Fateme Fotouhi | Web3 ML 1, AI4Science 1 | 2 | joined across conferences: dblp |
 | Fatemeh Akbarian | DSD 1, CVPR 1 | 2 | joined across conferences: dblp |
@@ -65516,8 +65696,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Franz Kevin Stehle | ISCAS 1, ICS 1 | 2 | joined across conferences: initials |
 | Franz Poeschel | REX-IO 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Franz-Xaver Pengg | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Franziska Klügl | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Franziska Roesner | NeurIPS (NIPS) 1, SoLaR 1 | 2 | joined across conferences: dblp |
 | François B. Vialatte | NeurIPS (NIPS) 1, MLINI 1 | 2 | joined across conferences: dblp |
+| François Baccelli | ISCAS 1, PADS 1 | 2 | joined across conferences: dblp |
 | François Bastardot | GenAI4Health 1, RegML 1 | 2 | joined across conferences: dblp |
 | François Blais | ISCAS 1, ACVA 1 | 2 | joined across conferences: initials |
 | François Bélisle | Automatic Traffic Surveillance 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -65625,7 +65807,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gabriel Trigo | SSL-TP 1, Compositional Learning 1 | 2 | joined across conferences: same name |
 | Gabriel Tsechpenakis | CVPR 1, OLCV 1 | 2 | joined across conferences: dblp |
 | Gabriel Vogel | NeurIPS (NIPS) 1, AI4Mat 1 | 2 | joined across conferences: dblp |
-| Gabriela M. Marinescu | SASO 1, PerAda 1 | 2 | joined across conferences: dblp |
 | Gabriele Accarino | WORKS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Gabriele Ara | SAC 1, VHPC 1 | 2 | joined across conferences: dblp |
 | Gabriele Berton | CVPR 1, IMW 1 | 2 | joined across conferences: dblp |
@@ -65769,6 +65950,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gengzhi Yang | DAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Genhao Zhang | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Genki Kinoshita | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Gennaro Cordasco | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Genpei Zhang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Gensuke Goto | VLSI-SoC (IFIP VLSI) 1, 3D Integration 1 | 2 | joined across conferences: dblp |
 | Geo Ahn | GRAIL-V 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -65778,6 +65960,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Geoffrey Cideron | Pluralistic Alignment 1, ViGIL 1 | 2 | joined across conferences: dblp |
 | Geoffrey Coulson | SAC 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Geoffrey Elliott | ISCAS 1, ISFPGA 1 | 2 | joined across conferences: initials |
+| Geoffrey H. Kuenning | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Geoffrey Hall | DAC 1, FPL 1 | 2 | joined across conferences: dblp |
 | Geoffrey Mackellar | NeurIPS (NIPS) 1, Data on the Brain & Mind 1 | 2 | joined across conferences: dblp |
 | Geoffrey Pascoe | CVPR 1, IMW 1 | 2 | joined across conferences: dblp |
@@ -65789,6 +65972,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Geonwoo Baek | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Georg Georgakos | DAC 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Georg Jäger | SAC 1, VERFE 1 | 2 | joined across conferences: dblp |
+| Georg Kunz | Energy-aware Systems 1, PADS 1 | 2 | joined across conferences: dblp |
 | Georg Loho | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Georg Rutishauser | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Georg T. Becker | FPL 1, TRUDEVICE 1 | 2 | joined across conferences: dblp |
@@ -66102,6 +66286,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guangxi Fan | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Guangxi Li | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Guangxu Yang | SC (Supercomputing) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Guangya Li | ICCAD 1, PADS 1 | 2 | joined across conferences: dblp |
 | Guangyu Meng | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Guangyu Nie | NeurIPS (NIPS) 1, AI4Mat 1 | 2 | joined across conferences: dblp |
 | Guangyu Sun | ISCAS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
@@ -66139,6 +66324,8 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guilherme Tegoni Goedert | NeurIPS (NIPS) 1, SFLLM 1 | 2 | joined across conferences: dblp |
 | Guilin Zhu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Guillaume Bollot | CVPR 1, SSL-TP 1 | 2 | joined across conferences: dblp |
+| Guillaume Chapuis | HPGP 1, PADS 1 | 2 | joined across conferences: dblp |
+| Guillaume Chelius | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Guillaume Corlouer | NeurIPS (NIPS) 1, UniReps 1 | 2 | joined across conferences: dblp |
 | Guillaume Crevecoeur | Heavy Tails 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Guillaume Duret | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -66204,7 +66391,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Guoyao Cheng | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Guoyao Yu | NeurIPS (NIPS) 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Guoyu Yang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Guoyuan Wu | AI City 1, UG2+ 1 | 2 | joined across conferences: dblp |
 | Guozhen Li | CVPR 1, AI City 1 | 2 | joined across conferences: dblp |
 | Guozhong Luo | CVPR 1, MAI 1 | 2 | joined across conferences: dblp |
 | Gur Elkin | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -66309,7 +66495,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Haie Li | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
 | Haifeng Hu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Haifeng Liu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Haifeng Shen | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Haifeng Zhao | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Haige Wu | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Haiguang Liao | ICCAD 1, ML4Eng 1 | 2 | joined across conferences: dblp |
@@ -66386,6 +66571,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hamdan Alshamsi | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Hamed Abrishami | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Hamed Kiani Galoogahi | CVPR 1, Group and Crowd Behavior 1 | 2 | joined across conferences: dblp |
+| Hamed Najafi | FlexScience (ScienceCloud) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Hamed Sajadinia | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Hamid Mousavi | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Hamid Safizadeh | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -66431,6 +66617,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hanene Ben Fradj | DSD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Hanfang Yang | NeurIPS (NIPS) 1, GPSMDMS 1 | 2 | joined across conferences: dblp |
 | Hanfei Yan | XLOOP 1, IMW 1 | 2 | joined across conferences: dblp |
+| Hanfeng Zhao | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Hang Cui | NeurIPS (NIPS) 1, EWM 1 | 2 | joined across conferences: dblp |
 | Hang Fu | L3D-IVU 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Hang Gou | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -66681,7 +66868,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Harish Babu Manogaran | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Harish Jai Ganesh | NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Harish Krishnaswamy | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
-| Harish Sethu | ACSOS (ICAC) 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Harishwaran Hariharan | Biometrics 1, Image Registration and Fusion 1 | 2 | joined across conferences: dblp |
 | Harit Pandya | CVPR 1, CML4Impact 1 | 2 | joined across conferences: dblp |
 | Harkanwar Singh | RBFM 1, SafeGenAI 1 | 2 | joined across conferences: dblp |
@@ -66831,7 +67017,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Hengguan Huang | NeurIPS (NIPS) 1, SafeGenAI 1 | 2 | joined across conferences: dblp |
 | Hengheng Zhang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Hengjian Gao | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
-| Hengjie Song | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Hengjie Wang | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Hengkai Pan | NeurIPS (NIPS) 1, EWM 1 | 2 | joined across conferences: dblp |
 | Hengwei Bian | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -66997,6 +67182,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Holger Singpiel | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Holli Sargeant | NeurIPS (NIPS) 1, Behavioral ML 1 | 2 | joined across conferences: dblp |
 | Homa Hosseinmardi | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Homa Karimabadi | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Hong Chang | PBVS (OTCBVS) 1, Biometrics 1 | 2 | joined across conferences: dblp |
 | Hong Chen | CVPR 1, MTI-LLM 1 | 2 | joined across conferences: dblp |
 | Hong Ding | DAC 1, CVPR 1 | 2 | joined across conferences: dblp |
@@ -67186,6 +67372,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Huaixi Wang | SAC 1, ICS 1 | 2 | joined across conferences: dblp |
 | Huaiyang Huang | UAVision 1, EventVision 1 | 2 | joined across conferences: dblp |
 | Huaiyu Liu | ISCAS 1, SEAA 1 | 2 | joined across conferences: dblp |
+| Huaiyu Zhu | ICS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Huaizhi Tang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Huaizhi Zhang | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Huajian Xin | NeurIPS (NIPS) 1, MATH-AI 1 | 2 | joined across conferences: dblp |
@@ -67559,6 +67746,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ioannis Stamoulias | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Ioannis Tsochantaridis | ChaLearn LAP 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Ioannis Zgeras | PASA 1, LIFELIKE (SAOS) 1 | 2 | joined across conferences: dblp |
+| Ion Emilian Radoi | DSD 1, PADS 1 | 2 | joined across conferences: dblp |
 | Iordan Ganev | NeurReps 1, WiML 1 | 2 | joined across conferences: dblp |
 | Ipsita Koley | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Irena Spasic | SAC 1, WORKS 1 | 2 | joined across conferences: dblp |
@@ -67587,6 +67775,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ishita Chaturvedi | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Ishita Mangla | AI Virtual Cells 1, WiML 1 | 2 | joined across conferences: same name |
 | Ishwar K. Sethi | ISCAS 1, SAC 1 | 2 | joined across conferences: initials |
+| Isi Mitrani | ISCAS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Ismael Boureima | AFM 1, FITML 1 | 2 | joined across conferences: dblp |
 | Ismael Villanueva Miranda | NeurIPS (NIPS) 1, TS4H 1 | 2 | joined across conferences: dblp |
 | Ismail Ari | ACSOS (ICAC) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -67696,6 +67885,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jack Kuipers | NeurIPS (NIPS) 1, LMRL 1 | 2 | joined across conferences: dblp |
 | Jack Li | ACSOS (ICAC) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Jack Richter-Powell | NeurIPS (NIPS) 1, OTML 1 | 2 | joined across conferences: dblp |
+| Jack S. N. Jean | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jack Terwilliger | NeurIPS (NIPS) 1, AI for Animal Communication 1 | 2 | joined across conferences: dblp |
 | Jack V. Briner Jr. | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jackie Baek | NeurIPS (NIPS) 1, Causal Sequential 1 | 2 | joined across conferences: dblp |
@@ -67809,6 +67999,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jakob Nikolas Kather | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Jakob Paul Zimmermann | CVPR 1, SAIAD 1 | 2 | joined across conferences: dblp |
 | Jakob Santner | CVPR 1, CVCG 1 | 2 | joined across conferences: dblp |
+| Jakob Sternby | ISMVL 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jakub Bachurski | GLFrontiers 1, ICBINB 1 | 2 | joined across conferences: dblp |
 | Jakub Marecek | NeurIPS (NIPS) 1, COML 1 | 2 | joined across conferences: dblp |
 | Jakub Nalepa | DSD 1, MAI 1 | 2 | joined across conferences: dblp |
@@ -67940,8 +68131,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Janak Sharda | ISCAS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Janani Ramamoorthy | ISCAS 1, ML for Systems 1 | 2 | joined across conferences: dblp |
 | Janardhan H. Satyanarayana | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
-| Jane Hillston | SAC 1, FoCAS 1 | 2 | joined across conferences: dblp |
-| Jane MacFarlane | HPDC 1, Point Cloud Processing 1 | 2 | joined across conferences: dblp |
 | Jane Mulligan | CVPR 1, LCVPR 1 | 2 | joined across conferences: dblp |
 | Jane Yung-Jen Hsu | CVPR 1, HiLL 1 | 2 | joined across conferences: dblp |
 | Janet Jenq | MULA 1, UniReps 1 | 2 | joined across conferences: dblp |
@@ -68074,6 +68263,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jean-Marc Menaud | SAC 1, VTDC 1 | 2 | joined across conferences: dblp |
 | Jean-Marie Bilbault | ISCAS 1, NeuComp 1 | 2 | joined across conferences: dblp |
 | Jean-Marie Cottin | DSD 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
+| Jean-Marie Gorce | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jean-Michel Chabloz | IWLS 1, DSD 1 | 2 | joined across conferences: same name |
 | Jean-Michel Dussoux | NeurIPS (NIPS) 1, ViGIL 1 | 2 | joined across conferences: dblp |
 | Jean-Michel Gorius | DAC 1, FPL 1 | 2 | joined across conferences: dblp |
@@ -68130,6 +68320,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jehoda Refaeli | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Jehyeon Bang | DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Jelena Frtunikj | REES 1, SAIAD 1 | 2 | joined across conferences: dblp |
+| Jelena Mirkovic | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jen-Chun Lin | CVPR 1, COML 1 | 2 | joined across conferences: dblp |
 | Jen-Yang Wen | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Jengwei Pan | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
@@ -68211,6 +68402,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jerrold Leichter | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Jerry Bautista | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Jerry Jiang | VHPC 1, CVPR 1 | 2 | joined across conferences: dblp |
+| Jerry L. Trahan | ISCAS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jerry Song | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Jerry Spears | SAC 1, Automatic Traffic Surveillance 1 | 2 | joined across conferences: initials |
 | Jerry Xiong | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -69148,6 +69340,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Q. Gan | TCV 1, FedVision 1 | 2 | joined across conferences: dblp |
 | John Richard Thome | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | John S. Baras | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: initials |
+| John S. Conery | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | John S. Seng | MICRO (Microprogramming Workshop) 1, PACS 1 | 2 | joined across conferences: dblp |
 | John Santerre | ML4H 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | John Seon Keun Yi | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: initials |
@@ -69160,6 +69353,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | John Wieting | NeurIPS (NIPS) 1, SFLLM 1 | 2 | joined across conferences: dblp |
 | John Wood | DAC 1, Med-NeurIPS 1 | 2 | joined across conferences: dblp |
 | John Y. Oliver | FPL 1, PACS 1 | 2 | joined across conferences: dblp |
+| John Young | GRAIL-V 1, PADS 1 | 2 | joined across conferences: same name |
 | Johnny Bjørnsen | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Johns Paul | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Johnson Chan Limqueco | DAC 1, ISCAS 1 | 2 | joined across conferences: initials |
@@ -69294,7 +69488,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jose Cruz Nunez Perez | IWLS 1, ISCAS 1 | 2 | joined across conferences: same name |
 | Jose Duarte | SAC 1, LatinX in AI 1 | 2 | joined across conferences: dblp |
 | Jose Maria Bermudo Mera | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
+| Jose Maria Cela-Espín | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jose Miguel Lara Rangel | NeurIPS (NIPS) 1, AdvML-Frontiers 1 | 2 | joined across conferences: initials |
+| Jose Ricardo da Silva Jr. | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jose Sosa | EarthVision 1, L3D-IVU 1 | 2 | joined across conferences: dblp |
 | Josef Bengtson | ECV 1, EDGE 1 | 2 | joined across conferences: dblp |
 | Josef C. Uyeda | NeurIPS (NIPS) 1, Imageomics 1 | 2 | joined across conferences: dblp |
@@ -69377,6 +69573,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | José de Azevedo Faustino | Reliable ML 1, LatinX in AI 1 | 2 | joined across conferences: dblp |
 | José-Fernán Martínez-Ortega | DSD 1, SNTA 1 | 2 | joined across conferences: dblp |
 | Jotham Vaddaboina Manoranjan | FPL 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
+| Joubert de Castro Lima | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jouh Yeong Chew | CVPR 1, ABAW 1 | 2 | joined across conferences: dblp |
 | Jouhyun Jeon | AI4D3 1, TS4H 1 | 2 | joined across conferences: dblp |
 | Jounaïdi Ben Hassen | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -69410,6 +69607,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | João Paulo Silva do Monte Lima | LXCV 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | João Pereira | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | João Varela | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Joël Champeau | DATE 1, PADS 1 | 2 | joined across conferences: dblp |
 | Ju Han | CVPR 1, PBVS (OTCBVS) 1 | 2 | joined across conferences: dblp |
 | Ju-Hyeon Nam | CVPR 1, NTIRE 1 | 2 | joined across conferences: dblp |
 | Ju-wook Jang | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -69448,6 +69646,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Juan Xu | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Juan Zhang | ICS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Juan Zhu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Juan-Carlos Cano | DSD 1, PADS 1 | 2 | joined across conferences: dblp |
 | Juan-Manuel Moreno Aróstegui | FPL 1, NoCArc 1 | 2 | joined across conferences: dblp |
 | Juanyong Duan | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Jubril Gbolahan Adigun | SEAA 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
@@ -69541,6 +69740,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jun Nakashima | ROSS 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Jun Nishimaki | DUHDe 1, Designing with Uncertainty 1 | 2 | joined across conferences: dblp |
 | Jun Sakiyama | ISMVL 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Jun Wang | PMBS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jun Wang | CVPR 1, WAD 1 | 2 | joined across conferences: dblp |
 | Jun Woo Chung | NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Jun Wu | ICCAD 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -69778,6 +69978,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jóakim von Kistowski | ACSOS (ICAC) 1, SASO 1 | 2 | joined across conferences: dblp |
 | Jörg A. Walter | DAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Jörg Beichter | ISCAS 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
+| Jörg Christian Kirchhof | SEAA 1, PADS 1 | 2 | joined across conferences: dblp |
 | Jörg Cordsen | ICS 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Jörg Fickenscher | DATE 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Jörg Hoffmann | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
@@ -69897,6 +70098,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kaiwen Zhou | Lock-LLM 1, RBFM 1 | 2 | joined across conferences: dblp |
 | Kaixin Ding | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Kaixin Guo | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Kaixin Xu | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Kaixing Yang | HuMoGen 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Kaiyi Jiang | Biosecurity Safeguards 1, AI4Science 1 | 2 | joined across conferences: dblp |
 | Kaiyu Yue | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -70032,6 +70234,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Katarzyna Leijten-Nowak | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Katarzyna Stankiewicz | AI4Music 1, GenProCC 1 | 2 | joined across conferences: dblp |
 | Katarzyna Swirydowicz | HPDC 1, P3HPC 1 | 2 | joined across conferences: dblp |
+| Katayoun Farrahi | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Kate A. Stafford | SC (Supercomputing) 1, MLSB 1 | 2 | joined across conferences: initials |
 | Kate Ericson | SC (Supercomputing) 1, GMW 1 | 2 | joined across conferences: dblp |
 | Kate Smith-Miles | SEAA 1, PROCAMS 1 | 2 | joined across conferences: dblp |
@@ -70231,7 +70434,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Keun Hee Park | Behavioral ML 1, UniReps 1 | 2 | joined across conferences: dblp |
 | Keun Sup Shim | SC (Supercomputing) 1, NoCArc 1 | 2 | joined across conferences: dblp |
 | Keunwoo Choi | AI4Music 1, Audio Imagination 1 | 2 | joined across conferences: dblp |
-| Kevin A. Brown | PMBS 1, DDDAS 1 | 2 | joined across conferences: dblp |
 | Kevin Bolding | FPL 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Kevin Cai | Language Gamification 1, Safe Agents 1 | 2 | joined across conferences: dblp |
 | Kevin Camera | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -70241,7 +70443,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Kevin E. Forward | ISCAS 1, ISFPGA 1 | 2 | joined across conferences: initials |
 | Kevin Fan | DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Kevin Farhat | APAI 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Kevin Glass | HiPCNA-PG 1, WOLFHPC 1 | 2 | joined across conferences: dblp |
 | Kevin H. Liu | SAC 1, ICS 1 | 2 | joined across conferences: dblp |
 | Kevin Han | BrainBodyFM 1, AI4Science 1 | 2 | joined across conferences: dblp |
 | Kevin Hayes | HPDC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -70468,6 +70669,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Krishna Kumar | VLSI-SoC (IFIP VLSI) 1, AI4S (MLHPC) 1 | 2 | joined across conferences: dblp |
 | Krishna Roy | VISION 1, A4VM 1 | 2 | joined across conferences: dblp |
 | Krishna Santhanam | VLSI-SoC (IFIP VLSI) 1, BCMCVAI 1 | 2 | joined across conferences: dblp |
+| Krishnan Kumaran | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Krishnan Padmanabhan | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Krishnan Ramnath | CVPR 1, CNWASA 1 | 2 | joined across conferences: dblp |
 | Krishnan Sundaresan | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -70905,6 +71107,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Liam Chalcroft | NeurIPS (NIPS) 1, Med-NeurIPS 1 | 2 | joined across conferences: dblp |
 | Liam Cristant | ISMVL 1, ULSIWS 1 | 2 | joined across conferences: same name |
 | Liam Frija-Altarac | CVPR 1, NTIRE 1 | 2 | joined across conferences: dblp |
+| Liam Murphy | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Lian Huai | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Lian Zhang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Lianbo Ma | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -70996,6 +71199,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lin Bin | NeurIPS (NIPS) 1, AIDrugX 1 | 2 | joined across conferences: dblp |
 | Lin Fan | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Lin Guo | PBVS (OTCBVS) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Lin Lin | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Lin Liu | SAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Lin Luo | ISCAS 1, Biometrics 1 | 2 | joined across conferences: same name |
 | Lin Mei | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -71073,6 +71277,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Linqian Zeng | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Linran Zhao | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Linrong Cai | NeurIPS (NIPS) 1, R0-FoMo 1 | 2 | joined across conferences: dblp |
+| Linsey Xiaolin Pang | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Linsheng Li | DAC 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Linsheng Zhang | ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Linshuang Diao | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -71083,6 +71288,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Linxi Lu | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Linxi Zhao | CCFM 1, SafeGenAI 1 | 2 | joined across conferences: dblp |
 | Linxiang Su | ISCAS 1, AdvML (Art of Robustness) 1 | 2 | joined across conferences: dblp |
+| Linxuan Zhang | MICRO (Microprogramming Workshop) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Linyan Huang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Linye Li | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Linyi Han | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
@@ -71200,6 +71406,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Lorenzo Feruglio | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Lorenzo Lago | IWSBP 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
 | Lorenzo Papa | EarthVision 1, AI4Space 1 | 2 | joined across conferences: dblp |
+| Lorenzo Rossi | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: same name |
 | Lorenzo Vettor | Good Video 1, SPIGM 1 | 2 | joined across conferences: dblp |
 | Loris Duch | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Loris Gaven | IMOL 1, MTI-LLM 1 | 2 | joined across conferences: dblp |
@@ -71309,6 +71516,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ludovic Barrandon | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Ludovic Jacomme | DSD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Ludovic Mouline | SAC 1, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
+| Ludovica Sacco | WORKS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Ludovico Bianchi | WORKS 1, UrgentHPC 1 | 2 | joined across conferences: dblp |
 | Ludwik Kuzniarz | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Luigi Bonati | NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
@@ -71479,6 +71687,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Maciej Brodowicz | PMBS 1, ICS 1 | 2 | joined across conferences: dblp |
 | Maciej Czuprynko | DATE 1, FPL 1 | 2 | joined across conferences: dblp |
 | Maciej J. Zawodniok | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
+| Maciej K. Wozniak | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Maciej Piasecki | SEAA 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Maciej Szankin | CVPM 1, WANT 1 | 2 | joined across conferences: dblp |
 | Maciej Wielgosz | FPL 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
@@ -71596,6 +71805,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Manfred Jaeger | NeurIPS (NIPS) 1, NPGML 1 | 2 | joined across conferences: dblp |
 | Manh Duc Tuan Nguyen | NeurReps 1, TGL 1 | 2 | joined across conferences: dblp |
 | Manh Luong | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Manhoi Choy | HPDC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Mani Kumar Tellamekala | CVPR 1, ABAW 1 | 2 | joined across conferences: dblp |
 | Mani Sadati | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Manik Rana | LAW 1, MTI-LLM 1 | 2 | joined across conferences: dblp |
@@ -71891,7 +72101,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Mark McLean | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Mark Nutter | IA3 1, WoNDP 1 | 2 | joined across conferences: dblp |
 | Mark Philip Philipsen | USM3D 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Mark Plagge | PMBS 1, MLNCP 1 | 2 | joined across conferences: dblp |
 | Mark Ponton | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Mark Purcell | Red Teaming GenAI 1, SafeGenAI 1 | 2 | joined across conferences: dblp |
 | Mark R. Pickering | ISCAS 1, PROCAMS 1 | 2 | joined across conferences: dblp |
@@ -71994,6 +72203,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin O'Halloran | FPL 1, NeuComp 1 | 2 | joined across conferences: dblp |
 | Martin Ondrus | NeurIPS (NIPS) 1, TS4H 1 | 2 | joined across conferences: dblp |
 | Martin Peters | SEAA 1, DSD/SEAA WiP 1 | 2 | joined across conferences: same name |
+| Martin Potier | SCW 1, PADS 1 | 2 | joined across conferences: same name |
 | Martin Rasche | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Martin Rehák | ACSOS (ICAC) 1, AHANS 1 | 2 | joined across conferences: dblp |
 | Martin Reisslein | ISCAS 1, IWQoS 1 | 2 | joined across conferences: dblp |
@@ -72007,7 +72217,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Martin Simlastík | DSD 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Martin Steinebach | SEAA 1, DFAD 1 | 2 | joined across conferences: dblp |
 | Martin Stiftinger | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
-| Martin Suchara | DAC 1, PHOTONICS 1 | 2 | joined across conferences: dblp |
 | Martin Trautmann | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Martin Unterguggenberger | DATE 1, HASP 1 | 2 | joined across conferences: dblp |
 | Martin Vaupel | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -72176,6 +72385,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Matteo Tomei | CVPR 1, TCV 1 | 2 | joined across conferences: dblp |
 | Matteo Zignani | SAC 1, TGL 1 | 2 | joined across conferences: dblp |
 | Matthew Adrian | AI4Science 1, FM4LS 1 | 2 | joined across conferences: dblp |
+| Matthew Barnes | DSD 1, PADS 1 | 2 | joined across conferences: dblp |
 | Matthew Berger | CVPR 1, Diff-CVML 1 | 2 | joined across conferences: dblp |
 | Matthew Chan | NeurIPS (NIPS) 1, DL and Inverse Problems 1 | 2 | joined across conferences: dblp |
 | Matthew Chen | CV4Clinic 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -72306,6 +72516,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Max Lin | NeurIPS (NIPS) 1, ARLET 1 | 2 | joined across conferences: dblp |
 | Max McGuinness | NeurIPS (NIPS) 1, OPT 1 | 2 | joined across conferences: dblp |
 | Max Rietmann | SC (Supercomputing) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Max Tschaikowski | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Max Verbers | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Max W. K. Law | CVPR 1, MMBIA 1 | 2 | joined across conferences: dblp |
 | Max Whitton | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -72637,6 +72848,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Michael Kosorok | Deep RL 1, Offline RL 1 | 2 | joined across conferences: dblp |
 | Michael Kuhn | DATE 1, ESIIT 1 | 2 | joined across conferences: dblp |
 | Michael Kühr | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
+| Michael L. Hines | SAC 1, PADS 1 | 2 | joined across conferences: initials |
 | Michael L. Iuzzolino | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Michael Lass | SC (Supercomputing) 1, AxC 1 | 2 | joined across conferences: dblp |
 | Michael Lingzhi Li | NeurIPS (NIPS) 1, MLxOR 1 | 2 | joined across conferences: dblp |
@@ -73224,7 +73436,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Monther Abusultan | ICCAD 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Monu Kedia | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Mooi Choo Chuah | CVPR 1, MULA 1 | 2 | joined across conferences: dblp |
-| Moon Gi Seok | ASP-DAC 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Moon Hwan Kim | DAC 1, MaCVi 1 | 2 | joined across conferences: dblp |
 | Moon Seok Kim | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Mor Harchol-Balter | HPDC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
@@ -73407,6 +73618,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | NAOTO MITSUME | NeurIPS (NIPS) 1, AI4Science 1 | 2 | joined across conferences: dblp |
 | NIMA SAFAEI | ECV 1, Interpretable AI 1 | 2 | joined across conferences: dblp |
 | NUTHAN NAGA SAI MUMMANI | ATTRIB 1, Reliable ML 1 | 2 | joined across conferences: dblp |
+| Na Jiang | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Na Lee | NeurIPS (NIPS) 1, BrainBodyFM 1 | 2 | joined across conferences: dblp |
 | Na Li | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Na Tang | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -73469,6 +73681,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Naman Gupta | NeurIPS (NIPS) 1, DL4C 1 | 2 | joined across conferences: dblp |
 | Namdo Kim | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Namhoon Kim | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Namhun Kim | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: same name |
 | Namil Kim | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Namrata Deka | CVPM 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Namrata Shivagunde | ENLSP 1, WANT 1 | 2 | joined across conferences: dblp |
@@ -73650,6 +73863,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nga T Nguyen-Fotiadis | ML4PS (DLPS) 1, FM4Science 1 | 2 | joined across conferences: same name |
 | Ngan Nguyen | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Ngo Anh Vien | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Ngoc Tran | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Ngoc-Trung Tran | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Nguyen Bach | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Nguyen Hung-Quang | NeurIPS (NIPS) 1, BUGS 1 | 2 | joined across conferences: dblp |
@@ -73970,6 +74184,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nora Hollenstein | NeurIPS (NIPS) 1, ML4H 1 | 2 | joined across conferences: dblp |
 | Noraica Davila | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Norbert Brändle | EVW 1, SISM 1 | 2 | joined across conferences: dblp |
+| Norbert Fröhlich | DATE 1, PADS 1 | 2 | joined across conferences: dblp |
 | Norbert Haala | CVPR 1, PBVS (OTCBVS) 1 | 2 | joined across conferences: dblp |
 | Norbert Pramstaller | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Norbert Seifert | DAC 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -74123,6 +74338,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Omar El Housni | NeurIPS (NIPS) 1, AI+HADR 1 | 2 | joined across conferences: dblp |
 | Omar Emara | CVPR 1, MULA 1 | 2 | joined across conferences: dblp |
 | Omar Ghezzi | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Omar Inverso | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Omar M. Knio | FTXS 1, ScalAH (ScalA) 1 | 2 | joined across conferences: dblp |
 | Omar Numan | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Omar Zia Khan | ACSOS (ICAC) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -74327,6 +74543,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Parya Zolfaghari | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Pascal Ancey | ISCAS 1, 3D Integration 1 | 2 | joined across conferences: dblp |
 | Pascal Anelli | SAC 1, IWQoS 1 | 2 | joined across conferences: dblp |
+| Pascal Berthou | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Pascal Bouvry | ACSOS (ICAC) 1, FL@FM (SpicyFL) 1 | 2 | joined across conferences: dblp |
 | Pascal Gallard | VHPC 1, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
 | Pascal Gomez | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -74349,6 +74566,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Patrick Baker | CVPR 1, OMNIVIS 1 | 2 | joined across conferences: dblp |
 | Patrick Beukema | CVPR 1, CompSust 1 | 2 | joined across conferences: dblp |
 | Patrick Butlin | NeurIPS (NIPS) 1, IMOL 1 | 2 | joined across conferences: dblp |
+| Patrick C. Moore | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Patrick Chao | NeurIPS (NIPS) 1, R0-FoMo 1 | 2 | joined across conferences: dblp |
 | Patrick D. McDaniel | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Patrick Doherty | ISMVL 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -74400,7 +74618,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Paul Carpenter | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Paul Chen | ICCAD 1, FPL 1 | 2 | joined across conferences: same name |
 | Paul D. Amer | HPDC 1, IWQoS 1 | 2 | joined across conferences: dblp |
-| Paul D. Gader | PBVS (OTCBVS) 1, EarthVision 1 | 2 | joined across conferences: dblp |
 | Paul D. Sutton | VLSI-SoC (IFIP VLSI) 1, WHPCF 1 | 2 | joined across conferences: dblp |
 | Paul Dupuis | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Paul E. Chang | NeurIPS (NIPS) 1, GPSMDMS 1 | 2 | joined across conferences: dblp |
@@ -74443,6 +74660,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Paula Ta-Shma | SAC 1, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
 | Paulina Kulyte | AIDrugX 1, MLSB 1 | 2 | joined across conferences: dblp |
 | Paulina Varshavskaya | AFM 1, FITML 1 | 2 | joined across conferences: dblp |
+| Paulo A. Pagliosa | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Paulo Centoducatte | DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Paulo Cezar Pinto Carvalho | SAC 1, PROCAMS 1 | 2 | joined across conferences: dblp |
 | Paulo Da Cunha Possa | DATE 1, FPL 1 | 2 | joined across conferences: middle name |
@@ -74667,7 +74885,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Peter Li | NeurIPS (NIPS) 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Peter Liu | ISCAS 1, ML Safety 1 | 2 | joined across conferences: dblp |
 | Peter Lorenz | ML Safety 1, TSRML 1 | 2 | joined across conferences: dblp |
-| Peter M. A. Sloot | FPL 1, HPRCTA 1 | 2 | joined across conferences: dblp |
 | Peter M. Chen | ICS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Peter M. Corcoran | SAC 1, Biometrics 1 | 2 | joined across conferences: dblp |
 | Peter Maaß | Climate Change AI 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -74714,6 +74931,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Peyman Pouyan | DATE 1, Designing with Uncertainty 1 | 2 | joined across conferences: dblp |
 | Peyman Rostami | CVPR 1, ECV 1 | 2 | joined across conferences: dblp |
 | Peyman Servati | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Pham Nguyen Quang Anh | ICS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Phil Miller | ExaMPI 1, ICS 1 | 2 | joined across conferences: dblp |
 | Philip A. Araman | CVPR 1, Component Analysis 1 | 2 | joined across conferences: dblp |
 | Philip Andrew Mansfield | NeurReps 1, UniReps 1 | 2 | joined across conferences: dblp |
@@ -74727,6 +74945,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Philip L. Jacobson | L3D-IVU 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Philip Moorby | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Philip Müller | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Philip Romero | MLSB 1, PADS 1 | 2 | joined across conferences: dblp |
 | Philip Stachura | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Philip Tovstogan | ISCAS 1, ML for Audio 1 | 2 | joined across conferences: dblp |
 | Philip Versteeg | NeurIPS (NIPS) 1, Causal Learning 1 | 2 | joined across conferences: dblp |
@@ -74800,6 +75019,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pierre Palatin | DATE 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Pierre Sacré | NeurIPS (NIPS) 1, NeurReps 1 | 2 | joined across conferences: dblp |
 | Pierre Souillot | ICCAD 1, ISFPGA 1 | 2 | joined across conferences: dblp |
+| Pierre Verbaeten | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Pierre-Yves Peneau | DATE 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Piet J. van Gerwen | ICCAD 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Pieter Demuytere | DATE 1, FPL 1 | 2 | joined across conferences: dblp |
@@ -74934,6 +75154,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Pratik Kakkar | ML4Eng 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Pratik Mazumder | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Pratik Narang | NTIRE 1, V4AS 1 | 2 | joined across conferences: dblp |
+| Pratik Poudel | FlexScience (ScienceCloud) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Pratik Rathore | NeurIPS (NIPS) 1, ScaleOpt 1 | 2 | joined across conferences: dblp |
 | Pratik Vaishnavi | NeurIPS (NIPS) 1, TSRML 1 | 2 | joined across conferences: dblp |
 | Pratyush Moghé | DAC 1, IWQoS 1 | 2 | joined across conferences: dblp |
@@ -75107,7 +75328,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Qing Lyu | CVPR 1, AI4NextG 1 | 2 | joined across conferences: same name |
 | Qing Mao | MDEC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Qing Wu | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Qing Xu | ASP-DAC 1, AIM-FM 1 | 2 | joined across conferences: same name |
 | Qing Xue | SC (Supercomputing) 1, MDDE 1 | 2 | joined across conferences: dblp |
 | Qing Yu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Qing-Tai Zhao | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -75399,7 +75619,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rajiv Ranjan | ICCAD 1, Climate Change AI 1 | 2 | joined across conferences: same name |
 | Rajkumar Ramamurthy | InterNLP 1, Instruction 1 | 2 | joined across conferences: dblp |
 | Rajsekhar Setaluri | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
-| Rajshekar Kalayappan | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Raju Bapi | ML to Clinical Practice 1, Deep RL 1 | 2 | joined across conferences: same name |
 | Raju Pavuluri | WHPCF 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Raka Admiral Abdurrahman | MORSE 1, FM4LS 1 | 2 | joined across conferences: middle name |
@@ -75491,6 +75710,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rangding Wang | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Ranit Gupta | ISCAS 1, ML for Systems 1 | 2 | joined across conferences: dblp |
 | Ranjesh G. Jaganathan | SC (Supercomputing) 1, ISFPGA 1 | 2 | joined across conferences: dblp |
+| Ranjit Noronha | PDSW (PDSW-DISCS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Ranjith Unnikrishnan | EEMCV 1, S3D 1 | 2 | joined across conferences: dblp |
 | Ranran Wang | DAC 1, ICCAD 1 | 2 | joined across conferences: same name |
 | Ranvijay Singh | ScalAH (ScalA) 1, ICS 1 | 2 | joined across conferences: dblp |
@@ -75667,7 +75887,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Richard D. P. Grumitt | NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Richard D. Strong | DATE 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Richard F. Hobson | ISCAS 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
-| Richard Fujimoto | ISCAS 1, HPDC 1 | 2 | joined across conferences: initials |
 | Richard G. Hennig | NeurIPS (NIPS) 1, AI4Mat 1 | 2 | joined across conferences: dblp |
 | Richard Hofmann | DATE 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Richard Hornsey | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -75880,6 +76099,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rolf Fredi Molz | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Rolf Krieger | DAC 1, ISMVL 1 | 2 | joined across conferences: dblp |
 | Rolf Mueller | ICCAD 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
+| Rolf Winter | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Rom Himelstein | NeurIPS (NIPS) 1, LLM Evaluation 1 | 2 | joined across conferences: dblp |
 | Roma Patel | NeurIPS (NIPS) 1, SafeGenAI 1 | 2 | joined across conferences: dblp |
 | Romain Giot | Biometrics 1, EarthVision 1 | 2 | joined across conferences: dblp |
@@ -75940,7 +76160,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rosa Iglesias | DATE 1, PerAda 1 | 2 | joined across conferences: dblp |
 | Rose E. Wang | NeurIPS (NIPS) 1, MATH-AI 1 | 2 | joined across conferences: dblp |
 | Rose Orenbuch | NeurIPS (NIPS) 1, GenAI4Health 1 | 2 | joined across conferences: dblp |
-| Roselyne Tchoua | SAC 1, AI4S (MLHPC) 1 | 2 | joined across conferences: dblp |
 | Rosemary A. Renaut | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Roshan Reddy Upendra | NeurIPS (NIPS) 1, NPGML 1 | 2 | joined across conferences: dblp |
 | Roshan Roy | CVPR 1, AI4Space 1 | 2 | joined across conferences: dblp |
@@ -75953,6 +76172,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Rowan Bradbury | CVPR 1, ScaleOpt 1 | 2 | joined across conferences: dblp |
 | Roxanne Suzette Lorilla | EarthVision 1, Climate Change AI 1 | 2 | joined across conferences: dblp |
 | Roy Anati | VLMP 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Roy E. Crosbie | ARCS (Architektur von Rechensystemen) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Roy Jiang | XAIA 1, ICBINB 1 | 2 | joined across conferences: dblp |
 | Roy L. Campbell | SC (Supercomputing) 1, PDSW (PDSW-DISCS) 1 | 2 | joined across conferences: dblp |
 | Roy T. Forestano | NeurIPS (NIPS) 1, MLNCP 1 | 2 | joined across conferences: dblp |
@@ -76433,6 +76653,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Samuel Thomson | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Samuel Wiggins | FPL 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Samuele Garda | NeurIPS (NIPS) 1, LMRL 1 | 2 | joined across conferences: dblp |
+| Samuele Giussani | SEAA 1, PADS 1 | 2 | joined across conferences: dblp |
 | Samuele Martelli | CVPR 1, EVW 1 | 2 | joined across conferences: dblp |
 | Samy Makar | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Samy Wu Fung | OPT 1, UniReps 1 | 2 | joined across conferences: dblp |
@@ -76556,6 +76777,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sara Mannaa | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Sara Morini Sweet | NeurIPS (NIPS) 1, SFLLM 1 | 2 | joined across conferences: dblp |
 | Sara Petra Walton | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
+| Sara Ramezanian | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Sara Rampazzi | DSD 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Sara Safa | DAC 1, DDDAS 1 | 2 | joined across conferences: initials |
 | Sara Walker | ISCAS 1, ALOE 1 | 2 | joined across conferences: dblp |
@@ -76622,6 +76844,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Saurabh Adya | NeurIPS (NIPS) 1, AFM 1 | 2 | joined across conferences: dblp |
 | Saurabh Agarwal | ICS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Saurabh Farkya | DDDAS 1, EVW 1 | 2 | joined across conferences: same name |
+| Saurabh Gayen | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Saurabh Mishra | Med-NeurIPS 1, OPT 1 | 2 | joined across conferences: dblp |
 | Saurabh Mookerjea | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Saurabh Nair | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -76729,6 +76952,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sebastian Tobuschat | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Sebastian Vollmer | NeurIPS (NIPS) 1, GPSMDMS 1 | 2 | joined across conferences: dblp |
 | Sebastiano Barbieri | Tensors in Image Processing 1, SyntheticData4ML 1 | 2 | joined across conferences: dblp |
+| Sebastiano Peluso | ACSOS (ICAC) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Sebastiano Pomata | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
 | Sebastiano Vascon | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Sebastien Fontaine | DATE 1, DSD 1 | 2 | joined across conferences: dblp |
@@ -76815,6 +77039,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Serafim Rodrigues | SEAA 1, CoCo 1 | 2 | joined across conferences: dblp |
 | Seraj Ahmad | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Serdar Ozsoy | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Serge Fdida | IWQoS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Serge Hustin | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Serge Massar | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Serge Scotti | DATE 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -77457,7 +77682,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Shuyang Hao | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Shuyang Pang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Shuyang Shi | NeurIPS (NIPS) 1, ARLET 1 | 2 | joined across conferences: dblp |
-| Shuyi Chen | NeurIPS (NIPS) 1, GLFrontiers 1 | 2 | joined across conferences: dblp |
 | Shuyi Yang | NeurIPS (NIPS) 1, LLM Evaluation 1 | 2 | joined across conferences: dblp |
 | Shuyong Gao | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Shuyu Lin | DL4VSLAM 1, Explainable AI 1 | 2 | joined across conferences: dblp |
@@ -77522,6 +77746,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sidi Aourid | IWLS 1, DATE 1 | 2 | joined across conferences: initials |
 | Siegfried Depner | SC (Supercomputing) 1, IPDRM 1 | 2 | joined across conferences: dblp |
 | Siegfried F. Karg | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Sieteng Soh | ISCAS 1, PADS 1 | 2 | joined across conferences: initials |
 | Sifan Wang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Sifan Wu | NeurIPS (NIPS) 1, ML4CD 1 | 2 | joined across conferences: dblp |
 | Sifat Abdullah | NeurIPS (NIPS) 1, ML for Systems 1 | 2 | joined across conferences: same name |
@@ -77586,7 +77811,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Simon J. Devitt | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Simon Jolly | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Simon Jégou | CVVT 1, Med-NeurIPS 1 | 2 | joined across conferences: dblp |
-| Simon Kahan | ICCAD 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Simon Kern | DATE 1, ISCAS 1 | 2 | joined across conferences: initials |
 | Simon L. Batzner | SC (Supercomputing) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Simon Langowski | DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
@@ -77714,7 +77938,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sjors H. W. Scheres | NeurIPS (NIPS) 1, MLSB 1 | 2 | joined across conferences: dblp |
 | Sjouke Mauw | DSD 1, SAC 1 | 2 | joined across conferences: dblp |
 | Skyler Schneider | ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
-| Slim Abdellatif | SEAA 1, SAC 1 | 2 | joined across conferences: dblp |
 | Slim Kallel | SEAA 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Slimane Boutobza | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Smeet Chheda | LLVM-HPC 1, PMBS 1 | 2 | joined across conferences: dblp |
@@ -77728,6 +77951,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Sobhan Mohammadpour | NeurIPS (NIPS) 1, ScaleOpt 1 | 2 | joined across conferences: dblp |
 | Sofiane Yous | DAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Sofie Pollin | DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
+| Soham Das | COML 1, PADS 1 | 2 | joined across conferences: same name |
 | Soham Phade | NeurIPS (NIPS) 1, GenPlan 1 | 2 | joined across conferences: dblp |
 | Sohan Patnaik | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Sohan Purohit | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
@@ -77887,7 +78111,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Srikar Eranky | SEA 1, AI4Science 1 | 2 | joined across conferences: dblp |
 | Srinath Sridharan | ASP-DAC 1, ICS 1 | 2 | joined across conferences: dblp |
 | Srinath Srinivasa | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Srinidhi Varadarajan | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
 | Srinivas Anumasa | NeurIPS (NIPS) 1, AI4Science 1 | 2 | joined across conferences: dblp |
 | Srinivas Boppu | ISCAS 1, DSD 1 | 2 | joined across conferences: dblp |
 | Srinivas S. S. Kruthiventi | CVPR 1, Group and Crowd Behavior 1 | 2 | joined across conferences: dblp |
@@ -78041,6 +78264,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Steve Perry | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Steve R. Gunn | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Steve Trettel | NeurIPS (NIPS) 1, DiffGeo4DL 1 | 2 | joined across conferences: dblp |
+| Steve Uhlig | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Steven A. Niederer | MedSAM on Laptop 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Steven Bashford | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Steven C. Rennich | SC (Supercomputing) 1, IA3 1 | 2 | joined across conferences: dblp |
@@ -78783,6 +79007,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Thomas P. O'Connell | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Thomas Paniagua | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Thomas Pasquali | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
+| Thomas Phan | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Thomas Pinder | GPSMDMS 1, Climate Change AI 1 | 2 | joined across conferences: dblp |
 | Thomas Ploetz | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Thomas Pohl | SAC 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
@@ -78823,6 +79048,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Théodore Bluche | NeurIPS (NIPS) 1, EMC2 1 | 2 | joined across conferences: dblp |
 | Théophile Gaudin | AI4D3 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | Ti Leggett | CLADE 1, HPCTESTS 1 | 2 | joined across conferences: dblp |
+| Tiago G. S. Carneiro | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Tiago Gomes | SAC 1, CARRV 1 | 2 | joined across conferences: dblp |
 | Tiago Rocha | DATE 1, RISC-V HPC 1 | 2 | joined across conferences: dblp |
 | Tiago Timponi Torrent | NeurIPS (NIPS) 1, Queer in AI 1 | 2 | joined across conferences: dblp |
@@ -78868,7 +79094,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tianle Wang | AI4S (MLHPC) 1, SafeGenAI 1 | 2 | joined across conferences: same name |
 | Tianle You | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Tianli Zhao | DATE 1, CVPR 1 | 2 | joined across conferences: dblp |
-| Tianlin Li | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Tianlin Shi | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Tianlin Xu | NeurIPS (NIPS) 1, RoSMo 1 | 2 | joined across conferences: dblp |
 | Tianming Yang | DATE 1, ICS 1 | 2 | joined across conferences: dblp |
@@ -79170,7 +79395,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tong Tong | ICS 1, NTIRE 1 | 2 | joined across conferences: dblp |
 | Tong Xu | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Tong Xu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Tong Zhan | Quantum-HPC Software Frameworks 1, WDFM 1 | 2 | joined across conferences: dblp |
 | Tong Zhao | SAC 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Tongda Wu | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | Tongrui Su | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -79186,6 +79410,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tonio Buonassisi | HEGM 1, AI4Mat 1 | 2 | joined across conferences: dblp |
 | Tony Hyun Kim | NeurIPS (NIPS) 1, Data on the Brain & Mind 1 | 2 | joined across conferences: dblp |
 | Tony J. Prescott | FPL 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Tony Larsson | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Tony Muhammad Yousefnezhad | NeurIPS (NIPS) 1, UniReps 1 | 2 | joined across conferences: dblp |
 | Tony R. Martinez | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Tony White | SAC 1, ACSOS (ICAC) 1 | 2 | joined across conferences: dblp |
@@ -79381,12 +79606,14 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Utsav Garg | CVPR 1, ICBINB 1 | 2 | joined across conferences: dblp |
 | Uttej Kallakuri | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Uttiya Dasgupta | ICCAD 1, ISCAS 1 | 2 | joined across conferences: initials |
+| Utz Wever | VLSI-SoC (IFIP VLSI) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Uwe Deidersen | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Uwe Dick | NeurIPS (NIPS) 1, ICBINB 1 | 2 | joined across conferences: dblp |
 | Uwe Hinsberger | DAC 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Uwe Jänen | SISSY 1, LIFELIKE (SAOS) 1 | 2 | joined across conferences: dblp |
 | Uwe Ohler | NeurIPS (NIPS) 1, Bayesian Deep Learning 1 | 2 | joined across conferences: dblp |
 | Uzair Ahmed | VLSI-SoC (IFIP VLSI) 1, CVPR 1 | 2 | joined across conferences: dblp |
+| Uzi Shvadron | MICRO (Microprogramming Workshop) 1, PADS 1 | 2 | joined across conferences: dblp |
 | V. Chandramouli | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
 | V. H. Arzate Palma | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | V. Michael Powers | DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
@@ -79463,7 +79690,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vasilios A. Siris | SAC 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Vasilis Siomos | NeurIPS (NIPS) 1, NFFL 1 | 2 | joined across conferences: dblp |
 | Vasily Ilin | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Vasily V. Bulatov | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Vasisht Duddu | SAC 1, PriML 1 | 2 | joined across conferences: dblp |
 | Vassilios Chouliaras | VLSI-SoC (IFIP VLSI) 1, ARCS (Architektur von Rechensystemen) 1 | 2 | joined across conferences: dblp |
 | Vassilios Solachidis | ISCAS 1, MULA 1 | 2 | joined across conferences: dblp |
@@ -79599,6 +79825,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Vincent Quoc-Huy Trinh | CVPR 1, CVMI 1 | 2 | joined across conferences: dblp |
 | Vincent Rezard | DAC 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
 | Vincent Rijmen | DSD 1, ISFPGA 1 | 2 | joined across conferences: dblp |
+| Vincent Rodin | SASO 1, PADS 1 | 2 | joined across conferences: dblp |
 | Vincent Wade | ACSOS (ICAC) 1, MUCS 1 | 2 | joined across conferences: dblp |
 | Vincent Zhihao Zheng | NeurIPS (NIPS) 1, BERT2S 1 | 2 | joined across conferences: dblp |
 | Vincent Zhu | NeurIPS (NIPS) 1, System-2 Reasoning 1 | 2 | joined across conferences: dblp |
@@ -79779,6 +80006,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Washington Mio | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wasim Khan | ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Wassim Bouaziz | NeurIPS (NIPS) 1, Lock-LLM 1 | 2 | joined across conferences: dblp |
+| Waylon Luo | Quantum-HPC Software Frameworks 1, PADS 1 | 2 | joined across conferences: dblp |
 | Wayne Allen | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Webster Guan | CVPR 1, Imageomics 1 | 2 | joined across conferences: dblp |
 | Wei Bian | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -79817,6 +80045,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wei Quan | DAC 1, DSD 1 | 2 | joined across conferences: dblp |
 | Wei Sun | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wei Tan | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Wei Tang | SC (Supercomputing) 1, PADS 1 | 2 | joined across conferences: dblp |
 | Wei Tong | NeurIPS (NIPS) 1, AFM 1 | 2 | joined across conferences: dblp |
 | Wei Wang | ICCAD 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Wei Wang | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -79969,7 +80198,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wen Ching Wu | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Wen Fan | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Wen Huang | GLFrontiers 1, AFC (AFCI, AFCP, AFCR, AFT, AFME) 1 | 2 | joined across conferences: dblp |
-| Wen Jun Tan | SC (Supercomputing) 1, GMAC 1 | 2 | joined across conferences: dblp |
 | Wen Ouyang | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wen Tian | ICCAD 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wen Wu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -80042,7 +80270,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Wenjin Zhang | PHAROS (DEF-AI-MIA) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wenjing Bian | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wenjing Jiang | DATE 1, NTIRE 1 | 2 | joined across conferences: dblp |
-| Wenjing Wang | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Wenjing Xie | DATE 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Wenjuan Cui | DATE 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Wenjuan Deng | FPL 1, ISFPGA 1 | 2 | joined across conferences: dblp |
@@ -80163,7 +80390,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | William Connell | AIDrugX 1, LMRL 1 | 2 | joined across conferences: dblp |
 | William Cutler | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | William E. Murphy | ISCAS 1, SC (Supercomputing) 1 | 2 | joined across conferences: dblp |
-| William E. Weihl | SC (Supercomputing) 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | William F. Podlaski | NeurIPS (NIPS) 1, NeurReps 1 | 2 | joined across conferences: dblp |
 | William Fowler | FRAME 1, EduHPC 1 | 2 | joined across conferences: dblp |
 | William G. Macready | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -80199,6 +80425,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | William Paul | CVPR 1, AdvML (Art of Robustness) 1 | 2 | joined across conferences: dblp |
 | William Tong | NeurIPS (NIPS) 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
 | William Tärneberg | ACSOS (ICAC) 1, FMEC/ISCW 1 | 2 | joined across conferences: dblp |
+| William W. Lytton | NeurIPS (NIPS) 1, PADS 1 | 2 | joined across conferences: dblp |
 | William van der Kamp | EarthVision 1, CVPPP 1 | 2 | joined across conferences: dblp |
 | Williams Ludwell Harrison III | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Willian Analdo Nunes | ISCAS 1, VLSI-SoC (IFIP VLSI) 1 | 2 | joined across conferences: dblp |
@@ -80266,7 +80493,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Woonseok Kim | DATE 1, PACS 1 | 2 | joined across conferences: dblp |
 | Wooseok Lee | ASP-DAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Wooseok Song | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
-| Woosung Koh | ISCAS 1, OWA 1 | 2 | joined across conferences: initials |
 | Wooyeol Baek | CVPR 1, Audio Imagination 1 | 2 | joined across conferences: dblp |
 | Wooyul Jung | NeurReps 1, TGL 1 | 2 | joined across conferences: dblp |
 | Worthy N. Martin | ICCAD 1, CVPR 1 | 2 | joined across conferences: dblp |
@@ -80313,6 +80539,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xi Chen | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xi Chen | NeurIPS (NIPS) 1, Efficient Reasoning 1 | 2 | joined across conferences: dblp |
 | Xi Fu | ASP-DAC 1, AI4Science 1 | 2 | joined across conferences: dblp |
+| Xi Guo | SAC 1, PADS 1 | 2 | joined across conferences: dblp |
 | Xi He | DAC 1, RegML 1 | 2 | joined across conferences: dblp |
 | Xi Jiang | NeurIPS (NIPS) 1, MLINI 1 | 2 | joined across conferences: dblp |
 | Xi Shao | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
@@ -80419,6 +80646,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiao Peng | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Xiao Peng | DSD 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiao Qin | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Xiao Song | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Xiao Xiao | ISCAS 1, AI4D3 1 | 2 | joined across conferences: same name |
 | Xiao Yu | NeurIPS (NIPS) 1, LAW 1 | 2 | joined across conferences: dblp |
 | Xiao Zeng | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -80531,7 +80759,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoran Fan | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaoran Pan | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaoran Yang | NeurIPS (NIPS) 1, SEA 1 | 2 | joined across conferences: dblp |
-| Xiaorong Li | VTDC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Xiaorong Qin | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaorui Zhang | DATE 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Xiaoshuang Wang | HPDC 1, MLxOR 1 | 2 | joined across conferences: dblp |
@@ -80568,7 +80795,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoyan Yin | INDIS 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Xiaoyang Bi | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Xiaoyang Kang | ASP-DAC 1, ML4CD 1 | 2 | joined across conferences: same name |
-| Xiaoyang Lu | DATE 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Xiaoyang Wang | DAC 1, CVPR 1 | 2 | joined across conferences: same name |
 | Xiaoyang Xu | DATE 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaoye Lu | CVPR 1, EVW 1 | 2 | joined across conferences: dblp |
@@ -80580,11 +80806,9 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Xiaoyong Li | ICS 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Xiaoyong Lu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaoyou Song | ARITH 1, ICCAD 1 | 2 | joined across conferences: same name |
-| Xiaoyu Guo | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Xiaoyu Han | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaoyu Huang | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Xiaoyu Jin | SC (Supercomputing) 1, CVPR 1 | 2 | joined across conferences: dblp |
-| Xiaoyu Li | CVPR 1, IWQoS 1 | 2 | joined across conferences: dblp |
 | Xiaoyu Lin | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Xiaoyu Niu | ICCAD 1, ISFPGA 1 | 2 | joined across conferences: dblp |
 | Xiaoyu Xia | NeurIPS (NIPS) 1, IWQoS 1 | 2 | joined across conferences: dblp |
@@ -80987,7 +81211,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Ya-Chieh Lai | DAC 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Ya-Chien Chang | NeurIPS (NIPS) 1, ARLET 1 | 2 | joined across conferences: dblp |
 | Ya-Liang Chang | NTIRE 1, DFW 1 | 2 | joined across conferences: dblp |
-| Ya-Shuai Lü | DAC 1, MICRO (Microprogramming Workshop) 1 | 2 | joined across conferences: dblp |
 | Ya-Ting Chang | ICCAD 1, ASP-DAC 1 | 2 | joined across conferences: dblp |
 | Ya-Ting Shyu | ICCAD 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Ya-Wen Yu | DAC 1, ML4PS (DLPS) 1 | 2 | joined across conferences: dblp |
@@ -81221,7 +81444,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yao Chen | HPDC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Yao Feng | ASP-DAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Yao Huang | ISCAS 1, CVPR 1 | 2 | joined across conferences: dblp |
-| Yao Kang | SC (Supercomputing) 1, HPDC 1 | 2 | joined across conferences: dblp |
 | Yao Li | DATE 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Yao Liu | FPL 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Yao Shuai | ISCAS 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -81352,7 +81574,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yeda Wang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yefei Chen | CVPR 1, Biometrics 1 | 2 | joined across conferences: dblp |
 | Yegor Klochkov | NeurIPS (NIPS) 1, SoLaR 1 | 2 | joined across conferences: dblp |
-| Yehia Arafa | SC (Supercomputing) 1, ICS 1 | 2 | joined across conferences: dblp |
 | Yeho Gwon | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yehonatan Elisha | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yehong Zhang | SC (Supercomputing) 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -81839,6 +82060,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yong Wu | CVPR 1, NTIRE 1 | 2 | joined across conferences: dblp |
 | Yong Xiao | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Yong Xie | ISCAS 1, CVPR 1 | 2 | joined across conferences: same name |
+| Yong Xie | CVPR 1, PADS 1 | 2 | joined across conferences: dblp |
 | Yong Zheng-Xin | SoLaR 1, WiML 1 | 2 | joined across conferences: same name |
 | Yong-Bin Zhuang | ML4PS (DLPS) 1, AI4Mat 1 | 2 | joined across conferences: dblp |
 | Yong-Deok Kim | CVPR 1, Component Analysis 1 | 2 | joined across conferences: dblp |
@@ -81974,7 +82196,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Young-Gyu Yoon | NeurIPS (NIPS) 1, Deep RL 1 | 2 | joined across conferences: dblp |
 | Young-Hee Kim | ASP-DAC 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Young-Jin Kim | DAC 1, SAC 1 | 2 | joined across conferences: dblp |
-| Young-Jun Son | VLSI-SoC (IFIP VLSI) 1, DDDAS 1 | 2 | joined across conferences: dblp |
 | Young-Yoon Lee | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Youngchan Kim | ASP-DAC 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Younghan Lee | DATE 1, DAC 1 | 2 | joined across conferences: dblp |
@@ -82098,6 +82319,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yuan Tian | HPDC 1, ICS 1 | 2 | joined across conferences: dblp |
 | Yuan Xia | SAC 1, MATH-AI 1 | 2 | joined across conferences: dblp |
 | Yuan Yang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Yuan'an Liu | ISCAS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Yuan-Chih Chen | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yuan-Gen Wang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yuan-Long Jeang | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
@@ -82460,7 +82682,6 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Yupeng Han | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yupeng Su | DAC 1, ICCAD 1 | 2 | joined across conferences: dblp |
 | Yupeng Tang | NeurIPS (NIPS) 1, ML for Systems 1 | 2 | joined across conferences: dblp |
-| Yuping Fan | HPDC 1, ROSS 1 | 2 | joined across conferences: dblp |
 | Yuqi Huang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Yuqi Liu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: same name |
 | Yuqi Nie | ML4PS (DLPS) 1, TSALM 1 | 2 | joined across conferences: dblp |
@@ -82970,6 +83191,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhigang Luo | SAC 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Zhiguo Jiang | FPL 1, CVPR 1 | 2 | joined across conferences: dblp |
 | Zhiguo Li | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Zhiguo Xu | DATE 1, PADS 1 | 2 | joined across conferences: dblp |
 | Zhihan Hu | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Zhihan Yang | NeurIPS (NIPS) 1, Deep RL 1 | 2 | joined across conferences: dblp |
 | Zhihao Dou | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
@@ -83137,6 +83359,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Zhongqun Zhang | CVPR 1, GAZE 1 | 2 | joined across conferences: dblp |
 | Zhongsheng Chen | DATE 1, ISCAS 1 | 2 | joined across conferences: dblp |
 | Zhongshu Wang | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
+| Zhongwei Lin | ISCAS 1, PADS 1 | 2 | joined across conferences: dblp |
 | Zhongwei Shen | CVPR 1, AI City 1 | 2 | joined across conferences: dblp |
 | Zhongwei Xie | CVPR 1, NeurIPS (NIPS) 1 | 2 | joined across conferences: dblp |
 | Zhongwen Zhu | NeurIPS (NIPS) 1, WiML 1 | 2 | joined across conferences: dblp |
@@ -83741,6 +83964,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Aditya Sadawarte | SC (Supercomputing) 1, PMBS 1 | 1 | joined across conferences: dblp |
 | Admela Jukan | IWQoS 1, ELASTICNETS 1 | 1 | joined across conferences: dblp |
 | Adrian Boguszewski | CVPR 1, EarthVision 1 | 1 | joined across conferences: dblp |
+| Adrian Johnstone | SCOPES 1, PADS 1 | 1 | joined across conferences: dblp |
 | Afshin Afshari | SAC 1, VLSI-SoC (IFIP VLSI) 1 | 1 | joined across conferences: dblp |
 | Agung Setia Budi | ISMVL 1, ULSIWS 1 | 1 | joined across conferences: same name |
 | Ahmet Fatih Inci | DATE 1, NeurIPS (NIPS) 1 | 1 | joined across conferences: dblp |
@@ -83916,6 +84140,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dave Wecker | DATE 1, SC (Supercomputing) 1 | 1 | joined across conferences: dblp |
 | David B. Papworth | SC (Supercomputing) 1, ISFPGA 1 | 1 | joined across conferences: dblp |
 | David Baker | HPDC 1, MICRO (Microprogramming Workshop) 1 | 1 | joined across conferences: dblp |
+| David Bell | NeurIPS (NIPS) 1, PADS 1 | 1 | joined across conferences: dblp |
 | David Chan | CBAR 1, NeurIPS (NIPS) 1 | 1 | joined across conferences: dblp |
 | David Doria | CVPR 1, Point Cloud Processing 1 | 1 | joined across conferences: dblp |
 | David Gehrig | SC (Supercomputing) 1, CLADE 1 | 1 | joined across conferences: dblp |
@@ -83948,6 +84173,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Dorian Arnold | SC (Supercomputing) 1, ROSS 1 | 1 | joined across conferences: dblp |
 | Dorian Kcira | SC (Supercomputing) 1, INDIS 1 | 1 | joined across conferences: dblp |
 | Doris Tsao | NeurIPS (NIPS) 1, NeurReps 1 | 1 | joined across conferences: dblp |
+| Doug DeGroot | ICS 1, PADS 1 | 1 | joined across conferences: dblp |
 | Doug Jacobsen | SC (Supercomputing) 1, HPCTESTS 1 | 1 | joined across conferences: dblp |
 | Doug Josephson | DAC 1, SDD 1 | 1 | joined across conferences: dblp |
 | Douglas A. Balog | SC (Supercomputing) 1, SOCP 1 | 1 | joined across conferences: dblp |
@@ -84015,6 +84241,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Gabriele Campanella | NeurIPS (NIPS) 1, GenAI4Health 1 | 1 | joined across conferences: dblp |
 | Gadi Haber | ISFPGA 1, MICRO (Microprogramming Workshop) 1 | 1 | joined across conferences: dblp |
 | Gary Howarth | NeurIPS (NIPS) 1, RegML 1 | 1 | joined across conferences: dblp |
+| Gary Polhill | WORKS 1, PADS 1 | 1 | joined across conferences: dblp |
 | Geoffrey Schiebinger | NeurIPS (NIPS) 1, LMRL 1 | 1 | joined across conferences: dblp |
 | Georgia Ray | BDCV 1, Climate Change AI 1 | 1 | joined across conferences: initials |
 | Gerald Jay Sussman | ISCAS 1, SASO 1 | 1 | joined across conferences: dblp |
@@ -84112,6 +84339,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Jessy Lin | NeurIPS (NIPS) 1, LAW 1 | 1 | joined across conferences: dblp |
 | Ji Ung Lee | DAC 1, InterNLP 1 | 1 | joined across conferences: same name |
 | Jian Vora | FMDM 1, GLFrontiers 1 | 1 | joined across conferences: dblp |
+| Jiaqi Ge | ISCAS 1, PADS 1 | 1 | joined across conferences: same name |
 | Jieru Shi | NeurIPS (NIPS) 1, ML4MobileHealth 1 | 1 | joined across conferences: dblp |
 | Jim Huang | DATE 1, ICCAD 1 | 1 | joined across conferences: dblp |
 | Jim Lewis | DATE 1, OSDA 1 | 1 | joined across conferences: dblp |
@@ -84315,6 +84543,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nancy Chen | NeurIPS (NIPS) 1, LAW 1 | 1 | joined across conferences: dblp |
 | Naoki Fujieda | FPL 1, FTAC 1 | 1 | joined across conferences: dblp |
 | Naoki Wake | CVPR 1, MMFM 1 | 1 | joined across conferences: dblp |
+| Nathalie Japkowicz | NeurIPS (NIPS) 1, PADS 1 | 1 | joined across conferences: dblp |
 | Nathan Baker | SC (Supercomputing) 1, ISFPGA 1 | 1 | joined across conferences: dblp |
 | Natwar Modani | ACSOS (ICAC) 1, AI for Elections 1 | 1 | joined across conferences: dblp |
 | Navid Asadizanjani | ICCAD 1, HiPChips 1 | 1 | joined across conferences: dblp |
@@ -84327,8 +84556,10 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Nicholas Johnson | NeurIPS (NIPS) 1, MLPH 1 | 1 | joined across conferences: dblp |
 | Nicholas M. Patrikalakis | SAC 1, ICS 1 | 1 | joined across conferences: dblp |
 | Nick Foti | NeurIPS (NIPS) 1, Your Model is Wrong 1 | 1 | joined across conferences: dblp |
+| Nick Gotts | WORKS 1, PADS 1 | 1 | joined across conferences: dblp |
 | Nick Oh | Interpretable AI 1, System-2 Reasoning 1 | 1 | joined across conferences: dblp |
 | Nicolai Müller | FPL 1, SCCM 1 | 1 | joined across conferences: dblp |
+| Nigel Gilbert | QTESO 1, PADS 1 | 1 | joined across conferences: dblp |
 | Nihar Shah | NeurIPS (NIPS) 1, AI4Science 1 | 1 | joined across conferences: dblp |
 | Niklas Karlsson | ISCAS 1, Feedback Computing (FeBID) 1 | 1 | joined across conferences: dblp |
 | Nish Sinnadurai | ML and Compression 1, MICRO (Microprogramming Workshop) 1 | 1 | joined across conferences: dblp |
@@ -84367,13 +84598,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Peizhao Hu | PriML 1, IWQoS 1 | 1 | joined across conferences: dblp |
 | Per Greisen | MLSB 1, RoSMo 1 | 1 | joined across conferences: dblp |
 | Peter Göhner | DATE 1, VERFE 1 | 1 | joined across conferences: dblp |
+| Peter Knees | SAC 1, PADS 1 | 1 | joined across conferences: dblp |
 | Peter Ondruska | CVPR 1, ML4AD (MLITS) 1 | 1 | joined across conferences: dblp |
 | Peter Rickert | DAC 1, ICCAD 1 | 1 | joined across conferences: initials |
 | Peter-Lucas Jones | NeurIPS (NIPS) 1, Indigenous in AI 1 | 1 | joined across conferences: dblp |
 | Phil Cayton | SC (Supercomputing) 1, ACSOS (ICAC) 1 | 1 | joined across conferences: dblp |
 | Philippe Couvée | EMOSS 1, PDSW (PDSW-DISCS) 1 | 1 | joined across conferences: dblp |
 | Phillip Christoffersen | FMDM 1, KR2ML 1 | 1 | joined across conferences: same name |
-| Pierangelo Di Sanzo | PECS 1, SASO 1 | 1 | joined across conferences: dblp |
 | Pierre Imai | ACSOS (ICAC) 1, SAN 1 | 1 | joined across conferences: dblp |
 | Pin Wang | CVPR 1, ML4AD (MLITS) 1 | 1 | joined across conferences: dblp |
 | Piotr Januszewski | Deep RL 1, LMCA 1 | 1 | joined across conferences: dblp |
@@ -84548,13 +84779,13 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Tareq Si Salem | BERT2S 1, GPSMDMS 1 | 1 | joined across conferences: dblp |
 | Tarunesh Verma | IWLS 1, ZKArch 1 | 1 | joined across conferences: same name |
 | Taylor Scanlon | DATE 1, DAC 1 | 1 | joined across conferences: dblp |
+| Tetsuya Sato | ICS 1, PADS 1 | 1 | joined across conferences: dblp |
 | Thato Angelo Serage | New in ML 1, WiML 1 | 1 | joined across conferences: same name |
 | Theodora A. Varvarigou | HPDC 1, FRAME 1 | 1 | joined across conferences: dblp |
 | Theodore S. Rappaport | ISCAS 1, DDDAS 1 | 1 | joined across conferences: dblp |
 | Thomas Baumann | DAC 1, SafeGenAI 1 | 1 | joined across conferences: dblp |
 | Thomas Bonnier | DistShift 1, OPT 1 | 1 | joined across conferences: dblp |
 | Thomas Ernst | DATE 1, ASP-DAC 1 | 1 | joined across conferences: same name |
-| Thomas Kuhn | DATE 1, ESIIT 1 | 1 | joined across conferences: dblp |
 | Thomas Soddemann | SC (Supercomputing) 1, CLADE 1 | 1 | joined across conferences: dblp |
 | Théo Mary | ARITH 1, SC (Supercomputing) 1 | 1 | joined across conferences: same name |
 | Ti-Chiun Chang | CVPR 1, AI4D3 1 | 1 | joined across conferences: dblp |
@@ -84716,6 +84947,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Aishwarya Jadhav | MLPH 1, WiML 1 | 0 | joined across conferences: dblp |
 | Allan Cantle | SC (Supercomputing) 1, HiPChips 1 | 0 | joined across conferences: dblp |
 | Alon Halevy | ACSOS (ICAC) 1, TRL 1 | 0 | joined across conferences: same name |
+| Anita Nikolich | AI for Elections 1, PADS 1 | 0 | joined across conferences: dblp |
 | Annie Liang | WHMD 1, Strategic Behavior 1 | 0 | joined across conferences: dblp |
 | Ariana Villegas Suárez | LatinX in AI 1, WiML 1 | 0 | joined across conferences: same name |
 | Atchuta Ram Aravilli | ResponsibleFM 1, VLM4RWD 1 | 0 | joined across conferences: same name |
@@ -84764,6 +84996,7 @@ Built by `tools/build_combined.py`. Do not edit by hand: write decisions in
 | Laura Biven | SC (Supercomputing) 1, DRBSD 1 | 0 | joined across conferences: dblp |
 | Lily Hu | Consequential Decisions 1, DLDE 1 | 0 | joined across conferences: dblp |
 | Marc Joye | ARITH 1, PriML 1 | 0 | joined across conferences: same name |
+| Marc-Oliver Gewaltig | SAC 1, PADS 1 | 0 | joined across conferences: dblp |
 | Marco Barbina | ACSOS (ICAC) 1, SASO 1 | 0 | joined across conferences: dblp |
 | Mark J. Harris | SC (Supercomputing) 1, ICS 1 | 0 | joined across conferences: dblp |
 | Maya Sarkar | GenAI4Health 1, FM4LS 1 | 0 | joined across conferences: dblp |

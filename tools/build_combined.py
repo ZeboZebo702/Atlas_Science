@@ -29,6 +29,7 @@ Run:  python3 tools/build_combined.py            (keeps old positions; a new con
 import collections
 import concurrent.futures
 import csv
+import gzip
 import hashlib
 import json
 import math
@@ -36,6 +37,7 @@ import os
 import pathlib
 import re
 import sys
+import zlib
 
 import numpy as np
 
@@ -1174,12 +1176,12 @@ def write_split(docs, atlas):
 
     docs/atlas.js            the index: conferences, meetings, galaxies, the numbers of the start card, and
                              where the parts are (no people, no papers)
-    docs/parts/<id>.js       one conference: its papers, the people who took part in it (each with only the
+    docs/parts/<id>.json.gz  one conference: its papers, the people who took part in it (each with only the
                              papers of this conference) and the co-author links of its papers
     docs/parts/<id>.webp     the far picture of its galaxy (dots and lines, white on transparent), shown
                              before the part is loaded
-    docs/parts/names.js      every name (for the search box), loaded at the first search
-    docs/parts/people/<n>.js a people pack: PACK people near each other on the map, with all their papers and
+    docs/parts/names.json.gz every name (for the search box), loaded at the first search
+    docs/parts/people/<n>.json.gz a people pack: PACK people near each other on the map, with all their papers and
                              everybody on them, so a person can be shown at once (pk = the pack of a person)
     Every person and paper keeps its number of the whole atlas, so the page can put any set of parts
     together and gets exactly the atlas it would get from one big file."""
@@ -1188,8 +1190,11 @@ def write_split(docs, atlas):
     talk = lambda q: q["k"] not in WORK_KINDS                                   # noqa: E731
     parts_dir = docs / "parts"
     parts_dir.mkdir(exist_ok=True)
+    pack_dir = parts_dir / "people"
+    pack_dir.mkdir(exist_ok=True)
+    before = {f for d in (parts_dir, pack_dir) for f in d.iterdir() if f.suffix in (".js", ".gz")}
     for old in parts_dir.iterdir():
-        if old.suffix in (".js", ".webp"):
+        if old.suffix == ".webp":
             old.unlink()
     cs_of = [sorted({PP[k]["c"] for k in q["p"]}) for q in P]
     deg = collections.Counter()                 # co-authors in the whole atlas
@@ -1214,6 +1219,7 @@ def write_split(docs, atlas):
     for n, i in enumerate(order):
         pack_of[i] = n // PACK
     files = {}
+    packing = {}                                # the packed files of this build: path -> the job that writes it
     pool = concurrent.futures.ThreadPoolExecutor(os.cpu_count())    # packing 500 pictures is the slowest step
     gal = {g["c"]: g for g in atlas.get("galaxies") or []}
     for c, conf in enumerate(confs):
@@ -1221,11 +1227,9 @@ def write_split(docs, atlas):
         part = piece(c, ks, P, PP, cs_of, totals, talk, pack_of)
         who = [i for i, _q in part["people"]]
         ed = {(a, b): w for a, b, w in part["edges"]}
-        body = "window.ATLAS_PART(" + js(tables(part)) + ");\n"
         name = conf["id"]
-        (parts_dir / f"{name}.js").write_text(body, encoding="utf-8")
-        h = hashlib.md5(body.encode("utf-8")).hexdigest()[:10]
-        entry = {"js": f"parts/{name}.js?v={h}", "bytes": len(body.encode("utf-8")), "people": len(who),
+        src, size = pack(parts_dir / f"{name}.json.gz", js(tables(part)), pool, packing)
+        entry = {"js": src, "bytes": size, "people": len(who),
                  "papers": sum(1 for k in ks if PP[k]["k"] == "paper"), "works": sum(1 for k in ks if not talk(PP[k]))}
         g = gal.get(c)
         if g:
@@ -1235,37 +1239,52 @@ def write_split(docs, atlas):
     for entry in files.values():
         if "far" in entry:
             entry["far"] = entry["far"].result()
-    pool.shutdown()
     # people packs: to show one person, the page needs this person's papers and co-authors, not whole
     # conferences. A pack holds PACK people who are near each other on the map (co-authors mostly are),
     # all their papers and everybody on them.
-    pack_dir = parts_dir / "people"
-    pack_dir.mkdir(exist_ok=True)
-    for old in pack_dir.iterdir():
-        if old.suffix == ".js":
-            old.unlink()
     members = [order[n:n + PACK] for n in range(0, len(order), PACK)]
     packs = []
     for b, mem in enumerate(members):
         kset = {k for i in mem for k in P[i]["p"]}
-        body = "window.ATLAS_PART(" + js(tables(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem)))) + ");\n"
-        (pack_dir / f"{b}.js").write_text(body, encoding="utf-8")
-        packs.append(f"parts/people/{b}.js?v={hashlib.md5(body.encode('utf-8')).hexdigest()[:10]}")
+        body = js(tables(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem))))
+        packs.append(pack(pack_dir / f"{b}.json.gz", body, pool, packing)[0])
     # every name, for the search box (and for an address that names a person): number = place in this list
     names = [[q["id"], q["name"], q["al"], totals[i][4], len(q["p"]), cs_of[i], pack_of[i]] for i, q in enumerate(P)]
-    body = "window.ATLAS_NAMES(" + js(names) + ");\n"
-    (parts_dir / "names.js").write_text(body, encoding="utf-8")
+    names_src = pack(parts_dir / "names.json.gz", js(names), pool, packing)[0]
+    for job in packing.values():
+        job.result()
+    pool.shutdown()
+    for old in before - set(packing):           # parts of a conference or a pack that is no longer there
+        old.unlink()
     index = {k: v for k, v in atlas.items() if k not in ("people", "papers", "edges")}
     index.update({"people": [], "papers": [], "edges": [],
                   "split": {"np": len(P), "nk": len(PP), "years": [min(q["y"] for q in PP), max(q["y"] for q in PP)],
                             "parts": {str(c): f for c, f in files.items()},
-                            "names": f"parts/names.js?v={hashlib.md5(body.encode('utf-8')).hexdigest()[:10]}",
+                            "names": names_src,
                             "packs": packs,
                             "summary": start_numbers(atlas, totals, cs_of, pack_of)}})
     (docs / "atlas.js").write_text("window.ATLAS = " + js(index) + ";\n", encoding="utf-8")
 
 
-PACK = 300          # people per people pack (docs/parts/people/<n>.js)
+def pack(path, body, pool, jobs):
+    """Write a part packed with gzip (about 4 times smaller; the page unpacks it) and return its address and its
+    unpacked size. A file that holds the same text already stays as it is: another version of the packing library
+    may pack the same text into other bytes, and the committed files must not change without a reason."""
+    data = body.encode("utf-8")
+
+    def write():
+        try:
+            if gzip.decompress(path.read_bytes()) == data:
+                return
+        except (OSError, EOFError, zlib.error):         # not there yet, or damaged
+            pass
+        path.write_bytes(gzip.compress(data, 6, mtime=0))
+    jobs[path] = pool.submit(write)
+    where = f"parts/{path.parent.name + '/' if path.parent.name != 'parts' else ''}{path.name}"
+    return f"{where}?v={hashlib.md5(data).hexdigest()[:10]}", len(data)
+
+
+PACK = 300          # people per people pack (docs/parts/people/<n>.json.gz)
 
 
 SLIM = ("why", "dblp", "orcid", "aff")     # not needed to draw a co-author who is not chosen
