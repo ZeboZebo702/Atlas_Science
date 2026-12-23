@@ -338,7 +338,8 @@ function atlasBoot(A, API) {
           gaps: M.gaps,
           kAuthors: "authors", kLeads: "first authors", topLead: "Most papers as first author", kPapers: "papers", kLinks: "co-author links", nums: "Numbers", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
           top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Event", inConf: "Took part in",
-          missing: "programme not found yet", upcoming: "upcoming", upcomingH: "Upcoming", dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
+          missing: "programme not found yet", upcomingH: "Upcoming", now: "on now", planned: d => `to be held: ${d}`,
+          noneSoon: (d, x) => `Nothing starts in the next ${d} days. Next: ${x}.`, dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
           group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
   };
@@ -1483,37 +1484,60 @@ function atlasBoot(A, API) {
     // The meetings: one folded list per conference, and one for the meetings still to come.
     // Nothing is listed until a list is opened (a click on its line).
     const cats = (MULTI ? ABC.filter(x => CF.has(x)) : [0]).map(x => {
-      const ws = S.filter(s => (s.c || 0) === x && !isUpcoming(s)), ys = ws.map(s => s.year);
+      const ws = S.filter(s => (s.c || 0) === x && !isAhead(s)), ys = ws.map(s => s.year);
       const np = ws.reduce((n, s) => n + (s.papers || 0), 0), c = CONFS[x], ew = c.edition_word || Ed;
       return `<details class="cat" data-cat="${x}"><summary><b>${esc(c.short)}</b> <span class="muted">${MULTI ? esc(c.name) + " · " : ""}` +
         `${ws.length} ${ew}${ws.length === 1 ? "" : "s"}${ys.length ? ` · ${Math.min(...ys)}–${Math.max(...ys)}` : ""} · ${np.toLocaleString("en")} papers</span></summary><div></div></details>`;
     }).join("");
-    const upc = S.filter(isUpcoming);
+    const upc = S.filter(isUpcoming).length, ahead = S.some(isAhead);
     document.getElementById("card").innerHTML =
       `<h2>${L.title}</h2>` + hlList() + `<p>${L.intro}</p><p class="muted">${L.gaps}</p>` + (HAS_TALKS ? `<p class="muted">${L.talksNote}</p>` : "") +
       kpis + tops +
       `<h3>${L.sym}${which}</h3>` + cats +
-      (upc.length ? `<details class="cat" data-cat="up"><summary><b>${L.upcomingH}</b> <span class="muted">(${upc.length})</span></summary><div></div></details>` : "");
+      (upc || ahead ? `<details class="cat" data-cat="up"><summary><b>${L.upcomingH}</b> <span class="muted">(${upc})</span></summary><div></div></details>` : "");
   }
-  // a meeting that has not taken place yet: no programme, this year or later
-  const isUpcoming = s => !s.has && s.year >= new Date().getFullYear();
+  // The days of a meeting, read from its text. Days are numbers like 20270517, so they compare as they are.
+  //   "May 17-19, 2027", "June 28 - July 1, 2026", "Oct. 25-27, 1978", "24-26 August 2016"  -> first day, last day
+  //   "June 2025" or no text at all  -> no first day (0); it is over when that month or that year is over
+  const SOON = 14;                                 // "Upcoming": it starts in at most so many days
+  const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+  const dayNo = d => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  const inDays = n => { const d = new Date(); return dayNo(new Date(d.getFullYear(), d.getMonth(), d.getDate() + n)); };
+  function daysOf(s) {
+    if (s.span) return s.span;
+    const words = (s.dates || "").toLowerCase().match(/[a-z]+|\d+/g) || [], days = [], last = { y: s.year, m: 12 };
+    const dayFirst = /^\d{1,2}$/.test(words[0]);     // "26 June 2007": the month comes after its days
+    let m = 0;
+    words.forEach(w => {
+      const k = MONTHS.indexOf(w.slice(0, 3)) + 1;
+      if (/^\d{4}$/.test(w)) { last.y = +w; days.forEach(d => { d.y = d.y || +w; }); }     // the year of the days before it
+      else if (/^\d{1,2}$/.test(w)) days.push({ m: dayFirst ? 0 : m, d: +w });
+      else if (k) { last.m = m = k; if (dayFirst) days.forEach(d => { d.m = d.m || k; }); }
+    });
+    const no = days.filter(d => d.m).map(d => (d.y || s.year) * 10000 + d.m * 100 + d.d).sort((a, b) => a - b);
+    return s.span = no.length ? [no[0], no[no.length - 1]] : [0, last.y * 10000 + last.m * 100 + 31];
+  }
+  const isAhead = s => daysOf(s)[0] > inDays(0) || (!daysOf(s)[0] && !s.has && daysOf(s)[1] >= inDays(0));   // it has not begun
+  const isUpcoming = s => { const [a, b] = daysOf(s); return a > 0 && a <= inDays(SOON) && b >= inDays(0); };   // it begins soon, or is on now
+  const byStart = (a, b) => (daysOf(a)[0] || daysOf(a)[1]) - (daysOf(b)[0] || daysOf(b)[1]) || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0);
   // the rows of one folded list of meetings, made when the list is opened
   function catRows(cat) {
     const L = t(), S = A.workshops.filter(cfOn);
     if (cat === "up") {
-      const up = S.filter(isUpcoming).sort((a, b) => a.year - b.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0));
+      const up = S.filter(isUpcoming).sort(byStart), next = S.filter(isAhead).sort(byStart)[0];
+      if (!up.length) return next ? `<p class="muted">${esc(L.noneSoon(SOON, `${cOf(next).short}, ${next.dates || next.year}`))}</p>` : "";
       return `<table><tr>${MULTI ? `<th>${L.cn}</th>` : ""}<th>${L.year}</th><th>${L.place}</th><th>${L.dates}</th></tr>` +
         up.map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td>` +
-          `<td>${esc(s.place || "")}</td><td>${esc(s.dates || "")}</td></tr>`).join("") + "</table>";
+          `<td>${esc(s.place || "")}</td><td>${esc(s.dates || "")}${isAhead(s) ? "" : ` <span class="muted">${L.now}</span>`}</td></tr>`).join("") + "</table>";
     }
-    const ws = S.filter(s => (s.c || 0) === +cat && !isUpcoming(s)).sort((a, b) => b.year - a.year);
+    const ws = S.filter(s => (s.c || 0) === +cat).sort((a, b) => b.year - a.year);
     const maxN = Math.max(1, ...ws.map(s => s.papers)), more = WORK.slice(1).map(x => [x, x === "poster" ? "posters" : x]).filter(([, f]) => ws.some(s => s[f]));
     return `<table><tr><th>${L.n}</th><th>${L.year}</th><th>${L.place}</th><th class="num">${L.np}</th>${more.map(([x]) => `<th class="num">${L.nk[x]}</th>`).join("")}<th class="num">${L.nt}</th><th></th></tr>` +
       ws.map(s => `<tr><td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         more.map(([, f]) => `<td class="num">${s[f] || ""}</td>`).join("") +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
         `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
-        `${s.has ? "" : ` <span class="muted">${L.missing}</span>`}</td></tr>`).join("") + "</table>";
+        `${s.has ? "" : ` <span class="muted">${isAhead(s) ? esc(L.planned(s.dates || s.year)) : L.missing}</span>`}</td></tr>`).join("") + "</table>";
   }
   document.getElementById("card").addEventListener("toggle", ev => {
     const d = ev.target;
