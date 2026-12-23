@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2021,
+   "dates": "October 10-17, 2021",
+   "place": "online (planned in Montreal, Canada)",
+   "web": "https://openaccess.thecvf.com/ICCV2021_workshops/StruCo3D",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
    "year": 2023,
    "dates": "June 17-24, 2023",
    "place": "Vancouver, Canada",
@@ -21,6 +30,54 @@
   }
  ],
  "people": [
+  {
+   "id": "name:ramesh-ashok-tabib-dblpcfdxjjdi",
+   "name": "Ramesh Ashok Tabib",
+   "aliases": [],
+   "dblp": [
+    "253/9938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:uma-mudenagudi-dblphfxfeji",
+   "name": "Uma Mudenagudi",
+   "aliases": [],
+   "dblp": [
+    "75/5498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akshaykumar-gunari-dblpcjgxedec",
+   "name": "Akshaykumar Gunari",
+   "aliases": [],
+   "dblp": [
+    "296/4342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-bermano-dblpjhxbaefi",
+   "name": "Amit Bermano",
+   "aliases": [],
+   "dblp": [
+    "97/10458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:anis-kacem-dblpbbgxihji",
    "name": "Anis Kacem",
@@ -39,6 +96,18 @@
    "aliases": [],
    "dblp": [
     "174/3618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-cohen-or-dblpcxdcohenor",
+   "name": "Daniel Cohen-Or",
+   "aliases": [],
+   "dblp": [
+    "c/DCohenOr"
    ],
    "orcid": "",
    "affiliations": [],
@@ -99,6 +168,18 @@
    "aliases": [],
    "dblp": [
     "250/8645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-zhang-dblpzxhaozhangc",
+   "name": "Hao Zhang",
+   "aliases": [],
+   "dblp": [
+    "z/HaoZhang2"
    ],
    "orcid": "",
    "affiliations": [],
@@ -214,11 +295,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ramesh-ashok-tabib-dblpcfdxjjdi",
-   "name": "Ramesh Ashok Tabib",
+   "id": "name:pinak-paliwal-dblpdahxicbi",
+   "name": "Pinak Paliwal",
    "aliases": [],
    "dblp": [
-    "253/9938"
+    "307/8218"
    ],
    "orcid": "",
    "affiliations": [],
@@ -238,6 +319,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rinon-gal-dblpcebxjjbe",
+   "name": "Rinon Gal",
+   "aliases": [],
+   "dblp": [
+    "241/9914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shashidhar-veerappa-kudari-dblpcjgxdhha",
+   "name": "Shashidhar Veerappa Kudari",
+   "aliases": [],
+   "dblp": [
+    "296/3770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddharth-katageri-dblpcjjxbiif",
+   "name": "Siddharth Katageri",
+   "aliases": [],
+   "dblp": [
+    "299/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tejas-anvekar-dblpdchxdfii",
    "name": "Tejas Anvekar",
    "aliases": [],
@@ -250,11 +367,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:uma-mudenagudi-dblphfxfeji",
-   "name": "Uma Mudenagudi",
+   "id": "name:vikas-paliwal-dblpejxbbeja",
+   "name": "Vikas Paliwal",
    "aliases": [],
    "dblp": [
-    "75/5498"
+    "49/11490"
    ],
    "orcid": "",
    "affiliations": [],
@@ -264,8 +381,82 @@
  ],
  "items": [
   {
-   "id": "struco3d2023:000",
+   "id": "struco3d2021:000",
    "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "3D Scene Angles using UL Decomposition of Planar Homography",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pinak-paliwal-dblpdahxicbi",
+     "as_printed": "Pinak Paliwal"
+    },
+    {
+     "id": "name:vikas-paliwal-dblpejxbbeja",
+     "as_printed": "Vikas Paliwal"
+    }
+   ]
+  },
+  {
+   "id": "struco3d2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "MRGAN: Multi-Rooted 3D Shape Representation Learning with Unsupervised Part Disentanglement",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rinon-gal-dblpcebxjjbe",
+     "as_printed": "Rinon Gal"
+    },
+    {
+     "id": "name:amit-bermano-dblpjhxbaefi",
+     "as_printed": "Amit Bermano"
+    },
+    {
+     "id": "name:hao-zhang-dblpzxhaozhangc",
+     "as_printed": "Hao Zhang"
+    },
+    {
+     "id": "name:daniel-cohen-or-dblpcxdcohenor",
+     "as_printed": "Daniel Cohen-Or"
+    }
+   ]
+  },
+  {
+   "id": "struco3d2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "ABD-Net: Attention Based Decomposition Network for 3D Point Cloud Decomposition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddharth-katageri-dblpcjjxbiif",
+     "as_printed": "Siddharth Katageri"
+    },
+    {
+     "id": "name:shashidhar-veerappa-kudari-dblpcjgxdhha",
+     "as_printed": "Shashidhar Veerappa Kudari"
+    },
+    {
+     "id": "name:akshaykumar-gunari-dblpcjgxedec",
+     "as_printed": "Akshaykumar Gunari"
+    },
+    {
+     "id": "name:ramesh-ashok-tabib-dblpcfdxjjdi",
+     "as_printed": "Ramesh Ashok Tabib"
+    },
+    {
+     "id": "name:uma-mudenagudi-dblphfxfeji",
+     "as_printed": "Uma Mudenagudi"
+    }
+   ]
+  },
+  {
+   "id": "struco3d2023:000",
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Octree Transformer: Autoregressive 3D Shape Generation on Hierarchically Structured Sequences",
@@ -287,7 +478,7 @@
   },
   {
    "id": "struco3d2023:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "3DSSR: 3D Subscene Retrieval",
@@ -305,7 +496,7 @@
   },
   {
    "id": "struco3d2023:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Attention-based Part Assembly for 3D Volumetric Shape Modeling",
@@ -331,7 +522,7 @@
   },
   {
    "id": "struco3d2023:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "SepicNet: Sharp Edges Recovery by Parametric Inference of Curves in 3D Shapes",
@@ -365,7 +556,7 @@
   },
   {
    "id": "struco3d2023:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "IPD-Net: SO(3) Invariant Primitive Decompositional Network for 3D Point Clouds",
