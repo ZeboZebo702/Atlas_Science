@@ -1,0 +1,815 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "aimocc",
+  "short": "AIMOCC",
+  "name": "AI: Modeling Oceans and Climate Change",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICLR_atlas",
+  "site": "https://atlas-science.github.io/ICLR_atlas/aimocc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "May 3-7, 2021",
+   "place": "online",
+   "web": "https://iclr.cc/virtual/2021/workshop/2123",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:luis-marti",
+   "name": "Luis Martí",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nayat-sanchez-pi-dblpfhxbdfd",
+   "name": "Nayat Sánchez-Pi",
+   "aliases": [],
+   "dblp": [
+    "57/1353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjorn-lutjens-dblpccixicda",
+   "name": "Björn Lütjens",
+   "aliases": [],
+   "dblp": [
+    "228/8230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dava-newman-dblpbjixfjhb",
+   "name": "Dava Newman",
+   "aliases": [],
+   "dblp": [
+    "198/5971"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-pina-dblpchgxgfee",
+   "name": "Aaron Piña",
+   "aliases": [],
+   "dblp": [
+    "276/6544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:afra-mashhadi-dblphbxhibf",
+   "name": "Afra Mashhadi",
+   "aliases": [],
+   "dblp": [
+    "71/7815"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-lavin-dblpbgdxbiai",
+   "name": "Alexander Lavin",
+   "aliases": [],
+   "dblp": [
+    "163/1808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-jahangirnezhad",
+   "name": "Ali Jahangirnezhad",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aruna-sankaranarayanan-dblpcgxddje",
+   "name": "Aruna Sankaranarayanan",
+   "aliases": [],
+   "dblp": [
+    "26/3394"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balasubramanya-t-nadiga-dblpcfxjgac",
+   "name": "Balasubramanya T. Nadiga",
+   "aliases": [],
+   "dblp": [
+    "25/9602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brandon-leshchinskiy-dblpchgxhbei",
+   "name": "Brandon Leshchinskiy",
+   "aliases": [],
+   "dblp": [
+    "276/7148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chedy-raissi-dblphgxbbdc",
+   "name": "Chedy Raissi",
+   "aliases": [],
+   "dblp": [
+    "76/1132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-requena-mesa-dblpccjxfdbe",
+   "name": "Christian Requena-Mesa",
+   "aliases": [],
+   "dblp": [
+    "229/5314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georges-tod-dblpcjgxaffg",
+   "name": "Georges Tod",
+   "aliases": [],
+   "dblp": [
+    "296/0556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gert-jan-both-dblpchixddci",
+   "name": "Gert-Jan Both",
+   "aliases": [],
+   "dblp": [
+    "278/3328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hernan-lira-dblpcbgxbaab",
+   "name": "Hernán Lira",
+   "aliases": [],
+   "dblp": [
+    "216/1001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiske-overweg-dblpcebxfecb",
+   "name": "Hiske Overweg",
+   "aliases": [],
+   "dblp": [
+    "241/5421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hugo-carrillo-lincopi-dblpdcexggah",
+   "name": "Hugo Carrillo Lincopi",
+   "aliases": [],
+   "dblp": [
+    "324/6607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-n-athanasiadis-dblpggxhhf",
+   "name": "Ioannis N. Athanasiadis",
+   "aliases": [],
+   "dblp": [
+    "66/775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ji-hwan-park-dblpffxfjff",
+   "name": "Ji Hwan Park",
+   "aliases": [],
+   "dblp": [
+    "55/5955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantin-klemmer-dblpbijxadjf",
+   "name": "Konstantin Klemmer",
+   "aliases": [],
+   "dblp": [
+    "189/0395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-veillette-dblpcjcxebdf",
+   "name": "Mark Veillette",
+   "aliases": [],
+   "dblp": [
+    "292/4135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-kahl-dblpabxdeic",
+   "name": "Matthias Kahl",
+   "aliases": [],
+   "dblp": [
+    "01/3482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalia-diaz-rodriguez-dblpbaxjjga",
+   "name": "Natalia Diaz Rodriguez",
+   "aliases": [],
+   "dblp": [
+    "10/9960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:remy-kusters-dblpbcfxhjii",
+   "name": "Remy Kusters",
+   "aliases": [],
+   "dblp": [
+    "125/7988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shinjae-yoo-dblpgjxbagc",
+   "name": "Shinjae Yoo",
+   "aliases": [],
+   "dblp": [
+    "69/1062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sourav-medya-dblpbhixdacb",
+   "name": "Sourav Medya",
+   "aliases": [],
+   "dblp": [
+    "178/3021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudipan-saha-dblpbcexciaa",
+   "name": "Sudipan Saha",
+   "aliases": [],
+   "dblp": [
+    "124/2800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taco-de-wolff-dblpcfixdadb",
+   "name": "Taco de Wolff",
+   "aliases": [],
+   "dblp": [
+    "258/3031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianlin-xu-dblpcefxhedj",
+   "name": "Tianlin Xu",
+   "aliases": [],
+   "dblp": [
+    "245/7439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-xu-dblpdcxbcbdyca",
+   "name": "Wei Xu",
+   "aliases": [],
+   "dblp": [
+    "32/1213-20"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoxiang-zhu-dblpdfxijfe",
+   "name": "Xiaoxiang Zhu",
+   "aliases": [],
+   "dblp": [
+    "35/8954"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yarin-gal-dblpghxjahg",
+   "name": "Yarin Gal",
+   "aliases": [],
+   "dblp": [
+    "67/9076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-chun-chen",
+   "name": "Yi-Chun Chen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yihui-ren-dblpbfdxbjbd",
+   "name": "Yihui Ren",
+   "aliases": [],
+   "dblp": [
+    "153/1913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-wen-chen-dblpejxidegyg",
+   "name": "Yu-Wen Chen",
+   "aliases": [],
+   "dblp": [
+    "49/8346-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniele-iudicone-dblpddexehgc",
+   "name": "Daniele Iudicone",
+   "aliases": [],
+   "dblp": [
+    "334/4762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jacques-sainte-marie-dblpaaxgbda",
+   "name": "Jacques Sainte-Marie",
+   "aliases": [],
+   "dblp": [
+    "00/6130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-schoenauer-dblpghxfcdf",
+   "name": "Marc Schoenauer",
+   "aliases": [],
+   "dblp": [
+    "67/5235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michele-sebag-dblpsxmichelesebag",
+   "name": "Michèle Sebag",
+   "aliases": [],
+   "dblp": [
+    "s/MicheleSebag"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "aimocc2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Investigating Ground-level Ozone Formation: A Case Study in Taiwan",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-wen-chen-dblpejxidegyg",
+     "as_printed": "Yu-Wen Chen"
+    },
+    {
+     "id": "name:sourav-medya-dblpbhixdacb",
+     "as_printed": "Sourav Medya"
+    },
+    {
+     "id": "name:yi-chun-chen",
+     "as_printed": "Yi-Chun Chen"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Model Discovery in the Sparse Sampling Regime",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gert-jan-both-dblpchixddci",
+     "as_printed": "Gert-Jan Both"
+    },
+    {
+     "id": "name:georges-tod-dblpcjgxaffg",
+     "as_printed": "Georges Tod"
+    },
+    {
+     "id": "name:remy-kusters-dblpbcfxhjii",
+     "as_printed": "Remy Kusters"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Physically-Consistent Generative Adversarial Networks for Coastal Flood Visualization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bjorn-lutjens-dblpccixicda",
+     "as_printed": "Björn Lütjens"
+    },
+    {
+     "id": "name:brandon-leshchinskiy-dblpchgxhbei",
+     "as_printed": "Brandon Leshchinskiy"
+    },
+    {
+     "id": "name:christian-requena-mesa-dblpccjxfdbe",
+     "as_printed": "Christian Requena-Mesa"
+    },
+    {
+     "id": "name:natalia-diaz-rodriguez-dblpbaxjjga",
+     "as_printed": "Natalia Diaz Rodriguez"
+    },
+    {
+     "id": "name:aruna-sankaranarayanan-dblpcgxddje",
+     "as_printed": "Aruna Sankaranarayanan"
+    },
+    {
+     "id": "name:aaron-pina-dblpchgxgfee",
+     "as_printed": "Aaron Piña"
+    },
+    {
+     "id": "name:yarin-gal-dblpghxjahg",
+     "as_printed": "Yarin Gal"
+    },
+    {
+     "id": "name:chedy-raissi-dblphgxbbdc",
+     "as_printed": "Chedy Raissi"
+    },
+    {
+     "id": "name:alexander-lavin-dblpbgdxbiai",
+     "as_printed": "Alexander Lavin"
+    },
+    {
+     "id": "name:dava-newman-dblpbjixfjhb",
+     "as_printed": "Dava Newman"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Coffee break and short paper presentations and discussion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hernan-lira-dblpcbgxbaab",
+     "as_printed": "Hernán Lira"
+    },
+    {
+     "id": "name:bjorn-lutjens-dblpccixicda",
+     "as_printed": "Björn Lütjens"
+    },
+    {
+     "id": "name:mark-veillette-dblpcjcxebdf",
+     "as_printed": "Mark Veillette"
+    },
+    {
+     "id": "name:dava-newman-dblpbjixfjhb",
+     "as_printed": "Dava Newman"
+    },
+    {
+     "id": "name:konstantin-klemmer-dblpbijxadjf",
+     "as_printed": "Konstantin Klemmer"
+    },
+    {
+     "id": "name:sudipan-saha-dblpbcexciaa",
+     "as_printed": "Sudipan Saha"
+    },
+    {
+     "id": "name:matthias-kahl-dblpabxdeic",
+     "as_printed": "Matthias Kahl"
+    },
+    {
+     "id": "name:tianlin-xu-dblpcefxhedj",
+     "as_printed": "Tianlin Xu"
+    },
+    {
+     "id": "name:xiaoxiang-zhu-dblpdfxijfe",
+     "as_printed": "Xiaoxiang Zhu"
+    },
+    {
+     "id": "name:hiske-overweg-dblpcebxfecb",
+     "as_printed": "Hiske Overweg"
+    },
+    {
+     "id": "name:ioannis-n-athanasiadis-dblpggxhhf",
+     "as_printed": "Ioannis N. Athanasiadis"
+    },
+    {
+     "id": "name:nayat-sanchez-pi-dblpfhxbdfd",
+     "as_printed": "Nayat Sánchez-Pi"
+    },
+    {
+     "id": "name:luis-marti",
+     "as_printed": "Luis Martí"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Feature Importance in a Deep Learning Climate Emulator",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-xu-dblpdcxbcbdyca",
+     "as_printed": "Wei Xu"
+    },
+    {
+     "id": "name:yihui-ren-dblpbfdxbjbd",
+     "as_printed": "Yihui Ren"
+    },
+    {
+     "id": "name:ji-hwan-park-dblpffxfjff",
+     "as_printed": "Ji Hwan Park"
+    },
+    {
+     "id": "name:shinjae-yoo-dblpgjxbagc",
+     "as_printed": "Shinjae Yoo"
+    },
+    {
+     "id": "name:balasubramanya-t-nadiga-dblpcfxjgac",
+     "as_printed": "Balasubramanya T. Nadiga"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Assessing Physics Informed Neural Networks in Ocean Modelling and Climate Change Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:taco-de-wolff-dblpcfixdadb",
+     "as_printed": "Taco de Wolff"
+    },
+    {
+     "id": "name:hugo-carrillo-lincopi-dblpdcexggah",
+     "as_printed": "Hugo Carrillo Lincopi"
+    },
+    {
+     "id": "name:luis-marti",
+     "as_printed": "Luis Martí"
+    },
+    {
+     "id": "name:nayat-sanchez-pi-dblpfhxbdfd",
+     "as_printed": "Nayat Sánchez-Pi"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Deep Embedded Clustering for BioAcoustic Clustering of Marine Mammal Vocalization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ali-jahangirnezhad",
+     "as_printed": "Ali Jahangirnezhad"
+    },
+    {
+     "id": "name:afra-mashhadi-dblphbxhibf",
+     "as_printed": "Afra Mashhadi"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aimocc2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jacques-sainte-marie-dblpaaxgbda",
+     "as_printed": "Jacques Sainte-Marie"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniele-iudicone-dblpddexehgc",
+     "as_printed": "Daniele Iudicone"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michele-sebag-dblpsxmichelesebag",
+     "as_printed": "Michèle Sebag"
+    },
+    {
+     "id": "name:marc-schoenauer-dblpghxfcdf",
+     "as_printed": "Marc Schoenauer"
+    }
+   ]
+  },
+  {
+   "id": "aimocc2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aimocc2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:luis-marti",
+     "as_printed": "Luis Martí",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nayat-sanchez-pi-dblpfhxbdfd",
+     "as_printed": "Nayat Sánchez-Pi",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

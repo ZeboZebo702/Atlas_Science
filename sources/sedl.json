@@ -1,0 +1,684 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sedl",
+  "short": "SEDL",
+  "name": "Science and Engineering of Deep Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICLR_atlas",
+  "site": "https://atlas-science.github.io/ICLR_atlas/sedl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "May 3-7, 2021",
+   "place": "online",
+   "web": "https://iclr.cc/virtual/2021/workshop/2128",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:adina-williams-dblpbjjxcbae",
+   "name": "Adina Williams",
+   "aliases": [],
+   "dblp": [
+    "199/2104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adyasha-maharana-dblpcaexgjgc",
+   "name": "Adyasha Maharana",
+   "aliases": [],
+   "dblp": [
+    "204/6962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-hanna-dblpcffxeiag",
+   "name": "Alex Hanna",
+   "aliases": [],
+   "dblp": [
+    "255/4806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inioluwa-raji-dblpccixhjbj",
+   "name": "Inioluwa Raji",
+   "aliases": [],
+   "dblp": [
+    "228/7919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joelle-pineau-dblppxjoellepineau",
+   "name": "Joelle Pineau",
+   "aliases": [],
+   "dblp": [
+    "p/JoellePineau"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pushmeet-kohli-dblpjexcei",
+   "name": "Pushmeet Kohli",
+   "aliases": [],
+   "dblp": [
+    "94/248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-feder-cooper-dblpcgaxafbe",
+   "name": "A. Feder Cooper",
+   "aliases": [],
+   "dblp": [
+    "260/0514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emily-denton-dblpbbhxecce",
+   "name": "Emily Denton",
+   "aliases": [],
+   "dblp": [
+    "117/4224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harshay-shah-dblpcbbxhjef",
+   "name": "Harshay Shah",
+   "aliases": [],
+   "dblp": [
+    "211/7945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jessica-forde-dblpcdjxiejg",
+   "name": "Jessica Forde",
+   "aliases": [],
+   "dblp": [
+    "239/8496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michela-paganini-dblpcbaxcgaj",
+   "name": "Michela Paganini",
+   "aliases": [],
+   "dblp": [
+    "210/2609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nafissa-yakubova-dblpcdaxeegh",
+   "name": "Nafissa Yakubova",
+   "aliases": [],
+   "dblp": [
+    "230/4467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:praneeth-netrapalli-dblpfexihhf",
+   "name": "Praneeth Netrapalli",
+   "aliases": [],
+   "dblp": [
+    "54/8775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prateek-jain-dblpdcxegfyc",
+   "name": "Prateek Jain",
+   "aliases": [],
+   "dblp": [
+    "32/465-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vicente-ordonez-dblphexhfie",
+   "name": "Vicente Ordonez",
+   "aliases": [],
+   "dblp": [
+    "74/7584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adriana-romero-soriano-dblpcdfxfiif",
+   "name": "Adriana Romero-Soriano",
+   "aliases": [],
+   "dblp": [
+    "235/5885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:caglar-gulcehre-dblpbcfxcbdc",
+   "name": "Caglar Gulcehre",
+   "aliases": [],
+   "dblp": [
+    "125/2132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danielle-belgrave-dblpcbdxbgih",
+   "name": "Danielle Belgrave",
+   "aliases": [],
+   "dblp": [
+    "213/1687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emily-dinan-dblpcbdxhjch",
+   "name": "Emily Dinan",
+   "aliases": [],
+   "dblp": [
+    "213/7927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-frankle-dblpbgjxjhhg",
+   "name": "Jonathan Frankle",
+   "aliases": [],
+   "dblp": [
+    "169/9776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lenka-zdeborova-dblpchxgage",
+   "name": "Lenka Zdeborova",
+   "aliases": [],
+   "dblp": [
+    "27/6064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:levent-sagun-dblpbffxjigg",
+   "name": "Levent Sagun",
+   "aliases": [],
+   "dblp": [
+    "155/9866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:meredith-broussard",
+   "name": "Meredith Broussard",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:negar-rostamzadeh-dblpbcgxajic",
+   "name": "Negar Rostamzadeh",
+   "aliases": [],
+   "dblp": [
+    "126/0982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-j-bell-dblpcjaxhhbf",
+   "name": "Samuel J Bell",
+   "aliases": [],
+   "dblp": [
+    "290/7715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samy-bengio-dblpbxsamybengio",
+   "name": "Samy Bengio",
+   "aliases": [],
+   "dblp": [
+    "b/SamyBengio"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sandra-wachter-dblpcajxjici",
+   "name": "Sandra Wachter",
+   "aliases": [],
+   "dblp": [
+    "209/9828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shakir-mohamed-dblpadxgagd",
+   "name": "Shakir Mohamed",
+   "aliases": [],
+   "dblp": [
+    "03/6063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:silvia-chiappa-dblpegxhaaa",
+   "name": "Silvia Chiappa",
+   "aliases": [],
+   "dblp": [
+    "46/7000"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-sarao-mannelli-dblpcdcxdded",
+   "name": "Stefano Sarao Mannelli",
+   "aliases": [],
+   "dblp": [
+    "232/3343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sedl2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Model Selection's Disparate Impact in Real-World Deep Learning Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jessica-forde-dblpcdjxiejg",
+     "as_printed": "Jessica Forde"
+    },
+    {
+     "id": "name:a-feder-cooper-dblpcgaxafbe",
+     "as_printed": "A. Feder Cooper"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Do Input Gradients Highlight Discriminative Features?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:harshay-shah-dblpcbbxhjef",
+     "as_printed": "Harshay Shah"
+    },
+    {
+     "id": "name:prateek-jain-dblpdcxegfyc",
+     "as_printed": "Prateek Jain"
+    },
+    {
+     "id": "name:praneeth-netrapalli-dblpfexihhf",
+     "as_printed": "Praneeth Netrapalli"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Mini-Panel: Working towards DL as a methodological tool",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adyasha-maharana-dblpcaexgjgc",
+     "as_printed": "Adyasha Maharana"
+    },
+    {
+     "id": "name:pushmeet-kohli-dblpjexcei",
+     "as_printed": "Pushmeet Kohli"
+    },
+    {
+     "id": "name:joelle-pineau-dblppxjoellepineau",
+     "as_printed": "Joelle Pineau"
+    },
+    {
+     "id": "name:nafissa-yakubova-dblpcdaxeegh",
+     "as_printed": "Nafissa Yakubova"
+    },
+    {
+     "id": "name:michela-paganini-dblpcbaxcgaj",
+     "as_printed": "Michela Paganini"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Mini-Panel: Social impact of ML research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:inioluwa-raji-dblpccixhjbj",
+     "as_printed": "Inioluwa Raji"
+    },
+    {
+     "id": "name:adina-williams-dblpbjjxcbae",
+     "as_printed": "Adina Williams"
+    },
+    {
+     "id": "name:alex-hanna-dblpcffxeiag",
+     "as_printed": "Alex Hanna"
+    },
+    {
+     "id": "name:vicente-ordonez-dblphexhfie",
+     "as_printed": "Vicente Ordonez"
+    },
+    {
+     "id": "name:emily-denton-dblpbbhxecce",
+     "as_printed": "Emily Denton"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sedl2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Ideas for machine learning from psychology's reproducibility crisis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:samuel-j-bell-dblpcjaxhhbf",
+     "as_printed": "Samuel J Bell"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:adyasha-maharana-dblpcaexgjgc",
+     "as_printed": "Adyasha Maharana"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pushmeet-kohli-dblpjexcei",
+     "as_printed": "Pushmeet Kohli"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:joelle-pineau-dblppxjoellepineau",
+     "as_printed": "Joelle Pineau"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "S2: Deb Raji",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:inioluwa-raji-dblpccixhjbj",
+     "as_printed": "Inioluwa Raji"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:adina-williams-dblpbjjxcbae",
+     "as_printed": "Adina Williams"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alex-hanna-dblpcffxeiag",
+     "as_printed": "Alex Hanna"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Values in science and engineering of ML research",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danielle-belgrave-dblpcbdxbgih",
+     "as_printed": "Danielle Belgrave"
+    },
+    {
+     "id": "name:meredith-broussard",
+     "as_printed": "Meredith Broussard"
+    },
+    {
+     "id": "name:silvia-chiappa-dblpegxhaaa",
+     "as_printed": "Silvia Chiappa"
+    },
+    {
+     "id": "name:jonathan-frankle-dblpbgjxjhhg",
+     "as_printed": "Jonathan Frankle"
+    },
+    {
+     "id": "name:sandra-wachter-dblpcajxjici",
+     "as_printed": "Sandra Wachter"
+    },
+    {
+     "id": "name:shakir-mohamed-dblpadxgagd",
+     "as_printed": "Shakir Mohamed"
+    },
+    {
+     "id": "name:emily-dinan-dblpcbdxhjch",
+     "as_printed": "Emily Dinan"
+    }
+   ]
+  },
+  {
+   "id": "sedl2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sedl2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:levent-sagun-dblpbffxjigg",
+     "as_printed": "Levent Sagun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:caglar-gulcehre-dblpbcfxcbdc",
+     "as_printed": "Caglar Gulcehre",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adriana-romero-soriano-dblpcdfxfiif",
+     "as_printed": "Adriana Romero-Soriano",
+     "role": "organizer"
+    },
+    {
+     "id": "name:negar-rostamzadeh-dblpbcgxajic",
+     "as_printed": "Negar Rostamzadeh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefano-sarao-mannelli-dblpcdcxdded",
+     "as_printed": "Stefano Sarao Mannelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lenka-zdeborova-dblpchxgage",
+     "as_printed": "Lenka Zdeborova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:samy-bengio-dblpbxsamybengio",
+     "as_printed": "Samy Bengio",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

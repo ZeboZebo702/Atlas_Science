@@ -406,8 +406,8 @@ def arrange(bodies, frame=1.6, starts=40):
     # how far from its place a body starts to look for a better one
     reach = [float(max(np.ptp(M[:, 0]), np.ptp(M[:, 1]))) / 2 if bodies[b].get("far") else 3 for b in names]
 
-    def cost(z, free=1.0):
-        Z = z.reshape(-1, n, 3) * free
+    def cost(z, I=I, J=J):
+        Z = z.reshape(-1, n, 3)
         a = (Z[..., 2] * turns)[:, own]
         X = (M + Z[..., :2])[:, own, 0] + D[:, 0] * np.cos(a) - D[:, 1] * np.sin(a)
         Y = (M + Z[..., :2])[:, own, 1] + D[:, 0] * np.sin(a) + D[:, 1] * np.cos(a)
@@ -425,9 +425,20 @@ def arrange(bodies, frame=1.6, starts=40):
         return z.ravel()
     z = None
     if new.any() and not new.all():
-        only = new[None, :, None].astype(float)
-        best = min((least(lambda z: cost(z, only), start(s), 150) for s in range(starts)), key=lambda m: m.fun)
-        z = least(lambda z: cost(z, only), best.x, 1500).x.reshape(n, 3) * only[0]
+        # (only the numbers of the bodies that move, and only the pairs of circles whose distance can change: with NeurIPS,
+        # ICLR, CVPR and their workshops the search took more than ten minutes, now less than one)
+        some = np.repeat(new, 3)
+        touched = new[own[I]] | new[own[J]]
+
+        def part(y):
+            y = np.atleast_2d(y)
+            z = np.zeros((len(y), 3 * n))
+            z[:, some] = y
+            return cost(z, I[touched], J[touched])
+        best = min((least(part, start(s)[some], 150) for s in range(starts)), key=lambda m: m.fun)
+        z = np.zeros(3 * n)
+        z[some] = least(part, best.x, 1500).x
+        z = z.reshape(n, 3)
         a = (z[:, 2] * turns)[own]
         X = (M + z[:, :2])[own, 0] + D[:, 0] * np.cos(a) - D[:, 1] * np.sin(a)
         Y = (M + z[:, :2])[own, 1] + D[:, 0] * np.sin(a) + D[:, 1] * np.cos(a)

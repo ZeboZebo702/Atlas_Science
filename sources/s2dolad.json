@@ -1,0 +1,785 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "s2dolad",
+  "short": "S2D-OLAD",
+  "name": "From Shallow to Deep: Overcoming Limited and Adverse Data",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICLR_atlas",
+  "site": "https://atlas-science.github.io/ICLR_atlas/s2dolad/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "May 3-7, 2021",
+   "place": "online",
+   "web": "https://iclr.cc/virtual/2021/workshop/2139",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ankur-mallick-dblpbiaxcgdg",
+   "name": "Ankur Mallick",
+   "aliases": [],
+   "dblp": [
+    "180/2636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhavya-kailkhura-dblpbdcxijdi",
+   "name": "Bhavya Kailkhura",
+   "aliases": [],
+   "dblp": [
+    "132/8938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaitanya-devaguptapu-dblpcebxhahb",
+   "name": "Chaitanya Devaguptapu",
+   "aliases": [],
+   "dblp": [
+    "241/7071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaitanya-dwivedi-dblpcdfxbgcg",
+   "name": "Chaitanya Dwivedi",
+   "aliases": [],
+   "dblp": [
+    "235/1626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:devansh-agarwal-dblpcghxdjjh",
+   "name": "Devansh Agarwal",
+   "aliases": [],
+   "dblp": [
+    "267/3997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ganesh-ramakrishnan-dblprxganeshramakrishnan",
+   "name": "Ganesh Ramakrishnan",
+   "aliases": [],
+   "dblp": [
+    "r/GaneshRamakrishnan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaurav-mittal-dblpjixgceg",
+   "name": "Gaurav Mittal",
+   "aliases": [],
+   "dblp": [
+    "98/6246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gauri-joshi-dblpbbjxdihc",
+   "name": "Gauri Joshi",
+   "aliases": [],
+   "dblp": [
+    "119/3872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:goutham-ramakrishnan-dblpcdexhjfd",
+   "name": "Goutham Ramakrishnan",
+   "aliases": [],
+   "dblp": [
+    "234/7953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeff-a-bilmes-dblpbxjeffabilmes",
+   "name": "Jeff A. Bilmes",
+   "aliases": [],
+   "dblp": [
+    "b/JeffABilmes"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pulkit-gopalani-dblpdahxicjf",
+   "name": "Pulkit Gopalani",
+   "aliases": [],
+   "dblp": [
+    "307/8295"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rishabh-k-iyer-dblpdhxbafee",
+   "name": "Rishabh K. Iyer",
+   "aliases": [],
+   "dblp": [
+    "37/10544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddhant-garg-dblpicxiegh",
+   "name": "Siddhant Garg",
+   "aliases": [],
+   "dblp": [
+    "82/8467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suraj-kothawade-dblpccaxdijg",
+   "name": "Suraj Kothawade",
+   "aliases": [],
+   "dblp": [
+    "220/3896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-yong-jin-han-dblpcibxiiah",
+   "name": "Thomas Yong-Jin Han",
+   "aliases": [],
+   "dblp": [
+    "281/8807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:varun-thumbe-dblpcfhxhdhj",
+   "name": "Varun Thumbe",
+   "aliases": [],
+   "dblp": [
+    "257/7379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vineeth-n-balasubramanian-dblpiixegjb",
+   "name": "Vineeth N. Balasubramanian",
+   "aliases": [],
+   "dblp": [
+    "88/4691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vishal-kaushal-dblpbhbxdfgi",
+   "name": "Vishal Kaushal",
+   "aliases": [],
+   "dblp": [
+    "171/3568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-hanna-dblpcffxeiag",
+   "name": "Alex Hanna",
+   "aliases": [],
+   "dblp": [
+    "255/4806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bartosz-krawczyk-dblpcgxbbahh",
+   "name": "Bartosz Krawczyk",
+   "aliases": [],
+   "dblp": [
+    "26/11077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bharath-hariharan-dblpafxiebc",
+   "name": "Bharath Hariharan",
+   "aliases": [],
+   "dblp": [
+    "05/8412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chia-yi-hsu-dblpcchxcbfe",
+   "name": "Chia-Yi Hsu",
+   "aliases": [],
+   "dblp": [
+    "227/2154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:colin-bellinger-dblpecxjehh",
+   "name": "Colin Bellinger",
+   "aliases": [],
+   "dblp": [
+    "42/9477"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-j-wu-dblpchfxdhbd",
+   "name": "Daniel J Wu",
+   "aliases": [],
+   "dblp": [
+    "275/3713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dipam-paul-dblpchdxhjdh",
+   "name": "Dipam Paul",
+   "aliases": [],
+   "dblp": [
+    "273/7937"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:huck-yang-dblpcdaxeabc",
+   "name": "Huck Yang",
+   "aliases": [],
+   "dblp": [
+    "230/4012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hugo-larochelle-dblpigxdigc",
+   "name": "Hugo Larochelle",
+   "aliases": [],
+   "dblp": [
+    "86/3862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-thomas",
+   "name": "Mark Thomas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:muhammad-al-digeil-dblpdixhega",
+   "name": "Muhammad Al-Digeil",
+   "aliases": [],
+   "dblp": [
+    "38/7460"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathalie-japkowicz-dblpjxnjapkowicz",
+   "name": "Nathalie Japkowicz",
+   "aliases": [],
+   "dblp": [
+    "j/NJapkowicz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nimrah-shakeel",
+   "name": "Nimrah Shakeel",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nitesh-chawla-dblpcxniteshvchawla",
+   "name": "Nitesh Chawla",
+   "aliases": [],
+   "dblp": [
+    "c/NiteshVChawla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roberto-corizzo-dblpbejxjbjf",
+   "name": "Roberto Corizzo",
+   "aliases": [],
+   "dblp": [
+    "149/9195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vincent-dumoulin-dblpbddxigag",
+   "name": "Vincent Dumoulin",
+   "aliases": [],
+   "dblp": [
+    "133/8606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhichun-huang-dblpcehxgabg",
+   "name": "Zhichun Huang",
+   "aliases": [],
+   "dblp": [
+    "247/6016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "s2dolad2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "On Adversarial Robustness: A Neural Architecture Search perspective",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chaitanya-devaguptapu-dblpcebxhahb",
+     "as_printed": "Chaitanya Devaguptapu"
+    },
+    {
+     "id": "name:devansh-agarwal-dblpcghxdjjh",
+     "as_printed": "Devansh Agarwal"
+    },
+    {
+     "id": "name:gaurav-mittal-dblpjixgceg",
+     "as_printed": "Gaurav Mittal"
+    },
+    {
+     "id": "name:pulkit-gopalani-dblpdahxicjf",
+     "as_printed": "Pulkit Gopalani"
+    },
+    {
+     "id": "name:vineeth-n-balasubramanian-dblpiixegjb",
+     "as_printed": "Vineeth N. Balasubramanian"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Submodular Mutual Information for Targeted Data Subset Selection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:suraj-kothawade-dblpccaxdijg",
+     "as_printed": "Suraj Kothawade"
+    },
+    {
+     "id": "name:vishal-kaushal-dblpbhbxdfgi",
+     "as_printed": "Vishal Kaushal"
+    },
+    {
+     "id": "name:ganesh-ramakrishnan-dblprxganeshramakrishnan",
+     "as_printed": "Ganesh Ramakrishnan"
+    },
+    {
+     "id": "name:jeff-a-bilmes-dblpbxjeffabilmes",
+     "as_printed": "Jeff A. Bilmes"
+    },
+    {
+     "id": "name:rishabh-k-iyer-dblpdhxbafee",
+     "as_printed": "Rishabh K. Iyer"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Deep Kernels with Probabilistic Embeddings for Small-Data Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ankur-mallick-dblpbiaxcgdg",
+     "as_printed": "Ankur Mallick"
+    },
+    {
+     "id": "name:chaitanya-dwivedi-dblpcdfxbgcg",
+     "as_printed": "Chaitanya Dwivedi"
+    },
+    {
+     "id": "name:bhavya-kailkhura-dblpbdcxijdi",
+     "as_printed": "Bhavya Kailkhura"
+    },
+    {
+     "id": "name:gauri-joshi-dblpbbjxdihc",
+     "as_printed": "Gauri Joshi"
+    },
+    {
+     "id": "name:thomas-yong-jin-han-dblpcibxiiah",
+     "as_printed": "Thomas Yong-Jin Han"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Towards Robustness to Label Noise in Text Classification via Noise Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddhant-garg-dblpicxiegh",
+     "as_printed": "Siddhant Garg"
+    },
+    {
+     "id": "name:goutham-ramakrishnan-dblpcdexhjfd",
+     "as_printed": "Goutham Ramakrishnan"
+    },
+    {
+     "id": "name:varun-thumbe-dblpcfhxhdhj",
+     "as_printed": "Varun Thumbe"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "s2dolad2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Google Brain Montréal, Adjunct Professor at Université de Montréal and a Canada CIFAR Chair",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hugo-larochelle-dblpigxdigc",
+     "as_printed": "Hugo Larochelle"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Voice2Series: Reprogramming Acoustic Models for Time Series Classification",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:huck-yang-dblpcdaxeabc",
+     "as_printed": "Huck Yang"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Density Approximation in Deep Generative Models with Kernel Transfer Operators",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zhichun-huang-dblpcehxgabg",
+     "as_printed": "Zhichun Huang"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Adversarial Data Augmentation Improves Unsupervised Machine Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chia-yi-hsu-dblpcchxcbfe",
+     "as_printed": "Chia-Yi Hsu"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Data-Efficient Training of Autoencoders for Mildly Non-Linear Problems",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:muhammad-al-digeil-dblpdixhega",
+     "as_printed": "Muhammad Al-Digeil"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Min-Entropy Sampling Might Lead to Better Generalization in Deep Text Classification",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nimrah-shakeel",
+     "as_printed": "Nimrah Shakeel"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Frank M. Freimann Professor of Computer Science & Engineering and Director of Lucy Family Institute for Data and Society at the University of Notre Dame",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nitesh-chawla-dblpcxniteshvchawla",
+     "as_printed": "Nitesh Chawla"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bharath-hariharan-dblpafxiebc",
+     "as_printed": "Bharath Hariharan"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Leveraging Unlabelled Data through Semi-supervised Learning to Improve the Performance of a Marine Mammal Classification System",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mark-thomas",
+     "as_printed": "Mark Thomas"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Continuous Weight Balancing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-j-wu-dblpchfxdhbd",
+     "as_printed": "Daniel J Wu"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Boosting Classification Accuracy of Fertile Sperm Cell Images leveraging cDCGAN",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dipam-paul-dblpchdxhjdh",
+     "as_printed": "Dipam Paul"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "DeepSMOTE: Deep Learning for Imbalanced Data",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bartosz-krawczyk-dblpcgxbbahh",
+     "as_printed": "Bartosz Krawczyk"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Senior Research Scientist on the Ethical AI team at Google",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alex-hanna-dblpcffxeiag",
+     "as_printed": "Alex Hanna"
+    }
+   ]
+  },
+  {
+   "id": "s2dolad2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "s2dolad2021:019",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:colin-bellinger-dblpecxjehh",
+     "as_printed": "Colin Bellinger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roberto-corizzo-dblpbejxjbjf",
+     "as_printed": "Roberto Corizzo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vincent-dumoulin-dblpbddxigag",
+     "as_printed": "Vincent Dumoulin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nathalie-japkowicz-dblpjxnjapkowicz",
+     "as_printed": "Nathalie Japkowicz",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

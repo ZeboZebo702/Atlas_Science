@@ -188,7 +188,7 @@ def assign_people(items, decisions):
     return names, keys_of, how, ambiguous
 
 
-BIG = 20000   # a group bigger than this is laid out by igraph (networkx would need hours for 40,000 circles)
+BIG = 10000   # a group bigger than this is laid out by igraph (networkx: 12 minutes for 10,000 circles, hours for 40,000)
 
 
 def big_layout(sub):
