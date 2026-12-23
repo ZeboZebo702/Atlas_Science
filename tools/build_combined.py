@@ -377,7 +377,7 @@ def petal_size(own_r, ws_r):
     return math.sqrt(OVAL * own_r * own_r + sum((r + 60) ** 2 * s for r, s in ws_r) / FILL)
 
 
-def seat_workshops(h, placed, hosts, stay, seated):
+def seat_workshops(h, placed, hosts, stay, seated, nudge=False):
     """Places for the workshops of one crowded host galaxy h (those held with it only; the ones held with several
     conferences have their places already, in `seated`, like the workshops of the hosts done before).
 
@@ -385,6 +385,7 @@ def seat_workshops(h, placed, hosts, stay, seated):
     2. A workshop held with h only some of its years (share below PART) sticks out of the edge by the share of the
        others, on the side where it has most room.
     3. The others are spread evenly inside, over the ring round the people of h (see spread in together.py).
+       With `nudge` the old ones may move a little from their places to make room for a new one.
     None of them covers another one or another conference. Returns {workshop: (x, y)}, or None when there is no room."""
     g = placed[h]
     mine = sorted((w for w in hosts if hosts[w][0] == h and w not in seated and getattr(hosts[w], "also", None) is None),
@@ -404,7 +405,7 @@ def seat_workshops(h, placed, hosts, stay, seated):
         out[w] = (round(x, 1), round(y, 1))
         done.append((*out[w], placed[w]["r"]))
     for w in mine:
-        if w in stay and free(*stay[w], placed[w]["r"], 20, 20 if partly(w) else None) and \
+        if w in stay and (partly(w) or not nudge) and free(*stay[w], placed[w]["r"], 20, 20 if partly(w) else None) and \
                 (partly(w) or off_edge(g, *stay[w]) <= 5 - placed[w]["r"]):
             put(w, *stay[w])
     # points along the edge, with the direction straight out
@@ -440,7 +441,7 @@ def seat_workshops(h, placed, hosts, stay, seated):
         # the middle for the people of h: as big as in their own layout, a little less when there is no room
         full = math.sqrt(OVAL * g["own"] ** 2 / (g["r"] ** 2 * wide))
         for f in (1.0, 0.94, 0.88, 0.82, 0.76):
-            found = spread(g, rest, done, min(MIDDLE, full) * f)
+            found = spread(g, rest, done, min(MIDDLE, full) * f, begin=stay if nudge else None)
             if found:
                 return {**out, **found}
         return None
@@ -610,7 +611,9 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
             seats = dict(shops)
             for h in sorted(group & many, key=lambda h: (-tops[h]["r"], h)):
                 spots = seat_workshops(h, local, hosts, stay, seats)
-                if spots is None and stay:              # no room between the old ones: all of them get new places
+                if spots is None and stay:              # no room between the old ones: they make a little room
+                    spots = seat_workshops(h, local, hosts, stay, seats, nudge=True)
+                if spots is None and stay:              # still none: all of them get new places
                     spots = seat_workshops(h, local, hosts, {}, seats)
                 if spots is None:
                     crowd[h] = True
@@ -1095,6 +1098,8 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
     people, so they need no stored layout and stay the same from build to build.
     Returns {person: [[conference, x, y], ...]}."""
     gal = {g["c"]: g for g in galaxies}
+    living = collections.Counter(home.values())
+    guests = collections.defaultdict(list)        # a galaxy of a few guests, where at most one person lives -> the guests: they stand on a ring
     inner = collections.defaultdict(list)         # galaxy -> workshop galaxies inside it
     for g in galaxies:
         for h in hosts_in(g):
@@ -1108,12 +1113,22 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
         it = items[k]
         for a in it["uniq"]:
             near[a][it["c"]].update(b for b in it["uniq"] if b != a)
+    for p in sorted(people):
+        for c in set(near[p]) - {home[p]}:
+            if living[c] <= 1:
+                guests[c].append(p)
+    guests = {c: ps for c, ps in guests.items() if len(ps) <= 12}
     out = {}
     for p in sorted(people):
         confs = sorted(set(near[p]) - {home[p]})
         for c in confs:
             g = gal.get(c)
             if not g:
+                continue
+            if c in guests:     # next to one another they would lie on top of each other
+                a = 2 * math.pi * guests[c].index(p) / len(guests[c])
+                rim = 0.62 * edge(g, math.cos(a), math.sin(a))
+                out.setdefault(p, []).append([c, round(g["x"] + rim * math.cos(a), 1), round(g["y"] + rim * math.sin(a), 1)])
                 continue
             h = int(hashlib.md5(f"{p}/{c}".encode()).hexdigest()[:8], 16)
             mates = [pos[q] for q in sorted(near[p][c]) if home[q] == c]
