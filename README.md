@@ -43,6 +43,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | IWQoS: IEEE/ACM International Symposium on Quality of Service (International Workshop on Quality of Service until 2012; 1997-2026) | [site](https://atlas-science.github.io/IWQoS_atlas/) · [repository](https://github.com/ATLAS-science/IWQoS_atlas) |
 | 2 workshops held only with IWQoS: [GCNI](https://atlas-science.github.io/IWQoS_atlas/gcni/) and [QSP-AI-MetaTwin](https://atlas-science.github.io/IWQoS_atlas/qspai/) (2026) | [repository](https://github.com/ATLAS-science/IWQoS_atlas) (a folder for each) |
 | A workshop held with IWQoS and also elsewhere: [ELASTICNETS](https://atlas-science.github.io/ELASTICNETS_atlas/) | [repository](https://github.com/ATLAS-science/ELASTICNETS_atlas) |
+| ChipletNet: NSF workshop on chiplet networks (the first one: June 2027, with FCRC 2027) | [site](https://atlas-science.github.io/ChipletNet_atlas/) · [repository](https://github.com/ATLAS-science/ChipletNet_atlas) |
 
 ## What you see
 
