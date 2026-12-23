@@ -1,0 +1,2273 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "haet",
+  "short": "HAET",
+  "name": "Hardware-Aware Efficient Training of Deep Learning Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/haet/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "May 3-7, 2021",
+   "place": "online",
+   "web": "https://iclr.cc/virtual/2021/workshop/2136",
+   "programme": true,
+   "host": "iclr"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "July 17-23, 2022",
+   "place": "Baltimore, MD, USA",
+   "web": "https://icml.cc/virtual/2022/workshop/13462",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alec-lu-dblpcedxbbeh",
+   "name": "Alec Lu",
+   "aliases": [],
+   "dblp": [
+    "243/1147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geng-yuan-dblpcafxdaah",
+   "name": "Geng Yuan",
+   "aliases": [],
+   "dblp": [
+    "205/3007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minghai-qin-dblphgxbahji",
+   "name": "Minghai Qin",
+   "aliases": [],
+   "dblp": [
+    "76/10798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sung-en-chang-dblpcadxeegi",
+   "name": "Sung-En Chang",
+   "aliases": [],
+   "dblp": [
+    "203/4468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaolong-ma-dblpehxfhbe",
+   "name": "Xiaolong Ma",
+   "aliases": [],
+   "dblp": [
+    "47/5714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanyu-li-dblpbjexfibi",
+   "name": "Yanyu Li",
+   "aliases": [],
+   "dblp": [
+    "194/5818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanyue-xie-dblpchgxbhfi",
+   "name": "Yanyue Xie",
+   "aliases": [],
+   "dblp": [
+    "276/1758"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanzhi-wang-dblpefxhhdhyb",
+   "name": "Yanzhi Wang",
+   "aliases": [],
+   "dblp": [
+    "45/7737-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yvon-savaria-dblpsxyvonsavaria",
+   "name": "Yvon Savaria",
+   "aliases": [],
+   "dblp": [
+    "s/YvonSavaria"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenman-fang-dblpeexbaadc",
+   "name": "Zhenman Fang",
+   "aliases": [],
+   "dblp": [
+    "44/10032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vahid-partovi-nia-dblpbhixajbc",
+   "name": "Vahid Partovi Nia",
+   "aliases": [],
+   "dblp": [
+    "178/0912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-gripon-dblpgexdafi",
+   "name": "Vincent Gripon",
+   "aliases": [],
+   "dblp": [
+    "64/3058"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhay-gupta-dblpaixedeh",
+   "name": "Abhay Gupta",
+   "aliases": [],
+   "dblp": [
+    "08/4347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-hoffman-dblpchgxbhjf",
+   "name": "Alexander Hoffman",
+   "aliases": [],
+   "dblp": [
+    "276/1795"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandros-koliousis-dblpifxejad",
+   "name": "Alexandros Koliousis",
+   "aliases": [],
+   "dblp": [
+    "85/4903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alireza-ghaffari-dblpcaexfhdi",
+   "name": "Alireza Ghaffari",
+   "aliases": [],
+   "dblp": [
+    "204/5738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anastasia-dietrich-dblpcjexihhb",
+   "name": "Anastasia Dietrich",
+   "aliases": [],
+   "dblp": [
+    "294/8771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anshul-samar-dblpccaxdbde",
+   "name": "Anshul Samar",
+   "aliases": [],
+   "dblp": [
+    "220/3134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-sarah-dblphgxbaeie",
+   "name": "Anthony Sarah",
+   "aliases": [],
+   "dblp": [
+    "76/10484"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atri-rudra-dblpaexejia",
+   "name": "Atri Rudra",
+   "aliases": [],
+   "dblp": [
+    "04/4980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bac-nguyen-dblpbjaxeieh",
+   "name": "Bac Nguyen",
+   "aliases": [],
+   "dblp": [
+    "190/4847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bin-cui-dblpffxfadb",
+   "name": "Bin Cui",
+   "aliases": [],
+   "dblp": [
+    "55/5031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-kyeong-kim-dblpbcaxijfb",
+   "name": "Bo-Kyeong Kim",
+   "aliases": [],
+   "dblp": [
+    "120/8951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brett-meyer-dblpbgxfagj",
+   "name": "Brett Meyer",
+   "aliases": [],
+   "dblp": [
+    "16/5069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:canal-li-dblpdcdxeedb",
+   "name": "Canal Li",
+   "aliases": [],
+   "dblp": [
+    "323/4431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlo-luschi-dblphcxbagcb",
+   "name": "Carlo Luschi",
+   "aliases": [],
+   "dblp": [
+    "72/10621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-de-sa-dblpbfexgddg",
+   "name": "Christopher De Sa",
+   "aliases": [],
+   "dblp": [
+    "154/6336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-re-dblprxchristopherre",
+   "name": "Christopher Re",
+   "aliases": [],
+   "dblp": [
+    "r/ChristopherRe"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-justus-dblpcdaxibba",
+   "name": "Daniel Justus",
+   "aliases": [],
+   "dblp": [
+    "230/8110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-y-fu-dblpcbixfhci",
+   "name": "Daniel Y Fu",
+   "aliases": [],
+   "dblp": [
+    "218/5728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danilo-vucetic-dblpdbjxgjce",
+   "name": "Danilo Vucetic",
+   "aliases": [],
+   "dblp": [
+    "319/6924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-bertrand-dblpchjxdeaa",
+   "name": "David Bertrand",
+   "aliases": [],
+   "dblp": [
+    "279/3400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-rolnick-dblpdhxbahbi",
+   "name": "David Rolnick",
+   "aliases": [],
+   "dblp": [
+    "37/10718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-bacciu-dblpahxggcg",
+   "name": "Davide Bacciu",
+   "aliases": [],
+   "dblp": [
+    "07/6626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dennis-decoste-dblpgaxdieg",
+   "name": "Dennis DeCoste",
+   "aliases": [],
+   "dblp": [
+    "60/3846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:devin-kwok-dblpdacxaddc",
+   "name": "Devin Kwok",
+   "aliases": [],
+   "dblp": [
+    "302/0332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diana-marculescu-dblpfjxchbf",
+   "name": "Diana Marculescu",
+   "aliases": [],
+   "dblp": [
+    "59/2715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:douglas-orr-dblpddxifdf",
+   "name": "Douglas Orr",
+   "aliases": [],
+   "dblp": [
+    "33/8535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ehsan-saboori-dblpgbxdbcd",
+   "name": "Ehsan Saboori",
+   "aliases": [],
+   "dblp": [
+    "61/3123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feng-liang-dblpfexgicb",
+   "name": "Feng Liang",
+   "aliases": [],
+   "dblp": [
+    "54/6821"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-corti-dblpcegxhcbc",
+   "name": "Francesco Corti",
+   "aliases": [],
+   "dblp": [
+    "246/7212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frithjof-gressmann-dblpcaaxabhj",
+   "name": "Frithjof Gressmann",
+   "aliases": [],
+   "dblp": [
+    "200/0179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gintare-karolina-dziugaite-dblpbgdxbhhe",
+   "name": "Gintare Karolina Dziugaite",
+   "aliases": [],
+   "dblp": [
+    "163/1774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:han-sok-suh-dblpchjxidgi",
+   "name": "Han-Sok Suh",
+   "aliases": [],
+   "dblp": [
+    "279/8368"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hancheol-park-dblpbgbxdejf",
+   "name": "Hancheol Park",
+   "aliases": [],
+   "dblp": [
+    "161/3495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hasnain-irshad-bhatti-dblpdcgxbbie",
+   "name": "Hasnain Irshad Bhatti",
+   "aliases": [],
+   "dblp": [
+    "326/1184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heesoo-myeong-dblpbbhxeicd",
+   "name": "Heesoo Myeong",
+   "aliases": [],
+   "dblp": [
+    "117/4823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hugo-tessier-dblpchjxcjei",
+   "name": "Hugo Tessier",
+   "aliases": [],
+   "dblp": [
+    "279/2948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hung-yueh-chiang-dblpcjjxjcaa",
+   "name": "Hung-Yueh Chiang",
+   "aliases": [],
+   "dblp": [
+    "299/9200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:injune-yeo-dblpccexbghc",
+   "name": "Injune Yeo",
+   "aliases": [],
+   "dblp": [
+    "224/1672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-chelombiev-dblpcdgxgcff",
+   "name": "Ivan Chelombiev",
+   "aliases": [],
+   "dblp": [
+    "236/6255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ivan-lazarevich-dblpcfjxbgch",
+   "name": "Ivan Lazarevich",
+   "aliases": [],
+   "dblp": [
+    "259/1627"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jae-sun-seo-dblpgaxcdcb",
+   "name": "Jae-sun Seo",
+   "aliases": [],
+   "dblp": [
+    "60/2321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaekyun-moon-dblphixchee",
+   "name": "Jaekyun Moon",
+   "aliases": [],
+   "dblp": [
+    "78/2744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-j-clark-dblpgaxeecf",
+   "name": "James J. Clark",
+   "aliases": [],
+   "dblp": [
+    "60/4425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-pierre-david-dblpibxbha",
+   "name": "Jean-Pierre David",
+   "aliases": [],
+   "dblp": [
+    "81/170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-meng-dblpbixecca",
+   "name": "Jian Meng",
+   "aliases": [],
+   "dblp": [
+    "18/4220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joel-hestness-dblpgaxdagd",
+   "name": "Joel Hestness",
+   "aliases": [],
+   "dblp": [
+    "60/3063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-liu",
+   "name": "Jun Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jyotishman-saikia-dblpbjixbjgg",
+   "name": "Jyotishman Saikia",
+   "aliases": [],
+   "dblp": [
+    "198/1966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-mauch-dblpbcdxjbib",
+   "name": "Lukas Mauch",
+   "aliases": [],
+   "dblp": [
+    "123/9181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahdi-zolnouri-dblpcgexeidb",
+   "name": "Mahdi Zolnouri",
+   "aliases": [],
+   "dblp": [
+    "264/4831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maryam-zia-dblpddgxfbae",
+   "name": "Maryam Zia",
+   "aliases": [],
+   "dblp": [
+    "336/5104"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathieu-leonardon-dblpcaexfhbe",
+   "name": "Mathieu Léonardon",
+   "aliases": [],
+   "dblp": [
+    "204/5714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthieu-arzel-dblpbgxbdjj",
+   "name": "Matthieu Arzel",
+   "aliases": [],
+   "dblp": [
+    "16/1399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mengshu-sun-dblpbjdxcefh",
+   "name": "Mengshu Sun",
+   "aliases": [],
+   "dblp": [
+    "193/2457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammadhossein-askarihemmat-dblpcegxehig",
+   "name": "MohammadHossein AskariHemmat",
+   "aliases": [],
+   "dblp": [
+    "246/4786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammadreza-tayaranian-dblpdbjxhbai",
+   "name": "Mohammadreza Tayaranian",
+   "aliases": [],
+   "dblp": [
+    "319/7108"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalia-frumkin-dblpcdaxcbgd",
+   "name": "Natalia Frumkin",
+   "aliases": [],
+   "dblp": [
+    "230/2163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-saukh-dblpdhxchcf",
+   "name": "Olga Saukh",
+   "aliases": [],
+   "dblp": [
+    "37/2725"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-mastropietro-dblpbicxbihc",
+   "name": "Olivier Mastropietro",
+   "aliases": [],
+   "dblp": [
+    "182/1872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peiyan-dong-dblpcfexbdcj",
+   "name": "Peiyan Dong",
+   "aliases": [],
+   "dblp": [
+    "254/1329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rahim-entezari-dblpbjdxhadh",
+   "name": "Rahim Entezari",
+   "aliases": [],
+   "dblp": [
+    "193/7037"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reyhane-askari-hemmat-dblpbjaxhgfi",
+   "name": "Reyhane Askari Hemmat",
+   "aliases": [],
+   "dblp": [
+    "190/7658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roger-waleffe-dblpcgixfchb",
+   "name": "Roger Waleffe",
+   "aliases": [],
+   "dblp": [
+    "268/5271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sai-kiran-cherupally-dblpceexheca",
+   "name": "Sai Kiran Cherupally",
+   "aliases": [],
+   "dblp": [
+    "244/7420"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sai-mitheran-dblpcjgxebhh",
+   "name": "Sai Mitheran",
+   "aliases": [],
+   "dblp": [
+    "296/4177"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sairam-sundaresan-dblpcdjxgagb",
+   "name": "Sairam Sundaresan",
+   "aliases": [],
+   "dblp": [
+    "239/6061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-hooker-dblpcbaxcgbb",
+   "name": "Sara Hooker",
+   "aliases": [],
+   "dblp": [
+    "210/2611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:se-young-yun-dblpcdxiigc",
+   "name": "Se-Young Yun",
+   "aliases": [],
+   "dblp": [
+    "23/8862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharath-nittur-sridhar-dblpbiixgbdi",
+   "name": "Sharath Nittur Sridhar",
+   "aliases": [],
+   "dblp": [
+    "188/6138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shinkook-choi-dblpbjhxjged",
+   "name": "Shinkook Choi",
+   "aliases": [],
+   "dblp": [
+    "197/9643"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shreyas-kolala-venkataramanaiah-dblpcagxggag",
+   "name": "Shreyas Kolala Venkataramanaiah",
+   "aliases": [],
+   "dblp": [
+    "206/6606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somya-suhans-mahapatra-dblpdccxgcgj",
+   "name": "Somya Suhans Mahapatra",
+   "aliases": [],
+   "dblp": [
+    "322/6269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefano-ermon-dblpehxibdf",
+   "name": "Stefano Ermon",
+   "aliases": [],
+   "dblp": [
+    "47/8135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudhakar-sah-dblpahxbaiaf",
+   "name": "Sudhakar Sah",
+   "aliases": [],
+   "dblp": [
+    "07/10805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:surya-kant-sahu-dblpciexjabc",
+   "name": "Surya Kant Sahu",
+   "aliases": [],
+   "dblp": [
+    "284/9012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taehyeon-kim-dblpcdhxaacayb",
+   "name": "Taehyeon Kim",
+   "aliases": [],
+   "dblp": [
+    "237/0020-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tao-yu-dblpghxbabe",
+   "name": "Tao Yu",
+   "aliases": [],
+   "dblp": [
+    "67/1014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theodoros-rekatsinas-dblpfbxbbebb",
+   "name": "Theodoros Rekatsinas",
+   "aliases": [],
+   "dblp": [
+    "51/11411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-hannagan-dblpjixiicg",
+   "name": "Thomas Hannagan",
+   "aliases": [],
+   "dblp": [
+    "98/8826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiancheng-yuan-dblpccixhhbi",
+   "name": "Tiancheng Yuan",
+   "aliases": [],
+   "dblp": [
+    "228/7718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tri-dao-dblpcagxhabi",
+   "name": "Tri Dao",
+   "aliases": [],
+   "dblp": [
+    "206/7018"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:udbhav-bamba-dblpcgbxdajh",
+   "name": "Udbhav Bamba",
+   "aliases": [],
+   "dblp": [
+    "261/3097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vitaliy-chiley-dblpcebxgbdd",
+   "name": "Vitaliy Chiley",
+   "aliases": [],
+   "dblp": [
+    "241/6133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vithursan-thangarasa-dblpccdxjjgf",
+   "name": "Vithursan Thangarasa",
+   "aliases": [],
+   "dblp": [
+    "223/9965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:warren-gross-dblpbfxiga",
+   "name": "Warren Gross",
+   "aliases": [],
+   "dblp": [
+    "15/860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wentao-guo-dblpdcexhjdj",
+   "name": "Wentao Guo",
+   "aliases": [],
+   "dblp": [
+    "324/7939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaonan-nie-dblpcjfxddjh",
+   "name": "Xiaonan Nie",
+   "aliases": [],
+   "dblp": [
+    "295/3397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinling-yu-dblpchbxefbd",
+   "name": "Xinling Yu",
+   "aliases": [],
+   "dblp": [
+    "271/4513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xue-lin-dblpjexhcdgyb",
+   "name": "Xue Lin",
+   "aliases": [],
+   "dblp": [
+    "94/7236-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xupeng-miao-dblpcedxcdge",
+   "name": "Xupeng Miao",
+   "aliases": [],
+   "dblp": [
+    "243/2364"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yichi-zhang",
+   "name": "Yichi Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:youhe-jiang-dblpchhxdfhd",
+   "name": "Youhe Jiang",
+   "aliases": [],
+   "dblp": [
+    "277/3573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yushu-wu-dblpbggxecee",
+   "name": "Yushu Wu",
+   "aliases": [],
+   "dblp": [
+    "166/4244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-zhang-dblpbibxcgcbyf",
+   "name": "Zheng Zhang",
+   "aliases": [],
+   "dblp": [
+    "181/2621-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenglun-kong-dblpcbbxgdcd",
+   "name": "Zhenglun Kong",
+   "aliases": [],
+   "dblp": [
+    "211/6323"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiru-zhang-dblpibxecch",
+   "name": "Zhiru Zhang",
+   "aliases": [],
+   "dblp": [
+    "81/4227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziyue-liu-dblpbfaxieaeyd",
+   "name": "Ziyue Liu",
+   "aliases": [],
+   "dblp": [
+    "150/8404-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-leduc-primeau-dblpehxhjaj",
+   "name": "François Leduc-Primeau",
+   "aliases": [],
+   "dblp": [
+    "47/7909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ghouthi-boukli-hacene-dblpcafxjjie",
+   "name": "Ghouthi BOUKLI HACENE",
+   "aliases": [
+    "Ghouthi Boukli Hacene"
+   ],
+   "dblp": [
+    "205/9984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andreas-moshovos-dblpmxandreasmoshovos",
+   "name": "Andreas Moshovos",
+   "aliases": [],
+   "dblp": [
+    "m/AndreasMoshovos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fan-yang",
+   "name": "Fan Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:goncalo-mordido-dblpcafxdafe",
+   "name": "Gonçalo Mordido",
+   "aliases": [],
+   "dblp": [
+    "205/3054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julie-grollier-dblpbejxfaah",
+   "name": "Julie Grollier",
+   "aliases": [],
+   "dblp": [
+    "149/5007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shamma-nasrin-dblpcecxbgia",
+   "name": "Shamma Nasrin",
+   "aliases": [],
+   "dblp": [
+    "242/1680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "haet2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "haet2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ghouthi-boukli-hacene-dblpcafxjjie",
+     "as_printed": "Ghouthi Boukli Hacene",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vincent-gripon-dblpgexdafi",
+     "as_printed": "Vincent Gripon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francois-leduc-primeau-dblpehxhjaj",
+     "as_printed": "François Leduc-Primeau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vahid-partovi-nia-dblpbhixajbc",
+     "as_printed": "Vahid Partovi Nia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fan-yang",
+     "as_printed": "Fan Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andreas-moshovos-dblpmxandreasmoshovos",
+     "as_printed": "Andreas Moshovos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Not All Lotteries Are Made Equal",
+   "session": "",
+   "people": [
+    {
+     "id": "name:surya-kant-sahu-dblpciexjabc",
+     "as_printed": "Surya Kant Sahu"
+    },
+    {
+     "id": "name:sai-mitheran-dblpcjgxebhh",
+     "as_printed": "Sai Mitheran"
+    },
+    {
+     "id": "name:somya-suhans-mahapatra-dblpdccxgcgj",
+     "as_printed": "Somya Suhans Mahapatra"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Revisiting Architecture-aware Knowledge Distillation: Smaller Models and Faster Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:taehyeon-kim-dblpcdhxaacayb",
+     "as_printed": "Taehyeon Kim"
+    },
+    {
+     "id": "name:heesoo-myeong-dblpbbhxeicd",
+     "as_printed": "Heesoo Myeong"
+    },
+    {
+     "id": "name:se-young-yun-dblpcdxiigc",
+     "as_printed": "Se-Young Yun"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Efficient Fine-Tuning of Compressed Language Models with Learners",
+   "session": "",
+   "people": [
+    {
+     "id": "name:danilo-vucetic-dblpdbjxgjce",
+     "as_printed": "Danilo Vucetic"
+    },
+    {
+     "id": "name:mohammadreza-tayaranian-dblpdbjxhbai",
+     "as_printed": "Mohammadreza Tayaranian"
+    },
+    {
+     "id": "name:maryam-zia-dblpddgxfbae",
+     "as_printed": "Maryam Zia"
+    },
+    {
+     "id": "name:james-j-clark-dblpgaxeecf",
+     "as_printed": "James J. Clark"
+    },
+    {
+     "id": "name:brett-meyer-dblpbgxfagj",
+     "as_printed": "Brett Meyer"
+    },
+    {
+     "id": "name:warren-gross-dblpbfxiga",
+     "as_printed": "Warren Gross"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Cut Inner Layers: A Structured Pruning Strategy for Efficient U-Net GANs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bo-kyeong-kim-dblpbcaxijfb",
+     "as_printed": "Bo-Kyeong Kim"
+    },
+    {
+     "id": "name:shinkook-choi-dblpbjhxjged",
+     "as_printed": "Shinkook Choi"
+    },
+    {
+     "id": "name:hancheol-park-dblpbgbxdejf",
+     "as_printed": "Hancheol Park"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "A 28nm 8-bit Floating-Point CNN Training Processor with Hardware-Efficient Dynamic Sparsification and 4.7X Training Speedup",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreyas-kolala-venkataramanaiah-dblpcagxggag",
+     "as_printed": "Shreyas Kolala Venkataramanaiah"
+    },
+    {
+     "id": "name:jian-meng-dblpbixecca",
+     "as_printed": "Jian Meng"
+    },
+    {
+     "id": "name:han-sok-suh-dblpchjxidgi",
+     "as_printed": "Han-Sok Suh"
+    },
+    {
+     "id": "name:injune-yeo-dblpccexbghc",
+     "as_printed": "Injune Yeo"
+    },
+    {
+     "id": "name:jyotishman-saikia-dblpbjixbjgg",
+     "as_printed": "Jyotishman Saikia"
+    },
+    {
+     "id": "name:sai-kiran-cherupally-dblpceexheca",
+     "as_printed": "Sai Kiran Cherupally"
+    },
+    {
+     "id": "name:yichi-zhang",
+     "as_printed": "Yichi Zhang"
+    },
+    {
+     "id": "name:zhiru-zhang-dblpibxecch",
+     "as_printed": "Zhiru Zhang"
+    },
+    {
+     "id": "name:jae-sun-seo-dblpgaxcdcb",
+     "as_printed": "Jae-sun Seo"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:005",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "MobileTL: On-device Transfer Learning with Inverted Residual Blocks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hung-yueh-chiang-dblpcjjxjcaa",
+     "as_printed": "Hung-Yueh Chiang"
+    },
+    {
+     "id": "name:natalia-frumkin-dblpcdaxcbgd",
+     "as_printed": "Natalia Frumkin"
+    },
+    {
+     "id": "name:feng-liang-dblpfexgicb",
+     "as_printed": "Feng Liang"
+    },
+    {
+     "id": "name:diana-marculescu-dblpfjxchbf",
+     "as_printed": "Diana Marculescu"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:006",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Low-Bit DNN Training with Hardware-Efficient Stochastic Rounding Unit Design",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sung-en-chang-dblpcadxeegi",
+     "as_printed": "Sung-En Chang"
+    },
+    {
+     "id": "name:geng-yuan-dblpcafxdaah",
+     "as_printed": "Geng Yuan"
+    },
+    {
+     "id": "name:alec-lu-dblpcedxbbeh",
+     "as_printed": "Alec Lu"
+    },
+    {
+     "id": "name:mengshu-sun-dblpbjdxcefh",
+     "as_printed": "Mengshu Sun"
+    },
+    {
+     "id": "name:yanyu-li-dblpbjexfibi",
+     "as_printed": "Yanyu Li"
+    },
+    {
+     "id": "name:xiaolong-ma-dblpehxfhbe",
+     "as_printed": "Xiaolong Ma"
+    },
+    {
+     "id": "name:yanyue-xie-dblpchgxbhfi",
+     "as_printed": "Yanyue Xie"
+    },
+    {
+     "id": "name:minghai-qin-dblphgxbahji",
+     "as_printed": "Minghai Qin"
+    },
+    {
+     "id": "name:xue-lin-dblpjexhcdgyb",
+     "as_printed": "Xue Lin"
+    },
+    {
+     "id": "name:zhenman-fang-dblpeexbaadc",
+     "as_printed": "Zhenman Fang"
+    },
+    {
+     "id": "name:yanzhi-wang-dblpefxhhdhyb",
+     "as_printed": "Yanzhi Wang"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:007",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Investigating the Not-So-Obvious Effects of Structured Pruning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hugo-tessier-dblpchjxcjei",
+     "as_printed": "Hugo Tessier"
+    },
+    {
+     "id": "name:vincent-gripon-dblpgexdafi",
+     "as_printed": "Vincent Gripon"
+    },
+    {
+     "id": "name:mathieu-leonardon-dblpcaexfhbe",
+     "as_printed": "Mathieu Léonardon"
+    },
+    {
+     "id": "name:matthieu-arzel-dblpbgxbdjj",
+     "as_printed": "Matthieu Arzel"
+    },
+    {
+     "id": "name:david-bertrand-dblpchjxdeaa",
+     "as_printed": "David Bertrand"
+    },
+    {
+     "id": "name:thomas-hannagan-dblpjixiicg",
+     "as_printed": "Thomas Hannagan"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:008",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "OSDP: Optimal Sharded Data Parallel for Distributed Deep Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:youhe-jiang-dblpchhxdfhd",
+     "as_printed": "Youhe Jiang"
+    },
+    {
+     "id": "name:xupeng-miao-dblpcedxcdge",
+     "as_printed": "Xupeng Miao"
+    },
+    {
+     "id": "name:xiaonan-nie-dblpcjfxddjh",
+     "as_printed": "Xiaonan Nie"
+    },
+    {
+     "id": "name:bin-cui-dblpffxfadb",
+     "as_printed": "Bin Cui"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:009",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Studying the impact of magnitude pruning on contrastive learning methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:francesco-corti-dblpcegxhcbc",
+     "as_printed": "Francesco Corti"
+    },
+    {
+     "id": "name:rahim-entezari-dblpbjdxhadh",
+     "as_printed": "Rahim Entezari"
+    },
+    {
+     "id": "name:sara-hooker-dblpcbaxcgbb",
+     "as_printed": "Sara Hooker"
+    },
+    {
+     "id": "name:davide-bacciu-dblpahxggcg",
+     "as_printed": "Davide Bacciu"
+    },
+    {
+     "id": "name:olga-saukh-dblpdhxchcf",
+     "as_printed": "Olga Saukh"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:010",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "RevBiFPN: The Fully Reversible Bidirectional Feature Pyramid Network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vitaliy-chiley-dblpcebxgbdd",
+     "as_printed": "Vitaliy Chiley"
+    },
+    {
+     "id": "name:vithursan-thangarasa-dblpccdxjjgf",
+     "as_printed": "Vithursan Thangarasa"
+    },
+    {
+     "id": "name:abhay-gupta-dblpaixedeh",
+     "as_printed": "Abhay Gupta"
+    },
+    {
+     "id": "name:anshul-samar-dblpccaxdbde",
+     "as_printed": "Anshul Samar"
+    },
+    {
+     "id": "name:joel-hestness-dblpgaxdagd",
+     "as_printed": "Joel Hestness"
+    },
+    {
+     "id": "name:dennis-decoste-dblpgaxdieg",
+     "as_printed": "Dennis DeCoste"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:011",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Finding Structured Winning Tickets with Early Pruning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:udbhav-bamba-dblpcgbxdajh",
+     "as_printed": "Udbhav Bamba"
+    },
+    {
+     "id": "name:devin-kwok-dblpdacxaddc",
+     "as_printed": "Devin Kwok"
+    },
+    {
+     "id": "name:gintare-karolina-dziugaite-dblpbgdxbhhe",
+     "as_printed": "Gintare Karolina Dziugaite"
+    },
+    {
+     "id": "name:david-rolnick-dblpdhxbahbi",
+     "as_printed": "David Rolnick"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:012",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Rethinking Pareto Frontier for Performance Evaluation of Deep Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vahid-partovi-nia-dblpbhixajbc",
+     "as_printed": "Vahid Partovi Nia"
+    },
+    {
+     "id": "name:alireza-ghaffari-dblpcaexfhdi",
+     "as_printed": "Alireza Ghaffari"
+    },
+    {
+     "id": "name:mahdi-zolnouri-dblpcgexeidb",
+     "as_printed": "Mahdi Zolnouri"
+    },
+    {
+     "id": "name:yvon-savaria-dblpsxyvonsavaria",
+     "as_printed": "Yvon Savaria"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:013",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "GroupBERT: Enhanced Transformer Architecture with Efficient GroupedStructures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ivan-chelombiev-dblpcdgxgcff",
+     "as_printed": "Ivan Chelombiev"
+    },
+    {
+     "id": "name:daniel-justus-dblpcdaxibba",
+     "as_printed": "Daniel Justus"
+    },
+    {
+     "id": "name:douglas-orr-dblpddxifdf",
+     "as_printed": "Douglas Orr"
+    },
+    {
+     "id": "name:anastasia-dietrich-dblpcjexihhb",
+     "as_printed": "Anastasia Dietrich"
+    },
+    {
+     "id": "name:frithjof-gressmann-dblpcaaxabhj",
+     "as_printed": "Frithjof Gressmann"
+    },
+    {
+     "id": "name:alexandros-koliousis-dblpifxejad",
+     "as_printed": "Alexandros Koliousis"
+    },
+    {
+     "id": "name:carlo-luschi-dblphcxbagcb",
+     "as_printed": "Carlo Luschi"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:014",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Principal Component Networks: Parameter Reduction Early in Training",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roger-waleffe-dblpcgixfchb",
+     "as_printed": "Roger Waleffe"
+    },
+    {
+     "id": "name:theodoros-rekatsinas-dblpfbxbbebb",
+     "as_printed": "Theodoros Rekatsinas"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:015",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "TT-PINN: A Tensor-Compressed Neural PDE Solver for Edge Computing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ziyue-liu-dblpbfaxieaeyd",
+     "as_printed": "Ziyue Liu"
+    },
+    {
+     "id": "name:xinling-yu-dblpchbxefbd",
+     "as_printed": "Xinling Yu"
+    },
+    {
+     "id": "name:zheng-zhang-dblpbibxcgcbyf",
+     "as_printed": "Zheng Zhang"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:016",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Get the Random Number on the fly: A Low-Precision DNN Training Framework using Stochastic Rounding without the Random Number Generator",
+   "session": "",
+   "people": [
+    {
+     "id": "name:geng-yuan-dblpcafxdaah",
+     "as_printed": "Geng Yuan"
+    },
+    {
+     "id": "name:sung-en-chang-dblpcadxeegi",
+     "as_printed": "Sung-En Chang"
+    },
+    {
+     "id": "name:alec-lu-dblpcedxbbeh",
+     "as_printed": "Alec Lu"
+    },
+    {
+     "id": "name:jun-liu",
+     "as_printed": "Jun Liu"
+    },
+    {
+     "id": "name:yanyu-li-dblpbjexfibi",
+     "as_printed": "Yanyu Li"
+    },
+    {
+     "id": "name:yushu-wu-dblpbggxecee",
+     "as_printed": "Yushu Wu"
+    },
+    {
+     "id": "name:zhenglun-kong-dblpcbbxgdcd",
+     "as_printed": "Zhenglun Kong"
+    },
+    {
+     "id": "name:yanyue-xie-dblpchgxbhfi",
+     "as_printed": "Yanyue Xie"
+    },
+    {
+     "id": "name:peiyan-dong-dblpcfexbdcj",
+     "as_printed": "Peiyan Dong"
+    },
+    {
+     "id": "name:minghai-qin-dblphgxbahji",
+     "as_printed": "Minghai Qin"
+    },
+    {
+     "id": "name:xiaolong-ma-dblpehxfhbe",
+     "as_printed": "Xiaolong Ma"
+    },
+    {
+     "id": "name:zhenman-fang-dblpeexbaadc",
+     "as_printed": "Zhenman Fang"
+    },
+    {
+     "id": "name:yanzhi-wang-dblpefxhhdhyb",
+     "as_printed": "Yanzhi Wang"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:017",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Efficient Training of Deep Equilibrium Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bac-nguyen-dblpbjaxeieh",
+     "as_printed": "Bac Nguyen"
+    },
+    {
+     "id": "name:lukas-mauch-dblpbcdxjbib",
+     "as_printed": "Lukas Mauch"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:018",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Locally Supervised Learning with Periodic Global Guidance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hasnain-irshad-bhatti-dblpdcgxbbie",
+     "as_printed": "Hasnain Irshad Bhatti"
+    },
+    {
+     "id": "name:jaekyun-moon-dblphixchee",
+     "as_printed": "Jaekyun Moon"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:019",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "TrimBERT: Tailoring BERT for Trade-offs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sharath-nittur-sridhar-dblpbiixgbdi",
+     "as_printed": "Sharath Nittur Sridhar"
+    },
+    {
+     "id": "name:anthony-sarah-dblphgxbaeie",
+     "as_printed": "Anthony Sarah"
+    },
+    {
+     "id": "name:sairam-sundaresan-dblpcdjxgagb",
+     "as_printed": "Sairam Sundaresan"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:020",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "QReg: On Regularization Effects of Quantization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammadhossein-askarihemmat-dblpcegxehig",
+     "as_printed": "MohammadHossein AskariHemmat"
+    },
+    {
+     "id": "name:reyhane-askari-hemmat-dblpbjaxhgfi",
+     "as_printed": "Reyhane Askari Hemmat"
+    },
+    {
+     "id": "name:alexander-hoffman-dblpchgxbhjf",
+     "as_printed": "Alexander Hoffman"
+    },
+    {
+     "id": "name:ivan-lazarevich-dblpcfjxbgch",
+     "as_printed": "Ivan Lazarevich"
+    },
+    {
+     "id": "name:ehsan-saboori-dblpgbxdbcd",
+     "as_printed": "Ehsan Saboori"
+    },
+    {
+     "id": "name:olivier-mastropietro-dblpbicxbihc",
+     "as_printed": "Olivier Mastropietro"
+    },
+    {
+     "id": "name:sudhakar-sah-dblpahxbaiaf",
+     "as_printed": "Sudhakar Sah"
+    },
+    {
+     "id": "name:yvon-savaria-dblpsxyvonsavaria",
+     "as_printed": "Yvon Savaria"
+    },
+    {
+     "id": "name:jean-pierre-david-dblpibxbha",
+     "as_printed": "Jean-Pierre David"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:021",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "MCTensor: A High-Precision Deep Learning Library with Multi-Component Floating-Point",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tao-yu-dblpghxbabe",
+     "as_printed": "Tao Yu"
+    },
+    {
+     "id": "name:wentao-guo-dblpdcexhjdj",
+     "as_printed": "Wentao Guo"
+    },
+    {
+     "id": "name:canal-li-dblpdcdxeedb",
+     "as_printed": "Canal Li"
+    },
+    {
+     "id": "name:tiancheng-yuan-dblpccixhhbi",
+     "as_printed": "Tiancheng Yuan"
+    },
+    {
+     "id": "name:christopher-de-sa-dblpbfexgddg",
+     "as_printed": "Christopher De Sa"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:022",
+   "edition": 2,
+   "year": 2022,
+   "kind": "paper",
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tri-dao-dblpcagxhabi",
+     "as_printed": "Tri Dao"
+    },
+    {
+     "id": "name:daniel-y-fu-dblpcbixfhci",
+     "as_printed": "Daniel Y Fu"
+    },
+    {
+     "id": "name:stefano-ermon-dblpehxibdf",
+     "as_printed": "Stefano Ermon"
+    },
+    {
+     "id": "name:atri-rudra-dblpaexejia",
+     "as_printed": "Atri Rudra"
+    },
+    {
+     "id": "name:christopher-re-dblprxchristopherre",
+     "as_printed": "Christopher Re"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:023",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "haet2022:024",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Energy-aware Network Operator Search in Deep Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shamma-nasrin-dblpcecxbgia",
+     "as_printed": "Shamma Nasrin"
+    }
+   ]
+  },
+  {
+   "id": "haet2022:025",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "haet2022:026",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:goncalo-mordido-dblpcafxdafe",
+     "as_printed": "Gonçalo Mordido",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ghouthi-boukli-hacene-dblpcafxjjie",
+     "as_printed": "Ghouthi BOUKLI HACENE",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vincent-gripon-dblpgexdafi",
+     "as_printed": "Vincent Gripon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francois-leduc-primeau-dblpehxhjaj",
+     "as_printed": "François Leduc-Primeau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vahid-partovi-nia-dblpbhixajbc",
+     "as_printed": "Vahid Partovi Nia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julie-grollier-dblpbejxfaah",
+     "as_printed": "Julie Grollier",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

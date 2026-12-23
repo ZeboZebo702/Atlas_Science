@@ -24,11 +24,11 @@ one person can be followed **across conferences**, and co-author links can be se
 | SEAA: Euromicro Conference on Software Engineering and Advanced Applications (EUROMICRO Conference 1994-2004, SEAA 2005-2026) | [site](https://atlas-science.github.io/SEAA_atlas/) · [repository](https://github.com/ATLAS-science/SEAA_atlas) |
 | DSD/SEAA WiP: the Work in Progress session of DSD and SEAA (2012, 2015-2018, 2020, 2023-2026 so far) | [site](https://atlas-science.github.io/DSD_atlas/wip/) · [repository](https://github.com/ATLAS-science/DSD_atlas) (folder `wip/`) |
 | CVPR: IEEE/CVF Conference on Computer Vision and Pattern Recognition (1983-2026) | [site](https://atlas-science.github.io/CVPR_atlas/) · [repository](https://github.com/ATLAS-science/CVPR_atlas) |
-| 198 workshops held only with CVPR (2003-2026) | [list](https://github.com/ATLAS-science/CVPR_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/CVPR_atlas) (a folder for each) |
+| 197 workshops held only with CVPR (2003-2026) | [list](https://github.com/ATLAS-science/CVPR_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/CVPR_atlas) (a folder for each) |
 | 114 workshops held with CVPR and also with other conferences (2003-2026) | [list](https://atlas-science.github.io/CV-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/CV-Workshops_atlas) (a folder for each) |
 | NeurIPS: Conference on Neural Information Processing Systems (NIPS until 2017; 1987-2026) | [site](https://atlas-science.github.io/NeurIPS_atlas/) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) |
 | 205 workshops held only with NeurIPS (1998-2026) | [list](https://github.com/ATLAS-science/NeurIPS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) (a folder for each) |
-| 50 workshops held with NeurIPS and also with other conferences (2007-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
+| 66 workshops held with two or more conferences: NeurIPS, ICLR, CVPR and others (2007-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
 | ISFPGA: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (1995-2026) | [site](https://atlas-science.github.io/ISFPGA_atlas/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | Spatial ML: a workshop held inside ISFPGA (2024) | [site](https://atlas-science.github.io/ISFPGA_atlas/spatialml/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | DS-FPGA: Workshop on Domain-Specialized FPGAs (2025-2026, held inside ISFPGA) | [site](https://atlas-science.github.io/ISFPGA_atlas/dsfpga/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
@@ -58,6 +58,8 @@ one person can be followed **across conferences**, and co-author links can be se
 | STOC: ACM Symposium on Theory of Computing (1969-2026) | [site](https://atlas-science.github.io/STOC_atlas/) · [repository](https://github.com/ATLAS-science/STOC_atlas) |
 | 58 workshops held only with STOC (2012-2026) | [list](https://github.com/ATLAS-science/STOC_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/STOC_atlas) (a folder for each) |
 | [WaGoML](https://atlas-science.github.io/WaGoML_atlas/): Workshop on Geometry and Machine Learning (2016-2024), held with STOC once and since then with SoCG | [repository](https://github.com/ATLAS-science/WaGoML_atlas) |
+| ICLR: International Conference on Learning Representations (2013-2026) | [site](https://atlas-science.github.io/ICLR_atlas/) · [repository](https://github.com/ATLAS-science/ICLR_atlas) |
+| 128 workshops held only with ICLR (2019-2026) | [list](https://github.com/ATLAS-science/ICLR_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICLR_atlas) (a folder for each) |
 
 ## What you see
 

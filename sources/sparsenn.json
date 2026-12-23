@@ -1,0 +1,818 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sparsenn",
+  "short": "SNN",
+  "name": "Sparsity in Neural Networks",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICLR_atlas",
+  "site": "https://atlas-science.github.io/ICLR_atlas/sparsenn/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "May 1-5, 2023",
+   "place": "Kigali, Rwanda",
+   "web": "https://iclr.cc/virtual/2023/workshop/12845",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:dan-alistarh-dblpdgxdcfb",
+   "name": "Dan Alistarh",
+   "aliases": [],
+   "dblp": [
+    "36/3251"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhangyang-wang-dblpbbjxeacg",
+   "name": "Zhangyang Wang",
+   "aliases": [],
+   "dblp": [
+    "119/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mykola-pechenizkiy-dblpdhxegej",
+   "name": "Mykola Pechenizkiy",
+   "aliases": [],
+   "dblp": [
+    "37/4649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shiwei-liu-dblpcdexigjhyd",
+   "name": "Shiwei Liu",
+   "aliases": [],
+   "dblp": [
+    "234/8697-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:decebal-constantin-mocanu-dblpbddxhhge",
+   "name": "Decebal Constantin Mocanu",
+   "aliases": [
+    "Decebal Mocanu"
+   ],
+   "dblp": [
+    "133/7764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-mocanu-dblpaixbbcb",
+   "name": "Elena Mocanu",
+   "aliases": [],
+   "dblp": [
+    "08/1121"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ghada-sokar-dblpceexhidd",
+   "name": "Ghada Sokar",
+   "aliases": [],
+   "dblp": [
+    "244/7833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-sanders-dblpcafxeeib",
+   "name": "Adam Sanders",
+   "aliases": [],
+   "dblp": [
+    "205/4481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bram-grooten-dblpdbhxbcbf",
+   "name": "Bram Grooten",
+   "aliases": [],
+   "dblp": [
+    "317/1215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deniz-beker-dblpcghxjfgh",
+   "name": "Deniz Beker",
+   "aliases": [],
+   "dblp": [
+    "267/9567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominic-masters-dblpcbixgeed",
+   "name": "Dominic Masters",
+   "aliases": [],
+   "dblp": [
+    "218/6443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:douglas-orr-dblpddxifdf",
+   "name": "Douglas Orr",
+   "aliases": [],
+   "dblp": [
+    "33/8535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eldar-kurtic-dblpcjhxdhbd",
+   "name": "Eldar Kurtic",
+   "aliases": [],
+   "dblp": [
+    "297/3713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elias-frantar-dblpcfjxccba",
+   "name": "Elias Frantar",
+   "aliases": [],
+   "dblp": [
+    "259/2210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eugenia-iofinova-dblpcjfxjfdj",
+   "name": "Eugenia Iofinova",
+   "aliases": [],
+   "dblp": [
+    "295/9539"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gen-li-dblpcixfdiybc",
+   "name": "Gen Li",
+   "aliases": [],
+   "dblp": [
+    "28/538-12"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:godfrey-da-costa-dblpcghxcdai",
+   "name": "Godfrey Da Costa",
+   "aliases": [],
+   "dblp": [
+    "267/2308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-shen-dblpjbxdgiayi",
+   "name": "Li Shen",
+   "aliases": [],
+   "dblp": [
+    "91/3680-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-yin-dblpihxcfciyg",
+   "name": "Lu Yin",
+   "aliases": [],
+   "dblp": [
+    "87/2528-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahdi-nikdan-dblpcjixcjcj",
+   "name": "Mahdi Nikdan",
+   "aliases": [],
+   "dblp": [
+    "298/2929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-e-taylor-dblpegxecih",
+   "name": "Matthew E. Taylor",
+   "aliases": [],
+   "dblp": [
+    "46/4287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meng-fang-dblpghxegdyd",
+   "name": "Meng Fang",
+   "aliases": [],
+   "dblp": [
+    "67/463-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shibhansh-dohare-dblpcacxbhda",
+   "name": "Shibhansh Dohare",
+   "aliases": [],
+   "dblp": [
+    "202/1730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianjin-huang-dblpbijxdjhc",
+   "name": "Tianjin Huang",
+   "aliases": [],
+   "dblp": [
+    "189/3972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-murray-dblpdbfxaibh",
+   "name": "Tom Murray",
+   "aliases": [],
+   "dblp": [
+    "315/0817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tommaso-pegolotti-dblpddexdhdi",
+   "name": "Tommaso Pegolotti",
+   "aliases": [],
+   "dblp": [
+    "334/3738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valeriu-ohan-dblpcaixibeh",
+   "name": "Valeriu Ohan",
+   "aliases": [],
+   "dblp": [
+    "208/8147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaolong-ma-dblpehxfhbe",
+   "name": "Xiaolong Ma",
+   "aliases": [],
+   "dblp": [
+    "47/5714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiyi-li-dblphdxcjbh",
+   "name": "Zhiyi Li",
+   "aliases": [],
+   "dblp": [
+    "73/2917"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aakanksha-chowdhery-dblpebxhfdc",
+   "name": "Aakanksha Chowdhery",
+   "aliases": [],
+   "dblp": [
+    "41/7532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aleksandra-nowak-dblpdexbabagyb",
+   "name": "Aleksandra Nowak",
+   "aliases": [],
+   "dblp": [
+    "34/10106-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:baharan-mirzasoleiman-dblpfcxbaahf",
+   "name": "Baharan Mirzasoleiman",
+   "aliases": [],
+   "dblp": [
+    "52/10075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ce-zhang",
+   "name": "Ce Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jeff-dean-dblpdxjeffreydean",
+   "name": "Jeff Dean",
+   "aliases": [],
+   "dblp": [
+    "d/JeffreyDean"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pavlo-molchanov-dblpbgfxibgj",
+   "name": "Pavlo Molchanov",
+   "aliases": [],
+   "dblp": [
+    "165/8169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:trevor-gale-dblpbjaxhbee",
+   "name": "Trevor Gale",
+   "aliases": [],
+   "dblp": [
+    "190/7144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:utku-evci-dblpbhjxibeg",
+   "name": "Utku Evci",
+   "aliases": [],
+   "dblp": [
+    "179/8146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zahra-atashgahi-dblpcgixfhdd",
+   "name": "Zahra Atashgahi",
+   "aliases": [],
+   "dblp": [
+    "268/5733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sparsenn2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "PopSparse: Accelerated block sparse matrix multiplication on IPU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhiyi-li-dblphdxcjbh",
+     "as_printed": "Zhiyi Li"
+    },
+    {
+     "id": "name:douglas-orr-dblpddxifdf",
+     "as_printed": "Douglas Orr"
+    },
+    {
+     "id": "name:valeriu-ohan-dblpcaixibeh",
+     "as_printed": "Valeriu Ohan"
+    },
+    {
+     "id": "name:godfrey-da-costa-dblpcghxcdai",
+     "as_printed": "Godfrey Da Costa"
+    },
+    {
+     "id": "name:tom-murray-dblpdbfxaibh",
+     "as_printed": "Tom Murray"
+    },
+    {
+     "id": "name:adam-sanders-dblpcafxeeib",
+     "as_printed": "Adam Sanders"
+    },
+    {
+     "id": "name:deniz-beker-dblpcghxjfgh",
+     "as_printed": "Deniz Beker"
+    },
+    {
+     "id": "name:dominic-masters-dblpcbixgeed",
+     "as_printed": "Dominic Masters"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Ten Lessons We Have Learned in the New ''Sparseland'': A Short Handbook for Sparse Neural Network Researchers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shiwei-liu-dblpcdexigjhyd",
+     "as_printed": "Shiwei Liu"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Dynamic Sparsity Is Channel-Level Sparsity Learner",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lu-yin-dblpihxcfciyg",
+     "as_printed": "Lu Yin"
+    },
+    {
+     "id": "name:gen-li-dblpcixfdiybc",
+     "as_printed": "Gen Li"
+    },
+    {
+     "id": "name:meng-fang-dblpghxegdyd",
+     "as_printed": "Meng Fang"
+    },
+    {
+     "id": "name:li-shen-dblpjbxdgiayi",
+     "as_printed": "Li Shen"
+    },
+    {
+     "id": "name:tianjin-huang-dblpbijxdjhc",
+     "as_printed": "Tianjin Huang"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang"
+    },
+    {
+     "id": "name:xiaolong-ma-dblpehxfhbe",
+     "as_printed": "Xiaolong Ma"
+    },
+    {
+     "id": "name:mykola-pechenizkiy-dblpdhxegej",
+     "as_printed": "Mykola Pechenizkiy"
+    },
+    {
+     "id": "name:shiwei-liu-dblpcdexigjhyd",
+     "as_printed": "Shiwei Liu"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Massive Language Models Can be Accurately Pruned in One-Shot",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elias-frantar-dblpcfjxccba",
+     "as_printed": "Elias Frantar"
+    },
+    {
+     "id": "name:dan-alistarh-dblpdgxdcfb",
+     "as_printed": "Dan Alistarh"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Efficient Backpropagation for Sparse Training with Speedup",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mahdi-nikdan-dblpcjixcjcj",
+     "as_printed": "Mahdi Nikdan"
+    },
+    {
+     "id": "name:tommaso-pegolotti-dblpddexdhdi",
+     "as_printed": "Tommaso Pegolotti"
+    },
+    {
+     "id": "name:eugenia-iofinova-dblpcjfxjfdj",
+     "as_printed": "Eugenia Iofinova"
+    },
+    {
+     "id": "name:eldar-kurtic-dblpcjhxdhbd",
+     "as_printed": "Eldar Kurtic"
+    },
+    {
+     "id": "name:dan-alistarh-dblpdgxdcfb",
+     "as_printed": "Dan Alistarh"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Automatic Noise Filtering with Dynamic Sparse Training in Deep Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bram-grooten-dblpdbhxbcbf",
+     "as_printed": "Bram Grooten"
+    },
+    {
+     "id": "name:ghada-sokar-dblpceexhidd",
+     "as_printed": "Ghada Sokar"
+    },
+    {
+     "id": "name:shibhansh-dohare-dblpcacxbhda",
+     "as_printed": "Shibhansh Dohare"
+    },
+    {
+     "id": "name:elena-mocanu-dblpaixbbcb",
+     "as_printed": "Elena Mocanu"
+    },
+    {
+     "id": "name:matthew-e-taylor-dblpegxecih",
+     "as_printed": "Matthew E. Taylor"
+    },
+    {
+     "id": "name:mykola-pechenizkiy-dblpdhxegej",
+     "as_printed": "Mykola Pechenizkiy"
+    },
+    {
+     "id": "name:decebal-constantin-mocanu-dblpbddxhhge",
+     "as_printed": "Decebal Mocanu"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:006",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sparsenn2023:007",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Sparsity is Coming of Age",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dan-alistarh-dblpdgxdcfb",
+     "as_printed": "Dan Alistarh"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:008",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aakanksha-chowdhery-dblpebxhfdc",
+     "as_printed": "Aakanksha Chowdhery"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:009",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ce-zhang",
+     "as_printed": "Ce Zhang"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:010",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pavlo-molchanov-dblpbgfxibgj",
+     "as_printed": "Pavlo Molchanov"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:011",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jeff-dean-dblpdxjeffreydean",
+     "as_printed": "Jeff Dean"
+    }
+   ]
+  },
+  {
+   "id": "sparsenn2023:012",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sparsenn2023:013",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:baharan-mirzasoleiman-dblpfcxbaahf",
+     "as_printed": "Baharan Mirzasoleiman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:decebal-constantin-mocanu-dblpbddxhhge",
+     "as_printed": "Decebal Constantin Mocanu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:elena-mocanu-dblpaixbbcb",
+     "as_printed": "Elena Mocanu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:utku-evci-dblpbhjxibeg",
+     "as_printed": "Utku Evci",
+     "role": "organizer"
+    },
+    {
+     "id": "name:trevor-gale-dblpbjaxhbee",
+     "as_printed": "Trevor Gale",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aleksandra-nowak-dblpdexbabagyb",
+     "as_printed": "Aleksandra Nowak",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ghada-sokar-dblpceexhidd",
+     "as_printed": "Ghada Sokar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zahra-atashgahi-dblpcgixfhdd",
+     "as_printed": "Zahra Atashgahi",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,918 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "syndatagen",
+  "short": "Synthetic Data Generation",
+  "name": "Synthetic Data Generation: Quality, Privacy, Bias",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICLR_atlas",
+  "site": "https://atlas-science.github.io/ICLR_atlas/syndatagen/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "May 3-7, 2021",
+   "place": "online",
+   "web": "https://iclr.cc/virtual/2021/workshop/2125",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alberto-olmo-dblpbhxjejh",
+   "name": "Alberto Olmo",
+   "aliases": [],
+   "dblp": [
+    "17/9497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alon-shoshan-dblpcdaxefhg",
+   "name": "Alon Shoshan",
+   "aliases": [],
+   "dblp": [
+    "230/4576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:apostolia-tsirikoglou-dblpbfdxfhah",
+   "name": "Apostolia Tsirikoglou",
+   "aliases": [],
+   "dblp": [
+    "153/5707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:august-dumont-schutte-dblpcgfxgdcf",
+   "name": "August DuMont Schütte",
+   "aliases": [],
+   "dblp": [
+    "265/6325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-wang-dblphcxgibb",
+   "name": "Bo Wang",
+   "aliases": [],
+   "dblp": [
+    "72/6811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claes-lundstrom-dblpdexgdid",
+   "name": "Claes Lundström",
+   "aliases": [],
+   "dblp": [
+    "34/6383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francis-iannacci-dblpggxjfeb",
+   "name": "Francis Iannacci",
+   "aliases": [],
+   "dblp": [
+    "66/9541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-eilertsen-dblpbdcxfffh",
+   "name": "Gabriel Eilertsen",
+   "aliases": [],
+   "dblp": [
+    "132/5557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-vietri-dblpccdxaice",
+   "name": "Giuseppe Vietri",
+   "aliases": [],
+   "dblp": [
+    "223/0824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinjin-zhao-dblpcdexbbbc",
+   "name": "Jinjin Zhao",
+   "aliases": [],
+   "dblp": [
+    "234/1112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-unger-dblpeexdjig",
+   "name": "Jonas Unger",
+   "aliases": [],
+   "dblp": [
+    "44/3986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-r-ullman-dblpbgixihhi",
+   "name": "Jonathan R. Ullman",
+   "aliases": [],
+   "dblp": [
+    "168/8778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michalis-lazarou-dblpchixiebe",
+   "name": "Michalis Lazarou",
+   "aliases": [],
+   "dblp": [
+    "278/8414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nadav-bhonker-dblpbjaxhhga",
+   "name": "Nadav Bhonker",
+   "aliases": [],
+   "dblp": [
+    "190/7760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niharika-jain-dblpfbxbbahh",
+   "name": "Niharika Jain",
+   "aliases": [],
+   "dblp": [
+    "51/11077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-bauer-dblpefxjbba",
+   "name": "Stefan Bauer",
+   "aliases": [],
+   "dblp": [
+    "45/9110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tania-stathaki-dblpsxtaniastathaki",
+   "name": "Tania Stathaki",
+   "aliases": [],
+   "dblp": [
+    "s/TaniaStathaki"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terrance-liu-dblpcfgxajca",
+   "name": "Terrance Liu",
+   "aliases": [],
+   "dblp": [
+    "256/0920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-steinke-dblphdxeacfyc",
+   "name": "Thomas Steinke",
+   "aliases": [],
+   "dblp": [
+    "73/4025-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weijie-xu-dblpbjfxbghf",
+   "name": "Weijie Xu",
+   "aliases": [],
+   "dblp": [
+    "195/1675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannis-avrithis-dblpaxysavrithis",
+   "name": "Yannis Avrithis",
+   "aliases": [],
+   "dblp": [
+    "a/YSAvrithis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiwei-steven-wu-dblpbdhxidfa",
+   "name": "Zhiwei Steven Wu",
+   "aliases": [],
+   "dblp": [
+    "137/8350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jamie-hayes-dblpbgixibge",
+   "name": "Jamie Hayes",
+   "aliases": [],
+   "dblp": [
+    "168/8164"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haipeng-chen-dblpfdxiahdyb",
+   "name": "Haipeng Chen",
+   "aliases": [],
+   "dblp": [
+    "53/8073-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:krishnaram-kenthapadi-dblpcjxehib",
+   "name": "Krishnaram Kenthapadi",
+   "aliases": [],
+   "dblp": [
+    "29/4781"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:edward-choi-dblpebxdiigyd",
+   "name": "Edward Choi",
+   "aliases": [],
+   "dblp": [
+    "41/3886-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mario-fritz-dblpahxfhab",
+   "name": "Mario Fritz",
+   "aliases": [],
+   "dblp": [
+    "07/5701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sergul-aydore-dblpiaxbbfbb",
+   "name": "Sergul Aydore",
+   "aliases": [],
+   "dblp": [
+    "80/11511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emily-denton-dblpbbhxecce",
+   "name": "Emily Denton",
+   "aliases": [],
+   "dblp": [
+    "117/4224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jan-kautz-dblpeixgcbe",
+   "name": "Jan Kautz",
+   "aliases": [],
+   "dblp": [
+    "48/6214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jinsung-yoon-dblpbhdxfeaj",
+   "name": "Jinsung Yoon",
+   "aliases": [],
+   "dblp": [
+    "173/5409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manuela-veloso-dblpvxmanuelamveloso",
+   "name": "Manuela Veloso",
+   "aliases": [],
+   "dblp": [
+    "v/ManuelaMVeloso"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mihaela-van-der-schaar-dblpsxmihaelavanderschaar",
+   "name": "Mihaela van der Schaar",
+   "aliases": [],
+   "dblp": [
+    "s/MihaelavanderSchaar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rachel-cummings-dblpfgxjieb",
+   "name": "Rachel Cummings",
+   "aliases": [],
+   "dblp": [
+    "56/9841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sander-dieleman-dblpigxbafgj",
+   "name": "Sander Dieleman",
+   "aliases": [],
+   "dblp": [
+    "86/10569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-ermon-dblpehxibdf",
+   "name": "Stefano Ermon",
+   "aliases": [],
+   "dblp": [
+    "47/8135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "syndatagen2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Synthetic Data for Model selection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nadav-bhonker-dblpbjaxhhga",
+     "as_printed": "Nadav Bhonker"
+    },
+    {
+     "id": "name:alon-shoshan-dblpcdaxefhg",
+     "as_printed": "Alon Shoshan"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Ensembles of GANs for synthetic training data generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriel-eilertsen-dblpbdcxfffh",
+     "as_printed": "Gabriel Eilertsen"
+    },
+    {
+     "id": "name:apostolia-tsirikoglou-dblpbfdxfhah",
+     "as_printed": "Apostolia Tsirikoglou"
+    },
+    {
+     "id": "name:claes-lundstrom-dblpdexgdid",
+     "as_printed": "Claes Lundström"
+    },
+    {
+     "id": "name:jonas-unger-dblpeexdjig",
+     "as_printed": "Jonas Unger"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Few-shot learning via tensor hallucination",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michalis-lazarou-dblpchixiebe",
+     "as_printed": "Michalis Lazarou"
+    },
+    {
+     "id": "name:yannis-avrithis-dblpaxysavrithis",
+     "as_printed": "Yannis Avrithis"
+    },
+    {
+     "id": "name:tania-stathaki-dblpsxtaniastathaki",
+     "as_printed": "Tania Stathaki"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Leveraging Public Data for Practical Private Query Release",
+   "session": "",
+   "people": [
+    {
+     "id": "name:terrance-liu-dblpcfgxajca",
+     "as_printed": "Terrance Liu"
+    },
+    {
+     "id": "name:giuseppe-vietri-dblpccdxaice",
+     "as_printed": "Giuseppe Vietri"
+    },
+    {
+     "id": "name:thomas-steinke-dblphdxeacfyc",
+     "as_printed": "Thomas Steinke"
+    },
+    {
+     "id": "name:jonathan-r-ullman-dblpbgixihhi",
+     "as_printed": "Jonathan R. Ullman"
+    },
+    {
+     "id": "name:zhiwei-steven-wu-dblpbdhxidfa",
+     "as_printed": "Zhiwei Steven Wu"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "FFPDG: Fast, Fair and Private Data Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:weijie-xu-dblpbjfxbghf",
+     "as_printed": "Weijie Xu"
+    },
+    {
+     "id": "name:jinjin-zhao-dblpcdexbbbc",
+     "as_printed": "Jinjin Zhao"
+    },
+    {
+     "id": "name:francis-iannacci-dblpggxjfeb",
+     "as_printed": "Francis Iannacci"
+    },
+    {
+     "id": "name:bo-wang-dblphcxgibb",
+     "as_printed": "Bo Wang"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Overcoming Barriers to Data Sharing with Medical Image Generation: A Comprehensive Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-bauer-dblpefxjbba",
+     "as_printed": "Stefan Bauer"
+    },
+    {
+     "id": "name:august-dumont-schutte-dblpcgfxgdcf",
+     "as_printed": "August DuMont Schütte"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Imperfect ImaGANation: Implications of GANs Exacerbating Biases on Facial Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alberto-olmo-dblpbhxjejh",
+     "as_printed": "Alberto Olmo"
+    },
+    {
+     "id": "name:niharika-jain-dblpfbxbbahh",
+     "as_printed": "Niharika Jain"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "syndatagen2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Can Machine Learning Revolutionize Healthcare? Synthetic Data may be the Answer\" by Mihaela van der Schaar, UCLA",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mihaela-van-der-schaar-dblpsxmihaelavanderschaar",
+     "as_printed": "Mihaela van der Schaar"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Introducing contributed talks 1-2",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jamie-hayes-dblpbgixibge",
+     "as_printed": "Jamie Hayes"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Intoducing Jan Kautz",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jamie-hayes-dblpbgixibge",
+     "as_printed": "Jamie Hayes"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Generative Models for Image Synthesis\" by Jan Kautz, NVIDIA",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jan-kautz-dblpeixgcbe",
+     "as_printed": "Jan Kautz"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Intoducing Jinsung Yoon",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:edward-choi-dblpebxdiigyd",
+     "as_printed": "Edward Choi"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Differentially Private Synthetic Data Generations Using Generative Adversarial Networks\" by Jinsung Yoon, Google Cloud AI",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jinsung-yoon-dblpbhdxfeaj",
+     "as_printed": "Jinsung Yoon"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Introducing contributed talks 3-4",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jamie-hayes-dblpbgixibge",
+     "as_printed": "Jamie Hayes"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Introducing Manuela M. Veloso",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sergul-aydore-dblpiaxbbfbb",
+     "as_printed": "Sergul Aydore"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Towards Financial Synthetic Data\" by Manuela M. Veloso, J.P.Morgan, CMU",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:manuela-veloso-dblpvxmanuelamveloso",
+     "as_printed": "Manuela Veloso"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Introducing Stefano Ermon",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:krishnaram-kenthapadi-dblpcjxehib",
+     "as_printed": "Krishnaram Kenthapadi"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Bias and Generalization of Deep Generative Models\" by Stefano Ermon, Stanford University",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefano-ermon-dblpehxibdf",
+     "as_printed": "Stefano Ermon"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:019",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Introducing contributed talks 5-6-7",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:haipeng-chen-dblpfdxiahdyb",
+     "as_printed": "Haipeng Chen"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:020",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Intoducing Sander Dieleman",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:haipeng-chen-dblpfdxiahdyb",
+     "as_printed": "Haipeng Chen"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:021",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Generative Modeling for Music Generation\" by Sander Dieleman, DeepMind",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sander-dieleman-dblpigxbafgj",
+     "as_printed": "Sander Dieleman"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:022",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Introducing Emily Denton",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:krishnaram-kenthapadi-dblpcjxehib",
+     "as_printed": "Krishnaram Kenthapadi"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:023",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Ethical Considerations of Generative AI\" by Emily Denton, Google’s Ethical AI team",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:emily-denton-dblpbbhxecce",
+     "as_printed": "Emily Denton"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:024",
+   "edition": 1,
+   "year": 2021,
+   "kind": "panel",
+   "title": "Discussion Panel by All invited speakers",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mario-fritz-dblpahxfhab",
+     "as_printed": "Mario Fritz"
+    }
+   ]
+  },
+  {
+   "id": "syndatagen2021:025",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "syndatagen2021:026",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sergul-aydore-dblpiaxbbfbb",
+     "as_printed": "Sergul Aydore",
+     "role": "organizer"
+    },
+    {
+     "id": "name:krishnaram-kenthapadi-dblpcjxehib",
+     "as_printed": "Krishnaram Kenthapadi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haipeng-chen-dblpfdxiahdyb",
+     "as_printed": "Haipeng Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:edward-choi-dblpebxdiigyd",
+     "as_printed": "Edward Choi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jamie-hayes-dblpbgixibge",
+     "as_printed": "Jamie Hayes",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mario-fritz-dblpahxfhab",
+     "as_printed": "Mario Fritz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rachel-cummings-dblpfgxjieb",
+     "as_printed": "Rachel Cummings",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
