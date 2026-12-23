@@ -1,0 +1,3200 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wagoml",
+  "short": "WaGoML",
+  "name": "Workshop on Geometry and Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/WaGoML_atlas",
+  "site": "https://atlas-science.github.io/WaGoML_atlas/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "June 18, 2016",
+   "place": "Cambridge, MA, USA",
+   "web": "http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml",
+   "programme": true,
+   "host": "stoc"
+  },
+  {
+   "n": 2,
+   "year": 2017,
+   "dates": "July 6, 2017",
+   "place": "Brisbane, Australia",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html",
+   "programme": true,
+   "host": "socg"
+  },
+  {
+   "n": 3,
+   "year": 2018,
+   "dates": "June 11, 2018",
+   "place": "Budapest, Hungary",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html",
+   "programme": true,
+   "host": "socg"
+  },
+  {
+   "n": 4,
+   "year": 2019,
+   "dates": "June 20, 2019",
+   "place": "Portland, OR, USA",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html",
+   "programme": true,
+   "host": "socg"
+  },
+  {
+   "n": 5,
+   "year": 2021,
+   "dates": "June 8, 2021",
+   "place": "Buffalo, NY, USA, online",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html",
+   "programme": true,
+   "host": "socg"
+  },
+  {
+   "n": 6,
+   "year": 2022,
+   "dates": "June 10, 2022",
+   "place": "Berlin, Germany",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html",
+   "programme": true,
+   "host": "socg"
+  },
+  {
+   "n": 7,
+   "year": 2023,
+   "dates": "June 15, 2023",
+   "place": "Dallas, TX, USA",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html",
+   "programme": true,
+   "host": "socg"
+  },
+  {
+   "n": 8,
+   "year": 2024,
+   "dates": "June 13, 2024",
+   "place": "Athens, Greece",
+   "web": "https://users.cs.utah.edu/~jeffp/WaGoML/index.html",
+   "programme": true,
+   "host": "socg"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jeff-m-phillips-dblpbhxdjdd",
+   "name": "Jeff M. Phillips",
+   "aliases": [],
+   "dblp": [
+    "17/3933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chao-chen-dblpggxdabjybc",
+   "name": "Chao Chen",
+   "aliases": [],
+   "dblp": [
+    "66/3019-12"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jinhui-xu-dblpcexgedhyb",
+   "name": "Jinhui Xu",
+   "aliases": [],
+   "dblp": [
+    "24/6437-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hu-ding-dblphexjhjeyd",
+   "name": "Hu Ding",
+   "aliases": [],
+   "dblp": [
+    "74/9794-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hubert-wagner-dblpbbxehca",
+   "name": "Hubert Wagner",
+   "aliases": [],
+   "dblp": [
+    "11/4720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yusu-wang-dblpcixfhefyb",
+   "name": "Yusu Wang",
+   "aliases": [],
+   "dblp": [
+    "28/5745-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alejandro-flores-velazco-dblpfcxbbeja",
+   "name": "Alejandro Flores-Velazco",
+   "aliases": [],
+   "dblp": [
+    "52/11490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-munteanu-dblpbefxddia",
+   "name": "Alexander Munteanu",
+   "aliases": [],
+   "dblp": [
+    "145/3380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anne-driemel-dblpdjxiaaa",
+   "name": "Anne Driemel",
+   "aliases": [],
+   "dblp": [
+    "39/8000"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bala-krishnamoorthy-dblpfdxgei",
+   "name": "Bala Krishnamoorthy",
+   "aliases": [],
+   "dblp": [
+    "53/648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bei-wang-dblpaixgdjbyb",
+   "name": "Bei Wang",
+   "aliases": [],
+   "dblp": [
+    "08/6391-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:henry-kvinge-dblpccdxedfg",
+   "name": "Henry Kvinge",
+   "aliases": [],
+   "dblp": [
+    "223/4356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mustafa-hajij-dblpbifxbbbj",
+   "name": "Mustafa Hajij",
+   "aliases": [],
+   "dblp": [
+    "185/1119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nico-courts-dblpchfxdchh",
+   "name": "Nico Courts",
+   "aliases": [],
+   "dblp": [
+    "275/3277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-g-kobourov-dblpjixcieb",
+   "name": "Stephen G. Kobourov",
+   "aliases": [],
+   "dblp": [
+    "98/2841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tamal-k-dey-dblpdxtamalkdey",
+   "name": "Tamal K. Dey",
+   "aliases": [],
+   "dblp": [
+    "d/TamalKDey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aaron-tuor-dblpbjfxibgb",
+   "name": "Aaron Tuor",
+   "aliases": [],
+   "dblp": [
+    "195/8161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:adam-schroeder-dblpbjfxffba",
+   "name": "Adam Schroeder",
+   "aliases": [],
+   "dblp": [
+    "195/5510"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amer-krivosija-dblpbhdxefjd",
+   "name": "Amer Krivošija",
+   "aliases": [],
+   "dblp": [
+    "173/4593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-avila-dblpchfxdahf",
+   "name": "Andrew Avila",
+   "aliases": [],
+   "dblp": [
+    "275/3075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andre-lieutier-dblpbdxfahf",
+   "name": "André Lieutier",
+   "aliases": [],
+   "dblp": [
+    "13/5075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andre-nusser-dblpbegxjgia",
+   "name": "André Nusser",
+   "aliases": [],
+   "dblp": [
+    "146/9680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anshumali-shrivastava-dblpgdxjici",
+   "name": "Anshumali Shrivastava",
+   "aliases": [],
+   "dblp": [
+    "63/9828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anthony-nixon-dblpebxbajgd",
+   "name": "Anthony Nixon",
+   "aliases": [],
+   "dblp": [
+    "41/10963"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:apostolos-chalkis-dblpcbhxcaih",
+   "name": "Apostolos Chalkis",
+   "aliases": [],
+   "dblp": [
+    "217/2087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:archit-rathore-dblpcfaxdihf",
+   "name": "Archit Rathore",
+   "aliases": [],
+   "dblp": [
+    "250/3875"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arnur-nigmetov-dblpbhdxehce",
+   "name": "Arnur Nigmetov",
+   "aliases": [],
+   "dblp": [
+    "173/4724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bettina-speckmann-dblpsxbettinaspeckmann",
+   "name": "Bettina Speckmann",
+   "aliases": [],
+   "dblp": [
+    "s/BettinaSpeckmann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brian-c-lovell-dblpajxcdeh",
+   "name": "Brian C. Lovell",
+   "aliases": [],
+   "dblp": [
+    "09/2347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:brittany-terese-fasy-dblpfcxhchc",
+   "name": "Brittany Terese Fasy",
+   "aliases": [],
+   "dblp": [
+    "52/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charles-godfrey-dblpdbhxaagg",
+   "name": "Charles Godfrey",
+   "aliases": [],
+   "dblp": [
+    "317/0066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cheng-xin-dblpbgixijhc",
+   "name": "Cheng Xin",
+   "aliases": [],
+   "dblp": [
+    "168/8972"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chris-schwiegelshohn-dblpeixhbid",
+   "name": "Chris Schwiegelshohn",
+   "aliases": [],
+   "dblp": [
+    "48/7183"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:colby-wight-dblpcidxgeif",
+   "name": "Colby Wight",
+   "aliases": [],
+   "dblp": [
+    "283/6485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:courtney-d-corley-dblpchxbcgc",
+   "name": "Courtney D. Corley",
+   "aliases": [],
+   "dblp": [
+    "27/1262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cyril-j-stark-dblpbfgxacji",
+   "name": "Cyril J. Stark",
+   "aliases": [],
+   "dblp": [
+    "156/0298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-irving-bernstein-dblpbfexggff",
+   "name": "Daniel Irving Bernstein",
+   "aliases": [],
+   "dblp": [
+    "154/6655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-m-mount-dblpmxdavidmmount",
+   "name": "David M. Mount",
+   "aliases": [],
+   "dblp": [
+    "m/DavidMMount"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-mojzisek-dblpdadxbfcj",
+   "name": "David Mojzisek",
+   "aliases": [],
+   "dblp": [
+    "303/1529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dimitrios-gunopulos-dblpgxdimitriosgunopulos",
+   "name": "Dimitrios Gunopulos",
+   "aliases": [],
+   "dblp": [
+    "g/DimitriosGunopulos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dimitris-samaras-dblpsxdimitrissamaras",
+   "name": "Dimitris Samaras",
+   "aliases": [],
+   "dblp": [
+    "s/DimitrisSamaras"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dmitriy-morozov-dblpiaxffha",
+   "name": "Dmitriy Morozov",
+   "aliases": [],
+   "dblp": [
+    "80/5570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eli-packer-dblpgaxecig",
+   "name": "Eli Packer",
+   "aliases": [],
+   "dblp": [
+    "60/4286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:elias-p-tsigaridas-dblphhxegje",
+   "name": "Elias P. Tsigaridas",
+   "aliases": [],
+   "dblp": [
+    "77/4694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:elizabeth-coda-dblpdbhxadah",
+   "name": "Elizabeth Coda",
+   "aliases": [],
+   "dblp": [
+    "317/0307"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:enrique-alvarado-dblpchfxhebf",
+   "name": "Enrique Alvarado",
+   "aliases": [],
+   "dblp": [
+    "275/7415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabrizio-montecchiani-dblpegxbacgh",
+   "name": "Fabrizio Montecchiani",
+   "aliases": [],
+   "dblp": [
+    "46/10267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ghada-zamzmi-dblpcfixijij",
+   "name": "Ghada Zamzmi",
+   "aliases": [],
+   "dblp": [
+    "258/8989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hana-dal-poz-kourimska-dblpdccxjafe",
+   "name": "Hana Dal Poz Kourimská",
+   "aliases": [],
+   "dblp": [
+    "322/9054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ignaz-rutter-dblpjjxee",
+   "name": "Ignaz Rutter",
+   "aliases": [],
+   "dblp": [
+    "99/44"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ioannis-z-emiris-dblpexizemiris",
+   "name": "Ioannis Z. Emiris",
+   "aliases": [],
+   "dblp": [
+    "e/IZEmiris"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:iolo-jones-dblpdgaxbahg",
+   "name": "Iolo Jones",
+   "aliases": [],
+   "dblp": [
+    "360/1076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:iordan-ganev-dblpcgaxjbfj",
+   "name": "Iordan Ganev",
+   "aliases": [],
+   "dblp": [
+    "260/9159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jan-hula-dblpcaaxjjcj",
+   "name": "Jan Hula",
+   "aliases": [],
+   "dblp": [
+    "200/9929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jason-owen-smith-dblpaexiabb",
+   "name": "Jason Owen-Smith",
+   "aliases": [],
+   "dblp": [
+    "04/8011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jian-li-dblpddxfeeiybf",
+   "name": "Jian Li",
+   "aliases": [],
+   "dblp": [
+    "33/5448-15"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiayuan-wang-dblpbdaxhiee",
+   "name": "Jiayuan Wang",
+   "aliases": [],
+   "dblp": [
+    "130/7844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jingyi-guan-dblpjjxjagc",
+   "name": "Jingyi Guan",
+   "aliases": [],
+   "dblp": [
+    "99/9062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiri-janecek-dblpcaixfide",
+   "name": "Jiri Janecek",
+   "aliases": [],
+   "dblp": [
+    "208/5834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jonathan-lenchner-dblpffxebgb",
+   "name": "Jonathan Lenchner",
+   "aliases": [],
+   "dblp": [
+    "55/4161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jose-frias-dblpciexiigf",
+   "name": "José Frías",
+   "aliases": [],
+   "dblp": [
+    "284/8865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jules-wulms-dblpbffxedgb",
+   "name": "Jules Wulms",
+   "aliases": [],
+   "dblp": [
+    "155/4361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jung-h-lee-dblpcjxbacjyc",
+   "name": "Jung H. Lee",
+   "aliases": [],
+   "dblp": [
+    "29/1029-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:justin-eldridge-dblpbgexhehd",
+   "name": "Justin Eldridge",
+   "aliases": [],
+   "dblp": [
+    "164/7473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jerome-urhausen-dblpbfdxbcjj",
+   "name": "Jérôme Urhausen",
+   "aliases": [],
+   "dblp": [
+    "153/1299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:karthikeyan-natesan-ramamurthy-dblpfixhiaa",
+   "name": "Karthikeyan Natesan Ramamurthy",
+   "aliases": [],
+   "dblp": [
+    "58/7800"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:keerti-kappagantula-dblpcjhxeadb",
+   "name": "Keerti Kappagantula",
+   "aliases": [],
+   "dblp": [
+    "297/4031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-verbeek-dblphjxehei",
+   "name": "Kevin Verbeek",
+   "aliases": [],
+   "dblp": [
+    "79/4748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kush-r-varshney-dblpacxdagj",
+   "name": "Kush R. Varshney",
+   "aliases": [],
+   "dblp": [
+    "02/3069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kwang-sung-jun-dblpiixiebb",
+   "name": "Kwang-Sung Jun",
+   "aliases": [],
+   "dblp": [
+    "88/8411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyle-istvan-dblpchexbaad",
+   "name": "Kyle Istvan",
+   "aliases": [],
+   "dblp": [
+    "274/1003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lauren-a-phillips-dblpchfxdcjc",
+   "name": "Lauren A. Phillips",
+   "aliases": [],
+   "dblp": [
+    "275/3292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leyla-biabani-dblpdahxeegg",
+   "name": "Leyla Biabani",
+   "aliases": [],
+   "dblp": [
+    "307/4466"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:linda-kleist-dblpbfexfefh",
+   "name": "Linda Kleist",
+   "aliases": [],
+   "dblp": [
+    "154/5457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lingxiao-huang-dblpbbjxeibe",
+   "name": "Lingxiao Huang",
+   "aliases": [],
+   "dblp": [
+    "119/4814"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:loc-truong-dblpcgdxhbeg",
+   "name": "Loc Truong",
+   "aliases": [],
+   "dblp": [
+    "263/7146"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lori-ziegelmeier-dblpgjxbajgc",
+   "name": "Lori Ziegelmeier",
+   "aliases": [],
+   "dblp": [
+    "69/10962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:louis-theran-dblpbcxeffh",
+   "name": "Louis Theran",
+   "aliases": [],
+   "dblp": [
+    "12/4557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lukas-ruff-dblpcccxjiei",
+   "name": "Lukas Ruff",
+   "aliases": [],
+   "dblp": [
+    "222/9848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maarten-loffler-dblpegxgeci",
+   "name": "Maarten Löffler",
+   "aliases": [],
+   "dblp": [
+    "46/6428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manuel-sorge-dblpfexddhb",
+   "name": "Manuel Sorge",
+   "aliases": [],
+   "dblp": [
+    "54/3371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-khoury-dblpdcxihfg",
+   "name": "Marc Khoury",
+   "aliases": [],
+   "dblp": [
+    "32/8756"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marcin-pilipczuk-dblpajxegdg",
+   "name": "Marcin Pilipczuk",
+   "aliases": [],
+   "dblp": [
+    "09/4636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marek-kaluba-dblpcbixdidb",
+   "name": "Marek Kaluba",
+   "aliases": [],
+   "dblp": [
+    "218/3831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marios-papachristou-dblpbebxgdgb",
+   "name": "Marios Papachristou",
+   "aliases": [],
+   "dblp": [
+    "141/6361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-de-berg-dblpbxmarkdeberg",
+   "name": "Mark de Berg",
+   "aliases": [],
+   "dblp": [
+    "b/MarkdeBerg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mathijs-wintraecken-dblpbehxfdhd",
+   "name": "Mathijs Wintraecken",
+   "aliases": [],
+   "dblp": [
+    "147/5373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-wheeler-dblpbhaxebej",
+   "name": "Matthew Wheeler",
+   "aliases": [],
+   "dblp": [
+    "170/4149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mauricio-cerda-dblpijxcgic",
+   "name": "Mauricio Cerda",
+   "aliases": [],
+   "dblp": [
+    "89/2682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mayank-goswami-dblpjaxjggb",
+   "name": "Mayank Goswami",
+   "aliases": [],
+   "dblp": [
+    "90/9661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:meera-sitharam-dblpihxbfec",
+   "name": "Meera Sitharam",
+   "aliases": [],
+   "dblp": [
+    "87/1542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:melanie-schmidt-dblpghxhcceyb",
+   "name": "Melanie Schmidt",
+   "aliases": [],
+   "dblp": [
+    "67/7224-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-joswig-dblpifxdgeb",
+   "name": "Michael Joswig",
+   "aliases": [],
+   "dblp": [
+    "85/3641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-t-schaub-dblphcxbacgd",
+   "name": "Michael T. Schaub",
+   "aliases": [],
+   "dblp": [
+    "72/10263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mickael-buchet-dblpbdbxggei",
+   "name": "Mickaël Buchet",
+   "aliases": [],
+   "dblp": [
+    "131/6648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mikhail-belkin-dblpebxcddh",
+   "name": "Mikhail Belkin",
+   "aliases": [],
+   "dblp": [
+    "41/2337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mikkel-abrahamsen-dblpbcjxgcdb",
+   "name": "Mikkel Abrahamsen",
+   "aliases": [],
+   "dblp": [
+    "129/6231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mikolas-janota-dblpfgxcece",
+   "name": "Mikolas Janota",
+   "aliases": [],
+   "dblp": [
+    "56/2424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mithun-ghosh-dblpcdhxjice",
+   "name": "Mithun Ghosh",
+   "aliases": [],
+   "dblp": [
+    "237/9824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:morteza-monemizadeh-dblpbbxedcc",
+   "name": "Morteza Monemizadeh",
+   "aliases": [],
+   "dblp": [
+    "11/4322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nancy-hitschfeld-dblphxnancyhitschfeldkahler",
+   "name": "Nancy Hitschfeld",
+   "aliases": [],
+   "dblp": [
+    "h/NancyHitschfeldKahler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathan-may-dblpdejxchej",
+   "name": "Nathan May",
+   "aliases": [],
+   "dblp": [
+    "349/2749"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathan-o-hodas-dblphexbbehb",
+   "name": "Nathan O. Hodas",
+   "aliases": [],
+   "dblp": [
+    "74/11471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nickolas-arustamyan-dblpdhbxcjej",
+   "name": "Nickolas Arustamyan",
+   "aliases": [],
+   "dblp": [
+    "371/2949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pantea-haghighatkhah-dblpcjdxggbe",
+   "name": "Pantea Haghighatkhah",
+   "aliases": [],
+   "dblp": [
+    "293/6614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-bubenik-dblpebxchf",
+   "name": "Peter Bubenik",
+   "aliases": [],
+   "dblp": [
+    "41/275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:piotr-indyk-dblpixpiotrindyk",
+   "name": "Piotr Indyk",
+   "aliases": [],
+   "dblp": [
+    "i/PiotrIndyk"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prashant-gupta-dblpidxjabd",
+   "name": "Prashant Gupta",
+   "aliases": [],
+   "dblp": [
+    "83/9013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raimund-seidel-dblpsxraimundseidel",
+   "name": "Raimund Seidel",
+   "aliases": [],
+   "dblp": [
+    "s/RaimundSeidel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ramakrishnan-krishnamurthy-dblpcjcxcggi",
+   "name": "Ramakrishnan Krishnamurthy",
+   "aliases": [],
+   "dblp": [
+    "292/2668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:reyan-ahmed-dblpbjixbajc",
+   "name": "Reyan Ahmed",
+   "aliases": [],
+   "dblp": [
+    "198/1092"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robin-walters-dblpcfixdebg",
+   "name": "Robin Walters",
+   "aliases": [],
+   "dblp": [
+    "258/3416"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rolando-kindelan-dblpciexjfad",
+   "name": "Rolando Kindelan",
+   "aliases": [],
+   "dblp": [
+    "284/9503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rong-ge-dblpijxgigjyb",
+   "name": "Rong Ge",
+   "aliases": [],
+   "dblp": [
+    "89/6869-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:russell-j-funk-dblpbcdxehhi",
+   "name": "Russell J. Funk",
+   "aliases": [],
+   "dblp": [
+    "123/4778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:saladi-rahul-dblpegxieaj",
+   "name": "Saladi Rahul",
+   "aliases": [],
+   "dblp": [
+    "46/8409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanjoy-dasgupta-dblpdexfjgh",
+   "name": "Sanjoy Dasgupta",
+   "aliases": [],
+   "dblp": [
+    "34/5967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sean-dewar-dblpcgbxdaja",
+   "name": "Sean Dewar",
+   "aliases": [],
+   "dblp": [
+    "261/3090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shreyas-n-samaga-dblpcidxfigg",
+   "name": "Shreyas N. Samaga",
+   "aliases": [],
+   "dblp": [
+    "283/5866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siddharth-barman-dblpgdxehi",
+   "name": "Siddharth Barman",
+   "aliases": [],
+   "dblp": [
+    "63/478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:soham-mukherjee-dblpccixjcdh",
+   "name": "Soham Mukherjee",
+   "aliases": [],
+   "dblp": [
+    "228/9237"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:songzhu-zheng-dblpccgxejcf",
+   "name": "Songzhu Zheng",
+   "aliases": [],
+   "dblp": [
+    "226/4925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steven-j-gortler-dblpigxdheh",
+   "name": "Steven J. Gortler",
+   "aliases": [],
+   "dblp": [
+    "86/3747"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tegan-emerson-dblpbfjxjfja",
+   "name": "Tegan Emerson",
+   "aliases": [],
+   "dblp": [
+    "159/9590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-g-dietterich-dblpdxtgdietterich",
+   "name": "Thomas G. Dietterich",
+   "aliases": [],
+   "dblp": [
+    "d/TGDietterich"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tillmann-miltzow-dblpdhxicba",
+   "name": "Tillmann Miltzow",
+   "aliases": [],
+   "dblp": [
+    "37/8210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:twan-van-laarhoven-dblpjdxbadgh",
+   "name": "Twan van Laarhoven",
+   "aliases": [],
+   "dblp": [
+    "93/10367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vissarion-fisikopoulos-dblpehxjdge",
+   "name": "Vissarion Fisikopoulos",
+   "aliases": [],
+   "dblp": [
+    "47/9364"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vivek-srikumar-dblpdhxee",
+   "name": "Vivek Srikumar",
+   "aliases": [],
+   "dblp": [
+    "37/44"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wai-ming-tai-dblpbfgxabbg",
+   "name": "Wai Ming Tai",
+   "aliases": [],
+   "dblp": [
+    "156/0116"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:woongjo-choi-dblpcjhxcjbd",
+   "name": "WoongJo Choi",
+   "aliases": [],
+   "dblp": [
+    "297/2913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wouter-meulemans-dblpdaxiede",
+   "name": "Wouter Meulemans",
+   "aliases": [],
+   "dblp": [
+    "30/8434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiaoling-hu-dblpfjxbbbbdyc",
+   "name": "Xiaoling Hu",
+   "aliases": [],
+   "dblp": [
+    "59/11113-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yichu-zhou-dblpbgjxbcia",
+   "name": "Yichu Zhou",
+   "aliases": [],
+   "dblp": [
+    "169/1280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yikai-zhang-dblpcbfxdjgcyd",
+   "name": "Yikai Zhang",
+   "aliases": [],
+   "dblp": [
+    "215/3962-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yu-liu",
+   "name": "Yu Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yufei-tao-dblptxyufeitao",
+   "name": "Yufei Tao",
+   "aliases": [],
+   "dblp": [
+    "t/YufeiTao"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zachary-new-dblpchfxdfhj",
+   "name": "Zachary New",
+   "aliases": [],
+   "dblp": [
+    "275/3579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wagoml2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jonathan-lenchner-dblpffxebgb",
+     "as_printed": "Jonathan Lenchner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eli-packer-dblpgaxecig",
+     "as_printed": "Eli Packer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jinhui-xu-dblpcexgedhyb",
+     "as_printed": "Jinhui Xu",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "invited",
+   "title": "New Algorithms for Similarity Search in High Dimensions",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:piotr-indyk-dblpixpiotrindyk",
+     "as_printed": "Piotr Indyk"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "High Dimensional Mode Estimation via Graphical Models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chao-chen-dblpggxdabjybc",
+     "as_printed": "Chao Chen"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Declutter and Resample: Towards parameter free denoising",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mickael-buchet-dblpbdbxggei",
+     "as_printed": "Mickaël Buchet"
+    },
+    {
+     "id": "name:tamal-k-dey-dblpdxtamalkdey",
+     "as_printed": "Tamal K. Dey"
+    },
+    {
+     "id": "name:jiayuan-wang-dblpbdaxhiee",
+     "as_printed": "Jiayuan Wang"
+    },
+    {
+     "id": "name:yusu-wang-dblpcixfhefyb",
+     "as_printed": "Yusu Wang"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "invited",
+   "title": "The Geometry of Interactive Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sanjoy-dasgupta-dblpdexfjgh",
+     "as_printed": "Sanjoy Dasgupta"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Persistent Homology of Classifier Decision Boundaries",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kush-r-varshney-dblpacxdagj",
+     "as_printed": "Kush R. Varshney"
+    },
+    {
+     "id": "name:karthikeyan-natesan-ramamurthy-dblpfixhiaa",
+     "as_printed": "Karthikeyan Natesan Ramamurthy"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Consistent Estimation of the Graphon Cluster Tree",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:justin-eldridge-dblpbgexhehd",
+     "as_printed": "Justin Eldridge"
+    },
+    {
+     "id": "name:mikhail-belkin-dblpebxcddh",
+     "as_printed": "Mikhail Belkin"
+    },
+    {
+     "id": "name:yusu-wang-dblpcixfhefyb",
+     "as_printed": "Yusu Wang"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "A Geometric Approach for K-Means Clustering with Distributed Dimensions",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hu-ding-dblphexjhjeyd",
+     "as_printed": "Hu Ding"
+    },
+    {
+     "id": "name:yu-liu",
+     "as_printed": "Yu Liu"
+    },
+    {
+     "id": "name:lingxiao-huang-dblpbbjxeibe",
+     "as_printed": "Lingxiao Huang"
+    },
+    {
+     "id": "name:jian-li-dblpddxfeeiybf",
+     "as_printed": "Jian Li"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Global completability of matrix factorizations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cyril-j-stark-dblpbfgxacji",
+     "as_printed": "Cyril J. Stark"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2017:000",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2017:001",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jinhui-xu-dblpcexgedhyb",
+     "as_printed": "Jinhui Xu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2017:002",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2017:003",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Metric denoising: A geometric perspective",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yusu-wang-dblpcixfhefyb",
+     "as_printed": "Yusu Wang"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2017:004",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Federated Model for Surveillance and Non-Cooperative CCTV Face Recognition",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:brian-c-lovell-dblpajxcdeh",
+     "as_printed": "Brian C. Lovell"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2017:005",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Algorithms and Data Structures in Spaces of Curves",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anne-driemel-dblpdjxiaaa",
+     "as_printed": "Anne Driemel"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2017:006",
+   "edition": 2,
+   "year": 2017,
+   "kind": "invited",
+   "title": "On the computational hardness of DBSCAN: From Static to Dynamic",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yufei-tao-dblptxyufeitao",
+     "as_printed": "Yufei Tao"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2018:000",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2018:001",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jinhui-xu-dblpcexgedhyb",
+     "as_printed": "Jinhui Xu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anne-driemel-dblpdjxiaaa",
+     "as_printed": "Anne Driemel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2018:002",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2018:003",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Stratification Learning with Computational Topology: Overview, Challenges, and Opportunities",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bei-wang-dblpaixgdjbyb",
+     "as_printed": "Bei Wang"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2018:004",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Topological Data Analysis for Roads and Histology",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:brittany-terese-fasy-dblpfcxhchc",
+     "as_printed": "Brittany Terese Fasy"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2018:005",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Practical Theory for Geometric Center Based Clustering",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:melanie-schmidt-dblpghxhcceyb",
+     "as_printed": "Melanie Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2018:006",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Randomized Projections for Geometric Search in High Dimension",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ioannis-z-emiris-dblpexizemiris",
+     "as_printed": "Ioannis Z. Emiris"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:000",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2019:001",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jinhui-xu-dblpcexgedhyb",
+     "as_printed": "Jinhui Xu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:002",
+   "edition": 4,
+   "year": 2019,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2019:003",
+   "edition": 4,
+   "year": 2019,
+   "kind": "invited",
+   "title": "A Primer on the Geometry in Machine Learning (tutorial)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:004",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Condensation for the Approximate Nearest-Neighbor Rule",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alejandro-flores-velazco-dblpfcxbbeja",
+     "as_printed": "Alejandro Flores-Velazco"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:005",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Relative Error RKHS Embeddings for Gaussian Kernels",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:wai-ming-tai-dblpbfgxabbg",
+     "as_printed": "Wai Ming Tai"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:006",
+   "edition": 4,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Approaches to Robust Artificial Intelligence: Can Geometry Help?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:thomas-g-dietterich-dblpdxtgdietterich",
+     "as_printed": "Thomas G. Dietterich"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:007",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "On the Geometry of Adversarial Examples",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:marc-khoury-dblpdcxihfg",
+     "as_printed": "Marc Khoury"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2019:008",
+   "edition": 4,
+   "year": 2019,
+   "kind": "talk",
+   "title": "A Topological Regularizer for Classifiers via Persistent Homology",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chao-chen-dblpggxdabjybc",
+     "as_printed": "Chao Chen"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:000",
+   "edition": 5,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2021:001",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hu-ding-dblphexjhjeyd",
+     "as_printed": "Hu Ding",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:002",
+   "edition": 5,
+   "year": 2021,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2021:003",
+   "edition": 5,
+   "year": 2021,
+   "kind": "invited",
+   "title": "Geometry and Landscape for Nonconvex Functions",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rong-ge-dblpijxgigjyb",
+     "as_printed": "Rong Ge"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:004",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Optimal Algorithms for Range Searching over Multi-Armed Bandits",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:siddharth-barman-dblpgdxehi",
+     "as_printed": "Siddharth Barman"
+    },
+    {
+     "id": "name:ramakrishnan-krishnamurthy-dblpcjcxcggi",
+     "as_printed": "Ramakrishnan Krishnamurthy"
+    },
+    {
+     "id": "name:saladi-rahul-dblpegxieaj",
+     "as_printed": "Saladi Rahul"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:005",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Geometric Disentanglement by Random Convex Polytopes",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-joswig-dblpifxdgeb",
+     "as_printed": "Michael Joswig"
+    },
+    {
+     "id": "name:marek-kaluba-dblpcbixdidb",
+     "as_printed": "Marek Kaluba"
+    },
+    {
+     "id": "name:lukas-ruff-dblpcccxjiei",
+     "as_printed": "Lukas Ruff"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:006",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Obstructing Classification Via Projection",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:pantea-haghighatkhah-dblpcjdxggbe",
+     "as_printed": "Pantea Haghighatkhah"
+    },
+    {
+     "id": "name:wouter-meulemans-dblpdaxiede",
+     "as_printed": "Wouter Meulemans"
+    },
+    {
+     "id": "name:bettina-speckmann-dblpsxbettinaspeckmann",
+     "as_printed": "Bettina Speckmann"
+    },
+    {
+     "id": "name:jerome-urhausen-dblpbfdxbcjj",
+     "as_printed": "Jérôme Urhausen"
+    },
+    {
+     "id": "name:kevin-verbeek-dblphjxehei",
+     "as_printed": "Kevin Verbeek"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:007",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Classification based on Topological Data Analysis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rolando-kindelan-dblpciexjfad",
+     "as_printed": "Rolando Kindelan"
+    },
+    {
+     "id": "name:jose-frias-dblpciexiigf",
+     "as_printed": "José Frías"
+    },
+    {
+     "id": "name:mauricio-cerda-dblpijxcgic",
+     "as_printed": "Mauricio Cerda"
+    },
+    {
+     "id": "name:nancy-hitschfeld-dblphxnancyhitschfeldkahler",
+     "as_printed": "Nancy Hitschfeld"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:008",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Fuzzy Simplicial Networks: A Topology-Inspired Model to Improve Task Generalization in Few-shot Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:henry-kvinge-dblpccdxedfg",
+     "as_printed": "Henry Kvinge"
+    },
+    {
+     "id": "name:zachary-new-dblpchfxdfhj",
+     "as_printed": "Zachary New"
+    },
+    {
+     "id": "name:nico-courts-dblpchfxdchh",
+     "as_printed": "Nico Courts"
+    },
+    {
+     "id": "name:jung-h-lee-dblpcjxbacjyc",
+     "as_printed": "Jung H. Lee"
+    },
+    {
+     "id": "name:lauren-a-phillips-dblpchfxdcjc",
+     "as_printed": "Lauren A. Phillips"
+    },
+    {
+     "id": "name:courtney-d-corley-dblpchxbcgc",
+     "as_printed": "Courtney D. Corley"
+    },
+    {
+     "id": "name:aaron-tuor-dblpbjfxibgb",
+     "as_printed": "Aaron Tuor"
+    },
+    {
+     "id": "name:andrew-avila-dblpchfxdahf",
+     "as_printed": "Andrew Avila"
+    },
+    {
+     "id": "name:nathan-o-hodas-dblphexbbehb",
+     "as_printed": "Nathan O. Hodas"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:009",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Geometric Message Passing Schemes with Cell Complex Neural Networks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mustafa-hajij-dblpbifxbbbj",
+     "as_printed": "Mustafa Hajij"
+    },
+    {
+     "id": "name:kyle-istvan-dblpchexbaad",
+     "as_printed": "Kyle Istvan"
+    },
+    {
+     "id": "name:ghada-zamzmi-dblpcfixijij",
+     "as_printed": "Ghada Zamzmi"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:010",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Training Neural Networks is ER-complete",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mikkel-abrahamsen-dblpbcjxgcdb",
+     "as_printed": "Mikkel Abrahamsen"
+    },
+    {
+     "id": "name:linda-kleist-dblpbfexfefh",
+     "as_printed": "Linda Kleist"
+    },
+    {
+     "id": "name:tillmann-miltzow-dblpdhxicba",
+     "as_printed": "Tillmann Miltzow"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:011",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Truncated Log-concave Sampling with Reflective Hamiltonian Monte Carlo",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:apostolos-chalkis-dblpcbhxcaih",
+     "as_printed": "Apostolos Chalkis"
+    },
+    {
+     "id": "name:vissarion-fisikopoulos-dblpehxjdge",
+     "as_printed": "Vissarion Fisikopoulos"
+    },
+    {
+     "id": "name:marios-papachristou-dblpbebxgdgb",
+     "as_printed": "Marios Papachristou"
+    },
+    {
+     "id": "name:elias-p-tsigaridas-dblphhxegje",
+     "as_printed": "Elias P. Tsigaridas"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2021:012",
+   "edition": 5,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Boundary-Sensitive Approach for Approximate Nearest-Neighbor Classification",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alejandro-flores-velazco-dblpfcxbbeja",
+     "as_printed": "Alejandro Flores-Velazco"
+    },
+    {
+     "id": "name:david-m-mount-dblpmxdavidmmount",
+     "as_printed": "David M. Mount"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:000",
+   "edition": 6,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2022:001",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hu-ding-dblphexjhjeyd",
+     "as_printed": "Hu Ding",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mustafa-hajij-dblpbifxbbbj",
+     "as_printed": "Mustafa Hajij",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:002",
+   "edition": 6,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2022:003",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Coresets for the k-Center Problem with Outliers",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:leyla-biabani-dblpdahxeegg",
+     "as_printed": "Leyla Biabani"
+    },
+    {
+     "id": "name:mark-de-berg-dblpbxmarkdeberg",
+     "as_printed": "Mark de Berg"
+    },
+    {
+     "id": "name:morteza-monemizadeh-dblpbbxedcc",
+     "as_printed": "Morteza Monemizadeh"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:004",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The QR Decomposition for Radial Neural Networks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:iordan-ganev-dblpcgaxjbfj",
+     "as_printed": "Iordan Ganev"
+    },
+    {
+     "id": "name:twan-van-laarhoven-dblpjdxbadgh",
+     "as_printed": "Twan van Laarhoven"
+    },
+    {
+     "id": "name:robin-walters-dblpcfixdebg",
+     "as_printed": "Robin Walters"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:005",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The Influence of Dimensions on the Complexity of Computing Decision Trees",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jules-wulms-dblpbffxedgb",
+     "as_printed": "Jules Wulms"
+    },
+    {
+     "id": "name:stephen-g-kobourov-dblpjixcieb",
+     "as_printed": "Stephen G. Kobourov"
+    },
+    {
+     "id": "name:maarten-loffler-dblpegxgeci",
+     "as_printed": "Maarten Löffler"
+    },
+    {
+     "id": "name:fabrizio-montecchiani-dblpegxbacgh",
+     "as_printed": "Fabrizio Montecchiani"
+    },
+    {
+     "id": "name:marcin-pilipczuk-dblpajxegdg",
+     "as_printed": "Marcin Pilipczuk"
+    },
+    {
+     "id": "name:ignaz-rutter-dblpjjxee",
+     "as_printed": "Ignaz Rutter"
+    },
+    {
+     "id": "name:raimund-seidel-dblpsxraimundseidel",
+     "as_printed": "Raimund Seidel"
+    },
+    {
+     "id": "name:manuel-sorge-dblpfexddhb",
+     "as_printed": "Manuel Sorge"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:006",
+   "edition": 6,
+   "year": 2022,
+   "kind": "invited",
+   "title": "Signal Processing on Graphs and Complexes",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-t-schaub-dblphcxbacgd",
+     "as_printed": "Michael T. Schaub"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:007",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Maximum Likelihood Thresholds via Graph Rigidity",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:louis-theran-dblpbcxeffh",
+     "as_printed": "Louis Theran"
+    },
+    {
+     "id": "name:daniel-irving-bernstein-dblpbfexggff",
+     "as_printed": "Daniel Irving Bernstein"
+    },
+    {
+     "id": "name:sean-dewar-dblpcgbxdaja",
+     "as_printed": "Sean Dewar"
+    },
+    {
+     "id": "name:steven-j-gortler-dblpigxdheh",
+     "as_printed": "Steven J. Gortler"
+    },
+    {
+     "id": "name:anthony-nixon-dblpebxbajgd",
+     "as_printed": "Anthony Nixon"
+    },
+    {
+     "id": "name:meera-sitharam-dblpihxbfec",
+     "as_printed": "Meera Sitharam"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:008",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Persistent Homology for Trojan Detection",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chao-chen-dblpggxdabjybc",
+     "as_printed": "Chao Chen"
+    },
+    {
+     "id": "name:songzhu-zheng-dblpccgxejcf",
+     "as_printed": "Songzhu Zheng"
+    },
+    {
+     "id": "name:yikai-zhang-dblpcbfxdjgcyd",
+     "as_printed": "Yikai Zhang"
+    },
+    {
+     "id": "name:hubert-wagner-dblpbbxehca",
+     "as_printed": "Hubert Wagner"
+    },
+    {
+     "id": "name:mayank-goswami-dblpjaxjggb",
+     "as_printed": "Mayank Goswami"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2022:009",
+   "edition": 6,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Fiber Bundle Morphisms as a Framework for Modeling Many-to-Many Maps",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:elizabeth-coda-dblpdbhxadah",
+     "as_printed": "Elizabeth Coda"
+    },
+    {
+     "id": "name:nico-courts-dblpchfxdchh",
+     "as_printed": "Nico Courts"
+    },
+    {
+     "id": "name:colby-wight-dblpcidxgeif",
+     "as_printed": "Colby Wight"
+    },
+    {
+     "id": "name:loc-truong-dblpcgdxhbeg",
+     "as_printed": "Loc Truong"
+    },
+    {
+     "id": "name:woongjo-choi-dblpcjhxcjbd",
+     "as_printed": "WoongJo Choi"
+    },
+    {
+     "id": "name:charles-godfrey-dblpdbhxaagg",
+     "as_printed": "Charles Godfrey"
+    },
+    {
+     "id": "name:tegan-emerson-dblpbfjxjfja",
+     "as_printed": "Tegan Emerson"
+    },
+    {
+     "id": "name:keerti-kappagantula-dblpcjhxeadb",
+     "as_printed": "Keerti Kappagantula"
+    },
+    {
+     "id": "name:henry-kvinge-dblpccdxedfg",
+     "as_printed": "Henry Kvinge"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:000",
+   "edition": 7,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2023:001",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hubert-wagner-dblpbbxehca",
+     "as_printed": "Hubert Wagner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:002",
+   "edition": 7,
+   "year": 2023,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2023:003",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Topology of Artificial Neuron Activations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bei-wang-dblpaixgdjbyb",
+     "as_printed": "Bei Wang"
+    },
+    {
+     "id": "name:archit-rathore-dblpcfaxdihf",
+     "as_printed": "Archit Rathore"
+    },
+    {
+     "id": "name:yichu-zhou-dblpbgjxbcia",
+     "as_printed": "Yichu Zhou"
+    },
+    {
+     "id": "name:vivek-srikumar-dblpdhxee",
+     "as_printed": "Vivek Srikumar"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:004",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Topological Optimization with Big Steps",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:arnur-nigmetov-dblpbhdxehce",
+     "as_printed": "Arnur Nigmetov"
+    },
+    {
+     "id": "name:dmitriy-morozov-dblpiaxffha",
+     "as_printed": "Dmitriy Morozov"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:005",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "A Normalized Bottleneck Distance on Persistence Diagrams and Homology Preservation under Dimension Reduction",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bala-krishnamoorthy-dblpfdxgei",
+     "as_printed": "Bala Krishnamoorthy"
+    },
+    {
+     "id": "name:nathan-may-dblpdejxchej",
+     "as_printed": "Nathan May"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:006",
+   "edition": 7,
+   "year": 2023,
+   "kind": "invited",
+   "title": "Revisiting the Economics of Large Language Models with Neural Scaling Laws and Dynamic Sparsity",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:anshumali-shrivastava-dblpgdxjici",
+     "as_printed": "Anshumali Shrivastava"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:007",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Topological Representation and Topological Uncertainty for Biomedical Image Analysis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:chao-chen-dblpggxdabjybc",
+     "as_printed": "Chao Chen"
+    },
+    {
+     "id": "name:xiaoling-hu-dblpfjxbbbbdyc",
+     "as_printed": "Xiaoling Hu"
+    },
+    {
+     "id": "name:dimitris-samaras-dblpsxdimitrissamaras",
+     "as_printed": "Dimitris Samaras"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:008",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "GRIL: A 2-parameter Persistence Based Vectorization for Machine Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:shreyas-n-samaga-dblpcidxfigg",
+     "as_printed": "Shreyas N. Samaga"
+    },
+    {
+     "id": "name:cheng-xin-dblpbgixijhc",
+     "as_printed": "Cheng Xin"
+    },
+    {
+     "id": "name:soham-mukherjee-dblpccixjcdh",
+     "as_printed": "Soham Mukherjee"
+    },
+    {
+     "id": "name:tamal-k-dey-dblpdxtamalkdey",
+     "as_printed": "Tamal K. Dey"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:009",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Improved stability results for the medial axis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:mathijs-wintraecken-dblpbehxfdhd",
+     "as_printed": "Mathijs Wintraecken"
+    },
+    {
+     "id": "name:hana-dal-poz-kourimska-dblpdccxjafe",
+     "as_printed": "Hana Dal Poz Kourimská"
+    },
+    {
+     "id": "name:andre-lieutier-dblpbdxfahf",
+     "as_printed": "André Lieutier"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2023:010",
+   "edition": 7,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Nearly Optimal Steiner Trees using Graph Neural Network Assisted Monte Carlo Tree Search",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:reyan-ahmed-dblpbjixbajc",
+     "as_printed": "Reyan Ahmed"
+    },
+    {
+     "id": "name:mithun-ghosh-dblpcdhxjice",
+     "as_printed": "Mithun Ghosh"
+    },
+    {
+     "id": "name:kwang-sung-jun-dblpiixiebb",
+     "as_printed": "Kwang-Sung Jun"
+    },
+    {
+     "id": "name:stephen-g-kobourov-dblpjixcieb",
+     "as_printed": "Stephen G. Kobourov"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:000",
+   "edition": 8,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2024:001",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:alexander-munteanu-dblpbefxddia",
+     "as_printed": "Alexander Munteanu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jeff-m-phillips-dblpbhxdjdd",
+     "as_printed": "Jeff M. Phillips",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:002",
+   "edition": 8,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wagoml2024:003",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Quantifying Geometric-Topological Interactions using Mixup Barcodes",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:hubert-wagner-dblpbbxehca",
+     "as_printed": "Hubert Wagner"
+    },
+    {
+     "id": "name:nickolas-arustamyan-dblpdhbxcjej",
+     "as_printed": "Nickolas Arustamyan"
+    },
+    {
+     "id": "name:matthew-wheeler-dblpbhaxebej",
+     "as_printed": "Matthew Wheeler"
+    },
+    {
+     "id": "name:peter-bubenik-dblpebxchf",
+     "as_printed": "Peter Bubenik"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:004",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Do Language Models See a Space?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jan-hula-dblpcaaxjjcj",
+     "as_printed": "Jan Hula"
+    },
+    {
+     "id": "name:jiri-janecek-dblpcaixfide",
+     "as_printed": "Jiri Janecek"
+    },
+    {
+     "id": "name:david-mojzisek-dblpdadxbfcj",
+     "as_printed": "David Mojzisek"
+    },
+    {
+     "id": "name:mikolas-janota-dblpfgxcece",
+     "as_printed": "Mikolas Janota"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:005",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Box Filtration",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bala-krishnamoorthy-dblpfdxgei",
+     "as_printed": "Bala Krishnamoorthy"
+    },
+    {
+     "id": "name:enrique-alvarado-dblpchfxhebf",
+     "as_printed": "Enrique Alvarado"
+    },
+    {
+     "id": "name:prashant-gupta-dblpidxjabd",
+     "as_printed": "Prashant Gupta"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:006",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Diffusion Geometry for Machine Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:iolo-jones-dblpdgaxbahg",
+     "as_printed": "Iolo Jones"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:007",
+   "edition": 8,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Learning from Data with Geometric Properties",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dimitrios-gunopulos-dblpgxdimitriosgunopulos",
+     "as_printed": "Dimitrios Gunopulos"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:008",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "The Survival Analysis of Topological Features of Knowledge Networks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lori-ziegelmeier-dblpgjxbajgc",
+     "as_printed": "Lori Ziegelmeier"
+    },
+    {
+     "id": "name:russell-j-funk-dblpbcdxehhi",
+     "as_printed": "Russell J. Funk"
+    },
+    {
+     "id": "name:jingyi-guan-dblpjjxjagc",
+     "as_printed": "Jingyi Guan"
+    },
+    {
+     "id": "name:jason-owen-smith-dblpaexiabb",
+     "as_printed": "Jason Owen-Smith"
+    },
+    {
+     "id": "name:adam-schroeder-dblpbjfxffba",
+     "as_printed": "Adam Schroeder"
+    }
+   ]
+  },
+  {
+   "id": "wagoml2024:009",
+   "edition": 8,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Improved learning via k-DTW: a novel dissimilarity measure for curves",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:alexander-munteanu-dblpbefxddia",
+     "as_printed": "Alexander Munteanu"
+    },
+    {
+     "id": "name:amer-krivosija-dblpbhdxefjd",
+     "as_printed": "Amer Krivošija"
+    },
+    {
+     "id": "name:andre-nusser-dblpbegxjgia",
+     "as_printed": "André Nusser"
+    },
+    {
+     "id": "name:chris-schwiegelshohn-dblpeixhbid",
+     "as_printed": "Chris Schwiegelshohn"
+    }
+   ]
+  }
+ ]
+}

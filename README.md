@@ -55,6 +55,9 @@ one person can be followed **across conferences**, and co-author links can be se
 | 6 workshops held with SIGMETRICS and also elsewhere: [JSSPP](https://atlas-science.github.io/JSSPP_atlas/), [SPDT (PDD)](https://atlas-science.github.io/SPDT_atlas/), [MineNet](https://atlas-science.github.io/MineNet_atlas/), [TeaPACS](https://atlas-science.github.io/TeaPACS_atlas/), [DCC](https://atlas-science.github.io/DCC_atlas/), [NetEcon (W-PIN)](https://atlas-science.github.io/NetEcon_atlas/) | repositories: [JSSPP_atlas](https://github.com/ATLAS-science/JSSPP_atlas), [SPDT_atlas](https://github.com/ATLAS-science/SPDT_atlas), [MineNet_atlas](https://github.com/ATLAS-science/MineNet_atlas), [TeaPACS_atlas](https://github.com/ATLAS-science/TeaPACS_atlas), [DCC_atlas](https://github.com/ATLAS-science/DCC_atlas), [NetEcon_atlas](https://github.com/ATLAS-science/NetEcon_atlas) |
 | SPAA: ACM Symposium on Parallelism in Algorithms and Architectures (Symposium on Parallel Algorithms and Architectures until 2002; 1989-2026) | [site](https://atlas-science.github.io/SPAA_atlas/) · [repository](https://github.com/ATLAS-science/SPAA_atlas) |
 | 7 workshops held with SPAA (2012-2026) | [list](https://github.com/ATLAS-science/SPAA_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/SPAA_atlas) (a folder for each) |
+| STOC: ACM Symposium on Theory of Computing (1969-2026) | [site](https://atlas-science.github.io/STOC_atlas/) · [repository](https://github.com/ATLAS-science/STOC_atlas) |
+| 58 workshops held only with STOC (2012-2026) | [list](https://github.com/ATLAS-science/STOC_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/STOC_atlas) (a folder for each) |
+| [WaGoML](https://atlas-science.github.io/WaGoML_atlas/): Workshop on Geometry and Machine Learning (2016-2024), held with STOC once and since then with SoCG | [repository](https://github.com/ATLAS-science/WaGoML_atlas) |
 
 ## What you see
 

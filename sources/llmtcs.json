@@ -1,0 +1,262 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "llmtcs",
+  "short": "Understanding LLMs via TCS",
+  "name": "Workshop on Understanding Large Language Models via the Lens of Theoretical Computer Science",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/llmtcs/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2026,
+   "dates": "June 25-26, 2026",
+   "place": "Salt Lake City, UT, USA",
+   "web": "https://anaymehrotra.com/stoc-2026-understanding-llms/",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amin-saberi-dblpcixeabh",
+   "name": "Amin Saberi",
+   "aliases": [],
+   "dblp": [
+    "28/4017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anay-mehrotra-dblpcdexiiai",
+   "name": "Anay Mehrotra",
+   "aliases": [],
+   "dblp": [
+    "234/8808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bingbin-liu-dblpcccxbffe",
+   "name": "Bingbin Liu",
+   "aliases": [],
+   "dblp": [
+    "222/1554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:binghui-peng-dblpcbaxcgbj",
+   "name": "Binghui Peng",
+   "aliases": [],
+   "dblp": [
+    "210/2619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:grigoris-velegkas-dblpcfexbiif",
+   "name": "Grigoris Velegkas",
+   "aliases": [],
+   "dblp": [
+    "254/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jon-m-kleinberg-dblpkxjonmkleinberg",
+   "name": "Jon M. Kleinberg",
+   "aliases": [],
+   "dblp": [
+    "k/JonMKleinberg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:josh-alman-dblpbggxbgce",
+   "name": "Josh Alman",
+   "aliases": [],
+   "dblp": [
+    "166/1624"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nika-haghtalab-dblpbejxbcgf",
+   "name": "Nika Haghtalab",
+   "aliases": [],
+   "dblp": [
+    "149/1265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vatsal-sharan-dblpbcgxcfed",
+   "name": "Vatsal Sharan",
+   "aliases": [],
+   "dblp": [
+    "126/2543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "llmtcs2026:000",
+   "edition": 1,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "llmtcs2026:001",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:anay-mehrotra-dblpcdexiiai",
+     "as_printed": "Anay Mehrotra",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amin-saberi-dblpcixeabh",
+     "as_printed": "Amin Saberi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:grigoris-velegkas-dblpcfexbiif",
+     "as_printed": "Grigoris Velegkas",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "llmtcs2026:002",
+   "edition": 1,
+   "year": 2026,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "llmtcs2026:003",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Distortion of AI Alignment: Does Preference Optimization optimize for preferences?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nika-haghtalab-dblpbejxbcgf",
+     "as_printed": "Nika Haghtalab"
+    }
+   ]
+  },
+  {
+   "id": "llmtcs2026:004",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Fine-Grained Complexity and the pursuit of Fast Attention",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:josh-alman-dblpbggxbgce",
+     "as_printed": "Josh Alman"
+    }
+   ]
+  },
+  {
+   "id": "llmtcs2026:005",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Breadth and Density for Language Generation in the Limit",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jon-m-kleinberg-dblpkxjonmkleinberg",
+     "as_printed": "Jon M. Kleinberg"
+    }
+   ]
+  },
+  {
+   "id": "llmtcs2026:006",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Hands-On Experience Using Frontier LLMs for TCS Research",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:binghui-peng-dblpcbaxcgbj",
+     "as_printed": "Binghui Peng"
+    }
+   ]
+  },
+  {
+   "id": "llmtcs2026:007",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Using Algorithms to Understand Transformers (and Using Transformers to Understand Algorithms)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vatsal-sharan-dblpbcgxcfed",
+     "as_printed": "Vatsal Sharan"
+    }
+   ]
+  },
+  {
+   "id": "llmtcs2026:008",
+   "edition": 1,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Improving Reasoning Efficiency Through Theoretically Informed Sandboxes",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:bingbin-liu-dblpcccxbffe",
+     "as_printed": "Bingbin Liu"
+    }
+   ]
+  }
+ ]
+}

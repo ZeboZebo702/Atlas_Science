@@ -1,0 +1,257 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "deeplearn",
+  "short": "Theory of Deep Learning",
+  "name": "Workshop Towards Theoretical Understanding of Deep Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/deeplearn/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "June 29, 2018",
+   "place": "Los Angeles, CA, USA",
+   "web": "https://acm-stoc.org/stoc2018/",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amit-daniely-dblpbjxhiaf",
+   "name": "Amit Daniely",
+   "aliases": [],
+   "dblp": [
+    "19/7805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ohad-shamir-dblpbcxfijh",
+   "name": "Ohad Shamir",
+   "aliases": [],
+   "dblp": [
+    "12/5897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rong-ge-dblpijxgigjyb",
+   "name": "Rong Ge",
+   "aliases": [],
+   "dblp": [
+    "89/6869-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tengyu-ma-dblpfexjagb",
+   "name": "Tengyu Ma",
+   "aliases": [],
+   "dblp": [
+    "54/9061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aleksander-madry-dblpghxcefe",
+   "name": "Aleksander Madry",
+   "aliases": [],
+   "dblp": [
+    "67/2454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nathan-srebro-dblpfaxdgdd",
+   "name": "Nathan Srebro",
+   "aliases": [],
+   "dblp": [
+    "50/3633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanjeev-arora-dblpaxsarora",
+   "name": "Sanjeev Arora",
+   "aliases": [],
+   "dblp": [
+    "a/SArora"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "deeplearn2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deeplearn2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:amit-daniely-dblpbjxhiaf",
+     "as_printed": "Amit Daniely",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rong-ge-dblpijxgigjyb",
+     "as_printed": "Rong Ge",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tengyu-ma-dblpfexjagb",
+     "as_printed": "Tengyu Ma",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ohad-shamir-dblpbcxfijh",
+     "as_printed": "Ohad Shamir",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "deeplearn2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Understanding the \"effective capacity\" of deep nets via a compression approach",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sanjeev-arora-dblpaxsarora",
+     "as_printed": "Sanjeev Arora"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Towards ML You Can Rely On",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:aleksander-madry-dblpghxcefe",
+     "as_printed": "Aleksander Madry"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Is Depth Needed for Deep Learning? Circuit Complexity in Neural Networks",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ohad-shamir-dblpbcxfijh",
+     "as_printed": "Ohad Shamir"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Algorithmic Regularization in Over-parameterized Matrix Recovery and Neural Networks with Quadratic Activations",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tengyu-ma-dblpfexjagb",
+     "as_printed": "Tengyu Ma"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Generalization and Implicit Regularization in Deep Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:nathan-srebro-dblpfaxdgdd",
+     "as_printed": "Nathan Srebro"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Do Deep Networks have Bad Local Minima?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rong-ge-dblpijxgigjyb",
+     "as_printed": "Rong Ge"
+    }
+   ]
+  },
+  {
+   "id": "deeplearn2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "On PAC learning and deep learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amit-daniely-dblpbjxhiaf",
+     "as_printed": "Amit Daniely"
+    }
+   ]
+  }
+ ]
+}

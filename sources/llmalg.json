@@ -1,0 +1,255 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "llmalg",
+  "short": "Algorithms in the LLM Revolution",
+  "name": "Workshop on Algorithmic Opportunities in the Modern LLM Revolution",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/llmalg/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "June 24-26, 2024",
+   "place": "Vancouver, Canada",
+   "web": "https://sites.google.com/view/algos-in-llms-stoc24/home",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:atri-rudra-dblpaexejia",
+   "name": "Atri Rudra",
+   "aliases": [],
+   "dblp": [
+    "04/4980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:janardhan-kulkarni-dblpfexbjhi",
+   "name": "Janardhan Kulkarni",
+   "aliases": [],
+   "dblp": [
+    "54/1978"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ashish-sabharwal-dblpbdxbfe",
+   "name": "Ashish Sabharwal",
+   "aliases": [],
+   "dblp": [
+    "13/154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-y-fu-dblpcbixfhci",
+   "name": "Daniel Y. Fu",
+   "aliases": [],
+   "dblp": [
+    "218/5728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jelani-nelson-dblpgixdcjg",
+   "name": "Jelani Nelson",
+   "aliases": [],
+   "dblp": [
+    "68/3296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julian-shun-dblpicxjihg",
+   "name": "Julian Shun",
+   "aliases": [],
+   "dblp": [
+    "82/9876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:simran-arora-dblpcedxcdec",
+   "name": "Simran Arora",
+   "aliases": [],
+   "dblp": [
+    "243/2342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zeyuan-allen-zhu-dblpbaxhfdg",
+   "name": "Zeyuan Allen-Zhu",
+   "aliases": [],
+   "dblp": [
+    "10/7536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "llmalg2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "llmalg2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:janardhan-kulkarni-dblpfexbjhi",
+     "as_printed": "Janardhan Kulkarni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jelani-nelson-dblpgixdcjg",
+     "as_printed": "Jelani Nelson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:atri-rudra-dblpaexejia",
+     "as_printed": "Atri Rudra",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julian-shun-dblpicxjihg",
+     "as_printed": "Julian Shun",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "llmalg2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "llmalg2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Three Key Ideas in the LLM Revolution (tutorial)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:janardhan-kulkarni-dblpfexbjhi",
+     "as_printed": "Janardhan Kulkarni"
+    }
+   ]
+  },
+  {
+   "id": "llmalg2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Abstracting away the Deep Learning Mumbo-Jumbo (with Arithmetic Circuits) (tutorial)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:atri-rudra-dblpaexejia",
+     "as_printed": "Atri Rudra"
+    }
+   ]
+  },
+  {
+   "id": "llmalg2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Hardware-Aware Efficient Primitives for Machine Learning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-y-fu-dblpcbixfhci",
+     "as_printed": "Daniel Y. Fu"
+    }
+   ]
+  },
+  {
+   "id": "llmalg2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Understanding and improving efficient machine learning models",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:simran-arora-dblpcedxcdec",
+     "as_printed": "Simran Arora"
+    }
+   ]
+  },
+  {
+   "id": "llmalg2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "How Far Can LLMs Go? Computational Limits on the Underlying Neural Architectures",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ashish-sabharwal-dblpbdxbfe",
+     "as_printed": "Ashish Sabharwal"
+    }
+   ]
+  },
+  {
+   "id": "llmalg2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Physics of Language Models: from Newton, Kepler, Brahe to a Level-2 Reasoning Skill Beyond Humans",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:zeyuan-allen-zhu-dblpbaxhfdg",
+     "as_printed": "Zeyuan Allen-Zhu"
+    }
+   ]
+  }
+ ]
+}

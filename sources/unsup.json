@@ -1,0 +1,226 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "unsup",
+  "short": "Unsupervised Machine Learning",
+  "name": "Workshop on Overcoming the Intractability Bottleneck in Unsupervised Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/STOC_atlas",
+  "site": "https://atlas-science.github.io/STOC_atlas/unsup/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "May 31, 2014",
+   "place": "New York, NY, USA",
+   "web": "https://acm-stoc.org/stoc2014/tutorials.shtml",
+   "programme": true,
+   "host": "stoc"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ankur-moitra-dblpaexjfc",
+   "name": "Ankur Moitra",
+   "aliases": [],
+   "dblp": [
+    "04/952"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rong-ge-dblpijxgigjyb",
+   "name": "Rong Ge",
+   "aliases": [],
+   "dblp": [
+    "89/6869-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanjeev-arora-dblpaxsarora",
+   "name": "Sanjeev Arora",
+   "aliases": [],
+   "dblp": [
+    "a/SArora"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-hsu-dblphxdanielhsu",
+   "name": "Daniel Hsu",
+   "aliases": [],
+   "dblp": [
+    "h/DanielHsu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-i-jordan-dblpjxmichaelijordan",
+   "name": "Michael I. Jordan",
+   "aliases": [],
+   "dblp": [
+    "j/MichaelIJordan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yann-lecun-dblplxyannlecun",
+   "name": "Yann LeCun",
+   "aliases": [],
+   "dblp": [
+    "l/YannLeCun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "unsup2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "unsup2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sanjeev-arora-dblpaxsarora",
+     "as_printed": "Sanjeev Arora",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rong-ge-dblpijxgigjyb",
+     "as_printed": "Rong Ge",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ankur-moitra-dblpaexjfc",
+     "as_printed": "Ankur Moitra",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "unsup2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "unsup2014:003",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Intractable problems in unsupervised learning: a new frontier for theoretical CS",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sanjeev-arora-dblpaxsarora",
+     "as_printed": "Sanjeev Arora"
+    }
+   ]
+  },
+  {
+   "id": "unsup2014:004",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Nonconvex optimization techniques in ML (including deep learning) and their surprising power",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yann-lecun-dblplxyannlecun",
+     "as_printed": "Yann LeCun"
+    }
+   ]
+  },
+  {
+   "id": "unsup2014:005",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Lower bounds on the performance of polynomial-time algorithms for sparse linear regression",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-i-jordan-dblpjxmichaelijordan",
+     "as_printed": "Michael I. Jordan"
+    }
+   ]
+  },
+  {
+   "id": "unsup2014:006",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Tensor-decomposition based approaches for model fitting",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:daniel-hsu-dblphxdanielhsu",
+     "as_printed": "Daniel Hsu"
+    }
+   ]
+  },
+  {
+   "id": "unsup2014:007",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Provable algorithms for dictionary learning/sparse coding (and analysis of nonconvex heuristics)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:ankur-moitra-dblpaexjfc",
+     "as_printed": "Ankur Moitra"
+    }
+   ]
+  },
+  {
+   "id": "unsup2014:008",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Provable algorithms for learning some deep nets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:rong-ge-dblpijxgigjyb",
+     "as_printed": "Rong Ge"
+    }
+   ]
+  }
+ ]
+}
