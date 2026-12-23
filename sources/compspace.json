@@ -1,0 +1,876 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "compspace",
+  "short": "CompSpace",
+  "name": "Workshop on Computer Architectures in Space",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ARCS_atlas",
+  "site": "https://atlas-science.github.io/ARCS_atlas/compspace/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "April 3-6, 2017",
+   "place": "Vienna, Austria",
+   "web": "https://www.vde-verlag.de/proceedings-de/564395001.html",
+   "programme": true,
+   "host": "arcs"
+  },
+  {
+   "n": 2,
+   "year": 2018,
+   "dates": "April 9-12, 2018",
+   "place": "Braunschweig, Germany",
+   "web": "https://www.vde-verlag.de/books/454559/arcs-2018.html",
+   "programme": true,
+   "host": "arcs"
+  },
+  {
+   "n": 3,
+   "year": 2020,
+   "dates": "May 25-28, 2020",
+   "place": "Aachen, Germany (not held on site)",
+   "web": "https://doi.org/10.1007/978-3-030-52794-5",
+   "programme": true,
+   "host": "arcs"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:luca-sterpone-dblpggxdfai",
+   "name": "Luca Sterpone",
+   "aliases": [],
+   "dblp": [
+    "66/3508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sarah-azimi-dblpbgjxjcfb",
+   "name": "Sarah Azimi",
+   "aliases": [],
+   "dblp": [
+    "169/9251"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alejandro-david-velasco-dblpbfhxjaie",
+   "name": "Alejandro David Velasco",
+   "aliases": [],
+   "dblp": [
+    "157/9084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-vananti",
+   "name": "Alessandro Vananti",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-reissner",
+   "name": "Alexander Reissner",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-scharf",
+   "name": "Arthur Scharf",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bartolomeo-montrucchio-dblpefxejhi",
+   "name": "Bartolomeo Montrucchio",
+   "aliases": [],
+   "dblp": [
+    "45/4978"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-seifert-dblpbbhxjaej",
+   "name": "Bernhard Seifert",
+   "aliases": [],
+   "dblp": [
+    "117/9049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:burkart-voss-dblpcbxgjfg",
+   "name": "Burkart Voß",
+   "aliases": [],
+   "dblp": [
+    "21/6956"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:corrado-de-sio-dblpcdfxadch",
+   "name": "Corrado De Sio",
+   "aliases": [],
+   "dblp": [
+    "235/0327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:damien-daens",
+   "name": "Damien Daens",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-merodio-codinachs-dblpaaxbaade",
+   "name": "David Merodio Codinachs",
+   "aliases": [],
+   "dblp": [
+    "00/10034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diego-andres-suarez-trujillo",
+   "name": "Diego Andrés Suárez Trujillo",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-dilger-dblpcfexgaeg",
+   "name": "Erik Dilger",
+   "aliases": [],
+   "dblp": [
+    "254/6046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-casini-dblphgxdgc",
+   "name": "Fabio Casini",
+   "aliases": [],
+   "dblp": [
+    "76/362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-flederer-dblpbfexecaf",
+   "name": "Frank Flederer",
+   "aliases": [],
+   "dblp": [
+    "154/4205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriele-sorrenti-dblpdhbxfabc",
+   "name": "Gabriele Sorrenti",
+   "aliases": [],
+   "dblp": [
+    "371/5012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gasper-skvarc-bozic-dblpchaxdbbd",
+   "name": "Gasper Skvarc Bozic",
+   "aliases": [],
+   "dblp": [
+    "270/3113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-vives-vallduriola",
+   "name": "Gerard Vives Vallduriola",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannes-zollner-dblpchcxbeda",
+   "name": "Hannes Zöllner",
+   "aliases": [],
+   "dblp": [
+    "272/1430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-noel-pittet",
+   "name": "Jean-Noel Pittet",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jens-utzmann",
+   "name": "Jens Utzmann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-burgdorf",
+   "name": "Jonas Burgdorf",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karsten-gordon",
+   "name": "Karsten Gordon",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ludovica-bozzoli-dblpcagxdaie",
+   "name": "Ludovica Bozzoli",
+   "aliases": [],
+   "dblp": [
+    "206/3084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markus-p-plattner-dblpfcxijbd",
+   "name": "Markus P. Plattner",
+   "aliases": [],
+   "dblp": [
+    "52/8913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-langer-dblpbfjxiebj",
+   "name": "Martin Langer",
+   "aliases": [],
+   "dblp": [
+    "159/8419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maurizio-rebaudengo-dblpdfxdcgc",
+   "name": "Maurizio Rebaudengo",
+   "aliases": [],
+   "dblp": [
+    "35/3262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:merlin-barschke",
+   "name": "Merlin Barschke",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:monica-alderighi-dblpbaxgghc",
+   "name": "Monica Alderighi",
+   "aliases": [],
+   "dblp": [
+    "10/6672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:phillip-hagel",
+   "name": "Phillip Hagel",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-gerlich-dblphexedde",
+   "name": "Rainer Gerlich",
+   "aliases": [],
+   "dblp": [
+    "74/4334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralf-gerlich-dblphaxcdgb",
+   "name": "Ralf Gerlich",
+   "aliases": [],
+   "dblp": [
+    "70/2361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sabine-ott-dblpcgixcbjj",
+   "name": "Sabine Ott",
+   "aliases": [],
+   "dblp": [
+    "268/2199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-davin",
+   "name": "Sara Davin",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-plamauer",
+   "name": "Sebastian Plamauer",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-wenzel-dblpccjxhfjf",
+   "name": "Sebastian Wenzel",
+   "aliases": [],
+   "dblp": [
+    "229/7595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-d-angelo-dblpaexhba",
+   "name": "Sergio D'Angelo",
+   "aliases": [],
+   "dblp": [
+    "04/710"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-montenegro-dblpgjxfhgeyb",
+   "name": "Sergio Montenegro",
+   "aliases": [],
+   "dblp": [
+    "69/5764-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanja-eraerds-dblpchaxdejc",
+   "name": "Tanja Eraerds",
+   "aliases": [],
+   "dblp": [
+    "270/3492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-bromel",
+   "name": "Thomas Brömel",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-hoerbe",
+   "name": "Thomas Hoerbe",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-unterlinner-dblpchaxcjce",
+   "name": "Thomas Unterlinner",
+   "aliases": [],
+   "dblp": [
+    "270/2924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-helfers-dblpdcxebaa",
+   "name": "Tim Helfers",
+   "aliases": [],
+   "dblp": [
+    "32/4100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "compspace2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "compspace2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Radiation-induced SET on Flash-based FPGAs: Analysis and Filtering Methods",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:luca-sterpone-dblpggxdfai",
+     "as_printed": "Luca Sterpone"
+    },
+    {
+     "id": "name:sarah-azimi-dblpbgjxjcfb",
+     "as_printed": "Sarah Azimi"
+    }
+   ]
+  },
+  {
+   "id": "compspace2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "The FLIPPER Fault Injection Platform: Experiences and Knowledge from a Ten-year Project",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:monica-alderighi-dblpbaxgghc",
+     "as_printed": "Monica Alderighi"
+    },
+    {
+     "id": "name:sergio-d-angelo-dblpaexhba",
+     "as_printed": "Sergio D'Angelo"
+    },
+    {
+     "id": "name:fabio-casini-dblphgxdgc",
+     "as_printed": "Fabio Casini"
+    },
+    {
+     "id": "name:gabriele-sorrenti-dblpdhbxfabc",
+     "as_printed": "Gabriele Sorrenti"
+    },
+    {
+     "id": "name:david-merodio-codinachs-dblpaaxbaade",
+     "as_printed": "David Merodio Codinachs"
+    },
+    {
+     "id": "name:sara-davin",
+     "as_printed": "Sara Davin"
+    }
+   ]
+  },
+  {
+   "id": "compspace2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Evaluation of MicroPython as Application Layer Programming Language on CubeSats",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sebastian-plamauer",
+     "as_printed": "Sebastian Plamauer"
+    },
+    {
+     "id": "name:martin-langer-dblpbfjxiebj",
+     "as_printed": "Martin Langer"
+    }
+   ]
+  },
+  {
+   "id": "compspace2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Computer Architecture of the PPU for Integrated FEEP Propulsion System",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:bernhard-seifert-dblpbbhxjaej",
+     "as_printed": "Bernhard Seifert"
+    },
+    {
+     "id": "name:alexander-reissner",
+     "as_printed": "Alexander Reissner"
+    },
+    {
+     "id": "name:thomas-hoerbe",
+     "as_printed": "Thomas Hoerbe"
+    }
+   ]
+  },
+  {
+   "id": "compspace2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Hardening Approach for the Scheduler's Kernel Data Structures",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:alejandro-david-velasco-dblpbfhxjaie",
+     "as_printed": "Alejandro David Velasco"
+    },
+    {
+     "id": "name:bartolomeo-montrucchio-dblpefxejhi",
+     "as_printed": "Bartolomeo Montrucchio"
+    },
+    {
+     "id": "name:maurizio-rebaudengo-dblpdfxdcgc",
+     "as_printed": "Maurizio Rebaudengo"
+    }
+   ]
+  },
+  {
+   "id": "compspace2018:000",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "compspace2018:001",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Verification of the C++-Operating System RODOS in Context of a Small-Satellite",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:rainer-gerlich-dblphexedde",
+     "as_printed": "Rainer Gerlich"
+    },
+    {
+     "id": "name:ralf-gerlich-dblphaxcdgb",
+     "as_printed": "Ralf Gerlich"
+    },
+    {
+     "id": "name:karsten-gordon",
+     "as_printed": "Karsten Gordon"
+    },
+    {
+     "id": "name:merlin-barschke",
+     "as_printed": "Merlin Barschke"
+    },
+    {
+     "id": "name:sergio-montenegro-dblpgjxfhgeyb",
+     "as_printed": "Sergio Montenegro"
+    },
+    {
+     "id": "name:erik-dilger-dblpcfexgaeg",
+     "as_printed": "Erik Dilger"
+    },
+    {
+     "id": "name:frank-flederer-dblpbfexecaf",
+     "as_printed": "Frank Flederer"
+    }
+   ]
+  },
+  {
+   "id": "compspace2018:002",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The Use of Different Architectures and Streak Observations Algorithms to Detect Space Debris",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:gerard-vives-vallduriola",
+     "as_printed": "Gerard Vives Vallduriola"
+    },
+    {
+     "id": "name:diego-andres-suarez-trujillo",
+     "as_printed": "Diego Andrés Suárez Trujillo"
+    },
+    {
+     "id": "name:tim-helfers-dblpdcxebaa",
+     "as_printed": "Tim Helfers"
+    },
+    {
+     "id": "name:damien-daens",
+     "as_printed": "Damien Daens"
+    },
+    {
+     "id": "name:arthur-scharf",
+     "as_printed": "Arthur Scharf"
+    },
+    {
+     "id": "name:jens-utzmann",
+     "as_printed": "Jens Utzmann"
+    },
+    {
+     "id": "name:jean-noel-pittet",
+     "as_printed": "Jean-Noel Pittet"
+    },
+    {
+     "id": "name:alessandro-vananti",
+     "as_printed": "Alessandro Vananti"
+    }
+   ]
+  },
+  {
+   "id": "compspace2018:003",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Generating SEL and SEU with a class 1 laser setup – extensions and further investigations relating applicability",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:hannes-zollner-dblpchcxbeda",
+     "as_printed": "Hannes Zöllner"
+    },
+    {
+     "id": "name:thomas-bromel",
+     "as_printed": "Thomas Brömel"
+    },
+    {
+     "id": "name:burkart-voss-dblpcbxgjfg",
+     "as_printed": "Burkart Voß"
+    }
+   ]
+  },
+  {
+   "id": "compspace2018:004",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "COMET: a Configuration Memory Tool to Analyze, Visualize and Manipulate FPGAs Bitstream",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:ludovica-bozzoli-dblpcagxdaie",
+     "as_printed": "Ludovica Bozzoli"
+    },
+    {
+     "id": "name:luca-sterpone-dblpggxdfai",
+     "as_printed": "Luca Sterpone"
+    }
+   ]
+  },
+  {
+   "id": "compspace2018:005",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The Flying Laptop Satellite as a Low-Threshold Testbed for Computing in Orbit",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:phillip-hagel",
+     "as_printed": "Phillip Hagel"
+    },
+    {
+     "id": "name:jonas-burgdorf",
+     "as_printed": "Jonas Burgdorf"
+    },
+    {
+     "id": "name:sebastian-wenzel-dblpccjxhfjf",
+     "as_printed": "Sebastian Wenzel"
+    }
+   ]
+  },
+  {
+   "id": "compspace2020:000",
+   "edition": 3,
+   "year": 2020,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "compspace2020:001",
+   "edition": 3,
+   "year": 2020,
+   "kind": "paper",
+   "title": "On the Evaluation of SEU Effects on AXI Interconnect Within AP-SoCs",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:corrado-de-sio-dblpcdfxadch",
+     "as_printed": "Corrado De Sio"
+    },
+    {
+     "id": "name:sarah-azimi-dblpbgjxjcfb",
+     "as_printed": "Sarah Azimi"
+    },
+    {
+     "id": "name:luca-sterpone-dblpggxdfai",
+     "as_printed": "Luca Sterpone"
+    }
+   ]
+  },
+  {
+   "id": "compspace2020:002",
+   "edition": 3,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Satellite Onboard Data Reduction Using a Risc-V Core Inside an RTG4-Based Data Processing Pipeline",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:gasper-skvarc-bozic-dblpchaxdbbd",
+     "as_printed": "Gasper Skvarc Bozic"
+    },
+    {
+     "id": "name:thomas-unterlinner-dblpchaxcjce",
+     "as_printed": "Thomas Unterlinner"
+    },
+    {
+     "id": "name:tanja-eraerds-dblpchaxdejc",
+     "as_printed": "Tanja Eraerds"
+    },
+    {
+     "id": "name:sabine-ott-dblpcgixcbjj",
+     "as_printed": "Sabine Ott"
+    },
+    {
+     "id": "name:markus-p-plattner-dblpfcxijbd",
+     "as_printed": "Markus P. Plattner"
+    }
+   ]
+  }
+ ]
+}
