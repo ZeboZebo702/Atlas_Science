@@ -1,0 +1,519 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ibmad",
+  "short": "Articulated Objects",
+  "name": "Workshop on Image-Based Modeling of Articulated and Deformable Objects",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/ibmad/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W19",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:christian-theobalt-dblpffxddeg",
+   "name": "Christian Theobalt",
+   "aliases": [],
+   "dblp": [
+    "55/3346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-casas-dblpaaxbadjg",
+   "name": "Dan Casas",
+   "aliases": [],
+   "dblp": [
+    "00/10396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dushyant-mehta-dblpbhhxihjb",
+   "name": "Dushyant Mehta",
+   "aliases": [],
+   "dblp": [
+    "177/8791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emel-kupcu-dblpcbdxeagd",
+   "name": "Emel Küpçü",
+   "aliases": [],
+   "dblp": [
+    "213/4063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franziska-mueller-dblpbgjxehgjyb",
+   "name": "Franziska Mueller",
+   "aliases": [],
+   "dblp": [
+    "169/4769-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oleksandr-sotnychenko-dblpbjaxheje",
+   "name": "Oleksandr Sotnychenko",
+   "aliases": [],
+   "dblp": [
+    "190/7494"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somenath-das-dblpeexffhe",
+   "name": "Somenath Das",
+   "aliases": [],
+   "dblp": [
+    "44/5574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srinath-sridhar-dblphixbegdyc",
+   "name": "Srinath Sridhar",
+   "aliases": [],
+   "dblp": [
+    "78/1463-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+   "name": "Suchendra M. Bhandarkar",
+   "aliases": [],
+   "dblp": [
+    "b/SuchendraMBhandarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yucel-yemez-dblpyxyucelyemez",
+   "name": "Yucel Yemez",
+   "aliases": [],
+   "dblp": [
+    "y/YucelYemez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alla-sheffer-dblpgfxdhdf",
+   "name": "Alla Sheffer",
+   "aliases": [],
+   "dblp": [
+    "65/3735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-fitzgibbon-dblpfxandrewwfitzgibbon",
+   "name": "Andrew Fitzgibbon",
+   "aliases": [],
+   "dblp": [
+    "f/AndrewWFitzgibbon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emanuele-rodola-dblpfexieab",
+   "name": "Emanuele Rodolà",
+   "aliases": [],
+   "dblp": [
+    "54/8401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fiora-pirri-dblppxfiorapirri",
+   "name": "Fiora Pirri",
+   "aliases": [],
+   "dblp": [
+    "p/FioraPirri"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hao-li",
+   "name": "Hao Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lourdes-agapito-dblphaxdgjh",
+   "name": "Lourdes Agapito",
+   "aliases": [],
+   "dblp": [
+    "70/3697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marco-fratarcangeli-dblpfcxdeg",
+   "name": "Marco Fratarcangeli",
+   "aliases": [],
+   "dblp": [
+    "52/346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matan-sela-dblpbhcxiead",
+   "name": "Matan Sela",
+   "aliases": [],
+   "dblp": [
+    "172/8403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-bronstein-dblpahxcggi",
+   "name": "Michael Bronstein",
+   "aliases": [],
+   "dblp": [
+    "07/2668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:niloy-mitra-dblpefxbfhf",
+   "name": "Niloy Mitra",
+   "aliases": [],
+   "dblp": [
+    "45/1575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:silvia-zuffi-dblpbexbhje",
+   "name": "Silvia Zuffi",
+   "aliases": [],
+   "dblp": [
+    "14/1794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:valsamis-ntouskos-dblpaixbbede",
+   "name": "Valsamis Ntouskos",
+   "aliases": [],
+   "dblp": [
+    "08/11434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ibmad2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Local Geometry Inclusive Global Shape Representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:somenath-das-dblpeexffhe",
+     "as_printed": "Somenath Das"
+    },
+    {
+     "id": "name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar",
+     "as_printed": "Suchendra M. Bhandarkar"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Reliable Isometric Point Correspondence from Depth",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emel-kupcu-dblpcbdxeagd",
+     "as_printed": "Emel Küpçü"
+    },
+    {
+     "id": "name:yucel-yemez-dblpyxyucelyemez",
+     "as_printed": "Yucel Yemez"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Real-Time Hand Tracking Under Occlusion from an Egocentric RGB-D Sensor",
+   "session": "",
+   "people": [
+    {
+     "id": "name:franziska-mueller-dblpbgjxehgjyb",
+     "as_printed": "Franziska Mueller"
+    },
+    {
+     "id": "name:dushyant-mehta-dblpbhhxihjb",
+     "as_printed": "Dushyant Mehta"
+    },
+    {
+     "id": "name:oleksandr-sotnychenko-dblpbjaxheje",
+     "as_printed": "Oleksandr Sotnychenko"
+    },
+    {
+     "id": "name:srinath-sridhar-dblphixbegdyc",
+     "as_printed": "Srinath Sridhar"
+    },
+    {
+     "id": "name:dan-casas-dblpaaxbadjg",
+     "as_printed": "Dan Casas"
+    },
+    {
+     "id": "name:christian-theobalt-dblpffxddeg",
+     "as_printed": "Christian Theobalt"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ibmad2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hao-li",
+     "as_printed": "Hao Li"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lourdes-agapito-dblphaxdgjh",
+     "as_printed": "Lourdes Agapito"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "A New Background Term for Model Fitting With Smooth Surfaces",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-fitzgibbon-dblpfxandrewwfitzgibbon",
+     "as_printed": "Andrew Fitzgibbon"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Factoring Scene Elements in Cluttered Environments",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:niloy-mitra-dblpefxbfhf",
+     "as_printed": "Niloy Mitra"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Facial Geometry Reconstruction: From Axiomatic to Learning Methodologies",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matan-sela-dblpbhcxiead",
+     "as_printed": "Matan Sela"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alla-sheffer-dblpgfxdhdf",
+     "as_printed": "Alla Sheffer"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Modeling the 3D Shape of Animals",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:silvia-zuffi-dblpbexbhje",
+     "as_printed": "Silvia Zuffi"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Interactive Deformable Dynamic Geometries",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marco-fratarcangeli-dblpfcxdeg",
+     "as_printed": "Marco Fratarcangeli"
+    }
+   ]
+  },
+  {
+   "id": "ibmad2017:012",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ibmad2017:013",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:valsamis-ntouskos-dblpaixbbede",
+     "as_printed": "Valsamis Ntouskos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:emanuele-rodola-dblpfexieab",
+     "as_printed": "Emanuele Rodolà",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fiora-pirri-dblppxfiorapirri",
+     "as_printed": "Fiora Pirri",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-bronstein-dblpahxcggi",
+     "as_printed": "Michael Bronstein",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cvhrc",
+  "short": "CVinHRC",
+  "name": "Workshop on Computer Vision in Human-Robot Collaborative Factories of the Future",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/cvhrc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "October 10-17, 2021",
+   "place": "online (planned in Montreal, Canada)",
+   "web": "https://openaccess.thecvf.com/ICCV2021_workshops/CVinHRC",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andras-lorincz-dblpibxccga",
+   "name": "András Lorincz",
+   "aliases": [],
+   "dblp": [
+    "81/2260"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonios-louros-dblpdahxijgb",
+   "name": "Antonios Louros",
+   "aliases": [],
+   "dblp": [
+    "307/8961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arif-mahmood-dblpbixebdi",
+   "name": "Arif Mahmood",
+   "aliases": [],
+   "dblp": [
+    "18/4138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitrios-konstantinidis-dblpbcjxijia",
+   "name": "Dimitrios Konstantinidis",
+   "aliases": [],
+   "dblp": [
+    "129/8980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-rozenberszki-dblpcgixibab",
+   "name": "Dávid Rozenberszki",
+   "aliases": [],
+   "dblp": [
+    "268/8101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guo-shiang-lin-dblpgjxeajh",
+   "name": "Guo-Shiang Lin",
+   "aliases": [],
+   "dblp": [
+    "69/4097"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabor-soros-dblpihxbaiac",
+   "name": "Gábor Sörös",
+   "aliases": [],
+   "dblp": [
+    "87/10802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jui-chiu-chiang-dblpdexbfgg",
+   "name": "Jui-Chiu Chiang",
+   "aliases": [],
+   "dblp": [
+    "34/1566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-moustakas-dblphexggb",
+   "name": "Konstantinos Moustakas",
+   "aliases": [],
+   "dblp": [
+    "74/661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kosmas-dimitropoulos-dblpigxgbbe",
+   "name": "Kosmas Dimitropoulos",
+   "aliases": [],
+   "dblp": [
+    "86/6114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lee-aing-dblpcifxaeaf",
+   "name": "Lee Aing",
+   "aliases": [],
+   "dblp": [
+    "285/0405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manolis-i-a-lourakis-dblpdgxbbbh",
+   "name": "Manolis I. A. Lourakis",
+   "aliases": [],
+   "dblp": [
+    "36/1117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcella-astrid-dblpbjexdafi",
+   "name": "Marcella Astrid",
+   "aliases": [],
+   "dblp": [
+    "194/3058"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-pateraki-dblpcaxhhdf",
+   "name": "Maria Pateraki",
+   "aliases": [],
+   "dblp": [
+    "20/7735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-haris-khan-dblpbffxdahg",
+   "name": "Muhammad Haris Khan",
+   "aliases": [],
+   "dblp": [
+    "155/3076"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhammad-zaigham-zaheer-dblpcgaxecag",
+   "name": "Muhammad Zaigham Zaheer",
+   "aliases": [],
+   "dblp": [
+    "260/4206"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolaos-e-anatoliotakis-dblpdahxjaff",
+   "name": "Nikolaos E. Anatoliotakis",
+   "aliases": [],
+   "dblp": [
+    "307/9055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-mouzenidis-dblpdahxidcb",
+   "name": "Panagiotis Mouzenidis",
+   "aliases": [],
+   "dblp": [
+    "307/8321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-n-koustoumpardis-dblpajxfijb",
+   "name": "Panagiotis N. Koustoumpardis",
+   "aliases": [],
+   "dblp": [
+    "09/5891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petros-daras-dblpdaxhbe",
+   "name": "Petros Daras",
+   "aliases": [],
+   "dblp": [
+    "30/714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seung-ik-lee-dblpdaxbjac",
+   "name": "Seung-Ik Lee",
+   "aliases": [],
+   "dblp": [
+    "30/1902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:szilvia-szeier-dblpdahxjdgb",
+   "name": "Szilvia Szeier",
+   "aliases": [],
+   "dblp": [
+    "307/9361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theofilos-mastos-dblpcegxajhb",
+   "name": "Theofilos Mastos",
+   "aliases": [],
+   "dblp": [
+    "246/0971"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-nung-lie-dblpahxfgfj",
+   "name": "Wen-Nung Lie",
+   "aliases": [],
+   "dblp": [
+    "07/5659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cvhrc2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Markerless Visual Tracking of a Container Crane Spreader",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manolis-i-a-lourakis-dblpdgxbbbh",
+     "as_printed": "Manolis I. A. Lourakis"
+    },
+    {
+     "id": "name:maria-pateraki-dblpcaxhhdf",
+     "as_printed": "Maria Pateraki"
+    }
+   ]
+  },
+  {
+   "id": "cvhrc2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Multi-modal Variational Faster R-CNN for Improved Visual Object Detection in Manufacturing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:panagiotis-mouzenidis-dblpdahxidcb",
+     "as_printed": "Panagiotis Mouzenidis"
+    },
+    {
+     "id": "name:antonios-louros-dblpdahxijgb",
+     "as_printed": "Antonios Louros"
+    },
+    {
+     "id": "name:dimitrios-konstantinidis-dblpbcjxijia",
+     "as_printed": "Dimitrios Konstantinidis"
+    },
+    {
+     "id": "name:kosmas-dimitropoulos-dblpigxgbbe",
+     "as_printed": "Kosmas Dimitropoulos"
+    },
+    {
+     "id": "name:petros-daras-dblpdaxhbe",
+     "as_printed": "Petros Daras"
+    },
+    {
+     "id": "name:theofilos-mastos-dblpcegxajhb",
+     "as_printed": "Theofilos Mastos"
+    }
+   ]
+  },
+  {
+   "id": "cvhrc2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "An Anomaly Detection System via Moving Surveillance Robots with Human Collaboration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:muhammad-zaigham-zaheer-dblpcgaxecag",
+     "as_printed": "Muhammad Zaigham Zaheer"
+    },
+    {
+     "id": "name:arif-mahmood-dblpbixebdi",
+     "as_printed": "Arif Mahmood"
+    },
+    {
+     "id": "name:muhammad-haris-khan-dblpbffxdahg",
+     "as_printed": "Muhammad Haris Khan"
+    },
+    {
+     "id": "name:marcella-astrid-dblpbjexdafi",
+     "as_printed": "Marcella Astrid"
+    },
+    {
+     "id": "name:seung-ik-lee-dblpdaxbjac",
+     "as_printed": "Seung-Ik Lee"
+    }
+   ]
+  },
+  {
+   "id": "cvhrc2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "3D Semantic Label Transfer in Human-Robot Collaboration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-rozenberszki-dblpcgixibab",
+     "as_printed": "Dávid Rozenberszki"
+    },
+    {
+     "id": "name:gabor-soros-dblpihxbaiac",
+     "as_printed": "Gábor Sörös"
+    },
+    {
+     "id": "name:szilvia-szeier-dblpdahxjdgb",
+     "as_printed": "Szilvia Szeier"
+    },
+    {
+     "id": "name:andras-lorincz-dblpibxccga",
+     "as_printed": "András Lorincz"
+    }
+   ]
+  },
+  {
+   "id": "cvhrc2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Cloth mechanical parameter estimation and simulation for optimized robotic manipulation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nikolaos-e-anatoliotakis-dblpdahxjaff",
+     "as_printed": "Nikolaos E. Anatoliotakis"
+    },
+    {
+     "id": "name:panagiotis-n-koustoumpardis-dblpajxfijb",
+     "as_printed": "Panagiotis N. Koustoumpardis"
+    },
+    {
+     "id": "name:konstantinos-moustakas-dblphexggb",
+     "as_printed": "Konstantinos Moustakas"
+    }
+   ]
+  },
+  {
+   "id": "cvhrc2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "InstancePose: Fast 6DoF Pose Estimation for Multiple Objects from a Single RGB Image",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lee-aing-dblpcifxaeaf",
+     "as_printed": "Lee Aing"
+    },
+    {
+     "id": "name:wen-nung-lie-dblpahxfgfj",
+     "as_printed": "Wen-Nung Lie"
+    },
+    {
+     "id": "name:jui-chiu-chiang-dblpdexbfgg",
+     "as_printed": "Jui-Chiu Chiang"
+    },
+    {
+     "id": "name:guo-shiang-lin-dblpgjxeajh",
+     "as_printed": "Guo-Shiang Lin"
+    }
+   ]
+  }
+ ]
+}

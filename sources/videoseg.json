@@ -1,0 +1,862 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "videoseg",
+  "short": "Video Segmentation",
+  "name": "International Workshop on Video Segmentation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/videoseg/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "September 6-12, 2014",
+   "place": "Zurich, Switzerland",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-16220-1",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 2,
+   "year": 2016,
+   "dates": "October 11-14, 2016",
+   "place": "Amsterdam, The Netherlands",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-49409-8",
+   "programme": true,
+   "host": "eccv"
+  },
+  {
+   "n": 3,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11018-5",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:bernt-schiele-dblpsxberntschiele",
+   "name": "Bernt Schiele",
+   "aliases": [],
+   "dblp": [
+    "s/BerntSchiele"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-galasso-dblpeixdijh",
+   "name": "Fabio Galasso",
+   "aliases": [],
+   "dblp": [
+    "48/3897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-brox-dblpjhxefig",
+   "name": "Thomas Brox",
+   "aliases": [],
+   "dblp": [
+    "97/4586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-khoreva-dblpbfcxfaaf",
+   "name": "Anna Khoreva",
+   "aliases": [],
+   "dblp": [
+    "152/5005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fuxin-li-dblpadxchid",
+   "name": "Fuxin Li",
+   "aliases": [],
+   "dblp": [
+    "03/2783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-m-rehg-dblprxjmrehg",
+   "name": "James M. Rehg",
+   "aliases": [
+    "James Matthew Rehg"
+   ],
+   "dblp": [
+    "r/JMRehg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ying-yang-dblpcexhghb",
+   "name": "Michael Ying Yang",
+   "aliases": [],
+   "dblp": [
+    "24/7671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-rohrbach-dblpbfcxfbbe",
+   "name": "Anna Rohrbach",
+   "aliases": [],
+   "dblp": [
+    "152/5114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carsten-rother-dblprxcarstenrother",
+   "name": "Carsten Rother",
+   "aliases": [],
+   "dblp": [
+    "r/CarstenRother"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evan-shelhamer-dblpbfaxgfeb",
+   "name": "Evan Shelhamer",
+   "aliases": [],
+   "dblp": [
+    "150/6541"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josep-r-casas-dblpdfxgejg",
+   "name": "Josep R. Casas",
+   "aliases": [],
+   "dblp": [
+    "35/6496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-e-gonzalez-dblpgbxicgc",
+   "name": "Joseph E. Gonzalez",
+   "aliases": [],
+   "dblp": [
+    "61/8262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judy-hoffman-dblpefxbaddg",
+   "name": "Judy Hoffman",
+   "aliases": [],
+   "dblp": [
+    "45/10336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kate-rakelly-dblpbhcxbdfd",
+   "name": "Kate Rakelly",
+   "aliases": [],
+   "dblp": [
+    "172/1353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-k-nakka-dblpbibxeeba",
+   "name": "Krishna K. Nakka",
+   "aliases": [],
+   "dblp": [
+    "181/4410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:margret-keuper-dblpjfxhfij",
+   "name": "Margret Keuper",
+   "aliases": [],
+   "dblp": [
+    "95/7589"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-hein-dblpjhxbcbdyb",
+   "name": "Matthias Hein",
+   "aliases": [],
+   "dblp": [
+    "97/1213-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:montse-pardas-dblpfbxfbbh",
+   "name": "Montse Pardàs",
+   "aliases": [],
+   "dblp": [
+    "51/5117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajiv-r-sahay-dblpidxbjid",
+   "name": "Rajiv R. Sahay",
+   "aliases": [],
+   "dblp": [
+    "83/1983"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rodrigo-benenson-dblpijxcabb",
+   "name": "Rodrigo Benenson",
+   "aliases": [],
+   "dblp": [
+    "89/2011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samvit-jain-dblpcbhxcddg",
+   "name": "Samvit Jain",
+   "aliases": [],
+   "dblp": [
+    "217/2336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sankaraganesh-jonna-dblpbghxacie",
+   "name": "Sankaraganesh Jonna",
+   "aliases": [],
+   "dblp": [
+    "167/0284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siva-karthik-mustikovela-dblpbiixgbhc",
+   "name": "Siva Karthik Mustikovela",
+   "aliases": [],
+   "dblp": [
+    "188/6172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trevor-darrell-dblpdxtrevordarrell",
+   "name": "Trevor Darrell",
+   "aliases": [],
+   "dblp": [
+    "d/TrevorDarrell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiao-lin-dblpajxbciayd",
+   "name": "Xiao Lin",
+   "aliases": [],
+   "dblp": [
+    "09/1280-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+   "name": "Cordelia Schmid",
+   "aliases": [],
+   "dblp": [
+    "s/CordeliaSchmid"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-cremers-dblpcxdanielcremers",
+   "name": "Daniel Cremers",
+   "aliases": [],
+   "dblp": [
+    "c/DanielCremers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:iasonas-kokkinos-dblpcbxejcc",
+   "name": "Iasonas Kokkinos",
+   "aliases": [],
+   "dblp": [
+    "21/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jordi-pont-tuset-dblpbexgggb",
+   "name": "Jordi Pont-Tuset",
+   "aliases": [],
+   "dblp": [
+    "14/6661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:katerina-fragkiadaki-dblpcbxihia",
+   "name": "Katerina Fragkiadaki",
+   "aliases": [],
+   "dblp": [
+    "21/8780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pablo-arbelaez-dblpebxgdj",
+   "name": "Pablo Arbelaez",
+   "aliases": [],
+   "dblp": [
+    "41/639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vladlen-koltun-dblpggxfefi",
+   "name": "Vladlen Koltun",
+   "aliases": [],
+   "dblp": [
+    "66/5458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "videoseg2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "First International Workshop on Video Segmentation - Panel Discussion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-brox-dblpjhxefig",
+     "as_printed": "Thomas Brox"
+    },
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso"
+    },
+    {
+     "id": "name:fuxin-li-dblpadxchid",
+     "as_printed": "Fuxin Li"
+    },
+    {
+     "id": "name:james-m-rehg-dblprxjmrehg",
+     "as_printed": "James Matthew Rehg"
+    },
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "videoseg2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-brox-dblpjhxefig",
+     "as_printed": "Thomas Brox",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fuxin-li-dblpadxchid",
+     "as_printed": "Fuxin Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:james-m-rehg-dblprxjmrehg",
+     "as_printed": "James M. Rehg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:000",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Improved Image Boundaries for Better Video Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anna-khoreva-dblpbfcxfaaf",
+     "as_printed": "Anna Khoreva"
+    },
+    {
+     "id": "name:rodrigo-benenson-dblpijxcabb",
+     "as_printed": "Rodrigo Benenson"
+    },
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso"
+    },
+    {
+     "id": "name:matthias-hein-dblpjhxbcbdyb",
+     "as_printed": "Matthias Hein"
+    },
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:001",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Point-Wise Mutual Information-Based Video Segmentation with High Temporal Consistency",
+   "session": "",
+   "people": [
+    {
+     "id": "name:margret-keuper-dblpjfxhfij",
+     "as_printed": "Margret Keuper"
+    },
+    {
+     "id": "name:thomas-brox-dblpjhxefig",
+     "as_printed": "Thomas Brox"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:002",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Can Ground Truth Label Propagation from Video Help Semantic Segmentation?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siva-karthik-mustikovela-dblpbiixgbhc",
+     "as_printed": "Siva Karthik Mustikovela"
+    },
+    {
+     "id": "name:michael-ying-yang-dblpcexhghb",
+     "as_printed": "Michael Ying Yang"
+    },
+    {
+     "id": "name:carsten-rother-dblprxcarstenrother",
+     "as_printed": "Carsten Rother"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:003",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "3D Point Cloud Video Segmentation Based on Interaction Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiao-lin-dblpajxbciayd",
+     "as_printed": "Xiao Lin"
+    },
+    {
+     "id": "name:josep-r-casas-dblpdfxgejg",
+     "as_printed": "Josep R. Casas"
+    },
+    {
+     "id": "name:montse-pardas-dblpfbxfbbh",
+     "as_printed": "Montse Pardàs"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:004",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Deep Learning Based Fence Segmentation and Removal from an Image Using a Video Sequence",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sankaraganesh-jonna-dblpbghxacie",
+     "as_printed": "Sankaraganesh Jonna"
+    },
+    {
+     "id": "name:krishna-k-nakka-dblpbibxeeba",
+     "as_printed": "Krishna K. Nakka"
+    },
+    {
+     "id": "name:rajiv-r-sahay-dblpidxbjid",
+     "as_printed": "Rajiv R. Sahay"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:005",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Clockwork Convnets for Video Semantic Segmentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:evan-shelhamer-dblpbfaxgfeb",
+     "as_printed": "Evan Shelhamer"
+    },
+    {
+     "id": "name:kate-rakelly-dblpbhcxbdfd",
+     "as_printed": "Kate Rakelly"
+    },
+    {
+     "id": "name:judy-hoffman-dblpefxbaddg",
+     "as_printed": "Judy Hoffman"
+    },
+    {
+     "id": "name:trevor-darrell-dblpdxtrevordarrell",
+     "as_printed": "Trevor Darrell"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2016:006",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "videoseg2016:007",
+   "edition": 2,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thomas-brox-dblpjhxefig",
+     "as_printed": "Thomas Brox",
+     "role": "organizer"
+    },
+    {
+     "id": "name:katerina-fragkiadaki-dblpcbxihia",
+     "as_printed": "Katerina Fragkiadaki",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fuxin-li-dblpadxchid",
+     "as_printed": "Fuxin Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:james-m-rehg-dblprxjmrehg",
+     "as_printed": "James M. Rehg",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-ying-yang-dblpcexhghb",
+     "as_printed": "Michael Ying Yang",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:000",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Fast Semantic Segmentation on Video Using Block Motion-Based Feature Interpolation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samvit-jain-dblpcbhxcddg",
+     "as_printed": "Samvit Jain"
+    },
+    {
+     "id": "name:joseph-e-gonzalez-dblpgbxicgc",
+     "as_printed": "Joseph E. Gonzalez"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:001",
+   "edition": 3,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Video Object Segmentation with Referring Expressions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anna-khoreva-dblpbfcxfaaf",
+     "as_printed": "Anna Khoreva"
+    },
+    {
+     "id": "name:anna-rohrbach-dblpbfcxfbbe",
+     "as_printed": "Anna Rohrbach"
+    },
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:002",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "videoseg2018:003",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Learning to segment moving objects",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:cordelia-schmid-dblpsxcordeliaschmid",
+     "as_printed": "Cordelia Schmid"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:004",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Two years of DAVIS: what we've learnt and what's next in video object segmentation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jordi-pont-tuset-dblpbexgggb",
+     "as_printed": "Jordi Pont-Tuset"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:005",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Inverse Problems in the Age of Deep Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-cremers-dblpcxdanielcremers",
+     "as_printed": "Daniel Cremers"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:006",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Video segmentation with less supervision",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bernt-schiele-dblpsxberntschiele",
+     "as_printed": "Bernt Schiele"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:007",
+   "edition": 3,
+   "year": 2018,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vladlen-koltun-dblpggxfefi",
+     "as_printed": "Vladlen Koltun"
+    }
+   ]
+  },
+  {
+   "id": "videoseg2018:008",
+   "edition": 3,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "videoseg2018:009",
+   "edition": 3,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pablo-arbelaez-dblpebxgdj",
+     "as_printed": "Pablo Arbelaez",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-brox-dblpjhxefig",
+     "as_printed": "Thomas Brox",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-galasso-dblpeixdijh",
+     "as_printed": "Fabio Galasso",
+     "role": "organizer"
+    },
+    {
+     "id": "name:iasonas-kokkinos-dblpcbxejcc",
+     "as_printed": "Iasonas Kokkinos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fuxin-li-dblpadxchid",
+     "as_printed": "Fuxin Li",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sgrl",
+  "short": "SGRL",
+  "name": "Workshop on Scene Graph Representation and Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/sgrl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_SGRL",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:li-fei-fei-dblphjxcfci",
+   "name": "Li Fei-Fei",
+   "aliases": [
+    "Fei-Fei Li"
+   ],
+   "dblp": [
+    "79/2528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ranjay-krishna-dblpbghxdhif",
+   "name": "Ranjay Krishna",
+   "aliases": [],
+   "dblp": [
+    "167/3785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-s-bernstein-dblpeixcfeh",
+   "name": "Michael S. Bernstein",
+   "aliases": [],
+   "dblp": [
+    "48/2547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+   "name": "Alexander Kolesnikov",
+   "aliases": [],
+   "dblp": [
+    "137/6963-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alina-kuznetsova-dblpbbhxfijh",
+   "name": "Alina Kuznetsova",
+   "aliases": [],
+   "dblp": [
+    "117/5897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:apoorva-dornadula-dblpcecxjbdg",
+   "name": "Apoorva Dornadula",
+   "aliases": [],
+   "dblp": [
+    "242/9136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:austin-narcomey-dblpcdjxebhi",
+   "name": "Austin Narcomey",
+   "aliases": [],
+   "dblp": [
+    "239/4178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brendt-wohlberg-dblpefxfeda",
+   "name": "Brendt Wohlberg",
+   "aliases": [],
+   "dblp": [
+    "45/5430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brigit-schroeder-dblpcejxcgbd",
+   "name": "Brigit Schroeder",
+   "aliases": [],
+   "dblp": [
+    "249/2613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:catherine-potts-dblpcgaxchij",
+   "name": "Catherine Potts",
+   "aliases": [],
+   "dblp": [
+    "260/2789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-lampert-dblpghxcbdg",
+   "name": "Christoph Lampert",
+   "aliases": [],
+   "dblp": [
+    "67/2136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-re-dblprxchristopherre",
+   "name": "Christopher Ré",
+   "aliases": [],
+   "dblp": [
+    "r/ChristopherRe"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cong-wu-dblpdaxbahgiyg",
+   "name": "Cong Wu",
+   "aliases": [],
+   "dblp": [
+    "30/10768-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-dorda-dblpcgaxddea",
+   "name": "Daniel Dorda",
+   "aliases": [],
+   "dblp": [
+    "260/3340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diane-oyen-dblpihxbaibd",
+   "name": "Diane Oyen",
+   "aliases": [],
+   "dblp": [
+    "87/10813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanlin-tang-dblpbhjxddii",
+   "name": "Hanlin Tang",
+   "aliases": [],
+   "dblp": [
+    "179/3388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josef-kittler-dblpkxjosefkittler",
+   "name": "Josef Kittler",
+   "aliases": [],
+   "dblp": [
+    "k/JosefKittler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liping-yang-dblpbdxbfigyc",
+   "name": "Liping Yang",
+   "aliases": [],
+   "dblp": [
+    "13/1586-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moin-nabi-dblpbghxahei",
+   "name": "Moin Nabi",
+   "aliases": [],
+   "dblp": [
+    "167/0748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolaos-gkanatsios-dblpccfxfghh",
+   "name": "Nikolaos Gkanatsios",
+   "aliases": [],
+   "dblp": [
+    "225/5677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paroma-varma-dblpbiixgcdg",
+   "name": "Paroma Varma",
+   "aliases": [],
+   "dblp": [
+    "188/6236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petros-koutras-dblpbegxgaha",
+   "name": "Petros Koutras",
+   "aliases": [],
+   "dblp": [
+    "146/6070"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:petros-maragos-dblpccxeaad",
+   "name": "Petros Maragos",
+   "aliases": [],
+   "dblp": [
+    "22/4003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subarna-tripathi-dblpidxdcid",
+   "name": "Subarna Tripathi",
+   "aliases": [],
+   "dblp": [
+    "83/3283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vassilis-pitsikalis-dblpdbxhafb",
+   "name": "Vassilis Pitsikalis",
+   "aliases": [],
+   "dblp": [
+    "31/7051"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-s-chen-dblpcdjxifih",
+   "name": "Vincent S. Chen",
+   "aliases": [],
+   "dblp": [
+    "239/8587"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vittorio-ferrari-dblpbgxdgai",
+   "name": "Vittorio Ferrari",
+   "aliases": [],
+   "dblp": [
+    "16/3608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiao-jun-wu-dblpbdxfbgiyb",
+   "name": "Xiao-Jun Wu",
+   "aliases": [],
+   "dblp": [
+    "13/5168-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jia-deng-dblpahxgfcgyb",
+   "name": "Jia Deng",
+   "aliases": [],
+   "dblp": [
+    "07/6526-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-bernstein-dblpbghxidfj",
+   "name": "Michael Bernstein",
+   "aliases": [],
+   "dblp": [
+    "167/8359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sgrl2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Visual Relationships as Functions: Enabling Few-Shot Scene Graph Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:apoorva-dornadula-dblpcecxjbdg",
+     "as_printed": "Apoorva Dornadula"
+    },
+    {
+     "id": "name:austin-narcomey-dblpcdjxebhi",
+     "as_printed": "Austin Narcomey"
+    },
+    {
+     "id": "name:ranjay-krishna-dblpbghxdhif",
+     "as_printed": "Ranjay Krishna"
+    },
+    {
+     "id": "name:michael-s-bernstein-dblpeixcfeh",
+     "as_printed": "Michael S. Bernstein"
+    },
+    {
+     "id": "name:li-fei-fei-dblphjxcfci",
+     "as_printed": "Li Fei-Fei"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Spatial Residual Layer and Dense Connection Block Enhanced Spatial Temporal Graph Convolutional Network for Skeleton-Based Action Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cong-wu-dblpdaxbahgiyg",
+     "as_printed": "Cong Wu"
+    },
+    {
+     "id": "name:xiao-jun-wu-dblpbdxfbgiyb",
+     "as_printed": "Xiao-Jun Wu"
+    },
+    {
+     "id": "name:josef-kittler-dblpkxjosefkittler",
+     "as_printed": "Josef Kittler"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Detecting Visual Relationships Using Box Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+     "as_printed": "Alexander Kolesnikov"
+    },
+    {
+     "id": "name:alina-kuznetsova-dblpbbhxfijh",
+     "as_printed": "Alina Kuznetsova"
+    },
+    {
+     "id": "name:christoph-lampert-dblpghxcbdg",
+     "as_printed": "Christoph Lampert"
+    },
+    {
+     "id": "name:vittorio-ferrari-dblpbgxdgai",
+     "as_printed": "Vittorio Ferrari"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Attention-Translation-Relation Network for Scalable Scene Graph Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nikolaos-gkanatsios-dblpccfxfghh",
+     "as_printed": "Nikolaos Gkanatsios"
+    },
+    {
+     "id": "name:vassilis-pitsikalis-dblpdbxhafb",
+     "as_printed": "Vassilis Pitsikalis"
+    },
+    {
+     "id": "name:petros-koutras-dblpbegxgaha",
+     "as_printed": "Petros Koutras"
+    },
+    {
+     "id": "name:petros-maragos-dblpccxeaad",
+     "as_printed": "Petros Maragos"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "SynthRel0: Towards a Diagnostic Dataset for Relational Representation Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-dorda-dblpcgaxddea",
+     "as_printed": "Daniel Dorda"
+    },
+    {
+     "id": "name:moin-nabi-dblpbghxahei",
+     "as_printed": "Moin Nabi"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Scene Graph Prediction with Limited Labels",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-s-chen-dblpcdjxifih",
+     "as_printed": "Vincent S. Chen"
+    },
+    {
+     "id": "name:paroma-varma-dblpbiixgcdg",
+     "as_printed": "Paroma Varma"
+    },
+    {
+     "id": "name:ranjay-krishna-dblpbghxdhif",
+     "as_printed": "Ranjay Krishna"
+    },
+    {
+     "id": "name:michael-s-bernstein-dblpeixcfeh",
+     "as_printed": "Michael S. Bernstein"
+    },
+    {
+     "id": "name:christopher-re-dblprxchristopherre",
+     "as_printed": "Christopher Ré"
+    },
+    {
+     "id": "name:li-fei-fei-dblphjxcfci",
+     "as_printed": "Li Fei-Fei"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Triplet-Aware Scene Graph Embeddings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brigit-schroeder-dblpcejxcgbd",
+     "as_printed": "Brigit Schroeder"
+    },
+    {
+     "id": "name:subarna-tripathi-dblpidxdcid",
+     "as_printed": "Subarna Tripathi"
+    },
+    {
+     "id": "name:hanlin-tang-dblpbhjxddii",
+     "as_printed": "Hanlin Tang"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "A Topological Graph-Based Representation for Denoising Low Quality Binary Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:catherine-potts-dblpcgaxchij",
+     "as_printed": "Catherine Potts"
+    },
+    {
+     "id": "name:liping-yang-dblpbdxbfigyc",
+     "as_printed": "Liping Yang"
+    },
+    {
+     "id": "name:diane-oyen-dblpihxbaibd",
+     "as_printed": "Diane Oyen"
+    },
+    {
+     "id": "name:brendt-wohlberg-dblpefxfeda",
+     "as_printed": "Brendt Wohlberg"
+    }
+   ]
+  },
+  {
+   "id": "sgrl2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sgrl2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ranjay-krishna-dblpbghxdhif",
+     "as_printed": "Ranjay Krishna",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jia-deng-dblpahxgfcgyb",
+     "as_printed": "Jia Deng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-bernstein-dblpbghxidfj",
+     "as_printed": "Michael Bernstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:li-fei-fei-dblphjxcfci",
+     "as_printed": "Fei-Fei Li",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

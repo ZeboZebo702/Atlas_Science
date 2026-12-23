@@ -1,0 +1,425 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "matrixtensor",
+  "short": "Matrix and Tensor Factorization",
+  "name": "Workshop on Matrix and Tensor Factorization Methods in Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/matrixtensor/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "October 22-29, 2017",
+   "place": "Venice, Italy",
+   "web": "https://openaccess.thecvf.com/ICCV2017_workshops/ICCV2017_W10",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+   "name": "Stefanos Zafeiriou",
+   "aliases": [],
+   "dblp": [
+    "25/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannis-panagakis-dblpjjxidah",
+   "name": "Yannis Panagakis",
+   "aliases": [],
+   "dblp": [
+    "99/8307"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baoyuan-liu-dblpbdfxejcc",
+   "name": "Baoyuan Liu",
+   "aliases": [],
+   "dblp": [
+    "135/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hassan-foroosh-dblpffxbbbj",
+   "name": "Hassan Foroosh",
+   "aliases": [],
+   "dblp": [
+    "55/1119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahesh-subedar-dblpbexbdhi",
+   "name": "Mahesh Subedar",
+   "aliases": [],
+   "dblp": [
+    "14/1378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-wang-dblpbibxcgjf",
+   "name": "Min Wang",
+   "aliases": [],
+   "dblp": [
+    "181/2695"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nilesh-a-ahuja-dblpggxbbdc",
+   "name": "Nilesh A. Ahuja",
+   "aliases": [],
+   "dblp": [
+    "66/1132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omesh-tickoo-dblpicxcbhd",
+   "name": "Omesh Tickoo",
+   "aliases": [],
+   "dblp": [
+    "82/2173"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panos-parpas-dblpbexfbfb",
+   "name": "Panos Parpas",
+   "aliases": [],
+   "dblp": [
+    "14/5151"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prashanth-kumar-g-dblpcbdxebbc",
+   "name": "Prashanth Kumar G.",
+   "aliases": [],
+   "dblp": [
+    "213/4112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajiv-ranjan-sahay-dblpidxbjid",
+   "name": "Rajiv Ranjan Sahay",
+   "aliases": [],
+   "dblp": [
+    "83/1983"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vahan-hovhannisyan-dblpbgixigbb",
+   "name": "Vahan Hovhannisyan",
+   "aliases": [],
+   "dblp": [
+    "168/8611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yeongseon-lee-dblpijxhicc",
+   "name": "Yeongseon Lee",
+   "aliases": [],
+   "dblp": [
+    "89/7822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anima-anandkumar-dblpcfxbfcj",
+   "name": "Anima Anandkumar",
+   "aliases": [],
+   "dblp": [
+    "25/1529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:furong-huang-dblphcxifbd",
+   "name": "Furong Huang",
+   "aliases": [],
+   "dblp": [
+    "72/8513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jean-kossaifi-dblpbffxghgg",
+   "name": "Jean Kossaifi",
+   "aliases": [],
+   "dblp": [
+    "155/6766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mihalis-nicolaou-dblpdcxigbf",
+   "name": "Mihalis Nicolaou",
+   "aliases": [],
+   "dblp": [
+    "32/8615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vagelis-papalexakis-dblpeixjace",
+   "name": "Vagelis Papalexakis",
+   "aliases": [],
+   "dblp": [
+    "48/9024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "matrixtensor2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Multilevel Approximate Robust Principal Component Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vahan-hovhannisyan-dblpbgixigbb",
+     "as_printed": "Vahan Hovhannisyan"
+    },
+    {
+     "id": "name:yannis-panagakis-dblpjjxidah",
+     "as_printed": "Yannis Panagakis"
+    },
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou"
+    },
+    {
+     "id": "name:panos-parpas-dblpbexfbfb",
+     "as_printed": "Panos Parpas"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Factorized Convolutional Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:min-wang-dblpbibxcgjf",
+     "as_printed": "Min Wang"
+    },
+    {
+     "id": "name:baoyuan-liu-dblpbdfxejcc",
+     "as_printed": "Baoyuan Liu"
+    },
+    {
+     "id": "name:hassan-foroosh-dblpffxbbbj",
+     "as_printed": "Hassan Foroosh"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Factorization Approach for Enabling Structure-from-Motion/SLAM Using Integer Arithmetic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nilesh-a-ahuja-dblpggxbbdc",
+     "as_printed": "Nilesh A. Ahuja"
+    },
+    {
+     "id": "name:mahesh-subedar-dblpbexbdhi",
+     "as_printed": "Mahesh Subedar"
+    },
+    {
+     "id": "name:omesh-tickoo-dblpicxcbhd",
+     "as_printed": "Omesh Tickoo"
+    },
+    {
+     "id": "name:yeongseon-lee-dblpijxhicc",
+     "as_printed": "Yeongseon Lee"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Accurate Structure Recovery via Weighted Nuclear Norm: A Low Rank Approach to Shape-from-Focus",
+   "session": "",
+   "people": [
+    {
+     "id": "name:prashanth-kumar-g-dblpcbdxebbc",
+     "as_printed": "Prashanth Kumar G."
+    },
+    {
+     "id": "name:rajiv-ranjan-sahay-dblpidxbjid",
+     "as_printed": "Rajiv Ranjan Sahay"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "matrixtensor2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Tensor Decompositions for Big Multi-Aspect Data Analytics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vagelis-papalexakis-dblpeixjace",
+     "as_printed": "Vagelis Papalexakis"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Convolutional Dictionary Learning Through Tensor Factorization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:furong-huang-dblphcxifbd",
+     "as_printed": "Furong Huang"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Shared Space Component Analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mihalis-nicolaou-dblpdcxigbf",
+     "as_printed": "Mihalis Nicolaou"
+    }
+   ]
+  },
+  {
+   "id": "matrixtensor2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "matrixtensor2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yannis-panagakis-dblpjjxidah",
+     "as_printed": "Yannis Panagakis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefanos-zafeiriou-dblpcfxbiif",
+     "as_printed": "Stefanos Zafeiriou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anima-anandkumar-dblpcfxbfcj",
+     "as_printed": "Anima Anandkumar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jean-kossaifi-dblpbffxghgg",
+     "as_printed": "Jean Kossaifi",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

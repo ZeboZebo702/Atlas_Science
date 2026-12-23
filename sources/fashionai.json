@@ -1,0 +1,824 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "fashionai",
+  "short": "FashionAI",
+  "name": "FashionAI: Exploring the Intersection of Fashion and Artificial Intelligence for Reshaping the Industry",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/fashionai/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "September 29-October 4, 2024",
+   "place": "Milan, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-031-91569-7",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:emanuele-frontoni-dblpccxfjfh",
+   "name": "Emanuele Frontoni",
+   "aliases": [],
+   "dblp": [
+    "22/5957"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marina-paolanti-dblpbibxdaef",
+   "name": "Marina Paolanti",
+   "aliases": [],
+   "dblp": [
+    "181/3045"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditya-kanade-dblpeagxijhh",
+   "name": "Aditya Kanade",
+   "aliases": [],
+   "dblp": [
+    "406/8977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adriano-mancini-dblpfcxbefe",
+   "name": "Adriano Mancini",
+   "aliases": [],
+   "dblp": [
+    "52/1454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-del-bimbo-dblpbxalbertodelbimbo",
+   "name": "Alberto Del Bimbo",
+   "aliases": [],
+   "dblp": [
+    "b/AlbertoDelBimbo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-galdelli-dblpccgxbdbg",
+   "name": "Alessandro Galdelli",
+   "aliases": [],
+   "dblp": [
+    "226/1316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-avogaro-dblpcjfxdjgf",
+   "name": "Andrea Avogaro",
+   "aliases": [],
+   "dblp": [
+    "295/3965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-gilbert-dblpgdxdcfh",
+   "name": "Andrew Gilbert",
+   "aliases": [],
+   "dblp": [
+    "63/3257"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angeliki-dimitriou-dblpdghxdidh",
+   "name": "Angeliki Dimitriou",
+   "aliases": [],
+   "dblp": [
+    "367/3837"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armin-mustafa-dblpedxbabgj",
+   "name": "Armin Mustafa",
+   "aliases": [],
+   "dblp": [
+    "43/10169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bagyalakshmi-vasudevan-dblpeagxidda",
+   "name": "Bagyalakshmi Vasudevan",
+   "aliases": [],
+   "dblp": [
+    "406/8330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carmen-bisogni-dblpcdbxigje",
+   "name": "Carmen Bisogni",
+   "aliases": [],
+   "dblp": [
+    "231/8694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chiara-pero-dblpcfhxcfge",
+   "name": "Chiara Pero",
+   "aliases": [],
+   "dblp": [
+    "257/2564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-becattini-dblpbidxaajj",
+   "name": "Federico Becattini",
+   "aliases": [],
+   "dblp": [
+    "183/0099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesca-spigarelli-dblphhxjadi",
+   "name": "Francesca Spigarelli",
+   "aliases": [],
+   "dblp": [
+    "77/9038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franco-fummi-dblpfaxcaij",
+   "name": "Franco Fummi",
+   "aliases": [],
+   "dblp": [
+    "50/2089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgia-argyrou-dblpdidxfibc",
+   "name": "Georgia Argyrou",
+   "aliases": [],
+   "dblp": [
+    "383/5812"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgos-filandrianos-dblpcjaxffdd",
+   "name": "Giorgos Filandrianos",
+   "aliases": [],
+   "dblp": [
+    "290/5533"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgos-stamou-dblpsxgbstamou",
+   "name": "Giorgos Stamou",
+   "aliases": [],
+   "dblp": [
+    "s/GBStamou"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hrishit-mitra-dblpeagxjcfj",
+   "name": "Hrishit Mitra",
+   "aliases": [],
+   "dblp": [
+    "406/9259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaushik-mitra-dblpcgxdhgh",
+   "name": "Kaushik Mitra",
+   "aliases": [],
+   "dblp": [
+    "26/3767"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuppa-sai-sri-teja-dblpdbcxdcbj",
+   "name": "Kuppa Sai Sri Teja",
+   "aliases": [],
+   "dblp": [
+    "312/3219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lorenzo-berlincioni-dblpccaxfgic",
+   "name": "Lorenzo Berlincioni",
+   "aliases": [],
+   "dblp": [
+    "220/5682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lorenzo-stacchio-dblpciaxaeai",
+   "name": "Lorenzo Stacchio",
+   "aliases": [],
+   "dblp": [
+    "280/0408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lovekesh-vig-dblpbgxeffj",
+   "name": "Lovekesh Vig",
+   "aliases": [],
+   "dblp": [
+    "16/4559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-cultrera-dblpcggxibjf",
+   "name": "Luca Cultrera",
+   "aliases": [],
+   "dblp": [
+    "266/8195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-capogrosso-dblpdaexjdfd",
+   "name": "Luigi Capogrosso",
+   "aliases": [],
+   "dblp": [
+    "304/9353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manasi-patwardhan-dblpbhhxhdbf",
+   "name": "Manasi Patwardhan",
+   "aliases": [],
+   "dblp": [
+    "177/7315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-bertini-dblphaxbbhdyb",
+   "name": "Marco Bertini",
+   "aliases": [],
+   "dblp": [
+    "70/1173-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-cristani-dblpfixcibb",
+   "name": "Marco Cristani",
+   "aliases": [],
+   "dblp": [
+    "58/2811"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-lymperaiou-dblpdcjxeffc",
+   "name": "Maria Lymperaiou",
+   "aliases": [],
+   "dblp": [
+    "329/4552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mayur-patidar-dblpbjexeghc",
+   "name": "Mayur Patidar",
+   "aliases": [],
+   "dblp": [
+    "194/4672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pietro-musoni-dblpcebxbiii",
+   "name": "Pietro Musoni",
+   "aliases": [],
+   "dblp": [
+    "241/1888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:primo-zingaretti-dblpijxbbhf",
+   "name": "Primo Zingaretti",
+   "aliases": [],
+   "dblp": [
+    "89/1175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rocco-pietrini-dblpccdxjffc",
+   "name": "Rocco Pietrini",
+   "aliases": [],
+   "dblp": [
+    "223/9552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rongali-simhachala-venkata-girish-dblpdidxdfic",
+   "name": "Rongali Simhachala Venkata Girish",
+   "aliases": [],
+   "dblp": [
+    "383/3582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-melzi-dblpbgaxchha",
+   "name": "Simone Melzi",
+   "aliases": [],
+   "dblp": [
+    "160/2770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soon-yau-cheong-dblpdbfxehji",
+   "name": "Soon Yau Cheong",
+   "aliases": [],
+   "dblp": [
+    "315/4798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:umberto-castellani-dblpcjxggea",
+   "name": "Umberto Castellani",
+   "aliases": [],
+   "dblp": [
+    "29/6640"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vittorio-casula-dblpdihxdghc",
+   "name": "Vittorio Casula",
+   "aliases": [],
+   "dblp": [
+    "387/3672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcella-cornia-dblpbigxibjg",
+   "name": "Marcella Cornia",
+   "aliases": [],
+   "dblp": [
+    "186/8196"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rita-cucchiara-dblpcxritacucchiara",
+   "name": "Rita Cucchiara",
+   "aliases": [],
+   "dblp": [
+    "c/RitaCucchiara"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "fashionai2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "ViscoNet: Bridging and Harmonizing Visual and Textual Conditioning for ControlNet",
+   "session": "",
+   "people": [
+    {
+     "id": "name:soon-yau-cheong-dblpdbfxehji",
+     "as_printed": "Soon Yau Cheong"
+    },
+    {
+     "id": "name:armin-mustafa-dblpedxbabgj",
+     "as_printed": "Armin Mustafa"
+    },
+    {
+     "id": "name:andrew-gilbert-dblpgdxdcfh",
+     "as_printed": "Andrew Gilbert"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Automatic Generation of Fashion Images Using Prompting in Generative Machine Learning Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:georgia-argyrou-dblpdidxfibc",
+     "as_printed": "Georgia Argyrou"
+    },
+    {
+     "id": "name:angeliki-dimitriou-dblpdghxdidh",
+     "as_printed": "Angeliki Dimitriou"
+    },
+    {
+     "id": "name:maria-lymperaiou-dblpdcjxeffc",
+     "as_printed": "Maria Lymperaiou"
+    },
+    {
+     "id": "name:giorgos-filandrianos-dblpcjaxffdd",
+     "as_printed": "Giorgos Filandrianos"
+    },
+    {
+     "id": "name:giorgos-stamou-dblpsxgbstamou",
+     "as_printed": "Giorgos Stamou"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Fashion Attribute Extraction Under an Evolving Ontology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aditya-kanade-dblpeagxijhh",
+     "as_printed": "Aditya Kanade"
+    },
+    {
+     "id": "name:manasi-patwardhan-dblpbhhxhdbf",
+     "as_printed": "Manasi Patwardhan"
+    },
+    {
+     "id": "name:mayur-patidar-dblpbjexeghc",
+     "as_printed": "Mayur Patidar"
+    },
+    {
+     "id": "name:lovekesh-vig-dblpbgxeffj",
+     "as_printed": "Lovekesh Vig"
+    },
+    {
+     "id": "name:bagyalakshmi-vasudevan-dblpeagxidda",
+     "as_printed": "Bagyalakshmi Vasudevan"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Capturing and Modeling Real Cloth Deformations for Virtual Garment Design",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pietro-musoni-dblpcebxbiii",
+     "as_printed": "Pietro Musoni"
+    },
+    {
+     "id": "name:simone-melzi-dblpbgaxchha",
+     "as_printed": "Simone Melzi"
+    },
+    {
+     "id": "name:umberto-castellani-dblpcjxggea",
+     "as_printed": "Umberto Castellani"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "MDiFF: Exploiting Multimodal Score-Based Diffusion Models for New Fashion Product Performance Forecasting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-avogaro-dblpcjfxdjgf",
+     "as_printed": "Andrea Avogaro"
+    },
+    {
+     "id": "name:luigi-capogrosso-dblpdaexjdfd",
+     "as_printed": "Luigi Capogrosso"
+    },
+    {
+     "id": "name:franco-fummi-dblpfaxcaij",
+     "as_printed": "Franco Fummi"
+    },
+    {
+     "id": "name:marco-cristani-dblpfixcibb",
+     "as_printed": "Marco Cristani"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Deep Armocromia: A Novel Dataset for Face Seasonal Color Analysis and Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lorenzo-stacchio-dblpciaxaeai",
+     "as_printed": "Lorenzo Stacchio"
+    },
+    {
+     "id": "name:marina-paolanti-dblpbibxdaef",
+     "as_printed": "Marina Paolanti"
+    },
+    {
+     "id": "name:francesca-spigarelli-dblphhxjadi",
+     "as_printed": "Francesca Spigarelli"
+    },
+    {
+     "id": "name:emanuele-frontoni-dblpccxfjfh",
+     "as_printed": "Emanuele Frontoni"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "DIVA: Deep Indic Virtual Apparel Try-On",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kuppa-sai-sri-teja-dblpdbcxdcbj",
+     "as_printed": "Kuppa Sai Sri Teja"
+    },
+    {
+     "id": "name:hrishit-mitra-dblpeagxjcfj",
+     "as_printed": "Hrishit Mitra"
+    },
+    {
+     "id": "name:rongali-simhachala-venkata-girish-dblpdidxdfic",
+     "as_printed": "Rongali Simhachala Venkata Girish"
+    },
+    {
+     "id": "name:kaushik-mitra-dblpcgxdhgh",
+     "as_printed": "Kaushik Mitra"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Garment Attribute Manipulation with Multi-level Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vittorio-casula-dblpdihxdghc",
+     "as_printed": "Vittorio Casula"
+    },
+    {
+     "id": "name:lorenzo-berlincioni-dblpccaxfgic",
+     "as_printed": "Lorenzo Berlincioni"
+    },
+    {
+     "id": "name:luca-cultrera-dblpcggxibjf",
+     "as_printed": "Luca Cultrera"
+    },
+    {
+     "id": "name:federico-becattini-dblpbidxaajj",
+     "as_printed": "Federico Becattini"
+    },
+    {
+     "id": "name:chiara-pero-dblpcfhxcfge",
+     "as_printed": "Chiara Pero"
+    },
+    {
+     "id": "name:carmen-bisogni-dblpcdbxigje",
+     "as_printed": "Carmen Bisogni"
+    },
+    {
+     "id": "name:marco-bertini-dblphaxbbhdyb",
+     "as_printed": "Marco Bertini"
+    },
+    {
+     "id": "name:alberto-del-bimbo-dblpbxalbertodelbimbo",
+     "as_printed": "Alberto Del Bimbo"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Machine Learning-Driven Marketing Personas for the Luxury Fashion Market",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rocco-pietrini-dblpccdxjffc",
+     "as_printed": "Rocco Pietrini"
+    },
+    {
+     "id": "name:alessandro-galdelli-dblpccgxbdbg",
+     "as_printed": "Alessandro Galdelli"
+    },
+    {
+     "id": "name:adriano-mancini-dblpfcxbefe",
+     "as_printed": "Adriano Mancini"
+    },
+    {
+     "id": "name:emanuele-frontoni-dblpccxfjfh",
+     "as_printed": "Emanuele Frontoni"
+    },
+    {
+     "id": "name:primo-zingaretti-dblpijxbbhf",
+     "as_printed": "Primo Zingaretti"
+    }
+   ]
+  },
+  {
+   "id": "fashionai2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "fashionai2024:010",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rita-cucchiara-dblpcxritacucchiara",
+     "as_printed": "Rita Cucchiara",
+     "role": "organizer"
+    },
+    {
+     "id": "name:emanuele-frontoni-dblpccxfjfh",
+     "as_printed": "Emanuele Frontoni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marcella-cornia-dblpbigxibjg",
+     "as_printed": "Marcella Cornia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marina-paolanti-dblpbibxdaef",
+     "as_printed": "Marina Paolanti",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

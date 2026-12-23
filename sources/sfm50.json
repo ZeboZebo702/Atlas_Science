@@ -1,0 +1,563 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sfm50",
+  "short": "50SfM",
+  "name": "Workshop: Half-Century of Structure-from-Motion",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/sfm50/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "September 29-October 4, 2024",
+   "place": "Milan, Italy",
+   "web": "https://link.springer.com/book/10.1007/978-3-031-91569-7",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:fabio-remondino-dblpdcxgdae",
+   "name": "Fabio Remondino",
+   "aliases": [],
+   "dblp": [
+    "32/6304"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:javier-civera-dblpfdxicg",
+   "name": "Javier Civera",
+   "aliases": [],
+   "dblp": [
+    "53/826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-morelli-dblpbhbxieebyb",
+   "name": "Luca Morelli",
+   "aliases": [],
+   "dblp": [
+    "171/8441-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-simoni-dblpbjhxeegd",
+   "name": "Alessandro Simoni",
+   "aliases": [],
+   "dblp": [
+    "197/4463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brojeshwar-bhowmick-dblpiixhfcj",
+   "name": "Brojeshwar Bhowmick",
+   "aliases": [],
+   "dblp": [
+    "88/7529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charalambos-tzamos-dblpcjjxghih",
+   "name": "Charalambos Tzamos",
+   "aliases": [],
+   "dblp": [
+    "299/6787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-di-nucci-dblpdfdxahae",
+   "name": "Davide Di Nucci",
+   "aliases": [],
+   "dblp": [
+    "353/0704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giulio-perda-dblpdicxfchf",
+   "name": "Giulio Perda",
+   "aliases": [],
+   "dblp": [
+    "382/5275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-ciuffreda-dblpdfdxadeh",
+   "name": "Luca Ciuffreda",
+   "aliases": [],
+   "dblp": [
+    "353/0347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matteo-tomei-dblpcdaxibei",
+   "name": "Matteo Tomei",
+   "aliases": [],
+   "dblp": [
+    "230/8148"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rita-cucchiara-dblpcxritacucchiara",
+   "name": "Rita Cucchiara",
+   "aliases": [],
+   "dblp": [
+    "c/RitaCucchiara"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-vezzani-dblpvxrobertovezzani",
+   "name": "Roberto Vezzani",
+   "aliases": [],
+   "dblp": [
+    "v/RobertoVezzani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruddra-dev-roychoudhury-dblpchbxagjf",
+   "name": "Ruddra Dev Roychoudhury",
+   "aliases": [],
+   "dblp": [
+    "271/0695"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-xia-dblpfaxdcgc",
+   "name": "Rui Xia",
+   "aliases": [],
+   "dblp": [
+    "50/3262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sayan-paul-dblpbddxdcig",
+   "name": "Sayan Paul",
+   "aliases": [],
+   "dblp": [
+    "133/3286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seong-hun-lee-dblpcbfxgcbb",
+   "name": "Seong Hun Lee",
+   "aliases": [],
+   "dblp": [
+    "215/6211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-sattler-dblpfbxjafe",
+   "name": "Torsten Sattler",
+   "aliases": [],
+   "dblp": [
+    "51/9054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viktor-kocur-dblpbifxffcb",
+   "name": "Viktor Kocur",
+   "aliases": [],
+   "dblp": [
+    "185/5521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wentian-gan-dblpdicxehhd",
+   "name": "Wentian Gan",
+   "aliases": [],
+   "dblp": [
+    "382/4773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xin-wang-dblpbaxfgdayjg",
+   "name": "Xin Wang",
+   "aliases": [],
+   "dblp": [
+    "10/5630-96"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yaqing-ding-dblpcebxffbjyb",
+   "name": "Yaqing Ding",
+   "aliases": [],
+   "dblp": [
+    "241/5519-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yifei-yu-dblpbdcxhjfa",
+   "name": "Yifei Yu",
+   "aliases": [],
+   "dblp": [
+    "132/7950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zongqian-zhan-dblpaexjbd",
+   "name": "Zongqian Zhan",
+   "aliases": [],
+   "dblp": [
+    "04/913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zuzana-kukelova-dblpbhxefid",
+   "name": "Zuzana Kukelova",
+   "aliases": [],
+   "dblp": [
+    "17/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-fusiello-dblpfxandreafusiello",
+   "name": "Andrea Fusiello",
+   "aliases": [],
+   "dblp": [
+    "f/AndreaFusiello"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:federica-arrigoni-dblpbfjxbjbb",
+   "name": "Federica Arrigoni",
+   "aliases": [],
+   "dblp": [
+    "159/1911"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:francesco-nex-dblpbcaxcegb",
+   "name": "Francesco Nex",
+   "aliases": [],
+   "dblp": [
+    "120/2461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rongjun-qin-dblpbjgxighi",
+   "name": "Rongjun Qin",
+   "aliases": [],
+   "dblp": [
+    "196/8678"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sfm502024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Are Minimal Radial Distortion Solvers Necessary for Relative Pose Estimation?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:charalambos-tzamos-dblpcjjxghih",
+     "as_printed": "Charalambos Tzamos"
+    },
+    {
+     "id": "name:viktor-kocur-dblpbifxffcb",
+     "as_printed": "Viktor Kocur"
+    },
+    {
+     "id": "name:yaqing-ding-dblpcebxffbjyb",
+     "as_printed": "Yaqing Ding"
+    },
+    {
+     "id": "name:torsten-sattler-dblpfbxjafe",
+     "as_printed": "Torsten Sattler"
+    },
+    {
+     "id": "name:zuzana-kukelova-dblpbhxefid",
+     "as_printed": "Zuzana Kukelova"
+    }
+   ]
+  },
+  {
+   "id": "sfm502024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "What's Wrong with the Absolute Trajectory Error?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seong-hun-lee-dblpcbfxgcbb",
+     "as_printed": "Seong Hun Lee"
+    },
+    {
+     "id": "name:javier-civera-dblpfdxicg",
+     "as_printed": "Javier Civera"
+    }
+   ]
+  },
+  {
+   "id": "sfm502024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "MPVO: Motion-Prior Based Visual Odometry for PointGoal Navigation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sayan-paul-dblpbddxdcig",
+     "as_printed": "Sayan Paul"
+    },
+    {
+     "id": "name:ruddra-dev-roychoudhury-dblpchbxagjf",
+     "as_printed": "Ruddra Dev Roychoudhury"
+    },
+    {
+     "id": "name:brojeshwar-bhowmick-dblpiixhfcj",
+     "as_printed": "Brojeshwar Bhowmick"
+    }
+   ]
+  },
+  {
+   "id": "sfm502024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "KRONC: Keypoint-Based Robust Camera Optimization for 3D Car Reconstruction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:davide-di-nucci-dblpdfdxahae",
+     "as_printed": "Davide Di Nucci"
+    },
+    {
+     "id": "name:alessandro-simoni-dblpbjhxeegd",
+     "as_printed": "Alessandro Simoni"
+    },
+    {
+     "id": "name:matteo-tomei-dblpcdaxibei",
+     "as_printed": "Matteo Tomei"
+    },
+    {
+     "id": "name:luca-ciuffreda-dblpdfdxadeh",
+     "as_printed": "Luca Ciuffreda"
+    },
+    {
+     "id": "name:roberto-vezzani-dblpvxrobertovezzani",
+     "as_printed": "Roberto Vezzani"
+    },
+    {
+     "id": "name:rita-cucchiara-dblpcxritacucchiara",
+     "as_printed": "Rita Cucchiara"
+    }
+   ]
+  },
+  {
+   "id": "sfm502024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "LVG-SfM: Learning-Based View-Graph Generation for Robust on-the-Fly SfM",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wentian-gan-dblpdicxehhd",
+     "as_printed": "Wentian Gan"
+    },
+    {
+     "id": "name:yifei-yu-dblpbdcxhjfa",
+     "as_printed": "Yifei Yu"
+    },
+    {
+     "id": "name:giulio-perda-dblpdicxfchf",
+     "as_printed": "Giulio Perda"
+    },
+    {
+     "id": "name:luca-morelli-dblpbhbxieebyb",
+     "as_printed": "Luca Morelli"
+    },
+    {
+     "id": "name:rui-xia-dblpfaxdcgc",
+     "as_printed": "Rui Xia"
+    },
+    {
+     "id": "name:zongqian-zhan-dblpaexjbd",
+     "as_printed": "Zongqian Zhan"
+    },
+    {
+     "id": "name:xin-wang-dblpbaxfgdayjg",
+     "as_printed": "Xin Wang"
+    },
+    {
+     "id": "name:fabio-remondino-dblpdcxgdae",
+     "as_printed": "Fabio Remondino"
+    }
+   ]
+  },
+  {
+   "id": "sfm502024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sfm502024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:federica-arrigoni-dblpbfjxbjbb",
+     "as_printed": "Federica Arrigoni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:javier-civera-dblpfdxicg",
+     "as_printed": "Javier Civera",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrea-fusiello-dblpfxandreafusiello",
+     "as_printed": "Andrea Fusiello",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luca-morelli-dblpbhbxieebyb",
+     "as_printed": "Luca Morelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francesco-nex-dblpbcaxcegb",
+     "as_printed": "Francesco Nex",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rongjun-qin-dblpbjgxighi",
+     "as_printed": "Rongjun Qin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-remondino-dblpdcxgdae",
+     "as_printed": "Fabio Remondino",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

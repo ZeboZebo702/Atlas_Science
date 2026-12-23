@@ -1,0 +1,847 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bdcv",
+  "short": "Brain-Driven Computer Vision",
+  "name": "Workshop on Brain-Driven Computer Vision",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/bdcv/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "September 8-14, 2018",
+   "place": "Munich, Germany",
+   "web": "https://link.springer.com/book/10.1007/978-3-030-11015-4",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:dimitris-kastaniotis-dblpbcdxijha",
+   "name": "Dimitris Kastaniotis",
+   "aliases": [],
+   "dblp": [
+    "123/8970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isaak-kavasidis-dblpeexjiaj",
+   "name": "Isaak Kavasidis",
+   "aliases": [],
+   "dblp": [
+    "44/9809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-palazzo-dblpegxbbedb",
+   "name": "Simone Palazzo",
+   "aliases": [],
+   "dblp": [
+    "46/11431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stavros-dimitriadis-dblpiaxiddi",
+   "name": "Stavros I. Dimitriadis",
+   "aliases": [
+    "Stavros Dimitriadis"
+   ],
+   "dblp": [
+    "80/8338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alfredo-petrosino-dblpcaxdbef",
+   "name": "Alfredo Petrosino",
+   "aliases": [],
+   "dblp": [
+    "20/3145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anastasios-tefas-dblpccxgjej",
+   "name": "Anastasios Tefas",
+   "aliases": [],
+   "dblp": [
+    "22/6949"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angeliki-papadimitriou-dblpcdaxdhce",
+   "name": "Angeliki Papadimitriou",
+   "aliases": [],
+   "dblp": [
+    "230/3724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayush-jaiswal-dblpbgaxgaca",
+   "name": "Ayush Jaiswal",
+   "aliases": [],
+   "dblp": [
+    "160/6020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-d-athuraliya-dblpccixhjig",
+   "name": "C. D. Athuraliya",
+   "aliases": [],
+   "dblp": [
+    "228/7986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:catarina-dias-dblpccdxdafh",
+   "name": "Catarina Dias",
+   "aliases": [],
+   "dblp": [
+    "223/3057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-zoccolan-dblpbffxcead",
+   "name": "Davide Zoccolan",
+   "aliases": [],
+   "dblp": [
+    "155/2403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eis-annavini-dblpccixghdh",
+   "name": "Eis Annavini",
+   "aliases": [],
+   "dblp": [
+    "228/6737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emanuel-di-nardo-dblpbjixjebc",
+   "name": "Emanuel Di Nardo",
+   "aliases": [],
+   "dblp": [
+    "198/9412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gemma-roig-dblpfixjgag",
+   "name": "Gemma Roig",
+   "aliases": [],
+   "dblp": [
+    "58/9606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-azzopardi-dblpicxjfbe",
+   "name": "George Azzopardi",
+   "aliases": [],
+   "dblp": [
+    "82/9514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hirokatsu-kataoka-dblpbcixhfcc",
+   "name": "Hirokatsu Kataoka",
+   "aliases": [],
+   "dblp": [
+    "128/7522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ihsan-ullah-dblpddxheffyc",
+   "name": "Ihsan Ullah",
+   "aliases": [],
+   "dblp": [
+    "33/7455-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kazuki-inoue-dblpedxdifg",
+   "name": "Kazuki Inoue",
+   "aliases": [],
+   "dblp": [
+    "43/3856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kshitij-dwivedi-dblpcdexaagf",
+   "name": "Kshitij Dwivedi",
+   "aliases": [],
+   "dblp": [
+    "234/0065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcello-pelillo-dblpecxbhef",
+   "name": "Marcello Pelillo",
+   "aliases": [],
+   "dblp": [
+    "42/1745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariella-dimiccoli-dblpigxhfjf",
+   "name": "Mariella Dimiccoli",
+   "aliases": [],
+   "dblp": [
+    "86/7595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mattia-d-andola-dblpbffxfiad",
+   "name": "Mattia D'Andola",
+   "aliases": [],
+   "dblp": [
+    "155/5803"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-strisciuglio-dblpbdgxaccb",
+   "name": "Nicola Strisciuglio",
+   "aliases": [],
+   "dblp": [
+    "136/0221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicolai-petkov-dblppxnicolaipetkov",
+   "name": "Nicolai Petkov",
+   "aliases": [],
+   "dblp": [
+    "p/NicolaiPetkov"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikolaos-passalis-dblpbggxfbig",
+   "name": "Nikolaos Passalis",
+   "aliases": [],
+   "dblp": [
+    "166/5186"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:premkumar-natarajan-dblpeaxcdgc",
+   "name": "Premkumar Natarajan",
+   "aliases": [],
+   "dblp": [
+    "40/2362"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rijnder-wever-dblpccfxefab",
+   "name": "Rijnder Wever",
+   "aliases": [],
+   "dblp": [
+    "225/4501"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryota-natsume-dblpcbixffcc",
+   "name": "Ryota Natsume",
+   "aliases": [],
+   "dblp": [
+    "218/5522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salman-h-khan-dblpdcxbbfdfyb",
+   "name": "Salman H. Khan",
+   "aliases": [],
+   "dblp": [
+    "32/11535-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sameera-ramasinghe-dblpbibxefbe",
+   "name": "Sameera Ramasinghe",
+   "aliases": [],
+   "dblp": [
+    "181/4514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastiano-vascon-dblpbddxjfbd",
+   "name": "Sebastiano Vascon",
+   "aliases": [],
+   "dblp": [
+    "133/9513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shigeo-morishima-dblpgaxecfe",
+   "name": "Shigeo Morishima",
+   "aliases": [],
+   "dblp": [
+    "60/4254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shintaro-yamamoto-dblpbcgxafge",
+   "name": "Shintaro Yamamoto",
+   "aliases": [],
+   "dblp": [
+    "126/0564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-f-h-runia-dblpcbfxffbh",
+   "name": "Tom F. H. Runia",
+   "aliases": [],
+   "dblp": [
+    "215/5517"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wael-abdalmageed-dblpjjxccc",
+   "name": "Wael AbdAlmageed",
+   "aliases": [],
+   "dblp": [
+    "99/222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ylenia-parin-dblpccixgiej",
+   "name": "Ylenia Parin",
+   "aliases": [],
+   "dblp": [
+    "228/6849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihiro-fukuhara-dblpcaexeaih",
+   "name": "Yoshihiro Fukuhara",
+   "aliases": [],
+   "dblp": [
+    "204/4087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-wu-dblpebxfjhjyb",
+   "name": "Yue Wu",
+   "aliases": [],
+   "dblp": [
+    "41/5979-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:concetto-spampinato-dblpdcxffed",
+   "name": "Concetto Spampinato",
+   "aliases": [],
+   "dblp": [
+    "32/5543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:john-k-tsotsos-dblptxjohnktsotsos",
+   "name": "John K. Tsotsos",
+   "aliases": [],
+   "dblp": [
+    "t/JohnKTsotsos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bdcv2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Recent Advances at the Brain-Driven Computer Vision Workshop 2018",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simone-palazzo-dblpegxbbedb",
+     "as_printed": "Simone Palazzo"
+    },
+    {
+     "id": "name:isaak-kavasidis-dblpeexjiaj",
+     "as_printed": "Isaak Kavasidis"
+    },
+    {
+     "id": "name:dimitris-kastaniotis-dblpbcdxijha",
+     "as_printed": "Dimitris Kastaniotis"
+    },
+    {
+     "id": "name:stavros-dimitriadis-dblpiaxiddi",
+     "as_printed": "Stavros I. Dimitriadis"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "CapsuleGAN: Generative Adversarial Capsule Network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ayush-jaiswal-dblpbgaxgaca",
+     "as_printed": "Ayush Jaiswal"
+    },
+    {
+     "id": "name:wael-abdalmageed-dblpjjxccc",
+     "as_printed": "Wael AbdAlmageed"
+    },
+    {
+     "id": "name:yue-wu-dblpebxfjhjyb",
+     "as_printed": "Yue Wu"
+    },
+    {
+     "id": "name:premkumar-natarajan-dblpeaxcdgc",
+     "as_printed": "Premkumar Natarajan"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Navigational Affordance Cortical Responses Explained by Scene-Parsing Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kshitij-dwivedi-dblpcdexaagf",
+     "as_printed": "Kshitij Dwivedi"
+    },
+    {
+     "id": "name:gemma-roig-dblpfixjgag",
+     "as_printed": "Gemma Roig"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Context-Aware Capsule Network for Multi-label Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sameera-ramasinghe-dblpbibxefbe",
+     "as_printed": "Sameera Ramasinghe"
+    },
+    {
+     "id": "name:c-d-athuraliya-dblpccixhjig",
+     "as_printed": "C. D. Athuraliya"
+    },
+    {
+     "id": "name:salman-h-khan-dblpdcxbbfdfyb",
+     "as_printed": "Salman H. Khan"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Brain-Inspired Robust Delineation Operator",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicola-strisciuglio-dblpbdgxaccb",
+     "as_printed": "Nicola Strisciuglio"
+    },
+    {
+     "id": "name:george-azzopardi-dblpicxjfbe",
+     "as_printed": "George Azzopardi"
+    },
+    {
+     "id": "name:nicolai-petkov-dblppxnicolaipetkov",
+     "as_printed": "Nicolai Petkov"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Understanding Fake Faces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryota-natsume-dblpcbixffcc",
+     "as_printed": "Ryota Natsume"
+    },
+    {
+     "id": "name:kazuki-inoue-dblpedxdifg",
+     "as_printed": "Kazuki Inoue"
+    },
+    {
+     "id": "name:yoshihiro-fukuhara-dblpcaexeaih",
+     "as_printed": "Yoshihiro Fukuhara"
+    },
+    {
+     "id": "name:shintaro-yamamoto-dblpbcgxafge",
+     "as_printed": "Shintaro Yamamoto"
+    },
+    {
+     "id": "name:shigeo-morishima-dblpgaxecfe",
+     "as_printed": "Shigeo Morishima"
+    },
+    {
+     "id": "name:hirokatsu-kataoka-dblpbcixhfcc",
+     "as_printed": "Hirokatsu Kataoka"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Characterization of Visual Object Representations in Rat Primary Visual Cortex",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastiano-vascon-dblpbddxjfbd",
+     "as_printed": "Sebastiano Vascon"
+    },
+    {
+     "id": "name:ylenia-parin-dblpccixgiej",
+     "as_printed": "Ylenia Parin"
+    },
+    {
+     "id": "name:eis-annavini-dblpccixghdh",
+     "as_printed": "Eis Annavini"
+    },
+    {
+     "id": "name:mattia-d-andola-dblpbffxfiad",
+     "as_printed": "Mattia D'Andola"
+    },
+    {
+     "id": "name:davide-zoccolan-dblpbffxcead",
+     "as_printed": "Davide Zoccolan"
+    },
+    {
+     "id": "name:marcello-pelillo-dblpecxbhef",
+     "as_printed": "Marcello Pelillo"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Learning Event Representations by Encoding the Temporal Context",
+   "session": "",
+   "people": [
+    {
+     "id": "name:catarina-dias-dblpccdxdafh",
+     "as_printed": "Catarina Dias"
+    },
+    {
+     "id": "name:mariella-dimiccoli-dblpigxhfjf",
+     "as_printed": "Mariella Dimiccoli"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Decoding Generic Visual Representations from Human Brain Activity Using Machine Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:angeliki-papadimitriou-dblpcdaxdhce",
+     "as_printed": "Angeliki Papadimitriou"
+    },
+    {
+     "id": "name:nikolaos-passalis-dblpbggxfbig",
+     "as_printed": "Nikolaos Passalis"
+    },
+    {
+     "id": "name:anastasios-tefas-dblpccxgjej",
+     "as_printed": "Anastasios Tefas"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "EmoP3D: A Brain Like Pyramidal Deep Neural Network for Emotion Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emanuel-di-nardo-dblpbjixjebc",
+     "as_printed": "Emanuel Di Nardo"
+    },
+    {
+     "id": "name:alfredo-petrosino-dblpcaxdbef",
+     "as_printed": "Alfredo Petrosino"
+    },
+    {
+     "id": "name:ihsan-ullah-dblpddxheffyc",
+     "as_printed": "Ihsan Ullah"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Subitizing with Variational Autoencoders",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rijnder-wever-dblpccfxefab",
+     "as_printed": "Rijnder Wever"
+    },
+    {
+     "id": "name:tom-f-h-runia-dblpcbfxffbh",
+     "as_printed": "Tom F. H. Runia"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bdcv2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:john-k-tsotsos-dblptxjohnktsotsos",
+     "as_printed": "John K. Tsotsos"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "keynote",
+   "title": "Keynote",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:concetto-spampinato-dblpdcxffed",
+     "as_printed": "Concetto Spampinato"
+    }
+   ]
+  },
+  {
+   "id": "bdcv2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bdcv2018:015",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:simone-palazzo-dblpegxbbedb",
+     "as_printed": "Simone Palazzo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:isaak-kavasidis-dblpeexjiaj",
+     "as_printed": "Isaak Kavasidis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dimitris-kastaniotis-dblpbcdxijha",
+     "as_printed": "Dimitris Kastaniotis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stavros-dimitriadis-dblpiaxiddi",
+     "as_printed": "Stavros Dimitriadis",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

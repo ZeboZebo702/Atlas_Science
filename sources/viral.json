@@ -1,0 +1,658 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "viral",
+  "short": "ViRaL",
+  "name": "Workshop on Video Retrieval Methods and Their Limits",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICCV_atlas",
+  "site": "https://atlas-science.github.io/ICCV_atlas/viral/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "October 27 - November 2, 2019",
+   "place": "Seoul, South Korea",
+   "web": "https://openaccess.thecvf.com/ICCV2019_workshops/ICCV2019_ViRaL",
+   "programme": true,
+   "host": "iccv"
+  },
+  {
+   "n": 2,
+   "year": 2021,
+   "dates": "October 10-17, 2021",
+   "place": "online (planned in Montreal, Canada)",
+   "web": "https://openaccess.thecvf.com/ICCV2021_workshops/ViRaL",
+   "programme": true,
+   "host": "iccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:fei-su-dblpgaxdaagyb",
+   "name": "Fei Su",
+   "aliases": [],
+   "dblp": [
+    "60/3006-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhicheng-zhao-dblpffxhfehyb",
+   "name": "Zhicheng Zhao",
+   "aliases": [],
+   "dblp": [
+    "55/7547-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aozhu-chen-dblpcdcxaabd",
+   "name": "Aozhu Chen",
+   "aliases": [],
+   "dblp": [
+    "232/0013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-huet-dblphxbenoithuet",
+   "name": "Benoit Huet",
+   "aliases": [],
+   "dblp": [
+    "h/BenoitHuet"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changhu-wang-dblpdaxddjd",
+   "name": "Changhu Wang",
+   "aliases": [],
+   "dblp": [
+    "30/3393"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chong-chen-dblpgdxhbd",
+   "name": "Chong Chen",
+   "aliases": [],
+   "dblp": [
+    "63/713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chong-wah-ngo-dblpdaxecgf",
+   "name": "Chong-Wah Ngo",
+   "aliases": [],
+   "dblp": [
+    "30/4265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:damianos-galanopoulos-dblpecxbbeec",
+   "name": "Damianos Galanopoulos",
+   "aliases": [],
+   "dblp": [
+    "42/11442"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danny-francis-dblpcacxhfac",
+   "name": "Danny Francis",
+   "aliases": [],
+   "dblp": [
+    "202/7502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dong-liang-dblpcdxbba",
+   "name": "Dong Liang",
+   "aliases": [],
+   "dblp": [
+    "23/110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fan-hu-dblphbxhaeg",
+   "name": "Fan Hu",
+   "aliases": [],
+   "dblp": [
+    "71/7046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fangming-zhou-dblpfexjbdf",
+   "name": "Fangming Zhou",
+   "aliases": [],
+   "dblp": [
+    "54/9135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guanyu-chen-dblpbjcxhgbj",
+   "name": "Guanyu Chen",
+   "aliases": [],
+   "dblp": [
+    "192/7619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-shao-dblpacxfbdjyg",
+   "name": "Jie Shao",
+   "aliases": [],
+   "dblp": [
+    "02/5139-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lanfen-lin-dblpbdxddbf",
+   "name": "Lanfen Lin",
+   "aliases": [],
+   "dblp": [
+    "13/3315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:phuong-anh-nguyen-dblpjbxjfagyc",
+   "name": "Phuong Anh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "91/9506-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-wang-dblpagxccjd",
+   "name": "Rui Wang",
+   "aliases": [],
+   "dblp": [
+    "06/2293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasileios-mezaris-dblpiaxgcbg",
+   "name": "Vasileios Mezaris",
+   "aliases": [],
+   "dblp": [
+    "80/6216"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenhao-yang-dblpcddxegjj",
+   "name": "Wenhao Yang",
+   "aliases": [],
+   "dblp": [
+    "233/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinyu-li-dblpiixcdfj",
+   "name": "Xinyu Li",
+   "aliases": [],
+   "dblp": [
+    "88/2359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xirong-li-dblpfixfifg",
+   "name": "Xirong Li",
+   "aliases": [],
+   "dblp": [
+    "58/5856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuanlu-xiang-dblpcchxhcci",
+   "name": "Xuanlu Xiang",
+   "aliases": [],
+   "dblp": [
+    "227/7228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanyun-zhao-dblpbcxhfeh",
+   "name": "Yanyun Zhao",
+   "aliases": [],
+   "dblp": [
+    "12/7547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yen-wei-chen-dblpffxbaaiyb",
+   "name": "Yen-Wei Chen",
+   "aliases": [],
+   "dblp": [
+    "55/1008-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yinan-song-dblpcjgxehcd",
+   "name": "Yinan Song",
+   "aliases": [],
+   "dblp": [
+    "296/4723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zihan-wang-dblpbfcxfahh",
+   "name": "Zihan Wang",
+   "aliases": [],
+   "dblp": [
+    "152/5077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asad-a-butt-dblpgcxfhii",
+   "name": "Asad A. Butt",
+   "aliases": [],
+   "dblp": [
+    "62/5788"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-awad-dblpdbxbfga",
+   "name": "George Awad",
+   "aliases": [],
+   "dblp": [
+    "31/1560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ian-soboroff-dblpjexcigf",
+   "name": "Ian Soboroff",
+   "aliases": [],
+   "dblp": [
+    "94/2865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:keith-curtis-dblpbdgxcfeh",
+   "name": "Keith Curtis",
+   "aliases": [],
+   "dblp": [
+    "136/2547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:klaus-schoeffmann-dblpdixfffh",
+   "name": "Klaus Schoeffmann",
+   "aliases": [],
+   "dblp": [
+    "38/5557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:luca-rossetto-dblpbfgxbgcd",
+   "name": "Luca Rossetto",
+   "aliases": [],
+   "dblp": [
+    "156/1623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:werner-bailer-dblpfixdheg",
+   "name": "Werner Bailer",
+   "aliases": [],
+   "dblp": [
+    "58/3746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "viral2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Unsupervised Teacher-Student Model for Large-Scale Video Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dong-liang-dblpcdxbba",
+     "as_printed": "Dong Liang"
+    },
+    {
+     "id": "name:lanfen-lin-dblpbdxddbf",
+     "as_printed": "Lanfen Lin"
+    },
+    {
+     "id": "name:rui-wang-dblpagxccjd",
+     "as_printed": "Rui Wang"
+    },
+    {
+     "id": "name:jie-shao-dblpacxfbdjyg",
+     "as_printed": "Jie Shao"
+    },
+    {
+     "id": "name:changhu-wang-dblpdaxddjd",
+     "as_printed": "Changhu Wang"
+    },
+    {
+     "id": "name:yen-wei-chen-dblpffxbaaiyb",
+     "as_printed": "Yen-Wei Chen"
+    }
+   ]
+  },
+  {
+   "id": "viral2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Fusion of Multimodal Embeddings for Ad-Hoc Video Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:danny-francis-dblpcacxhfac",
+     "as_printed": "Danny Francis"
+    },
+    {
+     "id": "name:phuong-anh-nguyen-dblpjbxjfagyc",
+     "as_printed": "Phuong Anh Nguyen"
+    },
+    {
+     "id": "name:benoit-huet-dblphxbenoithuet",
+     "as_printed": "Benoit Huet"
+    },
+    {
+     "id": "name:chong-wah-ngo-dblpdaxecgf",
+     "as_printed": "Chong-Wah Ngo"
+    }
+   ]
+  },
+  {
+   "id": "viral2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Instance-Based Video Search via Multi-Task Retrieval and Re-Ranking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhicheng-zhao-dblpffxhfehyb",
+     "as_printed": "Zhicheng Zhao"
+    },
+    {
+     "id": "name:guanyu-chen-dblpbjcxhgbj",
+     "as_printed": "Guanyu Chen"
+    },
+    {
+     "id": "name:chong-chen-dblpgdxhbd",
+     "as_printed": "Chong Chen"
+    },
+    {
+     "id": "name:xinyu-li-dblpiixcdfj",
+     "as_printed": "Xinyu Li"
+    },
+    {
+     "id": "name:xuanlu-xiang-dblpcchxhcci",
+     "as_printed": "Xuanlu Xiang"
+    },
+    {
+     "id": "name:yanyun-zhao-dblpbcxhfeh",
+     "as_printed": "Yanyun Zhao"
+    },
+    {
+     "id": "name:fei-su-dblpgaxdaagyb",
+     "as_printed": "Fei Su"
+    }
+   ]
+  },
+  {
+   "id": "viral2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "viral2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ian-soboroff-dblpjexcigf",
+     "as_printed": "Ian Soboroff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:keith-curtis-dblpbdgxcfeh",
+     "as_printed": "Keith Curtis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:asad-a-butt-dblpgcxfhii",
+     "as_printed": "Asad A. Butt",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-awad-dblpdbxbfga",
+     "as_printed": "George Awad",
+     "role": "organizer"
+    },
+    {
+     "id": "name:klaus-schoeffmann-dblpdixfffh",
+     "as_printed": "Klaus Schoeffmann",
+     "role": "organizer"
+    },
+    {
+     "id": "name:luca-rossetto-dblpbfgxbgcd",
+     "as_printed": "Luca Rossetto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:werner-bailer-dblpfixdheg",
+     "as_printed": "Werner Bailer",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "viral2021:000",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Hard-Negatives or Non-Negatives? A Hard-Negative Selection Strategy for Cross-Modal Retrieval Using the Improved Marginal Ranking Loss",
+   "session": "",
+   "people": [
+    {
+     "id": "name:damianos-galanopoulos-dblpecxbbeec",
+     "as_printed": "Damianos Galanopoulos"
+    },
+    {
+     "id": "name:vasileios-mezaris-dblpiaxgcbg",
+     "as_printed": "Vasileios Mezaris"
+    }
+   ]
+  },
+  {
+   "id": "viral2021:001",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "What Matters for Ad-hoc Video Search? A Large-scale Evaluation on TRECVID",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aozhu-chen-dblpcdcxaabd",
+     "as_printed": "Aozhu Chen"
+    },
+    {
+     "id": "name:fan-hu-dblphbxhaeg",
+     "as_printed": "Fan Hu"
+    },
+    {
+     "id": "name:zihan-wang-dblpbfcxfahh",
+     "as_printed": "Zihan Wang"
+    },
+    {
+     "id": "name:fangming-zhou-dblpfexjbdf",
+     "as_printed": "Fangming Zhou"
+    },
+    {
+     "id": "name:xirong-li-dblpfixfifg",
+     "as_printed": "Xirong Li"
+    }
+   ]
+  },
+  {
+   "id": "viral2021:002",
+   "edition": 2,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Instance Search via Fusing Hierarchical Multi-level Retrieval and Human-object Interaction Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wenhao-yang-dblpcddxegjj",
+     "as_printed": "Wenhao Yang"
+    },
+    {
+     "id": "name:yinan-song-dblpcjgxehcd",
+     "as_printed": "Yinan Song"
+    },
+    {
+     "id": "name:zhicheng-zhao-dblpffxhfehyb",
+     "as_printed": "Zhicheng Zhao"
+    },
+    {
+     "id": "name:fei-su-dblpgaxdaagyb",
+     "as_printed": "Fei Su"
+    }
+   ]
+  }
+ ]
+}

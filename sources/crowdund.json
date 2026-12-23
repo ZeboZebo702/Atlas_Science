@@ -1,0 +1,784 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "crowdund",
+  "short": "Crowd Understanding",
+  "name": "Workshop on Crowd Understanding",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ECCV_atlas",
+  "site": "https://atlas-science.github.io/ECCV_atlas/crowdund/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "October 11-14, 2016",
+   "place": "Amsterdam, The Netherlands",
+   "web": "https://link.springer.com/book/10.1007/978-3-319-48881-3",
+   "programme": true,
+   "host": "eccv"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:francois-bremond-dblpjaxgebi",
+   "name": "François Brémond",
+   "aliases": [],
+   "dblp": [
+    "90/6418"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jana-trojanova-dblpjixibgb",
+   "name": "Jana Trojanova",
+   "aliases": [
+    "Jana Trojanová"
+   ],
+   "dblp": [
+    "98/8161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aniket-bera-dblpjdxbbehg",
+   "name": "Aniket Bera",
+   "aliases": [],
+   "dblp": [
+    "93/11476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:clesio-luis-tozzi-dblptxclesioltozzi",
+   "name": "Clésio Luis Tozzi",
+   "aliases": [],
+   "dblp": [
+    "t/ClesioLTozzi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitrios-makris-dblpifxegfhyb",
+   "name": "Dimitrios Makris",
+   "aliases": [],
+   "dblp": [
+    "85/4657-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dinesh-manocha-dblpmxdineshmanocha",
+   "name": "Dinesh Manocha",
+   "aliases": [],
+   "dblp": [
+    "m/DineshManocha"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ernest-cheung-dblpbicxceja",
+   "name": "Ernest Cheung",
+   "aliases": [],
+   "dblp": [
+    "182/2490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerhard-rigoll-dblphixcidf",
+   "name": "Gerhard Rigoll",
+   "aliases": [],
+   "dblp": [
+    "78/2835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guido-m-y-e-brouwers-dblpbiixhfbi",
+   "name": "Guido M. Y. E. Brouwers",
+   "aliases": [],
+   "dblp": [
+    "188/7518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hamza-ergezer-dblpbfixbaja",
+   "name": "Hamza Ergezer",
+   "aliases": [],
+   "dblp": [
+    "158/1090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jin-young-choi-dblpdaxbeciyc",
+   "name": "Jin Young Choi",
+   "aliases": [],
+   "dblp": [
+    "30/1428-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jongwon-choi-dblpbcgxaghfyc",
+   "name": "Jongwon Choi",
+   "aliases": [],
+   "dblp": [
+    "126/0675-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juergen-gall-dblpbdxgjca",
+   "name": "Juergen Gall",
+   "aliases": [],
+   "dblp": [
+    "13/6920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karel-krehnac-dblpbiixhedb",
+   "name": "Karel Krehnác",
+   "aliases": [],
+   "dblp": [
+    "188/7431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kemal-leblebicioglu-dblpfixffcd",
+   "name": "Kemal Leblebicioglu",
+   "aliases": [],
+   "dblp": [
+    "58/5523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kimin-yun-dblpijxbahhb",
+   "name": "Kimin Yun",
+   "aliases": [],
+   "dblp": [
+    "89/10771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lihang-liu-dblpbgixceaj",
+   "name": "Lihang Liu",
+   "aliases": [],
+   "dblp": [
+    "168/2409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lisheng-wu-dblphixbcff",
+   "name": "Lisheng Wu",
+   "aliases": [],
+   "dblp": [
+    "78/1255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthijs-h-zwemer-dblpbiixhgcb",
+   "name": "Matthijs H. Zwemer",
+   "aliases": [],
+   "dblp": [
+    "188/7621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-ying-yang-dblpcexhghb",
+   "name": "Michael Ying Yang",
+   "aliases": [],
+   "dblp": [
+    "24/7671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-jara-dblpbiixhgdg",
+   "name": "Miguel Jara",
+   "aliases": [],
+   "dblp": [
+    "188/7636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammadreza-babaee-dblpbddxcace",
+   "name": "Mohammadreza Babaee",
+   "aliases": [],
+   "dblp": [
+    "133/2024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oscar-ernesto-rojas-dblpegxiebg",
+   "name": "Oscar Ernesto Rojas",
+   "aliases": [],
+   "dblp": [
+    "46/8416"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-zegers-dblpigxecjb",
+   "name": "Pablo Zegers",
+   "aliases": [],
+   "dblp": [
+    "86/4291"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panos-sourtzinos-dblpbiixhiaf",
+   "name": "Panos Sourtzinos",
+   "aliases": [],
+   "dblp": [
+    "188/7805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-h-n-de-with-dblpwxpeterhndewith",
+   "name": "Peter H. N. de With",
+   "aliases": [],
+   "dblp": [
+    "w/PeterHNdeWith"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rob-g-j-wijnhoven-dblpgbxbdef",
+   "name": "Rob G. J. Wijnhoven",
+   "aliases": [],
+   "dblp": [
+    "61/1345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sangdoo-yun-dblpbcexdaaj",
+   "name": "Sangdoo Yun",
+   "aliases": [],
+   "dblp": [
+    "124/3009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergio-a-velastin-dblpiexfhgd",
+   "name": "Sergio A. Velastin",
+   "aliases": [],
+   "dblp": [
+    "84/5763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tsan-kwong-wong-dblpbicxbihe",
+   "name": "Tsan Kwong Wong",
+   "aliases": [],
+   "dblp": [
+    "182/1874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:umar-iqbal-dblpaixigaeyb",
+   "name": "Umar Iqbal",
+   "aliases": [],
+   "dblp": [
+    "08/8604-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weiyao-lin-dblpecxgajf",
+   "name": "Weiyao Lin",
+   "aliases": [],
+   "dblp": [
+    "42/6095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaogang-wang-dblpjbxgcdgyb",
+   "name": "Xiaogang Wang",
+   "aliases": [],
+   "dblp": [
+    "91/6236-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yong-yu-dblpedxfgifyb",
+   "name": "Yong Yu",
+   "aliases": [],
+   "dblp": [
+    "43/5685-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-you-dblpcixdfad",
+   "name": "Yue You",
+   "aliases": [],
+   "dblp": [
+    "28/3503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-cavallaro-dblpdgxdgi",
+   "name": "Andrea Cavallaro",
+   "aliases": [],
+   "dblp": [
+    "36/368"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:petr-palatka",
+   "name": "Petr Palatka",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tomas-pajdla-dblppxtomaspajdla",
+   "name": "Tomas Pajdla",
+   "aliases": [],
+   "dblp": [
+    "p/TomasPajdla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vit-libal-dblpchxbjgi",
+   "name": "Vít Líbal",
+   "aliases": [],
+   "dblp": [
+    "27/1968"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "crowdund2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Multi-person Pose Estimation with Local Joint-to-Person Associations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:umar-iqbal-dblpaixigaeyb",
+     "as_printed": "Umar Iqbal"
+    },
+    {
+     "id": "name:juergen-gall-dblpbdxgjca",
+     "as_printed": "Juergen Gall"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Density-Aware Pedestrian Proposal Networks for Robust People Detection in Crowded Scenes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sangdoo-yun-dblpbcexdaaj",
+     "as_printed": "Sangdoo Yun"
+    },
+    {
+     "id": "name:kimin-yun-dblpijxbahhb",
+     "as_printed": "Kimin Yun"
+    },
+    {
+     "id": "name:jongwon-choi-dblpbcgxaghfyc",
+     "as_printed": "Jongwon Choi"
+    },
+    {
+     "id": "name:jin-young-choi-dblpdaxbeciyc",
+     "as_printed": "Jin Young Choi"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "People Counting in Videos by Fusing Temporal Cues from Spatial Context-Aware Convolutional Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:panos-sourtzinos-dblpbiixhiaf",
+     "as_printed": "Panos Sourtzinos"
+    },
+    {
+     "id": "name:sergio-a-velastin-dblpiexfhgd",
+     "as_printed": "Sergio A. Velastin"
+    },
+    {
+     "id": "name:miguel-jara-dblpbiixhgdg",
+     "as_printed": "Miguel Jara"
+    },
+    {
+     "id": "name:pablo-zegers-dblpigxecjb",
+     "as_printed": "Pablo Zegers"
+    },
+    {
+     "id": "name:dimitrios-makris-dblpifxegfhyb",
+     "as_printed": "Dimitrios Makris"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Abnormal Crowd Behavior Detection Based on Gaussian Mixture Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oscar-ernesto-rojas-dblpegxiebg",
+     "as_printed": "Oscar Ernesto Rojas"
+    },
+    {
+     "id": "name:clesio-luis-tozzi-dblptxclesioltozzi",
+     "as_printed": "Clésio Luis Tozzi"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Unsupervised Deep Domain Adaptation for Pedestrian Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lihang-liu-dblpbgixceaj",
+     "as_printed": "Lihang Liu"
+    },
+    {
+     "id": "name:weiyao-lin-dblpecxgajf",
+     "as_printed": "Weiyao Lin"
+    },
+    {
+     "id": "name:lisheng-wu-dblphixbcff",
+     "as_printed": "Lisheng Wu"
+    },
+    {
+     "id": "name:yong-yu-dblpedxfgifyb",
+     "as_printed": "Yong Yu"
+    },
+    {
+     "id": "name:michael-ying-yang-dblpcexhghb",
+     "as_printed": "Michael Ying Yang"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Pixel Level Tracking of Multiple Targets in Crowded Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammadreza-babaee-dblpbddxcace",
+     "as_printed": "Mohammadreza Babaee"
+    },
+    {
+     "id": "name:yue-you-dblpcixdfad",
+     "as_printed": "Yue You"
+    },
+    {
+     "id": "name:gerhard-rigoll-dblphixcidf",
+     "as_printed": "Gerhard Rigoll"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "LCrowdV: Generating Labeled Videos for Simulation-Based Crowd Behavior Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ernest-cheung-dblpbicxceja",
+     "as_printed": "Ernest Cheung"
+    },
+    {
+     "id": "name:tsan-kwong-wong-dblpbicxbihe",
+     "as_printed": "Tsan Kwong Wong"
+    },
+    {
+     "id": "name:aniket-bera-dblpjdxbbehg",
+     "as_printed": "Aniket Bera"
+    },
+    {
+     "id": "name:xiaogang-wang-dblpjbxgcdgyb",
+     "as_printed": "Xiaogang Wang"
+    },
+    {
+     "id": "name:dinesh-manocha-dblpmxdineshmanocha",
+     "as_printed": "Dinesh Manocha"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Anomaly Detection and Activity Perception Using Covariance Descriptor for Trajectories",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hamza-ergezer-dblpbfixbaja",
+     "as_printed": "Hamza Ergezer"
+    },
+    {
+     "id": "name:kemal-leblebicioglu-dblpfixffcd",
+     "as_printed": "Kemal Leblebicioglu"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automatic Calibration of Stationary Surveillance Cameras in the Wild",
+   "session": "",
+   "people": [
+    {
+     "id": "name:guido-m-y-e-brouwers-dblpbiixhfbi",
+     "as_printed": "Guido M. Y. E. Brouwers"
+    },
+    {
+     "id": "name:matthijs-h-zwemer-dblpbiixhgcb",
+     "as_printed": "Matthijs H. Zwemer"
+    },
+    {
+     "id": "name:rob-g-j-wijnhoven-dblpgbxbdef",
+     "as_printed": "Rob G. J. Wijnhoven"
+    },
+    {
+     "id": "name:peter-h-n-de-with-dblpwxpeterhndewith",
+     "as_printed": "Peter H. N. de With"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Data-Driven Motion Pattern Segmentation in a Crowded Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jana-trojanova-dblpjixibgb",
+     "as_printed": "Jana Trojanová"
+    },
+    {
+     "id": "name:karel-krehnac-dblpbiixhedb",
+     "as_printed": "Karel Krehnác"
+    },
+    {
+     "id": "name:francois-bremond-dblpjaxgebi",
+     "as_printed": "François Brémond"
+    }
+   ]
+  },
+  {
+   "id": "crowdund2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "crowdund2016:011",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:francois-bremond-dblpjaxgebi",
+     "as_printed": "François Brémond",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vit-libal-dblpchxbjgi",
+     "as_printed": "Vít Líbal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrea-cavallaro-dblpdgxdgi",
+     "as_printed": "Andrea Cavallaro",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tomas-pajdla-dblppxtomaspajdla",
+     "as_printed": "Tomas Pajdla",
+     "role": "organizer"
+    },
+    {
+     "id": "name:petr-palatka",
+     "as_printed": "Petr Palatka",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jana-trojanova-dblpjixibgb",
+     "as_printed": "Jana Trojanova",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

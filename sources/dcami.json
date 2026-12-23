@@ -6,8 +6,8 @@
   "short": "DCAMI",
   "name": "Workshop on Data Curation and Augmentation in Enhancing Medical Imaging Applications",
   "edition_word": "workshop",
-  "repo": "https://github.com/ATLAS-science/CVPR_atlas",
-  "site": "https://atlas-science.github.io/CVPR_atlas/dcami/"
+  "repo": "https://github.com/ATLAS-science/CV-Workshops_atlas",
+  "site": "https://atlas-science.github.io/CV-Workshops_atlas/dcami/"
  },
  "editions": [
   {
@@ -18,6 +18,15 @@
    "web": "https://openaccess.thecvf.com/CVPR2024_workshops/DCAMI",
    "programme": true,
    "host": "cvpr"
+  },
+  {
+   "n": 2,
+   "year": 2026,
+   "dates": "September 8-12, 2026",
+   "place": "Malmö, Sweden",
+   "web": "https://eccv.ecva.net/virtual/2026/workshop/3078",
+   "programme": true,
+   "host": "eccv"
   }
  ],
  "people": [
@@ -1172,6 +1181,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fengyi-jiang-dblpbdcxhjbj",
+   "name": "Fengyi Jiang",
+   "aliases": [],
+   "dblp": [
+    "132/7919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1726,6 +1747,30 @@
     {
      "id": "name:helena-williams-dblpchfxhffj",
      "as_printed": "Helena Williams"
+    }
+   ]
+  },
+  {
+   "id": "dcami2026:000",
+   "edition": 2,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dcami2026:001",
+   "edition": 2,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:fengyi-jiang-dblpbdcxhjbj",
+     "as_printed": "Fengyi Jiang",
+     "role": "organizer"
     }
    ]
   }
