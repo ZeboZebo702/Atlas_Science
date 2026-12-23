@@ -1,0 +1,202 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "graphs",
+  "short": "Large-Scale Graph Processing",
+  "name": "Workshop on Large-Scale Parallel Graph Processing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SPAA_atlas",
+  "site": "https://atlas-science.github.io/SPAA_atlas/graphs/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "July 11, 2022",
+   "place": "Philadelphia, PA, USA",
+   "web": "https://paralg.github.io/largescalegraphs",
+   "programme": true,
+   "host": "spaa"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:brian-wheatman-dblpbijxejji",
+   "name": "Brian Wheatman",
+   "aliases": [],
+   "dblp": [
+    "189/4998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jakub-acki-dblpgdxjfbd",
+   "name": "Jakub Łącki",
+   "aliases": [],
+   "dblp": [
+    "63/9513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julian-shun-dblpicxjihg",
+   "name": "Julian Shun",
+   "aliases": [],
+   "dblp": [
+    "82/9876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lars-gottesburen-dblpcedxgiie",
+   "name": "Lars Gottesbüren",
+   "aliases": [],
+   "dblp": [
+    "243/6884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:laxman-dhulipala-dblpbehxdedj",
+   "name": "Laxman Dhulipala",
+   "aliases": [],
+   "dblp": [
+    "147/3439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yan-gu-dblpgbxcacjyb",
+   "name": "Yan Gu",
+   "aliases": [],
+   "dblp": [
+    "61/2029-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "graphs2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "graphs2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:laxman-dhulipala-dblpbehxdedj",
+     "as_printed": "Laxman Dhulipala",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "graphs2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "graphs2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Parallel Algorithm Design for Classic Graph Problems",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:yan-gu-dblpgbxcacjyb",
+     "as_printed": "Yan Gu"
+    }
+   ]
+  },
+  {
+   "id": "graphs2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Scaling up Hierarchical Agglomerative Clustering to Trillion-Edge Graphs",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:jakub-acki-dblpgdxjfbd",
+     "as_printed": "Jakub Łącki"
+    }
+   ]
+  },
+  {
+   "id": "graphs2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Recent Advances in Parallel Graph Partitioning",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:lars-gottesburen-dblpcedxgiie",
+     "as_printed": "Lars Gottesbüren"
+    }
+   ]
+  },
+  {
+   "id": "graphs2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "So You Want to Make a Dynamic Graph Data Structure",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:brian-wheatman-dblpbijxejji",
+     "as_printed": "Brian Wheatman"
+    }
+   ]
+  },
+  {
+   "id": "graphs2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "GraphIt - A High-Performance DSL for Graph Analytics",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:julian-shun-dblpicxjihg",
+     "as_printed": "Julian Shun"
+    }
+   ]
+  }
+ ]
+}

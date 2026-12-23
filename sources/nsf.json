@@ -1,0 +1,549 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "nsf",
+  "short": "Principles of Parallel Computation",
+  "name": "NSF Workshop on Research Directions in the Principles of Parallel Computation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SPAA_atlas",
+  "site": "https://atlas-science.github.io/SPAA_atlas/nsf/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2012,
+   "dates": "June 28, 2012",
+   "place": "Pittsburgh, PA, USA",
+   "web": "http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html",
+   "programme": true,
+   "host": "spaa"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:guy-blelloch-dblpbxgeblelloch",
+   "name": "Guy Blelloch",
+   "aliases": [],
+   "dblp": [
+    "b/GEBlelloch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:phillip-gibbons-dblpgxphillipbgibbons",
+   "name": "Phillip Gibbons",
+   "aliases": [],
+   "dblp": [
+    "g/PhillipBGibbons"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amir-kamil-dblphdxfjcj",
+   "name": "Amir Kamil",
+   "aliases": [],
+   "dblp": [
+    "73/5929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:charles-leiserson-dblplxceleiserson",
+   "name": "Charles Leiserson",
+   "aliases": [],
+   "dblp": [
+    "l/CELeiserson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cynthia-phillips-dblpbixbiah",
+   "name": "Cynthia Phillips",
+   "aliases": [],
+   "dblp": [
+    "18/1807"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-bader-dblpebxdaaf",
+   "name": "David Bader",
+   "aliases": [],
+   "dblp": [
+    "41/3005"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dean-tullsen-dblptxdeanmtullsen",
+   "name": "Dean Tullsen",
+   "aliases": [],
+   "dblp": [
+    "t/DeanMTullsen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gary-miller-dblpmxgarylmiller",
+   "name": "Gary Miller",
+   "aliases": [],
+   "dblp": [
+    "m/GaryLMiller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:katherine-yelick-dblpyxkayelick",
+   "name": "Katherine Yelick",
+   "aliases": [],
+   "dblp": [
+    "y/KAYelick"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kirk-pruhs-dblppxkirkpruhs",
+   "name": "Kirk Pruhs",
+   "aliases": [],
+   "dblp": [
+    "p/KirkPruhs"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-snir-dblpeaxdaeh",
+   "name": "Marc Snir",
+   "aliases": [],
+   "dblp": [
+    "40/3047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maurice-herlihy-dblphxmauriceherlihy",
+   "name": "Maurice Herlihy",
+   "aliases": [],
+   "dblp": [
+    "h/MauriceHerlihy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-bender-dblpbxmichaelabender",
+   "name": "Michael Bender",
+   "aliases": [],
+   "dblp": [
+    "b/MichaelABender"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sergei-vassilvitskii-dblpdbxgife",
+   "name": "Sergei Vassilvitskii",
+   "aliases": [],
+   "dblp": [
+    "31/6854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:susanne-hambrusch-dblphxsusanneshambrusch",
+   "name": "Susanne Hambrusch",
+   "aliases": [],
+   "dblp": [
+    "h/SusanneSHambrusch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tim-mattson-dblpfgxhje",
+   "name": "Tim Mattson",
+   "aliases": [],
+   "dblp": [
+    "56/794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:uzi-vishkin-dblpvxuzivishkin",
+   "name": "Uzi Vishkin",
+   "aliases": [],
+   "dblp": [
+    "v/UziVishkin"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vijay-saraswat-dblpsxvijayasaraswat",
+   "name": "Vijay Saraswat",
+   "aliases": [],
+   "dblp": [
+    "s/VijayASaraswat"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vijaya-ramachandran-dblpajxfbbd",
+   "name": "Vijaya Ramachandran",
+   "aliases": [],
+   "dblp": [
+    "09/5113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "nsf2012:000",
+   "edition": 1,
+   "year": 2012,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "nsf2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:guy-blelloch-dblpbxgeblelloch",
+     "as_printed": "Guy Blelloch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:phillip-gibbons-dblpgxphillipbgibbons",
+     "as_printed": "Phillip Gibbons",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "nsf2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "NSF Viewpoint",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:susanne-hambrusch-dblphxsusanneshambrusch",
+     "as_printed": "Susanne Hambrusch"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:004",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "The Three Challenges of Exascale: Scale, Communication and Resilience",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:marc-snir-dblpeaxdaeh",
+     "as_printed": "Marc Snir"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:005",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Challenges in Streaming Graph Analysis",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:cynthia-phillips-dblpbixbiah",
+     "as_printed": "Cynthia Phillips"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:006",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Three Challenges for Principles of Parallel Computing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vijay-saraswat-dblpsxvijayasaraswat",
+     "as_printed": "Vijay Saraswat"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:007",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Energy as a Computation Resource",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:kirk-pruhs-dblppxkirkpruhs",
+     "as_printed": "Kirk Pruhs"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:008",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "MapReduce is 10 Years Old, What's Next?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:sergei-vassilvitskii-dblpdbxgife",
+     "as_printed": "Sergei Vassilvitskii"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:009",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Opportunities and Challenges in Massive Data-Intensive Computing",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:david-bader-dblpebxdaaf",
+     "as_printed": "David Bader"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:010",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Work-Efficient Parallel Algorithms",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:guy-blelloch-dblpbxgeblelloch",
+     "as_printed": "Guy Blelloch"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:011",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Parallel Algorithm Design using Spectral Graph Theory",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:gary-miller-dblpmxgarylmiller",
+     "as_printed": "Gary Miller"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:012",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Indexing Massive Data Sets",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:michael-bender-dblpbxmichaelabender",
+     "as_printed": "Michael Bender"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:013",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "The High Hanging Fruit",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dean-tullsen-dblptxdeanmtullsen",
+     "as_printed": "Dean Tullsen"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:014",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Resilient Software using Modular Techniques that Normal Humans Can Write (and Understand)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:tim-mattson-dblpfgxhje",
+     "as_printed": "Tim Mattson"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:015",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Hierarchical Communication Costs, Heterogeneous Computing Elements, Fault-Tolerance",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:amir-kamil-dblphdxfjcj",
+     "as_printed": "Amir Kamil"
+    },
+    {
+     "id": "name:katherine-yelick-dblpyxkayelick",
+     "as_printed": "Katherine Yelick"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:016",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Principles Matter and Can Matter More: Big Lead of PRAM Algorithms on Prototype-HW",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:uzi-vishkin-dblpvxuzivishkin",
+     "as_printed": "Uzi Vishkin"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:017",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Does HTM Change Everything?",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:maurice-herlihy-dblphxmauriceherlihy",
+     "as_printed": "Maurice Herlihy"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:018",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Parallel Algorithm Design Techniques for the Multicore Era",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:vijaya-ramachandran-dblpajxfbbd",
+     "as_printed": "Vijaya Ramachandran"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:019",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Hierarchies, Clouds and Specialization",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:phillip-gibbons-dblpgxphillipbgibbons",
+     "as_printed": "Phillip Gibbons"
+    }
+   ]
+  },
+  {
+   "id": "nsf2012:020",
+   "edition": 1,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Parallelism without Concurrency",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:charles-leiserson-dblplxceleiserson",
+     "as_printed": "Charles Leiserson"
+    }
+   ]
+  }
+ ]
+}
