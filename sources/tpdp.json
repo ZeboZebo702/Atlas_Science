@@ -1,0 +1,4926 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "tpdp",
+  "short": "TPDP",
+  "name": "Theory and Practice of Differential Privacy",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/tpdp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "July 18-24, 2021",
+   "place": "online",
+   "web": "https://icml.cc/virtual/2021/workshop/8376",
+   "programme": true,
+   "host": "icml"
+  },
+  {
+   "n": 2,
+   "year": 2022,
+   "dates": "July 17-23, 2022",
+   "place": "Baltimore, MD, USA",
+   "web": "https://icml.cc/virtual/2022/workshop/13448",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:kunal-talwar-dblpagxdgjg",
+   "name": "Kunal Talwar",
+   "aliases": [],
+   "dblp": [
+    "06/3696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-smith-dblpaexfahc",
+   "name": "Adam Smith",
+   "aliases": [],
+   "dblp": [
+    "04/5072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gautam-kamath-dblphdxbbbea",
+   "name": "Gautam Kamath",
+   "aliases": [],
+   "dblp": [
+    "73/11140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rachel-cummings-dblpfgxjieb",
+   "name": "Rachel Cummings",
+   "aliases": [],
+   "dblp": [
+    "56/9841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhradeep-guha-thakurta-dblpdbxidbf",
+   "name": "Abhradeep Guha Thakurta",
+   "aliases": [],
+   "dblp": [
+    "31/8315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antti-honkela-dblphxanttihonkela",
+   "name": "Antti Honkela",
+   "aliases": [],
+   "dblp": [
+    "h/AnttiHonkela"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuang-song-dblpigxecbbyb",
+   "name": "Shuang Song",
+   "aliases": [],
+   "dblp": [
+    "86/4211-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-wu-dblpbdhxidfa",
+   "name": "Steven Wu",
+   "aliases": [],
+   "dblp": [
+    "137/8350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vitaly-feldman-dblpghxbbgc",
+   "name": "Vitaly Feldman",
+   "aliases": [],
+   "dblp": [
+    "67/1162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:audra-mcmillan-dblpbhjxcgcg",
+   "name": "Audra McMillan",
+   "aliases": [],
+   "dblp": [
+    "179/2626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-rogers-dblpbdhxieef",
+   "name": "Ryan Rogers",
+   "aliases": [],
+   "dblp": [
+    "137/8445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ananda-theertha-suresh-dblpbbjxdiie",
+   "name": "Ananda Theertha Suresh",
+   "aliases": [],
+   "dblp": [
+    "119/3884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antti-koskela-dblpbcexjchd",
+   "name": "Antti Koskela",
+   "aliases": [],
+   "dblp": [
+    "124/9273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kamalika-chaudhuri-dblpfgxgedf",
+   "name": "Kamalika Chaudhuri",
+   "aliases": [],
+   "dblp": [
+    "56/6435"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-kairouz-dblpbcjxbcfe",
+   "name": "Peter Kairouz",
+   "aliases": [],
+   "dblp": [
+    "129/1254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salil-vadhan-dblpvxspvadhan",
+   "name": "Salil Vadhan",
+   "aliases": [],
+   "dblp": [
+    "v/SPVadhan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-rivera-cardoso-dblpccdxefbe",
+   "name": "Adrian Rivera Cardoso",
+   "aliases": [],
+   "dblp": [
+    "223/4514"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-cheu-dblpcajxjiii",
+   "name": "Albert Cheu",
+   "aliases": [],
+   "dblp": [
+    "209/9888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-kulesza-dblpgbxefbc",
+   "name": "Alex Kulesza",
+   "aliases": [],
+   "dblp": [
+    "61/4512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-ziller-dblpbhjxbcej",
+   "name": "Alexander Ziller",
+   "aliases": [],
+   "dblp": [
+    "179/1249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashwin-machanavajjhala-dblpmxamachanavajjhala",
+   "name": "Ashwin Machanavajjhala",
+   "aliases": [],
+   "dblp": [
+    "m/AMachanavajjhala"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:badih-ghazi-dblpbcfxcbde",
+   "name": "Badih Ghazi",
+   "aliases": [],
+   "dblp": [
+    "125/2134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:casey-m-meehan-dblpcffxffee",
+   "name": "Casey M Meehan",
+   "aliases": [],
+   "dblp": [
+    "255/5544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-alabi-dblpbibxfjdc",
+   "name": "Daniel Alabi",
+   "aliases": [],
+   "dblp": [
+    "181/5932"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-rueckert-dblpgjxcehi",
+   "name": "Daniel Rueckert",
+   "aliases": [],
+   "dblp": [
+    "69/2478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-darais-dblpbaxigfg",
+   "name": "David Darais",
+   "aliases": [],
+   "dblp": [
+    "10/8656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepesh-data-dblpbdhxiabh",
+   "name": "Deepesh Data",
+   "aliases": [],
+   "dblp": [
+    "137/8017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dmitrii-usynin-dblpcibxhbaf",
+   "name": "Dmitrii Usynin",
+   "aliases": [],
+   "dblp": [
+    "281/7105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gavin-brown-dblpjdxcafhyd",
+   "name": "Gavin Brown",
+   "aliases": [],
+   "dblp": [
+    "93/2057-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-kaissis-dblpbjfxffei",
+   "name": "Georgios Kaissis",
+   "aliases": [],
+   "dblp": [
+    "195/5548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huanyu-zhang-dblpbgdxhdec",
+   "name": "Huanyu Zhang",
+   "aliases": [],
+   "dblp": [
+    "163/7342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayshree-sarathy-dblpchaxaibi",
+   "name": "Jayshree Sarathy",
+   "aliases": [],
+   "dblp": [
+    "270/0818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-hehir-dblpcjdxjdeb",
+   "name": "Jonathan Hehir",
+   "aliases": [],
+   "dblp": [
+    "293/9341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-ullman-dblpbgixihhi",
+   "name": "Jonathan Ullman",
+   "aliases": [],
+   "dblp": [
+    "168/8778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-gaboradi",
+   "name": "Marco Gaboradi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-bun-dblpbcgxejdd",
+   "name": "Mark Bun",
+   "aliases": [],
+   "dblp": [
+    "126/4933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-joseph-dblpbiaxfgbi",
+   "name": "Matthew Joseph",
+   "aliases": [],
+   "dblp": [
+    "180/5618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moritz-knolle-dblpchexdcha",
+   "name": "Moritz Knolle",
+   "aliases": [],
+   "dblp": [
+    "274/3270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:om-dipakbhai-thakkar-dblpbggxbhah",
+   "name": "Om Dipakbhai Thakkar",
+   "aliases": [],
+   "dblp": [
+    "166/1707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pasin-manurangsi-dblpbddxcafj",
+   "name": "Pasin Manurangsi",
+   "aliases": [],
+   "dblp": [
+    "133/2059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prateek-jain-dblpdcxegfyc",
+   "name": "Prateek Jain",
+   "aliases": [],
+   "dblp": [
+    "32/465-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qi-long-dblpehxhdca",
+   "name": "Qi Long",
+   "aliases": [],
+   "dblp": [
+    "47/7320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravi-kumar-dblpkxravikumar",
+   "name": "Ravi Kumar",
+   "aliases": [],
+   "dblp": [
+    "k/RaviKumar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rickmer-braren-dblpbjfxgccb",
+   "name": "Rickmer Braren",
+   "aliases": [],
+   "dblp": [
+    "195/6221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satchit-sivakumar-dblpcjixbdfb",
+   "name": "Satchit Sivakumar",
+   "aliases": [],
+   "dblp": [
+    "298/1351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-steinke-dblphdxeacfyc",
+   "name": "Thomas Steinke",
+   "aliases": [],
+   "dblp": [
+    "73/4025-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-he-dblpcixjejyb",
+   "name": "Xi He",
+   "aliases": [],
+   "dblp": [
+    "28/949-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-xiang-wang-dblpgcxbgdhyd",
+   "name": "Yu-Xiang Wang",
+   "aliases": [],
+   "dblp": [
+    "62/1637-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiqi-bu-dblpcefxcfhd",
+   "name": "Zhiqi Bu",
+   "aliases": [],
+   "dblp": [
+    "245/2573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lydia-zakynthinou-dblpccaxecff",
+   "name": "Lydia Zakynthinou",
+   "aliases": [],
+   "dblp": [
+    "220/4255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-mckenna-dblpbjbxdajb",
+   "name": "Ryan McKenna",
+   "aliases": [],
+   "dblp": [
+    "191/3091"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaditya-ramdas-dblpbbhxdfbi",
+   "name": "Aaditya Ramdas",
+   "aliases": [],
+   "dblp": [
+    "117/3518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-roth-dblpiaxddbb",
+   "name": "Aaron Roth",
+   "aliases": [],
+   "dblp": [
+    "80/3311"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akash-kaura-dblpchhxfadd",
+   "name": "Akash Kaura",
+   "aliases": [],
+   "dblp": [
+    "277/5033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akbar-rafiey-dblpbggxbgje",
+   "name": "Akbar Rafiey",
+   "aliases": [],
+   "dblp": [
+    "166/1694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aleksandra-slavkovic-dblpdexgjeg",
+   "name": "Aleksandra Slavković",
+   "aliases": [],
+   "dblp": [
+    "34/6946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alina-oprea-dblpdfxdecf",
+   "name": "Alina Oprea",
+   "aliases": [],
+   "dblp": [
+    "35/3425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aman-bansal-dblpcajxijeb",
+   "name": "Aman Bansal",
+   "aliases": [],
+   "dblp": [
+    "209/8941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amrita-roy-chowdhury-dblpbehxgcib",
+   "name": "Amrita Roy Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "147/6281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anamay-chaturvedi-dblpcfjxdbdc",
+   "name": "Anamay Chaturvedi",
+   "aliases": [],
+   "dblp": [
+    "259/3132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-trask-dblpbgexfhig",
+   "name": "Andrew Trask",
+   "aliases": [],
+   "dblp": [
+    "164/5786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anshuman-suri-dblpbiixgcef",
+   "name": "Anshuman Suri",
+   "aliases": [],
+   "dblp": [
+    "188/6245"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonious-girgis-dblpbidxgcgc",
+   "name": "Antonious Girgis",
+   "aliases": [],
+   "dblp": [
+    "183/6262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anupama-nandi-dblpbgixiehg",
+   "name": "Anupama Nandi",
+   "aliases": [],
+   "dblp": [
+    "168/8476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:armando-angrisani-dblpdbfxefbb",
+   "name": "Armando Angrisani",
+   "aliases": [],
+   "dblp": [
+    "315/4511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashly-lau-dblpdabxhiga",
+   "name": "Ashly Lau",
+   "aliases": [],
+   "dblp": [
+    "301/7860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayush-sekhari-dblpcadxibfc",
+   "name": "Ayush Sekhari",
+   "aliases": [],
+   "dblp": [
+    "203/8152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bahar-salamatian-dblpdbcxgjcb",
+   "name": "Bahar Salamatian",
+   "aliases": [],
+   "dblp": [
+    "312/6921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-u-gelman-dblpbfjxdgjf",
+   "name": "Ben U Gelman",
+   "aliases": [],
+   "dblp": [
+    "159/3695"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:binghui-peng-dblpcbaxcgbj",
+   "name": "Binghui Peng",
+   "aliases": [],
+   "dblp": [
+    "210/2619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-yan-dblpiaxggjh",
+   "name": "Chao Yan",
+   "aliases": [],
+   "dblp": [
+    "80/6697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chike-abuah-dblpcbexhifg",
+   "name": "Chike Abuah",
+   "aliases": [],
+   "dblp": [
+    "214/7856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chiyuan-zhang-dblpcbxidbf",
+   "name": "Chiyuan Zhang",
+   "aliases": [],
+   "dblp": [
+    "21/8315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-waites-dblpcffxfaej",
+   "name": "Chris Waites",
+   "aliases": [],
+   "dblp": [
+    "255/5049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-covington-dblpdaexijhe",
+   "name": "Christian Covington",
+   "aliases": [],
+   "dblp": [
+    "304/8974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-lebeda-dblpcjfxigeb",
+   "name": "Christian Lebeda",
+   "aliases": [],
+   "dblp": [
+    "295/8641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-jung-dblpaixighgyb",
+   "name": "Christopher Jung",
+   "aliases": [],
+   "dblp": [
+    "08/8676-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-liaw-dblpbhhxiigc",
+   "name": "Christopher Liaw",
+   "aliases": [],
+   "dblp": [
+    "177/8862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristobal-guzman-dblpcbxjiii",
+   "name": "Cristobal Guzman",
+   "aliases": [],
+   "dblp": [
+    "21/9888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cuong-tran-dblpchfxdiif",
+   "name": "Cuong Tran",
+   "aliases": [],
+   "dblp": [
+    "275/3885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-a-levy-dblpabxdejgyd",
+   "name": "Daniel A Levy",
+   "aliases": [],
+   "dblp": [
+    "01/3496-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-a-levy-dblpabxdejgyc",
+   "name": "Daniel A Levy",
+   "aliases": [],
+   "dblp": [
+    "01/3496-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-arbour-dblpihxhfhi",
+   "name": "David Arbour",
+   "aliases": [],
+   "dblp": [
+    "87/7578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-delara",
+   "name": "David DeLara",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-evans-dblpexdavidevans",
+   "name": "David Evans",
+   "aliases": [],
+   "dblp": [
+    "e/DavidEvans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-slater-dblpdexcjga",
+   "name": "David Slater",
+   "aliases": [],
+   "dblp": [
+    "34/2960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dean-eckles-dblphcxbccj",
+   "name": "Dean Eckles",
+   "aliases": [],
+   "dblp": [
+    "72/1229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elham-kashefi-dblphaxfgd",
+   "name": "Elham Kashefi",
+   "aliases": [],
+   "dblp": [
+    "70/563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elissa-m-redmiles-dblpbebxjcee",
+   "name": "Elissa M Redmiles",
+   "aliases": [],
+   "dblp": [
+    "141/9244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ferdinando-fioretto-dblpbbjxgeae",
+   "name": "Ferdinando Fioretto",
+   "aliases": [],
+   "dblp": [
+    "119/6404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-kaptchuk-dblpbifxbggb",
+   "name": "Gabriel Kaptchuk",
+   "aliases": [],
+   "dblp": [
+    "185/1661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerome-miklau-dblpmxgeromemiklau",
+   "name": "Gerome Miklau",
+   "aliases": [],
+   "dblp": [
+    "m/GeromeMiklau"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gil-kur-dblpcdgxeidd",
+   "name": "Gil Kur",
+   "aliases": [],
+   "dblp": [
+    "236/4833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-vietri-dblpccdxaice",
+   "name": "Giuseppe Vietri",
+   "aliases": [],
+   "dblp": [
+    "223/0824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harrison-quick",
+   "name": "Harrison Quick",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hassan-ashtiani-dblpbgexfhdd",
+   "name": "Hassan Ashtiani",
+   "aliases": [],
+   "dblp": [
+    "164/5733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hendrik-fichtenberger-dblpbddxcacj",
+   "name": "Hendrik Fichtenberger",
+   "aliases": [],
+   "dblp": [
+    "133/2029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hilal-asi-dblpbjexcdfa",
+   "name": "Hilal Asi",
+   "aliases": [],
+   "dblp": [
+    "194/2350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hossein-esfandiari-dblpbegxhheg",
+   "name": "Hossein Esfandiari",
+   "aliases": [],
+   "dblp": [
+    "146/7746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hristo-paskov",
+   "name": "Hristo Paskov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hua-wang-dblpddxdfdf",
+   "name": "Hua Wang",
+   "aliases": [],
+   "dblp": [
+    "33/3535"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hugh-b-mcmahan-dblpgexiji",
+   "name": "Hugh B McMahan",
+   "aliases": [],
+   "dblp": [
+    "64/898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huiyi-ning",
+   "name": "Huiyi Ning",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilya-mironov-dblpbjxfiga",
+   "name": "Ilya Mironov",
+   "aliases": [],
+   "dblp": [
+    "19/5860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ira-globus-harris-dblpcdhxjffe",
+   "name": "Ira Globus-Harris",
+   "aliases": [],
+   "dblp": [
+    "237/9554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ishaq-aden-ali-dblpcffxffff",
+   "name": "Ishaq Aden-Ali",
+   "aliases": [],
+   "dblp": [
+    "255/5555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-k-rush-dblpifxbdda",
+   "name": "J K Rush",
+   "aliases": [],
+   "dblp": [
+    "85/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-imola-dblpceexcfji",
+   "name": "Jacob Imola",
+   "aliases": [],
+   "dblp": [
+    "244/2598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-honaker-dblpbejxjjfa",
+   "name": "James Honaker",
+   "aliases": [],
+   "dblp": [
+    "149/9950"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jatan-loya-dblpcjexidja",
+   "name": "Jatan Loya",
+   "aliases": [],
+   "dblp": [
+    "294/8390"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayadev-acharya-dblphexfigf",
+   "name": "Jayadev Acharya",
+   "aliases": [],
+   "dblp": [
+    "74/5865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jennifer-gillenwater-dblphdxdici",
+   "name": "Jennifer Gillenwater",
+   "aliases": [],
+   "dblp": [
+    "73/3828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jessica-sorrell-dblpcccxdchb",
+   "name": "Jessica Sorrell",
+   "aliases": [],
+   "dblp": [
+    "222/3271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jieming-mao-dblpbcdxejei",
+   "name": "Jieming Mao",
+   "aliases": [],
+   "dblp": [
+    "123/4948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinshuo-dong-dblpcahxhjhb",
+   "name": "Jinshuo Dong",
+   "aliases": [],
+   "dblp": [
+    "207/7971"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joerg-drechsler-dblpddxgddb",
+   "name": "Joerg Drechsler",
+   "aliases": [],
+   "dblp": [
+    "33/6331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johes-bater-dblpbicxceag",
+   "name": "Johes Bater",
+   "aliases": [],
+   "dblp": [
+    "182/2406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-duchi-dblpebxedj",
+   "name": "John Duchi",
+   "aliases": [],
+   "dblp": [
+    "41/439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-hayase-dblpceexjfjj",
+   "name": "Jonathan Hayase",
+   "aliases": [],
+   "dblp": [
+    "244/9599"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-passerat-palmbach-dblphaxbbcah",
+   "name": "Jonathan Passerat-Palmbach",
+   "aliases": [],
+   "dblp": [
+    "70/11207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-near",
+   "name": "Joseph Near",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-near-dblpdjxfdgb",
+   "name": "Joseph Near",
+   "aliases": [],
+   "dblp": [
+    "39/5361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-whitehouse-dblpcbixgghd",
+   "name": "Justin Whitehouse",
+   "aliases": [],
+   "dblp": [
+    "218/6673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kan-chen-dblpddxcgah",
+   "name": "Kan Chen",
+   "aliases": [],
+   "dblp": [
+    "33/2607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kareem-amin-dblphjxbagcayc",
+   "name": "Kareem Amin",
+   "aliases": [],
+   "dblp": [
+    "79/10620-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-knopf-dblpcjfxdcbi",
+   "name": "Karl Knopf",
+   "aliases": [],
+   "dblp": [
+    "295/3218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koray-mancuhan-dblpbcexdaga",
+   "name": "Koray Mancuhan",
+   "aliases": [],
+   "dblp": [
+    "124/3060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kritika-prakash-dblpcgexiiab",
+   "name": "Kritika Prakash",
+   "aliases": [],
+   "dblp": [
+    "264/8801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyle-chen",
+   "name": "Kyle Chen",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leon-yao-dblpdccxeaje",
+   "name": "Leon Yao",
+   "aliases": [],
+   "dblp": [
+    "322/4094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:li-zhang-dblpijxfjjcyb",
+   "name": "Li Zhang",
+   "aliases": [],
+   "dblp": [
+    "89/5992-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:logan-gnanapragasam",
+   "name": "Logan Gnanapragasam",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manoj-prabhakaran-dblpdcxfbaf",
+   "name": "Manoj Prabhakaran",
+   "aliases": [],
+   "dblp": [
+    "32/5105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-carmosino-dblpijxbbdea",
+   "name": "Marco Carmosino",
+   "aliases": [],
+   "dblp": [
+    "89/11340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcus-makowski",
+   "name": "Marcus Makowski",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcus-makowski-dblpciexbaeb",
+   "name": "Marcus Makowski",
+   "aliases": [],
+   "dblp": [
+    "284/1041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marika-swanberg-dblpcdhxjggh",
+   "name": "Marika Swanberg",
+   "aliases": [],
+   "dblp": [
+    "237/9667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-aumuller-dblpcgxcafb",
+   "name": "Martin Aumüller",
+   "aliases": [],
+   "dblp": [
+    "26/2051"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-jagielski-dblpcbixfbfg",
+   "name": "Matthew Jagielski",
+   "aliases": [],
+   "dblp": [
+    "218/5156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maxim-zhilyaev-dblpbgbxejha",
+   "name": "Maxim Zhilyaev",
+   "aliases": [],
+   "dblp": [
+    "161/4970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mehryar-mohri-dblpadxfeei",
+   "name": "Mehryar Mohri",
+   "aliases": [],
+   "dblp": [
+    "03/5448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:meisam-hejazinia-dblpcedxdfga",
+   "name": "Meisam Hejazinia",
+   "aliases": [],
+   "dblp": [
+    "243/3560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-hay-dblpeexjag",
+   "name": "Michael Hay",
+   "aliases": [],
+   "dblp": [
+    "44/906"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michihiko-ueno-dblpbgaxchif",
+   "name": "Michihiko Ueno",
+   "aliases": [],
+   "dblp": [
+    "160/2785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikko-a-heikkila-dblpcdexiigj",
+   "name": "Mikko A Heikkilä",
+   "aliases": [],
+   "dblp": [
+    "234/8869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingyi-hong-dblpfhxiafd",
+   "name": "Mingyi Hong",
+   "aliases": [],
+   "dblp": [
+    "57/8053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-mahdi-jahanara-dblpchexccej",
+   "name": "Mohammad Mahdi Jahanara",
+   "aliases": [],
+   "dblp": [
+    "274/2249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:monika-henzinger-dblphxmonikarauchhenzinger",
+   "name": "Monika Henzinger",
+   "aliases": [],
+   "dblp": [
+    "h/MonikaRauchHenzinger"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naoise-holohan-dblpbecxchhd",
+   "name": "Naoise Holohan",
+   "aliases": [],
+   "dblp": [
+    "142/2773"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neha-jain-dblpgfxefjf",
+   "name": "Neha Jain",
+   "aliases": [],
+   "dblp": [
+    "65/4595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicholas-vadivelu-dblpchgxgecd",
+   "name": "Nicholas Vadivelu",
+   "aliases": [],
+   "dblp": [
+    "276/6423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikhil-gahlawat-dblpchhxfbjb",
+   "name": "Nikhil Gahlawat",
+   "aliases": [],
+   "dblp": [
+    "277/5191"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nitin-kohli-dblpccdxebeh",
+   "name": "Nitin Kohli",
+   "aliases": [],
+   "dblp": [
+    "223/4147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-golowich-dblpbfaxbigb",
+   "name": "Noah Golowich",
+   "aliases": [],
+   "dblp": [
+    "150/1861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oluwaseyi-feyisetan-dblpbfdxfbea",
+   "name": "Oluwaseyi Feyisetan",
+   "aliases": [],
+   "dblp": [
+    "153/5140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omri-ben-eliezer-dblpbhaxiacd",
+   "name": "Omri Ben-Eliezer",
+   "aliases": [],
+   "dblp": [
+    "170/8023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ossi-raisa-dblpcjgxaadb",
+   "name": "Ossi Räisä",
+   "aliases": [],
+   "dblp": [
+    "296/0031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parvez-ahammad-dblpgixecee",
+   "name": "Parvez Ahammad",
+   "aliases": [],
+   "dblp": [
+    "68/4244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-ko-dblpchbxcaee",
+   "name": "Paul Ko",
+   "aliases": [],
+   "dblp": [
+    "271/2044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-laskowski-dblpibxegac",
+   "name": "Paul Laskowski",
+   "aliases": [],
+   "dblp": [
+    "81/4602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pranav-subramani-dblpcdexhhbd",
+   "name": "Pranav Subramani",
+   "aliases": [],
+   "dblp": [
+    "234/7713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiyiwen-zhang-dblpcjhxfeah",
+   "name": "Qiyiwen Zhang",
+   "aliases": [],
+   "dblp": [
+    "297/5407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rachel-redberg-dblpcfjxccgg",
+   "name": "Rachel Redberg",
+   "aliases": [],
+   "dblp": [
+    "259/2266"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raef-bassily-dblpiixigfg",
+   "name": "Raef Bassily",
+   "aliases": [],
+   "dblp": [
+    "88/8656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rahul-chunduru-dblpdaexeebe",
+   "name": "Rahul Chunduru",
+   "aliases": [],
+   "dblp": [
+    "304/4414"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rasmus-pagh-dblppxrasmuspagh",
+   "name": "Rasmus Pagh",
+   "aliases": [],
+   "dblp": [
+    "p/RasmusPagh"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rex-lei-dblpcjfxiefg",
+   "name": "Rex Lei",
+   "aliases": [],
+   "dblp": [
+    "295/8456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ricardo-silva-carvalho-dblpbfgxdgfg",
+   "name": "Ricardo Silva Carvalho",
+   "aliases": [],
+   "dblp": [
+    "156/3656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roxana-geambasu-dblpgxroxanageambasu",
+   "name": "Roxana Geambasu",
+   "aliases": [],
+   "dblp": [
+    "g/RoxanaGeambasu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:russell-impagliazzo-dblpixrimpagliazzo",
+   "name": "Russell Impagliazzo",
+   "aliases": [],
+   "dblp": [
+    "i/RImpagliazzo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saeed-sharifi-malvajerdi-dblpbhjxcecb",
+   "name": "Saeed Sharifi-Malvajerdi",
+   "aliases": [],
+   "dblp": [
+    "179/2421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sajin-sasy-dblpcabxgeda",
+   "name": "Sajin Sasy",
+   "aliases": [],
+   "dblp": [
+    "201/6430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-haney-dblpbeexhhaa",
+   "name": "Samuel Haney",
+   "aliases": [],
+   "dblp": [
+    "144/7700"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-qunaibi-dblpddcxbdbg",
+   "name": "Sara Qunaibi",
+   "aliases": [],
+   "dblp": [
+    "332/1316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satyen-kale-dblpfcxehgi",
+   "name": "Satyen Kale",
+   "aliases": [],
+   "dblp": [
+    "52/4768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seng-pei-liew-dblpcfjxhccb",
+   "name": "Seng Pei Liew",
+   "aliases": [],
+   "dblp": [
+    "259/7221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergei-vassilvitskii-dblpdbxgife",
+   "name": "Sergei Vassilvitskii",
+   "aliases": [],
+   "dblp": [
+    "31/6854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seth-neel-dblpbiixgeag",
+   "name": "Seth Neel",
+   "aliases": [],
+   "dblp": [
+    "188/6406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sewoong-oh-dblpiaxedgg",
+   "name": "Sewoong Oh",
+   "aliases": [],
+   "dblp": [
+    "80/4366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shengyuan-hu-dblpccgxgfieyb",
+   "name": "Shengyuan Hu",
+   "aliases": [],
+   "dblp": [
+    "226/6584-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shubhankar-mohapatra-dblpceixhfeh",
+   "name": "Shubhankar Mohapatra",
+   "aliases": [],
+   "dblp": [
+    "248/7547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddharth-vishwanath-dblpcgixaagb",
+   "name": "Siddharth Vishwanath",
+   "aliases": [],
+   "dblp": [
+    "268/0061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sloan-nietert-dblpcidxeeeg",
+   "name": "Sloan Nietert",
+   "aliases": [],
+   "dblp": [
+    "283/4446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sofya-raskhodnikova-dblpbexdgfe",
+   "name": "Sofya Raskhodnikova",
+   "aliases": [],
+   "dblp": [
+    "14/3654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somesh-jha-dblpjxsomeshjha",
+   "name": "Somesh Jha",
+   "aliases": [],
+   "dblp": [
+    "j/SomeshJha"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sreeharsha-udayashankar-dblpchjxfejb",
+   "name": "Sreeharsha Udayashankar",
+   "aliases": [],
+   "dblp": [
+    "279/5491"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stanley-wu-dblpfexjecj",
+   "name": "Stanley Wu",
+   "aliases": [],
+   "dblp": [
+    "54/9429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steffen-rendle-dblpghxfgab",
+   "name": "Steffen Rendle",
+   "aliases": [],
+   "dblp": [
+    "67/5601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steve-chien-dblpcxstevechien",
+   "name": "Steve Chien",
+   "aliases": [],
+   "dblp": [
+    "c/SteveChien"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suhas-diggavi-dblpdxsndiggavi",
+   "name": "Suhas Diggavi",
+   "aliases": [],
+   "dblp": [
+    "d/SNDiggavi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tatsuki-koga-dblpcdcxccif",
+   "name": "Tatsuki Koga",
+   "aliases": [],
+   "dblp": [
+    "232/2285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tejas-bana-dblpcjexiibf",
+   "name": "Tejas Bana",
+   "aliases": [],
+   "dblp": [
+    "294/8815"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terrance-liu-dblpcfgxajca",
+   "name": "Terrance Liu",
+   "aliases": [],
+   "dblp": [
+    "256/0920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:theodore-vasiloudis-dblpbhexccaf",
+   "name": "Theodore Vasiloudis",
+   "aliases": [],
+   "dblp": [
+    "174/2205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianhao-wang-dblpchexcbee",
+   "name": "Tianhao Wang",
+   "aliases": [],
+   "dblp": [
+    "274/2144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-stevens-dblpbdfxidad",
+   "name": "Timothy Stevens",
+   "aliases": [],
+   "dblp": [
+    "135/8303"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tsubasa-takahashi-dblpifxfigcyb",
+   "name": "Tsubasa Takahashi",
+   "aliases": [],
+   "dblp": [
+    "85/5862-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:umar-syed-dblphfxbije",
+   "name": "Umar Syed",
+   "aliases": [],
+   "dblp": [
+    "75/1894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vahab-mirrokni-dblpmxvahabsmirrokni",
+   "name": "Vahab Mirrokni",
+   "aliases": [],
+   "dblp": [
+    "m/VahabSMirrokni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vahid-reza-asadi",
+   "name": "Vahid Reza Asadi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:varun-gupta-dblpbjxebiayg",
+   "name": "Varun Gupta",
+   "aliases": [],
+   "dblp": [
+    "19/4180-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vikrant-singhal-dblpbibxaide",
+   "name": "Vikrant Singhal",
+   "aliases": [],
+   "dblp": [
+    "181/0834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:virginia-smith-dblpbcaxajcb",
+   "name": "Virginia Smith",
+   "aliases": [],
+   "dblp": [
+    "120/0921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walid-krichene-dblpbcfxfdgj",
+   "name": "Walid Krichene",
+   "aliases": [],
+   "dblp": [
+    "125/5369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wanrong-zhang-dblpiexiffeyb",
+   "name": "Wanrong Zhang",
+   "aliases": [],
+   "dblp": [
+    "84/8554-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:weijie-su-dblpccixjbch",
+   "name": "Weijie Su",
+   "aliases": [],
+   "dblp": [
+    "228/9127"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-sexton-dblpcedxgajj",
+   "name": "William Sexton",
+   "aliases": [],
+   "dblp": [
+    "243/6099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfgang-ost-dblpcgdxgiic",
+   "name": "Wolfgang Ost",
+   "aliases": [],
+   "dblp": [
+    "263/6882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-he",
+   "name": "Xi He",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangyi-chen-dblpacxeef",
+   "name": "Xiangyi Chen",
+   "aliases": [],
+   "dblp": [
+    "02/445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoyue-niu-dblpcghxdgff",
+   "name": "Xiaoyue Niu",
+   "aliases": [],
+   "dblp": [
+    "267/3655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xingtu-liu-dblpbjhxcfgcyb",
+   "name": "Xingtu Liu",
+   "aliases": [],
+   "dblp": [
+    "197/2562-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yajun-mei-dblpbfxccej",
+   "name": "Yajun Mei",
+   "aliases": [],
+   "dblp": [
+    "15/2249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuchao-tao-dblpcddxgcfi",
+   "name": "Yuchao Tao",
+   "aliases": [],
+   "dblp": [
+    "233/6258"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuqing-zhu-dblpcecxdieg",
+   "name": "Yuqing Zhu",
+   "aliases": [],
+   "dblp": [
+    "242/3846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuval-dagan-dblpbjaxhcjc",
+   "name": "Yuval Dagan",
+   "aliases": [],
+   "dblp": [
+    "190/7292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-xu-dblpidxcfdfyc",
+   "name": "Zheng Xu",
+   "aliases": [],
+   "dblp": [
+    "83/2535-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziteng-sun-dblpbjexigaj",
+   "name": "Ziteng Sun",
+   "aliases": [],
+   "dblp": [
+    "194/8609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziv-goldfeld-dblpbbjxdjcc",
+   "name": "Ziv Goldfeld",
+   "aliases": [],
+   "dblp": [
+    "119/3922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziyu-liu-dblphbxeiiiyc",
+   "name": "Ziyu Liu",
+   "aliases": [],
+   "dblp": [
+    "71/4888-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kobbi-nissim-dblpgfxiab",
+   "name": "kobbi nissim",
+   "aliases": [],
+   "dblp": [
+    "65/801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xinwei-zhang-dblpffxjihayb",
+   "name": "xinwei zhang",
+   "aliases": [],
+   "dblp": [
+    "55/9870-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abraham-flaxman-dblpfxabrahamdflaxman",
+   "name": "Abraham Flaxman",
+   "aliases": [],
+   "dblp": [
+    "f/AbrahamDFlaxman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:katrina-ligett-dblphgxdihg",
+   "name": "Katrina Ligett",
+   "aliases": [],
+   "dblp": [
+    "76/3876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "tpdp2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A bounded-noise mechanism for differential privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuval-dagan-dblpbjaxhcjc",
+     "as_printed": "Yuval Dagan"
+    },
+    {
+     "id": "name:gil-kur-dblpcdgxeidd",
+     "as_printed": "Gil Kur"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "The Distributed Discrete Gaussian Mechanism for Federated Learning with Secure Aggregation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peter-kairouz-dblpbcjxbcfe",
+     "as_printed": "Peter Kairouz"
+    },
+    {
+     "id": "name:ziyu-liu-dblphbxeiiiyc",
+     "as_printed": "Ziyu Liu"
+    },
+    {
+     "id": "name:thomas-steinke-dblphdxeacfyc",
+     "as_printed": "Thomas Steinke"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:002",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "The Shape of Edge Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddharth-vishwanath-dblpcgixaagb",
+     "as_printed": "Siddharth Vishwanath"
+    },
+    {
+     "id": "name:jonathan-hehir-dblpcjdxjdeb",
+     "as_printed": "Jonathan Hehir"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:003",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privately Publishable Per-instance Privacy: An Extended Abstract",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rachel-redberg-dblpcfjxccgg",
+     "as_printed": "Rachel Redberg"
+    },
+    {
+     "id": "name:yu-xiang-wang-dblpgcxbgdhyd",
+     "as_printed": "Yu-Xiang Wang"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:004",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Flexible Accuracy for Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aman-bansal-dblpcajxijeb",
+     "as_printed": "Aman Bansal"
+    },
+    {
+     "id": "name:rahul-chunduru-dblpdaexeebe",
+     "as_printed": "Rahul Chunduru"
+    },
+    {
+     "id": "name:deepesh-data-dblpbdhxiabh",
+     "as_printed": "Deepesh Data"
+    },
+    {
+     "id": "name:manoj-prabhakaran-dblpdcxfbaf",
+     "as_printed": "Manoj Prabhakaran"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:005",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially private sparse vectors with low error, optimal space, and fast access",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-aumuller-dblpcgxcafb",
+     "as_printed": "Martin Aumüller"
+    },
+    {
+     "id": "name:christian-lebeda-dblpcjfxigeb",
+     "as_printed": "Christian Lebeda"
+    },
+    {
+     "id": "name:rasmus-pagh-dblppxrasmuspagh",
+     "as_printed": "Rasmus Pagh"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:006",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Private Multi-Task Learning: Formulation and Applications to Federated Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shengyuan-hu-dblpccgxgfieyb",
+     "as_printed": "Shengyuan Hu"
+    },
+    {
+     "id": "name:steven-wu-dblpbdhxidfa",
+     "as_printed": "Steven Wu"
+    },
+    {
+     "id": "name:virginia-smith-dblpbcaxajcb",
+     "as_printed": "Virginia Smith"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:007",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Reproducibility in Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:russell-impagliazzo-dblpixrimpagliazzo",
+     "as_printed": "Russell Impagliazzo"
+    },
+    {
+     "id": "name:rex-lei-dblpcjfxiefg",
+     "as_printed": "Rex Lei"
+    },
+    {
+     "id": "name:jessica-sorrell-dblpcccxdchb",
+     "as_printed": "Jessica Sorrell"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:008",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Robust and Differentially Private Covariance Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:logan-gnanapragasam",
+     "as_printed": "Logan Gnanapragasam"
+    },
+    {
+     "id": "name:jonathan-hayase-dblpceexjfjj",
+     "as_printed": "Jonathan Hayase"
+    },
+    {
+     "id": "name:sewoong-oh-dblpiaxedgg",
+     "as_printed": "Sewoong Oh"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:009",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Non-Euclidean Differentially Private Stochastic Convex Optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raef-bassily-dblpiixigfg",
+     "as_printed": "Raef Bassily"
+    },
+    {
+     "id": "name:cristobal-guzman-dblpcbxjiii",
+     "as_printed": "Cristobal Guzman"
+    },
+    {
+     "id": "name:anupama-nandi-dblpbgixiehg",
+     "as_printed": "Anupama Nandi"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:010",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Lossless Compression of Efficient Private Local Randomizers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vitaly-feldman-dblpghxbbgc",
+     "as_printed": "Vitaly Feldman"
+    },
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:011",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Enabling Fast Differentially Private SGD via Just-in-Time Compilation and Vectorization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pranav-subramani-dblpcdexhhbd",
+     "as_printed": "Pranav Subramani"
+    },
+    {
+     "id": "name:nicholas-vadivelu-dblpchgxgecd",
+     "as_printed": "Nicholas Vadivelu"
+    },
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:012",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Adapting to function difficulty and growth conditions in private optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hilal-asi-dblpbjexcdfa",
+     "as_printed": "Hilal Asi"
+    },
+    {
+     "id": "name:daniel-a-levy-dblpabxdejgyd",
+     "as_printed": "Daniel A Levy"
+    },
+    {
+     "id": "name:john-duchi-dblpebxedj",
+     "as_printed": "John Duchi"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:013",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Randomized Response with Prior and Applications to Learning with Label Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:badih-ghazi-dblpbcfxcbde",
+     "as_printed": "Badih Ghazi"
+    },
+    {
+     "id": "name:noah-golowich-dblpbfaxbigb",
+     "as_printed": "Noah Golowich"
+    },
+    {
+     "id": "name:ravi-kumar-dblpkxravikumar",
+     "as_printed": "Ravi Kumar"
+    },
+    {
+     "id": "name:pasin-manurangsi-dblpbddxcafj",
+     "as_printed": "Pasin Manurangsi"
+    },
+    {
+     "id": "name:chiyuan-zhang-dblpcbxidbf",
+     "as_printed": "Chiyuan Zhang"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:014",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differential Secrecy for Distributed Data and Applications to Robust Differentially Secure Vector Summation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:015",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Remember What You Want to Forget: Algorithms for Machine Unlearning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ayush-sekhari-dblpcadxibfc",
+     "as_printed": "Ayush Sekhari"
+    },
+    {
+     "id": "name:jayadev-acharya-dblphexfigf",
+     "as_printed": "Jayadev Acharya"
+    },
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath"
+    },
+    {
+     "id": "name:ananda-theertha-suresh-dblpbbjxdiie",
+     "as_printed": "Ananda Theertha Suresh"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:016",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Bayesian Neural Network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhiqi-bu-dblpcefxcfhd",
+     "as_printed": "Zhiqi Bu"
+    },
+    {
+     "id": "name:qiyiwen-zhang-dblpcjhxfeah",
+     "as_printed": "Qiyiwen Zhang"
+    },
+    {
+     "id": "name:kan-chen-dblpddxcgah",
+     "as_printed": "Kan Chen"
+    },
+    {
+     "id": "name:qi-long-dblpehxhdca",
+     "as_printed": "Qi Long"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:017",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Iterative Methods for Private Synthetic Data: Unifying Framework and New Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:terrance-liu-dblpcfgxajca",
+     "as_printed": "Terrance Liu"
+    },
+    {
+     "id": "name:giuseppe-vietri-dblpccdxaice",
+     "as_printed": "Giuseppe Vietri"
+    },
+    {
+     "id": "name:steven-wu-dblpbdhxidfa",
+     "as_printed": "Steven Wu"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:018",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Concurrent Composition of Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:salil-vadhan-dblpvxspvadhan",
+     "as_printed": "Salil Vadhan"
+    },
+    {
+     "id": "name:tianhao-wang-dblpchexcbee",
+     "as_printed": "Tianhao Wang"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:019",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "User-Level Private Learning via Correlated Sampling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:badih-ghazi-dblpbcfxcbde",
+     "as_printed": "Badih Ghazi"
+    },
+    {
+     "id": "name:ravi-kumar-dblpkxravikumar",
+     "as_printed": "Ravi Kumar"
+    },
+    {
+     "id": "name:pasin-manurangsi-dblpbddxcafj",
+     "as_printed": "Pasin Manurangsi"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:020",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Understanding Clipped FedAvg: Convergence and Client-Level Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xinwei-zhang-dblpffxjihayb",
+     "as_printed": "xinwei zhang"
+    },
+    {
+     "id": "name:xiangyi-chen-dblpacxeef",
+     "as_printed": "Xiangyi Chen"
+    },
+    {
+     "id": "name:steven-wu-dblpbdhxidfa",
+     "as_printed": "Steven Wu"
+    },
+    {
+     "id": "name:mingyi-hong-dblpfhxiafd",
+     "as_printed": "Mingyi Hong"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:021",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Optimal Accounting of Differential Privacy via Characteristic Function",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuqing-zhu-dblpcecxdieg",
+     "as_printed": "Yuqing Zhu"
+    },
+    {
+     "id": "name:jinshuo-dong-dblpcahxhjhb",
+     "as_printed": "Jinshuo Dong"
+    },
+    {
+     "id": "name:yu-xiang-wang-dblpgcxbgdhyd",
+     "as_printed": "Yu-Xiang Wang"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:022",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Bounded Space Differentially Private Quantiles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-alabi-dblpbibxfjdc",
+     "as_printed": "Daniel Alabi"
+    },
+    {
+     "id": "name:omri-ben-eliezer-dblpbhaxiacd",
+     "as_printed": "Omri Ben-Eliezer"
+    },
+    {
+     "id": "name:anamay-chaturvedi-dblpcfjxdbdc",
+     "as_printed": "Anamay Chaturvedi"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:023",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Benchmarking Differentially Private Graph Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huiyi-ning",
+     "as_printed": "Huiyi Ning"
+    },
+    {
+     "id": "name:sreeharsha-udayashankar-dblpchjxfejb",
+     "as_printed": "Sreeharsha Udayashankar"
+    },
+    {
+     "id": "name:sara-qunaibi-dblpddcxbdbg",
+     "as_printed": "Sara Qunaibi"
+    },
+    {
+     "id": "name:karl-knopf-dblpcjfxdcbi",
+     "as_printed": "Karl Knopf"
+    },
+    {
+     "id": "name:xi-he",
+     "as_printed": "Xi He"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:024",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Private Sequential Hypothesis Testing for Statisticians: Privacy, Error Rates, and Sample Size",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wanrong-zhang-dblpiexiffeyb",
+     "as_printed": "Wanrong Zhang"
+    },
+    {
+     "id": "name:yajun-mei-dblpbfxccej",
+     "as_printed": "Yajun Mei"
+    },
+    {
+     "id": "name:rachel-cummings-dblpfgxjieb",
+     "as_printed": "Rachel Cummings"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:025",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Membership Inference Attacks are More Powerful Against Updated Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-jagielski-dblpcbixfbfg",
+     "as_printed": "Matthew Jagielski"
+    },
+    {
+     "id": "name:stanley-wu-dblpfexjecj",
+     "as_printed": "Stanley Wu"
+    },
+    {
+     "id": "name:alina-oprea-dblpdfxdecf",
+     "as_printed": "Alina Oprea"
+    },
+    {
+     "id": "name:jonathan-ullman-dblpbgixihhi",
+     "as_printed": "Jonathan Ullman"
+    },
+    {
+     "id": "name:roxana-geambasu-dblpgxroxanageambasu",
+     "as_printed": "Roxana Geambasu"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:026",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privacy-induced experimentation and private causal inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leon-yao-dblpdccxeaje",
+     "as_printed": "Leon Yao"
+    },
+    {
+     "id": "name:naoise-holohan-dblpbecxchhd",
+     "as_printed": "Naoise Holohan"
+    },
+    {
+     "id": "name:david-arbour-dblpihxhfhi",
+     "as_printed": "David Arbour"
+    },
+    {
+     "id": "name:dean-eckles-dblphcxbccj",
+     "as_printed": "Dean Eckles"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:027",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Outlier-Robust Optimal Transport with Applications to Generative Modeling and Data Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sloan-nietert-dblpcidxeeeg",
+     "as_printed": "Sloan Nietert"
+    },
+    {
+     "id": "name:rachel-cummings-dblpfgxjieb",
+     "as_printed": "Rachel Cummings"
+    },
+    {
+     "id": "name:ziv-goldfeld-dblpbbjxdjcc",
+     "as_printed": "Ziv Goldfeld"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:028",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "The Role of Adaptive Optimizers for Honest Private Hyperparameter Selection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shubhankar-mohapatra-dblpceixhfeh",
+     "as_printed": "Shubhankar Mohapatra"
+    },
+    {
+     "id": "name:sajin-sasy-dblpcabxgeda",
+     "as_printed": "Sajin Sasy"
+    },
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath"
+    },
+    {
+     "id": "name:xi-he-dblpcixjejyb",
+     "as_printed": "Xi He"
+    },
+    {
+     "id": "name:om-dipakbhai-thakkar-dblpbggxbhah",
+     "as_printed": "Om Dipakbhai Thakkar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:029",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Nonparametric Differentially Private Confidence Intervals for the Median",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joerg-drechsler-dblpddxgddb",
+     "as_printed": "Joerg Drechsler"
+    },
+    {
+     "id": "name:ira-globus-harris-dblpcdhxjffe",
+     "as_printed": "Ira Globus-Harris"
+    },
+    {
+     "id": "name:audra-mcmillan-dblpbhjxcgcg",
+     "as_printed": "Audra McMillan"
+    },
+    {
+     "id": "name:adam-smith-dblpaexfahc",
+     "as_printed": "Adam Smith"
+    },
+    {
+     "id": "name:jayshree-sarathy-dblpchaxaibi",
+     "as_printed": "Jayshree Sarathy"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:030",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "On the Convergence of Deep Learning with Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhiqi-bu-dblpcefxcfhd",
+     "as_printed": "Zhiqi Bu"
+    },
+    {
+     "id": "name:hua-wang-dblpddxdfdf",
+     "as_printed": "Hua Wang"
+    },
+    {
+     "id": "name:qi-long-dblpehxhdca",
+     "as_printed": "Qi Long"
+    },
+    {
+     "id": "name:weijie-su-dblpccixjbch",
+     "as_printed": "Weijie Su"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:031",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "On the Renyi Differential Privacy of the Shuffle Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonious-girgis-dblpbidxgcgc",
+     "as_printed": "Antonious Girgis"
+    },
+    {
+     "id": "name:deepesh-data-dblpbdhxiabh",
+     "as_printed": "Deepesh Data"
+    },
+    {
+     "id": "name:suhas-diggavi-dblpdxsndiggavi",
+     "as_printed": "Suhas Diggavi"
+    },
+    {
+     "id": "name:ananda-theertha-suresh-dblpbbjxdiie",
+     "as_printed": "Ananda Theertha Suresh"
+    },
+    {
+     "id": "name:peter-kairouz-dblpbcjxbcfe",
+     "as_printed": "Peter Kairouz"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:032",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Hiding Among the Clones: A Simple and Nearly Optimal Analysis of Privacy Amplification by Shuffling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vitaly-feldman-dblpghxbbgc",
+     "as_printed": "Vitaly Feldman"
+    },
+    {
+     "id": "name:audra-mcmillan-dblpbhjxcgcg",
+     "as_printed": "Audra McMillan"
+    },
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:033",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Improved Privacy Filters and Odometers: Time-Uniform Bounds in Privacy Composition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:justin-whitehouse-dblpcbixgghd",
+     "as_printed": "Justin Whitehouse"
+    },
+    {
+     "id": "name:aaditya-ramdas-dblpbbhxdfbi",
+     "as_printed": "Aaditya Ramdas"
+    },
+    {
+     "id": "name:ryan-rogers-dblpbdhxieef",
+     "as_printed": "Ryan Rogers"
+    },
+    {
+     "id": "name:steven-wu-dblpbdhxidfa",
+     "as_printed": "Steven Wu"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:034",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Mean Estimation with User-level Privacy under Data Heterogeneity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rachel-cummings-dblpfgxjieb",
+     "as_printed": "Rachel Cummings"
+    },
+    {
+     "id": "name:vitaly-feldman-dblpghxbbgc",
+     "as_printed": "Vitaly Feldman"
+    },
+    {
+     "id": "name:audra-mcmillan-dblpbhjxcgcg",
+     "as_printed": "Audra McMillan"
+    },
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:035",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Hypothesis Testing for Differentially Private Linear Regression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-alabi-dblpbibxfjdc",
+     "as_printed": "Daniel Alabi"
+    },
+    {
+     "id": "name:salil-vadhan-dblpvxspvadhan",
+     "as_printed": "Salil Vadhan"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:036",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Unbiased Statistical Estimation and Valid Confidence Sets Under Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-covington-dblpdaexijhe",
+     "as_printed": "Christian Covington"
+    },
+    {
+     "id": "name:xi-he-dblpcixjejyb",
+     "as_printed": "Xi He"
+    },
+    {
+     "id": "name:james-honaker-dblpbejxjjfa",
+     "as_printed": "James Honaker"
+    },
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:037",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Quantum statistical query model and local differential privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:armando-angrisani-dblpdbfxefbb",
+     "as_printed": "Armando Angrisani"
+    },
+    {
+     "id": "name:elham-kashefi-dblphaxfgd",
+     "as_printed": "Elham Kashefi"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:038",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Practical and Private (Deep) Learning without Sampling orShuffling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peter-kairouz-dblpbcjxbcfe",
+     "as_printed": "Peter Kairouz"
+    },
+    {
+     "id": "name:hugh-b-mcmahan-dblpgexiji",
+     "as_printed": "Hugh B McMahan"
+    },
+    {
+     "id": "name:shuang-song-dblpigxecbbyb",
+     "as_printed": "Shuang Song"
+    },
+    {
+     "id": "name:om-dipakbhai-thakkar-dblpbggxbhah",
+     "as_printed": "Om Dipakbhai Thakkar"
+    },
+    {
+     "id": "name:abhradeep-guha-thakurta-dblpdbxidbf",
+     "as_printed": "Abhradeep Guha Thakurta"
+    },
+    {
+     "id": "name:zheng-xu-dblpidxcfdfyc",
+     "as_printed": "Zheng Xu"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:039",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Multiclass versus Binary Differentially Private PAC Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:satchit-sivakumar-dblpcjixbdfb",
+     "as_printed": "Satchit Sivakumar"
+    },
+    {
+     "id": "name:mark-bun-dblpbcgxejdd",
+     "as_printed": "Mark Bun"
+    },
+    {
+     "id": "name:marco-gaboradi",
+     "as_printed": "Marco Gaboradi"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:040",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privacy Amplification by Bernoulli Sampling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacob-imola-dblpceexcfji",
+     "as_printed": "Jacob Imola"
+    },
+    {
+     "id": "name:kamalika-chaudhuri-dblpfgxgedf",
+     "as_printed": "Kamalika Chaudhuri"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:041",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Label differential privacy via clustering",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hossein-esfandiari-dblpbegxhheg",
+     "as_printed": "Hossein Esfandiari"
+    },
+    {
+     "id": "name:vahab-mirrokni-dblpmxvahabsmirrokni",
+     "as_printed": "Vahab Mirrokni"
+    },
+    {
+     "id": "name:umar-syed-dblphfxbije",
+     "as_printed": "Umar Syed"
+    },
+    {
+     "id": "name:sergei-vassilvitskii-dblpdbxgife",
+     "as_printed": "Sergei Vassilvitskii"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:042",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Learning with User-Level Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-a-levy-dblpabxdejgyc",
+     "as_printed": "Daniel A Levy"
+    },
+    {
+     "id": "name:ziteng-sun-dblpbjexigaj",
+     "as_printed": "Ziteng Sun"
+    },
+    {
+     "id": "name:kareem-amin-dblphjxbagcayc",
+     "as_printed": "Kareem Amin"
+    },
+    {
+     "id": "name:satyen-kale-dblpfcxehgi",
+     "as_printed": "Satyen Kale"
+    },
+    {
+     "id": "name:alex-kulesza-dblpgbxefbc",
+     "as_printed": "Alex Kulesza"
+    },
+    {
+     "id": "name:mehryar-mohri-dblpadxfeei",
+     "as_printed": "Mehryar Mohri"
+    },
+    {
+     "id": "name:ananda-theertha-suresh-dblpbbjxdiie",
+     "as_printed": "Ananda Theertha Suresh"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:043",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Analyzing the Differentially Private Theil-Sen Estimator for Simple Linear Regression",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jayshree-sarathy-dblpchaxaibi",
+     "as_printed": "Jayshree Sarathy"
+    },
+    {
+     "id": "name:salil-vadhan-dblpvxspvadhan",
+     "as_printed": "Salil Vadhan"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:044",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Shuffling Framework For Local Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:casey-m-meehan-dblpcffxffee",
+     "as_printed": "Casey M Meehan"
+    },
+    {
+     "id": "name:amrita-roy-chowdhury-dblpbehxgcib",
+     "as_printed": "Amrita Roy Chowdhury"
+    },
+    {
+     "id": "name:kamalika-chaudhuri-dblpfgxgedf",
+     "as_printed": "Kamalika Chaudhuri"
+    },
+    {
+     "id": "name:somesh-jha-dblpjxsomeshjha",
+     "as_printed": "Somesh Jha"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:045",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Private Boosted Decision Trees via Smooth Re-Weighting: Simplicity is Useful",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-carmosino-dblpijxbbdea",
+     "as_printed": "Marco Carmosino"
+    },
+    {
+     "id": "name:vahid-reza-asadi",
+     "as_printed": "Vahid Reza Asadi"
+    },
+    {
+     "id": "name:mohammad-mahdi-jahanara-dblpchexccej",
+     "as_printed": "Mohammad Mahdi Jahanara"
+    },
+    {
+     "id": "name:akbar-rafiey-dblpbggxbgje",
+     "as_printed": "Akbar Rafiey"
+    },
+    {
+     "id": "name:bahar-salamatian-dblpdbcxgjcb",
+     "as_printed": "Bahar Salamatian"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:046",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privacy-Preserving Keystroke Analysis using Fully Homomorphic Encryption & Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jatan-loya-dblpcjexidja",
+     "as_printed": "Jatan Loya"
+    },
+    {
+     "id": "name:tejas-bana-dblpcjexiibf",
+     "as_printed": "Tejas Bana"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:047",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Prior-Aware Distribution Estimation for Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuchao-tao-dblpcddxgcfi",
+     "as_printed": "Yuchao Tao"
+    },
+    {
+     "id": "name:johes-bater-dblpbicxceag",
+     "as_printed": "Johes Bater"
+    },
+    {
+     "id": "name:ashwin-machanavajjhala-dblpmxamachanavajjhala",
+     "as_printed": "Ashwin Machanavajjhala"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:048",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Model Personalization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:prateek-jain-dblpdcxegfyc",
+     "as_printed": "Prateek Jain"
+    },
+    {
+     "id": "name:j-k-rush-dblpifxbdda",
+     "as_printed": "J K Rush"
+    },
+    {
+     "id": "name:adam-smith-dblpaexfahc",
+     "as_printed": "Adam Smith"
+    },
+    {
+     "id": "name:shuang-song-dblpigxecbbyb",
+     "as_printed": "Shuang Song"
+    },
+    {
+     "id": "name:abhradeep-guha-thakurta-dblpdbxidbf",
+     "as_printed": "Abhradeep Guha Thakurta"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:049",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "The Flajolet-Martin Sketch Itself Preserves Differential Privacy: Private Counting with Minimal Space",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adam-smith-dblpaexfahc",
+     "as_printed": "Adam Smith"
+    },
+    {
+     "id": "name:shuang-song-dblpigxecbbyb",
+     "as_printed": "Shuang Song"
+    },
+    {
+     "id": "name:abhradeep-guha-thakurta-dblpdbxidbf",
+     "as_printed": "Abhradeep Guha Thakurta"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:050",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Adaptive Machine Unlearning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:varun-gupta-dblpbjxebiayg",
+     "as_printed": "Varun Gupta"
+    },
+    {
+     "id": "name:christopher-jung-dblpaixighgyb",
+     "as_printed": "Christopher Jung"
+    },
+    {
+     "id": "name:seth-neel-dblpbiixgeag",
+     "as_printed": "Seth Neel"
+    },
+    {
+     "id": "name:aaron-roth-dblpiaxddbb",
+     "as_printed": "Aaron Roth"
+    },
+    {
+     "id": "name:saeed-sharifi-malvajerdi-dblpbhjxcecb",
+     "as_printed": "Saeed Sharifi-Malvajerdi"
+    },
+    {
+     "id": "name:chris-waites-dblpcffxfaej",
+     "as_printed": "Chris Waites"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:051",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "When Is Memorization of Irrelevant Training Data Necessary for High-Accuracy Learning?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gavin-brown-dblpjdxcafhyd",
+     "as_printed": "Gavin Brown"
+    },
+    {
+     "id": "name:mark-bun-dblpbcgxejdd",
+     "as_printed": "Mark Bun"
+    },
+    {
+     "id": "name:vitaly-feldman-dblpghxbbgc",
+     "as_printed": "Vitaly Feldman"
+    },
+    {
+     "id": "name:adam-smith-dblpaexfahc",
+     "as_printed": "Adam Smith"
+    },
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:052",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Sampling from Distributions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:satchit-sivakumar-dblpcjixbdfb",
+     "as_printed": "Satchit Sivakumar"
+    },
+    {
+     "id": "name:marika-swanberg-dblpcdhxjggh",
+     "as_printed": "Marika Swanberg"
+    },
+    {
+     "id": "name:sofya-raskhodnikova-dblpbexdgfe",
+     "as_printed": "Sofya Raskhodnikova"
+    },
+    {
+     "id": "name:adam-smith-dblpaexfahc",
+     "as_printed": "Adam Smith"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:053",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Tight Accounting in the Shuffle Model of Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antti-koskela-dblpbcexjchd",
+     "as_printed": "Antti Koskela"
+    },
+    {
+     "id": "name:mikko-a-heikkila-dblpcdexiigj",
+     "as_printed": "Mikko A Heikkilä"
+    },
+    {
+     "id": "name:antti-honkela-dblphxanttihonkela",
+     "as_printed": "Antti Honkela"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:054",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Hamiltonian Monte Carlo",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ossi-raisa-dblpcjgxaadb",
+     "as_printed": "Ossi Räisä"
+    },
+    {
+     "id": "name:antti-koskela-dblpbcexjchd",
+     "as_printed": "Antti Koskela"
+    },
+    {
+     "id": "name:antti-honkela-dblphxanttihonkela",
+     "as_printed": "Antti Honkela"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:055",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Improved Rates for Differentially Private Stochastic Convex Optimization with Heavy-Tailed Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath"
+    },
+    {
+     "id": "name:xingtu-liu-dblpbjhxcfgcyb",
+     "as_printed": "Xingtu Liu"
+    },
+    {
+     "id": "name:huanyu-zhang-dblpbgdxhdec",
+     "as_printed": "Huanyu Zhang"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:056",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Practitioners Guide to Differentially Private Convex Optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryan-mckenna-dblpbjbxdajb",
+     "as_printed": "Ryan McKenna"
+    },
+    {
+     "id": "name:hristo-paskov",
+     "as_printed": "Hristo Paskov"
+    },
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:057",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privately Learning Subspaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vikrant-singhal-dblpbibxaide",
+     "as_printed": "Vikrant Singhal"
+    },
+    {
+     "id": "name:thomas-steinke-dblphdxeacfyc",
+     "as_printed": "Thomas Steinke"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:058",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Quantiles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jennifer-gillenwater-dblphdxdici",
+     "as_printed": "Jennifer Gillenwater"
+    },
+    {
+     "id": "name:matthew-joseph-dblpbiaxfgbi",
+     "as_printed": "Matthew Joseph"
+    },
+    {
+     "id": "name:alex-kulesza-dblpgbxefbc",
+     "as_printed": "Alex Kulesza"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:059",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Histograms in the Shuffle Model from Fake Users",
+   "session": "",
+   "people": [
+    {
+     "id": "name:albert-cheu-dblpcajxjiii",
+     "as_printed": "Albert Cheu"
+    },
+    {
+     "id": "name:maxim-zhilyaev-dblpbgbxejha",
+     "as_printed": "Maxim Zhilyaev"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:060",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Shuffle Private Stochastic Convex Optimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:albert-cheu-dblpcajxjiii",
+     "as_printed": "Albert Cheu"
+    },
+    {
+     "id": "name:matthew-joseph-dblpbiaxfgbi",
+     "as_printed": "Matthew Joseph"
+    },
+    {
+     "id": "name:jieming-mao-dblpbcdxejei",
+     "as_printed": "Jieming Mao"
+    },
+    {
+     "id": "name:binghui-peng-dblpcbaxcgbj",
+     "as_printed": "Binghui Peng"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:061",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Covariance-Aware Private Mean Estimation Without Private Covariance Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gavin-brown-dblpjdxcafhyd",
+     "as_printed": "Gavin Brown"
+    },
+    {
+     "id": "name:marco-gaboradi",
+     "as_printed": "Marco Gaboradi"
+    },
+    {
+     "id": "name:adam-smith-dblpaexfahc",
+     "as_printed": "Adam Smith"
+    },
+    {
+     "id": "name:jonathan-ullman-dblpbgixihhi",
+     "as_printed": "Jonathan Ullman"
+    },
+    {
+     "id": "name:lydia-zakynthinou-dblpccaxecff",
+     "as_printed": "Lydia Zakynthinou"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:062",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Improving Privacy-Preserving Deep Learning With Immediate Sensitivity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:timothy-stevens-dblpbdfxidad",
+     "as_printed": "Timothy Stevens"
+    },
+    {
+     "id": "name:david-darais-dblpbaxigfg",
+     "as_printed": "David Darais"
+    },
+    {
+     "id": "name:ben-u-gelman-dblpbfjxdgjf",
+     "as_printed": "Ben U Gelman"
+    },
+    {
+     "id": "name:david-slater-dblpdexcjga",
+     "as_printed": "David Slater"
+    },
+    {
+     "id": "name:joseph-near",
+     "as_printed": "Joseph Near"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:063",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Private Alternating Least Squares: Practical Private Matrix Completion with Tighter Rates",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steve-chien-dblpcxstevechien",
+     "as_printed": "Steve Chien"
+    },
+    {
+     "id": "name:prateek-jain-dblpdcxegfyc",
+     "as_printed": "Prateek Jain"
+    },
+    {
+     "id": "name:walid-krichene-dblpbcfxfdgj",
+     "as_printed": "Walid Krichene"
+    },
+    {
+     "id": "name:steffen-rendle-dblpghxfgab",
+     "as_printed": "Steffen Rendle"
+    },
+    {
+     "id": "name:shuang-song-dblpigxecbbyb",
+     "as_printed": "Shuang Song"
+    },
+    {
+     "id": "name:abhradeep-guha-thakurta-dblpdbxidbf",
+     "as_printed": "Abhradeep Guha Thakurta"
+    },
+    {
+     "id": "name:li-zhang-dblpijxfjjcyb",
+     "as_printed": "Li Zhang"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:064",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differential Privacy for Black-Box Statistical Analyses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nitin-kohli-dblpccdxebeh",
+     "as_printed": "Nitin Kohli"
+    },
+    {
+     "id": "name:paul-laskowski-dblpibxegac",
+     "as_printed": "Paul Laskowski"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:065",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Gaussian Processes with Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antti-honkela-dblphxanttihonkela",
+     "as_printed": "Antti Honkela"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:066",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Sensitivity analysis in differentially private machine learning using hybrid automatic differentiation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-ziller-dblpbhjxbcej",
+     "as_printed": "Alexander Ziller"
+    },
+    {
+     "id": "name:dmitrii-usynin-dblpcibxhbaf",
+     "as_printed": "Dmitrii Usynin"
+    },
+    {
+     "id": "name:moritz-knolle-dblpchexdcha",
+     "as_printed": "Moritz Knolle"
+    },
+    {
+     "id": "name:kritika-prakash-dblpcgexiiab",
+     "as_printed": "Kritika Prakash"
+    },
+    {
+     "id": "name:andrew-trask-dblpbgexfhig",
+     "as_printed": "Andrew Trask"
+    },
+    {
+     "id": "name:marcus-makowski",
+     "as_printed": "Marcus Makowski"
+    },
+    {
+     "id": "name:rickmer-braren-dblpbjfxgccb",
+     "as_printed": "Rickmer Braren"
+    },
+    {
+     "id": "name:daniel-rueckert-dblpgjxcehi",
+     "as_printed": "Daniel Rueckert"
+    },
+    {
+     "id": "name:georgios-kaissis-dblpbjfxffei",
+     "as_printed": "Georgios Kaissis"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:067",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Consistent Spectral Clustering of Network Block Models under Local Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonathan-hehir-dblpcjdxjdeb",
+     "as_printed": "Jonathan Hehir"
+    },
+    {
+     "id": "name:aleksandra-slavkovic-dblpdexgjeg",
+     "as_printed": "Aleksandra Slavković"
+    },
+    {
+     "id": "name:xiaoyue-niu-dblpcghxdgff",
+     "as_printed": "Xiaoyue Niu"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:068",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Solo: Enforcing Differential Privacy Without Fancy Types",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chike-abuah-dblpcbexhifg",
+     "as_printed": "Chike Abuah"
+    },
+    {
+     "id": "name:david-darais-dblpbaxigfg",
+     "as_printed": "David Darais"
+    },
+    {
+     "id": "name:joseph-near-dblpdjxfdgb",
+     "as_printed": "Joseph Near"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:069",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Algorithms for 2020 Decennial Census Detailed DHC Race \\& Ethnicity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samuel-haney-dblpbeexhhaa",
+     "as_printed": "Samuel Haney"
+    },
+    {
+     "id": "name:william-sexton-dblpcedxgajj",
+     "as_printed": "William Sexton"
+    },
+    {
+     "id": "name:ashwin-machanavajjhala-dblpmxamachanavajjhala",
+     "as_printed": "Ashwin Machanavajjhala"
+    },
+    {
+     "id": "name:michael-hay-dblpeexjag",
+     "as_printed": "Michael Hay"
+    },
+    {
+     "id": "name:gerome-miklau-dblpmxgeromemiklau",
+     "as_printed": "Gerome Miklau"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:070",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Decision Making with Differential Privacy under a Fairness Lens",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cuong-tran-dblpchfxdiif",
+     "as_printed": "Cuong Tran"
+    },
+    {
+     "id": "name:ferdinando-fioretto-dblpbbjxgeae",
+     "as_printed": "Ferdinando Fioretto"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:071",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Computing Differential Privacy Guarantees for Heterogeneous Compositions Using FFT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antti-koskela-dblpbcexjchd",
+     "as_printed": "Antti Koskela"
+    },
+    {
+     "id": "name:antti-honkela-dblphxanttihonkela",
+     "as_printed": "Antti Honkela"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:072",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "PEARL: Data Synthesis via Private Embeddings and Adversarial Reconstruction Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seng-pei-liew-dblpcfjxhccb",
+     "as_printed": "Seng Pei Liew"
+    },
+    {
+     "id": "name:tsubasa-takahashi-dblpifxfigcyb",
+     "as_printed": "Tsubasa Takahashi"
+    },
+    {
+     "id": "name:michihiko-ueno-dblpbgaxchif",
+     "as_printed": "Michihiko Ueno"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:073",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially private training of neural networks with Langevin dynamics for calibrated predictive uncertainty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:moritz-knolle-dblpchexdcha",
+     "as_printed": "Moritz Knolle"
+    },
+    {
+     "id": "name:alexander-ziller-dblpbhjxbcej",
+     "as_printed": "Alexander Ziller"
+    },
+    {
+     "id": "name:dmitrii-usynin-dblpcibxhbaf",
+     "as_printed": "Dmitrii Usynin"
+    },
+    {
+     "id": "name:rickmer-braren-dblpbjfxgccb",
+     "as_printed": "Rickmer Braren"
+    },
+    {
+     "id": "name:marcus-makowski-dblpciexbaeb",
+     "as_printed": "Marcus Makowski"
+    },
+    {
+     "id": "name:daniel-rueckert-dblpgjxcehi",
+     "as_printed": "Daniel Rueckert"
+    },
+    {
+     "id": "name:georgios-kaissis-dblpbjfxffei",
+     "as_printed": "Georgios Kaissis"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:074",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "The Sample Complexity of Distribution-Free Parity Learning in theRobust Shuffle Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kobbi-nissim-dblpgfxiab",
+     "as_printed": "kobbi nissim"
+    },
+    {
+     "id": "name:chao-yan-dblpiaxggjh",
+     "as_printed": "Chao Yan"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:075",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privately Learning Mixtures of Axis-Aligned Gaussians",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ishaq-aden-ali-dblpcffxffff",
+     "as_printed": "Ishaq Aden-Ali"
+    },
+    {
+     "id": "name:hassan-ashtiani-dblpbgexfhdd",
+     "as_printed": "Hassan Ashtiani"
+    },
+    {
+     "id": "name:christopher-liaw-dblpbhhxiigc",
+     "as_printed": "Christopher Liaw"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:076",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Privacy Amplification by Subsampling in Time Domain",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tatsuki-koga-dblpcdcxccif",
+     "as_printed": "Tatsuki Koga"
+    },
+    {
+     "id": "name:casey-m-meehan-dblpcffxffee",
+     "as_printed": "Casey M Meehan"
+    },
+    {
+     "id": "name:kamalika-chaudhuri-dblpfgxgedf",
+     "as_printed": "Kamalika Chaudhuri"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:077",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Formalizing Distribution Inference Risks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anshuman-suri-dblpbiixgcef",
+     "as_printed": "Anshuman Suri"
+    },
+    {
+     "id": "name:david-evans-dblpexdavidevans",
+     "as_printed": "David Evans"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:078",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Histograms under Continual Observation: Streaming Selection into the Unknown",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-rivera-cardoso-dblpccdxefbe",
+     "as_printed": "Adrian Rivera Cardoso"
+    },
+    {
+     "id": "name:ryan-rogers-dblpbdhxieef",
+     "as_printed": "Ryan Rogers"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:079",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "I need a better description”: An Investigation Into User Expectations For Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriel-kaptchuk-dblpbifxbggb",
+     "as_printed": "Gabriel Kaptchuk"
+    },
+    {
+     "id": "name:rachel-cummings-dblpfgxjieb",
+     "as_printed": "Rachel Cummings"
+    },
+    {
+     "id": "name:elissa-m-redmiles-dblpbebxjcee",
+     "as_printed": "Elissa M Redmiles"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:080",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "TEM: High Utility Metric Differential Privacy on Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ricardo-silva-carvalho-dblpbfgxdgfg",
+     "as_printed": "Ricardo Silva Carvalho"
+    },
+    {
+     "id": "name:theodore-vasiloudis-dblpbhexccaf",
+     "as_printed": "Theodore Vasiloudis"
+    },
+    {
+     "id": "name:oluwaseyi-feyisetan-dblpbfdxfbea",
+     "as_printed": "Oluwaseyi Feyisetan"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:081",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Differentially Private Algorithms for Graphs UnderContinual Observation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hendrik-fichtenberger-dblpbddxcacj",
+     "as_printed": "Hendrik Fichtenberger"
+    },
+    {
+     "id": "name:monika-henzinger-dblphxmonikarauchhenzinger",
+     "as_printed": "Monika Henzinger"
+    },
+    {
+     "id": "name:wolfgang-ost-dblpcgdxgiic",
+     "as_printed": "Wolfgang Ost"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:082",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Wide Network Learning with Differential Privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huanyu-zhang-dblpbgdxhdec",
+     "as_printed": "Huanyu Zhang"
+    },
+    {
+     "id": "name:ilya-mironov-dblpbjxfiga",
+     "as_printed": "Ilya Mironov"
+    },
+    {
+     "id": "name:meisam-hejazinia-dblpcedxdfga",
+     "as_printed": "Meisam Hejazinia"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:083",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "A Members First Approach to Enabling LinkedIn's Labor Market Insights at Scale",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryan-rogers-dblpbdhxieef",
+     "as_printed": "Ryan Rogers"
+    },
+    {
+     "id": "name:adrian-rivera-cardoso-dblpccdxefbe",
+     "as_printed": "Adrian Rivera Cardoso"
+    },
+    {
+     "id": "name:koray-mancuhan-dblpbcexdaga",
+     "as_printed": "Koray Mancuhan"
+    },
+    {
+     "id": "name:akash-kaura-dblpchhxfadd",
+     "as_printed": "Akash Kaura"
+    },
+    {
+     "id": "name:nikhil-gahlawat-dblpchhxfbjb",
+     "as_printed": "Nikhil Gahlawat"
+    },
+    {
+     "id": "name:neha-jain-dblpgfxefjf",
+     "as_printed": "Neha Jain"
+    },
+    {
+     "id": "name:paul-ko-dblpchbxcaee",
+     "as_printed": "Paul Ko"
+    },
+    {
+     "id": "name:parvez-ahammad-dblpgixecee",
+     "as_printed": "Parvez Ahammad"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:084",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Comparison of Poisson-gamma and Laplace mechanisms for differential privacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:harrison-quick",
+     "as_printed": "Harrison Quick"
+    },
+    {
+     "id": "name:kyle-chen",
+     "as_printed": "Kyle Chen"
+    },
+    {
+     "id": "name:david-delara",
+     "as_printed": "David DeLara"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:085",
+   "edition": 1,
+   "year": 2021,
+   "kind": "paper",
+   "title": "Statistical Privacy Guarantees of Machine Learning Preprocessing Techniques",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ashly-lau-dblpdabxhiga",
+     "as_printed": "Ashly Lau"
+    },
+    {
+     "id": "name:jonathan-passerat-palmbach-dblphaxbbcah",
+     "as_printed": "Jonathan Passerat-Palmbach"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:086",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tpdp2021:087",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Privacy as Stability, for Generalization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:katrina-ligett-dblphgxdihg",
+     "as_printed": "Katrina Ligett"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:088",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Deploying Differential Privacy in Industry: Progress and Learnings",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ryan-rogers-dblpbdhxieef",
+     "as_printed": "Ryan Rogers"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:089",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Disclosure avoidance in redistricting data: is $\\epsilon=12.2$ private?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abraham-flaxman-dblpfxabrahamdflaxman",
+     "as_printed": "Abraham Flaxman"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:090",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Differentially Private Classification via 0-1 Loss",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ryan-mckenna-dblpbjbxdajb",
+     "as_printed": "Ryan McKenna"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2021:091",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tpdp2021:092",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rachel-cummings-dblpfgxjieb",
+     "as_printed": "Rachel Cummings",
+     "role": "organizer"
+    },
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2022:000",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tpdp2022:001",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Low-Communication Algorithms for Private Federated Data Analysis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kunal-talwar-dblpagxdgjg",
+     "as_printed": "Kunal Talwar"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2022:002",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Private Mean Estimation with Connections to Robustness",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lydia-zakynthinou-dblpccaxecff",
+     "as_printed": "Lydia Zakynthinou"
+    }
+   ]
+  },
+  {
+   "id": "tpdp2022:003",
+   "edition": 2,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tpdp2022:004",
+   "edition": 2,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:gautam-kamath-dblphdxbbbea",
+     "as_printed": "Gautam Kamath",
+     "role": "organizer"
+    },
+    {
+     "id": "name:audra-mcmillan-dblpbhjxcgcg",
+     "as_printed": "Audra McMillan",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

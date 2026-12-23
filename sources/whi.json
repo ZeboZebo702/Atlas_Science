@@ -1,0 +1,762 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "whi",
+  "short": "WHI",
+  "name": "ICML Workshop on Human Interpretability in Machine Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/whi/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2017,
+   "dates": "August 6-11, 2017",
+   "place": "Sydney, Australia",
+   "web": "https://icml.cc/Conferences/2017/Schedule?showEvent=20",
+   "programme": true,
+   "host": "icml"
+  },
+  {
+   "n": 2,
+   "year": 2020,
+   "dates": "July 13-18, 2020",
+   "place": "online",
+   "web": "https://icml.cc/virtual/2020/workshop/5746",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:adrian-weller-dblphdxidce",
+   "name": "Adrian Weller",
+   "aliases": [],
+   "dblp": [
+    "73/8324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amit-dhurandhar-dblpggxdcij",
+   "name": "Amit Dhurandhar",
+   "aliases": [],
+   "dblp": [
+    "66/3289"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-henelius-dblpbddxhgeb",
+   "name": "Andreas Henelius",
+   "aliases": [],
+   "dblp": [
+    "133/7641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antti-ukkonen-dblpcjxbffe",
+   "name": "Antti Ukkonen",
+   "aliases": [],
+   "dblp": [
+    "29/1554"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:clemens-rosenbaum-dblpbicxcfje",
+   "name": "Clemens Rosenbaum",
+   "aliases": [],
+   "dblp": [
+    "182/2594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isabel-valera-dblpbcgxbhgi",
+   "name": "Isabel Valera",
+   "aliases": [],
+   "dblp": [
+    "126/1768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-g-scott-dblpicxjdia",
+   "name": "James G. Scott",
+   "aliases": [],
+   "dblp": [
+    "82/9380"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jesse-thomason-dblpbdaxcigd",
+   "name": "Jesse Thomason",
+   "aliases": [],
+   "dblp": [
+    "130/2863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kai-puolamaki-dblphbxdade",
+   "name": "Kai Puolamäki",
+   "aliases": [],
+   "dblp": [
+    "71/3034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karthikeyan-shanmugam-dblpgfxgcheyb",
+   "name": "Karthikeyan Shanmugam",
+   "aliases": [],
+   "dblp": [
+    "65/6274-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyu-hyun-chang-dblpcafxcdfh",
+   "name": "Kyu Hyun Chang",
+   "aliases": [],
+   "dblp": [
+    "205/2357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:melanie-f-pradier-dblpbjdxhaae",
+   "name": "Melanie F. Pradier",
+   "aliases": [],
+   "dblp": [
+    "193/7004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-l-phillips-dblpgaxfhhh",
+   "name": "Richard L. Phillips",
+   "aliases": [],
+   "dblp": [
+    "60/5777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronny-luss-dblpiaxhf",
+   "name": "Ronny Luss",
+   "aliases": [],
+   "dblp": [
+    "80/75"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-m-lundberg-dblpadxfjff",
+   "name": "Scott M. Lundberg",
+   "aliases": [],
+   "dblp": [
+    "03/5955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sorelle-a-friedler-dblpfjxhcac",
+   "name": "Sorelle A. Friedler",
+   "aliases": [],
+   "dblp": [
+    "59/7202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:su-in-lee-dblpbhxbhie",
+   "name": "Su-In Lee",
+   "aliases": [],
+   "dblp": [
+    "17/1784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subramanian-ramamoorthy-dblpjhxffji",
+   "name": "Subramanian Ramamoorthy",
+   "aliases": [],
+   "dblp": [
+    "97/5598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:svetlin-penkov-dblpcaaxihce",
+   "name": "Svetlin Penkov",
+   "aliases": [],
+   "dblp": [
+    "200/8724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tian-gao-dblpjgxbaacg",
+   "name": "Tian Gao",
+   "aliases": [],
+   "dblp": [
+    "96/10026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-klinger-dblpdfxgccd",
+   "name": "Tim Klinger",
+   "aliases": [],
+   "dblp": [
+    "35/6223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vijay-s-iyengar-dblpgaxggfh",
+   "name": "Vijay S. Iyengar",
+   "aliases": [],
+   "dblp": [
+    "60/6657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wesley-tansey-dblpcdxgcje",
+   "name": "Wesley Tansey",
+   "aliases": [],
+   "dblp": [
+    "23/6294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoubin-ghahramani-dblpgxzoubinghahramani",
+   "name": "Zoubin Ghahramani",
+   "aliases": [],
+   "dblp": [
+    "g/ZoubinGhahramani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:been-kim-dblphhxidgf",
+   "name": "Been Kim",
+   "aliases": [],
+   "dblp": [
+    "77/8365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kush-varshney-dblpacxdagj",
+   "name": "Kush Varshney",
+   "aliases": [],
+   "dblp": [
+    "02/3069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alice-xiang-dblpceixjcca",
+   "name": "Alice Xiang",
+   "aliases": [],
+   "dblp": [
+    "248/9220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-a-sontag-dblpbcxghd",
+   "name": "David A. Sontag",
+   "aliases": [],
+   "dblp": [
+    "12/673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dennis-wei-dblpfjxihgb",
+   "name": "Dennis Wei",
+   "aliases": [],
+   "dblp": [
+    "59/8761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dmitry-malioutov-dblpbebxedfj",
+   "name": "Dmitry Malioutov",
+   "aliases": [],
+   "dblp": [
+    "141/4359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pang-wei-koh-dblpbaxbaefd",
+   "name": "Pang Wei Koh",
+   "aliases": [],
+   "dblp": [
+    "10/10453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tony-jebara-dblpedxehde",
+   "name": "Tony Jebara",
+   "aliases": [],
+   "dblp": [
+    "43/4734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:umang-bhatt-dblpcahxhjff",
+   "name": "Umang Bhatt",
+   "aliases": [],
+   "dblp": [
+    "207/7955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "whi2017:000",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Consistent Feature Attribution for Tree Ensembles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:scott-m-lundberg-dblpadxfjff",
+     "as_printed": "Scott M. Lundberg"
+    },
+    {
+     "id": "name:su-in-lee-dblpbhxbhie",
+     "as_printed": "Su-In Lee"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A Formal Framework to Characterize Interpretability of Procedures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amit-dhurandhar-dblpggxdcij",
+     "as_printed": "Amit Dhurandhar"
+    },
+    {
+     "id": "name:vijay-s-iyengar-dblpgaxggfh",
+     "as_printed": "Vijay S. Iyengar"
+    },
+    {
+     "id": "name:ronny-luss-dblpiaxhf",
+     "as_printed": "Ronny Luss"
+    },
+    {
+     "id": "name:karthikeyan-shanmugam-dblpgfxgcheyb",
+     "as_printed": "Karthikeyan Shanmugam"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:002",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Interpreting Classifiers through Attribute Interactions in Datasets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andreas-henelius-dblpbddxhgeb",
+     "as_printed": "Andreas Henelius"
+    },
+    {
+     "id": "name:kai-puolamaki-dblphbxdade",
+     "as_printed": "Kai Puolamäki"
+    },
+    {
+     "id": "name:antti-ukkonen-dblpcjxbffe",
+     "as_printed": "Antti Ukkonen"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:003",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Program Induction to Interpret Transition Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:svetlin-penkov-dblpcaaxihce",
+     "as_printed": "Svetlin Penkov"
+    },
+    {
+     "id": "name:subramanian-ramamoorthy-dblpjhxffji",
+     "as_printed": "Subramanian Ramamoorthy"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:004",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Interpretable Active Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:richard-l-phillips-dblpgaxfhhh",
+     "as_printed": "Richard L. Phillips"
+    },
+    {
+     "id": "name:kyu-hyun-chang-dblpcafxcdfh",
+     "as_printed": "Kyu Hyun Chang"
+    },
+    {
+     "id": "name:sorelle-a-friedler-dblpfjxhcac",
+     "as_printed": "Sorelle A. Friedler"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:005",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "e-QRAQ: A Multi-turn Reasoning Dataset and Simulator with Explanations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:clemens-rosenbaum-dblpbicxcfje",
+     "as_printed": "Clemens Rosenbaum"
+    },
+    {
+     "id": "name:tian-gao-dblpjgxbaacg",
+     "as_printed": "Tian Gao"
+    },
+    {
+     "id": "name:tim-klinger-dblpdfxgccd",
+     "as_printed": "Tim Klinger"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:006",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Interpretable Low-Dimensional Regression via Data-Adaptive Smoothing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wesley-tansey-dblpcdxgcje",
+     "as_printed": "Wesley Tansey"
+    },
+    {
+     "id": "name:jesse-thomason-dblpbdaxcigd",
+     "as_printed": "Jesse Thomason"
+    },
+    {
+     "id": "name:james-g-scott-dblpicxjdia",
+     "as_printed": "James G. Scott"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:007",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "General Latent Feature Modeling for Data Exploration Tasks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:isabel-valera-dblpbcgxbhgi",
+     "as_printed": "Isabel Valera"
+    },
+    {
+     "id": "name:melanie-f-pradier-dblpbjdxhaae",
+     "as_printed": "Melanie F. Pradier"
+    },
+    {
+     "id": "name:zoubin-ghahramani-dblpgxzoubinghahramani",
+     "as_printed": "Zoubin Ghahramani"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:008",
+   "edition": 1,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Challenges for Transparency",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-weller-dblphdxidce",
+     "as_printed": "Adrian Weller"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:009",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "whi2017:010",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:david-a-sontag-dblpbcxghd",
+     "as_printed": "David A. Sontag"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:011",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Interpretability Through Causality",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tony-jebara-dblpedxehde",
+     "as_printed": "Tony Jebara"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:012",
+   "edition": 1,
+   "year": 2017,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pang-wei-koh-dblpbaxbaefd",
+     "as_printed": "Pang Wei Koh"
+    }
+   ]
+  },
+  {
+   "id": "whi2017:013",
+   "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "whi2017:014",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kush-varshney-dblpacxdagj",
+     "as_printed": "Kush Varshney",
+     "role": "organizer"
+    },
+    {
+     "id": "name:adrian-weller-dblphdxidce",
+     "as_printed": "Adrian Weller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:been-kim-dblphhxidgf",
+     "as_printed": "Been Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dmitry-malioutov-dblpbebxedfj",
+     "as_printed": "Dmitry Malioutov",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "whi2020:000",
+   "edition": 2,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "whi2020:001",
+   "edition": 2,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:adrian-weller-dblphdxidce",
+     "as_printed": "Adrian Weller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alice-xiang-dblpceixjcca",
+     "as_printed": "Alice Xiang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amit-dhurandhar-dblpggxdcij",
+     "as_printed": "Amit Dhurandhar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:been-kim-dblphhxidgf",
+     "as_printed": "Been Kim",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dennis-wei-dblpfjxihgb",
+     "as_printed": "Dennis Wei",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kush-varshney-dblpacxdagj",
+     "as_printed": "Kush Varshney",
+     "role": "organizer"
+    },
+    {
+     "id": "name:umang-bhatt-dblpcahxhjff",
+     "as_printed": "Umang Bhatt",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

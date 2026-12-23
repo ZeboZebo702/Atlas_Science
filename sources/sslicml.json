@@ -1,0 +1,689 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "sslicml",
+  "short": "Self-Supervised Learning",
+  "name": "ICML Workshop on Self-Supervised Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/sslicml/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "June 9-15, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://icml.cc/Conferences/2019/Schedule?showEvent=3527",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+   "name": "Aaron van den Oord",
+   "aliases": [
+    "Aäron van den Oord"
+   ],
+   "dblp": [
+    "118/3205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-doersch-dblpbcxigfe",
+   "name": "Carl Doersch",
+   "aliases": [],
+   "dblp": [
+    "12/8654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-sermanet-dblpcixgefh",
+   "name": "Pierre Sermanet",
+   "aliases": [],
+   "dblp": [
+    "28/6457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+   "name": "Alexander Kolesnikov",
+   "aliases": [],
+   "dblp": [
+    "137/6963-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-razavi-dblpbcxeeb",
+   "name": "Ali Razavi",
+   "aliases": [],
+   "dblp": [
+    "12/441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aravind-srinivas-dblpcbixfbfh",
+   "name": "Aravind Srinivas",
+   "aliases": [],
+   "dblp": [
+    "218/5157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:corey-lynch-dblpbffxdbeb",
+   "name": "Corey Lynch",
+   "aliases": [],
+   "dblp": [
+    "155/3141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-hendrycks-dblpbicxcfae",
+   "name": "Dan Hendrycks",
+   "aliases": [],
+   "dblp": [
+    "182/2504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dawn-song-dblpsxdxsong",
+   "name": "Dawn Song",
+   "aliases": [],
+   "dblp": [
+    "s/DXSong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-de-fauw-dblpbhgxfded",
+   "name": "Jeffrey De Fauw",
+   "aliases": [],
+   "dblp": [
+    "176/5343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-tompson-dblpbdjxahgj",
+   "name": "Jonathan Tompson",
+   "aliases": [],
+   "dblp": [
+    "139/0769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucas-beyer-dblpbcgxehca",
+   "name": "Lucas Beyer",
+   "aliases": [],
+   "dblp": [
+    "126/4720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mantas-mazeika-dblpcbfxeeeh",
+   "name": "Mantas Mazeika",
+   "aliases": [],
+   "dblp": [
+    "215/4447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohi-khansari-dblpcafxcfcd",
+   "name": "Mohi Khansari",
+   "aliases": [],
+   "dblp": [
+    "205/2523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-j-henaff-dblpbfgxaadf",
+   "name": "Olivier J. Hénaff",
+   "aliases": [],
+   "dblp": [
+    "156/0035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-m-ali-eslami-dblpbbhxeieh",
+   "name": "S. M. Ali Eslami",
+   "aliases": [],
+   "dblp": [
+    "117/4847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saurav-kadavath-dblpcedxhagh",
+   "name": "Saurav Kadavath",
+   "aliases": [],
+   "dblp": [
+    "243/7067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergey-levine-dblpiaxhfje",
+   "name": "Sergey Levine",
+   "aliases": [],
+   "dblp": [
+    "80/7594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ted-xiao-dblpbjixafji",
+   "name": "Ted Xiao",
+   "aliases": [],
+   "dblp": [
+    "198/0598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vikash-kumar-dblpicxhehf",
+   "name": "Vikash Kumar",
+   "aliases": [],
+   "dblp": [
+    "82/7475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaohua-zhai-dblpggxgdg",
+   "name": "Xiaohua Zhai",
+   "aliases": [],
+   "dblp": [
+    "66/636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhinav-gupta-dblpdgxhaceyb",
+   "name": "Abhinav Gupta",
+   "aliases": [],
+   "dblp": [
+    "36/7024-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alec-radford-dblpbhcxbbfe",
+   "name": "Alec Radford",
+   "aliases": [],
+   "dblp": [
+    "172/1154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alison-gopnik-dblpejxcaii",
+   "name": "Alison Gopnik",
+   "aliases": [],
+   "dblp": [
+    "49/2088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amir-zamir-dblphgxigba",
+   "name": "Amir Zamir",
+   "aliases": [],
+   "dblp": [
+    "76/8610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+   "name": "Andrew Zisserman",
+   "aliases": [],
+   "dblp": [
+    "z/AndrewZisserman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:carl-vondrick-dblpcgxigba",
+   "name": "Carl Vondrick",
+   "aliases": [],
+   "dblp": [
+    "26/8610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jacob-devlin-dblpbbgxafhf",
+   "name": "Jacob Devlin",
+   "aliases": [],
+   "dblp": [
+    "116/0575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pieter-abbeel-dblpaxpieterabbeel",
+   "name": "Pieter Abbeel",
+   "aliases": [],
+   "dblp": [
+    "a/PieterAbbeel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yann-lecun-dblplxyannlecun",
+   "name": "Yann Lecun",
+   "aliases": [],
+   "dblp": [
+    "l/YannLeCun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yusuf-aytar-dblpebxffhh",
+   "name": "Yusuf Aytar",
+   "aliases": [],
+   "dblp": [
+    "41/5577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "sslicml2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Learning Latent Plans from Play",
+   "session": "",
+   "people": [
+    {
+     "id": "name:corey-lynch-dblpbffxdbeb",
+     "as_printed": "Corey Lynch"
+    },
+    {
+     "id": "name:mohi-khansari-dblpcafxcfcd",
+     "as_printed": "Mohi Khansari"
+    },
+    {
+     "id": "name:ted-xiao-dblpbjixafji",
+     "as_printed": "Ted Xiao"
+    },
+    {
+     "id": "name:vikash-kumar-dblpicxhehf",
+     "as_printed": "Vikash Kumar"
+    },
+    {
+     "id": "name:jonathan-tompson-dblpbdjxahgj",
+     "as_printed": "Jonathan Tompson"
+    },
+    {
+     "id": "name:sergey-levine-dblpiaxhfje",
+     "as_printed": "Sergey Levine"
+    },
+    {
+     "id": "name:pierre-sermanet-dblpcixgefh",
+     "as_printed": "Pierre Sermanet"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Using Self-Supervised Learning Can Improve Model Robustness and Uncertainty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dan-hendrycks-dblpbicxcfae",
+     "as_printed": "Dan Hendrycks"
+    },
+    {
+     "id": "name:mantas-mazeika-dblpcbfxeeeh",
+     "as_printed": "Mantas Mazeika"
+    },
+    {
+     "id": "name:saurav-kadavath-dblpcedxhagh",
+     "as_printed": "Saurav Kadavath"
+    },
+    {
+     "id": "name:dawn-song-dblpsxdxsong",
+     "as_printed": "Dawn Song"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Revisiting Self-Supervised Visual Representation Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-kolesnikov-dblpbdhxgjgdyd",
+     "as_printed": "Alexander Kolesnikov"
+    },
+    {
+     "id": "name:xiaohua-zhai-dblpggxgdg",
+     "as_printed": "Xiaohua Zhai"
+    },
+    {
+     "id": "name:lucas-beyer-dblpbcgxehca",
+     "as_printed": "Lucas Beyer"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Data-Efficient Image Recognition with Contrastive Predictive Coding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:olivier-j-henaff-dblpbfgxaadf",
+     "as_printed": "Olivier J. Hénaff"
+    },
+    {
+     "id": "name:aravind-srinivas-dblpcbixfbfh",
+     "as_printed": "Aravind Srinivas"
+    },
+    {
+     "id": "name:jeffrey-de-fauw-dblpbhgxfded",
+     "as_printed": "Jeffrey De Fauw"
+    },
+    {
+     "id": "name:ali-razavi-dblpbcxeeb",
+     "as_printed": "Ali Razavi"
+    },
+    {
+     "id": "name:carl-doersch-dblpbcxigfe",
+     "as_printed": "Carl Doersch"
+    },
+    {
+     "id": "name:s-m-ali-eslami-dblpbbhxeieh",
+     "as_printed": "S. M. Ali Eslami"
+    },
+    {
+     "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+     "as_printed": "Aäron van den Oord"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sslicml2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jacob-devlin-dblpbbgxafhf",
+     "as_printed": "Jacob Devlin"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alison-gopnik-dblpejxcaii",
+     "as_printed": "Alison Gopnik"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yann-lecun-dblplxyannlecun",
+     "as_printed": "Yann Lecun"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-zisserman-dblpzxandrewzisserman",
+     "as_printed": "Andrew Zisserman"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abhinav-gupta-dblpdgxhaceyb",
+     "as_printed": "Abhinav Gupta"
+    }
+   ]
+  },
+  {
+   "id": "sslicml2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sslicml2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:aaron-van-den-oord-dblpbbixdcaf",
+     "as_printed": "Aaron van den Oord",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yusuf-aytar-dblpebxffhh",
+     "as_printed": "Yusuf Aytar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:carl-doersch-dblpbcxigfe",
+     "as_printed": "Carl Doersch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:carl-vondrick-dblpcgxigba",
+     "as_printed": "Carl Vondrick",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alec-radford-dblpbhcxbbfe",
+     "as_printed": "Alec Radford",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pierre-sermanet-dblpcixgefh",
+     "as_printed": "Pierre Sermanet",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amir-zamir-dblphgxigba",
+     "as_printed": "Amir Zamir",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pieter-abbeel-dblpaxpieterabbeel",
+     "as_printed": "Pieter Abbeel",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

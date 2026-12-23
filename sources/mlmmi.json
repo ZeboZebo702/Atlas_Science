@@ -1,0 +1,958 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mlmmi",
+  "short": "MLMMI",
+  "name": "International Workshop on Machine Learning Meets Medical Imaging",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/mlmmi/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2015,
+   "dates": "July 6-11, 2015",
+   "place": "Lille, France",
+   "web": "https://doi.org/10.1007/978-3-319-27929-9",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sebastien-ourselin-dblpeaxcidi",
+   "name": "Sébastien Ourselin",
+   "aliases": [],
+   "dblp": [
+    "40/2838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:herve-lombaert-dblpjcxbcdd",
+   "name": "Herve Lombaert",
+   "aliases": [
+    "Hervé Lombaert"
+   ],
+   "dblp": [
+    "92/1233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-f-mendelson-dblpbejxheih",
+   "name": "Alex F. Mendelson",
+   "aliases": [],
+   "dblp": [
+    "149/7487"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-loktyushin-dblpjgxbagjh",
+   "name": "Alexander Loktyushin",
+   "aliases": [],
+   "dblp": [
+    "96/10697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-alansary-dblpbebxiijf",
+   "name": "Amir Alansary",
+   "aliases": [],
+   "dblp": [
+    "141/8895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annegreet-van-opbroek-dblpbcbxdjee",
+   "name": "Annegreet van Opbroek",
+   "aliases": [],
+   "dblp": [
+    "121/3944"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-glocker-dblpigxcija",
+   "name": "Ben Glocker",
+   "aliases": [],
+   "dblp": [
+    "86/2890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-kainz-dblphgxffgc",
+   "name": "Bernhard Kainz",
+   "aliases": [],
+   "dblp": [
+    "76/5562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernhard-scholkopf-dblpjhxbbj",
+   "name": "Bernhard Schölkopf",
+   "aliases": [],
+   "dblp": [
+    "97/119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carole-lartizien-dblphhxbgcb",
+   "name": "Carole Lartizien",
+   "aliases": [],
+   "dblp": [
+    "77/1621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-j-schuler-dblpbcxbaghb",
+   "name": "Christian J. Schuler",
+   "aliases": [],
+   "dblp": [
+    "12/10671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christina-malamateniou-dblpfhxehea",
+   "name": "Christina Malamateniou",
+   "aliases": [],
+   "dblp": [
+    "57/4740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudio-stamile-dblpbghxbcja",
+   "name": "Claudio Stamile",
+   "aliases": [],
+   "dblp": [
+    "167/1290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-c-alexander-dblpdhxgbfc",
+   "name": "Daniel C. Alexander",
+   "aliases": [],
+   "dblp": [
+    "37/6152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-rueckert-dblpgjxcehi",
+   "name": "Daniel Rueckert",
+   "aliases": [],
+   "dblp": [
+    "69/2478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dinggang-shen-dblpbexedid",
+   "name": "Dinggang Shen",
+   "aliases": [],
+   "dblp": [
+    "14/4383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominique-sappey-marinier-dblpdhxgbcd",
+   "name": "Dominique Sappey-Marinier",
+   "aliases": [],
+   "dblp": [
+    "37/6123"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emre-aksan-dblpbfcxjjgc",
+   "name": "Emre Aksan",
+   "aliases": [],
+   "dblp": [
+    "152/9962"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabrice-prost-boucle-dblpbhdxghcf",
+   "name": "Fabrice Prost-Boucle",
+   "aliases": [],
+   "dblp": [
+    "173/6725"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatos-t-yarman-vural-dblpyxfatostyarmanvural",
+   "name": "Fatos T. Yarman-Vural",
+   "aliases": [],
+   "dblp": [
+    "y/FatosTYarmanVural"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francoise-durand-dubief-dblpbbixjdfe",
+   "name": "Françoise Durand-Dubief",
+   "aliases": [],
+   "dblp": [
+    "118/9354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-kocevar-dblpbghxbcah",
+   "name": "Gabriel Kocevar",
+   "aliases": [],
+   "dblp": [
+    "167/1207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-ziegler-dblphfxbbdid",
+   "name": "Gabriel Ziegler",
+   "aliases": [],
+   "dblp": [
+    "75/11383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gemma-piella-dblpifxffai",
+   "name": "Gemma Piella",
+   "aliases": [],
+   "dblp": [
+    "85/5508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerard-sanroma-dblpjixbgdi",
+   "name": "Gerard Sanroma",
+   "aliases": [],
+   "dblp": [
+    "98/1638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guorong-wu-dblpadxfccfyb",
+   "name": "Guorong Wu",
+   "aliases": [],
+   "dblp": [
+    "03/5225-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hakim-c-achterberg-dblpjgxiedg",
+   "name": "Hakim C. Achterberg",
+   "aliases": [],
+   "dblp": [
+    "96/8436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilke-oztekin-dblpfjxhejf",
+   "name": "Ilke Öztekin",
+   "aliases": [],
+   "dblp": [
+    "59/7495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-ashburner-dblpcaxdedj",
+   "name": "John Ashburner",
+   "aliases": [],
+   "dblp": [
+    "20/3439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-young-dblphaxgigf",
+   "name": "Jonathan Young",
+   "aliases": [],
+   "dblp": [
+    "70/6865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-v-hajnal-dblpcexdaji",
+   "name": "Joseph V. Hajnal",
+   "aliases": [],
+   "dblp": [
+    "24/3098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerome-lehaire-dblpbfixjefa",
+   "name": "Jérôme Lehaire",
+   "aliases": [],
+   "dblp": [
+    "158/9450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-keraudren-dblpbdexjghe",
+   "name": "Kevin Keraudren",
+   "aliases": [],
+   "dblp": [
+    "134/9674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-scheffler-dblpcjxbabhb",
+   "name": "Klaus Scheffler",
+   "aliases": [],
+   "dblp": [
+    "29/10171"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mahsa-shakeri-dblpchxbaejf",
+   "name": "Mahsa Shakeri",
+   "aliases": [],
+   "dblp": [
+    "27/10495"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-jorge-cardoso-dblpbhxhecg",
+   "name": "Manuel Jorge Cardoso",
+   "aliases": [],
+   "dblp": [
+    "17/7426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-modat-dblpaexhecg",
+   "name": "Marc Modat",
+   "aliases": [],
+   "dblp": [
+    "04/7426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-lorenzi-dblpjaxjhgd",
+   "name": "Marco Lorenzi",
+   "aliases": [],
+   "dblp": [
+    "90/9763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marleen-de-bruijne-dblpefxdaia",
+   "name": "Marleen de Bruijne",
+   "aliases": [],
+   "dblp": [
+    "45/3080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-a-rutherford-dblpidxbebf",
+   "name": "Mary A. Rutherford",
+   "aliases": [],
+   "dblp": [
+    "83/1415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-c-h-lee-dblpbiaxfich",
+   "name": "Matthew C. H. Lee",
+   "aliases": [],
+   "dblp": [
+    "180/5827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-angel-gonzalez-ballester-dblpdebxfgeh",
+   "name": "Miguel Ángel González Ballester",
+   "aliases": [],
+   "dblp": [
+    "341/5647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-rouviere-dblpbcexggdb",
+   "name": "Olivier Rouvière",
+   "aliases": [],
+   "dblp": [
+    "124/6631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:orhan-firat-dblpbcaxcccf",
+   "name": "Orhan Firat",
+   "aliases": [],
+   "dblp": [
+    "120/2225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oualid-m-benkarim-dblpbehxdebg",
+   "name": "Oualid M. Benkarim",
+   "aliases": [],
+   "dblp": [
+    "147/3416"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rahaf-aljundi-dblpbgjxejha",
+   "name": "Rahaf Aljundi",
+   "aliases": [],
+   "dblp": [
+    "169/4970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salem-hannoun-dblpbhdxgheb",
+   "name": "Salem Hannoun",
+   "aliases": [],
+   "dblp": [
+    "173/6741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-kadoury-dblpihxgafc",
+   "name": "Samuel Kadoury",
+   "aliases": [],
+   "dblp": [
+    "87/6052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaofeng-zhu-dblpgaxeghbyb",
+   "name": "Xiaofeng Zhu",
+   "aliases": [],
+   "dblp": [
+    "60/4671-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kanwal-k-bhatia-dblpffxhaee",
+   "name": "Kanwal K. Bhatia",
+   "aliases": [],
+   "dblp": [
+    "55/7044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mlmmi2015:000",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Learning Deep Temporal Representations for fMRI Brain Decoding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:orhan-firat-dblpbcaxcccf",
+     "as_printed": "Orhan Firat"
+    },
+    {
+     "id": "name:emre-aksan-dblpbfcxjjgc",
+     "as_printed": "Emre Aksan"
+    },
+    {
+     "id": "name:ilke-oztekin-dblpfjxhejf",
+     "as_printed": "Ilke Öztekin"
+    },
+    {
+     "id": "name:fatos-t-yarman-vural-dblpyxfatostyarmanvural",
+     "as_printed": "Fatos T. Yarman-Vural"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:001",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Discriminative Dimensionality Reduction for Patch-Based Label Fusion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gerard-sanroma-dblpjixbgdi",
+     "as_printed": "Gerard Sanroma"
+    },
+    {
+     "id": "name:oualid-m-benkarim-dblpbehxdebg",
+     "as_printed": "Oualid M. Benkarim"
+    },
+    {
+     "id": "name:gemma-piella-dblpifxffai",
+     "as_printed": "Gemma Piella"
+    },
+    {
+     "id": "name:guorong-wu-dblpadxfccfyb",
+     "as_printed": "Guorong Wu"
+    },
+    {
+     "id": "name:xiaofeng-zhu-dblpgaxeghbyb",
+     "as_printed": "Xiaofeng Zhu"
+    },
+    {
+     "id": "name:dinggang-shen-dblpbexedid",
+     "as_printed": "Dinggang Shen"
+    },
+    {
+     "id": "name:miguel-angel-gonzalez-ballester-dblpdebxfgeh",
+     "as_printed": "Miguel Ángel González Ballester"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:002",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Transfer Learning for Prostate Cancer Mapping Based on Multicentric MR Imaging Databases",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rahaf-aljundi-dblpbgjxejha",
+     "as_printed": "Rahaf Aljundi"
+    },
+    {
+     "id": "name:jerome-lehaire-dblpbfixjefa",
+     "as_printed": "Jérôme Lehaire"
+    },
+    {
+     "id": "name:fabrice-prost-boucle-dblpbhdxghcf",
+     "as_printed": "Fabrice Prost-Boucle"
+    },
+    {
+     "id": "name:olivier-rouviere-dblpbcexggdb",
+     "as_printed": "Olivier Rouvière"
+    },
+    {
+     "id": "name:carole-lartizien-dblphhxbgcb",
+     "as_printed": "Carole Lartizien"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:003",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Automatic Brain Localization in Fetal MRI Using Superpixel Graphs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amir-alansary-dblpbebxiijf",
+     "as_printed": "Amir Alansary"
+    },
+    {
+     "id": "name:matthew-c-h-lee-dblpbiaxfich",
+     "as_printed": "Matthew C. H. Lee"
+    },
+    {
+     "id": "name:kevin-keraudren-dblpbdexjghe",
+     "as_printed": "Kevin Keraudren"
+    },
+    {
+     "id": "name:bernhard-kainz-dblphgxffgc",
+     "as_printed": "Bernhard Kainz"
+    },
+    {
+     "id": "name:christina-malamateniou-dblpfhxehea",
+     "as_printed": "Christina Malamateniou"
+    },
+    {
+     "id": "name:mary-a-rutherford-dblpidxbebf",
+     "as_printed": "Mary A. Rutherford"
+    },
+    {
+     "id": "name:joseph-v-hajnal-dblpcexdaji",
+     "as_printed": "Joseph V. Hajnal"
+    },
+    {
+     "id": "name:ben-glocker-dblpigxcija",
+     "as_printed": "Ben Glocker"
+    },
+    {
+     "id": "name:daniel-rueckert-dblpgjxcehi",
+     "as_printed": "Daniel Rueckert"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:004",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Improving MRI Brain Image Classification with Anatomical Regional Kernels",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonathan-young-dblphaxgigf",
+     "as_printed": "Jonathan Young"
+    },
+    {
+     "id": "name:alex-f-mendelson-dblpbejxheih",
+     "as_printed": "Alex F. Mendelson"
+    },
+    {
+     "id": "name:manuel-jorge-cardoso-dblpbhxhecg",
+     "as_printed": "Manuel Jorge Cardoso"
+    },
+    {
+     "id": "name:marc-modat-dblpaexhecg",
+     "as_printed": "Marc Modat"
+    },
+    {
+     "id": "name:john-ashburner-dblpcaxdedj",
+     "as_printed": "John Ashburner"
+    },
+    {
+     "id": "name:sebastien-ourselin-dblpeaxcidi",
+     "as_printed": "Sébastien Ourselin"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:005",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Retrospective Motion Correction of Magnitude-Input MR Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-loktyushin-dblpjgxbagjh",
+     "as_printed": "Alexander Loktyushin"
+    },
+    {
+     "id": "name:christian-j-schuler-dblpbcxbaghb",
+     "as_printed": "Christian J. Schuler"
+    },
+    {
+     "id": "name:klaus-scheffler-dblpcjxbabhb",
+     "as_printed": "Klaus Scheffler"
+    },
+    {
+     "id": "name:bernhard-scholkopf-dblpjhxbbj",
+     "as_printed": "Bernhard Schölkopf"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:006",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Graph Based Classification Method for Multiple Sclerosis Clinical Forms Using Support Vector Machine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:claudio-stamile-dblpbghxbcja",
+     "as_printed": "Claudio Stamile"
+    },
+    {
+     "id": "name:gabriel-kocevar-dblpbghxbcah",
+     "as_printed": "Gabriel Kocevar"
+    },
+    {
+     "id": "name:salem-hannoun-dblpbhdxgheb",
+     "as_printed": "Salem Hannoun"
+    },
+    {
+     "id": "name:francoise-durand-dubief-dblpbbixjdfe",
+     "as_printed": "Françoise Durand-Dubief"
+    },
+    {
+     "id": "name:dominique-sappey-marinier-dblpdhxgbcd",
+     "as_printed": "Dominique Sappey-Marinier"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:007",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Classification of Alzheimer's Disease Using Discriminant Manifolds of Hippocampus Shapes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mahsa-shakeri-dblpchxbaejf",
+     "as_printed": "Mahsa Shakeri"
+    },
+    {
+     "id": "name:herve-lombaert-dblpjcxbcdd",
+     "as_printed": "Hervé Lombaert"
+    },
+    {
+     "id": "name:samuel-kadoury-dblpihxgafc",
+     "as_printed": "Samuel Kadoury"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:008",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Modelling Non-stationary and Non-separable Spatio-Temporal Changes in Neurodegeneration via Gaussian Process Convolution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-lorenzi-dblpjaxjhgd",
+     "as_printed": "Marco Lorenzi"
+    },
+    {
+     "id": "name:gabriel-ziegler-dblphfxbbdid",
+     "as_printed": "Gabriel Ziegler"
+    },
+    {
+     "id": "name:daniel-c-alexander-dblpdhxgbfc",
+     "as_printed": "Daniel C. Alexander"
+    },
+    {
+     "id": "name:sebastien-ourselin-dblpeaxcidi",
+     "as_printed": "Sébastien Ourselin"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:009",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Feature-Space Transformation Improves Supervised Segmentation Across Scanners",
+   "session": "",
+   "people": [
+    {
+     "id": "name:annegreet-van-opbroek-dblpbcbxdjee",
+     "as_printed": "Annegreet van Opbroek"
+    },
+    {
+     "id": "name:hakim-c-achterberg-dblpjgxiedg",
+     "as_printed": "Hakim C. Achterberg"
+    },
+    {
+     "id": "name:marleen-de-bruijne-dblpefxdaia",
+     "as_printed": "Marleen de Bruijne"
+    }
+   ]
+  },
+  {
+   "id": "mlmmi2015:010",
+   "edition": 1,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mlmmi2015:011",
+   "edition": 1,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kanwal-k-bhatia-dblpffxhaee",
+     "as_printed": "Kanwal K. Bhatia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:herve-lombaert-dblpjcxbcdd",
+     "as_printed": "Herve Lombaert",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

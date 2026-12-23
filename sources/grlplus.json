@@ -1,0 +1,2327 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "grlplus",
+  "short": "GRL+",
+  "name": "Graph Representation Learning and Beyond",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICML_atlas",
+  "site": "https://atlas-science.github.io/ICML_atlas/grlplus/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "July 13-18, 2020",
+   "place": "online",
+   "web": "https://icml.cc/virtual/2020/workshop/5715",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:arthur-feeney-dblpcfexfdgg",
+   "name": "Arthur Feeney",
+   "aliases": [],
+   "dblp": [
+    "254/5366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikolaj-blaz-dblpcgixffje",
+   "name": "Mikołaj Błaż",
+   "aliases": [],
+   "dblp": [
+    "268/5594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikolaj-sacha-dblpcgixffcd",
+   "name": "Mikołaj Sacha",
+   "aliases": [],
+   "dblp": [
+    "268/5523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rishabh-gupta-dblpidxgfff",
+   "name": "Rishabh Gupta",
+   "aliases": [],
+   "dblp": [
+    "83/6555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:veronika-thost-dblpbdcxdihe",
+   "name": "Veronika Thost",
+   "aliases": [],
+   "dblp": [
+    "132/3874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreea-deac-dblpcccxdccb",
+   "name": "Andreea-Ioana Deac",
+   "aliases": [
+    "Andreea Deac"
+   ],
+   "dblp": [
+    "222/3221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jure-leskovec-dblplxjureleskovec",
+   "name": "Jure Leskovec",
+   "aliases": [],
+   "dblp": [
+    "l/JureLeskovec"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthias-fey-dblpbiaxjbhe",
+   "name": "Matthias Fey",
+   "aliases": [],
+   "dblp": [
+    "180/9174"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maxim-kochurov-dblpdfhxiadc",
+   "name": "Maxim Kochurov",
+   "aliases": [],
+   "dblp": [
+    "357/8032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:muhammet-balcilar-dblpbdaxaibi",
+   "name": "Muhammet Balcilar",
+   "aliases": [],
+   "dblp": [
+    "130/0818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:petar-velickovic-dblpbiexehig",
+   "name": "Petar Veličković",
+   "aliases": [],
+   "dblp": [
+    "184/4786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rex-ying-dblpbhdxfcic",
+   "name": "Rex Ying",
+   "aliases": [],
+   "dblp": [
+    "173/5282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:abhishek-sharma-dblpfcxejbhyb",
+   "name": "Abhishek Sharma",
+   "aliases": [],
+   "dblp": [
+    "52/4917-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ainaz-hajimoradlou-dblpcfexbccd",
+   "name": "Ainaz Hajimoradlou",
+   "aliases": [],
+   "dblp": [
+    "254/1223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrea-scotti-dblpchaxciie",
+   "name": "Andrea Scotti",
+   "aliases": [],
+   "dblp": [
+    "270/2884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anees-kazi-dblpbihxeecg",
+   "name": "Anees Kazi",
+   "aliases": [],
+   "dblp": [
+    "187/4426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:anton-tsitsulin-dblpcbhxbggi",
+   "name": "Anton Tsitsulin",
+   "aliases": [],
+   "dblp": [
+    "217/1668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:antonia-gogoglou-dblpbgixdedg",
+   "name": "Antonia Gogoglou",
+   "aliases": [],
+   "dblp": [
+    "168/3436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arian-jamasb-dblpcjgxcacb",
+   "name": "Arian Jamasb",
+   "aliases": [],
+   "dblp": [
+    "296/2021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arijit-sehanobish-dblpcejxfdcc",
+   "name": "Arijit Sehanobish",
+   "aliases": [],
+   "dblp": [
+    "249/5322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arshdeep-sekhon-dblpbjjxcdid",
+   "name": "Arshdeep Sekhon",
+   "aliases": [],
+   "dblp": [
+    "199/2383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chen-cai-dblpicxdabg",
+   "name": "Chen Cai",
+   "aliases": [],
+   "dblp": [
+    "82/3016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christopher-morris-dblpbfgxhdad",
+   "name": "Christopher Morris",
+   "aliases": [],
+   "dblp": [
+    "156/7303"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:da-zheng-dblpbbgxhfhhye",
+   "name": "Da Zheng",
+   "aliases": [],
+   "dblp": [
+    "116/7577-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danai-koutra-dblpjbxjjih",
+   "name": "Danai Koutra",
+   "aliases": [],
+   "dblp": [
+    "91/9987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-d-johnson-dblpbcaxjigiyb",
+   "name": "Daniel D Johnson",
+   "aliases": [],
+   "dblp": [
+    "120/9868-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniel-daza-dblpcfixaheg",
+   "name": "Daniel Daza",
+   "aliases": [],
+   "dblp": [
+    "258/0746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:daniele-grattarola-dblpccaxfhba",
+   "name": "Daniele Grattarola",
+   "aliases": [],
+   "dblp": [
+    "220/5710"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dobrik-georgiev-dblpcggxbege",
+   "name": "Dobrik Georgiev",
+   "aliases": [],
+   "dblp": [
+    "266/1464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:donghan-yu-dblpcaexabag",
+   "name": "Donghan Yu",
+   "aliases": [],
+   "dblp": [
+    "204/0106"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:egbert-castro-dblpcghxfgjh",
+   "name": "Egbert Castro",
+   "aliases": [],
+   "dblp": [
+    "267/5697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emanuele-rossi-dblpddxihbhyb",
+   "name": "Emanuele Rossi",
+   "aliases": [],
+   "dblp": [
+    "33/8717-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabian-fuchs-dblpbccxabhf",
+   "name": "Fabian Fuchs",
+   "aliases": [],
+   "dblp": [
+    "122/0175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fabrizio-frasca-dblpccixbiea",
+   "name": "Fabrizio Frasca",
+   "aliases": [],
+   "dblp": [
+    "228/1840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:federico-monti-dblpbhaxaaac",
+   "name": "Federico Monti",
+   "aliases": [],
+   "dblp": [
+    "170/0002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:felix-opolka",
+   "name": "Felix Opolka",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:frederik-wenkel-dblpcgbxdhbf",
+   "name": "Frederik Wenkel",
+   "aliases": [],
+   "dblp": [
+    "261/3715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:gabriele-corso-dblpcgcxgejj",
+   "name": "Gabriele Corso",
+   "aliases": [],
+   "dblp": [
+    "262/6499"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:george-karypis-dblpkxgeorgekarypis",
+   "name": "George Karypis",
+   "aliases": [],
+   "dblp": [
+    "k/GeorgeKarypis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:georgios-bouritsas",
+   "name": "Georgios Bouritsas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hadar-serviansky-dblpcdgxficc",
+   "name": "Hadar Serviansky",
+   "aliases": [],
+   "dblp": [
+    "236/5822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:hyunwook-kang-dblpcebxjgaj",
+   "name": "Hyunwook Kang",
+   "aliases": [],
+   "dblp": [
+    "241/9609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jan-svoboda-dblpbcbxhdgh",
+   "name": "Jan Svoboda",
+   "aliases": [],
+   "dblp": [
+    "121/7367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jenny-liu-dblpbjxdgje",
+   "name": "Jenny Liu",
+   "aliases": [],
+   "dblp": [
+    "19/3694"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jessica-hamrick-dblpbffxbiif",
+   "name": "Jessica Hamrick",
+   "aliases": [],
+   "dblp": [
+    "155/1885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jiawei-zhang",
+   "name": "Jiawei Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joshua-mitton-dblpcijxhfha",
+   "name": "Joshua Mitton",
+   "aliases": [],
+   "dblp": [
+    "289/7570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kamile-stankeviciute-dblpdbjxeigi",
+   "name": "Kamile Stankeviciute",
+   "aliases": [],
+   "dblp": [
+    "319/4868"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kaushalya-madhawa-dblpcbixghfe",
+   "name": "Kaushalya Madhawa",
+   "aliases": [],
+   "dblp": [
+    "218/6754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ken-gu-dblpcdjxedhj",
+   "name": "Ken Gu",
+   "aliases": [],
+   "dblp": [
+    "239/4379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-swersky-dblpdfxjdib",
+   "name": "Kevin Swersky",
+   "aliases": [],
+   "dblp": [
+    "35/9381"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kewei-cheng-dblpbhfxbceh",
+   "name": "Kewei Cheng",
+   "aliases": [],
+   "dblp": [
+    "175/1247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kian-ahrabian-dblpcbbxghhe",
+   "name": "Kian Ahrabian",
+   "aliases": [],
+   "dblp": [
+    "211/6774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kimberly-stachenfeld-dblpbffxbiii",
+   "name": "Kimberly Stachenfeld",
+   "aliases": [],
+   "dblp": [
+    "155/1888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koustuv-sinha-dblpcbaxaija",
+   "name": "Koustuv Sinha",
+   "aliases": [],
+   "dblp": [
+    "210/0890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyle-cranmer-dblpcgxdcjc",
+   "name": "Kyle Cranmer",
+   "aliases": [],
+   "dblp": [
+    "26/3292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyuyong-shin-dblpaaxhedg",
+   "name": "Kyuyong Shin",
+   "aliases": [],
+   "dblp": [
+    "00/7436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lingxiao-zhao-dblpehxfgij",
+   "name": "Lingxiao Zhao",
+   "aliases": [],
+   "dblp": [
+    "47/5689"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lukas-faber-dblpcaixhcceyb",
+   "name": "Lukas Faber",
+   "aliases": [],
+   "dblp": [
+    "208/7224-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marin-vlastelica-dblpccgxjhch",
+   "name": "Marin Vlastelica",
+   "aliases": [],
+   "dblp": [
+    "226/9727"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marinka-zitnik-dblpfdxbbchh",
+   "name": "Marinka Zitnik",
+   "aliases": [],
+   "dblp": [
+    "53/11277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matteo-tiezzi-dblpccfxghdj",
+   "name": "Matteo Tiezzi",
+   "aliases": [],
+   "dblp": [
+    "225/6739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-m-bronstein-dblpahxcggi",
+   "name": "Michael M. Bronstein",
+   "aliases": [],
+   "dblp": [
+    "07/2668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-maser-dblpdeaxecjj",
+   "name": "Michael Maser",
+   "aliases": [],
+   "dblp": [
+    "340/4299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:milad-hashemi-dblpbchxjaeg",
+   "name": "Milad Hashemi",
+   "aliases": [],
+   "dblp": [
+    "127/9046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nils-kriege-dblpjhxibhi",
+   "name": "Nils Kriege",
+   "aliases": [],
+   "dblp": [
+    "97/8178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:omri-puny-dblpcghxfegf",
+   "name": "Omri Puny",
+   "aliases": [],
+   "dblp": [
+    "267/5465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paul-scherer-dblpcfbxddee",
+   "name": "Paul Scherer",
+   "aliases": [],
+   "dblp": [
+    "251/3344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peter-mernyei-dblpchaxaabe",
+   "name": "Péter Mernyei",
+   "aliases": [],
+   "dblp": [
+    "270/0014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rajat-koner-dblpbjjxfhfb",
+   "name": "Rajat Koner",
+   "aliases": [],
+   "dblp": [
+    "199/5751"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+   "name": "Raquel Urtasun",
+   "aliases": [],
+   "dblp": [
+    "u/RaquelUrtasun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:renjie-liao-dblpaixibiayb",
+   "name": "Renjie Liao",
+   "aliases": [],
+   "dblp": [
+    "08/8180-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roshni-iyer-dblpecdxhaeg",
+   "name": "Roshni Iyer",
+   "aliases": [],
+   "dblp": [
+    "423/7046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sambaran-bandyopadhyay-dblpidxbadba",
+   "name": "Sambaran Bandyopadhyay",
+   "aliases": [],
+   "dblp": [
+    "83/10310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shuangrui-ding-dblpcghxbhia",
+   "name": "Shuangrui Ding",
+   "aliases": [],
+   "dblp": [
+    "267/1780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:shyam-tailor",
+   "name": "Shyam Tailor",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefan-spalevic-dblpchaxjjci",
+   "name": "Stefan Spalević",
+   "aliases": [],
+   "dblp": [
+    "270/9928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefanie-jegelka-dblpdixhaad",
+   "name": "Stefanie Jegelka",
+   "aliases": [],
+   "dblp": [
+    "38/7003"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-kipf-dblpbigxicag",
+   "name": "Thomas Kipf",
+   "aliases": [],
+   "dblp": [
+    "186/8206"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tina-eliassi-rad-dblpextinaeliassirad",
+   "name": "Tina Eliassi-Rad",
+   "aliases": [],
+   "dblp": [
+    "e/TinaEliassiRad"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vasileios-karavias-dblpcgixfdda",
+   "name": "Vasileios Karavias",
+   "aliases": [],
+   "dblp": [
+    "268/5330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vignesh-ram-somnath-dblpcfbxdbcg",
+   "name": "Vignesh Ram Somnath",
+   "aliases": [],
+   "dblp": [
+    "251/3126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:will-hamilton",
+   "name": "Will Hamilton",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xavier-bresson-dblpjfxdhi",
+   "name": "Xavier Bresson",
+   "aliases": [],
+   "dblp": [
+    "95/378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yanqiao-zhu-dblpghxididyb",
+   "name": "Yanqiao Zhu",
+   "aliases": [],
+   "dblp": [
+    "67/8383-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yihe-dong-dblpccdxbche",
+   "name": "Yihe Dong",
+   "aliases": [],
+   "dblp": [
+    "223/1274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yizhou-sun-dblpdhxdigi",
+   "name": "Yizhou Sun",
+   "aliases": [],
+   "dblp": [
+    "37/3868"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yushan-liu",
+   "name": "Yushan Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhiwei-deng-dblpbgaxdfhi",
+   "name": "Zhiwei Deng",
+   "aliases": [],
+   "dblp": [
+    "160/3578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zongyi-li-dblpcajxjjig",
+   "name": "Zongyi Li",
+   "aliases": [],
+   "dblp": [
+    "209/9986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "grlplus2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "(#74 / Sess. 2) Relation-Dependent Sampling for Multi-Relational Link Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:veronika-thost-dblpbdcxdihe",
+     "as_printed": "Veronika Thost"
+    },
+    {
+     "id": "name:arthur-feeney-dblpcfexfdgg",
+     "as_printed": "Arthur Feeney"
+    },
+    {
+     "id": "name:rishabh-gupta-dblpidxgfff",
+     "as_printed": "Rishabh Gupta"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "(#70 / Sess. 2) Molecule Edit Graph Attention Network: Modeling Chemical Reactions as Sequences of Graph Edits",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mikolaj-sacha-dblpcgixffcd",
+     "as_printed": "Mikołaj Sacha"
+    },
+    {
+     "id": "name:mikolaj-blaz-dblpcgixffje",
+     "as_printed": "Mikołaj Błaż"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "grlplus2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:xavier-bresson-dblpjfxdhi",
+     "as_printed": "Xavier Bresson"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:thomas-kipf-dblpbigxicag",
+     "as_printed": "Thomas Kipf"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kyle-cranmer-dblpcgxdcjc",
+     "as_printed": "Kyle Cranmer"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:danai-koutra-dblpjbxjjih",
+     "as_printed": "Danai Koutra"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tina-eliassi-rad-dblpextinaeliassirad",
+     "as_printed": "Tina Eliassi-Rad"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:008",
+   "edition": 1,
+   "year": 2020,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:raquel-urtasun-dblpuxraquelurtasun",
+     "as_printed": "Raquel Urtasun"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:009",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Novel Applications: Wiki-CS: A Wikipedia-Based Benchmark for Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:peter-mernyei-dblpchaxaabe",
+     "as_printed": "Péter Mernyei"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:010",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Novel Applications: Graph Neural Networks for Massive MIMO Detection",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrea-scotti-dblpchaxciie",
+     "as_printed": "Andrea Scotti"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:011",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Novel Applications: Embedding a random graph via GNN: Extended mean-field inference theory and RL applications to NP-Hard multi-robot/machine scheduling",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hyunwook-kang-dblpcebxjgaj",
+     "as_printed": "Hyunwook Kang"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:012",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Update: PyTorch Geometric",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matthias-fey-dblpbiaxjbhe",
+     "as_printed": "Matthias Fey"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:013",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Update: Deep Graph Library",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:george-karypis-dblpkxgeorgekarypis",
+     "as_printed": "George Karypis"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:014",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Update: Open Graph Benchmark",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jure-leskovec-dblplxjureleskovec",
+     "as_printed": "Jure Leskovec"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:015",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Original Research: Get Rid of Suspended Animation: Deep Diffusive Neural Network for Graph Representation Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jiawei-zhang",
+     "as_printed": "Jiawei Zhang"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:016",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Original Research: Learning Graph Models for Template-Free Retrosynthesis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vignesh-ram-somnath-dblpcfbxdbcg",
+     "as_printed": "Vignesh Ram Somnath"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:017",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Original Research: Frequent Subgraph Mining by Walking in Order Embedding Space",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rex-ying-dblpbhdxfcic",
+     "as_printed": "Rex Ying"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:018",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "COVID-19 Applications: Navigating the Dynamics of Financial Embeddings over Time",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:antonia-gogoglou-dblpbgixdedg",
+     "as_printed": "Antonia Gogoglou"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:019",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "COVID-19 Applications: Integrating Logical Rules Into Neural Multi-Hop Reasoning for Drug Repurposing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yushan-liu",
+     "as_printed": "Yushan Liu"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:020",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "COVID-19 Applications: Gaining insight into SARS-CoV-2 infection and COVID-19 severity using self-supervised edge features and Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:arijit-sehanobish-dblpcejxfdcc",
+     "as_printed": "Arijit Sehanobish"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:021",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#2 / Sess. 1) When Spectral Domain Meets Spatial Domain in Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:muhammet-balcilar-dblpbdaxaibi",
+     "as_printed": "Muhammet Balcilar"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:022",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#3 / Sess. 2) Spectral-designed Depthwise Separable Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:muhammet-balcilar-dblpbdaxaibi",
+     "as_printed": "Muhammet Balcilar"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:023",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#8 / Sess. 2) Practical Adversarial Attacks on Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shuangrui-ding-dblpcghxbhia",
+     "as_printed": "Shuangrui Ding"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:024",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#9 / Sess. 1) Graph Neural Networks in TensorFlow and Keras with Spektral",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniele-grattarola-dblpccaxfhba",
+     "as_printed": "Daniele Grattarola"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:025",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#10 / Sess. 2) Multi-Graph Neural Operator for Parametric Partial Differential Equations",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zongyi-li-dblpcajxjjig",
+     "as_printed": "Zongyi Li"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:026",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#12 / Sess. 1) Deep Graph Contrastive Representation Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yanqiao-zhu-dblpghxididyb",
+     "as_printed": "Yanqiao Zhu"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:027",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#15 / Sess. 2) Learning Distributed Representations of Graphs with Geo2DR",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:paul-scherer-dblpcfbxddee",
+     "as_printed": "Paul Scherer"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:028",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#18 / Sess. 1) Hierarchical Protein Function Prediction with Tail-GNNs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stefan-spalevic-dblpchaxjjci",
+     "as_printed": "Stefan Spalević"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:029",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#19 / Sess. 1) Neural Bipartite Matching",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:dobrik-georgiev-dblpcggxbege",
+     "as_printed": "Dobrik Georgiev"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:030",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#20 / Sess. 1) Principal Neighbourhood Aggregation for Graph Nets",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:gabriele-corso-dblpcgcxgejj",
+     "as_printed": "Gabriele Corso"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:031",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#21 / Sess. 2) Graph Neural Networks for the Prediction of Substrate-Specific Organic Reaction Conditions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-maser-dblpdeaxecjj",
+     "as_printed": "Michael Maser"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:032",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#23 / Sess. 2) A Note on Over-Smoothing for Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chen-cai-dblpicxdabg",
+     "as_printed": "Chen Cai"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:033",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#24 / Sess. 2) Degree-Quant: Quantization-Aware Training for Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:shyam-tailor",
+     "as_printed": "Shyam Tailor"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:034",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#26 / Sess. 2) Message Passing Query Embedding",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-daza-dblpcfixaheg",
+     "as_printed": "Daniel Daza"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:035",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#27 / Sess. 2) Learning Graph Structure with A Finite-State Automaton Layer",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:daniel-d-johnson-dblpbcaxjigiyb",
+     "as_printed": "Daniel D Johnson"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:036",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#28 / Sess. 1) Contrastive Graph Neural Network Explanation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lukas-faber-dblpcaixhcceyb",
+     "as_printed": "Lukas Faber"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:037",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#29 / Sess. 2) Few-shot link prediction via graph neural networks for Covid-19 drug-repurposing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:da-zheng-dblpbbgxhfhhye",
+     "as_printed": "Da Zheng"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:038",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#31 / Sess. 2) Generalized Multi-Relational Graph Convolution Network",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:donghan-yu-dblpcaexabag",
+     "as_printed": "Donghan Yu"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:039",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#101 / Sess. 1) Graph neural induction of value iteration",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andreea-deac-dblpcccxdccb",
+     "as_printed": "Andreea-Ioana Deac"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:040",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#34 / Sess. 1) Set2Graph: Learning Graphs From Sets",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:hadar-serviansky-dblpcdgxficc",
+     "as_printed": "Hadar Serviansky"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:041",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#36 / Sess. 1) A Graph VAE and Graph Transformer Approach to Generating Molecular Graphs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:joshua-mitton-dblpcijxhfha",
+     "as_printed": "Joshua Mitton"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:042",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#99 / Sess. 2) GraphNets with Spectral Message Passing",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kimberly-stachenfeld-dblpbffxbiii",
+     "as_printed": "Kimberly Stachenfeld"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:043",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#37 / Sess. 1) Geometric Matrix Completion: A Functional View",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:abhishek-sharma-dblpfcxejbhyb",
+     "as_printed": "Abhishek Sharma"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:044",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#97 / Sess. 1) Clustered Dynamic Graph CNN for Biometric 3D Hand Shape Recognition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jan-svoboda-dblpbcbxhdgh",
+     "as_printed": "Jan Svoboda"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:045",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#39 / Sess. 1) Hierarchically Attentive Graph Pooling with Subgraph Attention",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:sambaran-bandyopadhyay-dblpidxbadba",
+     "as_printed": "Sambaran Bandyopadhyay"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:046",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#96 / Sess. 1) Active Learning on Graphs via Meta Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kaushalya-madhawa-dblpcbixghfe",
+     "as_printed": "Kaushalya Madhawa"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:047",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#40 / Sess. 2) HNHN: Hypergraph Networks with Hyperedge Neurons",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yihe-dong-dblpccdxbche",
+     "as_printed": "Yihe Dong"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:048",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#95 / Sess. 2) Graphein - a Python Library for Geometric Deep Learning and Network Analysis on Protein Structures",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:arian-jamasb-dblpcjgxcacb",
+     "as_printed": "Arian Jamasb"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:049",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#43 / Sess. 2) Uncovering the Folding Landscape of RNA Secondary Structure with Deep Graph Embeddings",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:egbert-castro-dblpcghxfgjh",
+     "as_printed": "Egbert Castro"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:050",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#94 / Sess. 2) Are Hyperbolic Representations in Graphs Created Equal?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:maxim-kochurov-dblpdfhxiadc",
+     "as_printed": "Maxim Kochurov"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:051",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#45 / Sess. 1) Hierarchical Inter-Message Passing for Learning on Molecular Graphs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matthias-fey-dblpbiaxjbhe",
+     "as_printed": "Matthias Fey"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:052",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#93 / Sess. 1) Geoopt: Riemannian Optimization in PyTorch",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:maxim-kochurov-dblpdfhxiadc",
+     "as_printed": "Maxim Kochurov"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:053",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#46 / Sess. 2) Discrete Planning with End-to-end Trained Neuro-algorithmic Policies",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marin-vlastelica-dblpccgxjhch",
+     "as_printed": "Marin Vlastelica"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:054",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#92 / Sess. 1) From Graph Low-Rank Global Attention to 2-FWL Approximation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:omri-puny-dblpcghxfegf",
+     "as_printed": "Omri Puny"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:055",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#90 / Sess. 1) Pointer Graph Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:petar-velickovic-dblpbiexehig",
+     "as_printed": "Petar Veličković"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:056",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#50 / Sess. 1) Graph Convolutional Gaussian Processes for Link Prediction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:felix-opolka",
+     "as_printed": "Felix Opolka"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:057",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#89 / Sess. 1) Graphs, Entities, and Step Mixture",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kyuyong-shin-dblpaaxhedg",
+     "as_printed": "Kyuyong Shin"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:058",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#51 / Sess. 1) Deep Lagrangian Propagation in Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matteo-tiezzi-dblpccfxghdj",
+     "as_printed": "Matteo Tiezzi"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:059",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#87 / Sess. 2) Bi-Level Attention Neural Architectures for Relational Data",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:roshni-iyer-dblpecdxhaeg",
+     "as_printed": "Roshni Iyer"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:060",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#53 / Sess. 1) Scene Graph Reasoning for Visual Question Answering",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:rajat-koner-dblpbjjxfhfb",
+     "as_printed": "Rajat Koner"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:061",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#86 / Sess. 2) Graph Generation with Energy-Based Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jenny-liu-dblpbjxdgje",
+     "as_printed": "Jenny Liu"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:062",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#54 / Sess. 2) SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:fabian-fuchs-dblpbccxabhf",
+     "as_printed": "Fabian Fuchs"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:063",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#84 / Sess. 2) UniKER: A Unified Framework for Combining Embedding and Horn Rules for Knowledge Graph Inference",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kewei-cheng-dblpbhfxbceh",
+     "as_printed": "Kewei Cheng"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:064",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#83 / Sess. 2) Connecting Graph Convolutional Networks and Graph-Regularized PCA",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lingxiao-zhao-dblpehxfgij",
+     "as_printed": "Lingxiao Zhao"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:065",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#55 / Sess. 1) Uncertainty in Neural Relational Inference Trajectory Reconstruction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vasileios-karavias-dblpcgixfdda",
+     "as_printed": "Vasileios Karavias"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:066",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#82 / Sess. 2) Scattering GCN: Overcoming Oversmoothness in Graph Convolutional Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:frederik-wenkel-dblpcgbxdhbf",
+     "as_printed": "Frederik Wenkel"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:067",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#58 / Sess. 1) Temporal Graph Networks for Deep Learning on Dynamic Graphs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:emanuele-rossi-dblpddxihbhyb",
+     "as_printed": "Emanuele Rossi"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:068",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#80 / Sess. 2) Weisfeiler and Leman go sparse: Towards scalable higher-order graph embeddings",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:christopher-morris-dblpbfgxhdad",
+     "as_printed": "Christopher Morris"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:069",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#62 / Sess. 2) Relate and Predict: Structure-Aware Prediction with Jointly Optimized Neural Dependency Graph",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:arshdeep-sekhon-dblpbjjxcdid",
+     "as_printed": "Arshdeep Sekhon"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:070",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#79 / Sess. 1) TUDataset: A collection of benchmark datasets for learning with graphs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:nils-kriege-dblpjhxibhi",
+     "as_printed": "Nils Kriege"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:071",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#63 / Sess. 2) Stay Positive: Knowledge Graph Embedding Without Negative Sampling",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ainaz-hajimoradlou-dblpcfexbccd",
+     "as_printed": "Ainaz Hajimoradlou"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:072",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#77 / Sess. 1) SIGN: Scalable Inception Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:fabrizio-frasca-dblpccixbiea",
+     "as_printed": "Fabrizio Frasca"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:073",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#76 / Sess. 1) Graph Clustering with Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anton-tsitsulin-dblpcbhxbggi",
+     "as_printed": "Anton Tsitsulin"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:074",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#64 / Sess. 1) Differentiable Graph Module (DGM) for Graph Convolutional Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:anees-kazi-dblpbihxeecg",
+     "as_printed": "Anees Kazi"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:075",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#75 / Sess. 1) Improving Graph Neural Network Expressivity via Subgraph Isomorphism Counting",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:georgios-bouritsas",
+     "as_printed": "Georgios Bouritsas"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:076",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#65 / Sess. 2) Software Engineering Event Modeling using Relative Time in Temporal Knowledge Graphs",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kian-ahrabian-dblpcbbxghhe",
+     "as_printed": "Kian Ahrabian"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:077",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#66 / Sess. 2) Bi-Level Graph Neural Networks for Drug-Drug Interaction Prediction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ken-gu-dblpcdjxedhj",
+     "as_printed": "Ken Gu"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:078",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#67 / Sess. 2) Continuous Graph Flow",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:zhiwei-deng-dblpbgaxdfhi",
+     "as_printed": "Zhiwei Deng"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:079",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#73 / Sess. 2) Evaluating Logical Generalization in Graph Neural Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:koustuv-sinha-dblpcbaxaija",
+     "as_printed": "Koustuv Sinha"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:080",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "(#71 / Sess. 1) Population Graph GNNs for Brain Age Prediction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kamile-stankeviciute-dblpdbjxeigi",
+     "as_printed": "Kamile Stankeviciute"
+    }
+   ]
+  },
+  {
+   "id": "grlplus2020:081",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "grlplus2020:082",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:petar-velickovic-dblpbiexehig",
+     "as_printed": "Petar Veličković",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-m-bronstein-dblpahxcggi",
+     "as_printed": "Michael M. Bronstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andreea-deac-dblpcccxdccb",
+     "as_printed": "Andreea Deac",
+     "role": "organizer"
+    },
+    {
+     "id": "name:will-hamilton",
+     "as_printed": "Will Hamilton",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jessica-hamrick-dblpbffxbiif",
+     "as_printed": "Jessica Hamrick",
+     "role": "organizer"
+    },
+    {
+     "id": "name:milad-hashemi-dblpbchxjaeg",
+     "as_printed": "Milad Hashemi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefanie-jegelka-dblpdixhaad",
+     "as_printed": "Stefanie Jegelka",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jure-leskovec-dblplxjureleskovec",
+     "as_printed": "Jure Leskovec",
+     "role": "organizer"
+    },
+    {
+     "id": "name:renjie-liao-dblpaixibiayb",
+     "as_printed": "Renjie Liao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:federico-monti-dblpbhaxaaac",
+     "as_printed": "Federico Monti",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yizhou-sun-dblpdhxdigi",
+     "as_printed": "Yizhou Sun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kevin-swersky-dblpdfxjdib",
+     "as_printed": "Kevin Swersky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rex-ying-dblpbhdxfcic",
+     "as_printed": "Rex Ying",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marinka-zitnik-dblpfdxbbchh",
+     "as_printed": "Marinka Zitnik",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

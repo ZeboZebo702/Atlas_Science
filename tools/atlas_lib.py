@@ -10,6 +10,7 @@ Words used here:
   "Robert K. Brayton") and the file data/people.yaml holds our own checked
   decisions on top of that.
 """
+import functools
 import json
 import os
 import pathlib
@@ -85,6 +86,7 @@ def config():
     return cfg
 
 
+@functools.lru_cache(maxsize=None)        # the same names come again and again
 def fold(text):
     """Lower case, no accents, only letters and spaces: 'Fišer' -> 'fiser', 'J.-H.' -> 'j h'."""
     text = unicodedata.normalize("NFKD", text)

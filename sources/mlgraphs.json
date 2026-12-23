@@ -1,0 +1,1055 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mlgraphs",
+  "short": "MLG",
+  "name": "International Workshop on Mining and Learning with Graphs",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/mlgraphs/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2008,
+   "dates": "July 5-9, 2008",
+   "place": "Helsinki, Finland",
+   "web": "https://research.ics.aalto.fi/events/MLG08/programme.html",
+   "programme": true,
+   "host": "icml"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:arthur-gretton-dblpfgxcfhe",
+   "name": "Arthur Gretton",
+   "aliases": [],
+   "dblp": [
+    "56/2574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hans-peter-kriegel-dblpkxhanspeterkriegel",
+   "name": "Hans-Peter Kriegel",
+   "aliases": [],
+   "dblp": [
+    "k/HansPeterKriegel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karsten-m-borgwardt-dblpbbxdhdd",
+   "name": "Karsten M. Borgwardt",
+   "aliases": [],
+   "dblp": [
+    "11/3733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-smola-dblpsxalexanderjsmola",
+   "name": "Alex Smola",
+   "aliases": [],
+   "dblp": [
+    "s/AlexanderJSmola"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angelika-kimmig-dblpbhxdiib",
+   "name": "Angelika Kimmig",
+   "aliases": [],
+   "dblp": [
+    "17/3881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aram-galstyan-dblpbgxdebb",
+   "name": "Aram Galstyan",
+   "aliases": [],
+   "dblp": [
+    "16/3411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernd-gutmann-dblphexdbhi",
+   "name": "Bernd Gutmann",
+   "aliases": [],
+   "dblp": [
+    "74/3178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-h-wiggins-dblpdjxcdba",
+   "name": "Chris H. Wiggins",
+   "aliases": [],
+   "dblp": [
+    "39/2310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-hubler-dblpbfxdcjg",
+   "name": "Christian Hübler",
+   "aliases": [],
+   "dblp": [
+    "15/3296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dell-zhang-dblpzxdellzhang",
+   "name": "Dell Zhang",
+   "aliases": [],
+   "dblp": [
+    "z/DellZhang"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitri-p-bertsekas-dblpbxdimitripbertsekas",
+   "name": "Dimitri P. Bertsekas",
+   "aliases": [],
+   "dblp": [
+    "b/DimitriPBertsekas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dries-van-dyck-dblpvxdriesvandyck",
+   "name": "Dries Van Dyck",
+   "aliases": [],
+   "dblp": [
+    "v/DriesVanDyck"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fan-chung-dblpcxfrkchung",
+   "name": "Fan Chung",
+   "aliases": [],
+   "dblp": [
+    "c/FRKChung"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-eichinger-dblpfexbjeh",
+   "name": "Frank Eichinger",
+   "aliases": [],
+   "dblp": [
+    "54/1947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannu-toivonen-dblptxhannutoivonen",
+   "name": "Hannu Toivonen",
+   "aliases": [],
+   "dblp": [
+    "t/HannuToivonen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hendrik-blockeel-dblpgjxgbdg",
+   "name": "Hendrik Blockeel",
+   "aliases": [],
+   "dblp": [
+    "69/6136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-cheng-dblpifxfgdhyb",
+   "name": "Hong Cheng",
+   "aliases": [],
+   "dblp": [
+    "85/5637-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huizhen-yu-dblpehxdbea",
+   "name": "Huizhen Yu",
+   "aliases": [],
+   "dblp": [
+    "47/3140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jake-m-hofman-dblpgdxfigf",
+   "name": "Jake M. Hofman",
+   "aliases": [],
+   "dblp": [
+    "63/5865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-ramon-dblpdixjaa",
+   "name": "Jan Ramon",
+   "aliases": [],
+   "dblp": [
+    "38/900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janne-aukia-dblpicxjhd",
+   "name": "Janne Aukia",
+   "aliases": [],
+   "dblp": [
+    "82/973"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janne-sinkkonen-dblpcbxcjba",
+   "name": "Janne Sinkkonen",
+   "aliases": [],
+   "dblp": [
+    "21/2910"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jari-saramaki-dblpafxgbif",
+   "name": "Jari Saramäki",
+   "aliases": [],
+   "dblp": [
+    "05/6185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiawei-han-dblphxjiaweihan",
+   "name": "Jiawei Han",
+   "aliases": [],
+   "dblp": [
+    "h/JiaweiHan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johan-a-k-suykens-dblpgbxdcce",
+   "name": "Johan A. K. Suykens",
+   "aliases": [],
+   "dblp": [
+    "61/3224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juho-rousu-dblprxjuhorousu",
+   "name": "Juho Rousu",
+   "aliases": [],
+   "dblp": [
+    "r/JuhoRousu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jukka-pekka-onnela-dblpbbxfdjc",
+   "name": "Jukka-Pekka Onnela",
+   "aliases": [],
+   "dblp": [
+    "11/5392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerome-callut-dblphbxcgbc",
+   "name": "Jérôme Callut",
+   "aliases": [],
+   "dblp": [
+    "71/2612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-francoisse-dblpfjxfjfb",
+   "name": "Kevin Françoisse",
+   "aliases": [],
+   "dblp": [
+    "59/5951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klemens-bohm-dblpbxkbohm",
+   "name": "Klemens Böhm",
+   "aliases": [],
+   "dblp": [
+    "b/KBohm"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristiaan-pelckmans-dblpfgxcfbb",
+   "name": "Kristiaan Pelckmans",
+   "aliases": [],
+   "dblp": [
+    "56/2511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristian-kersting-dblpeaxdhjd",
+   "name": "Kristian Kersting",
+   "aliases": [],
+   "dblp": [
+    "40/3793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:le-song-dblpjexdeib",
+   "name": "Le Song",
+   "aliases": [],
+   "dblp": [
+    "94/3481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luc-de-raedt-dblprxlucderaedt",
+   "name": "Luc De Raedt",
+   "aliases": [],
+   "dblp": [
+    "r/LucDeRaedt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-lippi-dblpibxbdhg",
+   "name": "Marco Lippi",
+   "aliases": [],
+   "dblp": [
+    "81/1376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-saerens-dblpjhxfeh",
+   "name": "Marco Saerens",
+   "aliases": [],
+   "dblp": [
+    "97/547"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marisa-thoma-dblpfaxhaeh",
+   "name": "Marisa Thoma",
+   "aliases": [],
+   "dblp": [
+    "50/7047"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-b-blaschko-dblpbcxfcdd",
+   "name": "Matthew B. Blaschko",
+   "aliases": [],
+   "dblp": [
+    "12/5233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-huber-dblpfjxbcgj",
+   "name": "Matthias Huber",
+   "aliases": [],
+   "dblp": [
+    "59/1269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-mahdian-dblpcdxbhjj",
+   "name": "Mohammad Mahdian",
+   "aliases": [],
+   "dblp": [
+    "23/1799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paolo-frasconi-dblphdxdc",
+   "name": "Paolo Frasconi",
+   "aliases": [],
+   "dblp": [
+    "73/32"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-r-cohen-dblpfjxiea",
+   "name": "Paul R. Cohen",
+   "aliases": [],
+   "dblp": [
+    "59/840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-s-yu-dblpyxphilipsyu",
+   "name": "Philip S. Yu",
+   "aliases": [],
+   "dblp": [
+    "y/PhilipSYu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-dupont-dblpgdxcead",
+   "name": "Pierre Dupont",
+   "aliases": [],
+   "dblp": [
+    "63/2403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-mao-dblpafxchc",
+   "name": "Robert Mao",
+   "aliases": [],
+   "dblp": [
+    "05/272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-kaski-dblpgexficg",
+   "name": "Samuel Kaski",
+   "aliases": [],
+   "dblp": [
+    "64/5826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siegfried-nijssen-dblphbxhaj",
+   "name": "Siegfried Nijssen",
+   "aliases": [],
+   "dblp": [
+    "71/709"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thorsten-joachims-dblpjxthorstenjoachims",
+   "name": "Thorsten Joachims",
+   "aliases": [],
+   "dblp": [
+    "j/ThorstenJoachims"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toon-calders-dblpcxtooncalders",
+   "name": "Toon Calders",
+   "aliases": [],
+   "dblp": [
+    "c/ToonCalders"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xifeng-yan-dblpyxxifengyan",
+   "name": "Xifeng Yan",
+   "aliases": [],
+   "dblp": [
+    "y/XifengYan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zoubin-ghahramani-dblpgxzoubinghahramani",
+   "name": "Zoubin Ghahramani",
+   "aliases": [],
+   "dblp": [
+    "g/ZoubinGhahramani"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mlgraphs2008:000",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A Hilbert-Schmidt Dependence Maximization Approach to Unsupervised Structure Discovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-b-blaschko-dblpbcxfcdd",
+     "as_printed": "Matthew B. Blaschko"
+    },
+    {
+     "id": "name:arthur-gretton-dblpfgxcfhe",
+     "as_printed": "Arthur Gretton"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:001",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Min, Max and PTIME Anti-Monotonic Overlap Graph Measures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:toon-calders-dblpcxtooncalders",
+     "as_printed": "Toon Calders"
+    },
+    {
+     "id": "name:jan-ramon-dblpdixjaa",
+     "as_printed": "Jan Ramon"
+    },
+    {
+     "id": "name:dries-van-dyck-dblpvxdriesvandyck",
+     "as_printed": "Dries Van Dyck"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:002",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Markov Logic Improves Protein β-Partners Prediction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-lippi-dblpibxbdhg",
+     "as_printed": "Marco Lippi"
+    },
+    {
+     "id": "name:paolo-frasconi-dblphdxdc",
+     "as_printed": "Paolo Frasconi"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:003",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Infinite mixtures for multi-relational categorical data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:janne-sinkkonen-dblpcbxcjba",
+     "as_printed": "Janne Sinkkonen"
+    },
+    {
+     "id": "name:janne-aukia-dblpicxjhd",
+     "as_printed": "Janne Aukia"
+    },
+    {
+     "id": "name:samuel-kaski-dblpgexficg",
+     "as_printed": "Samuel Kaski"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:004",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "An Online Algorithm for Learning a Labeling of a Graph",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kristiaan-pelckmans-dblpfgxcfbb",
+     "as_printed": "Kristiaan Pelckmans"
+    },
+    {
+     "id": "name:johan-a-k-suykens-dblpgbxdcce",
+     "as_printed": "Johan A. K. Suykens"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:005",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Invited speaker: Biomine search engine for probabilistic graphs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hannu-toivonen-dblptxhannutoivonen",
+     "as_printed": "Hannu Toivonen"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:006",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Parameter Learning in Probabilistic Databases: A Least Squares Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernd-gutmann-dblphexdbhi",
+     "as_printed": "Bernd Gutmann"
+    },
+    {
+     "id": "name:angelika-kimmig-dblpbhxdiib",
+     "as_printed": "Angelika Kimmig"
+    },
+    {
+     "id": "name:luc-de-raedt-dblprxlucderaedt",
+     "as_printed": "Luc De Raedt"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:007",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Classification in Graphs using Discriminative Random Walks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jerome-callut-dblphbxcgbc",
+     "as_printed": "Jérôme Callut"
+    },
+    {
+     "id": "name:kevin-francoisse-dblpfjxfjfb",
+     "as_printed": "Kevin Françoisse"
+    },
+    {
+     "id": "name:marco-saerens-dblpjhxfeh",
+     "as_printed": "Marco Saerens"
+    },
+    {
+     "id": "name:pierre-dupont-dblpgdxcead",
+     "as_printed": "Pierre Dupont"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:008",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Inferring the structure and scale of modular networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jake-m-hofman-dblpgdxfigf",
+     "as_printed": "Jake M. Hofman"
+    },
+    {
+     "id": "name:chris-h-wiggins-dblpdjxcdba",
+     "as_printed": "Chris H. Wiggins"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:009",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Representative Subgraph Sampling using Markov Chain Monte Carlo Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-hubler-dblpbfxdcjg",
+     "as_printed": "Christian Hübler"
+    },
+    {
+     "id": "name:karsten-m-borgwardt-dblpbbxdhdd",
+     "as_printed": "Karsten M. Borgwardt"
+    },
+    {
+     "id": "name:hans-peter-kriegel-dblpkxhanspeterkriegel",
+     "as_printed": "Hans-Peter Kriegel"
+    },
+    {
+     "id": "name:zoubin-ghahramani-dblpgxzoubinghahramani",
+     "as_printed": "Zoubin Ghahramani"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:010",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A New Kernel for Classification of Networked Entities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dell-zhang-dblpzxdellzhang",
+     "as_printed": "Dell Zhang"
+    },
+    {
+     "id": "name:robert-mao-dblpafxchc",
+     "as_printed": "Robert Mao"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:011",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Combining near-optimal feature selection with gSpan",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karsten-m-borgwardt-dblpbbxdhdd",
+     "as_printed": "Karsten M. Borgwardt"
+    },
+    {
+     "id": "name:xifeng-yan-dblpyxxifengyan",
+     "as_printed": "Xifeng Yan"
+    },
+    {
+     "id": "name:marisa-thoma-dblpfaxhaeh",
+     "as_printed": "Marisa Thoma"
+    },
+    {
+     "id": "name:hong-cheng-dblpifxfgdhyb",
+     "as_printed": "Hong Cheng"
+    },
+    {
+     "id": "name:arthur-gretton-dblpfgxcfhe",
+     "as_printed": "Arthur Gretton"
+    },
+    {
+     "id": "name:le-song-dblpjexdeib",
+     "as_printed": "Le Song"
+    },
+    {
+     "id": "name:alex-smola-dblpsxalexanderjsmola",
+     "as_printed": "Alex Smola"
+    },
+    {
+     "id": "name:jiawei-han-dblphxjiaweihan",
+     "as_printed": "Jiawei Han"
+    },
+    {
+     "id": "name:philip-s-yu-dblpyxphilipsyu",
+     "as_printed": "Philip S. Yu"
+    },
+    {
+     "id": "name:hans-peter-kriegel-dblpkxhanspeterkriegel",
+     "as_printed": "Hans-Peter Kriegel"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:012",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Invited speaker: Four graph partitioning algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fan-chung-dblpcxfrkchung",
+     "as_printed": "Fan Chung"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:013",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Invited speaker: Structured Output Prediction with Structural SVMs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thorsten-joachims-dblpjxthorstenjoachims",
+     "as_printed": "Thorsten Joachims"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:014",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Structure and tie strengths in a mobile communication network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jari-saramaki-dblpafxgbif",
+     "as_printed": "Jari Saramäki"
+    },
+    {
+     "id": "name:jukka-pekka-onnela-dblpbbxfdjc",
+     "as_printed": "Jukka-Pekka Onnela"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:015",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Comparing Diffusion Models for Graph-Based Semi-Supervised Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aram-galstyan-dblpbgxdebb",
+     "as_printed": "Aram Galstyan"
+    },
+    {
+     "id": "name:paul-r-cohen-dblpfjxiea",
+     "as_printed": "Paul R. Cohen"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:016",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Efficient Discriminative Training Method for Structured Predictions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:huizhen-yu-dblpehxdbea",
+     "as_printed": "Huizhen Yu"
+    },
+    {
+     "id": "name:dimitri-p-bertsekas-dblpbxdimitripbertsekas",
+     "as_printed": "Dimitri P. Bertsekas"
+    },
+    {
+     "id": "name:juho-rousu-dblprxjuhorousu",
+     "as_printed": "Juho Rousu"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:017",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Improved Software Fault Detection with Graph Mining",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frank-eichinger-dblpfexbjeh",
+     "as_printed": "Frank Eichinger"
+    },
+    {
+     "id": "name:klemens-bohm-dblpbxkbohm",
+     "as_printed": "Klemens Böhm"
+    },
+    {
+     "id": "name:matthias-huber-dblpfjxbcgj",
+     "as_printed": "Matthias Huber"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:018",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Induction of Node Label Controlled Graph Grammar Rules",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hendrik-blockeel-dblpgjxgbdg",
+     "as_printed": "Hendrik Blockeel"
+    },
+    {
+     "id": "name:siegfried-nijssen-dblphbxhaj",
+     "as_printed": "Siegfried Nijssen"
+    }
+   ]
+  },
+  {
+   "id": "mlgraphs2008:019",
+   "edition": 1,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Invited speaker: Influence and Correlation in Social Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammad-mahdian-dblpcdxbhjj",
+     "as_printed": "Mohammad Mahdian"
+    }
+   ]
+  }
+ ]
+}

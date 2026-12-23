@@ -43,8 +43,8 @@ import zlib
 import numpy as np
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
-from build_atlas import OTHER_WORK, Union, given_compatible, has_initial, layout, pair_ok, short_given, stamp_page
-from together import (FINE, GAP as BETWEEN, IN_MIN, arrange, components, core_shape, edge, free_shape, holds, off_edge, oval,
+from build_atlas import OTHER_WORK, PAIR, Union, given_compatible, has_initial, layout, short_given, stamp_page
+from together import (GAP as BETWEEN, IN_MIN, arrange, components, core_shape, edge, free_shape, holds, off_edge, outline, oval, overlap,
                       part_inside, petals, spread, stretched)
 
 
@@ -450,13 +450,16 @@ def seat_workshops(h, placed, hosts, stay, seated, nudge=False):
             (top_gap is None or all(off_edge(o, x, y) >= r + top_gap if o["c"] in ovals else
                                     math.hypot(x - o["x"], y - o["y"]) >= r + o["r"] + top_gap for o in tops))
     ovals = {o["c"] for o in tops if "own" in o}
+    # the conferences that overlap h in a belt of common workshops (see together.py): the others stay out of the belt
+    belt = [o for o in tops if "own" in o and math.hypot(o["x"] - g["x"], o["y"] - g["y"]) < o["r"] + g["r"] and overlap(g, o)]
 
     def put(w, x, y):
         out[w] = (round(x, 1), round(y, 1))
         done.append((*out[w], placed[w]["r"]))
     for w in mine:
         if w in stay and (partly(w) or not nudge) and free(*stay[w], placed[w]["r"], 20, 20 if partly(w) else None) and \
-                (partly(w) or off_edge(g, *stay[w]) <= 5 - placed[w]["r"]):
+                (partly(w) or off_edge(g, *stay[w]) <= 5 - placed[w]["r"]
+                 and all(off_edge(o, *stay[w]) >= placed[w]["r"] - 5 for o in belt)):
             put(w, *stay[w])
     # points along the edge, with the direction straight out
     turn, wide, egg = math.radians(g["core"][0]), g["core"][1], g["core"][2]
@@ -491,7 +494,7 @@ def seat_workshops(h, placed, hosts, stay, seated, nudge=False):
         # the middle for the people of h: as big as in their own layout, a little less when there is no room
         full = math.sqrt(OVAL * g["own"] ** 2 / (g["r"] ** 2 * wide))
         for f in (1.0, 0.94, 0.88, 0.82, 0.76):
-            found = spread(g, rest, done, min(MIDDLE, full) * f, begin=stay if nudge else None)
+            found = spread(g, rest, done, min(MIDDLE, full) * f, begin=stay if nudge else None, others=belt)
             if found:
                 return {**out, **found}
         return None
@@ -873,7 +876,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         if c in petal:
             core[c], size[c] = placed[c]["core"], placed[c]["r"]
     shops = {w: {"r": placed[w]["r"], "x": seated[w][0], "y": seated[w][1]} for w in common}
-    poor = {w: min(part_inside({**placed[h], "shape": list(oval(core[h]))}, shops[w]) for h in hs) for w, hs in common.items()}
+    poor = {w: min(part_inside({**placed[h], "shape": list(outline(core[h]))}, shops[w]) for h in hs) for w, hs in common.items()}
     if any(p < IN_MIN for p in poor.values()):
         print("WARNING: no good places for these workshops held with several conferences:",
               ", ".join(f"{ids[w]} ({p:.2f} inside)" for w, p in poor.items() if p < IN_MIN))
@@ -896,7 +899,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             placed[c]["turn"] = round(math.degrees(math.atan2(b["y"] - a["y"], b["x"] - a["x"])) % 360, 1)
             placed[c]["shape"] = [round(float(v), 3) for v in oval([placed[c]["turn"], *core[c][1:]])]
         elif c in petal:
-            placed[c]["turn"], placed[c]["shape"] = core[c][0], [round(float(v), 3) for v in oval(core[c], FINE)]
+            placed[c]["turn"], placed[c]["shape"] = core[c][0], [round(float(v), 3) for v in outline(core[c])]
         else:
             placed[c]["shape"], placed[c]["turn"] = stretched(
                 core[c], placed[c], [placed[w] for w in lies_in if c in lies_in[w]], free_form.get(c))
@@ -988,6 +991,12 @@ def squeeze_hosts(pos, home, galaxies):
                         dx, dy = w["x"] + (w["r"] + 40) * math.cos(a) - g["x"], w["y"] + (w["r"] + 40) * math.sin(a) - g["y"]
                         d = math.hypot(dx, dy) or 1.0
                         free = min(free, d / edge(g, dx / d, dy / d))
+            for o in galaxies:          # nobody stands in a belt where another conference overlaps this one
+                if o is not g and "own" in o and "in" not in o and math.hypot(o["x"] - g["x"], o["y"] - g["y"]) < o["r"] + g["r"]:
+                    for x, y in overlap(g, o):
+                        dx, dy = x - g["x"], y - g["y"]
+                        d = math.hypot(dx, dy) or 1.0
+                        free = min(free, 0.98 * d / edge(g, dx / d, dy / d))
             middle[g["c"]] = k = free
         for p, z in spot.items():
             d = abs(z) or 1.0
@@ -1630,22 +1639,44 @@ def join_people(confs, decisions):
     for n in nodes:
         given, sur = name_parts(info[n]["name"])
         by_sur[sur].append((n, given))
+    pair = {n: bool(PAIR.search(info[n]["name"])) for n in nodes}      # "H-Y Wang" (see pair_ok)
     for sur, lst in by_sur.items():
-        cand = {}
         # two given names can only fit when they start with the same letter (or one is missing), so a person is
-        # compared with the people of that letter, not with all thousands called Wang; the order stays that of lst
+        # compared with the people of that letter, not with all thousands called Wang; the order stays that of lst.
+        # Two people called "Wei" fit the same others, so that is worked out once for every given name
         at = {n: uf.find(n) for n, _ in lst}
+        given = dict(lst)
         same = {x: [(m, g2) for m, g2 in lst if not g2 or g2[0][:1] == x] for x in {g[0][:1] for _, g in lst if g}}
+        fits = {}
+
+        def cand(n):
+            """The people of other conferences who may be n, one after another."""
+            g = given[n]
+            if tuple(g) not in fits:
+                ok = {}
+                for _, g2 in same[g[0][:1]] if g else lst:
+                    if tuple(g2) not in ok:
+                        ok[tuple(g2)] = given_compatible(g, g2)
+                fits[tuple(g)] = [(m, g2) for m, g2 in (same[g[0][:1]] if g else lst) if ok[tuple(g2)]]     # noqa: B023
+            for m, g2 in fits[tuple(g)]:                                                                    # noqa: B023
+                if m[0] != n[0] and at[m] != at[n] and not (pair[n] and len(g2) < 2) and not (pair[m] and len(g) < 2):      # noqa: B023
+                    yield m, g2
+
+        def one_person(n):
+            """Are all who may be n one person by now? (Most often the second one is another: then no need to go on.)"""
+            root = None
+            for m, _ in cand(n):
+                r = uf.find(m)
+                if root is not None and r != root:
+                    return False
+                root = r
+            return root is not None
         for n, g in lst:
-            cand[n] = [(m, g2) for m, g2 in (same[g[0][:1]] if g else lst) if m[0] != n[0] and at[m] != at[n]
-                       and given_compatible(g, g2) and pair_ok(info[n]["name"], g, info[m]["name"], g2)]
-        for n, g in lst:
-            roots = {uf.find(m) for m, _ in cand[n]}
-            if len(roots) != 1:
+            if not one_person(n):
                 continue
-            m, g2 = cand[n][0]
-            back = {uf.find(x) for x, _ in cand[m]}
-            if len(back) == 1 and all(given_compatible(x[1], y[1]) for x in cand[n] for y in cand[n]):
+            m, g2 = next(cand(n))
+            mine = {tuple(x[1]) for x in cand(n)}
+            if one_person(m) and all(given_compatible(x, y) for x in mine for y in mine):
                 join(n, m, "initials" if has_initial(g) or has_initial(g2) else "middle name")
     return nodes, info, {n: uf.find(n) for n in nodes}, how
 
@@ -1741,8 +1772,12 @@ def main():
     for it in items:
         if it["kind"] in WORK_KINDS and topics:
             it["tp"] = topic_of(it["title"], topics)
+    found = collections.defaultdict(collections.Counter)
+    for it in items:
+        if it.get("tp", -1) >= 0:
+            found[it["c"]][it["tp"]] += 1
     for c, conf in enumerate(conferences):
-        n = collections.Counter(it["tp"] for it in items if it["c"] == c and it.get("tp", -1) >= 0)
+        n = found[c]
         conf["tp"] = [[k, v] for k, v in sorted(n.items(), key=lambda x: (-x[1], x[0]))]
     for c, held in held_within(confs, [c["id"] for c in conferences]).items():
         conferences[c]["held"] = held          # the events it was held within, for the list "Events"
