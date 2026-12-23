@@ -307,6 +307,34 @@ def galaxy_hosts(confs, ids):
     return out
 
 
+def held_within(confs, ids):
+    """Events held within other events of the map, even if only once: {event: [[the other event, meetings], ...]}.
+
+    The list "Events" of the page shows them under the event they were held within ("with 39 events inside").
+    Every meeting marked `host` counts, also one without a programme (galaxy_hosts looks only at meetings with a
+    programme, because it places circles). A meeting held within a meeting that was itself held within a third
+    event counts for both. Example: SCOPES 2002 was held with LCTES 2002, and LCTES 2002 with PLDI 2002, so
+    SCOPES belongs to LCTES and to PLDI."""
+    index = {cid: i for i, cid in enumerate(ids)}
+    names = lambda e: {index[h] for h in str(e.get("host") or "").split() if h in index}      # noqa: E731
+    at = collections.defaultdict(set)              # (event, year) -> the events it was held within that year
+    for c, ex in enumerate(confs):
+        for e in ex["editions"]:
+            at[c, e["year"]] |= names(e)
+    out = {}
+    for c, ex in enumerate(confs):
+        n = collections.Counter()
+        for e in ex["editions"]:
+            seen, todo = set(), names(e)
+            while todo:
+                seen |= todo
+                todo = {g for h in todo for g in at.get((h, e["year"]), ())} - seen
+            n.update(seen - {c})
+        if n:
+            out[c] = [[h, k] for h, k in sorted(n.items())]
+    return out
+
+
 def nest_offset(rh, rw, share):
     """Distance from the centre of a host galaxy (radius rh) to the centre of a workshop galaxy
     (radius rw) that lies inside it by `share` of its width: share 1 = fully inside, 0 = touching."""
@@ -1716,6 +1744,8 @@ def main():
     for c, conf in enumerate(conferences):
         n = collections.Counter(it["tp"] for it in items if it["c"] == c and it.get("tp", -1) >= 0)
         conf["tp"] = [[k, v] for k, v in sorted(n.items(), key=lambda x: (-x[1], x[0]))]
+    for c, held in held_within(confs, [c["id"] for c in conferences]).items():
+        conferences[c]["held"] = held          # the events it was held within, for the list "Events"
     workshops.sort(key=lambda w: (w["year"], w["c"]))
     items.sort(key=lambda it: (it["year"], it["c"], it["id"]))
 
