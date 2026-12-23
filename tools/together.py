@@ -292,11 +292,13 @@ def petals(area, shops, shared, egg=0.1, starts=60, begin=None):
     return out, {w: (round(float(S[i, 0]), 1), round(float(S[i, 1]), 1)) for i, w in enumerate(W)}
 
 
-def spread(g, sizes, taken, middle, tries=4):
+def spread(g, sizes, taken, middle, tries=4, begin=None):
     """Places for the workshops inside the galaxy g (an egg, see off_edge), spread evenly over the ring between its edge
     and its middle, the same egg `middle` times as big, which belongs to its own people.
     sizes: workshop -> radius; taken: [(x, y, r)] circles that are there already.
     They push each other away until the smallest gap between them is as big as it can be: 50, 80, 120, ...
+    begin: the places of the last build {workshop: (x, y)}: then a new workshop starts in the emptiest spot of the ring,
+    the old ones only make room for it, and nothing is spread anew (the reader finds them where they were).
     Returns {workshop: (x, y)}, or None when they do not fit."""
     W = sorted(sizes, key=lambda w: (-sizes[w], w))
     n = len(W)
@@ -336,6 +338,20 @@ def spread(g, sizes, taken, middle, tries=4):
         return m.x, m.fun < 1e-6
     turn, wide = math.radians(g["core"][0]), g["core"][1]
     found = None
+    if begin:
+        at = {i: ((begin[w][0] - g["x"]) / UNIT, (begin[w][1] - g["y"]) / UNIT) for i, w in enumerate(W) if w in begin}
+        grid = [(x, y) for x in np.arange(-here["r"], here["r"], 0.1) for y in np.arange(-here["r"], here["r"], 0.1)]
+        for i in range(n):
+            if i not in at:
+                busy = [(*at[k], r[k]) for k in sorted(at)] + [tuple(t) for t in T]
+                room = lambda x, y: min([math.hypot(x - a, y - b) - q for a, b, q in busy]              # noqa: E731,B023
+                                        + [-float(off_edge(here, x, y)), float(off_edge(core, x, y))])
+                at[i] = max(grid, key=lambda xy: (room(*xy), xy))
+        z, ok = settle(np.array([v for i in range(n) for v in at[i]]), 0.05)
+        if not ok:
+            return None
+        X = z.reshape(n, 2) * UNIT
+        return {w: (round(float(X[i, 0]) + g["x"], 1), round(float(X[i, 1]) + g["y"], 1)) for i, w in enumerate(W)}
     for seed in range(tries):
         rng = random.Random(seed)
         # the start: evenly round the ring (the golden angle, so that big ones do not stand together)
