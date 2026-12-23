@@ -1,0 +1,712 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "softmetrics",
+  "short": "Software Metrics",
+  "name": "ACM SIGMETRICS Workshop on Software Metrics",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/softmetrics/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1982,
+   "dates": "August 30 - September 1, 1982",
+   "place": "Seattle, WA, USA",
+   "web": "https://doi.org/10.1145/800002",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:john-e-gaffney-jr-dblpecxegfg",
+   "name": "John E. Gaffney Jr.",
+   "aliases": [],
+   "dblp": [
+    "42/4656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linda-d-misek-falkoff-dblpgdxdida",
+   "name": "Linda D. Misek-Falkoff",
+   "aliases": [],
+   "dblp": [
+    "63/3830"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-r-gross-dblpfcxbde",
+   "name": "David R. Gross",
+   "aliases": [],
+   "dblp": [
+    "52/134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farid-a-naib-dblpdcxbjcb",
+   "name": "Farid A. Naib",
+   "aliases": [],
+   "dblp": [
+    "32/1921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-e-estes-dblpihxhgb",
+   "name": "George E. Estes",
+   "aliases": [],
+   "dblp": [
+    "87/761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gordon-e-anderson-dblphexdcib",
+   "name": "Gordon E. Anderson",
+   "aliases": [],
+   "dblp": [
+    "74/3281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harry-g-perros-dblppxharrygperros",
+   "name": "Harry G. Perros",
+   "aliases": [],
+   "dblp": [
+    "p/HarryGPerros"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-george-shanthikumar-dblpsxjgeorgeshanthikumar",
+   "name": "J. George Shanthikumar",
+   "aliases": [],
+   "dblp": [
+    "s/JGeorgeShanthikumar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-dickey-dblpfixdfdi",
+   "name": "K. Dickey",
+   "aliases": [],
+   "dblp": [
+    "58/3538"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-sriram-dblphaxfiga",
+   "name": "K. Sriram",
+   "aliases": [],
+   "dblp": [
+    "70/5860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-ernst-schnurer-dblpchxechi",
+   "name": "Karl Ernst Schnurer",
+   "aliases": [],
+   "dblp": [
+    "27/4278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-m-kavi-dblpkxkrishnamkavi",
+   "name": "Krishna M. Kavi",
+   "aliases": [],
+   "dblp": [
+    "k/KrishnaMKavi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-k-rajaraman-dblpfhxghdf",
+   "name": "M. K. Rajaraman",
+   "aliases": [],
+   "dblp": [
+    "57/6735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:markku-syrjanen-dblpebxcbej",
+   "name": "Markku Syrjänen",
+   "aliases": [],
+   "dblp": [
+    "41/2149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-a-king-dblpahxcbhd",
+   "name": "Mary A. King",
+   "aliases": [],
+   "dblp": [
+    "07/2173"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-r-eddy-dblpchxdbfg",
+   "name": "Michael R. Eddy",
+   "aliases": [],
+   "dblp": [
+    "27/3156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-r-murr-dblpaixceei",
+   "name": "Michael R. Murr",
+   "aliases": [],
+   "dblp": [
+    "08/2448"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mitchell-g-spiegel-dblpgaxbgae",
+   "name": "Mitchell G. Spiegel",
+   "aliases": [],
+   "dblp": [
+    "60/1604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicholas-beser-dblpigxecjc",
+   "name": "Nicholas Beser",
+   "aliases": [],
+   "dblp": [
+    "86/4292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-s-mager-dblpfbxefcj",
+   "name": "Peter S. Mager",
+   "aliases": [],
+   "dblp": [
+    "51/4529"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pramod-k-varshney-dblpvxpkvarshney",
+   "name": "Pramod K. Varshney",
+   "aliases": [],
+   "dblp": [
+    "v/PKVarshney"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-d-conte-dblphjxchd",
+   "name": "Samuel D. Conte",
+   "aliases": [],
+   "dblp": [
+    "79/273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandra-d-hartman-dblpggxgfaj",
+   "name": "Sandra D. Hartman",
+   "aliases": [],
+   "dblp": [
+    "66/6509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:springer-w-cox-dblphdxfacd",
+   "name": "Springer W. Cox",
+   "aliases": [],
+   "dblp": [
+    "73/5023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timo-laurmaa-dblpdfxggdh",
+   "name": "Timo Laurmaa",
+   "aliases": [],
+   "dblp": [
+    "35/6637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:u-b-jackson-dblpfaxgdhj",
+   "name": "U. B. Jackson",
+   "aliases": [],
+   "dblp": [
+    "50/6379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-y-shen-dblpsxvincentyunshen",
+   "name": "Vincent Y. Shen",
+   "aliases": [],
+   "dblp": [
+    "s/VincentYunShen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:herbert-d-schwetman-dblpbfxfej",
+   "name": "Herbert D. Schwetman",
+   "aliases": [],
+   "dblp": [
+    "15/549"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "softmetrics1982:000",
+   "edition": 1,
+   "year": 1982,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "softmetrics1982:001",
+   "edition": 1,
+   "year": 1982,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:herbert-d-schwetman-dblpbfxfej",
+     "as_printed": "Herbert D. Schwetman",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:002",
+   "edition": 1,
+   "year": 1982,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "softmetrics1982:003",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Performance Evaluation Through Job Scheduler Modeling",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:m-k-rajaraman-dblpfhxghdf",
+     "as_printed": "M. K. Rajaraman"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:004",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Toward a Parametric Approach for Modeling Local Area Network Performance",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:peter-s-mager-dblpfbxefcj",
+     "as_printed": "Peter S. Mager"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:005",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Score '82 - A Summary (At IBM Systems Research Institute, 3/23-3/24/82)",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:john-e-gaffney-jr-dblpecxegfg",
+     "as_printed": "John E. Gaffney Jr."
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:006",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "The New Field of \"Software Linguistics\": An Early-Bird View",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:linda-d-misek-falkoff-dblpgdxdida",
+     "as_printed": "Linda D. Misek-Falkoff"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:007",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Software Counting Rules: Will History Repeat Itself?",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:mitchell-g-spiegel-dblpgaxbgae",
+     "as_printed": "Mitchell G. Spiegel"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:008",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Effect of Declarations on Software Metrics: An Experiment in Software Science",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:krishna-m-kavi-dblpkxkrishnamkavi",
+     "as_printed": "Krishna M. Kavi"
+    },
+    {
+     "id": "name:u-b-jackson-dblpfaxgdhj",
+     "as_printed": "U. B. Jackson"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:009",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Machine Instruction Count Program",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:john-e-gaffney-jr-dblpecxegfg",
+     "as_printed": "John E. Gaffney Jr."
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:010",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "A Unification of Halstead's Software Science Counting Rules for Programs and English Text, and a Claim Space Approach to Extensions",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:linda-d-misek-falkoff-dblpgdxdida",
+     "as_printed": "Linda D. Misek-Falkoff"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:011",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Distinguishing the Potential Operands in Fortran Programs",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:george-e-estes-dblpihxhgb",
+     "as_printed": "George E. Estes"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:012",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "On the Effect of Different Counting Rules for Control Flow Operators on Software Science Metrics in Fortran",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:samuel-d-conte-dblphjxchd",
+     "as_printed": "Samuel D. Conte"
+    },
+    {
+     "id": "name:vincent-y-shen-dblpsxvincentyunshen",
+     "as_printed": "Vincent Y. Shen"
+    },
+    {
+     "id": "name:k-dickey-dblpfixdfdi",
+     "as_printed": "K. Dickey"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:013",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "A Priority Cutoff Flow Control Scheme for Integrated Voice-Data Multiplexers",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:j-george-shanthikumar-dblpsxjgeorgeshanthikumar",
+     "as_printed": "J. George Shanthikumar"
+    },
+    {
+     "id": "name:pramod-k-varshney-dblpvxpkvarshney",
+     "as_printed": "Pramod K. Varshney"
+    },
+    {
+     "id": "name:k-sriram-dblphaxfiga",
+     "as_printed": "K. Sriram"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:014",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Data, Definition, Deduction: An Empirical View of Operational Analysis",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:springer-w-cox-dblphdxfacd",
+     "as_printed": "Springer W. Cox"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:015",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "The Queue-Length Distribution of the M/C_k/1 Queue",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:harry-g-perros-dblppxharrygperros",
+     "as_printed": "Harry G. Perros"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:016",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Bernoulli Methods for Predicting Communication Processor Performance",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:gordon-e-anderson-dblphexdcib",
+     "as_printed": "Gordon E. Anderson"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:017",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "APL and Halstead's Theory: A Measuring Tool and Some Experiments",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:timo-laurmaa-dblpdfxggdh",
+     "as_printed": "Timo Laurmaa"
+    },
+    {
+     "id": "name:markku-syrjanen-dblpebxcbej",
+     "as_printed": "Markku Syrjänen"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:018",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Foundations and Experiments in Software Science",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:nicholas-beser-dblpigxecjc",
+     "as_printed": "Nicholas Beser"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:019",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Product Assurance Program Analyzer (P.A.P.A.) A Tool for Program Complexity Evaluation",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:karl-ernst-schnurer-dblpchxechi",
+     "as_printed": "Karl Ernst Schnurer"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:020",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "Complexity Measurement of Electronic Switching System (ESS) Software",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:david-r-gross-dblpfcxbde",
+     "as_printed": "David R. Gross"
+    },
+    {
+     "id": "name:mary-a-king-dblpahxcbhd",
+     "as_printed": "Mary A. King"
+    },
+    {
+     "id": "name:michael-r-murr-dblpaixceei",
+     "as_printed": "Michael R. Murr"
+    },
+    {
+     "id": "name:michael-r-eddy-dblpchxdbfg",
+     "as_printed": "Michael R. Eddy"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:021",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "A Counting Tool for RPG",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:sandra-d-hartman-dblpggxgfaj",
+     "as_printed": "Sandra D. Hartman"
+    }
+   ]
+  },
+  {
+   "id": "softmetrics1982:022",
+   "edition": 1,
+   "year": 1982,
+   "kind": "paper",
+   "title": "An Application of Software Science to the Quantitative Measurement of Code Quality",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:farid-a-naib-dblpdcxbjcb",
+     "as_printed": "Farid A. Naib"
+    }
+   ]
+  }
+ ]
+}

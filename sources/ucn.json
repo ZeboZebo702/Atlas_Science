@@ -1,0 +1,80 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ucn",
+  "short": "UCN",
+  "name": "Workshop on Future Challenges in User-Centric Networks",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/ucn/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "June 14, 2016",
+   "place": "Antibes Juan-les-Pins, France",
+   "web": "https://www.sigmetrics.org/sigmetrics2016/workshops.html",
+   "programme": true,
+   "host": "sigmetrics"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:johan-montagnat-dblpgexffjf",
+   "name": "Johan Montagnat",
+   "aliases": [],
+   "dblp": [
+    "64/5595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:walid-dabbous-dblpggxfadh",
+   "name": "Walid Dabbous",
+   "aliases": [],
+   "dblp": [
+    "66/5037"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ucn2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ucn2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:johan-montagnat-dblpgexffjf",
+     "as_printed": "Johan Montagnat",
+     "role": "organizer"
+    },
+    {
+     "id": "name:walid-dabbous-dblpggxfadh",
+     "as_printed": "Walid Dabbous",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
