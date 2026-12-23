@@ -483,8 +483,10 @@ function atlasBoot(A, API) {
   const cfOn = x => CF.has(x.c || 0);
   const tickedIn = () => !SP || [...CF].every(partIn);           // are the parts of all ticked conferences here?
   // the first view: every conference, all years, no filter (the build counted its numbers: SUM)
-  const firstView = () => allOn() && !leadOn() && allKinds() && !document.getElementById("big").checked &&
-    !document.getElementById("solo").checked && document.getElementById("hl").value === "all" && (+document.getElementById("y0").value || Y0) === Y0 && (+document.getElementById("y1").value || Y1) === Y1;
+  const firstView = () => allOn() && everybody() && document.getElementById("hl").value === "all";
+  // no option leaves anybody out (all years, all kinds, not only first authors...)
+  const everybody = () => !leadOn() && allKinds() && !document.getElementById("big").checked && !document.getElementById("solo").checked &&
+    (+document.getElementById("y0").value || Y0) === Y0 && (+document.getElementById("y1").value || Y1) === Y1;
   // When only some conferences are ticked, a person's numbers are shown for the ticked conferences,
   // with all of the person's numbers in brackets: "3 (12) papers".
   const partCf = () => MULTI && CF.size < CONFS.length;
@@ -589,6 +591,10 @@ function atlasBoot(A, API) {
       cs.forEach(c => GN.set(c, (GN.get(c) || 0) + 1));
     });
   };
+  // The number under a galaxy's name: everybody who took part, from afar the same as close up. While the part of a
+  // galaxy is not here, GN knows at most a few of its people, so the number the build counted is shown; with
+  // an option that leaves people out, that one would be too big: "…" until the part has come.
+  const peopleIn = c => partIn(c) ? GN.get(c) || 0 : everybody() ? SP.parts[c].people : null;
 
   function colorOf(i, mode) {
     const p = P[i];
@@ -1279,7 +1285,7 @@ function atlasBoot(A, API) {
         ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
         ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface");
         ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
-        const sub = `${(GN.has(g.c) ? GN.get(g.c) : partIn(g.c) ? 0 : g.n).toLocaleString("en")} people`;
+        const n = peopleIn(g.c), sub = `${n === null ? "…" : n.toLocaleString("en")} people`;
         if (L.px >= (L.ws ? 11 : 14)) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
         ctx.restore();
       });
