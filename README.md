@@ -87,8 +87,16 @@ one person can be followed **across conferences**, and co-author links can be se
 - **First authors only** (a tick box): the map, the lists and the numbers count only the papers (of any kind)
   where a person is the first author (usually the one who did most of the work). Every card says
   "First author of 5 of 12 papers".
-- The meetings of each conference are folded lists under the numbers (one per conference, and one for the
-  upcoming meetings); a list opens with a click.
+- The meetings of each conference are folded lists under the numbers (one per conference); a list opens with a click.
+  A meeting that is over but has no papers here is marked "programme not found yet", a future one "to be held" with its dates.
+- **Upcoming** (the last list): the meetings that start in the next 14 days or are on now, the nearest first,
+  by the calendar of the visitor. Example: a meeting of January 25-28 is there from January 11 to January 28.
+- **Last call** (after it): the meetings whose papers are due in the next 2 months, the nearest deadline first. Example:
+  papers due on February 15 are there from December 15. If the abstract must be registered before the paper,
+  the day of the abstract counts: after it a new paper cannot be sent.
+- Both lists also read [`docs/calls.json`](docs/calls.json): coming meetings with dates, place and paper deadlines, written by hand
+  from the official site of each meeting, with the day it was read there (`checked`). A deadline that is not announced is not
+  in the file and not on the page. Check the file with `python3 tools/check_calls.py`; no build is needed after a change.
 - "Colour: event" with **up to 8 ticked conferences**: each ticked conference has its own colour (its galaxy
   and its people), and the legend lists exactly them; people of several ticked conferences are drawn in the text colour.
 - With **more than 8 ticked**, the colours are those of **topics** (12 topics, listed in
