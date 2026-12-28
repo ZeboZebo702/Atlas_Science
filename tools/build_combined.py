@@ -1773,7 +1773,9 @@ def main():
                               "papers": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == "paper"),
                               "posters": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == "poster"),
                               **{k: m for k in OTHER_WORK if (m := sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] == k))},
-                              "talks": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] in TALK_KINDS)})
+                              # (the list of organizers is kept as a talk, but it is not one)
+                              "talks": sum(1 for it in ex["items"] if it["edition"] == e["n"] and it["kind"] in TALK_KINDS
+                                           and it["title"] != "Organizing committee")})
         for it in ex["items"]:
             items.append({**it, "c": c, "u": web.get(it["edition"], ""),
                           "pp": [dict(a, pid=person_of[(c, a["id"])]) for a in it["people"]]})

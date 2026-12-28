@@ -187,6 +187,14 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .confs .kids label { display: flex; gap: 7px; align-items: baseline; cursor: pointer; padding: 4px 0; font-size: 0.9rem; }
 .confs .kids .dot { margin-right: 5px; }
 .confs .kids .n { color: var(--muted); font-size: 0.78rem; }
+/* where an event was held, and the talks of an event without papers */
+.confs .heldin { color: var(--muted); font-size: 0.8rem; margin: 1px 0 0 22px; }
+.confs .heldin b { color: var(--fg); font-weight: 600; }
+.confs .talks { margin: 6px 0 4px 22px; padding-left: 12px; border-left: 2px solid var(--line); font-size: 0.85rem; }
+.confs .talks ul { margin: 0; padding-left: 16px; }
+.confs .talks li { margin: 4px 0; overflow-wrap: anywhere; }
+.confs .talks .who { color: var(--muted); }
+.confs .talks a { color: var(--accent); }
 /* "Show": the kinds of papers, talks and roles, in the row of filters */
 .kinds .pop { left: 0; right: auto; width: min(340px, calc(100vw - 32px)); }
 .kinds .pop h3:not(:first-of-type) { margin-top: 10px; }
@@ -505,6 +513,9 @@ function atlasBoot(A, API) {
       r *= g.shape[i] * (1 - f) + g.shape[(i + 1) % n] * f; }
     return r;
   };
+  // The events shown were held within these ones, which are not ticked: they stay on the map as a faint background with
+  // their names. Example: "only this" at the workshop Computational Mental Health leaves ICML faint around it.
+  const hostsBehind = () => { const s = new Set(); if (!allOn()) CF.forEach(x => (CONFS[x].held || []).forEach(([h]) => { if (!CF.has(h)) s.add(h); })); return s; };
   const within = (g, x, y, by = 1) => Math.hypot(x - g.x, y - g.y) <= reachOf(g, Math.atan2(y - g.y, x - g.x)) * by;
   // the smallest box around the galaxies gs, each `by` times its size
   const boxOf = (gs, by) => {
@@ -941,7 +952,7 @@ function atlasBoot(A, API) {
       if (run !== dustRun || !todo.length) return;
       // those in view before all others: close to NeurIPS its own picture came after those of 790 others
       const [g] = todo.splice(scaleNow() ? Math.max(0, todo.findIndex(inView())) : 0, 1);
-      if (!partIn(g.c)) {               // not loaded yet: the far picture the build made, in the colour of the galaxy
+      if (!partIn(g.c) || (SP && !CF.has(g.c))) {               // not loaded yet, or not ticked: the far picture the build made, in the colour of the galaxy
         const far = SP.parts[g.c] && SP.parts[g.c].far, col = confColor(g.c);
         if (far) API.image(far.src).then(img => {
           if (run !== dustRun) return;
@@ -1192,9 +1203,9 @@ function atlasBoot(A, API) {
       // 40 ms are over the rest waits for the next drawing
       const t0 = performance.now();
       let later = false;
-      const seen = inView();
+      const seen = inView(), behind = hostsBehind();
       BIGFIRST.forEach(g => {
-        if (!CF.has(g.c) || !seen(g)) return;
+        if (!(CF.has(g.c) || behind.has(g.c)) || !seen(g)) return;
         const col = galColor(g.c);
         let c = clouds.get(g.c);
         if (!c || c.col !== col) {
@@ -1215,12 +1226,15 @@ function atlasBoot(A, API) {
         ctx.save();
         dust.forEach(d => {
           if (!seen(d.g)) return;
-          ctx.globalAlpha = partIn(d.g.c) ? al : 1;         // (people still on the way: the picture stays until they come)
+          const real = partIn(d.g.c) && CF.has(d.g.c);      // its people are (or will be) real circles
+          ctx.globalAlpha = real ? al : 1;                  // (people still on the way: the picture stays until they come)
           if (!ctx.globalAlpha) return;
           // close to the people (or while they are on the way) one point of the picture of a big galaxy covers a
           // large part of the screen (50 points in
           // the middle of NeurIPS, a solid colour there): the bigger it is, the fainter the picture
-          if (focusSet || !partIn(d.g.c) || sc >= NEAR) ctx.globalAlpha *= Math.min(1, Math.max(0.06, 1.5 / (2 * d.R / d.cv.width * sc)));
+          if (focusSet || !real || sc >= NEAR) ctx.globalAlpha *= Math.min(1, Math.max(0.06, 1.5 / (2 * d.R / d.cv.width * sc)));
+          // an unticked event far bigger than the view: its coarse points would be grey steps, its soft cloud is enough
+          if (!CF.has(d.g.c)) ctx.globalAlpha *= Math.min(1, ctx.globalAlpha / 0.4);
           ctx.drawImage(d.cv, d.g.x - d.R, d.g.y - d.R, 2 * d.R, 2 * d.R);
         });
         ctx.restore();
@@ -1261,8 +1275,25 @@ function atlasBoot(A, API) {
       ctx.drawImage(nameCv, 0, 0, W, H, cx - w / 2 - 1 / k, top - 1 / k, W / k, H / k);
       ctx.restore();
     }
+    // The names of the unticked events around the ticked ones (hostsBehind), faint. Such an event is often far bigger than
+    // the view (ICML is 100 times as wide as its workshop): then its name stays at the top of the view.
+    function hostNames(ctx, sc) {
+      const behind = hostsBehind(); if (!behind.size) return;
+      const box = document.getElementById("net"), lo = net.DOMtoCanvas({ x: 0, y: 0 }), hi = net.DOMtoCanvas({ x: box.clientWidth, y: box.clientHeight });
+      const seen = inView(); let row = 0;
+      GAL.forEach(g => {
+        if (!behind.has(g.c) || !seen(g)) return;
+        const L = galLabel(g, sc), mid = [(lo.x + hi.x) / 2, (lo.y + hi.y) / 2];
+        const own = L.y - L.fs > lo.y && L.y < hi.y && g.x > lo.x && g.x < hi.x;      // its own place is in the view
+        if (own ? L.px < 7 : !within(g, ...mid, 1.1)) return;
+        const fs = own ? L.fs : 18 / sc, y0 = own ? L.y : lo.y + (34 + 24 * row++) / sc;
+        const lines = own ? L.lines : [`within ${CONFS[g.c].short}`];
+        drawName(ctx, lines.map((line, i) => ({ y: y0 + i * fs, segs: [[line, fs]] })), own ? g.x : mid[0], { ...L, fs }, sc, css("--muted"), 0.8);
+      });
+    }
     net.on("afterDrawing", ctx => {
       const sc = net.getScale(), a = Math.max(0, Math.min(1, (0.9 - sc) / 0.5));
+      hostNames(ctx, sc);
       if (!a) return;
       const seen = inView(250);           // (a name may be wider than its galaxy)
       GAL.forEach(g => {
@@ -1769,20 +1800,34 @@ function atlasBoot(A, API) {
     const ys = A.workshops.filter(w => (w.c || 0) === x && w.has).map(w => w.year);
     return { eds: ys.length, range: ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "",
              papers: SP ? SP.parts[x].works : PP.filter((p, k) => (p.c || 0) === x && !isTalk(k)).length,
+             talks: A.workshops.reduce((n, w) => n + ((w.c || 0) === x ? w.talks || 0 : 0), 0),
              people: SP ? SP.parts[x].people : P.filter(p => p.p.some(k => (PP[k].c || 0) === x)).length };
   });
+  // "held with ICML"; "held with MICRO (8 of 12 meetings), ISCA (3)": the events it was held within, the most often first
+  const heldIn = x => {
+    const h = (CONFS[x].held || []).slice().sort((a, b) => b[1] - a[1]), met = A.workshops.filter(w => (w.c || 0) === x).length;
+    if (!h.length) return "";
+    const always = h.every(([, n]) => n === met);
+    return `<div class="heldin">held with ${h.map(([c, n], i) => `<b>${esc(CONFS[c].short)}</b>` +
+      (always ? "" : i ? ` (${n})` : ` (${n} of ${met} meetings)`)).join(", ")}</div>`;
+  };
+  // the numbers of an event. Without papers its talks are a button that lists them (openTalks)
+  const many = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const worksOf = (x, n) => n.papers || !n.talks || !SP ? (n.papers || n.talks || !n.people ? many(n.papers, "paper") + (n.talks ? ` · ${many(n.talks, "talk")}` : "") : "only the organizers are known") : "no papers found";
   function confRows() {
     const pop = document.getElementById("confs-pop"), at = pop.scrollTop;      // set up again with more parts: the list does not jump
     document.getElementById("confs-rows").innerHTML = ABC.map(x => { const c = CONFS[x], n = CSTAT[x];
       return `<div class="row" data-k="${esc(fold(c.short + " " + c.name + " " + (c.id || "")))}">` +
         `<label><input type="checkbox" data-cfx="${x}"${CF.has(x) ? " checked" : ""}>` +
         `<span><span class="dot" data-dot="${x}"></span><b>${esc(c.short)}</b> <span class="name">${esc(c.name)}</span></span></label>` +
-        `<div class="nums"><span>${n.range} · ${n.eds} ${c.edition_word || Ed}${n.eds === 1 ? "" : "s"} · ${n.papers} papers · ${n.people} people</span>` +
+        `<div class="nums"><span>${n.range} · ${n.eds} ${c.edition_word || Ed}${n.eds === 1 ? "" : "s"} · ${worksOf(x, n)} · ${n.people} people</span>` +
+        (SP && !n.papers && n.talks ? `<button type="button" data-talks="${x}" aria-expanded="false">${many(n.talks, "talk")}</button>` : "") +
         `<button type="button" data-cf="${x}" aria-pressed="false">only this</button>` +
         (KIDS[x].length ? `<button type="button" data-fam="${x}" aria-pressed="false" title="${esc(c.short)} and every event held within it, even if only once">with ${inside(KIDS[x].length)}</button>` : "") +
-        `</div></div>`;
+        `</div>${heldIn(x)}</div>`;
     }).join("");
     openKids(kidsOf);
+    openTalks(ROWS.dataset.talks ? +ROWS.dataset.talks : -1);
     filterRows();
     pop.scrollTop = at;
   }
@@ -1803,6 +1848,24 @@ function atlasBoot(A, API) {
       KIDS[x].map(([k, n]) => `<label><input type="checkbox" data-cfx="${k}"${CF.has(k) ? " checked" : ""}>` +
         `<span><span class="dot" data-dot="${k}"></span><b>${esc(CONFS[k].short)}</b> <span class="name">${esc(CONFS[k].name)}</span> ` +
         `<span class="n">· ${n} of ${met(k)} meeting${met(k) === 1 ? "" : "s"} here</span></span></label>`).join("") + `</details>`);
+  }
+  // Under the row of an event without papers: its talks and panels with their speakers, the newest first. They are in
+  // the part of the event, which is loaded for this list alone (the map stays as it is).
+  function openTalks(x) {
+    ROWS.querySelectorAll(".talks").forEach(d => d.remove());
+    ROWS.querySelectorAll("[data-talks]").forEach(b => b.setAttribute("aria-expanded", +b.getAttribute("data-talks") === x));
+    if (x < 0) { delete ROWS.dataset.talks; return; }
+    ROWS.dataset.talks = x;
+    const box = document.createElement("div"); box.className = "talks"; box.textContent = "Loading…";
+    ROWS.querySelector(`[data-cf="${x}"]`).closest(".row").append(box);
+    API.part(x).then(d => {
+      const name = new Map(d.people.map(([g, q]) => [g, q.name]));
+      const list = d.papers.map(([, q]) => q).filter(q => ["keynote", "invited", "talk", "panel"].includes(q.k) && q.t !== "Organizing committee")
+        .sort((a, b) => b.y - a.y);
+      box.innerHTML = `<ul>${list.map(q => `<li>${q.u ? `<a href="${esc(q.u)}" target="_blank" rel="noopener">${q.y}</a>` : q.y} · ${esc(q.t)}` +
+        `${q.k === "talk" ? "" : ` <span class="who">(${esc(t().kind[q.k])})</span>`}` +
+        `${q.a.length ? `<br><span class="who">${q.a.map(g => esc(name.get(g) || "")).filter(Boolean).join(", ")}</span>` : ""}</li>`).join("")}</ul>`;
+    }).catch(() => { box.textContent = "The talks could not be loaded. Please try again."; });
   }
   function filterRows() {
     const q = fold(document.getElementById("confs-q").value.trim());
@@ -1899,6 +1962,8 @@ function atlasBoot(A, API) {
     document.getElementById("confs-q").addEventListener("input", filterRows);
     const box = document.getElementById("w-confs");
     document.getElementById("confs-pop").addEventListener("click", ev => {
+      const tk = ev.target.closest("button[data-talks]");
+      if (tk) { openTalks(tk.getAttribute("aria-expanded") === "true" ? -1 : +tk.getAttribute("data-talks")); return; }
       const fam = ev.target.closest("button[data-fam]");
       if (fam) {          // the event with everything held within it: the list stays open and shows them
         const x = +fam.getAttribute("data-fam");
@@ -2284,6 +2349,8 @@ function atlasBoot(A, API) {
     image,
     namesNow: () => names,
     names() { if (!namesP) namesP = load(SP.names).then(() => names); return namesP; },
+    // the part of one conference, for a list (the page is not set up again)
+    part: async c => { if (!parts.has(c)) await load(SP.parts[c].js); return parts.get(c); },
     // load the parts of these conferences (if not here yet), then set the page up again;
     // over: what to change after that (a = the id of a person to choose, rev = find reviewers, revOpen)
     // show one person: load the people pack with this person, the co-authors and all their joint papers
