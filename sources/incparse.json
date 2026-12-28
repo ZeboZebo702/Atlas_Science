@@ -1,0 +1,598 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "incparse",
+  "short": "Incremental Parsing",
+  "name": "Workshop on Incremental Parsing: Bringing Engineering and Cognition Together",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/incparse/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2004,
+   "dates": "July 21-26, 2004",
+   "place": "Barcelona, Spain",
+   "web": "https://aclanthology.org/volumes/W04-03/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:patrick-sturt-dblpjexbfch",
+   "name": "Patrick Sturt",
+   "aliases": [],
+   "dblp": [
+    "94/1527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-mazzei-dblpeaxbijj",
+   "name": "Alessandro Mazzei",
+   "aliases": [],
+   "dblp": [
+    "40/1899"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-roark-dblpajxceg",
+   "name": "Brian Roark",
+   "aliases": [],
+   "dblp": [
+    "09/246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dekai-wu-dblpgixdeif",
+   "name": "Dekai Wu",
+   "aliases": [],
+   "dblp": [
+    "68/3485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-allen-dblpaxjfallen",
+   "name": "James Allen",
+   "aliases": [],
+   "dblp": [
+    "a/JFAllen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-henderson-dblphxjameshenderson",
+   "name": "James Henderson",
+   "aliases": [],
+   "dblp": [
+    "h/JamesHenderson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joakim-nivre-dblpnxjoakimnivre",
+   "name": "Joakim Nivre",
+   "aliases": [],
+   "dblp": [
+    "n/JoakimNivre"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joel-tetreault-dblpeaxefbi",
+   "name": "Joel Tetreault",
+   "aliases": [],
+   "dblp": [
+    "40/4518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-hale-dblphgxcabh",
+   "name": "John Hale",
+   "aliases": [],
+   "dblp": [
+    "76/2017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-p-harper-dblphxmpharper",
+   "name": "Mary P. Harper",
+   "aliases": [],
+   "dblp": [
+    "h/MPHarper"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-purver-dblpagxdbia",
+   "name": "Matthew Purver",
+   "aliases": [],
+   "dblp": [
+    "06/3180"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-daum",
+   "name": "Michael Daum",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-l-lewis-dblpbcxfja",
+   "name": "Richard L. Lewis",
+   "aliases": [],
+   "dblp": [
+    "12/590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruth-kempson-dblpegxeafa",
+   "name": "Ruth Kempson",
+   "aliases": [],
+   "dblp": [
+    "46/4050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-c-stoness-dblpgixfjde",
+   "name": "Scott C. Stoness",
+   "aliases": [],
+   "dblp": [
+    "68/5934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shigeki-matsubara-dblpeexeddb",
+   "name": "Shigeki Matsubara",
+   "aliases": [],
+   "dblp": [
+    "44/4331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shravan-vasishth-dblpdbxchai",
+   "name": "Shravan Vasishth",
+   "aliases": [],
+   "dblp": [
+    "31/2708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-lombardo-dblpdcxdfii",
+   "name": "Vincenzo Lombardo",
+   "aliases": [],
+   "dblp": [
+    "32/3588"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-wang-dblpcjxegiayb",
+   "name": "Wen Wang",
+   "aliases": [],
+   "dblp": [
+    "29/4680-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yasuyoshi-inagaki-dblpcdxejaa",
+   "name": "Yasuyoshi Inagaki",
+   "aliases": [],
+   "dblp": [
+    "23/4900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yihai-shen-dblpifxjchj",
+   "name": "Yihai Shen",
+   "aliases": [],
+   "dblp": [
+    "85/9279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihide-kato-dblpaaxdbj",
+   "name": "Yoshihide Kato",
+   "aliases": [],
+   "dblp": [
+    "00/319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-keller-dblpdaxeihc",
+   "name": "Frank Keller",
+   "aliases": [],
+   "dblp": [
+    "30/4872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-steedman-dblpsxmarksteedman",
+   "name": "Mark Steedman",
+   "aliases": [],
+   "dblp": [
+    "s/MarkSteedman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-w-crocker-dblpcxmatthewwcrocker",
+   "name": "Matthew W. Crocker",
+   "aliases": [],
+   "dblp": [
+    "c/MatthewWCrocker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-clark-dblpbcxddg",
+   "name": "Stephen Clark",
+   "aliases": [],
+   "dblp": [
+    "12/336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "incparse2004:000",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Competence and Performance Grammar in Incremental Processing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincenzo-lombardo-dblpdcxdfii",
+     "as_printed": "Vincenzo Lombardo"
+    },
+    {
+     "id": "name:alessandro-mazzei-dblpeaxbijj",
+     "as_printed": "Alessandro Mazzei"
+    },
+    {
+     "id": "name:patrick-sturt-dblpjexbfch",
+     "as_printed": "Patrick Sturt"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:001",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Stochastically Evaluating the Validity of Partial Parse Trees in Incremental Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yoshihide-kato-dblpaaxdbj",
+     "as_printed": "Yoshihide Kato"
+    },
+    {
+     "id": "name:shigeki-matsubara-dblpeexeddb",
+     "as_printed": "Shigeki Matsubara"
+    },
+    {
+     "id": "name:yasuyoshi-inagaki-dblpcdxejaa",
+     "as_printed": "Yasuyoshi Inagaki"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:002",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Efficient Incremental Beam-Search Parsing with Generative and Discriminative Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brian-roark-dblpajxceg",
+     "as_printed": "Brian Roark"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:003",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Incremental Parsing with Reference Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:scott-c-stoness-dblpgixfjde",
+     "as_printed": "Scott C. Stoness"
+    },
+    {
+     "id": "name:joel-tetreault-dblpeaxefbi",
+     "as_printed": "Joel Tetreault"
+    },
+    {
+     "id": "name:james-allen-dblpaxjfallen",
+     "as_printed": "James Allen"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:004",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Lookahead in Deterministic Left-Corner Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:james-henderson-dblphxjameshenderson",
+     "as_printed": "James Henderson"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:005",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "An Efficient Algorithm to Induce Minimum Average Lookahead Grammars for Incremental LR Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dekai-wu-dblpgixdeif",
+     "as_printed": "Dekai Wu"
+    },
+    {
+     "id": "name:yihai-shen-dblpifxjchj",
+     "as_printed": "Yihai Shen"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:006",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "A Statistical Constraint Dependency Grammar (CDG) Parser",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wen-wang-dblpcjxegiayb",
+     "as_printed": "Wen Wang"
+    },
+    {
+     "id": "name:mary-p-harper-dblphxmpharper",
+     "as_printed": "Mary P. Harper"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:007",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Incrementality in Deterministic Dependency Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joakim-nivre-dblpnxjoakimnivre",
+     "as_printed": "Joakim Nivre"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:008",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "The Information-Processing Difficulty of Incremental Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-hale-dblphgxcabh",
+     "as_printed": "John Hale"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:009",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Incrementality in Syntactic Processing: Computational Models and Experimental Evidence",
+   "session": "",
+   "people": [
+    {
+     "id": "name:patrick-sturt-dblpjexbfch",
+     "as_printed": "Patrick Sturt"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:010",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Dynamic Dependency Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-daum",
+     "as_printed": "Michael Daum"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:011",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Incremental Parsing, or Incremental Grammar?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-purver-dblpagxdbia",
+     "as_printed": "Matthew Purver"
+    },
+    {
+     "id": "name:ruth-kempson-dblpegxeafa",
+     "as_printed": "Ruth Kempson"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:012",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Modeling Sentence Processing in ACT-R",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shravan-vasishth-dblpdbxchai",
+     "as_printed": "Shravan Vasishth"
+    },
+    {
+     "id": "name:richard-l-lewis-dblpbcxfja",
+     "as_printed": "Richard L. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:013",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "incparse2004:014",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:frank-keller-dblpdaxeihc",
+     "as_printed": "Frank Keller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stephen-clark-dblpbcxddg",
+     "as_printed": "Stephen Clark",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-w-crocker-dblpcxmatthewwcrocker",
+     "as_printed": "Matthew W. Crocker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-steedman-dblpsxmarksteedman",
+     "as_printed": "Mark Steedman",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

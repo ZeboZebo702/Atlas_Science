@@ -1,0 +1,494 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "iebeyond",
+  "short": "IE Beyond the Document",
+  "name": "Workshop on Information Extraction Beyond The Document",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/iebeyond/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2006,
+   "dates": "July 17-21, 2006",
+   "place": "Sydney, Australia",
+   "web": "https://aclanthology.org/volumes/W06-02/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:mark-a-greenwood-dblpefxfcbe",
+   "name": "Mark A. Greenwood",
+   "aliases": [],
+   "dblp": [
+    "45/5214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-stevenson-dblpgixgyb",
+   "name": "Mark Stevenson",
+   "aliases": [],
+   "dblp": [
+    "68/6-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-santos",
+   "name": "Cláudia Santos",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ellen-riloff-dblprxeriloff",
+   "name": "Ellen Riloff",
+   "aliases": [],
+   "dblp": [
+    "r/ERiloff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gael-dias-dblpfjxbibg",
+   "name": "Gaël Dias",
+   "aliases": [],
+   "dblp": [
+    "59/1816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-cleuziou-dblpgbxfef",
+   "name": "Guillaume Cleuziou",
+   "aliases": [],
+   "dblp": [
+    "61/545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heng-ji-dblpgbxceaiyb",
+   "name": "Heng Ji",
+   "aliases": [],
+   "dblp": [
+    "61/2408-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hitoshi-isahara-dblpaixdgcd",
+   "name": "Hitoshi Isahara",
+   "aliases": [],
+   "dblp": [
+    "08/3623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khurshid-ahmad",
+   "name": "Khurshid Ahmad",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koji-ichii-dblpbebxjiic",
+   "name": "Koji Ichii",
+   "aliases": [],
+   "dblp": [
+    "141/9882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-pinkal-dblpgdxchcd",
+   "name": "Manfred Pinkal",
+   "aliases": [],
+   "dblp": [
+    "63/2723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masaki-murata-dblpijxcbff",
+   "name": "Masaki Murata",
+   "aliases": [],
+   "dblp": [
+    "89/2155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qing-ma-dblpdaxeffg",
+   "name": "Qing Ma",
+   "aliases": [],
+   "dblp": [
+    "30/4556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralph-grishman-dblpdcxdbhf",
+   "name": "Ralph Grishman",
+   "aliases": [],
+   "dblp": [
+    "32/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sachiyo-tsukawaki-dblpbchxgjcb",
+   "name": "Sachiyo Tsukawaki",
+   "aliases": [],
+   "dblp": [
+    "127/6921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddharth-patwardhan-dblpafxgfgc",
+   "name": "Siddharth Patwardhan",
+   "aliases": [],
+   "dblp": [
+    "05/6562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-walter-dblpffxjcb",
+   "name": "Stephan Walter",
+   "aliases": [],
+   "dblp": [
+    "55/921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tamotsu-shirado-dblpbdxbdef",
+   "name": "Tamotsu Shirado",
+   "aliases": [],
+   "dblp": [
+    "13/1345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshiyuki-kanamaru-dblpaexgfae",
+   "name": "Toshiyuki Kanamaru",
+   "aliases": [],
+   "dblp": [
+    "04/6504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yousif-almas-dblpdgxdjbg",
+   "name": "Yousif Almas",
+   "aliases": [],
+   "dblp": [
+    "36/3916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-elaine-califf-dblpdhxgbib",
+   "name": "Mary Elaine Califf",
+   "aliases": [],
+   "dblp": [
+    "37/6181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roman-yangarber-dblpfgxefic",
+   "name": "Roman Yangarber",
+   "aliases": [],
+   "dblp": [
+    "56/4582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "iebeyond2006:000",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Development of an Automatic Trend Exploration System using the MuST Data Collection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masaki-murata-dblpijxcbff",
+     "as_printed": "Masaki Murata"
+    },
+    {
+     "id": "name:koji-ichii-dblpbebxjiic",
+     "as_printed": "Koji Ichii"
+    },
+    {
+     "id": "name:qing-ma-dblpdaxeffg",
+     "as_printed": "Qing Ma"
+    },
+    {
+     "id": "name:tamotsu-shirado-dblpbdxbdef",
+     "as_printed": "Tamotsu Shirado"
+    },
+    {
+     "id": "name:toshiyuki-kanamaru-dblpaexgfae",
+     "as_printed": "Toshiyuki Kanamaru"
+    },
+    {
+     "id": "name:sachiyo-tsukawaki-dblpbchxgjcb",
+     "as_printed": "Sachiyo Tsukawaki"
+    },
+    {
+     "id": "name:hitoshi-isahara-dblpaixdgcd",
+     "as_printed": "Hitoshi Isahara"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:001",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Comparing Information Extraction Pattern Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-stevenson-dblpgixgyb",
+     "as_printed": "Mark Stevenson"
+    },
+    {
+     "id": "name:mark-a-greenwood-dblpefxfcbe",
+     "as_printed": "Mark A. Greenwood"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:002",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Automatic Extraction of Definitions from German Court Decisions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephan-walter-dblpffxjcb",
+     "as_printed": "Stephan Walter"
+    },
+    {
+     "id": "name:manfred-pinkal-dblpgdxchcd",
+     "as_printed": "Manfred Pinkal"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:003",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Improving Semi-supervised Acquisition of Relation Extraction Patterns",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-a-greenwood-dblpefxfcbe",
+     "as_printed": "Mark A. Greenwood"
+    },
+    {
+     "id": "name:mark-stevenson-dblpgixgyb",
+     "as_printed": "Mark Stevenson"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:004",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Automatic Knowledge Representation using a Graph-based Algorithm for Language-Independent Lexical Chaining",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gael-dias-dblpfjxbibg",
+     "as_printed": "Gaël Dias"
+    },
+    {
+     "id": "name:claudia-santos",
+     "as_printed": "Cláudia Santos"
+    },
+    {
+     "id": "name:guillaume-cleuziou-dblpgbxfef",
+     "as_printed": "Guillaume Cleuziou"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:005",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Data Selection in Semi-supervised Learning for Name Tagging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heng-ji-dblpgbxceaiyb",
+     "as_printed": "Heng Ji"
+    },
+    {
+     "id": "name:ralph-grishman-dblpdcxdbhf",
+     "as_printed": "Ralph Grishman"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:006",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "LoLo: A System based on Terminology for Multilingual Extraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yousif-almas-dblpdgxdjbg",
+     "as_printed": "Yousif Almas"
+    },
+    {
+     "id": "name:khurshid-ahmad",
+     "as_printed": "Khurshid Ahmad"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:007",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Learning Domain-Specific Information Extraction Patterns from the Web",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddharth-patwardhan-dblpafxgfgc",
+     "as_printed": "Siddharth Patwardhan"
+    },
+    {
+     "id": "name:ellen-riloff-dblprxeriloff",
+     "as_printed": "Ellen Riloff"
+    }
+   ]
+  },
+  {
+   "id": "iebeyond2006:008",
+   "edition": 1,
+   "year": 2006,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iebeyond2006:009",
+   "edition": 1,
+   "year": 2006,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mary-elaine-califf-dblpdhxgbib",
+     "as_printed": "Mary Elaine Califf",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-a-greenwood-dblpefxfcbe",
+     "as_printed": "Mark A. Greenwood",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-stevenson-dblpgixgyb",
+     "as_printed": "Mark Stevenson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roman-yangarber-dblpfgxefic",
+     "as_printed": "Roman Yangarber",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

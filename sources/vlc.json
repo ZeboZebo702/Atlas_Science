@@ -1,0 +1,2395 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "vlc",
+  "short": "VLC",
+  "name": "Workshop on Very Large Corpora",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/vlc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1993,
+   "dates": "June 22-26, 1993",
+   "place": "Columbus, OH, USA",
+   "web": "https://aclanthology.org/volumes/W93-03/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 2,
+   "year": 1995,
+   "dates": "June 26-30, 1995",
+   "place": "Cambridge, MA, USA",
+   "web": "https://aclanthology.org/volumes/W95-01/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 3,
+   "year": 1998,
+   "dates": "August 10-14, 1998",
+   "place": "Montreal, Canada",
+   "web": "https://aclanthology.org/volumes/W98-11/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:kenneth-church-dblpcxkennethwardchurch",
+   "name": "Kenneth Church",
+   "aliases": [
+    "Kenneth Ward Church",
+    "Kenneth W. Church"
+   ],
+   "dblp": [
+    "c/KennethWardChurch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eugene-charniak-dblpcxecharniak",
+   "name": "Eugene Charniak",
+   "aliases": [],
+   "dblp": [
+    "c/ECharniak"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chao-huang-chang-dblpfaxffhc",
+   "name": "Chao-Huang Chang",
+   "aliases": [],
+   "dblp": [
+    "50/5572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ellen-riloff-dblprxeriloff",
+   "name": "Ellen Riloff",
+   "aliases": [],
+   "dblp": [
+    "r/ERiloff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-collins-dblpcjxbdeayb",
+   "name": "Michael Collins",
+   "aliases": [],
+   "dblp": [
+    "29/1340-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mitch-marcus-dblpijxciab",
+   "name": "Mitchell P. Marcus",
+   "aliases": [
+    "Mitch Marcus"
+   ],
+   "dblp": [
+    "89/2801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-resnik-dblppxphilipresnik",
+   "name": "Philip Resnik",
+   "aliases": [],
+   "dblp": [
+    "p/PhilipResnik"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralph-grishman-dblpdcxdbhf",
+   "name": "Ralph Grishman",
+   "aliases": [],
+   "dblp": [
+    "32/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-kershenbaum-dblpgdxgaah",
+   "name": "Aaron Kershenbaum",
+   "aliases": [],
+   "dblp": [
+    "63/6007"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiro-umemura-dblpcbdxegcg",
+   "name": "Akihiro Umemura",
+   "aliases": [],
+   "dblp": [
+    "213/4626"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-collier-dblphbxeadb",
+   "name": "Alex Collier",
+   "aliases": [],
+   "dblp": [
+    "71/4031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-m-malek-dblpcbdxeibd",
+   "name": "Alexander M. Malek",
+   "aliases": [],
+   "dblp": [
+    "213/4813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-borthwick-dblpjixbjjh",
+   "name": "Andrew Borthwick",
+   "aliases": [],
+   "dblp": [
+    "98/1997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-golding-dblpebxcjje",
+   "name": "Andrew Golding",
+   "aliases": [],
+   "dblp": [
+    "41/2994"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antoinette-renouf-dblpbbxfbja",
+   "name": "Antoinette Renouf",
+   "aliases": [],
+   "dblp": [
+    "11/5190"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arantza-casillas-dblpecxgfgd",
+   "name": "Arantza Casillas",
+   "aliases": [],
+   "dblp": [
+    "42/6563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atro-voutilainen-dblpdixbibg",
+   "name": "Atro Voutilainen",
+   "aliases": [],
+   "dblp": [
+    "38/1816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carl-de-marcken-dblpjexdbca",
+   "name": "Carl de Marcken",
+   "aliases": [],
+   "dblp": [
+    "94/3120"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chang-ning-huang-dblpfdxeaib",
+   "name": "Chang-ning Huang",
+   "aliases": [],
+   "dblp": [
+    "53/4081"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-der-chen-dblpcbdxeeeh",
+   "name": "Cheng-der Chen",
+   "aliases": [],
+   "dblp": [
+    "213/4447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-ming-guo-dblpjhxdhba",
+   "name": "Cheng-ming Guo",
+   "aliases": [],
+   "dblp": [
+    "97/3710"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:clint-scovel-dblpcfxcjdf",
+   "name": "Clint Scovel",
+   "aliases": [],
+   "dblp": [
+    "25/2935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cornelia-h-parkes-dblpcbdxegaf",
+   "name": "Cornelia H. Parkes",
+   "aliases": [],
+   "dblp": [
+    "213/4605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cynthia-a-thompson-dblpchxcahb",
+   "name": "Cynthia A. Thompson",
+   "aliases": [],
+   "dblp": [
+    "27/2071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-marcu-dblpafxfdcg",
+   "name": "Daniel Marcu",
+   "aliases": [],
+   "dblp": [
+    "05/5326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-elworthy-dblpcgxefhb",
+   "name": "David Elworthy",
+   "aliases": [],
+   "dblp": [
+    "26/4571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dekai-wu-dblpgixdeif",
+   "name": "Dekai Wu",
+   "aliases": [],
+   "dblp": [
+    "68/3485"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elisabeth-breidt-dblpcbdxeiic",
+   "name": "Elisabeth Breidt",
+   "aliases": [],
+   "dblp": [
+    "213/4882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elizabeth-d-liddy-dblplxelizabethdliddy",
+   "name": "Elizabeth D. Liddy",
+   "aliases": [],
+   "dblp": [
+    "l/ElizabethDLiddy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-brill-dblpbixdghh",
+   "name": "Eric Brill",
+   "aliases": [],
+   "dblp": [
+    "18/3677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etsuko-suzuki-dblpbbjxbaic",
+   "name": "Etsuko Suzuki",
+   "aliases": [],
+   "dblp": [
+    "119/1082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eugene-agichtein-dblpcgxbbif",
+   "name": "Eugene Agichtein",
+   "aliases": [],
+   "dblp": [
+    "26/1185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fernando-pereira-dblppxfernandocnpereira",
+   "name": "Fernando Pereira",
+   "aliases": [],
+   "dblp": [
+    "p/FernandoCNPereira"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-foster-dblpacxbhbc",
+   "name": "George Foster",
+   "aliases": [],
+   "dblp": [
+    "02/1712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geunbae-lee-dblplxgglee",
+   "name": "Geunbae Lee",
+   "aliases": [],
+   "dblp": [
+    "l/GGLee"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-riccardi-dblpchxbdbd",
+   "name": "Giuseppe Riccardi",
+   "aliases": [],
+   "dblp": [
+    "27/1313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guido-minnen-dblpcjxehc",
+   "name": "Guido Minnen",
+   "aliases": [],
+   "dblp": [
+    "29/472"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroyuki-shinnou-dblpbhxggeg",
+   "name": "Hiroyuki Shinnou",
+   "aliases": [],
+   "dblp": [
+    "17/6646"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hsin-hsi-chen-dblpiexdbda",
+   "name": "Hsin-Hsi Chen",
+   "aliases": [],
+   "dblp": [
+    "84/3130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:i-dan-melamed-dblpbgxdf",
+   "name": "I. Dan Melamed",
+   "aliases": [],
+   "dblp": [
+    "16/35"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ido-dagan-dblpjfxcie",
+   "name": "Ido Dagan",
+   "aliases": [],
+   "dblp": [
+    "95/284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-brooks-dblpgexbbaf",
+   "name": "James Brooks",
+   "aliases": [],
+   "dblp": [
+    "64/1105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-cloeren-dblpcbdxefhd",
+   "name": "Jan Cloeren",
+   "aliases": [],
+   "dblp": [
+    "213/4573"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janyce-m-wiebe-dblpbgxeaab",
+   "name": "Janyce M. Wiebe",
+   "aliases": [],
+   "dblp": [
+    "16/4001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jay-shoen-dblpcbdxeehd",
+   "name": "Jay Shoen",
+   "aliases": [],
+   "dblp": [
+    "213/4473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeongwon-cha-dblpjexgidg",
+   "name": "Jeongwon Cha",
+   "aliases": [],
+   "dblp": [
+    "94/6836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-yun-nie-dblpnxjianyunnie",
+   "name": "Jian-Yun Nie",
+   "aliases": [],
+   "dblp": [
+    "n/JianYunNie"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jing-shin-chang-dblpfaxcabf",
+   "name": "Jing-Shin Chang",
+   "aliases": [],
+   "dblp": [
+    "50/2015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joe-zhou-dblpggxii",
+   "name": "Joe Zhou",
+   "aliases": [],
+   "dblp": [
+    "66/88"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-carroll-dblpcxjohnacarroll",
+   "name": "John Carroll",
+   "aliases": [],
+   "dblp": [
+    "c/JohnACarroll"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-hale-dblphgxcabh",
+   "name": "John Hale",
+   "aliases": [],
+   "dblp": [
+    "76/2017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-sterling-dblpefxdifj",
+   "name": "John Sterling",
+   "aliases": [],
+   "dblp": [
+    "45/3859"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jong-hyeok-lee-dblpefxid",
+   "name": "Jong-Hyeok Lee",
+   "aliases": [],
+   "dblp": [
+    "45/83"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseba-abaitua-dblpifxdfgi",
+   "name": "Joseba Abaitua",
+   "aliases": [],
+   "dblp": [
+    "85/3568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-hochberg-dblpiaxgbgb",
+   "name": "Judith Hochberg",
+   "aliases": [],
+   "dblp": [
+    "80/6161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-l-klavans-dblpkxjudithklavans",
+   "name": "Judith L. Klavans",
+   "aliases": [],
+   "dblp": [
+    "k/JudithKlavans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathleen-r-mckeown-dblpmxkathleenmckeown",
+   "name": "Kathleen R. McKeown",
+   "aliases": [],
+   "dblp": [
+    "m/KathleenMcKeown"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keh-yih-su-dblpbcxji",
+   "name": "Keh-Yih Su",
+   "aliases": [],
+   "dblp": [
+    "12/98"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keitha-murray-dblphixffja",
+   "name": "Keitha Murray",
+   "aliases": [],
+   "dblp": [
+    "78/5590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-j-mckeever-dblpbgxbeja",
+   "name": "Kenneth J. McKeever",
+   "aliases": [],
+   "dblp": [
+    "16/1490"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyoji-umemura-dblphaxeaai",
+   "name": "Kyoji Umemura",
+   "aliases": [],
+   "dblp": [
+    "70/4008"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:l-j-evett-dblpiexgeef",
+   "name": "L.J. Evett",
+   "aliases": [],
+   "dblp": [
+    "84/6445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lance-ramshaw-dblpacxhgh",
+   "name": "Lance Ramshaw",
+   "aliases": [],
+   "dblp": [
+    "02/767"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-wettler-dblpgbxgfae",
+   "name": "Manfred Wettler",
+   "aliases": [],
+   "dblp": [
+    "61/6504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-johnson-dblphfxggdcyb",
+   "name": "Mark Johnson",
+   "aliases": [],
+   "dblp": [
+    "75/6632-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-schmelzenbach-dblpcbdxeegi",
+   "name": "Mark Schmelzenbach",
+   "aliases": [],
+   "dblp": [
+    "213/4468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marti-a-hearst-dblphxmartiahearst",
+   "name": "Marti A. Hearst",
+   "aliases": [],
+   "dblp": [
+    "h/MartiAHearst"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mike-pacey-dblpcbdxeeid",
+   "name": "Mike Pacey",
+   "aliases": [],
+   "dblp": [
+    "213/4483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikio-yamamoto-dblpdbxgefb",
+   "name": "Mikio Yamamoto",
+   "aliases": [],
+   "dblp": [
+    "31/6451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-yen-kan-dblpkxminyenkan",
+   "name": "Min-Yen Kan",
+   "aliases": [],
+   "dblp": [
+    "k/MinYenKan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naftali-tishby-dblpadxcbhg",
+   "name": "Naftali Tishby",
+   "aliases": [],
+   "dblp": [
+    "03/2176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-ide-dblpixnancyide",
+   "name": "Nancy Ide",
+   "aliases": [],
+   "dblp": [
+    "i/NancyIde"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niyu-ge-dblpdgxfjea",
+   "name": "Niyu Ge",
+   "aliases": [],
+   "dblp": [
+    "36/5940"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paola-merlo-dblpjexcjah",
+   "name": "Paola Merlo",
+   "aliases": [],
+   "dblp": [
+    "94/2907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pascale-fung-dblpcjxebih",
+   "name": "Pascale Fung",
+   "aliases": [],
+   "dblp": [
+    "29/4187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pete-dapkus-dblpcbdxehci",
+   "name": "Pete Dapkus",
+   "aliases": [],
+   "dblp": [
+    "213/4728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-a-heeman-dblpbixdjag",
+   "name": "Peter A. Heeman",
+   "aliases": [],
+   "dblp": [
+    "18/3906"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-isabelle-dblphdxeach",
+   "name": "Pierre Isabelle",
+   "aliases": [],
+   "dblp": [
+    "73/4027"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raquel-martinez-dblpidxdgedyb",
+   "name": "Raquel Martinez",
+   "aliases": [],
+   "dblp": [
+    "83/3643-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+   "name": "Raymond J. Mooney",
+   "aliases": [],
+   "dblp": [
+    "m/RaymondJMooney"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rebecca-f-bruce-dblpccxdihc",
+   "name": "Rebecca F. Bruce",
+   "aliases": [],
+   "dblp": [
+    "22/3872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reinhard-rapp-dblpbdxccgh",
+   "name": "Reinhard Rapp",
+   "aliases": [],
+   "dblp": [
+    "13/2267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-schiaffino-dblpccxecej",
+   "name": "Robert Schiaffino",
+   "aliases": [],
+   "dblp": [
+    "22/4249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sam-hall-dblpcjxchdj",
+   "name": "Sam Hall",
+   "aliases": [],
+   "dblp": [
+    "29/2739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satoshi-sekine-dblpbaxbgd",
+   "name": "Satoshi Sekine",
+   "aliases": [],
+   "dblp": [
+    "10/163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-miller-dblpbixbjif",
+   "name": "Scott Miller",
+   "aliases": [],
+   "dblp": [
+    "18/1985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharon-goldwater-dblphfxfhjj",
+   "name": "Sharon Goldwater",
+   "aliases": [],
+   "dblp": [
+    "75/5799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srinivas-bangalore-dblpjexdfga",
+   "name": "Srinivas Bangalore",
+   "aliases": [],
+   "dblp": [
+    "94/3560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-d-alessio-dblpccxfgif",
+   "name": "Stephen D’Alessio",
+   "aliases": [],
+   "dblp": [
+    "22/5685"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suzanne-stevenson-dblpjjxeaab",
+   "name": "Suzanne Stevenson",
+   "aliases": [],
+   "dblp": [
+    "99/4001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:t-g-rose-dblpcjxejbd",
+   "name": "T.G. Rose",
+   "aliases": [],
+   "dblp": [
+    "29/4913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tadashi-nomoto-dblpifxcaia",
+   "name": "Tadashi Nomoto",
+   "aliases": [],
+   "dblp": [
+    "85/2080"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ted-briscoe-dblpagxgccc",
+   "name": "Ted Briscoe",
+   "aliases": [],
+   "dblp": [
+    "06/6222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thorsten-brants-dblpcjxbhgf",
+   "name": "Thorsten Brants",
+   "aliases": [],
+   "dblp": [
+    "29/1765"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-thomas-dblpecxhaci",
+   "name": "Timothy Thomas",
+   "aliases": [],
+   "dblp": [
+    "42/7028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomek-strzalkowski-dblpsxtomekstrzalkowski",
+   "name": "Tomek Strzalkowski",
+   "aliases": [],
+   "dblp": [
+    "s/TomekStrzalkowski"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-gale-dblpbcxeabb",
+   "name": "William Gale",
+   "aliases": [],
+   "dblp": [
+    "12/4011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:willian-gale-dblpcbdxeihe",
+   "name": "Willian Gale",
+   "aliases": [],
+   "dblp": [
+    "213/4874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wojciech-skut-dblphexebba",
+   "name": "Wojciech Skut",
+   "aliases": [],
+   "dblp": [
+    "74/4110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:woojin-paik-dblpcdxcbdg",
+   "name": "Woojin Paik",
+   "aliases": [],
+   "dblp": [
+    "23/2136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-tong-dblpjhxgigc",
+   "name": "Xiang Tong",
+   "aliases": [],
+   "dblp": [
+    "97/6862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-chung-lin-dblpejxcacb",
+   "name": "Yi-Chung Lin",
+   "aliases": [],
+   "dblp": [
+    "49/2021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoram-singer-dblpsxyoramsinger",
+   "name": "Yoram Singer",
+   "aliases": [],
+   "dblp": [
+    "s/YoramSinger"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-shi-lee-dblpcexdafh",
+   "name": "Yue-Shi Lee",
+   "aliases": [],
+   "dblp": [
+    "24/3057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuji-matsumoto-dblpbbxegbj",
+   "name": "Yuji Matsumoto",
+   "aliases": [],
+   "dblp": [
+    "11/4619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-yarowsky-dblpcfxdiaf",
+   "name": "David Yarowsky",
+   "aliases": [],
+   "dblp": [
+    "25/3805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "vlc1993:000",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Robust Bilingual Word Alignment for Machine Aided Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ido-dagan-dblpjfxcie",
+     "as_printed": "Ido Dagan"
+    },
+    {
+     "id": "name:kenneth-church-dblpcxkennethwardchurch",
+     "as_printed": "Kenneth Church"
+    },
+    {
+     "id": "name:willian-gale-dblpcbdxeihe",
+     "as_printed": "Willian Gale"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:001",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Robust Text Processing in Automated Information Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomek-strzalkowski-dblpsxtomekstrzalkowski",
+     "as_printed": "Tomek Strzalkowski"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:002",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Document Filtering using Semantic Information from a Machine Readable Dictionary",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elizabeth-d-liddy-dblplxelizabethdliddy",
+     "as_printed": "Elizabeth D. Liddy"
+    },
+    {
+     "id": "name:woojin-paik-dblpcdxcbdg",
+     "as_printed": "Woojin Paik"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:003",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Toward a Cross-Linguistic Tagset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-cloeren-dblpcbdxefhd",
+     "as_printed": "Jan Cloeren"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:004",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "HMM-Based Part-of-Speech Tagging for Chinese Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chao-huang-chang-dblpfaxffhc",
+     "as_printed": "Chao-Huang Chang"
+    },
+    {
+     "id": "name:cheng-der-chen-dblpcbdxeeeh",
+     "as_printed": "Cheng-der Chen"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:005",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "NPtool, a Detector of English Noun Phrases",
+   "session": "",
+   "people": [
+    {
+     "id": "name:atro-voutilainen-dblpdixbibg",
+     "as_printed": "Atro Voutilainen"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:006",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Structural Ambiguity and Conceptual Relations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philip-resnik-dblppxphilipresnik",
+     "as_printed": "Philip Resnik"
+    },
+    {
+     "id": "name:marti-a-hearst-dblphxmartiahearst",
+     "as_printed": "Marti A. Hearst"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:007",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Text Recognition and Collocations and Domain Codes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:t-g-rose-dblpcjxejbd",
+     "as_printed": "T.G. Rose"
+    },
+    {
+     "id": "name:l-j-evett-dblpiexgeef",
+     "as_printed": "L.J. Evett"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:008",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Extraction of V-N-Collocations from Text Corpora: A Feasibility Study for German",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elisabeth-breidt-dblpcbdxeiic",
+     "as_printed": "Elisabeth Breidt"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:009",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Computation of Word Associations Based on Co-occurrences of Words in Large Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manfred-wettler-dblpgbxgfae",
+     "as_printed": "Manfred Wettler"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:010",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Corpus-Based Adaptation Mechanisms for Chinese Homophone Disambiguation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chao-huang-chang-dblpfaxffhc",
+     "as_printed": "Chao-Huang Chang"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:011",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Example-Based Sense Tagging of Running Chinese Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiang-tong-dblpjhxgigc",
+     "as_printed": "Xiang Tong"
+    },
+    {
+     "id": "name:chang-ning-huang-dblpfdxeaib",
+     "as_printed": "Chang-ning Huang"
+    },
+    {
+     "id": "name:cheng-ming-guo-dblpjhxdhba",
+     "as_printed": "Cheng-ming Guo"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:012",
+   "edition": 1,
+   "year": 1993,
+   "kind": "paper",
+   "title": "Experience about Compound Dictionary on Computer Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kyoji-umemura-dblphaxeaai",
+     "as_printed": "Kyoji Umemura"
+    },
+    {
+     "id": "name:akihiro-umemura-dblpcbdxegcg",
+     "as_printed": "Akihiro Umemura"
+    },
+    {
+     "id": "name:etsuko-suzuki-dblpbbjxbaic",
+     "as_printed": "Etsuko Suzuki"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:013",
+   "edition": 1,
+   "year": 1993,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vlc1993:014",
+   "edition": 1,
+   "year": 1993,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kenneth-church-dblpcxkennethwardchurch",
+     "as_printed": "Kenneth Ward Church",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:000",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Unsupervised Learning of Disambiguation Rules for Part of Speech Tagging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-brill-dblpbixdghh",
+     "as_printed": "Eric Brill"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:001",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Lexical Heads, Phrase Structure and the Induction of Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:carl-de-marcken-dblpjexdbca",
+     "as_printed": "Carl de Marcken"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:002",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Prepositional Phrase Attachment through a Backed-off Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-collins-dblpcjxbdeayb",
+     "as_printed": "Michael Collins"
+    },
+    {
+     "id": "name:james-brooks-dblpgexbbaf",
+     "as_printed": "James Brooks"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:003",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "A Bayesian Hybrid Method for Context-sensitive Spelling Correction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-golding-dblpebxcjje",
+     "as_printed": "Andrew Golding"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:004",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Disambiguating Noun Groupings with Respect to Wordnet Senses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philip-resnik-dblppxphilipresnik",
+     "as_printed": "Philip Resnik"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:005",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Trainable Coarse Bilingual Grammars for Parallel Text Bracketing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dekai-wu-dblpgixdeif",
+     "as_printed": "Dekai Wu"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:006",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Text Chunking using Transformation-Based Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lance-ramshaw-dblpacxhgh",
+     "as_printed": "Lance Ramshaw"
+    },
+    {
+     "id": "name:mitch-marcus-dblpijxciab",
+     "as_printed": "Mitch Marcus"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:007",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Beyond Word N-Grams",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fernando-pereira-dblppxfernandocnpereira",
+     "as_printed": "Fernando Pereira"
+    },
+    {
+     "id": "name:yoram-singer-dblpsxyoramsinger",
+     "as_printed": "Yoram Singer"
+    },
+    {
+     "id": "name:naftali-tishby-dblpadxcbhg",
+     "as_printed": "Naftali Tishby"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:008",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Automatic Construction of a Chinese Electronic Dictionary",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jing-shin-chang-dblpfaxcabf",
+     "as_printed": "Jing-Shin Chang"
+    },
+    {
+     "id": "name:yi-chung-lin-dblpejxcacb",
+     "as_printed": "Yi-Chung Lin"
+    },
+    {
+     "id": "name:keh-yih-su-dblpbcxji",
+     "as_printed": "Keh-Yih Su"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:009",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Inverse Document Frequency (IDF): A Measure of Deviations from Poisson",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenneth-church-dblpcxkennethwardchurch",
+     "as_printed": "Kenneth Church"
+    },
+    {
+     "id": "name:william-gale-dblpbcxeabb",
+     "as_printed": "William Gale"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:010",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Automatic Suggestion of Significant Terms for a Predefined Topic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joe-zhou-dblpggxii",
+     "as_printed": "Joe Zhou"
+    },
+    {
+     "id": "name:pete-dapkus-dblpcbdxehci",
+     "as_printed": "Pete Dapkus"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:011",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Automatically Acquiring Conceptual Patterns without an Annotated Corpus",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ellen-riloff-dblprxeriloff",
+     "as_printed": "Ellen Riloff"
+    },
+    {
+     "id": "name:jay-shoen-dblpcbdxeehd",
+     "as_printed": "Jay Shoen"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:012",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Development of a Partially Bracketed Corpus with Part-of-Speech Information Only",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hsin-hsi-chen-dblpiexdbda",
+     "as_printed": "Hsin-Hsi Chen"
+    },
+    {
+     "id": "name:yue-shi-lee-dblpcexdafh",
+     "as_printed": "Yue-Shi Lee"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:013",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Compiling Bilingual Lexicon Entries From a Non-Parallel English-Chinese Corpus",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pascale-fung-dblpcjxebih",
+     "as_printed": "Pascale Fung"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:014",
+   "edition": 2,
+   "year": 1995,
+   "kind": "paper",
+   "title": "Automatic Evaluation and Uniform Filter Cascades for Inducing N-Best Translation Lexicons",
+   "session": "",
+   "people": [
+    {
+     "id": "name:i-dan-melamed-dblpbgxdf",
+     "as_printed": "I. Dan Melamed"
+    }
+   ]
+  },
+  {
+   "id": "vlc1995:015",
+   "edition": 2,
+   "year": 1995,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vlc1995:016",
+   "edition": 2,
+   "year": 1995,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:david-yarowsky-dblpcfxdiaf",
+     "as_printed": "David Yarowsky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kenneth-church-dblpcxkennethwardchurch",
+     "as_printed": "Kenneth Church",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:000",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Bayesian Stratified Sampling to Assess Corpus Utility",
+   "session": "",
+   "people": [
+    {
+     "id": "name:judith-hochberg-dblpiaxgbgb",
+     "as_printed": "Judith Hochberg"
+    },
+    {
+     "id": "name:clint-scovel-dblpcfxcjdf",
+     "as_printed": "Clint Scovel"
+    },
+    {
+     "id": "name:timothy-thomas-dblpecxhaci",
+     "as_printed": "Timothy Thomas"
+    },
+    {
+     "id": "name:sam-hall-dblpcjxchdj",
+     "as_printed": "Sam Hall"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:001",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Encoding Linguistic Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nancy-ide-dblpixnancyide",
+     "as_printed": "Nancy Ide"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:002",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Using a Probabilistic Translation Model for Cross-Language Information Retrieval",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jian-yun-nie-dblpnxjianyunnie",
+     "as_printed": "Jian-Yun Nie"
+    },
+    {
+     "id": "name:pierre-isabelle-dblphdxeach",
+     "as_printed": "Pierre Isabelle"
+    },
+    {
+     "id": "name:george-foster-dblpacxbhbc",
+     "as_printed": "George Foster"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:003",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Using Suffix Arrays to Compute Term Frequency and Document Frequency for All Substrings in a Corpus",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mikio-yamamoto-dblpdbxgefb",
+     "as_printed": "Mikio Yamamoto"
+    },
+    {
+     "id": "name:kenneth-church-dblpcxkennethwardchurch",
+     "as_printed": "Kenneth W. Church"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:004",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Semantic Tagging using a Probabilistic Context Free Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-collins-dblpcjxbdeayb",
+     "as_printed": "Michael Collins"
+    },
+    {
+     "id": "name:scott-miller-dblpbixbjif",
+     "as_printed": "Scott Miller"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:005",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "An Empirical Approach to Conceptual Case Frame Acquisition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ellen-riloff-dblprxeriloff",
+     "as_printed": "Ellen Riloff"
+    },
+    {
+     "id": "name:mark-schmelzenbach-dblpcbdxeegi",
+     "as_printed": "Mark Schmelzenbach"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:006",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Semantic Lexicon Acquisition for Learning Natural Language Interfaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cynthia-a-thompson-dblpchxcahb",
+     "as_printed": "Cynthia A. Thompson"
+    },
+    {
+     "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond J. Mooney"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:007",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "The Effect of Topological Structure on Hierarchical Text Categorization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-d-alessio-dblpccxfgif",
+     "as_printed": "Stephen D’Alessio"
+    },
+    {
+     "id": "name:keitha-murray-dblphixffja",
+     "as_printed": "Keitha Murray"
+    },
+    {
+     "id": "name:robert-schiaffino-dblpccxecej",
+     "as_printed": "Robert Schiaffino"
+    },
+    {
+     "id": "name:aaron-kershenbaum-dblpgdxgaah",
+     "as_printed": "Aaron Kershenbaum"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:008",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Refining the Automatic Identification of Conceptual Relations in Large-scale Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alex-collier-dblphbxeadb",
+     "as_printed": "Alex Collier"
+    },
+    {
+     "id": "name:mike-pacey-dblpcbdxeeid",
+     "as_printed": "Mike Pacey"
+    },
+    {
+     "id": "name:antoinette-renouf-dblpbbxfbja",
+     "as_printed": "Antoinette Renouf"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:009",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Generalized unknown morpheme guessing for hybrid POS tagging of Korean",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeongwon-cha-dblpjexgidg",
+     "as_printed": "Jeongwon Cha"
+    },
+    {
+     "id": "name:geunbae-lee-dblplxgglee",
+     "as_printed": "Geunbae Lee"
+    },
+    {
+     "id": "name:jong-hyeok-lee-dblpefxid",
+     "as_printed": "Jong-Hyeok Lee"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:010",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Language Identification With Confidence Limits",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-elworthy-dblpcgxefhb",
+     "as_printed": "David Elworthy"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:011",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Aligning tagged bitexts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raquel-martinez-dblpidxdgedyb",
+     "as_printed": "Raquel Martinez"
+    },
+    {
+     "id": "name:joseba-abaitua-dblpifxdfgi",
+     "as_printed": "Joseba Abaitua"
+    },
+    {
+     "id": "name:arantza-casillas-dblpecxgfgd",
+     "as_printed": "Arantza Casillas"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:012",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Towards Unsupervised Extraction of Verb Paradigms from Large Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cornelia-h-parkes-dblpcbdxegaf",
+     "as_printed": "Cornelia H. Parkes"
+    },
+    {
+     "id": "name:alexander-m-malek-dblpcbdxeibd",
+     "as_printed": "Alexander M. Malek"
+    },
+    {
+     "id": "name:mitch-marcus-dblpijxciab",
+     "as_printed": "Mitchell P. Marcus"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:013",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Can Subcategorisation Probabilities Help a Statistical Parser",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-carroll-dblpcxjohnacarroll",
+     "as_printed": "John Carroll"
+    },
+    {
+     "id": "name:guido-minnen-dblpcjxehc",
+     "as_printed": "Guido Minnen"
+    },
+    {
+     "id": "name:ted-briscoe-dblpagxgccc",
+     "as_printed": "Ted Briscoe"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:014",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Edge-Based Best-First Chart Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eugene-charniak-dblpcxecharniak",
+     "as_printed": "Eugene Charniak"
+    },
+    {
+     "id": "name:sharon-goldwater-dblphfxfhjj",
+     "as_printed": "Sharon Goldwater"
+    },
+    {
+     "id": "name:mark-johnson-dblphfxggdcyb",
+     "as_printed": "Mark Johnson"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:015",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "What grammars tell us about corpora: the case of reduced relative clauses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paola-merlo-dblpjexcjah",
+     "as_printed": "Paola Merlo"
+    },
+    {
+     "id": "name:suzanne-stevenson-dblpjjxeaab",
+     "as_printed": "Suzanne Stevenson"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:016",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "A Maximum-Entropy Partial Parser for Unrestricted Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wojciech-skut-dblphexebba",
+     "as_printed": "Wojciech Skut"
+    },
+    {
+     "id": "name:thorsten-brants-dblpcjxbhgf",
+     "as_printed": "Thorsten Brants"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:017",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Exploiting Diverse Knowledge Sources via Maximum Entropy in Named Entity Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-borthwick-dblpjixbjjh",
+     "as_printed": "Andrew Borthwick"
+    },
+    {
+     "id": "name:john-sterling-dblpefxdifj",
+     "as_printed": "John Sterling"
+    },
+    {
+     "id": "name:eugene-agichtein-dblpcgxbbif",
+     "as_printed": "Eugene Agichtein"
+    },
+    {
+     "id": "name:ralph-grishman-dblpdcxdbhf",
+     "as_printed": "Ralph Grishman"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:018",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "A Statistical Approach to Anaphora Resolution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:niyu-ge-dblpdgxfjea",
+     "as_printed": "Niyu Ge"
+    },
+    {
+     "id": "name:john-hale-dblphgxcabh",
+     "as_printed": "John Hale"
+    },
+    {
+     "id": "name:eugene-charniak-dblpcxecharniak",
+     "as_printed": "Eugene Charniak"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:019",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "A Decision Tree Method for Finding and Classifying Names in Japanese Texts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:satoshi-sekine-dblpbaxbgd",
+     "as_printed": "Satoshi Sekine"
+    },
+    {
+     "id": "name:ralph-grishman-dblpdcxdbhf",
+     "as_printed": "Ralph Grishman"
+    },
+    {
+     "id": "name:hiroyuki-shinnou-dblpbhxggeg",
+     "as_printed": "Hiroyuki Shinnou"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:020",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "POS Tagging versus Classes in Language Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peter-a-heeman-dblpbixdjag",
+     "as_printed": "Peter A. Heeman"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:021",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Automatic Acquisition of Phrase Grammars for Stochastic Language Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:giuseppe-riccardi-dblpchxbdbd",
+     "as_printed": "Giuseppe Riccardi"
+    },
+    {
+     "id": "name:srinivas-bangalore-dblpjexdfga",
+     "as_printed": "Srinivas Bangalore"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:022",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Linear Segmentation and Segment Significance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:min-yen-kan-dblpkxminyenkan",
+     "as_printed": "Min-Yen Kan"
+    },
+    {
+     "id": "name:judith-l-klavans-dblpkxjudithklavans",
+     "as_printed": "Judith L. Klavans"
+    },
+    {
+     "id": "name:kathleen-r-mckeown-dblpmxkathleenmckeown",
+     "as_printed": "Kathleen R. McKeown"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:023",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Improving summarization through rhetorical parsing tuning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-marcu-dblpafxfdcg",
+     "as_printed": "Daniel Marcu"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:024",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Discourse Parsing: A Decision Tree Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tadashi-nomoto-dblpifxcaia",
+     "as_printed": "Tadashi Nomoto"
+    },
+    {
+     "id": "name:yuji-matsumoto-dblpbbxegbj",
+     "as_printed": "Yuji Matsumoto"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:025",
+   "edition": 3,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Mapping Collocational Properties into Machine Learning Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:janyce-m-wiebe-dblpbgxeaab",
+     "as_printed": "Janyce M. Wiebe"
+    },
+    {
+     "id": "name:kenneth-j-mckeever-dblpbgxbeja",
+     "as_printed": "Kenneth J. McKeever"
+    },
+    {
+     "id": "name:rebecca-f-bruce-dblpccxdihc",
+     "as_printed": "Rebecca F. Bruce"
+    }
+   ]
+  },
+  {
+   "id": "vlc1998:026",
+   "edition": 3,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vlc1998:027",
+   "edition": 3,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:eugene-charniak-dblpcxecharniak",
+     "as_printed": "Eugene Charniak",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

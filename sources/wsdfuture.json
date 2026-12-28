@@ -1,0 +1,779 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wsdfuture",
+  "short": "Word Sense Disambiguation",
+  "name": "SIGLEX Workshop on Word Sense Disambiguation: Recent Successes and Future Directions",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/wsdfuture/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2002,
+   "dates": "July 6-12, 2002",
+   "place": "Philadelphia, PA, USA",
+   "web": "https://aclanthology.org/volumes/W02-08/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:antal-van-den-bosch-dblpbxavdbosch",
+   "name": "Antal van den Bosch",
+   "aliases": [],
+   "dblp": [
+    "b/AvdBosch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iris-hendrickx-dblpdfxcdda",
+   "name": "Iris Hendrickx",
+   "aliases": [],
+   "dblp": [
+    "35/2330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-c-litkowski-dblpjexecdj",
+   "name": "Kenneth C. Litkowski",
+   "aliases": [],
+   "dblp": [
+    "94/4239"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ted-pedersen-dblphbxhja",
+   "name": "Ted Pedersen",
+   "aliases": [],
+   "dblp": [
+    "71/790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:veronique-hoste-dblphxveroniquehoste",
+   "name": "Veronique Hoste",
+   "aliases": [],
+   "dblp": [
+    "h/VeroniqueHoste"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walter-daelemans-dblpdxwalterdaelemans",
+   "name": "Walter Daelemans",
+   "aliases": [],
+   "dblp": [
+    "d/WalterDaelemans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+   "name": "Patrick Saint-Dizier",
+   "aliases": [],
+   "dblp": [
+    "s/PatrickSaintDizier"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rada-mihalcea-dblpmxradamihalcea",
+   "name": "Rada Mihalcea",
+   "aliases": [],
+   "dblp": [
+    "m/RadaMihalcea"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alda-mari-dblpaaxcbcj",
+   "name": "Alda Mari",
+   "aliases": [],
+   "dblp": [
+    "00/2129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-korhonen-dblpbexgfdc",
+   "name": "Anna Korhonen",
+   "aliases": [],
+   "dblp": [
+    "14/6532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-d-manning-dblpmxchristopherdmanning",
+   "name": "Christopher D. Manning",
+   "aliases": [],
+   "dblp": [
+    "m/ChristopherDManning"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-klein-dblpjdxgaifyb",
+   "name": "Dan Klein",
+   "aliases": [],
+   "dblp": [
+    "93/6085-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-tufis-dblpcixcjec",
+   "name": "Dan Tufis",
+   "aliases": [],
+   "dblp": [
+    "28/2942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-martinez-dblpacxfhhdyb",
+   "name": "David Martinez",
+   "aliases": [],
+   "dblp": [
+    "02/5773-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diana-mccarthy-dblpejxbbce",
+   "name": "Diana McCarthy",
+   "aliases": [],
+   "dblp": [
+    "49/1124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuelle-cannesson-dblpbicxiijh",
+   "name": "Emmanuelle Cannesson",
+   "aliases": [],
+   "dblp": [
+    "182/8897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eneko-agirre-dblpaxenekoagirre",
+   "name": "Eneko Agirre",
+   "aliases": [],
+   "dblp": [
+    "a/EnekoAgirre"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felisa-verdejo-dblpvxmfelisaverdejo",
+   "name": "Felisa Verdejo",
+   "aliases": [],
+   "dblp": [
+    "v/MFelisaVerdejo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:h-tolga-ilhan-dblpcbdxdeef",
+   "name": "H. Tolga Ilhan",
+   "aliases": [],
+   "dblp": [
+    "213/3445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoa-trang-dang-dblpacxbdfg",
+   "name": "Hoa Trang Dang",
+   "aliases": [],
+   "dblp": [
+    "02/1356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irina-chugur-dblpbhxcifb",
+   "name": "Irina Chugur",
+   "aliases": [],
+   "dblp": [
+    "17/2851"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judita-preiss-dblpcbxdhbc",
+   "name": "Judita Preiss",
+   "aliases": [],
+   "dblp": [
+    "21/3712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julio-gonzalo-dblpfcxdffj",
+   "name": "Julio Gonzalo",
+   "aliases": [],
+   "dblp": [
+    "52/3559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristina-toutanova-dblpcfxbfca",
+   "name": "Kristina Toutanova",
+   "aliases": [],
+   "dblp": [
+    "25/1520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martha-palmer-dblppxmarthastonepalmer",
+   "name": "Martha Palmer",
+   "aliases": [],
+   "dblp": [
+    "p/MarthaStonePalmer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikel-lersundi-dblpeixcagc",
+   "name": "Mikel Lersundi",
+   "aliases": [],
+   "dblp": [
+    "48/2062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-ide-dblpixnancyide",
+   "name": "Nancy Ide",
+   "aliases": [],
+   "dblp": [
+    "i/NancyIde"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radu-florian-dblpjbxggd",
+   "name": "Radu Florian",
+   "aliases": [],
+   "dblp": [
+    "91/663"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-wicentowski-dblpaexdhjb",
+   "name": "Richard Wicentowski",
+   "aliases": [],
+   "dblp": [
+    "04/3791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sepandar-d-kamvar-dblpfdxfaae",
+   "name": "Sepandar D. Kamvar",
+   "aliases": [],
+   "dblp": [
+    "53/5004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-chklovski-dblpjfxgjjf",
+   "name": "Timothy Chklovski",
+   "aliases": [],
+   "dblp": [
+    "95/6995"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomaz-erjavec-dblpgjxfbaf",
+   "name": "Tomaz Erjavec",
+   "aliases": [],
+   "dblp": [
+    "69/5105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-edmonds-dblpexphilipedmonds",
+   "name": "Philip Edmonds",
+   "aliases": [],
+   "dblp": [
+    "e/PhilipEdmonds"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wsdfuture2002:000",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "A Multilingual Approach to Disambiguate Prepositions and Case Suffixes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eneko-agirre-dblpaxenekoagirre",
+     "as_printed": "Eneko Agirre"
+    },
+    {
+     "id": "name:mikel-lersundi-dblpeixcagc",
+     "as_printed": "Mikel Lersundi"
+    },
+    {
+     "id": "name:david-martinez-dblpacxfhhdyb",
+     "as_printed": "David Martinez"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:001",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Digraph Analysis of Dictionary Preposition definition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenneth-c-litkowski-dblpjexecdj",
+     "as_printed": "Kenneth C. Litkowski"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:002",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Under-specification and contextual variability of abstract",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alda-mari-dblpaaxcbcj",
+     "as_printed": "Alda Mari"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:003",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Defining and Representing Preposition Senses: a preliminary analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emmanuelle-cannesson-dblpbicxiijh",
+     "as_printed": "Emmanuelle Cannesson"
+    },
+    {
+     "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+     "as_printed": "Patrick Saint-Dizier"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:004",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "A Study of Polysemy and Sense Proximity in the Senseval-2 Test Suite",
+   "session": "",
+   "people": [
+    {
+     "id": "name:irina-chugur-dblpbhxcifb",
+     "as_printed": "Irina Chugur"
+    },
+    {
+     "id": "name:julio-gonzalo-dblpfcxdffj",
+     "as_printed": "Julio Gonzalo"
+    },
+    {
+     "id": "name:felisa-verdejo-dblpvxmfelisaverdejo",
+     "as_printed": "Felisa Verdejo"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:005",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Assessing System Agreement and Instance Difficulty in the Lexical",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ted-pedersen-dblphbxhja",
+     "as_printed": "Ted Pedersen"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:006",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Sense Information for Disambiguation: Confluence of Supervised and Unsupervised Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenneth-c-litkowski-dblpjexecdj",
+     "as_printed": "Kenneth C. Litkowski"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:007",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Sense Discrimination with Parallel Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nancy-ide-dblpixnancyide",
+     "as_printed": "Nancy Ide"
+    },
+    {
+     "id": "name:tomaz-erjavec-dblpgjxfbaf",
+     "as_printed": "Tomaz Erjavec"
+    },
+    {
+     "id": "name:dan-tufis-dblpcixcjec",
+     "as_printed": "Dan Tufis"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:008",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Dutch Word Sense Disambiguation: Optimizing the Localness of Context",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antal-van-den-bosch-dblpbxavdbosch",
+     "as_printed": "Antal van den Bosch"
+    },
+    {
+     "id": "name:iris-hendrickx-dblpdfxcdda",
+     "as_printed": "Iris Hendrickx"
+    },
+    {
+     "id": "name:veronique-hoste-dblphxveroniquehoste",
+     "as_printed": "Veronique Hoste"
+    },
+    {
+     "id": "name:walter-daelemans-dblpdxwalterdaelemans",
+     "as_printed": "Walter Daelemans"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:009",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Unsupervised Italian Word Sense Disambiguation using WordNets and Unlabeled Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:radu-florian-dblpjbxggd",
+     "as_printed": "Radu Florian"
+    },
+    {
+     "id": "name:richard-wicentowski-dblpaexdhjb",
+     "as_printed": "Richard Wicentowski"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:010",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Combining Heterogeneous Classifiers for Word Sense Disambiguation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dan-klein-dblpjdxgaifyb",
+     "as_printed": "Dan Klein"
+    },
+    {
+     "id": "name:kristina-toutanova-dblpcfxbfca",
+     "as_printed": "Kristina Toutanova"
+    },
+    {
+     "id": "name:h-tolga-ilhan-dblpcbdxdeef",
+     "as_printed": "H. Tolga Ilhan"
+    },
+    {
+     "id": "name:sepandar-d-kamvar-dblpfdxfaae",
+     "as_printed": "Sepandar D. Kamvar"
+    },
+    {
+     "id": "name:christopher-d-manning-dblpmxchristopherdmanning",
+     "as_printed": "Christopher D. Manning"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:011",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Evaluating the Effectiveness of Ensembles of Decision Trees",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ted-pedersen-dblphbxhja",
+     "as_printed": "Ted Pedersen"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:012",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Combining Contextual Features for Word Sense Disambiguation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hoa-trang-dang-dblpacxbdfg",
+     "as_printed": "Hoa Trang Dang"
+    },
+    {
+     "id": "name:martha-palmer-dblppxmarthastonepalmer",
+     "as_printed": "Martha Palmer"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:013",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Evaluating the results of a memory-based word-expert approach to unrestricted word sense disambiguation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:veronique-hoste-dblphxveroniquehoste",
+     "as_printed": "Veronique Hoste"
+    },
+    {
+     "id": "name:walter-daelemans-dblpdxwalterdaelemans",
+     "as_printed": "Walter Daelemans"
+    },
+    {
+     "id": "name:iris-hendrickx-dblpdfxcdda",
+     "as_printed": "Iris Hendrickx"
+    },
+    {
+     "id": "name:antal-van-den-bosch-dblpbxavdbosch",
+     "as_printed": "Antal van den Bosch"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:014",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Improving Subcategorization Acquisition with WSD",
+   "session": "",
+   "people": [
+    {
+     "id": "name:judita-preiss-dblpcbxdhbc",
+     "as_printed": "Judita Preiss"
+    },
+    {
+     "id": "name:anna-korhonen-dblpbexgfdc",
+     "as_printed": "Anna Korhonen"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:015",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Lexical Substitution as a Task for WSD Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:diana-mccarthy-dblpejxbbce",
+     "as_printed": "Diana McCarthy"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:016",
+   "edition": 1,
+   "year": 2002,
+   "kind": "paper",
+   "title": "Building a Sense Tagged Corpus with Open Mind Word Expert",
+   "session": "",
+   "people": [
+    {
+     "id": "name:timothy-chklovski-dblpjfxgjjf",
+     "as_printed": "Timothy Chklovski"
+    },
+    {
+     "id": "name:rada-mihalcea-dblpmxradamihalcea",
+     "as_printed": "Rada Mihalcea"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:017",
+   "edition": 1,
+   "year": 2002,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wsdfuture2002:018",
+   "edition": 1,
+   "year": 2002,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:philip-edmonds-dblpexphilipedmonds",
+     "as_printed": "Philip Edmonds",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rada-mihalcea-dblpmxradamihalcea",
+     "as_printed": "Rada Mihalcea",
+     "role": "organizer"
+    },
+    {
+     "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+     "as_printed": "Patrick Saint-Dizier",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

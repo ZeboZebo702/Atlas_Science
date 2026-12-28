@@ -1,0 +1,3715 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bucc",
+  "short": "BUCC",
+  "name": "Workshop on Building and Using Comparable Corpora",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/bucc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2009,
+   "dates": "August 2-7, 2009",
+   "place": "Singapore",
+   "web": "https://aclanthology.org/volumes/W09-31/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 2,
+   "year": 2011,
+   "dates": "June 19-24, 2011",
+   "place": "Portland, OR, USA",
+   "web": "https://aclanthology.org/volumes/W11-12/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 3,
+   "year": 2013,
+   "dates": "August 4-9, 2013",
+   "place": "Sofia, Bulgaria",
+   "web": "https://aclanthology.org/volumes/W13-25/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 4,
+   "year": 2015,
+   "dates": "July 26-31, 2015",
+   "place": "Beijing, China",
+   "web": "https://aclanthology.org/volumes/W15-34/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 5,
+   "year": 2017,
+   "dates": "July 30 - August 4, 2017",
+   "place": "Vancouver, Canada",
+   "web": "https://aclanthology.org/volumes/W17-25/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:emmanuel-morin-dblpefxdjic",
+   "name": "Emmanuel Morin",
+   "aliases": [],
+   "dblp": [
+    "45/3982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+   "name": "Pierre Zweigenbaum",
+   "aliases": [],
+   "dblp": [
+    "61/1252"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philippe-langlais-dblpggxbbac",
+   "name": "Phillippe Langlais",
+   "aliases": [
+    "Philippe Langlais"
+   ],
+   "dblp": [
+    "66/1102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-sharoff-dblpejxgah",
+   "name": "Serge Sharoff",
+   "aliases": [],
+   "dblp": [
+    "49/607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-hazem-dblphaxbbadc",
+   "name": "Amir Hazem",
+   "aliases": [],
+   "dblp": [
+    "70/11032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reinhard-rapp-dblpbdxccgh",
+   "name": "Reinhard Rapp",
+   "aliases": [],
+   "dblp": [
+    "13/2267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beatrice-daille-dblpegxccf",
+   "name": "Béatrice Daille",
+   "aliases": [],
+   "dblp": [
+    "46/225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darja-fiser-dblpjfxegbe",
+   "name": "Darja Fišer",
+   "aliases": [],
+   "dblp": [
+    "95/4614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ekaterina-lapshinova-koltunski-dblphgxibgc",
+   "name": "Ekaterina Lapshinova-Koltunski",
+   "aliases": [],
+   "dblp": [
+    "76/8162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heng-ji-dblpgbxceaiyb",
+   "name": "Heng Ji",
+   "aliases": [],
+   "dblp": [
+    "61/2408-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyeong-won-seo-dblpbgjxdibj",
+   "name": "Hyeong-Won Seo",
+   "aliases": [],
+   "dblp": [
+    "169/3819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jae-hoon-kim-dblphixfdeyc",
+   "name": "Jae-Hoon Kim",
+   "aliases": [],
+   "dblp": [
+    "78/534-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-ichi-tsujii-dblptxjunichitsujii",
+   "name": "Jun’ichi Tsujii",
+   "aliases": [],
+   "dblp": [
+    "t/JunichiTsujii"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-knight-dblphhxbgba",
+   "name": "Kevin Knight",
+   "aliases": [],
+   "dblp": [
+    "77/1610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikola-ljubesic-dblpeaxibfe",
+   "name": "Nikola Ljubešić",
+   "aliases": [],
+   "dblp": [
+    "40/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanjika-hewavitharana-dblpghxehgb",
+   "name": "Sanjika Hewavitharana",
+   "aliases": [],
+   "dblp": [
+    "67/4761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+   "name": "Sivaji Bandyopadhyay",
+   "aliases": [],
+   "dblp": [
+    "04/2897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somayeh-bakhshaei-dblpbdgxihad",
+   "name": "Somayeh Bakhshaei",
+   "aliases": [],
+   "dblp": [
+    "136/8703"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-vogel-dblpbbxeaib",
+   "name": "Stephan Vogel",
+   "aliases": [],
+   "dblp": [
+    "11/4081"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pascale-fung-dblpcjxebih",
+   "name": "Pascale Fung",
+   "aliases": [],
+   "dblp": [
+    "29/4187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-lee-dblpfixiibf",
+   "name": "Adam Lee",
+   "aliases": [],
+   "dblp": [
+    "58/8815"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-ritter-dblpehxdbdd",
+   "name": "Alan Ritter",
+   "aliases": [],
+   "dblp": [
+    "47/3133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-barron-cedeno-dblpeaxddid",
+   "name": "Alberto Barrón-Cedeño",
+   "aliases": [],
+   "dblp": [
+    "40/3383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandra-antonova-dblpbifxgfbf",
+   "name": "Alexandra Antonova",
+   "aliases": [],
+   "dblp": [
+    "185/6515"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-patry-dblphbxghhf",
+   "name": "Alexandre Patry",
+   "aliases": [],
+   "dblp": [
+    "71/6775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandru-ceausu-dblphfxcha",
+   "name": "Alexandru Ceauşu",
+   "aliases": [],
+   "dblp": [
+    "75/270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexey-misyurev-dblpbifxgejh",
+   "name": "Alexey Misyurev",
+   "aliases": [],
+   "dblp": [
+    "185/6497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexis-linard-dblpbiexefhc",
+   "name": "Alexis Linard",
+   "aliases": [],
+   "dblp": [
+    "184/4572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alp-oktem-dblpcagxijda",
+   "name": "Alp Öktem",
+   "aliases": [],
+   "dblp": [
+    "206/8930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amir-pouya-agha-sadeghi-dblpcbdxjjhd",
+   "name": "Amir Pouya Agha Sadeghi",
+   "aliases": [],
+   "dblp": [
+    "213/9973"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andoni-azpeitia-dblpbegxeeba",
+   "name": "Andoni Azpeitia",
+   "aliases": [],
+   "dblp": [
+    "146/4410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrei-popescu-belis-dblpfhxbhf",
+   "name": "Andrei Popescu-Belis",
+   "aliases": [],
+   "dblp": [
+    "57/175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andras-kornai-dblpjjxbagg",
+   "name": "András Kornai",
+   "aliases": [],
+   "dblp": [
+    "99/1066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anja-belz-dblpcbcxgaie",
+   "name": "Anja Belz",
+   "aliases": [],
+   "dblp": [
+    "212/6084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annelies-braffort-dblpdgxgggf",
+   "name": "Annelies Braffort",
+   "aliases": [],
+   "dblp": [
+    "36/6665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atefeh-zafarian-dblpcbdxjjha",
+   "name": "Atefeh Zafarian",
+   "aliases": [],
+   "dblp": [
+    "213/9970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-k-tsou-dblptxbenjamenyayintsou",
+   "name": "Benjamin K. Tsou",
+   "aliases": [],
+   "dblp": [
+    "t/BenjamenYaYinTsou"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-strauss-dblpbeixefea",
+   "name": "Benjamin Strauss",
+   "aliases": [],
+   "dblp": [
+    "148/4540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beata-megyesi-dblpbhxdbfg",
+   "name": "Beáta Megyesi",
+   "aliases": [],
+   "dblp": [
+    "17/3156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruno-cartoni-dblpbdxjgj",
+   "name": "Bruno Cartoni",
+   "aliases": [],
+   "dblp": [
+    "13/969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chengzhi-zhang-dblpbaxfffj",
+   "name": "Chengzhi Zhang",
+   "aliases": [],
+   "dblp": [
+    "10/5559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chenhui-chu-dblpbcgxihff",
+   "name": "Chenhui Chu",
+   "aliases": [],
+   "dblp": [
+    "126/8755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-callison-burch-dblphixbeai",
+   "name": "Chris Callison-Burch",
+   "aliases": [],
+   "dblp": [
+    "78/1408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christiane-schaefer-dblpcbdxjjbb",
+   "name": "Christiane Schaefer",
+   "aliases": [],
+   "dblp": [
+    "213/9911"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chunyu-kit-dblpeixdiii",
+   "name": "Chunyu Kit",
+   "aliases": [],
+   "dblp": [
+    "48/3888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristina-espana-bonet-dblpfjxhjdf",
+   "name": "Cristina España-Bonet",
+   "aliases": [],
+   "dblp": [
+    "59/7935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-andrade-dblpdcxjbcf",
+   "name": "Daniel Andrade",
+   "aliases": [],
+   "dblp": [
+    "32/9125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-langlois-dblpdjxffjgyb",
+   "name": "David Langlois",
+   "aliases": [],
+   "dblp": [
+    "39/5596-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dhouha-bouamor-dblpbcgxigfb",
+   "name": "Dhouha Bouamor",
+   "aliases": [],
+   "dblp": [
+    "126/8651"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:didier-schwab-dblpacxeaii",
+   "name": "Didier Schwab",
+   "aliases": [],
+   "dblp": [
+    "02/4088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dipankar-das-dblpeixdbiayb",
+   "name": "Dipankar Das",
+   "aliases": [],
+   "dblp": [
+    "48/3180-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dmitrijs-milajevs-dblpbdaxaehb",
+   "name": "Dmitrijs Milajevs",
+   "aliases": [],
+   "dblp": [
+    "130/0471"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ekaterina-stambolieva-dblpbeaxdcia",
+   "name": "Ekaterina Stambolieva",
+   "aliases": [],
+   "dblp": [
+    "140/3280"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-irimia-dblpggxhcgc",
+   "name": "Elena Irimia",
+   "aliases": [],
+   "dblp": [
+    "66/7262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elizabeth-lennon-dblpgdxbbaih",
+   "name": "Elizabeth Lennon",
+   "aliases": [],
+   "dblp": [
+    "63/11087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elizaveta-loginova-clouet-dblpbeexgidh",
+   "name": "Elizaveta Loginova-Clouet",
+   "aliases": [],
+   "dblp": [
+    "144/6837"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elke-teich-dblpjaxeaff",
+   "name": "Elke Teich",
+   "aliases": [],
+   "dblp": [
+    "90/4055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuel-prochasson-dblpfgxhge",
+   "name": "Emmanuel Prochasson",
+   "aliases": [],
+   "dblp": [
+    "56/764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-kow-dblpjfxdchj",
+   "name": "Eric Kow",
+   "aliases": [],
+   "dblp": [
+    "95/3279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eva-martinez-garcia-dblpbfaxjaeb",
+   "name": "Eva Martínez Garcia",
+   "aliases": [],
+   "dblp": [
+    "150/9041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatemeh-azadi-dblpcbexabij",
+   "name": "Fatemeh Azadi",
+   "aliases": [],
+   "dblp": [
+    "214/0189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-boudin-dblpfexchgc",
+   "name": "Florian Boudin",
+   "aliases": [],
+   "dblp": [
+    "54/2762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francis-gregoire-dblpcagxhafc",
+   "name": "Francis Grégoire",
+   "aliases": [],
+   "dblp": [
+    "206/7052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-yvon-dblpafxchab",
+   "name": "François Yvon",
+   "aliases": [],
+   "dblp": [
+    "05/2701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederic-agnes-dblpbiexihdi",
+   "name": "Frédéric Agnès",
+   "aliases": [],
+   "dblp": [
+    "184/8738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-kontonatsios-dblpjcxbbbdf",
+   "name": "Georgios Kontonatsios",
+   "aliases": [],
+   "dblp": [
+    "92/11135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregor-thurmair-dblpjbxbdhi",
+   "name": "Gregor Thurmair",
+   "aliases": [],
+   "dblp": [
+    "91/1378"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannah-kermes-dblpeixgigh",
+   "name": "Hannah Kermes",
+   "aliases": [],
+   "dblp": [
+    "48/6867"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hanzhang-li-dblpahxhhcf",
+   "name": "Hanzhang Li",
+   "aliases": [],
+   "dblp": [
+    "07/7725"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hao-li-dblpbhxfhafydb",
+   "name": "Hao Li",
+   "aliases": [],
+   "dblp": [
+    "17/5705-31"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:holger-schwenk-dblpjcxgdcc",
+   "name": "Holger Schwenk",
+   "aliases": [],
+   "dblp": [
+    "92/6322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-seok-kwon-dblpejxdhfc",
+   "name": "Hong-Seok Kwon",
+   "aliases": [],
+   "dblp": [
+    "49/3752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:helene-bonneau-maynard-dblpfixhbgb",
+   "name": "Hélène Bonneau-Maynard",
+   "aliases": [],
+   "dblp": [
+    "58/7161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-korkontzelos-dblpjaxbhbh",
+   "name": "Ioannis Korkontzelos",
+   "aliases": [],
+   "dblp": [
+    "90/1717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaime-carbonell-dblpfgxddjf",
+   "name": "Jaime Carbonell",
+   "aliases": [],
+   "dblp": [
+    "56/3395"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeenu-grover-dblpcabxidaf",
+   "name": "Jeenu Grover",
+   "aliases": [],
+   "dblp": [
+    "201/8305"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeffrey-nickerson-dblpnxjeffreyvnickerson",
+   "name": "Jeffrey Nickerson",
+   "aliases": [],
+   "dblp": [
+    "n/JeffreyVNickerson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jesse-kirchner-dblpbffxjhgc",
+   "name": "Jesse Kirchner",
+   "aliases": [],
+   "dblp": [
+    "155/9762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-zhang-dblpbgxhice",
+   "name": "Jian Zhang",
+   "aliases": [],
+   "dblp": [
+    "16/7824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johanka-spoustova-dblphhxdahe",
+   "name": "Johanka Spoustová",
+   "aliases": [],
+   "dblp": [
+    "77/3074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josu-boldoba-dblpcbexaabg",
+   "name": "Josu Boldoba",
+   "aliases": [],
+   "dblp": [
+    "214/0016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judit-acs-dblpbegxeafg",
+   "name": "Judit Ács",
+   "aliases": [],
+   "dblp": [
+    "146/4056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-nuger-dblpcbdxjjaa",
+   "name": "Justin Nuger",
+   "aliases": [],
+   "dblp": [
+    "213/9900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeremie-segouat-dblpacxbieh",
+   "name": "Jérémie Segouat",
+   "aliases": [],
+   "dblp": [
+    "02/1847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jeremy-ferrero-dblpbgcxdcic",
+   "name": "Jérémy Ferrero",
+   "aliases": [],
+   "dblp": [
+    "162/3282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kamel-smaili-dblphjxedej",
+   "name": "Kamel Smaïli",
+   "aliases": [],
+   "dblp": [
+    "79/4349"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katalin-pajkossy-dblpbiexijjd",
+   "name": "Katalin Pajkossy",
+   "aliases": [],
+   "dblp": [
+    "184/8993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katsunori-kotani-dblphcxdfgh",
+   "name": "Katsunori Kotani",
+   "aliases": [],
+   "dblp": [
+    "72/3567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ken-church-dblpcxkennethwardchurch",
+   "name": "Ken Church",
+   "aliases": [],
+   "dblp": [
+    "c/KennethWardChurch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-besacier-dblpghxdiib",
+   "name": "Laurent Besacier",
+   "aliases": [],
+   "dblp": [
+    "67/3881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-jakubina-dblpbifxfffi",
+   "name": "Laurent Jakubina",
+   "aliases": [],
+   "dblp": [
+    "185/5558"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leo-wanner-dblpgdxdjcc",
+   "name": "Leo Wanner",
+   "aliases": [],
+   "dblp": [
+    "63/3922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lluis-marquez-dblpgcxd",
+   "name": "Lluís Màrquez",
+   "aliases": [],
+   "dblp": [
+    "62/3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lorraine-goeuriot-dblpjixhbdg",
+   "name": "Lorraine Goeuriot",
+   "aliases": [],
+   "dblp": [
+    "98/7136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:louise-deleger-dblpgfxhddh",
+   "name": "Louise Deléger",
+   "aliases": [],
+   "dblp": [
+    "65/7337"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magdalena-plamada-dblpbdgxihbb",
+   "name": "Magdalena Plamadă",
+   "aliases": [],
+   "dblp": [
+    "136/8711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-stede-dblpdaxfgff",
+   "name": "Manfred Stede",
+   "aliases": [],
+   "dblp": [
+    "30/5655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariana-neves-dblpjjxcghe",
+   "name": "Mariana Neves",
+   "aliases": [],
+   "dblp": [
+    "99/2674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marianna-apidianaki-dblpfdxbhbc",
+   "name": "Marianna Apidianaki",
+   "aliases": [],
+   "dblp": [
+    "53/1712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-garnier-dblpdjxjhha",
+   "name": "Marie Garnier",
+   "aliases": [],
+   "dblp": [
+    "39/9770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-volk-dblpdixgegf",
+   "name": "Martin Volk",
+   "aliases": [],
+   "dblp": [
+    "38/6465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-snover-dblpjcxcabb",
+   "name": "Matthew Snover",
+   "aliases": [],
+   "dblp": [
+    "92/2011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-bloodgood-dblpijxibfh",
+   "name": "Michael Bloodgood",
+   "aliases": [],
+   "dblp": [
+    "89/8157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-rios-dblpadxighb",
+   "name": "Miguel Rios",
+   "aliases": [],
+   "dblp": [
+    "03/8671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mikio-yamamoto-dblpdbxgefb",
+   "name": "Mikio Yamamoto",
+   "aliases": [],
+   "dblp": [
+    "31/6451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-hou-dblpbfxgdab",
+   "name": "Min Hou",
+   "aliases": [],
+   "dblp": [
+    "15/6301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minah-cheon-dblpcabxbeid",
+   "name": "Minah Cheon",
+   "aliases": [],
+   "dblp": [
+    "201/1483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingmin-ge-dblpcbdxjjbe",
+   "name": "Mingmin Ge",
+   "aliases": [],
+   "dblp": [
+    "213/9914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mireia-farrus-dblphaxbcaa",
+   "name": "Mireia Farrús",
+   "aliases": [],
+   "dblp": [
+    "70/1200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miroslav-spousta-dblpbfxdce",
+   "name": "Miroslav Spousta",
+   "aliases": [],
+   "dblp": [
+    "15/324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:motaz-saad-dblpjfxbaghf",
+   "name": "Motaz Saad",
+   "aliases": [],
+   "dblp": [
+    "95/10675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nasredine-semmar-dblpccxibfe",
+   "name": "Nasredine Semmar",
+   "aliases": [],
+   "dblp": [
+    "22/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pabitra-mitra-dblpmxpabitramitra",
+   "name": "Pabitra Mitra",
+   "aliases": [],
+   "dblp": [
+    "m/PabitraMitra"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+   "name": "Patrick Saint-Dizier",
+   "aliases": [],
+   "dblp": [
+    "s/PatrickSaintDizier"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prokopis-prokopidis-dblpdcxjab",
+   "name": "Prokopis Prokopidis",
+   "aliases": [],
+   "dblp": [
+    "32/901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qi-li-dblpbibxcgiiybe",
+   "name": "Qi Li",
+   "aliases": [],
+   "dblp": [
+    "181/2688-14"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radu-ion-dblpiexeeaj",
+   "name": "Radu Ion",
+   "aliases": [],
+   "dblp": [
+    "84/4409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rajdeep-gupta-dblpbigxjgba",
+   "name": "Rajdeep Gupta",
+   "aliases": [],
+   "dblp": [
+    "186/9610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralph-grishman-dblpdcxdbhf",
+   "name": "Ralph Grishman",
+   "aliases": [],
+   "dblp": [
+    "32/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reza-safabakhsh-dblpeexidj",
+   "name": "Reza Safabakhsh",
+   "aliases": [],
+   "dblp": [
+    "44/839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rohit-bharadwaj-g-dblpcjaxfaja",
+   "name": "Rohit Bharadwaj G",
+   "aliases": [],
+   "dblp": [
+    "290/5090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-wang-dblpwxruiwangf",
+   "name": "Rui Wang",
+   "aliases": [],
+   "dblp": [
+    "w/RuiWang5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sadaf-abdul-rauf-dblpidxjgg",
+   "name": "Sadaf Abdul-Rauf",
+   "aliases": [],
+   "dblp": [
+    "83/966"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sadao-kurohashi-dblpecxcbej",
+   "name": "Sadao Kurohashi",
+   "aliases": [],
+   "dblp": [
+    "42/2149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sainik-mahata-dblpcbhxbhga",
+   "name": "Sainik Mahata",
+   "aliases": [],
+   "dblp": [
+    "217/1760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sam-anzaroot-dblpiixbaeea",
+   "name": "Sam Anzaroot",
+   "aliases": [],
+   "dblp": [
+    "88/10440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samat-mamitimin-dblpbdgxdgce",
+   "name": "Samat Mamitimin",
+   "aliases": [],
+   "dblp": [
+    "136/3624"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandrine-zufferey-dblpjexfcfj",
+   "name": "Sandrine Zufferey",
+   "aliases": [],
+   "dblp": [
+    "94/5259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santanu-pal-dblpfaxiecg",
+   "name": "Santanu Pal",
+   "aliases": [],
+   "dblp": [
+    "50/8426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-pena-saldarriaga-dblpggxhbdf",
+   "name": "Sebastian Peña Saldarriaga",
+   "aliases": [],
+   "dblp": [
+    "66/7135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:senja-pollak-dblphfxibfe",
+   "name": "Senja Pollak",
+   "aliases": [],
+   "dblp": [
+    "75/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seyyed-mohammad-mohammadzadeh-ziabary-dblpcbexabfh",
+   "name": "Seyyed Mohammad Mohammadzadeh Ziabary",
+   "aliases": [],
+   "dblp": [
+    "214/0157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shahram-khadivi-dblpadxfbjj",
+   "name": "Shahram Khadivi",
+   "aliases": [],
+   "dblp": [
+    "03/5199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sonia-ghiasifard-dblpcbexaaee",
+   "name": "Sonia Ghiasifard",
+   "aliases": [],
+   "dblp": [
+    "214/0044"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sophia-ananiadou-dblpehxebec",
+   "name": "Sophia Ananiadou",
+   "aliases": [],
+   "dblp": [
+    "47/4142"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:souhir-gahbiche-braham-dblphgxhidd",
+   "name": "Souhir Gahbiche-Braham",
+   "aliases": [],
+   "dblp": [
+    "76/7833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefania-degaetano-ortlieb-dblpbcgxigha",
+   "name": "Stefania Degaetano-Ortlieb",
+   "aliases": [],
+   "dblp": [
+    "126/8670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-abney-dblpjixfhfg",
+   "name": "Steven Abney",
+   "aliases": [],
+   "dblp": [
+    "98/5756"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-bird-dblpaixddba",
+   "name": "Steven Bird",
+   "aliases": [],
+   "dblp": [
+    "08/3310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suzanne-tamang-dblpacxcchi",
+   "name": "Suzanne Tamang",
+   "aliases": [],
+   "dblp": [
+    "02/2278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takehiko-yoshimi-dblpcexeahj",
+   "name": "Takehiko Yoshimi",
+   "aliases": [],
+   "dblp": [
+    "24/4079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takehito-utsuro-dblpfcxeijb",
+   "name": "Takehito Utsuro",
+   "aliases": [],
+   "dblp": [
+    "52/4891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takuya-matsuzaki-dblpdgxbgcb",
+   "name": "Takuya Matsuzaki",
+   "aliases": [],
+   "dblp": [
+    "36/1621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thierry-etchegoyhen-dblpbdhxifdi",
+   "name": "Thierry Etchegoyhen",
+   "aliases": [],
+   "dblp": [
+    "137/8538"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-meyer-dblpmxthomasmeyerd",
+   "name": "Thomas Meyer",
+   "aliases": [],
+   "dblp": [
+    "m/ThomasMeyer3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiejun-zhao-dblpdfxbhih",
+   "name": "Tiejun Zhao",
+   "aliases": [],
+   "dblp": [
+    "35/1787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomoharu-mitsuhashi-dblpbgcxibcj",
+   "name": "Tomoharu Mitsuhashi",
+   "aliases": [],
+   "dblp": [
+    "162/8129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:toshiaki-nakazawa-dblpeaxbgef",
+   "name": "Toshiaki Nakazawa",
+   "aliases": [],
+   "dblp": [
+    "40/1645"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vamshi-ambati-dblpifxejed",
+   "name": "Vamshi Ambati",
+   "aliases": [],
+   "dblp": [
+    "85/4943"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vassilis-papavassiliou-dblpgaxfgi",
+   "name": "Vassilis Papavassiliou",
+   "aliases": [],
+   "dblp": [
+    "60/568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasudeva-varma-dblpadxeaef",
+   "name": "Vasudeva Varma",
+   "aliases": [],
+   "dblp": [
+    "03/4045"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-xu-dblpdcxbcbdye",
+   "name": "Wei Xu",
+   "aliases": [],
+   "dblp": [
+    "32/1213-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-pin-lin-dblpfexjbde",
+   "name": "Wen-Pin Lin",
+   "aliases": [],
+   "dblp": [
+    "54/9134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:winter-mason-dblpefxiace",
+   "name": "Winter Mason",
+   "aliases": [],
+   "dblp": [
+    "45/8024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiang-li-dblpeaxbejbygg",
+   "name": "Xiang Li",
+   "aliases": [],
+   "dblp": [
+    "40/1491-66"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiwu-han-dblpifxggfh",
+   "name": "Xiwu Han",
+   "aliases": [],
+   "dblp": [
+    "85/6657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuchen-yao-dblpebxibfg",
+   "name": "Xuchen Yao",
+   "aliases": [],
+   "dblp": [
+    "41/8156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yegin-genc-dblpedxjicg",
+   "name": "Yegin Genc",
+   "aliases": [],
+   "dblp": [
+    "43/9826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-zhang-dblpgexgfee",
+   "name": "Yi Zhang",
+   "aliases": [],
+   "dblp": [
+    "64/6544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yulia-grishina-dblpbifxfgab",
+   "name": "Yulia Grishina",
+   "aliases": [],
+   "dblp": [
+    "185/5601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zeinab-ali-panahloo-dblpcbexaadc",
+   "name": "Zeinab Ali Panahloo",
+   "aliases": [],
+   "dblp": [
+    "214/0032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-chen-dblpddxcfjcybf",
+   "name": "Zheng Chen",
+   "aliases": [],
+   "dblp": [
+    "33/2592-15"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-zhang-dblpbibxcgcbybj",
+   "name": "Zheng Zhang",
+   "aliases": [],
+   "dblp": [
+    "181/2621-19"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zi-long-dblpbhgxbdii",
+   "name": "Zi Long",
+   "aliases": [],
+   "dblp": [
+    "176/1388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:spela-vintar-dblpdexcadf",
+   "name": "Špela Vintar",
+   "aliases": [],
+   "dblp": [
+    "34/2035"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bucc2009:000",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Repetition and Language Models and Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ken-church-dblpcxkennethwardchurch",
+     "as_printed": "Ken Church"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:001",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Extracting Lay Paraphrases of Specialized Expressions from Monolingual Comparable Medical Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:louise-deleger-dblpgfxhddh",
+     "as_printed": "Louise Deléger"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:002",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "An Extensible Crosslinguistic Readability Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jesse-kirchner-dblpbffxjhgc",
+     "as_printed": "Jesse Kirchner"
+    },
+    {
+     "id": "name:justin-nuger-dblpcbdxjjaa",
+     "as_printed": "Justin Nuger"
+    },
+    {
+     "id": "name:yi-zhang-dblpgexgfee",
+     "as_printed": "Yi Zhang"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:003",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "An Analysis of the Calque Phenomena Based on Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marie-garnier-dblpdjxjhha",
+     "as_printed": "Marie Garnier"
+    },
+    {
+     "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+     "as_printed": "Patrick Saint-Dizier"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:004",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Active Learning of Extractive Reference Summaries for Lecture Speech Summarization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jian-zhang-dblpbgxhice",
+     "as_printed": "Jian Zhang"
+    },
+    {
+     "id": "name:pascale-fung-dblpcjxebih",
+     "as_printed": "Pascale Fung"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:005",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Train the Machine with What It Can Learn—Corpus Selection for SMT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiwu-han-dblpifxggfh",
+     "as_printed": "Xiwu Han"
+    },
+    {
+     "id": "name:hanzhang-li-dblpahxhhcf",
+     "as_printed": "Hanzhang Li"
+    },
+    {
+     "id": "name:tiejun-zhao-dblpdfxbhih",
+     "as_printed": "Tiejun Zhao"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:006",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Mining Name Translations from Comparable Corpora by Creating Bilingual Information Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heng-ji-dblpgbxceaiyb",
+     "as_printed": "Heng Ji"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:007",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Chinese-Uyghur Sentence Alignment: An Approach Based on Anchor Sentences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samat-mamitimin-dblpbdgxdgce",
+     "as_printed": "Samat Mamitimin"
+    },
+    {
+     "id": "name:min-hou-dblpbfxgdab",
+     "as_printed": "Min Hou"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:008",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Exploiting Comparable Corpora with TER and TERp",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sadaf-abdul-rauf-dblpidxjgg",
+     "as_printed": "Sadaf Abdul-Rauf"
+    },
+    {
+     "id": "name:holger-schwenk-dblpjcxgdcc",
+     "as_printed": "Holger Schwenk"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:009",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Compilation of Specialized Comparable Corpora in French and Japanese",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lorraine-goeuriot-dblpjixhbdg",
+     "as_printed": "Lorraine Goeuriot"
+    },
+    {
+     "id": "name:emmanuel-morin-dblpefxdjic",
+     "as_printed": "Emmanuel Morin"
+    },
+    {
+     "id": "name:beatrice-daille-dblpegxccf",
+     "as_printed": "Béatrice Daille"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:010",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Toward Categorization of Sign Language Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeremie-segouat-dblpacxbieh",
+     "as_printed": "Jérémie Segouat"
+    },
+    {
+     "id": "name:annelies-braffort-dblpdgxgggf",
+     "as_printed": "Annelies Braffort"
+    }
+   ]
+  },
+  {
+   "id": "bucc2009:011",
+   "edition": 1,
+   "year": 2009,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bucc2009:012",
+   "edition": 1,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pascale-fung-dblpcjxebih",
+     "as_printed": "Pascale Fung",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:000",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Putting a Value on Comparable Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-knight-dblphhxbgba",
+     "as_printed": "Kevin Knight"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:001",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "The Copiale Cipher",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-knight-dblphhxbgba",
+     "as_printed": "Kevin Knight"
+    },
+    {
+     "id": "name:beata-megyesi-dblpbhxdbfg",
+     "as_printed": "Beáta Megyesi"
+    },
+    {
+     "id": "name:christiane-schaefer-dblpcbdxjjbb",
+     "as_printed": "Christiane Schaefer"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:002",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Learning the Optimal Use of Dependency-parsing Information for Finding Translations with Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-andrade-dblpdcxjbcf",
+     "as_printed": "Daniel Andrade"
+    },
+    {
+     "id": "name:takuya-matsuzaki-dblpdgxbgcb",
+     "as_printed": "Takuya Matsuzaki"
+    },
+    {
+     "id": "name:jun-ichi-tsujii-dblptxjunichitsujii",
+     "as_printed": "Jun’ichi Tsujii"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:003",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Building and Using Comparable Corpora for Domain-Specific Bilingual Lexicon Extraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:darja-fiser-dblpjfxegbe",
+     "as_printed": "Darja Fišer"
+    },
+    {
+     "id": "name:nikola-ljubesic-dblpeaxibfe",
+     "as_printed": "Nikola Ljubešić"
+    },
+    {
+     "id": "name:spela-vintar-dblpdexcadf",
+     "as_printed": "Špela Vintar"
+    },
+    {
+     "id": "name:senja-pollak-dblphfxibfe",
+     "as_printed": "Senja Pollak"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:004",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Bilingual Lexicon Extraction from Comparable Corpora Enhanced with Parallel Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emmanuel-morin-dblpefxdjic",
+     "as_printed": "Emmanuel Morin"
+    },
+    {
+     "id": "name:emmanuel-prochasson-dblpfgxhge",
+     "as_printed": "Emmanuel Prochasson"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:005",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Bilingual Lexicon Extraction from Comparable Corpora as Metasearch",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amir-hazem-dblphaxbbadc",
+     "as_printed": "Amir Hazem"
+    },
+    {
+     "id": "name:emmanuel-morin-dblpefxdjic",
+     "as_printed": "Emmanuel Morin"
+    },
+    {
+     "id": "name:sebastian-pena-saldarriaga-dblpggxhbdf",
+     "as_printed": "Sebastian Peña Saldarriaga"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:006",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Two Ways to Use a Noisy Parallel News Corpus for Improving Statistical Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:souhir-gahbiche-braham-dblphgxhidd",
+     "as_printed": "Souhir Gahbiche-Braham"
+    },
+    {
+     "id": "name:helene-bonneau-maynard-dblpfixhbgb",
+     "as_printed": "Hélène Bonneau-Maynard"
+    },
+    {
+     "id": "name:francois-yvon-dblpafxchab",
+     "as_printed": "François Yvon"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:007",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Paraphrase Fragment Extraction from Monolingual Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rui-wang-dblpwxruiwangf",
+     "as_printed": "Rui Wang"
+    },
+    {
+     "id": "name:chris-callison-burch-dblphixbeai",
+     "as_printed": "Chris Callison-Burch"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:008",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Extracting Parallel Phrases from Comparable Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sanjika-hewavitharana-dblpghxehgb",
+     "as_printed": "Sanjika Hewavitharana"
+    },
+    {
+     "id": "name:stephan-vogel-dblpbbxeaib",
+     "as_printed": "Stephan Vogel"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:009",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Active Learning with Multiple Annotations for Comparable Data Classification Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vamshi-ambati-dblpifxejed",
+     "as_printed": "Vamshi Ambati"
+    },
+    {
+     "id": "name:sanjika-hewavitharana-dblpghxehgb",
+     "as_printed": "Sanjika Hewavitharana"
+    },
+    {
+     "id": "name:stephan-vogel-dblpbbxeaib",
+     "as_printed": "Stephan Vogel"
+    },
+    {
+     "id": "name:jaime-carbonell-dblpfgxddjf",
+     "as_printed": "Jaime Carbonell"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:010",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "How Comparable are Parallel Corpora? Measuring the Distribution of General Vocabulary and Connectives",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bruno-cartoni-dblpbdxjgj",
+     "as_printed": "Bruno Cartoni"
+    },
+    {
+     "id": "name:sandrine-zufferey-dblpjexfcfj",
+     "as_printed": "Sandrine Zufferey"
+    },
+    {
+     "id": "name:thomas-meyer-dblpmxthomasmeyerd",
+     "as_printed": "Thomas Meyer"
+    },
+    {
+     "id": "name:andrei-popescu-belis-dblpfhxbhf",
+     "as_printed": "Andrei Popescu-Belis"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:011",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Identifying Parallel Documents from a Large Bilingual Collection of Texts: Application to Parallel Article Extraction in Wikipedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-patry-dblphbxghhf",
+     "as_printed": "Alexandre Patry"
+    },
+    {
+     "id": "name:philippe-langlais-dblpggxbbac",
+     "as_printed": "Philippe Langlais"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:012",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Comparable Fora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:johanka-spoustova-dblphhxdahe",
+     "as_printed": "Johanka Spoustová"
+    },
+    {
+     "id": "name:miroslav-spousta-dblpbfxdce",
+     "as_printed": "Miroslav Spousta"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:013",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Alignment of Comparable Data and Text Resources",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anja-belz-dblpcbcxgaie",
+     "as_printed": "Anja Belz"
+    },
+    {
+     "id": "name:eric-kow-dblpjfxdchj",
+     "as_printed": "Eric Kow"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:014",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Cross-lingual Slot Filling from Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-snover-dblpjcxcabb",
+     "as_printed": "Matthew Snover"
+    },
+    {
+     "id": "name:xiang-li-dblpeaxbejbygg",
+     "as_printed": "Xiang Li"
+    },
+    {
+     "id": "name:wen-pin-lin-dblpfexjbde",
+     "as_printed": "Wen-Pin Lin"
+    },
+    {
+     "id": "name:zheng-chen-dblpddxcfjcybf",
+     "as_printed": "Zheng Chen"
+    },
+    {
+     "id": "name:suzanne-tamang-dblpacxcchi",
+     "as_printed": "Suzanne Tamang"
+    },
+    {
+     "id": "name:mingmin-ge-dblpcbdxjjbe",
+     "as_printed": "Mingmin Ge"
+    },
+    {
+     "id": "name:adam-lee-dblpfixiibf",
+     "as_printed": "Adam Lee"
+    },
+    {
+     "id": "name:qi-li-dblpbibxcgiiybe",
+     "as_printed": "Qi Li"
+    },
+    {
+     "id": "name:hao-li-dblpbhxfhafydb",
+     "as_printed": "Hao Li"
+    },
+    {
+     "id": "name:sam-anzaroot-dblpiixbaeea",
+     "as_printed": "Sam Anzaroot"
+    },
+    {
+     "id": "name:heng-ji-dblpgbxceaiyb",
+     "as_printed": "Heng Ji"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:015",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Towards a Data Model for the Universal Corpus",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steven-abney-dblpjixfhfg",
+     "as_printed": "Steven Abney"
+    },
+    {
+     "id": "name:steven-bird-dblpaixddba",
+     "as_printed": "Steven Bird"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:016",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "An Expectation Maximization Algorithm for Textual Unit Alignment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:radu-ion-dblpiexeeaj",
+     "as_printed": "Radu Ion"
+    },
+    {
+     "id": "name:alexandru-ceausu-dblphfxcha",
+     "as_printed": "Alexandru Ceauşu"
+    },
+    {
+     "id": "name:elena-irimia-dblpggxhcgc",
+     "as_printed": "Elena Irimia"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:017",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Building a Web-Based Parallel Corpus and Filtering Out Machine-Translated Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandra-antonova-dblpbifxgfbf",
+     "as_printed": "Alexandra Antonova"
+    },
+    {
+     "id": "name:alexey-misyurev-dblpbifxgejh",
+     "as_printed": "Alexey Misyurev"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:018",
+   "edition": 2,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Language-Independent Context Aware Query Translation using Wikipedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rohit-bharadwaj-g-dblpcjaxfaja",
+     "as_printed": "Rohit Bharadwaj G"
+    },
+    {
+     "id": "name:vasudeva-varma-dblpadxeaef",
+     "as_printed": "Vasudeva Varma"
+    }
+   ]
+  },
+  {
+   "id": "bucc2011:019",
+   "edition": 2,
+   "year": 2011,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bucc2011:020",
+   "edition": 2,
+   "year": 2011,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp",
+     "role": "organizer"
+    },
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:000",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Cross-lingual WSD for Translation Extraction from Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marianna-apidianaki-dblpfdxbhbc",
+     "as_printed": "Marianna Apidianaki"
+    },
+    {
+     "id": "name:nikola-ljubesic-dblpeaxibfe",
+     "as_printed": "Nikola Ljubešić"
+    },
+    {
+     "id": "name:darja-fiser-dblpjfxegbe",
+     "as_printed": "Darja Fišer"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:001",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Bilingual Lexicon Extraction via Pivot Language and Word Alignment Tool",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hong-seok-kwon-dblpejxdhfc",
+     "as_printed": "Hong-Seok Kwon"
+    },
+    {
+     "id": "name:hyeong-won-seo-dblpbgjxdibj",
+     "as_printed": "Hyeong-Won Seo"
+    },
+    {
+     "id": "name:jae-hoon-kim-dblphixfdeyc",
+     "as_printed": "Jae-Hoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:002",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Using WordNet and Semantic Similarity for Bilingual Terminology Mining from Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dhouha-bouamor-dblpbcgxigfb",
+     "as_printed": "Dhouha Bouamor"
+    },
+    {
+     "id": "name:nasredine-semmar-dblpccxibfe",
+     "as_printed": "Nasredine Semmar"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:003",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A Comparison of Smoothing Techniques for Bilingual Lexicon Extraction from Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amir-hazem-dblphaxbbadc",
+     "as_printed": "Amir Hazem"
+    },
+    {
+     "id": "name:emmanuel-morin-dblpefxdjic",
+     "as_printed": "Emmanuel Morin"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:004",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Chinese–Japanese Parallel Sentence Extraction from Quasi–Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chenhui-chu-dblpbcgxihff",
+     "as_printed": "Chenhui Chu"
+    },
+    {
+     "id": "name:toshiaki-nakazawa-dblpeaxbgef",
+     "as_printed": "Toshiaki Nakazawa"
+    },
+    {
+     "id": "name:sadao-kurohashi-dblpecxcbej",
+     "as_printed": "Sadao Kurohashi"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:005",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A modular open-source focused crawler for mining monolingual and bilingual corpora from the web",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vassilis-papavassiliou-dblpgaxfgi",
+     "as_printed": "Vassilis Papavassiliou"
+    },
+    {
+     "id": "name:prokopis-prokopidis-dblpdcxjab",
+     "as_printed": "Prokopis Prokopidis"
+    },
+    {
+     "id": "name:gregor-thurmair-dblpjbxbdhi",
+     "as_printed": "Gregor Thurmair"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:006",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Building basic vocabulary across 40 languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:judit-acs-dblpbegxeafg",
+     "as_printed": "Judit Ács"
+    },
+    {
+     "id": "name:katalin-pajkossy-dblpbiexijjd",
+     "as_printed": "Katalin Pajkossy"
+    },
+    {
+     "id": "name:andras-kornai-dblpjjxbagg",
+     "as_printed": "András Kornai"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:007",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Scientific registers and disciplinary diversification: a comparable corpus approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elke-teich-dblpjaxeaff",
+     "as_printed": "Elke Teich"
+    },
+    {
+     "id": "name:stefania-degaetano-ortlieb-dblpbcgxigha",
+     "as_printed": "Stefania Degaetano-Ortlieb"
+    },
+    {
+     "id": "name:hannah-kermes-dblpeixgigh",
+     "as_printed": "Hannah Kermes"
+    },
+    {
+     "id": "name:ekaterina-lapshinova-koltunski-dblphgxibgc",
+     "as_printed": "Ekaterina Lapshinova-Koltunski"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:008",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Improving MT System Using Extracted Parallel Fragments of Text from Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rajdeep-gupta-dblpbigxjgba",
+     "as_printed": "Rajdeep Gupta"
+    },
+    {
+     "id": "name:santanu-pal-dblpfaxiecg",
+     "as_printed": "Santanu Pal"
+    },
+    {
+     "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+     "as_printed": "Sivaji Bandyopadhyay"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:009",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "VARTRA: A Comparable Corpus for Analysis of Translation Variation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ekaterina-lapshinova-koltunski-dblphgxibgc",
+     "as_printed": "Ekaterina Lapshinova-Koltunski"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:010",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Building Ontologies from Collaborative Knowledge Bases to Search and Interpret Multilingual Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yegin-genc-dblpedxjicg",
+     "as_printed": "Yegin Genc"
+    },
+    {
+     "id": "name:elizabeth-lennon-dblpgdxbbaih",
+     "as_printed": "Elizabeth Lennon"
+    },
+    {
+     "id": "name:winter-mason-dblpefxiace",
+     "as_printed": "Winter Mason"
+    },
+    {
+     "id": "name:jeffrey-nickerson-dblpnxjeffreyvnickerson",
+     "as_printed": "Jeffrey Nickerson"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:011",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Using a Random Forest Classifier to recognise translations of biomedical terms across languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:georgios-kontonatsios-dblpjcxbbbdf",
+     "as_printed": "Georgios Kontonatsios"
+    },
+    {
+     "id": "name:ioannis-korkontzelos-dblpjaxbhbh",
+     "as_printed": "Ioannis Korkontzelos"
+    },
+    {
+     "id": "name:sophia-ananiadou-dblpehxebec",
+     "as_printed": "Sophia Ananiadou"
+    },
+    {
+     "id": "name:jun-ichi-tsujii-dblptxjunichitsujii",
+     "as_printed": "Jun’ichi Tsujii"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:012",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Comparing Multilingual Comparable Articles Based On Opinions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:motaz-saad-dblpjfxbaghf",
+     "as_printed": "Motaz Saad"
+    },
+    {
+     "id": "name:david-langlois-dblpdjxffjgyb",
+     "as_printed": "David Langlois"
+    },
+    {
+     "id": "name:kamel-smaili-dblphjxedej",
+     "as_printed": "Kamel Smaïli"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:013",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Mining for Domain-specific Parallel Text from Wikipedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:magdalena-plamada-dblpbdgxihbb",
+     "as_printed": "Magdalena Plamadă"
+    },
+    {
+     "id": "name:martin-volk-dblpdixgegf",
+     "as_printed": "Martin Volk"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:014",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Gathering and Generating Paraphrases from Twitter with Application to Normalization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-xu-dblpdcxbcbdye",
+     "as_printed": "Wei Xu"
+    },
+    {
+     "id": "name:alan-ritter-dblpehxdbdd",
+     "as_printed": "Alan Ritter"
+    },
+    {
+     "id": "name:ralph-grishman-dblpdcxdbhf",
+     "as_printed": "Ralph Grishman"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:015",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Learning Comparable Corpora from Latent Semantic Analysis Simplified Document Space",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ekaterina-stambolieva-dblpbeaxdcia",
+     "as_printed": "Ekaterina Stambolieva"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:016",
+   "edition": 3,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Finding More Bilingual Webpages with High Credibility via Link Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chengzhi-zhang-dblpbaxfffj",
+     "as_printed": "Chengzhi Zhang"
+    },
+    {
+     "id": "name:xuchen-yao-dblpebxibfg",
+     "as_printed": "Xuchen Yao"
+    },
+    {
+     "id": "name:chunyu-kit-dblpeixdiii",
+     "as_printed": "Chunyu Kit"
+    }
+   ]
+  },
+  {
+   "id": "bucc2013:017",
+   "edition": 3,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bucc2013:018",
+   "edition": 3,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:000",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Augmented Comparative Corpora and Monitoring Corpus in Chinese: LIVAC and Sketch Search Engine Compared",
+   "session": "",
+   "people": [
+    {
+     "id": "name:benjamin-k-tsou-dblptxbenjamenyayintsou",
+     "as_printed": "Benjamin K. Tsou"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:001",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Factory of Comparable Corpora from Wikipedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alberto-barron-cedeno-dblpeaxddid",
+     "as_printed": "Alberto Barrón-Cedeño"
+    },
+    {
+     "id": "name:cristina-espana-bonet-dblpfjxhjdf",
+     "as_printed": "Cristina España-Bonet"
+    },
+    {
+     "id": "name:josu-boldoba-dblpcbexaabg",
+     "as_printed": "Josu Boldoba"
+    },
+    {
+     "id": "name:lluis-marquez-dblpgcxd",
+     "as_printed": "Lluís Màrquez"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:002",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Knowledge-lean projection of coreference chains across languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yulia-grishina-dblpbifxfgab",
+     "as_printed": "Yulia Grishina"
+    },
+    {
+     "id": "name:manfred-stede-dblpdaxfgff",
+     "as_printed": "Manfred Stede"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:003",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Projective methods for mining missing translations in DBpedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:laurent-jakubina-dblpbifxfffi",
+     "as_printed": "Laurent Jakubina"
+    },
+    {
+     "id": "name:philippe-langlais-dblpggxbbac",
+     "as_printed": "Phillippe Langlais"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:004",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Attempting to Bypass Alignment from Comparable Corpora via Pivot Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexis-linard-dblpbiexefhc",
+     "as_printed": "Alexis Linard"
+    },
+    {
+     "id": "name:beatrice-daille-dblpegxccf",
+     "as_printed": "Béatrice Daille"
+    },
+    {
+     "id": "name:emmanuel-morin-dblpefxdjic",
+     "as_printed": "Emmanuel Morin"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:005",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Application of a Corpus to Identify Gaps between English Learners and Native Speakers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:katsunori-kotani-dblphcxdfgh",
+     "as_printed": "Katsunori Kotani"
+    },
+    {
+     "id": "name:takehiko-yoshimi-dblpcexeahj",
+     "as_printed": "Takehiko Yoshimi"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:006",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Generative Model for Extracting Parallel Fragments from Comparable Documents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:somayeh-bakhshaei-dblpbdgxihad",
+     "as_printed": "Somayeh Bakhshaei"
+    },
+    {
+     "id": "name:shahram-khadivi-dblpadxfbjj",
+     "as_printed": "Shahram Khadivi"
+    },
+    {
+     "id": "name:reza-safabakhsh-dblpeexidj",
+     "as_printed": "Reza Safabakhsh"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:007",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Evaluating Features for Identifying Japanese-Chinese Bilingual Synonymous Technical Terms from Patent Families",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zi-long-dblpbhgxbdii",
+     "as_printed": "Zi Long"
+    },
+    {
+     "id": "name:takehito-utsuro-dblpfcxeijb",
+     "as_printed": "Takehito Utsuro"
+    },
+    {
+     "id": "name:tomoharu-mitsuhashi-dblpbgcxibcj",
+     "as_printed": "Tomoharu Mitsuhashi"
+    },
+    {
+     "id": "name:mikio-yamamoto-dblpdbxgefb",
+     "as_printed": "Mikio Yamamoto"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:008",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Extracting Bilingual Lexica from Comparable Corpora Using Self-Organizing Maps",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hyeong-won-seo-dblpbgjxdibj",
+     "as_printed": "Hyeong-Won Seo"
+    },
+    {
+     "id": "name:minah-cheon-dblpcabxbeid",
+     "as_printed": "Minah Cheon"
+    },
+    {
+     "id": "name:jae-hoon-kim-dblphixfdeyc",
+     "as_printed": "Jae-Hoon Kim"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:009",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Obtaining SMT dictionaries for related languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:miguel-rios-dblpadxighb",
+     "as_printed": "Miguel Rios"
+    },
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:010",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "BUCC Shared Task: Cross-Language Document Similarity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:011",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "AUT Document Alignment Framework for BUCC Workshop Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:atefeh-zafarian-dblpcbdxjjha",
+     "as_printed": "Atefeh Zafarian"
+    },
+    {
+     "id": "name:amir-pouya-agha-sadeghi-dblpcbdxjjhd",
+     "as_printed": "Amir Pouya Agha Sadeghi"
+    },
+    {
+     "id": "name:fatemeh-azadi-dblpcbexabij",
+     "as_printed": "Fatemeh Azadi"
+    },
+    {
+     "id": "name:sonia-ghiasifard-dblpcbexaaee",
+     "as_printed": "Sonia Ghiasifard"
+    },
+    {
+     "id": "name:zeinab-ali-panahloo-dblpcbexaadc",
+     "as_printed": "Zeinab Ali Panahloo"
+    },
+    {
+     "id": "name:somayeh-bakhshaei-dblpbdgxihad",
+     "as_printed": "Somayeh Bakhshaei"
+    },
+    {
+     "id": "name:seyyed-mohammad-mohammadzadeh-ziabary-dblpcbexabfh",
+     "as_printed": "Seyyed Mohammad Mohammadzadeh Ziabary"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:012",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "LINA: Identifying Comparable Documents from Wikipedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emmanuel-morin-dblpefxdjic",
+     "as_printed": "Emmanuel Morin"
+    },
+    {
+     "id": "name:amir-hazem-dblphaxbbadc",
+     "as_printed": "Amir Hazem"
+    },
+    {
+     "id": "name:florian-boudin-dblpfexchgc",
+     "as_printed": "Florian Boudin"
+    },
+    {
+     "id": "name:elizaveta-loginova-clouet-dblpbeexgidh",
+     "as_printed": "Elizaveta Loginova-Clouet"
+    }
+   ]
+  },
+  {
+   "id": "bucc2015:013",
+   "edition": 4,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bucc2015:014",
+   "edition": 4,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:000",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Users and Data: The Two Neglected Children of Bilingual Natural Language Processing Research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:philippe-langlais-dblpggxbbac",
+     "as_printed": "Phillippe Langlais"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:001",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Deep Investigation of Cross-Language Plagiarism Detection Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeremy-ferrero-dblpbgcxdcic",
+     "as_printed": "Jérémy Ferrero"
+    },
+    {
+     "id": "name:laurent-besacier-dblpghxdiib",
+     "as_printed": "Laurent Besacier"
+    },
+    {
+     "id": "name:didier-schwab-dblpacxeaii",
+     "as_printed": "Didier Schwab"
+    },
+    {
+     "id": "name:frederic-agnes-dblpbiexihdi",
+     "as_printed": "Frédéric Agnès"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:002",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Sentence Alignment using Unfolding Recursive Autoencoders",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jeenu-grover-dblpcabxidaf",
+     "as_printed": "Jeenu Grover"
+    },
+    {
+     "id": "name:pabitra-mitra-dblpmxpabitramitra",
+     "as_printed": "Pabitra Mitra"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:003",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Acquisition of Translation Lexicons for Historically Unwritten Languages via Bridging Loanwords",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-bloodgood-dblpijxibfh",
+     "as_printed": "Michael Bloodgood"
+    },
+    {
+     "id": "name:benjamin-strauss-dblpbeixefea",
+     "as_printed": "Benjamin Strauss"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:004",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Toward a Comparable Corpus of Latvian, Russian and English Tweets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dmitrijs-milajevs-dblpbdaxaehb",
+     "as_printed": "Dmitrijs Milajevs"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:005",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Automatic Extraction of Parallel Speech Corpora from Dubbed Movies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alp-oktem-dblpcagxijda",
+     "as_printed": "Alp Öktem"
+    },
+    {
+     "id": "name:mireia-farrus-dblphaxbcaa",
+     "as_printed": "Mireia Farrús"
+    },
+    {
+     "id": "name:leo-wanner-dblpgdxdjcc",
+     "as_printed": "Leo Wanner"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:006",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "A parallel collection of clinical trials in Portuguese and English",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mariana-neves-dblpjjxcghe",
+     "as_printed": "Mariana Neves"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:007",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Weighted Set-Theoretic Alignment of Comparable Sentences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andoni-azpeitia-dblpbegxeeba",
+     "as_printed": "Andoni Azpeitia"
+    },
+    {
+     "id": "name:thierry-etchegoyhen-dblpbdhxifdi",
+     "as_printed": "Thierry Etchegoyhen"
+    },
+    {
+     "id": "name:eva-martinez-garcia-dblpbfaxjaeb",
+     "as_printed": "Eva Martínez Garcia"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:008",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "BUCC 2017 Shared Task: a First Attempt Toward a Deep Learning Framework for Identifying Parallel Sentences in Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:francis-gregoire-dblpcagxhafc",
+     "as_printed": "Francis Grégoire"
+    },
+    {
+     "id": "name:philippe-langlais-dblpggxbbac",
+     "as_printed": "Philippe Langlais"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:009",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "zNLP: Identifying Parallel Sentences in Chinese-English Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zheng-zhang-dblpbibxcgcbybj",
+     "as_printed": "Zheng Zhang"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:010",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "BUCC2017: A Hybrid Approach for Identifying Parallel Sentences in Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sainik-mahata-dblpcbhxbhga",
+     "as_printed": "Sainik Mahata"
+    },
+    {
+     "id": "name:dipankar-das-dblpeixdbiayb",
+     "as_printed": "Dipankar Das"
+    },
+    {
+     "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+     "as_printed": "Sivaji Bandyopadhyay"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:011",
+   "edition": 5,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Overview of the Second BUCC Shared Task: Spotting Parallel Sentences in Comparable Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum"
+    },
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp"
+    }
+   ]
+  },
+  {
+   "id": "bucc2017:012",
+   "edition": 5,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bucc2017:013",
+   "edition": 5,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pierre-zweigenbaum-dblpgbxbcfc",
+     "as_printed": "Pierre Zweigenbaum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:reinhard-rapp-dblpbdxccgh",
+     "as_printed": "Reinhard Rapp",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

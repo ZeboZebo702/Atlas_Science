@@ -1,0 +1,680 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "depgram",
+  "short": "Dependency Grammars",
+  "name": "Workshop on Processing of Dependency-Based Grammars",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/depgram/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1998,
+   "dates": "August 10-14, 1998",
+   "place": "Montreal, Canada",
+   "web": "https://aclanthology.org/volumes/W98-05/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alma-kharrat",
+   "name": "Alma Kharrat",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-maclachlan-dblpcaxefhi",
+   "name": "Anna Maclachlan",
+   "aliases": [],
+   "dblp": [
+    "20/4578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changning-huang-dblpfdxeaib",
+   "name": "Changning Huang",
+   "aliases": [],
+   "dblp": [
+    "53/4081"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cristina-barbero-dblpaexgjjd",
+   "name": "Cristina Barbero",
+   "aliases": [],
+   "dblp": [
+    "04/6993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:damien-genthial-dblpjdxbhfi",
+   "name": "Damien Genthial",
+   "aliases": [],
+   "dblp": [
+    "93/1758"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elke-teich-dblpjaxeaff",
+   "name": "Elke Teich",
+   "aliases": [],
+   "dblp": [
+    "90/4055"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eva-hajicova-dblpgexdfed",
+   "name": "Eva Hajičová",
+   "aliases": [],
+   "dblp": [
+    "64/3543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harri-arnola",
+   "name": "Harri Arnola",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hitoshi-iida-dblpebxfegf",
+   "name": "Hitoshi Iida",
+   "aliases": [],
+   "dblp": [
+    "41/5465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ingo-schroder-dblpcaxbaig",
+   "name": "Ingo Schroder",
+   "aliases": [],
+   "dblp": [
+    "20/1086"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacques-courtin-dblpifxeda",
+   "name": "Jacques Courtin",
+   "aliases": [],
+   "dblp": [
+    "85/430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karel-oliva-dblpiexebic",
+   "name": "Karel Oliva",
+   "aliases": [],
+   "dblp": [
+    "84/4182"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-lesmo-dblpadxddih",
+   "name": "Leonardo Lesmo",
+   "aliases": [],
+   "dblp": [
+    "03/3387"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lyne-da-sylva-dblphfxdeda",
+   "name": "Lyne Da Sylva",
+   "aliases": [],
+   "dblp": [
+    "75/3430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-bourdon",
+   "name": "Marie Bourdon",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-platek-dblpbgxgbd",
+   "name": "Martin Platek",
+   "aliases": [],
+   "dblp": [
+    "16/613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michel-gagnon-dblphbxedfb",
+   "name": "Michel Gagnon",
+   "aliases": [],
+   "dblp": [
+    "71/4351"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norbert-broker-dblpjixffjc",
+   "name": "Norbert Broker",
+   "aliases": [],
+   "dblp": [
+    "98/5592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pasi-tapanainen-dblpijxcefg",
+   "name": "Pasi Tapanainen",
+   "aliases": [],
+   "dblp": [
+    "89/2456"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shin-ichi-ando-dblpgexbggf",
+   "name": "Shin-Ichi Ando",
+   "aliases": [],
+   "dblp": [
+    "64/1665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sonja-knoll",
+   "name": "Sonja Knoll",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:susumu-akamine-dblphhxfefh",
+   "name": "Susumu Akamine",
+   "aliases": [],
+   "dblp": [
+    "77/5457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timo-jarvinen-dblpaixehgj",
+   "name": "Timo Järvinen",
+   "aliases": [],
+   "dblp": [
+    "08/4769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-b-y-lai-dblphdxegc",
+   "name": "Tom B.Y. Lai",
+   "aliases": [],
+   "dblp": [
+    "73/462"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-holan-dblpbaxdbed",
+   "name": "Tomas Holan",
+   "aliases": [],
+   "dblp": [
+    "10/3143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-lombardo-dblpdcxdfii",
+   "name": "Vincenzo Lombardo",
+   "aliases": [],
+   "dblp": [
+    "32/3588"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincenzo-lombardo-leonardo-lesmo",
+   "name": "Vincenzo Lombardo Leonardo Lesmo",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vladislav-kubon-dblpchxbhje",
+   "name": "Vladislav Kubon",
+   "aliases": [],
+   "dblp": [
+    "27/1794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfgang-menzel-dblpmxwolfgangmenzel",
+   "name": "Wolfgang Menzel",
+   "aliases": [],
+   "dblp": [
+    "m/WolfgangMenzel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yves-lepage-dblpfbxbda",
+   "name": "Yves Lepage",
+   "aliases": [],
+   "dblp": [
+    "51/130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alain-polguere-dblphjxbigg",
+   "name": "Alain Polguère",
+   "aliases": [],
+   "dblp": [
+    "79/1866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sylvain-kahane-dblpecxbcce",
+   "name": "Sylvain Kahane",
+   "aliases": [],
+   "dblp": [
+    "42/1224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "depgram1998:000",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Towards an implementable dependency grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:timo-jarvinen-dblpaixehgj",
+     "as_printed": "Timo Järvinen"
+    },
+    {
+     "id": "name:pasi-tapanainen-dblpijxcefg",
+     "as_printed": "Pasi Tapanainen"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:001",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Unit Coordination and Gapping in Dependency Theory",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincenzo-lombardo-leonardo-lesmo",
+     "as_printed": "Vincenzo Lombardo Leonardo Lesmo"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:002",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Two Useful Measures of Word Order Complexity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomas-holan-dblpbaxdbed",
+     "as_printed": "Tomas Holan"
+    },
+    {
+     "id": "name:vladislav-kubon-dblpchxbhje",
+     "as_printed": "Vladislav Kubon"
+    },
+    {
+     "id": "name:karel-oliva-dblpiexebic",
+     "as_printed": "Karel Oliva"
+    },
+    {
+     "id": "name:martin-platek-dblpbgxgbd",
+     "as_printed": "Martin Platek"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:003",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "How to define a context-free backbone for DGs: Implementing a DG in the LFG formalism",
+   "session": "",
+   "people": [
+    {
+     "id": "name:norbert-broker-dblpjixffjc",
+     "as_printed": "Norbert Broker"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:004",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Types of syntagmatic grammatical relations and their representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elke-teich-dblpjaxeaff",
+     "as_printed": "Elke Teich"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:005",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Movement rules revisited",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eva-hajicova-dblpgexdfed",
+     "as_printed": "Eva Hajičová"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:006",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Integration of syntactic and lexical information in a hierarchical dependency grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cristina-barbero-dblpaexgjjd",
+     "as_printed": "Cristina Barbero"
+    },
+    {
+     "id": "name:leonardo-lesmo-dblpadxddih",
+     "as_printed": "Leonardo Lesmo"
+    },
+    {
+     "id": "name:vincenzo-lombardo-dblpdcxdfii",
+     "as_printed": "Vincenzo Lombardo"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:007",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "On Parsing Binary Dependency Structures Deterministically in Linear Time",
+   "session": "",
+   "people": [
+    {
+     "id": "name:harri-arnola",
+     "as_printed": "Harri Arnola"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:008",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Decision Procedures for Dependency Parsing Using Graded Constraints",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wolfgang-menzel-dblpmxwolfgangmenzel",
+     "as_printed": "Wolfgang Menzel"
+    },
+    {
+     "id": "name:ingo-schroder-dblpcaxbaig",
+     "as_printed": "Ingo Schroder"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:009",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "A Case Study in Implementing Dependency-Based Grammars",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marie-bourdon",
+     "as_printed": "Marie Bourdon"
+    },
+    {
+     "id": "name:lyne-da-sylva-dblphfxdeda",
+     "as_printed": "Lyne Da Sylva"
+    },
+    {
+     "id": "name:michel-gagnon-dblphbxedfb",
+     "as_printed": "Michel Gagnon"
+    },
+    {
+     "id": "name:alma-kharrat",
+     "as_printed": "Alma Kharrat"
+    },
+    {
+     "id": "name:sonja-knoll",
+     "as_printed": "Sonja Knoll"
+    },
+    {
+     "id": "name:anna-maclachlan-dblpcaxefhi",
+     "as_printed": "Anna Maclachlan"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:010",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Parsing with Dependency Relations and Robust Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacques-courtin-dblpifxeda",
+     "as_printed": "Jacques Courtin"
+    },
+    {
+     "id": "name:damien-genthial-dblpjdxbhfi",
+     "as_printed": "Damien Genthial"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:011",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "Complements and Adjuncts in Dependency Grammar Parsing Emulated by a Constrained Context-Free Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tom-b-y-lai-dblphdxegc",
+     "as_printed": "Tom B.Y. Lai"
+    },
+    {
+     "id": "name:changning-huang-dblpfdxeaib",
+     "as_printed": "Changning Huang"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:012",
+   "edition": 1,
+   "year": 1998,
+   "kind": "paper",
+   "title": "An Annotated Corpus in Japanese Using Tesniere’s Structural Syntax",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yves-lepage-dblpfbxbda",
+     "as_printed": "Yves Lepage"
+    },
+    {
+     "id": "name:shin-ichi-ando-dblpgexbggf",
+     "as_printed": "Shin-Ichi Ando"
+    },
+    {
+     "id": "name:susumu-akamine-dblphhxfefh",
+     "as_printed": "Susumu Akamine"
+    },
+    {
+     "id": "name:hitoshi-iida-dblpebxfegf",
+     "as_printed": "Hitoshi Iida"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:013",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "depgram1998:014",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sylvain-kahane-dblpecxbcce",
+     "as_printed": "Sylvain Kahane",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alain-polguere-dblphjxbigg",
+     "as_printed": "Alain Polguère",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

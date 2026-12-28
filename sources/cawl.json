@@ -1,0 +1,613 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "cawl",
+  "short": "CAWL",
+  "name": "Workshop on Computation and Written Language",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/cawl/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "July 9-14, 2023",
+   "place": "Toronto, Canada",
+   "web": "https://aclanthology.org/volumes/2023.cawl-1/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:richard-sproat-dblpiaxcdhb",
+   "name": "Richard Sproat",
+   "aliases": [],
+   "dblp": [
+    "80/2371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+   "name": "Anoop Sarkar",
+   "aliases": [],
+   "dblp": [
+    "s/AnoopSarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathryn-kelley-dblpbcfxbiab",
+   "name": "Kathryn Kelley",
+   "aliases": [],
+   "dblp": [
+    "125/1801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:logan-born-dblpcccxjefh",
+   "name": "Logan Born",
+   "aliases": [],
+   "dblp": [
+    "222/9457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-willis-monroe-dblpcjhxjhee",
+   "name": "M. Willis Monroe",
+   "aliases": [],
+   "dblp": [
+    "297/9744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-roark-dblpajxceg",
+   "name": "Brian Roark",
+   "aliases": [],
+   "dblp": [
+    "09/246"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyle-gorman-dblphfxjcei",
+   "name": "Kyle Gorman",
+   "aliases": [],
+   "dblp": [
+    "75/9248"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-gold-dblpbhjxghch",
+   "name": "Christian Gold",
+   "aliases": [],
+   "dblp": [
+    "179/6727"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christo-kirov-dblpddxbbafj",
+   "name": "Christo Kirov",
+   "aliases": [],
+   "dblp": [
+    "33/11059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-borg-dblpdcxibff",
+   "name": "Claudia Borg",
+   "aliases": [],
+   "dblp": [
+    "32/8155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elizabeth-nielsen-dblpcgexabce",
+   "name": "Elizabeth Nielsen",
+   "aliases": [],
+   "dblp": [
+    "264/0124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-tamburini-dblpcixdabi",
+   "name": "Fabio Tamburini",
+   "aliases": [],
+   "dblp": [
+    "28/3018"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fadhl-eryani-dblpcbjxfgia",
+   "name": "Fadhl Eryani",
+   "aliases": [],
+   "dblp": [
+    "219/5680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:haruko-ishikawa-dblpfdxcehi",
+   "name": "Haruko Ishikawa",
+   "aliases": [],
+   "dblp": [
+    "53/2478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:houda-bouamor-dblpdixhbdf",
+   "name": "Houda Bouamor",
+   "aliases": [],
+   "dblp": [
+    "38/7135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kurt-micallef-dblpdcbxajdg",
+   "name": "Kurt Micallef",
+   "aliases": [],
+   "dblp": [
+    "321/0936"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manex-agirrezabal-dblpbeaxdacd",
+   "name": "Manex Agirrezabal",
+   "aliases": [],
+   "dblp": [
+    "140/3023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nizar-habash-dblpdexbjji",
+   "name": "Nizar Habash",
+   "aliases": [],
+   "dblp": [
+    "34/1998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-hermalin-dblpcejxgjaj",
+   "name": "Noah Hermalin",
+   "aliases": [],
+   "dblp": [
+    "249/6909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nora-hollenstein-dblpbfexeeic",
+   "name": "Nora Hollenstein",
+   "aliases": [],
+   "dblp": [
+    "154/4482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronja-laarmann-quante-dblpbifxjhgj",
+   "name": "Ronja Laarmann-quante",
+   "aliases": [],
+   "dblp": [
+    "185/9769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shigeki-karita-dblpbggxchea",
+   "name": "Shigeki Karita",
+   "aliases": [],
+   "dblp": [
+    "166/2740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sidsel-boldsen-dblpcebxdjia",
+   "name": "Sidsel Boldsen",
+   "aliases": [],
+   "dblp": [
+    "241/3980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-zesch-dblpdjxeaec",
+   "name": "Torsten Zesch",
+   "aliases": [],
+   "dblp": [
+    "39/4042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-zhang",
+   "name": "Wen Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuying-ren",
+   "name": "Yuying Ren",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "cawl2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Myths about Writing Systems in Speech & Language Technology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kyle-gorman-dblphfxjcei",
+     "as_printed": "Kyle Gorman"
+    },
+    {
+     "id": "name:richard-sproat-dblpiaxcdhb",
+     "as_printed": "Richard Sproat"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "The Hidden Folk: Linguistic Properties Encoded in Multilingual Contextual Character Representations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manex-agirrezabal-dblpbeaxdacd",
+     "as_printed": "Manex Agirrezabal"
+    },
+    {
+     "id": "name:sidsel-boldsen-dblpcebxdjia",
+     "as_printed": "Sidsel Boldsen"
+    },
+    {
+     "id": "name:nora-hollenstein-dblpbfexeeic",
+     "as_printed": "Nora Hollenstein"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Preserving the Authenticity of Handwritten Learner Language: Annotation Guidelines for Creating Transcripts Retaining Orthographic Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-gold-dblpbhjxghch",
+     "as_printed": "Christian Gold"
+    },
+    {
+     "id": "name:ronja-laarmann-quante-dblpbifxjhgj",
+     "as_printed": "Ronja Laarmann-quante"
+    },
+    {
+     "id": "name:torsten-zesch-dblpdjxeaec",
+     "as_printed": "Torsten Zesch"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Exploring the Impact of Transliteration on NLP Performance: Treating Maltese as an Arabic Dialect",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kurt-micallef-dblpdcbxajdg",
+     "as_printed": "Kurt Micallef"
+    },
+    {
+     "id": "name:fadhl-eryani-dblpcbjxfgia",
+     "as_printed": "Fadhl Eryani"
+    },
+    {
+     "id": "name:nizar-habash-dblpdexbjji",
+     "as_printed": "Nizar Habash"
+    },
+    {
+     "id": "name:houda-bouamor-dblpdixhbdf",
+     "as_printed": "Houda Bouamor"
+    },
+    {
+     "id": "name:claudia-borg-dblpdcxibff",
+     "as_printed": "Claudia Borg"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Distinguishing Romanized Hindi from Romanized Urdu",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elizabeth-nielsen-dblpcgexabce",
+     "as_printed": "Elizabeth Nielsen"
+    },
+    {
+     "id": "name:christo-kirov-dblpddxbbafj",
+     "as_printed": "Christo Kirov"
+    },
+    {
+     "id": "name:brian-roark-dblpajxceg",
+     "as_printed": "Brian Roark"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Back-Transliteration of English Loanwords in Japanese",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuying-ren",
+     "as_printed": "Yuying Ren"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:006",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Pronunciation Ambiguities in Japanese Kanji",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wen-zhang",
+     "as_printed": "Wen Zhang"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:007",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Lenient Evaluation of Japanese Speech Recognition: Modeling Naturally Occurring Spelling Inconsistency",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shigeki-karita-dblpbggxchea",
+     "as_printed": "Shigeki Karita"
+    },
+    {
+     "id": "name:richard-sproat-dblpiaxcdhb",
+     "as_printed": "Richard Sproat"
+    },
+    {
+     "id": "name:haruko-ishikawa-dblpfdxcehi",
+     "as_printed": "Haruko Ishikawa"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:008",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Disambiguating Numeral Sequences to Decipher Ancient Accounting Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:logan-born-dblpcccxjefh",
+     "as_printed": "Logan Born"
+    },
+    {
+     "id": "name:m-willis-monroe-dblpcjhxjhee",
+     "as_printed": "M. Willis Monroe"
+    },
+    {
+     "id": "name:kathryn-kelley-dblpbcfxbiab",
+     "as_printed": "Kathryn Kelley"
+    },
+    {
+     "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+     "as_printed": "Anoop Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:009",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Decipherment of Lost Ancient Scripts as Combinatorial Optimisation Using Coupled Simulated Annealing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fabio-tamburini-dblpcixdabi",
+     "as_printed": "Fabio Tamburini"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:010",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Learning the Character Inventories of Undeciphered Scripts Using Unsupervised Deep Clustering",
+   "session": "",
+   "people": [
+    {
+     "id": "name:logan-born-dblpcccxjefh",
+     "as_printed": "Logan Born"
+    },
+    {
+     "id": "name:m-willis-monroe-dblpcjhxjhee",
+     "as_printed": "M. Willis Monroe"
+    },
+    {
+     "id": "name:kathryn-kelley-dblpbcfxbiab",
+     "as_printed": "Kathryn Kelley"
+    },
+    {
+     "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+     "as_printed": "Anoop Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:011",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "A Mutual Information-based Approach to Quantifying Logography in Japanese and Sumerian",
+   "session": "",
+   "people": [
+    {
+     "id": "name:noah-hermalin-dblpcejxgjaj",
+     "as_printed": "Noah Hermalin"
+    }
+   ]
+  },
+  {
+   "id": "cawl2023:012",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cawl2023:013",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kyle-gorman-dblphfxjcei",
+     "as_printed": "Kyle Gorman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:richard-sproat-dblpiaxcdhb",
+     "as_printed": "Richard Sproat",
+     "role": "organizer"
+    },
+    {
+     "id": "name:brian-roark-dblpajxceg",
+     "as_printed": "Brian Roark",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "msrws",
+  "short": "MSR",
+  "name": "Workshop on Multilingual Surface Realisation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/msrws/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "July 15-20, 2018",
+   "place": "Melbourne, Australia",
+   "web": "https://aclanthology.org/volumes/W18-36/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:anja-belz-dblpcbcxgaie",
+   "name": "Anja Belz",
+   "aliases": [],
+   "dblp": [
+    "212/6084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernd-bohnet-dblpfjxedjb",
+   "name": "Bernd Bohnet",
+   "aliases": [],
+   "dblp": [
+    "59/4391"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emily-pitler-dblpbgxbeid",
+   "name": "Emily Pitler",
+   "aliases": [],
+   "dblp": [
+    "16/1483"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leo-wanner-dblpgdxdjcc",
+   "name": "Leo Wanner",
+   "aliases": [],
+   "dblp": [
+    "63/3922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-mille-dblphfxhbgi",
+   "name": "Simon Mille",
+   "aliases": [],
+   "dblp": [
+    "75/7168"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-k-singh",
+   "name": "A.K. Singh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-mazzei-dblpeaxbijj",
+   "name": "Alessandro Mazzei",
+   "aliases": [],
+   "dblp": [
+    "40/1899"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-madsack-dblpbixjcdi",
+   "name": "Andreas Madsack",
+   "aliases": [],
+   "dblp": [
+    "18/9238"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avi-chawla-dblpcdjxejdd",
+   "name": "Avi Chawla",
+   "aliases": [],
+   "dblp": [
+    "239/4933"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayush-sharma-dblpbcbxdfae",
+   "name": "Ayush Sharma",
+   "aliases": [],
+   "dblp": [
+    "121/3504"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-hokamp-dblpbdexjbcg",
+   "name": "Chris Hokamp",
+   "aliases": [],
+   "dblp": [
+    "134/9126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-king-dblphjxbiej",
+   "name": "David King",
+   "aliases": [],
+   "dblp": [
+    "79/1849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emiel-krahmer-dblpgbxdcdg",
+   "name": "Emiel Krahmer",
+   "aliases": [],
+   "dblp": [
+    "61/3236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-elder-dblpccaxebdi",
+   "name": "Henry Elder",
+   "aliases": [],
+   "dblp": [
+    "220/4138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iryna-gurevych-dblpifxgcab",
+   "name": "Iryna Gurevych",
+   "aliases": [],
+   "dblp": [
+    "85/6201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johanna-heininger-dblpccixgaic",
+   "name": "Johanna Heininger",
+   "aliases": [],
+   "dblp": [
+    "228/6082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-antonio-sobrevilla-cabezudo-dblpbhdxjcec",
+   "name": "Marco Antonio Sobrevilla Cabezudo",
+   "aliases": [],
+   "dblp": [
+    "173/9242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-kaufl-dblpccjxcfaf",
+   "name": "Michael Käufl",
+   "aliases": [],
+   "dblp": [
+    "229/2505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-white-dblphgxghgdyb",
+   "name": "Michael White",
+   "aliases": [],
+   "dblp": [
+    "76/6763-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nyamsuren-davaasambuu-dblpccjxcfbi",
+   "name": "Nyamsuren Davaasambuu",
+   "aliases": [],
+   "dblp": [
+    "229/2518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-weissgraeber-dblpcbcxdagj",
+   "name": "Robert Weißgraeber",
+   "aliases": [],
+   "dblp": [
+    "212/3069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sander-wubben-dblpijxjabj",
+   "name": "Sander Wubben",
+   "aliases": [],
+   "dblp": [
+    "89/9019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shreyansh-singh-dblpcdjxejbf",
+   "name": "Shreyansh Singh",
+   "aliases": [],
+   "dblp": [
+    "239/4915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thiago-castro-ferreira-dblpbeexgiab",
+   "name": "Thiago Castro Ferreira",
+   "aliases": [],
+   "dblp": [
+    "144/6801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thiago-pardo-dblpdbxebbi",
+   "name": "Thiago Pardo",
+   "aliases": [],
+   "dblp": [
+    "31/4118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valerio-basile-dblpigxbbecf",
+   "name": "Valerio Basile",
+   "aliases": [],
+   "dblp": [
+    "86/11425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vitaliia-voronik-dblpccjxcfaa",
+   "name": "Vitaliia Voronik",
+   "aliases": [],
+   "dblp": [
+    "229/2500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yevgeniy-puzikov-dblpbifxffie",
+   "name": "Yevgeniy Puzikov",
+   "aliases": [],
+   "dblp": [
+    "185/5584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yvette-graham-dblpafxibfa",
+   "name": "Yvette Graham",
+   "aliases": [],
+   "dblp": [
+    "05/8150"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "msrws2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The First Multilingual Surface Realisation Shared Task (SR’18): Overview and Evaluation Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-mille-dblphfxhbgi",
+     "as_printed": "Simon Mille"
+    },
+    {
+     "id": "name:anja-belz-dblpcbcxgaie",
+     "as_printed": "Anja Belz"
+    },
+    {
+     "id": "name:bernd-bohnet-dblpfjxedjb",
+     "as_printed": "Bernd Bohnet"
+    },
+    {
+     "id": "name:yvette-graham-dblpafxibfa",
+     "as_printed": "Yvette Graham"
+    },
+    {
+     "id": "name:emily-pitler-dblpbgxbeid",
+     "as_printed": "Emily Pitler"
+    },
+    {
+     "id": "name:leo-wanner-dblpgdxdjcc",
+     "as_printed": "Leo Wanner"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "BinLin: A Simple Method of Dependency Tree Linearization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yevgeniy-puzikov-dblpbifxffie",
+     "as_printed": "Yevgeniy Puzikov"
+    },
+    {
+     "id": "name:iryna-gurevych-dblpifxgcab",
+     "as_printed": "Iryna Gurevych"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "IIT (BHU) Varanasi at MSR-SRST 2018: A Language Model Based Approach for Natural Language Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreyansh-singh-dblpcdjxejbf",
+     "as_printed": "Shreyansh Singh"
+    },
+    {
+     "id": "name:ayush-sharma-dblpbcbxdfae",
+     "as_printed": "Ayush Sharma"
+    },
+    {
+     "id": "name:avi-chawla-dblpcdjxejdd",
+     "as_printed": "Avi Chawla"
+    },
+    {
+     "id": "name:a-k-singh",
+     "as_printed": "A.K. Singh"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Surface Realization Shared Task 2018 (SR18): The Tilburg University Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thiago-castro-ferreira-dblpbeexgiab",
+     "as_printed": "Thiago Castro Ferreira"
+    },
+    {
+     "id": "name:sander-wubben-dblpijxjabj",
+     "as_printed": "Sander Wubben"
+    },
+    {
+     "id": "name:emiel-krahmer-dblpgbxdcdg",
+     "as_printed": "Emiel Krahmer"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The OSU Realizer for SRST ‘18: Neural Sequence-to-Sequence Inflection and Incremental Locality-Based Linearization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-king-dblphjxbiej",
+     "as_printed": "David King"
+    },
+    {
+     "id": "name:michael-white-dblphgxghgdyb",
+     "as_printed": "Michael White"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Generating High-Quality Surface Realizations Using Data Augmentation and Factored Sequence Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:henry-elder-dblpccaxebdi",
+     "as_printed": "Henry Elder"
+    },
+    {
+     "id": "name:chris-hokamp-dblpbdexjbcg",
+     "as_printed": "Chris Hokamp"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "AX Semantics’ Submission to the Surface Realization Shared Task 2018",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andreas-madsack-dblpbixjcdi",
+     "as_printed": "Andreas Madsack"
+    },
+    {
+     "id": "name:johanna-heininger-dblpccixgaic",
+     "as_printed": "Johanna Heininger"
+    },
+    {
+     "id": "name:nyamsuren-davaasambuu-dblpccjxcfbi",
+     "as_printed": "Nyamsuren Davaasambuu"
+    },
+    {
+     "id": "name:vitaliia-voronik-dblpccjxcfaa",
+     "as_printed": "Vitaliia Voronik"
+    },
+    {
+     "id": "name:michael-kaufl-dblpccjxcfaf",
+     "as_printed": "Michael Käufl"
+    },
+    {
+     "id": "name:robert-weissgraeber-dblpcbcxdagj",
+     "as_printed": "Robert Weißgraeber"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "NILC-SWORNEMO at the Surface Realization Shared Task: Exploring Syntax-Based Word Ordering using Neural Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-antonio-sobrevilla-cabezudo-dblpbhdxjcec",
+     "as_printed": "Marco Antonio Sobrevilla Cabezudo"
+    },
+    {
+     "id": "name:thiago-pardo-dblpdbxebbi",
+     "as_printed": "Thiago Pardo"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The DipInfo-UniTo system for SRST 2018",
+   "session": "",
+   "people": [
+    {
+     "id": "name:valerio-basile-dblpigxbbecf",
+     "as_printed": "Valerio Basile"
+    },
+    {
+     "id": "name:alessandro-mazzei-dblpeaxbijj",
+     "as_printed": "Alessandro Mazzei"
+    }
+   ]
+  },
+  {
+   "id": "msrws2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "msrws2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:simon-mille-dblphfxhbgi",
+     "as_printed": "Simon Mille",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anja-belz-dblpcbcxgaie",
+     "as_printed": "Anja Belz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bernd-bohnet-dblpfjxedjb",
+     "as_printed": "Bernd Bohnet",
+     "role": "organizer"
+    },
+    {
+     "id": "name:emily-pitler-dblpbgxbeid",
+     "as_printed": "Emily Pitler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leo-wanner-dblpgdxdjcc",
+     "as_printed": "Leo Wanner",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

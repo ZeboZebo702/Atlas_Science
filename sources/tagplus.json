@@ -1,0 +1,936 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "tagplus",
+  "short": "TAG+",
+  "name": "International Workshop on Tree Adjoining Grammar and Related Formalisms",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/tagplus/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2006,
+   "dates": "July 17-21, 2006",
+   "place": "Sydney, Australia",
+   "web": "https://aclanthology.org/volumes/W06-15/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:laura-kallmeyer-dblpcfxffgc",
+   "name": "Laura Kallmeyer",
+   "aliases": [],
+   "dblp": [
+    "25/5562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chung-hye-han-dblphexfhdj",
+   "name": "Chung-hye Han",
+   "aliases": [],
+   "dblp": [
+    "74/5739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claire-gardent-dblphbxgibj",
+   "name": "Claire Gardent",
+   "aliases": [],
+   "dblp": [
+    "71/6819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-chiang-dblpijxcddyb",
+   "name": "David Chiang",
+   "aliases": [],
+   "dblp": [
+    "89/233-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-kow-dblpjfxdchj",
+   "name": "Eric Kow",
+   "aliases": [],
+   "dblp": [
+    "95/3279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:owen-rambow-dblpffxbdda",
+   "name": "Owen Rambow",
+   "aliases": [],
+   "dblp": [
+    "55/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tatjana-scheffler-dblpdbxhdji",
+   "name": "Tatjana Scheffler",
+   "aliases": [],
+   "dblp": [
+    "31/7398"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yannick-parmentier-dblpabxfjdbyb",
+   "name": "Yannick Parmentier",
+   "aliases": [],
+   "dblp": [
+    "01/5931-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandra-kinyon-dblpffxbbch",
+   "name": "Alexandra Kinyon",
+   "aliases": [],
+   "dblp": [
+    "55/1127"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+   "name": "Anoop Sarkar",
+   "aliases": [],
+   "dblp": [
+    "s/AnoopSarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aravind-k-joshi-dblpjxaravindkjoshi",
+   "name": "Aravind K. Joshi",
+   "aliases": [],
+   "dblp": [
+    "j/AravindKJoshi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-stepanov-dblpcagxbefe",
+   "name": "Arthur Stepanov",
+   "aliases": [],
+   "dblp": [
+    "206/1454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-crabbe-dblpjfxg",
+   "name": "Benoît Crabbé",
+   "aliases": [],
+   "dblp": [
+    "95/6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-sagot-dblpggxbabg",
+   "name": "Benoît Sagot",
+   "aliases": [],
+   "dblp": [
+    "66/1016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlos-a-prolo-dblpbhaxbffh",
+   "name": "Carlos A. Prolo",
+   "aliases": [],
+   "dblp": [
+    "170/1557"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlos-gomez-rodriguez-dblpjfxddbj",
+   "name": "Carlos Gómez-Rodríguez",
+   "aliases": [],
+   "dblp": [
+    "95/3319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dennis-ryan-storoshenko-dblpbgbxbhih",
+   "name": "Dennis Ryan Storoshenko",
+   "aliases": [],
+   "dblp": [
+    "161/1787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:djame-seddah-dblpbjxbegh",
+   "name": "Djamé Seddah",
+   "aliases": [],
+   "dblp": [
+    "19/1467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-richter-dblpbhxgejiyb",
+   "name": "Frank Richter",
+   "aliases": [],
+   "dblp": [
+    "17/6498-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederick-m-hoyt-dblpcbxibga",
+   "name": "Frederick M. Hoyt",
+   "aliases": [],
+   "dblp": [
+    "21/8160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hiroyuki-seki-dblpajxehbb",
+   "name": "Hiroyuki Seki",
+   "aliases": [],
+   "dblp": [
+    "09/4711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-le-roux-dblpcfxfjjd",
+   "name": "Joseph Le Roux",
+   "aliases": [],
+   "dblp": [
+    "25/5993"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jungyeul-park-dblpeaxfcgh",
+   "name": "Jungyeul Park",
+   "aliases": [],
+   "dblp": [
+    "40/5267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manuel-vilares-dblpdghxjdjc",
+   "name": "Manuel Vilares",
+   "aliases": [],
+   "dblp": [
+    "367/9392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-kuhlmann-dblpifxfhhh",
+   "name": "Marco Kuhlmann",
+   "aliases": [],
+   "dblp": [
+    "85/5777"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maribel-romero-dblpicxiifa",
+   "name": "Maribel Romero",
+   "aliases": [],
+   "dblp": [
+    "82/8850"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathias-mohl-dblpgdxgga",
+   "name": "Mathias Möhl",
+   "aliases": [],
+   "dblp": [
+    "63/660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miguel-a-alonso-dblpaxmiguelaalonso",
+   "name": "Miguel A. Alonso",
+   "aliases": [],
+   "dblp": [
+    "a/MiguelAAlonso"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-hedberg-dblpajxghid",
+   "name": "Nancy Hedberg",
+   "aliases": [],
+   "dblp": [
+    "09/6783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neville-ryant-dblpbexiagd",
+   "name": "Neville Ryant",
+   "aliases": [],
+   "dblp": [
+    "14/8063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-babko-malaya-dblpgaxibfg",
+   "name": "Olga Babko-Malaya",
+   "aliases": [],
+   "dblp": [
+    "60/8156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sinwon-yoon-dblpcagxbfef",
+   "name": "SinWon Yoon",
+   "aliases": [],
+   "dblp": [
+    "206/1545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sylvain-salvati-dblpfdxhaag",
+   "name": "Sylvain Salvati",
+   "aliases": [],
+   "dblp": [
+    "53/7006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tadao-kasami-dblpccxbhgb",
+   "name": "Tadao Kasami",
+   "aliases": [],
+   "dblp": [
+    "22/1761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timm-lichte-dblpfcxhjc",
+   "name": "Timm Lichte",
+   "aliases": [],
+   "dblp": [
+    "52/792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yudong-liu-dblpaexcbbi",
+   "name": "Yudong Liu",
+   "aliases": [],
+   "dblp": [
+    "04/2118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuki-kato-dblpcgxcfch",
+   "name": "Yuki Kato",
+   "aliases": [],
+   "dblp": [
+    "26/2527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tilman-becker-dblpgjxfdig",
+   "name": "Tilman Becker",
+   "aliases": [],
+   "dblp": [
+    "69/5386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "tagplus2006:000",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "The Hidden TAG Model: Synchronous Grammars for Parsing Resource-Poor Languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-chiang-dblpijxcddyb",
+     "as_printed": "David Chiang"
+    },
+    {
+     "id": "name:owen-rambow-dblpffxbdda",
+     "as_printed": "Owen Rambow"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:001",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "A Constraint Driven Metagrammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joseph-le-roux-dblpcfxfjjd",
+     "as_printed": "Joseph Le Roux"
+    },
+    {
+     "id": "name:benoit-crabbe-dblpjfxg",
+     "as_printed": "Benoît Crabbé"
+    },
+    {
+     "id": "name:yannick-parmentier-dblpabxfjdbyb",
+     "as_printed": "Yannick Parmentier"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:002",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "The Metagrammar Goes Multilingual: A Cross-Linguistic Look at the V2-Phenomenon",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandra-kinyon-dblpffxbbch",
+     "as_printed": "Alexandra Kinyon"
+    },
+    {
+     "id": "name:owen-rambow-dblpffxbdda",
+     "as_printed": "Owen Rambow"
+    },
+    {
+     "id": "name:tatjana-scheffler-dblpdbxhdji",
+     "as_printed": "Tatjana Scheffler"
+    },
+    {
+     "id": "name:sinwon-yoon-dblpcagxbfef",
+     "as_printed": "SinWon Yoon"
+    },
+    {
+     "id": "name:aravind-k-joshi-dblpjxaravindkjoshi",
+     "as_printed": "Aravind K. Joshi"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:003",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "The Weak Generative Capacity of Linear Tree-Adjoining Grammars",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-chiang-dblpijxcddyb",
+     "as_printed": "David Chiang"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:004",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "A Tree Adjoining Grammar Analysis of the Syntax and Semantics of It-Clefts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chung-hye-han-dblphexfhdj",
+     "as_printed": "Chung-hye Han"
+    },
+    {
+     "id": "name:nancy-hedberg-dblpajxghid",
+     "as_printed": "Nancy Hedberg"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:005",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Pied-Piping in Relative Clauses: Syntax and Compositional Semantics Based on Synchronous Tree Adjoining Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chung-hye-han-dblphexfhdj",
+     "as_printed": "Chung-hye Han"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:006",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Negative Concord and Restructuring in Palestinian Arabic: A Comparison of TAG and CCG Analyses",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frederick-m-hoyt-dblpcbxibga",
+     "as_printed": "Frederick M. Hoyt"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:007",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Stochastic Multiple Context-Free Grammar for RNA Pseudoknot Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuki-kato-dblpcgxcfch",
+     "as_printed": "Yuki Kato"
+    },
+    {
+     "id": "name:hiroyuki-seki-dblpajxehbb",
+     "as_printed": "Hiroyuki Seki"
+    },
+    {
+     "id": "name:tadao-kasami-dblpccxbhgb",
+     "as_printed": "Tadao Kasami"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:008",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Binding of Anaphors in LTAG",
+   "session": "",
+   "people": [
+    {
+     "id": "name:neville-ryant-dblpbexiagd",
+     "as_printed": "Neville Ryant"
+    },
+    {
+     "id": "name:tatjana-scheffler-dblpdbxhdji",
+     "as_printed": "Tatjana Scheffler"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:009",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Quantifier Scope in German: An MCTAG Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:laura-kallmeyer-dblpcfxffgc",
+     "as_printed": "Laura Kallmeyer"
+    },
+    {
+     "id": "name:maribel-romero-dblpicxiifa",
+     "as_printed": "Maribel Romero"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:010",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Licensing German Negative Polarity Items in LTAG",
+   "session": "",
+   "people": [
+    {
+     "id": "name:timm-lichte-dblpfcxhjc",
+     "as_printed": "Timm Lichte"
+    },
+    {
+     "id": "name:laura-kallmeyer-dblpcfxffgc",
+     "as_printed": "Laura Kallmeyer"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:011",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Semantic Interpretation of Unrealized Syntactic Material in LTAG",
+   "session": "",
+   "people": [
+    {
+     "id": "name:olga-babko-malaya-dblpgaxibfg",
+     "as_printed": "Olga Babko-Malaya"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:012",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Three Reasons to Adopt TAG-Based Surface Realisation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:claire-gardent-dblphbxgibj",
+     "as_printed": "Claire Gardent"
+    },
+    {
+     "id": "name:eric-kow-dblpjfxdchj",
+     "as_printed": "Eric Kow"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:013",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Generating XTAG Parsers from Algebraic Specifications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:carlos-gomez-rodriguez-dblpjfxddbj",
+     "as_printed": "Carlos Gómez-Rodríguez"
+    },
+    {
+     "id": "name:miguel-a-alonso-dblpaxmiguelaalonso",
+     "as_printed": "Miguel A. Alonso"
+    },
+    {
+     "id": "name:manuel-vilares-dblpdghxjdjc",
+     "as_printed": "Manuel Vilares"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:014",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Constraint-Based Computational Semantics: A Comparison between LTAG and LRS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:laura-kallmeyer-dblpcfxffgc",
+     "as_printed": "Laura Kallmeyer"
+    },
+    {
+     "id": "name:frank-richter-dblpbhxgejiyb",
+     "as_printed": "Frank Richter"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:015",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "SemTAG, the LORIA toolbox for TAG-based Parsing and Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-kow-dblpjfxdchj",
+     "as_printed": "Eric Kow"
+    },
+    {
+     "id": "name:yannick-parmentier-dblpabxfjdbyb",
+     "as_printed": "Yannick Parmentier"
+    },
+    {
+     "id": "name:claire-gardent-dblphbxgibj",
+     "as_printed": "Claire Gardent"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:016",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Extended Cross-Serial Dependencies in Tree Adjoining Grammars",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-kuhlmann-dblpifxfhhh",
+     "as_printed": "Marco Kuhlmann"
+    },
+    {
+     "id": "name:mathias-mohl-dblpgdxgga",
+     "as_printed": "Mathias Möhl"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:017",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Using LTAG-Based Features for Semantic Role Labeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yudong-liu-dblpaexcbbi",
+     "as_printed": "Yudong Liu"
+    },
+    {
+     "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+     "as_printed": "Anoop Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:018",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Extracting Syntactic Features from a Korean Treebank",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jungyeul-park-dblpeaxfcgh",
+     "as_printed": "Jungyeul Park"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:019",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Handling Unlike Coordinated Phrases in TAG by Mixing Syntactic Category and Grammatical Function",
+   "session": "",
+   "people": [
+    {
+     "id": "name:carlos-a-prolo-dblpbhaxbffh",
+     "as_printed": "Carlos A. Prolo"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:020",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Parsing TAG with Abstract Categorial Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sylvain-salvati-dblpfdxhaag",
+     "as_printed": "Sylvain Salvati"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:021",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Modeling and Analysis of Elliptic Coordination by Dynamic Exploitation of Derivation Forests in LTAG Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:djame-seddah-dblpbjxbegh",
+     "as_printed": "Djamé Seddah"
+    },
+    {
+     "id": "name:benoit-sagot-dblpggxbabg",
+     "as_printed": "Benoît Sagot"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:022",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "‘Single Cycle’ Languages: Empirical Evidence for TAG-Adjoining",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arthur-stepanov-dblpcagxbefe",
+     "as_printed": "Arthur Stepanov"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:023",
+   "edition": 1,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Reconsidering Raising and Experiencers in English",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dennis-ryan-storoshenko-dblpbgbxbhih",
+     "as_printed": "Dennis Ryan Storoshenko"
+    }
+   ]
+  },
+  {
+   "id": "tagplus2006:024",
+   "edition": 1,
+   "year": 2006,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tagplus2006:025",
+   "edition": 1,
+   "year": 2006,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tilman-becker-dblpgjxfdig",
+     "as_printed": "Tilman Becker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laura-kallmeyer-dblpcfxffgc",
+     "as_printed": "Laura Kallmeyer",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

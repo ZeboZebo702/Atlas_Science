@@ -1,0 +1,471 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "danlp",
+  "short": "DANLP",
+  "name": "Workshop on Domain Adaptation for Natural Language Processing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/danlp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2010,
+   "dates": "July 11-16, 2010",
+   "place": "Uppsala, Sweden",
+   "web": "https://aclanthology.org/volumes/W10-26/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hal-daume-iii-dblphhxcifg",
+   "name": "Hal Daumé III",
+   "aliases": [],
+   "dblp": [
+    "77/2856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorg-tiedemann-dblpbfxgha",
+   "name": "Jörg Tiedemann",
+   "aliases": [],
+   "dblp": [
+    "15/670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-kumar",
+   "name": "Abhishek Kumar",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-yates-dblpebxfjaj",
+   "name": "Alexander Yates",
+   "aliases": [],
+   "dblp": [
+    "41/5909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-margolis-dblpjgxfihj",
+   "name": "Anna Margolis",
+   "aliases": [],
+   "dblp": [
+    "96/5879"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avishek-saha-dblpgbxdabe",
+   "name": "Avishek Saha",
+   "aliases": [],
+   "dblp": [
+    "61/3014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fei-huang-dblphxfeihuangyi",
+   "name": "Fei Huang",
+   "aliases": [],
+   "dblp": [
+    "h/FeiHuang-8"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-murray-dblpgjxejgb",
+   "name": "Gabriel Murray",
+   "aliases": [],
+   "dblp": [
+    "69/4961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giuseppe-carenini-dblpdaxdjje",
+   "name": "Giuseppe Carenini",
+   "aliases": [],
+   "dblp": [
+    "30/3994"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karen-livescu-dblpfbxcege",
+   "name": "Karen Livescu",
+   "aliases": [],
+   "dblp": [
+    "51/2464"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-sagae-dblpbixbeb",
+   "name": "Kenji Sagae",
+   "aliases": [],
+   "dblp": [
+    "18/141"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mari-ostendorf-dblpifxcbij",
+   "name": "Mari Ostendorf",
+   "aliases": [],
+   "dblp": [
+    "85/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:massimiliano-ciaramita-dblpdbxjbg",
+   "name": "Massimiliano Ciaramita",
+   "aliases": [],
+   "dblp": [
+    "31/916"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oana-sandu",
+   "name": "Oana Sandu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olivier-chapelle-dblpafxgcja",
+   "name": "Olivier Chapelle",
+   "aliases": [],
+   "dblp": [
+    "05/6290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-ng-dblpnxrtng",
+   "name": "Raymond Ng",
+   "aliases": [],
+   "dblp": [
+    "n/RTNg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-van-asch-dblpbaxbaedc",
+   "name": "Vincent Van Asch",
+   "aliases": [],
+   "dblp": [
+    "10/10432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:walter-daelemans-dblpdxwalterdaelemans",
+   "name": "Walter Daelemans",
+   "aliases": [],
+   "dblp": [
+    "d/WalterDaelemans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-plank-dblpegxfcb",
+   "name": "Barbara Plank",
+   "aliases": [],
+   "dblp": [
+    "46/521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:david-mcclosky-dblpebxbai",
+   "name": "David McClosky",
+   "aliases": [],
+   "dblp": [
+    "41/108"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tejaswini-deoskar-dblpdexibfc",
+   "name": "Tejaswini Deoskar",
+   "aliases": [],
+   "dblp": [
+    "34/8152"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "danlp2010:000",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Adaptive Parameters for Entity Recognition with Perceptron HMMs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:massimiliano-ciaramita-dblpdbxjbg",
+     "as_printed": "Massimiliano Ciaramita"
+    },
+    {
+     "id": "name:olivier-chapelle-dblpafxgcja",
+     "as_printed": "Olivier Chapelle"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:001",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Context Adaptation in Statistical Machine Translation Using Models with Exponentially Decaying Cache",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jorg-tiedemann-dblpbfxgha",
+     "as_printed": "Jörg Tiedemann"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:002",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Domain Adaptation to Summarize Human Conversations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oana-sandu",
+     "as_printed": "Oana Sandu"
+    },
+    {
+     "id": "name:giuseppe-carenini-dblpdaxdjje",
+     "as_printed": "Giuseppe Carenini"
+    },
+    {
+     "id": "name:gabriel-murray-dblpgjxejgb",
+     "as_printed": "Gabriel Murray"
+    },
+    {
+     "id": "name:raymond-ng-dblpnxrtng",
+     "as_printed": "Raymond Ng"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:003",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Exploring Representation-Learning Approaches to Domain Adaptation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fei-huang-dblphxfeihuangyi",
+     "as_printed": "Fei Huang"
+    },
+    {
+     "id": "name:alexander-yates-dblpebxfjaj",
+     "as_printed": "Alexander Yates"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:004",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Using Domain Similarity for Performance Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-van-asch-dblpbaxbaedc",
+     "as_printed": "Vincent Van Asch"
+    },
+    {
+     "id": "name:walter-daelemans-dblpdxwalterdaelemans",
+     "as_printed": "Walter Daelemans"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:005",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Self-Training without Reranking for Parser Domain Adaptation and Its Impact on Semantic Role Labeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kenji-sagae-dblpbixbeb",
+     "as_printed": "Kenji Sagae"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:006",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Domain Adaptation with Unlabeled Data for Dialog Act Tagging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anna-margolis-dblpjgxfihj",
+     "as_printed": "Anna Margolis"
+    },
+    {
+     "id": "name:karen-livescu-dblpfbxcege",
+     "as_printed": "Karen Livescu"
+    },
+    {
+     "id": "name:mari-ostendorf-dblpifxcbij",
+     "as_printed": "Mari Ostendorf"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:007",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Frustratingly Easy Semi-Supervised Domain Adaptation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hal-daume-iii-dblphhxcifg",
+     "as_printed": "Hal Daumé III"
+    },
+    {
+     "id": "name:abhishek-kumar",
+     "as_printed": "Abhishek Kumar"
+    },
+    {
+     "id": "name:avishek-saha-dblpgbxdabe",
+     "as_printed": "Avishek Saha"
+    }
+   ]
+  },
+  {
+   "id": "danlp2010:008",
+   "edition": 1,
+   "year": 2010,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "danlp2010:009",
+   "edition": 1,
+   "year": 2010,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:hal-daume-iii-dblphhxcifg",
+     "as_printed": "Hal Daumé III",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tejaswini-deoskar-dblpdexibfc",
+     "as_printed": "Tejaswini Deoskar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-mcclosky-dblpebxbai",
+     "as_printed": "David McClosky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:barbara-plank-dblpegxfcb",
+     "as_printed": "Barbara Plank",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jorg-tiedemann-dblpbfxgha",
+     "as_printed": "Jörg Tiedemann",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "constraintws",
+  "short": "CONSTRAINT",
+  "name": "Workshop on Combating Online Hostile Posts in Regional Languages during Emergency Situations",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/constraintws/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "May 22-27, 2022",
+   "place": "Dublin, Ireland",
+   "web": "https://aclanthology.org/volumes/2022.constraint-1/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:md-shad-akhtar-dblpbiexifhj",
+   "name": "Md. Shad Akhtar",
+   "aliases": [
+    "Md Shad Akhtar"
+   ],
+   "dblp": [
+    "184/8579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:preslav-nakov-dblpbjxbjeh",
+   "name": "Preslav Nakov",
+   "aliases": [],
+   "dblp": [
+    "19/1947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+   "name": "Tanmoy Chakraborty",
+   "aliases": [],
+   "dblp": [
+    "65/2136-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-maladry-dblpdcbxafie",
+   "name": "Aaron Maladry",
+   "aliases": [],
+   "dblp": [
+    "321/0584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-fano-dblpjhxgbfg",
+   "name": "Andrew Fano",
+   "aliases": [],
+   "dblp": [
+    "97/6156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arij-riabi-dblpchhxfbhi",
+   "name": "Arij Riabi",
+   "aliases": [],
+   "dblp": [
+    "277/5178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atharva-kulkarni-dblpcgbxacaf",
+   "name": "Atharva Kulkarni",
+   "aliases": [],
+   "dblp": [
+    "261/0205"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-kiskovski-dblpdajxfjac",
+   "name": "David Kiskovski",
+   "aliases": [],
+   "dblp": [
+    "309/5902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:djame-seddah-dblpbjxbegh",
+   "name": "Djamé Seddah",
+   "aliases": [],
+   "dblp": [
+    "19/1467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dongwon-lee-dblplxdongwonlee",
+   "name": "Dongwon Lee",
+   "aliases": [],
+   "dblp": [
+    "l/DongwonLee"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eftekhar-hossain-dblpchaxaacf",
+   "name": "Eftekhar Hossain",
+   "aliases": [],
+   "dblp": [
+    "270/0025"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:els-lefever-dblphaxeg",
+   "name": "Els Lefever",
+   "aliases": [],
+   "dblp": [
+    "70/46"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:firoj-alam-dblpbcgxcaid",
+   "name": "Firoj Alam",
+   "aliases": [],
+   "dblp": [
+    "126/2083"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ganeshan-malhotra-dblpchixcjcb",
+   "name": "Ganeshan Malhotra",
+   "aliases": [],
+   "dblp": [
+    "278/2921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gurram-rithika",
+   "name": "Gurram Rithika",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:han-zhao",
+   "name": "Han Zhao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:himanshi-mathur-dblpddixjefd",
+   "name": "Himanshi Mathur",
+   "aliases": [],
+   "dblp": [
+    "338/9453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyewon-choi-dblpcehxidai",
+   "name": "Hyewon Choi",
+   "aliases": [],
+   "dblp": [
+    "247/8308"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-lucas-dblpdfjxdbfi",
+   "name": "Jason Lucas",
+   "aliases": [],
+   "dblp": [
+    "359/3158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayesh-bankoti",
+   "name": "Jayesh Bankoti",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jingjing-dong-dblpbddxedbd",
+   "name": "Jingjing Dong",
+   "aliases": [],
+   "dblp": [
+    "133/4313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-gao",
+   "name": "Jun Gao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kunwoo-park-dblpeixgieb",
+   "name": "Kunwoo Park",
+   "aliases": [],
+   "dblp": [
+    "48/6841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:limeng-cui-dblpbehxgicg",
+   "name": "Limeng Cui",
+   "aliases": [],
+   "dblp": [
+    "147/6826"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ludovic-kun",
+   "name": "Ludovic Kun",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:megha-sundriyal-dblpciexbadb",
+   "name": "Megha Sundriyal",
+   "aliases": [],
+   "dblp": [
+    "284/1031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammed-moshiul-hoque-dblpbexbabba",
+   "name": "Mohammed Moshiul Hoque",
+   "aliases": [],
+   "dblp": [
+    "14/10110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:omar-sharif-dblpchaxaaac",
+   "name": "Omar Sharif",
+   "aliases": [],
+   "dblp": [
+    "270/0002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pranaydeep-singh-dblpccfxfegi",
+   "name": "Pranaydeep Singh",
+   "aliases": [],
+   "dblp": [
+    "225/5468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rabindra-nath-nandi-dblpchcxjhae",
+   "name": "Rabindra Nath Nandi",
+   "aliases": [],
+   "dblp": [
+    "272/9704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seunghyun-yoon-dblpgixdacayc",
+   "name": "Seunghyun Yoon",
+   "aliases": [],
+   "dblp": [
+    "68/3020-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaik-fharook",
+   "name": "Shaik Fharook",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shankar-biradar-dblpdbbxcagg",
+   "name": "Shankar Biradar",
+   "aliases": [],
+   "dblp": [
+    "311/2066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shivam-sharma-dblpbegxcdibyd",
+   "name": "Shivam Sharma",
+   "aliases": [],
+   "dblp": [
+    "146/2381-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shubhashis-sengupta-dblpddxfada",
+   "name": "Shubhashis Sengupta",
+   "aliases": [],
+   "dblp": [
+    "33/5030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sumith-sai-budde",
+   "name": "Sumith Sai Budde",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sunil-saumya-dblpbiexgdcf",
+   "name": "Sunil Saumya",
+   "aliases": [],
+   "dblp": [
+    "184/6325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syed-sufyan-ahmed",
+   "name": "Syed Sufyan Ahmed",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syrielle-montariol-dblpcefxcgbi",
+   "name": "Syrielle Montariol",
+   "aliases": [],
+   "dblp": [
+    "245/2618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thai-le-dblpadxjiij",
+   "name": "Thai Le",
+   "aliases": [],
+   "dblp": [
+    "03/9889"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tharun-suresh-dblpdbdxbhdf",
+   "name": "Tharun Suresh",
+   "aliases": [],
+   "dblp": [
+    "313/1735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaolong-liu",
+   "name": "Xiaolong Liu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yejun-yoon-dblpdbixdabe",
+   "name": "Yejun Yoon",
+   "aliases": [],
+   "dblp": [
+    "318/3014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ziming-zhou-dblpcacxffce",
+   "name": "Ziming Zhou",
+   "aliases": [],
+   "dblp": [
+    "202/5524"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:etienne-simon-dblpbghxdhie",
+   "name": "Étienne Simon",
+   "aliases": [],
+   "dblp": [
+    "167/3784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aseem-srivastava-dblpdagxbbec",
+   "name": "Aseem Srivastava",
+   "aliases": [],
+   "dblp": [
+    "306/1142"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:h-russell-bernard",
+   "name": "H. Russell Bernard",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kai-shu-dblpbfdxfcgf",
+   "name": "Kai Shu",
+   "aliases": [],
+   "dblp": [
+    "153/5265"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:maria-liakata-dblpgfxgcge",
+   "name": "Maria Liakata",
+   "aliases": [],
+   "dblp": [
+    "65/6264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tanmoy-chakraborty",
+   "name": "Tanmoy Chakraborty",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "constraintws2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Findings of the CONSTRAINT 2022 Shared Task on Detecting the Hero, the Villain, and the Victim in Memes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shivam-sharma-dblpbegxcdibyd",
+     "as_printed": "Shivam Sharma"
+    },
+    {
+     "id": "name:tharun-suresh-dblpdbdxbhdf",
+     "as_printed": "Tharun Suresh"
+    },
+    {
+     "id": "name:atharva-kulkarni-dblpcgbxacaf",
+     "as_printed": "Atharva Kulkarni"
+    },
+    {
+     "id": "name:himanshi-mathur-dblpddixjefd",
+     "as_printed": "Himanshi Mathur"
+    },
+    {
+     "id": "name:preslav-nakov-dblpbjxbjeh",
+     "as_printed": "Preslav Nakov"
+    },
+    {
+     "id": "name:md-shad-akhtar-dblpbiexifhj",
+     "as_printed": "Md. Shad Akhtar"
+    },
+    {
+     "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+     "as_printed": "Tanmoy Chakraborty"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "DD-TIG at Constraint@ACL2022: Multimodal Understanding and Reasoning for Role Labeling of Entities in Hateful Memes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ziming-zhou-dblpcacxffce",
+     "as_printed": "Ziming Zhou"
+    },
+    {
+     "id": "name:han-zhao",
+     "as_printed": "Han Zhao"
+    },
+    {
+     "id": "name:jingjing-dong-dblpbddxedbd",
+     "as_printed": "Jingjing Dong"
+    },
+    {
+     "id": "name:jun-gao",
+     "as_printed": "Jun Gao"
+    },
+    {
+     "id": "name:xiaolong-liu",
+     "as_printed": "Xiaolong Liu"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Are you a hero or a villain? A semantic role labelling approach for detecting harmful memes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shaik-fharook",
+     "as_printed": "Shaik Fharook"
+    },
+    {
+     "id": "name:syed-sufyan-ahmed",
+     "as_printed": "Syed Sufyan Ahmed"
+    },
+    {
+     "id": "name:gurram-rithika",
+     "as_printed": "Gurram Rithika"
+    },
+    {
+     "id": "name:sumith-sai-budde",
+     "as_printed": "Sumith Sai Budde"
+    },
+    {
+     "id": "name:sunil-saumya-dblpbiexgdcf",
+     "as_printed": "Sunil Saumya"
+    },
+    {
+     "id": "name:shankar-biradar-dblpdbbxcagg",
+     "as_printed": "Shankar Biradar"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Logically at the Constraint 2022: Multimodal role labelling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ludovic-kun",
+     "as_printed": "Ludovic Kun"
+    },
+    {
+     "id": "name:jayesh-bankoti",
+     "as_printed": "Jayesh Bankoti"
+    },
+    {
+     "id": "name:david-kiskovski-dblpdajxfjac",
+     "as_printed": "David Kiskovski"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Combining Language Models and Linguistic Information to Label Entities in Memes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pranaydeep-singh-dblpccfxfegi",
+     "as_printed": "Pranaydeep Singh"
+    },
+    {
+     "id": "name:aaron-maladry-dblpdcbxafie",
+     "as_printed": "Aaron Maladry"
+    },
+    {
+     "id": "name:els-lefever-dblphaxeg",
+     "as_printed": "Els Lefever"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Detecting the Role of an Entity in Harmful Memes: Techniques and their Limitations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rabindra-nath-nandi-dblpchcxjhae",
+     "as_printed": "Rabindra Nath Nandi"
+    },
+    {
+     "id": "name:firoj-alam-dblpbcgxcaid",
+     "as_printed": "Firoj Alam"
+    },
+    {
+     "id": "name:preslav-nakov-dblpbjxbjeh",
+     "as_printed": "Preslav Nakov"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Fine-tuning and Sampling Strategies for Multimodal Role Labeling of Entities under Class Imbalance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:syrielle-montariol-dblpcefxcgbi",
+     "as_printed": "Syrielle Montariol"
+    },
+    {
+     "id": "name:etienne-simon-dblpbghxdhie",
+     "as_printed": "Étienne Simon"
+    },
+    {
+     "id": "name:arij-riabi-dblpchhxfbhi",
+     "as_printed": "Arij Riabi"
+    },
+    {
+     "id": "name:djame-seddah-dblpbjxbegh",
+     "as_printed": "Djamé Seddah"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Document Retrieval and Claim Verification to Mitigate COVID-19 Misinformation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:megha-sundriyal-dblpciexbadb",
+     "as_printed": "Megha Sundriyal"
+    },
+    {
+     "id": "name:ganeshan-malhotra-dblpchixcjcb",
+     "as_printed": "Ganeshan Malhotra"
+    },
+    {
+     "id": "name:md-shad-akhtar-dblpbiexifhj",
+     "as_printed": "Md Shad Akhtar"
+    },
+    {
+     "id": "name:shubhashis-sengupta-dblpddxfada",
+     "as_printed": "Shubhashis Sengupta"
+    },
+    {
+     "id": "name:andrew-fano-dblpjhxgbfg",
+     "as_printed": "Andrew Fano"
+    },
+    {
+     "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+     "as_printed": "Tanmoy Chakraborty"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "M-BAD: A Multilabel Dataset for Detecting Aggressive Texts and Their Targets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:omar-sharif-dblpchaxaaac",
+     "as_printed": "Omar Sharif"
+    },
+    {
+     "id": "name:eftekhar-hossain-dblpchaxaacf",
+     "as_printed": "Eftekhar Hossain"
+    },
+    {
+     "id": "name:mohammed-moshiul-hoque-dblpbexbabba",
+     "as_printed": "Mohammed Moshiul Hoque"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "How does fake news use a thumbnail? CLIP-based Multimodal Detection on the Unrepresentative News Image",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hyewon-choi-dblpcehxidai",
+     "as_printed": "Hyewon Choi"
+    },
+    {
+     "id": "name:yejun-yoon-dblpdbixdabe",
+     "as_printed": "Yejun Yoon"
+    },
+    {
+     "id": "name:seunghyun-yoon-dblpgixdacayc",
+     "as_printed": "Seunghyun Yoon"
+    },
+    {
+     "id": "name:kunwoo-park-dblpeixgieb",
+     "as_printed": "Kunwoo Park"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Detecting False Claims in Low-Resource Regions: A Case Study of Caribbean Islands",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jason-lucas-dblpdfjxdbfi",
+     "as_printed": "Jason Lucas"
+    },
+    {
+     "id": "name:limeng-cui-dblpbehxgicg",
+     "as_printed": "Limeng Cui"
+    },
+    {
+     "id": "name:thai-le-dblpadxjiij",
+     "as_printed": "Thai Le"
+    },
+    {
+     "id": "name:dongwon-lee-dblplxdongwonlee",
+     "as_printed": "Dongwon Lee"
+    }
+   ]
+  },
+  {
+   "id": "constraintws2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "constraintws2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tanmoy-chakraborty",
+     "as_printed": "Tanmoy Chakraborty",
+     "role": "organizer"
+    },
+    {
+     "id": "name:md-shad-akhtar-dblpbiexifhj",
+     "as_printed": "Md. Shad Akhtar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kai-shu-dblpbfdxfcgf",
+     "as_printed": "Kai Shu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:h-russell-bernard",
+     "as_printed": "H. Russell Bernard",
+     "role": "organizer"
+    },
+    {
+     "id": "name:maria-liakata-dblpgfxgcge",
+     "as_printed": "Maria Liakata",
+     "role": "organizer"
+    },
+    {
+     "id": "name:preslav-nakov-dblpbjxbjeh",
+     "as_printed": "Preslav Nakov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aseem-srivastava-dblpdagxbbec",
+     "as_printed": "Aseem Srivastava",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

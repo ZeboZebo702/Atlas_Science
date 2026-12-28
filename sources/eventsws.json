@@ -1,0 +1,681 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "eventsws",
+  "short": "EVENTS",
+  "name": "Workshop on EVENTS: Definition, Detection, Coreference, and Representation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/eventsws/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "June 22-27, 2014",
+   "place": "Baltimore, MD, USA",
+   "web": "https://aclanthology.org/volumes/W14-29/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:benjamin-van-durme-dblpagxehhf",
+   "name": "Benjamin Van Durme",
+   "aliases": [],
+   "dblp": [
+    "06/4775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduard-hovy-dblpehxcefe",
+   "name": "Eduard Hovy",
+   "aliases": [],
+   "dblp": [
+    "47/2454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martha-palmer-dblppxmarthastonepalmer",
+   "name": "Martha Palmer",
+   "aliases": [],
+   "dblp": [
+    "p/MarthaStonePalmer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:teruko-mitamura-dblpjaxhif",
+   "name": "Teruko Mitamura",
+   "aliases": [],
+   "dblp": [
+    "90/785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ann-bies-dblpdexgajc",
+   "name": "Ann Bies",
+   "aliases": [],
+   "dblp": [
+    "34/6092"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-kimball-dblpcagxehhj",
+   "name": "Anthony Kimball",
+   "aliases": [],
+   "dblp": [
+    "206/4779"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charley-beller-dblpbdgxihag",
+   "name": "Charley Beller",
+   "aliases": [],
+   "dblp": [
+    "136/8706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:delia-rusu-dblphfxhcfb",
+   "name": "Delia Rusu",
+   "aliases": [],
+   "dblp": [
+    "75/7251"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatemeh-torabi-asr-dblpfaxcbjb",
+   "name": "Fatemeh Torabi Asr",
+   "aliases": [],
+   "dblp": [
+    "50/2191"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacqueline-aguilar-dblpbegxdjbc",
+   "name": "Jacqueline Aguilar",
+   "aliases": [],
+   "dblp": [
+    "146/3912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-hodson-dblpbchxfdbcyd",
+   "name": "James Hodson",
+   "aliases": [],
+   "dblp": [
+    "127/5312-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-hajic-dblpeaxbcig",
+   "name": "Jan Hajič",
+   "aliases": [],
+   "dblp": [
+    "40/1286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joe-ellis-dblpbcgxiibd",
+   "name": "Joe Ellis",
+   "aliases": [],
+   "dblp": [
+    "126/8813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-sonntag-dblpbegxebbc",
+   "name": "Jonathan Sonntag",
+   "aliases": [],
+   "dblp": [
+    "146/4112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jun-araki-dblpbeaxcjeb",
+   "name": "Jun Araki",
+   "aliases": [],
+   "dblp": [
+    "140/2941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-mott-dblpcdxjhgj",
+   "name": "Justin Mott",
+   "aliases": [],
+   "dblp": [
+    "23/9769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-stede-dblpdaxfgff",
+   "name": "Manfred Stede",
+   "aliases": [],
+   "dblp": [
+    "30/5655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariah-hamang-dblpcagxehbj",
+   "name": "Mariah Hamang",
+   "aliases": [],
+   "dblp": [
+    "206/4719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-brunson-dblpbiexighf",
+   "name": "Mary Brunson",
+   "aliases": [],
+   "dblp": [
+    "184/8675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ondrej-dusek-dblpbcgxihdj",
+   "name": "Ondřej Dušek",
+   "aliases": [],
+   "dblp": [
+    "126/8739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-mcnamee-dblphdxeibg",
+   "name": "Paul McNamee",
+   "aliases": [],
+   "dblp": [
+    "73/4816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pushpendre-rastogi-dblpbegxebga",
+   "name": "Pushpendre Rastogi",
+   "aliases": [],
+   "dblp": [
+    "146/4160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rachel-rudinger-dblpbdgxihea",
+   "name": "Rachel Rudinger",
+   "aliases": [],
+   "dblp": [
+    "136/8740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rei-ikuta-dblpcagxegjh",
+   "name": "Rei Ikuta",
+   "aliases": [],
+   "dblp": [
+    "206/4697"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sean-monahan-dblpbejxbead",
+   "name": "Sean Monahan",
+   "aliases": [],
+   "dblp": [
+    "149/1403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seth-kulick-dblpdbxeigg",
+   "name": "Seth Kulick",
+   "aliases": [],
+   "dblp": [
+    "31/4866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephanie-strassel-dblpgfxbgee",
+   "name": "Stephanie Strassel",
+   "aliases": [],
+   "dblp": [
+    "65/1644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-o-gorman-dblpbgfxahhi",
+   "name": "Tim O’Gorman",
+   "aliases": [],
+   "dblp": [
+    "165/0778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:will-styler-dblpbdgxjceb",
+   "name": "Will Styler",
+   "aliases": [],
+   "dblp": [
+    "136/9241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yulia-grishina-dblpbifxfgab",
+   "name": "Yulia Grishina",
+   "aliases": [],
+   "dblp": [
+    "185/5601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zdenka-uresova-dblpfbxjhha",
+   "name": "Zdeňka Urešová",
+   "aliases": [],
+   "dblp": [
+    "51/9770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiyi-song-dblpcbxibfe",
+   "name": "Zhiyi Song",
+   "aliases": [],
+   "dblp": [
+    "21/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "eventsws2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Augmenting FrameNet Via PPDB",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pushpendre-rastogi-dblpbegxebga",
+     "as_printed": "Pushpendre Rastogi"
+    },
+    {
+     "id": "name:benjamin-van-durme-dblpagxehhf",
+     "as_printed": "Benjamin Van Durme"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Verbal Valency Frame Detection and Selection in Czech and English",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ondrej-dusek-dblpbcgxihdj",
+     "as_printed": "Ondřej Dušek"
+    },
+    {
+     "id": "name:jan-hajic-dblpeaxbcig",
+     "as_printed": "Jan Hajič"
+    },
+    {
+     "id": "name:zdenka-uresova-dblpfbxjhha",
+     "as_printed": "Zdeňka Urešová"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Challenges of Adding Causation to Richer Event Descriptions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rei-ikuta-dblpcagxegjh",
+     "as_printed": "Rei Ikuta"
+    },
+    {
+     "id": "name:will-styler-dblpbdgxjceb",
+     "as_printed": "Will Styler"
+    },
+    {
+     "id": "name:mariah-hamang-dblpcagxehbj",
+     "as_printed": "Mariah Hamang"
+    },
+    {
+     "id": "name:tim-o-gorman-dblpbgfxahhi",
+     "as_printed": "Tim O’Gorman"
+    },
+    {
+     "id": "name:martha-palmer-dblppxmarthastonepalmer",
+     "as_printed": "Martha Palmer"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:003",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Inter-annotator Agreement for ERE annotation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seth-kulick-dblpdbxeigg",
+     "as_printed": "Seth Kulick"
+    },
+    {
+     "id": "name:ann-bies-dblpdexgajc",
+     "as_printed": "Ann Bies"
+    },
+    {
+     "id": "name:justin-mott-dblpcdxjhgj",
+     "as_printed": "Justin Mott"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:004",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Unsupervised Techniques for Extracting and Clustering Complex Events in News",
+   "session": "",
+   "people": [
+    {
+     "id": "name:delia-rusu-dblphfxhcfb",
+     "as_printed": "Delia Rusu"
+    },
+    {
+     "id": "name:james-hodson-dblpbchxfdbcyd",
+     "as_printed": "James Hodson"
+    },
+    {
+     "id": "name:anthony-kimball-dblpcagxehhj",
+     "as_printed": "Anthony Kimball"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:005",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Conceptual and Practical Steps in Event Coreference Analysis of Large-scale Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fatemeh-torabi-asr-dblpfaxcbjb",
+     "as_printed": "Fatemeh Torabi Asr"
+    },
+    {
+     "id": "name:jonathan-sonntag-dblpbegxebbc",
+     "as_printed": "Jonathan Sonntag"
+    },
+    {
+     "id": "name:yulia-grishina-dblpbifxfgab",
+     "as_printed": "Yulia Grishina"
+    },
+    {
+     "id": "name:manfred-stede-dblpdaxfgff",
+     "as_printed": "Manfred Stede"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:006",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Comparison of the Events and Relations Across ACE, ERE, TAC-KBP, and FrameNet Annotation Standards",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacqueline-aguilar-dblpbegxdjbc",
+     "as_printed": "Jacqueline Aguilar"
+    },
+    {
+     "id": "name:charley-beller-dblpbdgxihag",
+     "as_printed": "Charley Beller"
+    },
+    {
+     "id": "name:paul-mcnamee-dblphdxeibg",
+     "as_printed": "Paul McNamee"
+    },
+    {
+     "id": "name:benjamin-van-durme-dblpagxehhf",
+     "as_printed": "Benjamin Van Durme"
+    },
+    {
+     "id": "name:stephanie-strassel-dblpgfxbgee",
+     "as_printed": "Stephanie Strassel"
+    },
+    {
+     "id": "name:zhiyi-song-dblpcbxibfe",
+     "as_printed": "Zhiyi Song"
+    },
+    {
+     "id": "name:joe-ellis-dblpbcgxiibd",
+     "as_printed": "Joe Ellis"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:007",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Is the Stanford Dependency Representation Semantic?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rachel-rudinger-dblpbdgxihea",
+     "as_printed": "Rachel Rudinger"
+    },
+    {
+     "id": "name:benjamin-van-durme-dblpagxehhf",
+     "as_printed": "Benjamin Van Durme"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:008",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Qualities of Eventiveness",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sean-monahan-dblpbejxbead",
+     "as_printed": "Sean Monahan"
+    },
+    {
+     "id": "name:mary-brunson-dblpbiexighf",
+     "as_printed": "Mary Brunson"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:009",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Evaluation for Partial Event Coreference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jun-araki-dblpbeaxcjeb",
+     "as_printed": "Jun Araki"
+    },
+    {
+     "id": "name:eduard-hovy-dblpehxcefe",
+     "as_printed": "Eduard Hovy"
+    },
+    {
+     "id": "name:teruko-mitamura-dblpjaxhif",
+     "as_printed": "Teruko Mitamura"
+    }
+   ]
+  },
+  {
+   "id": "eventsws2014:010",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "eventsws2014:011",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:teruko-mitamura-dblpjaxhif",
+     "as_printed": "Teruko Mitamura",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eduard-hovy-dblpehxcefe",
+     "as_printed": "Eduard Hovy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:martha-palmer-dblppxmarthastonepalmer",
+     "as_printed": "Martha Palmer",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
