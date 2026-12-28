@@ -225,6 +225,58 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 </style>
 <!-- Visit counter: GoatCounter, no cookies, no personal data. -->
 <script data-goatcounter="https://atlas-science.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- Readers: many robots open a page and leave. The counter also notes, once per visit, what the visitor looks like:
+     "person" (moved about the page like a person; stayed for a minute; opened an author's card), "robot" (says it is
+     a device that cannot exist) or "no movement" (nothing was touched). It never notes which author, nor what was typed. -->
+<script>
+(function () {
+  var t0 = Date.now(), moments = {}, n = 0, sent = {}, robot = looksLikeRobot();
+  function looksLikeRobot() {
+    var ua = navigator.userAgent, m, v, a = Math.min(screen.width, screen.height), b = Math.max(screen.width, screen.height);
+    if (navigator.webdriver || /Headless/i.test(ua) || !/^Mozilla\/5\.0 \(/.test(ua)) return true;
+    if (a === 600 && b === 800) return true;                                   // the usual screen of a browser without a screen
+    if ((m = /Chrome\/(\d+)/.exec(ua)) && +m[1] < 80) return true;             // a browser from before 2020
+    if (/\(iPhone;/.test(ua)) {
+      if (a > 500 || !navigator.maxTouchPoints) return true;                   // no iPhone is that wide or cannot be touched
+      if ((m = /OS (\d+)_/.exec(ua)) && (v = /Version\/(\d+)/.exec(ua)) && +v[1] + 1 < +m[1]) return true;   // Safari far older than its system
+    }
+    return false;
+  }
+  function author() { var m = /[#&]a=([^&]*)/.exec(location.hash); return m ? m[1] : ""; }
+  var first = author();   // a link may lead straight to an author: that is not a choice made here
+  function note(what, title) {
+    var g = window.goatcounter;
+    if (sent[what] || !g || !g.count) return;   // the counter is not there (yet), or a blocker stopped it
+    sent[what] = true;
+    g.count({ event: true, title: title,
+      path: function () { return what + ": " + location.pathname.replace(/index\.html$/, "").replace(/^\/+|\/+$/g, ""); } });
+  }
+  function look() {
+    var s = (Date.now() - t0) / 1000;
+    if (robot || n < 3 || s < 5) return;        // moved at three different seconds, five seconds after the page opened
+    note("person", "A person looked at the atlas");
+    if (s >= 60 && n >= 10) note("person for a minute", "A person used the atlas for a minute or more");
+    if (author() && author() !== first) note("person opened an author", "A person opened an author's card");
+  }
+  function act(ev) {
+    if (!ev.isTrusted || document.visibilityState !== "visible") return;
+    var s = Math.floor((Date.now() - t0) / 1000);
+    if (!moments[s]) { moments[s] = true; n++; }
+    look();
+    if (ev.type === "pointerdown" || ev.type === "keydown") setTimeout(look, 1500);   // the card opens after the click
+  }
+  ["pointermove", "pointerdown", "touchmove", "wheel", "keydown"].forEach(function (t) {
+    window.addEventListener(t, act, { passive: true, capture: true });
+  });
+  function still() { if (!robot && !n) note("no movement", "Nothing was touched: a robot or a quick glance"); }
+  window.addEventListener("pagehide", still);
+  var shown = 0, clock = setInterval(function () {
+    if (robot) { note("robot", "A robot: the device it names cannot exist"); if (sent.robot) clearInterval(clock); return; }
+    if (n) { clearInterval(clock); return; }
+    if (document.visibilityState === "visible" && ++shown >= 40) { still(); clearInterval(clock); }   // 20 seconds in view
+  }, 500);
+})();
+</script>
 </head>
 <body>
 <div class="app">
