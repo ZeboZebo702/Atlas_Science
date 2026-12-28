@@ -1,0 +1,939 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "tsbo",
+  "short": "Text Summarization Branches Out",
+  "name": "Text Summarization Branches Out",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/tsbo/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2004,
+   "dates": "July 21-26, 2004",
+   "place": "Barcelona, Spain",
+   "web": "https://aclanthology.org/volumes/W04-10/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:stan-szpakowicz-dblpsxstanszpakowicz",
+   "name": "Stan Szpakowicz",
+   "aliases": [],
+   "dblp": [
+    "s/StanSzpakowicz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-a-mohamed",
+   "name": "Ahmed A. Mohamed",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:atefeh-farzindar-dblphdxeada",
+   "name": "Atefeh Farzindar",
+   "aliases": [],
+   "dblp": [
+    "73/4030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-hachey-dblphdxcdhd",
+   "name": "Ben Hachey",
+   "aliases": [],
+   "dblp": [
+    "73/2373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chin-yew-lin-dblpgexgied",
+   "name": "Chin-Yew Lin",
+   "aliases": [],
+   "dblp": [
+    "64/6843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chiori-hori-dblpcaxhej",
+   "name": "Chiori Hori",
+   "aliases": [],
+   "dblp": [
+    "20/749"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-culy-dblpfhxgaic",
+   "name": "Chris Culy",
+   "aliases": [],
+   "dblp": [
+    "57/6082"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claire-grover-dblphixghdh",
+   "name": "Claire Grover",
+   "aliases": [],
+   "dblp": [
+    "78/6737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-chester-dblpigxcdgd",
+   "name": "Daniel Chester",
+   "aliases": [],
+   "dblp": [
+    "86/2363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-marcu-dblpafxfdcg",
+   "name": "Daniel Marcu",
+   "aliases": [],
+   "dblp": [
+    "05/5326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donghong-ji-dblpedxec",
+   "name": "Donghong Ji",
+   "aliases": [],
+   "dblp": [
+    "43/42"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donna-harman-dblphgxejci",
+   "name": "Donna Harman",
+   "aliases": [],
+   "dblp": [
+    "76/4928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduard-hovy-dblpehxcefe",
+   "name": "Eduard Hovy",
+   "aliases": [],
+   "dblp": [
+    "47/2454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edward-gibson-dblpjdxfgej",
+   "name": "Edward Gibson",
+   "aliases": [],
+   "dblp": [
+    "93/5649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elena-filatova-dblpfcxeeaj",
+   "name": "Elena Filatova",
+   "aliases": [],
+   "dblp": [
+    "52/4409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-ringger-dblpbjxfggg",
+   "name": "Eric Ringger",
+   "aliases": [],
+   "dblp": [
+    "19/5666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eugen-santos",
+   "name": "Eugen Santos Jr.",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-wolf-dblpbcxeegfyd",
+   "name": "Florian Wolf",
+   "aliases": [],
+   "dblp": [
+    "12/4465-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gian-lorenzo-thione-dblpfhxfgfe",
+   "name": "Gian Lorenzo Thione",
+   "aliases": [],
+   "dblp": [
+    "57/5654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guy-lapalme-dblpdgxdfjb",
+   "name": "Guy Lapalme",
+   "aliases": [],
+   "dblp": [
+    "36/3591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hal-daume-iii-dblphhxcifg",
+   "name": "Hal Daume III",
+   "aliases": [],
+   "dblp": [
+    "77/2856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hideki-isozaki-dblpdaxbbab",
+   "name": "Hideki Isozaki",
+   "aliases": [],
+   "dblp": [
+    "30/1101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathleen-mccoy-dblpbebxdjcg",
+   "name": "Kathleen McCoy",
+   "aliases": [],
+   "dblp": [
+    "141/3926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:liang-zhou-dblpibxehgb",
+   "name": "Liang Zhou",
+   "aliases": [],
+   "dblp": [
+    "81/4761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:livia-polanyi-dblpjhxfcej",
+   "name": "Livia Polanyi",
+   "aliases": [],
+   "dblp": [
+    "97/5249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-van-den-berg-dblphjxdaja",
+   "name": "Martin van den Berg",
+   "aliases": [],
+   "dblp": [
+    "79/3090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-gamon-dblpgxmichaelgamon",
+   "name": "Michael Gamon",
+   "aliases": [],
+   "dblp": [
+    "g/MichaelGamon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-green-dblpfbxfdec",
+   "name": "Nancy Green",
+   "aliases": [],
+   "dblp": [
+    "51/5342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-over-dblpjdxcgee",
+   "name": "Paul Over",
+   "aliases": [],
+   "dblp": [
+    "93/2644"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:po-hu-dblpgcxbjcfyb",
+   "name": "Po Hu",
+   "aliases": [],
+   "dblp": [
+    "62/1925-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qunhua-zhao-dblpahxeifi",
+   "name": "Qunhua Zhao",
+   "aliases": [],
+   "dblp": [
+    "07/4858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-campbell-dblpjhxdgf",
+   "name": "Richard Campbell",
+   "aliases": [],
+   "dblp": [
+    "97/365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-p-futrelle-dblpfxrpfutrelle",
+   "name": "Robert P. Futrelle",
+   "aliases": [],
+   "dblp": [
+    "f/RPFutrelle"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandra-carberry-dblpiexbbga",
+   "name": "Sandra Carberry",
+   "aliases": [],
+   "dblp": [
+    "84/1160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-corston-oliver-dblpjcxgbii",
+   "name": "Simon Corston-Oliver",
+   "aliases": [],
+   "dblp": [
+    "92/6188"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephanie-elzer-dblpjhxcdee",
+   "name": "Stephanie Elzer",
+   "aliases": [],
+   "dblp": [
+    "97/2344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terry-copeck-dblpjhxgddb",
+   "name": "Terry Copeck",
+   "aliases": [],
+   "dblp": [
+    "97/6331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tingting-he-dblpijxedgcyd",
+   "name": "Tingting He",
+   "aliases": [],
+   "dblp": [
+    "89/4362-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tsutomu-hirao-dblpgixgica",
+   "name": "Tsutomu Hirao",
+   "aliases": [],
+   "dblp": [
+    "68/6820"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasileios-hatzivassiloglou-dblpbfxebhf",
+   "name": "Vasileios Hatzivassiloglou",
+   "aliases": [],
+   "dblp": [
+    "15/4175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-vandeghinste-dblpdbxfefb",
+   "name": "Vincent Vandeghinste",
+   "aliases": [],
+   "dblp": [
+    "31/5451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-pan",
+   "name": "Yi Pan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inderjeet-mani-dblphixbdda",
+   "name": "Inderjeet Mani",
+   "aliases": [],
+   "dblp": [
+    "78/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+   "name": "Marie-Francine Moens",
+   "aliases": [],
+   "dblp": [
+    "m/MarieFrancineMoens"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "tsbo2004:000",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Extending Document Summarization to Information Graphics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sandra-carberry-dblpiexbbga",
+     "as_printed": "Sandra Carberry"
+    },
+    {
+     "id": "name:stephanie-elzer-dblpjhxcdee",
+     "as_printed": "Stephanie Elzer"
+    },
+    {
+     "id": "name:nancy-green-dblpfbxfdec",
+     "as_printed": "Nancy Green"
+    },
+    {
+     "id": "name:kathleen-mccoy-dblpbebxdjcg",
+     "as_printed": "Kathleen McCoy"
+    },
+    {
+     "id": "name:daniel-chester-dblpigxcdgd",
+     "as_printed": "Daniel Chester"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:001",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "The Effects of Human Variation in DUC Summarization Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:donna-harman-dblphgxejci",
+     "as_printed": "Donna Harman"
+    },
+    {
+     "id": "name:paul-over-dblpjdxcgee",
+     "as_printed": "Paul Over"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:002",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Paragraph-, Word- and Coherence-Based Approaches to Sentence Ranking: A Comparison of Algorithm and Human Performance",
+   "session": "",
+   "people": [
+    {
+     "id": "name:florian-wolf-dblpbcxeegfyd",
+     "as_printed": "Florian Wolf"
+    },
+    {
+     "id": "name:edward-gibson-dblpjdxfgej",
+     "as_printed": "Edward Gibson"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:003",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Vocabulary Usage in Newswire Summaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:terry-copeck-dblpjhxgddb",
+     "as_printed": "Terry Copeck"
+    },
+    {
+     "id": "name:stan-szpakowicz-dblpsxstanszpakowicz",
+     "as_printed": "Stan Szpakowicz"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:004",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Legal Text Summarization by Exploration of the Thematic Structure and Argumentative Roles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:atefeh-farzindar-dblphdxeada",
+     "as_printed": "Atefeh Farzindar"
+    },
+    {
+     "id": "name:guy-lapalme-dblpdgxdfjb",
+     "as_printed": "Guy Lapalme"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:005",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "A Rhetorical Status Classifier for Legal Text Summarisation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ben-hachey-dblphdxcdhd",
+     "as_printed": "Ben Hachey"
+    },
+    {
+     "id": "name:claire-grover-dblphixghdh",
+     "as_printed": "Claire Grover"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:006",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Task-Focused Summarization of Email",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-corston-oliver-dblpjcxgbii",
+     "as_printed": "Simon Corston-Oliver"
+    },
+    {
+     "id": "name:eric-ringger-dblpbjxfggg",
+     "as_printed": "Eric Ringger"
+    },
+    {
+     "id": "name:michael-gamon-dblpgxmichaelgamon",
+     "as_printed": "Michael Gamon"
+    },
+    {
+     "id": "name:richard-campbell-dblpjhxdgf",
+     "as_printed": "Richard Campbell"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:007",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Hybrid Text Summarization: Combining External Relevance Measures with Structural Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gian-lorenzo-thione-dblpfhxfgfe",
+     "as_printed": "Gian Lorenzo Thione"
+    },
+    {
+     "id": "name:martin-van-den-berg-dblphjxdaja",
+     "as_printed": "Martin van den Berg"
+    },
+    {
+     "id": "name:livia-polanyi-dblpjhxfcej",
+     "as_printed": "Livia Polanyi"
+    },
+    {
+     "id": "name:chris-culy-dblpfhxgaic",
+     "as_printed": "Chris Culy"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:008",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Template-Filtered Headline Summarization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:liang-zhou-dblpibxehgb",
+     "as_printed": "Liang Zhou"
+    },
+    {
+     "id": "name:eduard-hovy-dblpehxcefe",
+     "as_printed": "Eduard Hovy"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:009",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Handling Figures in Document Summarization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-p-futrelle-dblpfxrpfutrelle",
+     "as_printed": "Robert P. Futrelle"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:010",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Automatic Evaluation of Summaries Using Document Graphs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eugen-santos",
+     "as_printed": "Eugen Santos Jr."
+    },
+    {
+     "id": "name:ahmed-a-mohamed",
+     "as_printed": "Ahmed A. Mohamed"
+    },
+    {
+     "id": "name:qunhua-zhao-dblpahxeifi",
+     "as_printed": "Qunhua Zhao"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:011",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chin-yew-lin-dblpgexgied",
+     "as_printed": "Chin-Yew Lin"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:012",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Evaluation Measures Considering Sentence Concatenation for Automatic Summarization by Sentence or Word Extraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chiori-hori-dblpcaxhej",
+     "as_printed": "Chiori Hori"
+    },
+    {
+     "id": "name:tsutomu-hirao-dblpgixgica",
+     "as_printed": "Tsutomu Hirao"
+    },
+    {
+     "id": "name:hideki-isozaki-dblpdaxbbab",
+     "as_printed": "Hideki Isozaki"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:013",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Sentence Compression for Automated Subtitling: A Hybrid Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-vandeghinste-dblpdbxfefb",
+     "as_printed": "Vincent Vandeghinste"
+    },
+    {
+     "id": "name:yi-pan",
+     "as_printed": "Yi Pan"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:014",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Generic Sentence Fusion is an Ill-Defined Summarization Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hal-daume-iii-dblphhxcifg",
+     "as_printed": "Hal Daume III"
+    },
+    {
+     "id": "name:daniel-marcu-dblpafxfdcg",
+     "as_printed": "Daniel Marcu"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:015",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Event-Based Extractive Summarization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elena-filatova-dblpfcxeeaj",
+     "as_printed": "Elena Filatova"
+    },
+    {
+     "id": "name:vasileios-hatzivassiloglou-dblpbfxebhf",
+     "as_printed": "Vasileios Hatzivassiloglou"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:016",
+   "edition": 1,
+   "year": 2004,
+   "kind": "paper",
+   "title": "Chinese Text Summarization Based on Thematic Area Detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:po-hu-dblpgcxbjcfyb",
+     "as_printed": "Po Hu"
+    },
+    {
+     "id": "name:tingting-he-dblpijxedgcyd",
+     "as_printed": "Tingting He"
+    },
+    {
+     "id": "name:donghong-ji-dblpedxec",
+     "as_printed": "Donghong Ji"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:017",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tsbo2004:018",
+   "edition": 1,
+   "year": 2004,
+   "kind": "invited",
+   "title": "Invited Lecture: Narrative Summarization",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:inderjeet-mani-dblphixbdda",
+     "as_printed": "Inderjeet Mani"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:019",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tsbo2004:020",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+     "as_printed": "Marie-Francine Moens",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stan-szpakowicz-dblpsxstanszpakowicz",
+     "as_printed": "Stan Szpakowicz",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

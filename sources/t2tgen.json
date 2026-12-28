@@ -1,0 +1,618 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "t2tgen",
+  "short": "Text-To-Text Generation",
+  "name": "Workshop on Monolingual Text-To-Text Generation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/t2tgen/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "June 19-24, 2011",
+   "place": "Portland, OR, USA",
+   "web": "https://aclanthology.org/volumes/W11-16/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:benjamin-van-durme-dblpagxehhf",
+   "name": "Benjamin Van Durme",
+   "aliases": [],
+   "dblp": [
+    "06/4775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-callison-burch-dblphixbeai",
+   "name": "Chris Callison-Burch",
+   "aliases": [],
+   "dblp": [
+    "78/1408"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:courtney-napoles-dblpfexbaeij",
+   "name": "Courtney Napoles",
+   "aliases": [],
+   "dblp": [
+    "54/10489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ani-nenkova-dblpfixijg",
+   "name": "Ani Nenkova",
+   "aliases": [],
+   "dblp": [
+    "58/896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anne-vilnat-dblphjxbage",
+   "name": "Anne Vilnat",
+   "aliases": [],
+   "dblp": [
+    "79/1064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annie-louis-dblpjixehaj",
+   "name": "Annie Louis",
+   "aliases": [],
+   "dblp": [
+    "98/4709"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antal-van-den-bosch-dblpbxavdbosch",
+   "name": "Antal van den Bosch",
+   "aliases": [],
+   "dblp": [
+    "b/AvdBosch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aurelien-max-dblpejxficc",
+   "name": "Aurélien Max",
+   "aliases": [],
+   "dblp": [
+    "49/5822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-kauchak-dblphbxghec",
+   "name": "David Kauchak",
+   "aliases": [],
+   "dblp": [
+    "71/6742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepak-santhanam-dblpcbhxfdca",
+   "name": "Deepak Santhanam",
+   "aliases": [],
+   "dblp": [
+    "217/5320"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emiel-krahmer-dblpgbxdcdg",
+   "name": "Emiel Krahmer",
+   "aliases": [],
+   "dblp": [
+    "61/3236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erwin-marsi-dblpehxeehc",
+   "name": "Erwin Marsi",
+   "aliases": [],
+   "dblp": [
+    "47/4472"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-illouz-dblphhxeaca",
+   "name": "Gabriel Illouz",
+   "aliases": [],
+   "dblp": [
+    "77/4020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guy-lapalme-dblpdgxdfjb",
+   "name": "Guy Lapalme",
+   "aliases": [],
+   "dblp": [
+    "36/3591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:horacio-saggion-dblpdgxcgii",
+   "name": "Horacio Saggion",
+   "aliases": [],
+   "dblp": [
+    "36/2688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:houda-bouamor-dblpdixhbdf",
+   "name": "Houda Bouamor",
+   "aliases": [],
+   "dblp": [
+    "38/7135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juri-ganitkevitch-dblpddxbabg",
+   "name": "Juri Ganitkevitch",
+   "aliases": [],
+   "dblp": [
+    "33/1016"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kapil-thadani-dblpigxechi",
+   "name": "Kapil Thadani",
+   "aliases": [],
+   "dblp": [
+    "86/4278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathleen-mckeown-dblpmxkathleenmckeown",
+   "name": "Kathleen McKeown",
+   "aliases": [],
+   "dblp": [
+    "m/KathleenMcKeown"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:micha-elsner-dblpfcxedba",
+   "name": "Micha Elsner",
+   "aliases": [],
+   "dblp": [
+    "52/4310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-white-dblphgxghgdyb",
+   "name": "Michael White",
+   "aliases": [],
+   "dblp": [
+    "76/6763-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierre-etienne-genest-dblpbbhxeadi",
+   "name": "Pierre-Etienne Genest",
+   "aliases": [],
+   "dblp": [
+    "117/4038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sander-wubben-dblpijxjabj",
+   "name": "Sander Wubben",
+   "aliases": [],
+   "dblp": [
+    "89/9019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-martin-dblpfjxbcca",
+   "name": "Scott Martin",
+   "aliases": [],
+   "dblp": [
+    "59/1220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-bott-dblpbbgxahgd",
+   "name": "Stefan Bott",
+   "aliases": [],
+   "dblp": [
+    "116/0763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:will-coster-dblpagxjhgi",
+   "name": "Will Coster",
+   "aliases": [],
+   "dblp": [
+    "06/9768"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katja-filippova-dblpcexfaci",
+   "name": "Katja Filippova",
+   "aliases": [],
+   "dblp": [
+    "24/5028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-wan-dblpwxstephenwan",
+   "name": "Stephen Wan",
+   "aliases": [],
+   "dblp": [
+    "w/StephenWan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "t2tgen2011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Learning to Simplify Sentences Using Wikipedia",
+   "session": "",
+   "people": [
+    {
+     "id": "name:will-coster-dblpagxjhgi",
+     "as_printed": "Will Coster"
+    },
+    {
+     "id": "name:david-kauchak-dblphbxghec",
+     "as_printed": "David Kauchak"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Web-based Validation for Contextual Targeted Paraphrasing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:houda-bouamor-dblpdixhbdf",
+     "as_printed": "Houda Bouamor"
+    },
+    {
+     "id": "name:aurelien-max-dblpejxficc",
+     "as_printed": "Aurélien Max"
+    },
+    {
+     "id": "name:gabriel-illouz-dblphhxeaca",
+     "as_printed": "Gabriel Illouz"
+    },
+    {
+     "id": "name:anne-vilnat-dblphjxbage",
+     "as_printed": "Anne Vilnat"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "An Unsupervised Alignment Algorithm for Text Simplification Corpus Construction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-bott-dblpbbgxahgd",
+     "as_printed": "Stefan Bott"
+    },
+    {
+     "id": "name:horacio-saggion-dblpdgxcgii",
+     "as_printed": "Horacio Saggion"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Comparing Phrase-based and Syntax-based Paraphrase Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sander-wubben-dblpijxjabj",
+     "as_printed": "Sander Wubben"
+    },
+    {
+     "id": "name:erwin-marsi-dblpehxeehc",
+     "as_printed": "Erwin Marsi"
+    },
+    {
+     "id": "name:antal-van-den-bosch-dblpbxavdbosch",
+     "as_printed": "Antal van den Bosch"
+    },
+    {
+     "id": "name:emiel-krahmer-dblpgbxdcdg",
+     "as_printed": "Emiel Krahmer"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Text Specificity and Impact on Quality of News Summaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:annie-louis-dblpjixehaj",
+     "as_printed": "Annie Louis"
+    },
+    {
+     "id": "name:ani-nenkova-dblpfixijg",
+     "as_printed": "Ani Nenkova"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Towards Strict Sentence Intersection: Decoding and Evaluation Strategies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kapil-thadani-dblpigxechi",
+     "as_printed": "Kapil Thadani"
+    },
+    {
+     "id": "name:kathleen-mckeown-dblpmxkathleenmckeown",
+     "as_printed": "Kathleen McKeown"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Learning to Fuse Disparate Sentences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:micha-elsner-dblpfcxedba",
+     "as_printed": "Micha Elsner"
+    },
+    {
+     "id": "name:deepak-santhanam-dblpcbhxfdca",
+     "as_printed": "Deepak Santhanam"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:007",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Framework for Abstractive Summarization using Text-to-Text Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pierre-etienne-genest-dblpbbhxeadi",
+     "as_printed": "Pierre-Etienne Genest"
+    },
+    {
+     "id": "name:guy-lapalme-dblpdgxdfjb",
+     "as_printed": "Guy Lapalme"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:008",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Creating Disjunctive Logical Forms from Aligned Sentences for Grammar-Based Paraphrase Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:scott-martin-dblpfjxbcca",
+     "as_printed": "Scott Martin"
+    },
+    {
+     "id": "name:michael-white-dblphgxghgdyb",
+     "as_printed": "Michael White"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:009",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Paraphrastic Sentence Compression with a Character-based Metric: Tightening without Deletion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:courtney-napoles-dblpfexbaeij",
+     "as_printed": "Courtney Napoles"
+    },
+    {
+     "id": "name:chris-callison-burch-dblphixbeai",
+     "as_printed": "Chris Callison-Burch"
+    },
+    {
+     "id": "name:juri-ganitkevitch-dblpddxbabg",
+     "as_printed": "Juri Ganitkevitch"
+    },
+    {
+     "id": "name:benjamin-van-durme-dblpagxehhf",
+     "as_printed": "Benjamin Van Durme"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:010",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Evaluating Sentence Compression: Pitfalls and Suggested Remedies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:courtney-napoles-dblpfexbaeij",
+     "as_printed": "Courtney Napoles"
+    },
+    {
+     "id": "name:benjamin-van-durme-dblpagxehhf",
+     "as_printed": "Benjamin Van Durme"
+    },
+    {
+     "id": "name:chris-callison-burch-dblphixbeai",
+     "as_printed": "Chris Callison-Burch"
+    }
+   ]
+  },
+  {
+   "id": "t2tgen2011:011",
+   "edition": 1,
+   "year": 2011,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "t2tgen2011:012",
+   "edition": 1,
+   "year": 2011,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:katja-filippova-dblpcexfaci",
+     "as_printed": "Katja Filippova",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stephen-wan-dblpwxstephenwan",
+     "as_printed": "Stephen Wan",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

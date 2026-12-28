@@ -1,0 +1,5510 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "newsnamed",
+  "short": "NEWS",
+  "name": "Named Entities Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/newsnamed/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2009,
+   "dates": "August 2-7, 2009",
+   "place": "Singapore",
+   "web": "https://aclanthology.org/volumes/W09-35/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 2,
+   "year": 2010,
+   "dates": "July 11-16, 2010",
+   "place": "Uppsala, Sweden",
+   "web": "https://aclanthology.org/volumes/W10-24/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 3,
+   "year": 2012,
+   "dates": "July 8-14, 2012",
+   "place": "Jeju, South Korea",
+   "web": "https://aclanthology.org/volumes/W12-44/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 4,
+   "year": 2015,
+   "dates": "July 26-31, 2015",
+   "place": "Beijing, China",
+   "web": "https://aclanthology.org/volumes/W15-39/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 5,
+   "year": 2016,
+   "dates": "August 7-12, 2016",
+   "place": "Berlin, Germany",
+   "web": "https://aclanthology.org/volumes/W16-27/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 6,
+   "year": 2018,
+   "dates": "July 15-20, 2018",
+   "place": "Melbourne, Australia",
+   "web": "https://aclanthology.org/volumes/W18-24/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:haizhou-li-dblpdgxebbi",
+   "name": "Haizhou Li",
+   "aliases": [],
+   "dblp": [
+    "36/4118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-kumaran-dblpcbxfiib",
+   "name": "A Kumaran",
+   "aliases": [
+    "A. Kumaran"
+   ],
+   "dblp": [
+    "21/5881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafael-e-banchs-dblpdaxcfaa",
+   "name": "Rafael E. Banchs",
+   "aliases": [
+    "Rafael Banchs"
+   ],
+   "dblp": [
+    "30/2500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-zhang-dblpidxfdecyf",
+   "name": "Min Zhang",
+   "aliases": [],
+   "dblp": [
+    "83/5342-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangyu-duan-dblpajxfebc",
+   "name": "Xiangyu Duan",
+   "aliases": [],
+   "dblp": [
+    "09/5412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-chen-dblpiexihgb",
+   "name": "Nancy Chen",
+   "aliases": [
+    "Nancy F. Chen"
+   ],
+   "dblp": [
+    "84/8761"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-finch-dblpacxcdfe",
+   "name": "Andrew Finch",
+   "aliases": [],
+   "dblp": [
+    "02/2354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eiichiro-sumita-dblpjfxfegf",
+   "name": "Eiichiro Sumita",
+   "aliases": [],
+   "dblp": [
+    "95/5465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grzegorz-kondrak-dblpeaxdhhe",
+   "name": "Grzegorz Kondrak",
+   "aliases": [],
+   "dblp": [
+    "40/3774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-zhang-dblpidxfdecyec",
+   "name": "Min Zhang",
+   "aliases": [],
+   "dblp": [
+    "83/5342-42"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asif-ekbal-dblpbbxdfja",
+   "name": "Asif Ekbal",
+   "aliases": [],
+   "dblp": [
+    "11/3590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+   "name": "Pushpak Bhattacharyya",
+   "aliases": [],
+   "dblp": [
+    "p/PushpakBhattacharyya"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vladimir-pervouchine-dblpjixgeha",
+   "name": "Vladimir Pervouchine",
+   "aliases": [],
+   "dblp": [
+    "98/6470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kareem-darwish-dblpbdxfjbd",
+   "name": "Kareem Darwish",
+   "aliases": [],
+   "dblp": [
+    "13/5913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mitesh-m-khapra-dblpjaxhjgh",
+   "name": "Mitesh M. Khapra",
+   "aliases": [
+    "Mitesh Khapra"
+   ],
+   "dblp": [
+    "90/7967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oi-yee-kwong-dblpfbxfbj",
+   "name": "Oi Yee Kwong",
+   "aliases": [],
+   "dblp": [
+    "51/519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+   "name": "Sivaji Bandyopadhyay",
+   "aliases": [],
+   "dblp": [
+    "04/2897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditya-bhargava-dblpajxibfj",
+   "name": "Aditya Bhargava",
+   "aliases": [],
+   "dblp": [
+    "09/8159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amitava-das-dblphfxfaacyb",
+   "name": "Amitava Das",
+   "aliases": [],
+   "dblp": [
+    "75/5002-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bradley-hauer-dblpbchxgjgh",
+   "name": "Bradley Hauer",
+   "aliases": [],
+   "dblp": [
+    "127/6967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-kai-wu-dblpbdgxdcea",
+   "name": "Chun-Kai Wu",
+   "aliases": [],
+   "dblp": [
+    "136/3240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chunyu-kit-dblpeixdiii",
+   "name": "Chunyu Kit",
+   "aliases": [],
+   "dblp": [
+    "48/3888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gia-h-ngo-dblpbeixjgji",
+   "name": "Hoang Gia Ngo",
+   "aliases": [
+    "Gia H. Ngo"
+   ],
+   "dblp": [
+    "148/9698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joakim-nivre-dblpnxjoakimnivre",
+   "name": "Joakim Nivre",
+   "aliases": [],
+   "dblp": [
+    "n/JoakimNivre"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-dwyer-dblpfixici",
+   "name": "Kenneth Dwyer",
+   "aliases": [],
+   "dblp": [
+    "58/828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-knight-dblphhxbgba",
+   "name": "Kevin Knight",
+   "aliases": [],
+   "dblp": [
+    "77/1610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lemao-liu-dblpebxbaiih",
+   "name": "Lemao Liu",
+   "aliases": [],
+   "dblp": [
+    "41/10887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ming-liu-dblpcaxcadj",
+   "name": "Ming Liu",
+   "aliases": [],
+   "dblp": [
+    "20/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-salameh-dblpjbxjeac",
+   "name": "Mohammad Salameh",
+   "aliases": [],
+   "dblp": [
+    "91/9402"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-dixon-dblphixegjj",
+   "name": "Paul Dixon",
+   "aliases": [],
+   "dblp": [
+    "78/4699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-nabende-dblpbaxggae",
+   "name": "Peter Nabende",
+   "aliases": [],
+   "dblp": [
+    "10/6604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qing-dou-dblpecxciih",
+   "name": "Qing Dou",
+   "aliases": [],
+   "dblp": [
+    "42/2887"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-tzong-han-tsai-dblptxtzonghantsai",
+   "name": "Richard Tzong-Han Tsai",
+   "aliases": [],
+   "dblp": [
+    "t/TzongHanTsai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-noeman-dblpbchxhdig",
+   "name": "Sara Noeman",
+   "aliases": [],
+   "dblp": [
+    "127/7386"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sittichai-jiampojamarn-dblpdfxfgji",
+   "name": "Sittichai Jiampojamarn",
+   "aliases": [],
+   "dblp": [
+    "35/5698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tapabrata-mondal-dblpgdxcdjj",
+   "name": "Tapabrata Mondal",
+   "aliases": [],
+   "dblp": [
+    "63/2399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiejun-zhao-dblpdfxbhih",
+   "name": "Tiejun Zhao",
+   "aliases": [],
+   "dblp": [
+    "35/1787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaolin-wang-dblpcjxecebyc",
+   "name": "Xiaolin Wang",
+   "aliases": [],
+   "dblp": [
+    "29/4241-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-shao-dblphaxiehg",
+   "name": "Yan Shao",
+   "aliases": [],
+   "dblp": [
+    "70/8476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-song-dblpajxbdjiyd",
+   "name": "Yan Song",
+   "aliases": [],
+   "dblp": [
+    "09/1398-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-chun-wang-dblpcbxcjc",
+   "name": "Yu-Chun Wang",
+   "aliases": [],
+   "dblp": [
+    "21/292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abbas-malik-dblpbicxhjaa",
+   "name": "Abbas Malik",
+   "aliases": [],
+   "dblp": [
+    "182/7900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adam-st-arnaud-dblpbdjxjbdb",
+   "name": "Adam St Arnaud",
+   "aliases": [],
+   "dblp": [
+    "139/9131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-abdul-hamid-dblpddxhefi",
+   "name": "Ahmed Abdul-Hamid",
+   "aliases": [],
+   "dblp": [
+    "33/7458"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ai-ti-aw-dblpeaxdfh",
+   "name": "Ai Ti Aw",
+   "aliases": [],
+   "dblp": [
+    "40/357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-rubenstein-dblpjdxibga",
+   "name": "Alan Rubenstein",
+   "aliases": [],
+   "dblp": [
+    "93/8160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-yeh-dblpcbcxiahc",
+   "name": "Alex Yeh",
+   "aliases": [],
+   "dblp": [
+    "212/8072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-rademaker-dblpfjxcehj",
+   "name": "Alexandre Rademaker",
+   "aliases": [],
+   "dblp": [
+    "59/2479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexey-leontyev-dblpcafxijii",
+   "name": "Alexey Leontyev",
+   "aliases": [],
+   "dblp": [
+    "205/8988"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alfio-massimiliano-gliozzo-dblpfhxcdih",
+   "name": "Alfio Massimiliano Gliozzo",
+   "aliases": [],
+   "dblp": [
+    "57/2387"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aliya-deri-dblpbgfxahfe",
+   "name": "Aliya Deri",
+   "aliases": [],
+   "dblp": [
+    "165/0754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aly-fahmy-dblpdexccad",
+   "name": "Aly Fahmy",
+   "aliases": [],
+   "dblp": [
+    "34/2203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amgad-madkour-dblpigxcjij",
+   "name": "Amgad Madkour",
+   "aliases": [],
+   "dblp": [
+    "86/2989"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anatole-gershman-dblphhxdiic",
+   "name": "Anatole Gershman",
+   "aliases": [],
+   "dblp": [
+    "77/3882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andy-way-dblpgjxfeda",
+   "name": "Andy Way",
+   "aliases": [],
+   "dblp": [
+    "69/5430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anette-frank-dblpicxgfhc",
+   "name": "Anette Frank",
+   "aliases": [],
+   "dblp": [
+    "82/6572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankit-kumar-srivastava-dblpcaexejbd",
+   "name": "Ankit Kumar Srivastava",
+   "aliases": [],
+   "dblp": [
+    "204/4913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankur-parikh-dblpbaxbaigd",
+   "name": "Ankur Parikh",
+   "aliases": [],
+   "dblp": [
+    "10/10863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-druzhkina-dblpcafxijgh",
+   "name": "Anna Druzhkina",
+   "aliases": [],
+   "dblp": [
+    "205/8967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anoop-kunchukuttan-dblpbcgxigdb",
+   "name": "Anoop Kunchukuttan",
+   "aliases": [],
+   "dblp": [
+    "126/8631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ausdang-thangthai-dblpdgxjcdg",
+   "name": "Ausdang Thangthai",
+   "aliases": [],
+   "dblp": [
+    "36/9236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avinesh-pvs",
+   "name": "Avinesh PVS",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balakrishnan-varadarajan-dblpaixhech",
+   "name": "Balakrishnan Varadarajan",
+   "aliases": [],
+   "dblp": [
+    "08/7427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:binh-minh-nguyen-dblpdixbacce",
+   "name": "Binh Minh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "38/10224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:binh-thanh-nguyen-dblpagxcfef",
+   "name": "Binh Thanh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "06/2545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-lin-dblpjhxddj",
+   "name": "Bo Lin",
+   "aliases": [],
+   "dblp": [
+    "97/339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bojia-liu-dblpcafxjada",
+   "name": "Bojia Liu",
+   "aliases": [],
+   "dblp": [
+    "205/9030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:camilo-thorne-dblpegxeaeg",
+   "name": "Camilo Thorne",
+   "aliases": [],
+   "dblp": [
+    "46/4046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chai-wutiwiwatchai-dblpafxgbji",
+   "name": "Chai Wutiwiwatchai",
+   "aliases": [],
+   "dblp": [
+    "05/6198"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chan-hung-kuo-dblpghxbafah",
+   "name": "Chan-Hung Kuo",
+   "aliases": [],
+   "dblp": [
+    "67/10507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cheng-wei-lee-dblpedxcbbhyb",
+   "name": "Cheng-Wei Lee",
+   "aliases": [],
+   "dblp": [
+    "43/2117-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-dyer-dblpebxgijf",
+   "name": "Chris Dyer",
+   "aliases": [],
+   "dblp": [
+    "41/6895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-boitet-dblpjjxcefj",
+   "name": "Christian Boitet",
+   "aliases": [],
+   "dblp": [
+    "99/2459"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-hardmeier-dblpbjxbbeda",
+   "name": "Christian Hardmeier",
+   "aliases": [],
+   "dblp": [
+    "19/11430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-d-manning-dblpmxchristopherdmanning",
+   "name": "Christopher D. Manning",
+   "aliases": [],
+   "dblp": [
+    "m/ChristopherDManning"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chunyue-zhang-dblpbdgxigfd",
+   "name": "Chunyue Zhang",
+   "aliases": [],
+   "dblp": [
+    "136/8653"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:colin-cherry-dblpjjxggab",
+   "name": "Colin Cherry",
+   "aliases": [],
+   "dblp": [
+    "99/6601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cicero-dos-santos-dblpbexfchi",
+   "name": "Cícero dos Santos",
+   "aliases": [],
+   "dblp": [
+    "14/5278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dakun-zhang-dblpgexeehi",
+   "name": "Dakun Zhang",
+   "aliases": [],
+   "dblp": [
+    "64/4478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dandan-wang-dblpdbxdgic",
+   "name": "Dandan Wang",
+   "aliases": [],
+   "dblp": [
+    "31/3682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danqing-zhu-dblpbihxajge",
+   "name": "Danqing Zhu",
+   "aliases": [],
+   "dblp": [
+    "187/0964"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:davide-picca-dblpiixfgfh",
+   "name": "Davide Picca",
+   "aliases": [],
+   "dblp": [
+    "88/5657"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dayne-freitag-dblpiaxcche",
+   "name": "Dayne Freitag",
+   "aliases": [],
+   "dblp": [
+    "80/2274"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepanshu-vijay-dblpccaxccgi",
+   "name": "Deepanshu Vijay",
+   "aliases": [],
+   "dblp": [
+    "220/2268"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:delip-rao-dblpgfxehhg",
+   "name": "Delip Rao",
+   "aliases": [],
+   "dblp": [
+    "65/4776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dequan-zheng-dblpijxihg",
+   "name": "Dequan Zheng",
+   "aliases": [],
+   "dblp": [
+    "89/876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dipankar-bose-dblpdfxjaca",
+   "name": "Dipankar Bose",
+   "aliases": [],
+   "dblp": [
+    "35/9020"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dmitry-zelenko-dblphfxghid",
+   "name": "Dmitry Zelenko",
+   "aliases": [],
+   "dblp": [
+    "75/6783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:do-gil-lee-dblpaaxgefc",
+   "name": "Do-Gil Lee",
+   "aliases": [],
+   "dblp": [
+    "00/6452"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dong-yang-dblpddxebc",
+   "name": "Dong Yang",
+   "aliases": [],
+   "dblp": [
+    "33/412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-mark-nemeskey-dblpihxiecg",
+   "name": "Dávid Márk Nemeskey",
+   "aliases": [],
+   "dblp": [
+    "87/8426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eiji-aramaki-dblpacxcgej",
+   "name": "Eiji Aramaki",
+   "aliases": [],
+   "dblp": [
+    "02/2649"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:einat-minkov-dblpcfxffj",
+   "name": "Einat Minkov",
+   "aliases": [],
+   "dblp": [
+    "25/559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emrah-inan-dblpbdfxbead",
+   "name": "Emrah Inan",
+   "aliases": [],
+   "dblp": [
+    "135/1403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eng-siong-chng-dblpcxchngengsiong",
+   "name": "Eng Siong Chng",
+   "aliases": [],
+   "dblp": [
+    "c/ChngEngSiong"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eszter-simon-dblpaixhfei",
+   "name": "Eszter Simon",
+   "aliases": [],
+   "dblp": [
+    "08/7548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eva-sourjikova-dblpcbcxicbb",
+   "name": "Eva Sourjikova",
+   "aliases": [],
+   "dblp": [
+    "212/8211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatiha-sadat-dblpbfxbfgc",
+   "name": "Fatiha Sadat",
+   "aliases": [],
+   "dblp": [
+    "15/1562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feiliang-ren-dblpjaxdggj",
+   "name": "Feiliang Ren",
+   "aliases": [],
+   "dblp": [
+    "90/3669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:garrett-nicolai-dblpfbxfegb",
+   "name": "Garrett Nicolai",
+   "aliases": [],
+   "dblp": [
+    "51/5461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:goran-glavas-dblpfaxbbafj",
+   "name": "Goran Glavaš",
+   "aliases": [],
+   "dblp": [
+    "50/11059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:greg-kondrak-dblpcafxijjj",
+   "name": "Greg Kondrak",
+   "aliases": [],
+   "dblp": [
+    "205/8999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gumwon-hong-dblpdfxdigd",
+   "name": "Gumwon Hong",
+   "aliases": [],
+   "dblp": [
+    "35/3863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hae-chang-rim-dblpgbxefid",
+   "name": "Hae-Chang Rim",
+   "aliases": [],
+   "dblp": [
+    "61/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hai-zhao-dblpcfxbbefyb",
+   "name": "Hai Zhao",
+   "aliases": [],
+   "dblp": [
+    "25/1145-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannah-rohde-dblpbeixeehf",
+   "name": "Hannah Rohde",
+   "aliases": [],
+   "dblp": [
+    "148/4475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heng-ji-dblpgbxceaiyb",
+   "name": "Heng Ji",
+   "aliases": [],
+   "dblp": [
+    "61/2408-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hisami-suzuki-dblpjdxehia",
+   "name": "Hisami Suzuki",
+   "aliases": [],
+   "dblp": [
+    "93/4780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huizhen-wang-dblphexhei",
+   "name": "Huizhen Wang",
+   "aliases": [],
+   "dblp": [
+    "74/748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iman-saleh-dblpcixddgeyb",
+   "name": "Iman Saleh",
+   "aliases": [],
+   "dblp": [
+    "28/3364-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jack-halpern-dblphxjackhalpern",
+   "name": "Jack Halpern",
+   "aliases": [],
+   "dblp": [
+    "h/JackHalpern"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jana-kravalova-dblpbixibfj",
+   "name": "Jana Kravalová",
+   "aliases": [],
+   "dblp": [
+    "18/8159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jenny-linet-copara-zea",
+   "name": "Jenny Linet Copara Zea",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jian-yang-dblpbibxcife",
+   "name": "Jian Yang",
+   "aliases": [],
+   "dblp": [
+    "181/2854"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiewen-wu-dblpjixibj",
+   "name": "Jiewen Wu",
+   "aliases": [],
+   "dblp": [
+    "98/819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinan-xu-dblpghxdbce",
+   "name": "Jinan Xu",
+   "aliases": [],
+   "dblp": [
+    "67/3124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jingbo-zhu-dblphdxcbcj",
+   "name": "Jingbo Zhu",
+   "aliases": [],
+   "dblp": [
+    "73/2129"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinwook-choi-dblpfgxbace",
+   "name": "Jinwook Choi",
+   "aliases": [],
+   "dblp": [
+    "56/1024"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jong-hoon-oh-dblpfcxfehf",
+   "name": "Jong-Hoon Oh",
+   "aliases": [],
+   "dblp": [
+    "52/5475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-eduardo-ochoa-luna-dblpfdxghgd",
+   "name": "Jose Eduardo Ochoa Luna",
+   "aliases": [],
+   "dblp": [
+    "53/6763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-jeyafreeda-andrew-dblpccdxaaga",
+   "name": "Judith Jeyafreeda Andrew",
+   "aliases": [],
+   "dblp": [
+    "223/0060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorg-tiedemann-dblpbfxgha",
+   "name": "Jörg Tiedemann",
+   "aliases": [],
+   "dblp": [
+    "15/670"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kanako-komiya-dblpjcxdjad",
+   "name": "Kanako Komiya",
+   "aliases": [],
+   "dblp": [
+    "92/3903"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karthik-gali-dblpdaxfjgb",
+   "name": "Karthik Gali",
+   "aliases": [],
+   "dblp": [
+    "30/5961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kashif-riaz-dblpegxhabi",
+   "name": "Kashif Riaz",
+   "aliases": [],
+   "dblp": [
+    "46/7018"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ken-samuel-dblpdjxibfe",
+   "name": "Ken Samuel",
+   "aliases": [],
+   "dblp": [
+    "39/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-imamura-dblpbcxebbd",
+   "name": "Kenji Imamura",
+   "aliases": [],
+   "dblp": [
+    "12/4113"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-heafield-dblpibxdfea",
+   "name": "Kenneth Heafield",
+   "aliases": [],
+   "dblp": [
+    "81/3540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kentaro-torisawa-dblpecxbhjh",
+   "name": "Kentaro Torisawa",
+   "aliases": [],
+   "dblp": [
+    "42/1797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiyotaka-uchimoto-dblpejxbggg",
+   "name": "Kiyotaka Uchimoto",
+   "aliases": [],
+   "dblp": [
+    "49/1666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kommaluri-vijayanand-dblpjhxcfe",
+   "name": "Kommaluri Vijayanand",
+   "aliases": [],
+   "dblp": [
+    "97/254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuniko-saito-dblpafxfj",
+   "name": "Kuniko Saito",
+   "aliases": [],
+   "dblp": [
+    "05/59"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-besacier-dblpghxdiib",
+   "name": "Laurent Besacier",
+   "aliases": [],
+   "dblp": [
+    "67/3881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:le-sun-dblphixfijhyb",
+   "name": "Le Sun",
+   "aliases": [],
+   "dblp": [
+    "78/5897-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-yao-dblpjaxdfhc",
+   "name": "Lei Yao",
+   "aliases": [],
+   "dblp": [
+    "90/3572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leyuan-yu-dblpccdxaagf",
+   "name": "Leyuan Yu",
+   "aliases": [],
+   "dblp": [
+    "223/0065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:livy-real-dblpbeaxhdcc",
+   "name": "Livy Real",
+   "aliases": [],
+   "dblp": [
+    "140/7322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-bevacqua-dblpccdxaagh",
+   "name": "Luca Bevacqua",
+   "aliases": [],
+   "dblp": [
+    "223/0067"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-fernando-d-haro-dblpfhxbebj",
+   "name": "Luis Fernando D’Haro",
+   "aliases": [],
+   "dblp": [
+    "57/1419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manish-shrivastava-dblpgfxdiib",
+   "name": "Manish Shrivastava",
+   "aliases": [],
+   "dblp": [
+    "65/3881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manoj-kumar-chinnakotla-dblpfixgagg",
+   "name": "Manoj Kumar Chinnakotla",
+   "aliases": [],
+   "dblp": [
+    "58/6066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-stepanova-dblpcixfgfj",
+   "name": "Maria Stepanova",
+   "aliases": [],
+   "dblp": [
+    "28/5659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marta-r-costa-jussa-dblpbhxcbid",
+   "name": "Marta R. Costa-jussà",
+   "aliases": [],
+   "dblp": [
+    "17/2183"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-jansche-dblpahxibg",
+   "name": "Martin Jansche",
+   "aliases": [],
+   "dblp": [
+    "07/816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masanobu-nakamura-dblpdaxbhjj",
+   "name": "Masanobu Nakamura",
+   "aliases": [],
+   "dblp": [
+    "30/1799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masato-hagiwara-dblpadxeghj",
+   "name": "Masato Hagiwara",
+   "aliases": [],
+   "dblp": [
+    "03/4679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masatoshi-tsuchiya-dblpfbxbbjf",
+   "name": "Masatoshi Tsuchiya",
+   "aliases": [],
+   "dblp": [
+    "51/1195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mi-young-kim-dblpjfxcgdg",
+   "name": "Mi-Young Kim",
+   "aliases": [],
+   "dblp": [
+    "95/2636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mike-tian-jian-jiang-dblpiixbhab",
+   "name": "Mike Tian-Jian Jiang",
+   "aliases": [],
+   "dblp": [
+    "88/1701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-jeong-kim-dblpeixghge",
+   "name": "Min-Jeong Kim",
+   "aliases": [],
+   "dblp": [
+    "48/6764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minh-nguyen-dblpidxciddyc",
+   "name": "Minh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "83/2833-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minh-le-nguyen-dblpnxminhlenguyen",
+   "name": "Minh-Le Nguyen",
+   "aliases": [],
+   "dblp": [
+    "n/MinhLeNguyen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muhua-zhu-dblpcexcehh",
+   "name": "Muhua Zhu",
+   "aliases": [],
+   "dblp": [
+    "24/2477"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nan-wang-dblpiexige",
+   "name": "Nan Wang",
+   "aliases": [],
+   "dblp": [
+    "84/864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ngoc-tan-le-dblpcagxbfbh",
+   "name": "Ngoc Tan Le",
+   "aliases": [],
+   "dblp": [
+    "206/1517"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nguyen-viet-cuong-dblpdgxjbcf",
+   "name": "Nguyen Viet Cuong",
+   "aliases": [],
+   "dblp": [
+    "36/9125"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-smith-dblpjaxfcae",
+   "name": "Noah Smith",
+   "aliases": [],
+   "dblp": [
+    "90/5204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oguz-dikenelli-dblpgixggbd",
+   "name": "Oguz Dikenelli",
+   "aliases": [],
+   "dblp": [
+    "68/6613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:om-p-damani-dblpifxcghb",
+   "name": "Om P. Damani",
+   "aliases": [],
+   "dblp": [
+    "85/2671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pavitra-krishnaswamy-dblpbhxbajji",
+   "name": "Pavitra Krishnaswamy",
+   "aliases": [],
+   "dblp": [
+    "17/10998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:praneeth-shishtla-dblpjhxiaaj",
+   "name": "Praneeth Shishtla",
+   "aliases": [],
+   "dblp": [
+    "97/8009"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quang-hong-pham-dblpcafxjadb",
+   "name": "Quang Hong Pham",
+   "aliases": [],
+   "dblp": [
+    "205/9031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rashed-rubby-riyadh-dblpccdxaagd",
+   "name": "Rashed Rubby Riyadh",
+   "aliases": [],
+   "dblp": [
+    "223/0063"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rejwanul-haque-dblpfaxcjec",
+   "name": "Rejwanul Haque",
+   "aliases": [],
+   "dblp": [
+    "50/2942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:reuth-vexler-dblpcafxjafe",
+   "name": "Reuth Vexler",
+   "aliases": [],
+   "dblp": [
+    "205/9054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-sproat-dblpiaxcdhb",
+   "name": "Richard Sproat",
+   "aliases": [],
+   "dblp": [
+    "80/2371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ridong-jiang-dblpegxfacg",
+   "name": "Ridong Jiang",
+   "aliases": [],
+   "dblp": [
+    "46/5026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-frederking-dblpaaxeieh",
+   "name": "Robert Frederking",
+   "aliases": [],
+   "dblp": [
+    "00/4847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-munro-dblpggxgdfa",
+   "name": "Robert Munro",
+   "aliases": [],
+   "dblp": [
+    "66/6350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roman-grundkiewicz-dblpbddxbccf",
+   "name": "Roman Grundkiewicz",
+   "aliases": [],
+   "dblp": [
+    "133/1225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rushin-shah-dblpdjxjabd",
+   "name": "Rushin Shah",
+   "aliases": [],
+   "dblp": [
+    "39/9013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryuichi-tachibana-dblpbehxhecg",
+   "name": "Ryuichi Tachibana",
+   "aliases": [],
+   "dblp": [
+    "147/7426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sadaoki-furui-dblphjxeag",
+   "name": "Sadaoki Furui",
+   "aliases": [],
+   "dblp": [
+    "79/406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saeed-najafi-dblpcaexbbeh",
+   "name": "Saeed Najafi",
+   "aliases": [],
+   "dblp": [
+    "204/1147"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandipan-dandapat-dblphbxeehe",
+   "name": "Sandipan Dandapat",
+   "aliases": [],
+   "dblp": [
+    "71/4474"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santanu-pal-dblpfaxiecg",
+   "name": "Santanu Pal",
+   "aliases": [],
+   "dblp": [
+    "50/8426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satoshi-sekine-dblpbaxbgd",
+   "name": "Satoshi Sekine",
+   "aliases": [],
+   "dblp": [
+    "10/163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sayantan-paul-dblpccdxaafj",
+   "name": "Sayantan Paul",
+   "aliases": [],
+   "dblp": [
+    "223/0059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seiichi-nakagawa-dblpbhxbcbj",
+   "name": "Seiichi Nakagawa",
+   "aliases": [],
+   "dblp": [
+    "17/1219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sethuramalingam-subramaniam-dblpjbxhbif",
+   "name": "Sethuramalingam Subramaniam",
+   "aliases": [],
+   "dblp": [
+    "91/7185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shalini-gupta-dblpbcxbhdi",
+   "name": "Shalini Gupta",
+   "aliases": [],
+   "dblp": [
+    "12/1738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shane-bergsma-dblpfhxcfea",
+   "name": "Shane Bergsma",
+   "aliases": [],
+   "dblp": [
+    "57/2540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharid-loaiciga-dblpadxbbecg",
+   "name": "Sharid Loáiciga",
+   "aliases": [],
+   "dblp": [
+    "03/11426"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sherri-condon-dblpdjxghh",
+   "name": "Sherri Condon",
+   "aliases": [],
+   "dblp": [
+    "39/677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shih-hung-liu-dblpfgxbadj",
+   "name": "Shih-Hung Liu",
+   "aliases": [],
+   "dblp": [
+    "56/1039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shiwen-yu-dblpbbxgfc",
+   "name": "Shiwen Yu",
+   "aliases": [],
+   "dblp": [
+    "11/652"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shoko-endo-dblpcbcxhiid",
+   "name": "Shoko Endo",
+   "aliases": [],
+   "dblp": [
+    "212/7883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-campora-dblpcbcxieah",
+   "name": "Simone Campora",
+   "aliases": [],
+   "dblp": [
+    "212/8407"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-paolo-ponzetto-dblpaexcfdc",
+   "name": "Simone Paolo Ponzetto",
+   "aliases": [],
+   "dblp": [
+    "04/2532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:snigdha-singhania-dblpccdxaagb",
+   "name": "Snigdha Singhania",
+   "aliases": [],
+   "dblp": [
+    "223/0061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sonjia-waxmonsky-dblpiexgcec",
+   "name": "Sonjia Waxmonsky",
+   "aliases": [],
+   "dblp": [
+    "84/6242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soumyadeep-kundu-dblpccdxaage",
+   "name": "Soumyadeep Kundu",
+   "aliases": [],
+   "dblp": [
+    "223/0064"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sravana-reddy-dblpadxjabe",
+   "name": "Sravana Reddy",
+   "aliases": [],
+   "dblp": [
+    "03/9014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudeshna-sarkar-dblpgbxdbjh",
+   "name": "Sudeshna Sarkar",
+   "aliases": [],
+   "dblp": [
+    "61/3197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sudip-kumar-naskar-dblpbexjih",
+   "name": "Sudip Kumar Naskar",
+   "aliases": [],
+   "dblp": [
+    "14/987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:surya-ganesh-v",
+   "name": "Surya Ganesh V",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:syed-sarfaraz-akhtar-dblpcafxhhhe",
+   "name": "Syed Sarfaraz Akhtar",
+   "aliases": [],
+   "dblp": [
+    "205/7774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takeshi-abekawa-dblpcgxdcab",
+   "name": "Takeshi Abekawa",
+   "aliases": [],
+   "dblp": [
+    "26/3201"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanik-saikh-dblpaaxjabj",
+   "name": "Tanik Saikh",
+   "aliases": [],
+   "dblp": [
+    "00/9019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taraka-rama-dblpefxibfj",
+   "name": "Taraka Rama",
+   "aliases": [],
+   "dblp": [
+    "45/8159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tasuku-oonishi-dblpgixhbfh",
+   "name": "Tasuku Oonishi",
+   "aliases": [],
+   "dblp": [
+    "68/7157"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tingting-li-dblpafxcafd",
+   "name": "Tingting Li",
+   "aliases": [],
+   "dblp": [
+    "05/2053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomoya-iwakura-dblpabxdf",
+   "name": "Tomoya Iwakura",
+   "aliases": [],
+   "dblp": [
+    "01/35"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vasudeva-varma-dblpadxeaef",
+   "name": "Vasudeva Varma",
+   "aliases": [],
+   "dblp": [
+    "03/4045"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-guimaraes-dblpbbxihehyb",
+   "name": "Victor Guimarães",
+   "aliases": [],
+   "dblp": [
+    "11/8747-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vinay-singh-dblpdixefad",
+   "name": "Vinay Singh",
+   "aliases": [],
+   "dblp": [
+    "38/4503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:waleed-ammar-dblpdixgab",
+   "name": "Waleed Ammar",
+   "aliases": [],
+   "dblp": [
+    "38/601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wangjin-lee-dblpccaxebjh",
+   "name": "Wangjin Lee",
+   "aliases": [],
+   "dblp": [
+    "220/4197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-lian-hsu-dblpbaxehfh",
+   "name": "Wen-Lian Hsu",
+   "aliases": [],
+   "dblp": [
+    "10/4757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenjie-li-dblpddxdjjjyc",
+   "name": "Wenjie Li",
+   "aliases": [],
+   "dblp": [
+    "33/3999-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiao-chen-dblpafxdafe",
+   "name": "Xiao Chen",
+   "aliases": [],
+   "dblp": [
+    "05/3054"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaohui-yang-dblpfexbaja",
+   "name": "Xiaohui Yang",
+   "aliases": [],
+   "dblp": [
+    "54/1090"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoman-pan-dblpbeixjcba",
+   "name": "Xiaoman Pan",
+   "aliases": [],
+   "dblp": [
+    "148/9210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xingkai-li-dblpbfbxeihd",
+   "name": "Xingkai Li",
+   "aliases": [],
+   "dblp": [
+    "151/4873"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuancong-wang-dblpbcaxebdd",
+   "name": "Xuancong Wang",
+   "aliases": [],
+   "dblp": [
+    "120/4133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xue-jiang-dblphaxiafg",
+   "name": "Xue Jiang",
+   "aliases": [],
+   "dblp": [
+    "70/8056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-cheng-pan-dblpbdxdcie",
+   "name": "Yi-Cheng Pan",
+   "aliases": [],
+   "dblp": [
+    "13/3284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yilu-zhou-dblpdcxcgj",
+   "name": "Yilu Zhou",
+   "aliases": [],
+   "dblp": [
+    "32/269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-lin-dblpcexddjc",
+   "name": "Ying Lin",
+   "aliases": [],
+   "dblp": [
+    "24/3392"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ying-xu-dblpbibxcgbjyd",
+   "name": "Ying Xu",
+   "aliases": [],
+   "dblp": [
+    "181/2619-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoh-okuno-dblpcafxijjc",
+   "name": "Yoh Okuno",
+   "aliases": [],
+   "dblp": [
+    "205/8992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:you-ouyang-dblpcbcxicjc",
+   "name": "You Ouyang",
+   "aliases": [],
+   "dblp": [
+    "212/8292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-chen-dblpihxbcfeycc",
+   "name": "Yu Chen",
+   "aliases": [],
+   "dblp": [
+    "87/1254-22"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yufeng-chen-dblpgexfhbfyf",
+   "name": "Yufeng Chen",
+   "aliases": [],
+   "dblp": [
+    "64/5715-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yujie-zhang-dblpddxbgif",
+   "name": "Yujie Zhang",
+   "aliases": [],
+   "dblp": [
+    "33/1685"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuxiang-jia-dblphgxhice",
+   "name": "Yuxiang Jia",
+   "aliases": [],
+   "dblp": [
+    "76/7824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zdenek-zabokrtsky-dblpifxcgih",
+   "name": "Zdeněk Žabokrtský",
+   "aliases": [],
+   "dblp": [
+    "85/2687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiqiang-wang-dblpghxbih",
+   "name": "Zhiqiang Wang",
+   "aliases": [],
+   "dblp": [
+    "67/187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhongwei-li-dblphaxdbd",
+   "name": "Zhongwei Li",
+   "aliases": [],
+   "dblp": [
+    "70/313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:min-zhang",
+   "name": "Min Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haizhou-li",
+   "name": "Haizhou Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "newsnamed2009:000",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Report of NEWS 2009 Machine Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:vladimir-pervouchine-dblpjixgeha",
+     "as_printed": "Vladimir Pervouchine"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyec",
+     "as_printed": "Min Zhang"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:001",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Whitepaper of NEWS 2009 Machine Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:vladimir-pervouchine-dblpjixgeha",
+     "as_printed": "Vladimir Pervouchine"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:002",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Automata for Transliteration and Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-knight-dblphhxbgba",
+     "as_printed": "Kevin Knight"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:003",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "DirecTL: a Language Independent Approach to Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sittichai-jiampojamarn-dblpdfxfgji",
+     "as_printed": "Sittichai Jiampojamarn"
+    },
+    {
+     "id": "name:aditya-bhargava-dblpajxibfj",
+     "as_printed": "Aditya Bhargava"
+    },
+    {
+     "id": "name:qing-dou-dblpecxciih",
+     "as_printed": "Qing Dou"
+    },
+    {
+     "id": "name:kenneth-dwyer-dblpfixici",
+     "as_printed": "Kenneth Dwyer"
+    },
+    {
+     "id": "name:grzegorz-kondrak-dblpeaxdhhe",
+     "as_printed": "Grzegorz Kondrak"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:004",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Named Entity Transcription with Pair n-Gram Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-jansche-dblpahxibg",
+     "as_printed": "Martin Jansche"
+    },
+    {
+     "id": "name:richard-sproat-dblpiaxcdhb",
+     "as_printed": "Richard Sproat"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:005",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Machine Transliteration using Target-Language Grapheme and Phoneme: Multi-engine Transliteration Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jong-hoon-oh-dblpfcxfehf",
+     "as_printed": "Jong-Hoon Oh"
+    },
+    {
+     "id": "name:kiyotaka-uchimoto-dblpejxbggg",
+     "as_printed": "Kiyotaka Uchimoto"
+    },
+    {
+     "id": "name:kentaro-torisawa-dblpecxbhjh",
+     "as_printed": "Kentaro Torisawa"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:006",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A Language-Independent Transliteration Schema Using Character Aligned Models at NEWS 2009",
+   "session": "",
+   "people": [
+    {
+     "id": "name:praneeth-shishtla-dblpjhxiaaj",
+     "as_printed": "Praneeth Shishtla"
+    },
+    {
+     "id": "name:surya-ganesh-v",
+     "as_printed": "Surya Ganesh V"
+    },
+    {
+     "id": "name:sethuramalingam-subramaniam-dblpjbxhbif",
+     "as_printed": "Sethuramalingam Subramaniam"
+    },
+    {
+     "id": "name:vasudeva-varma-dblpadxeaef",
+     "as_printed": "Vasudeva Varma"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:007",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Experiences with English-Hindi, English-Tamil and English-Kannada Transliteration Tasks at NEWS 2009",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manoj-kumar-chinnakotla-dblpfixgagg",
+     "as_printed": "Manoj Kumar Chinnakotla"
+    },
+    {
+     "id": "name:om-p-damani-dblpifxcghb",
+     "as_printed": "Om P. Damani"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:008",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Testing and Performance Evaluation of Machine Transliteration System for Tamil Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kommaluri-vijayanand-dblpjhxcfe",
+     "as_printed": "Kommaluri Vijayanand"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:009",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Transliteration by Bidirectional Statistical Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-finch-dblpacxcdfe",
+     "as_printed": "Andrew Finch"
+    },
+    {
+     "id": "name:eiichiro-sumita-dblpjfxfegf",
+     "as_printed": "Eiichiro Sumita"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:010",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Transliteration of Name Entity via Improved Statistical Translation on Character Sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yan-song-dblpajxbdjiyd",
+     "as_printed": "Yan Song"
+    },
+    {
+     "id": "name:chunyu-kit-dblpeixdiii",
+     "as_printed": "Chunyu Kit"
+    },
+    {
+     "id": "name:xiao-chen-dblpafxdafe",
+     "as_printed": "Xiao Chen"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:011",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Learning Multi Character Alignment Rules and Classification of Training Data for Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dipankar-bose-dblpdfxjaca",
+     "as_printed": "Dipankar Bose"
+    },
+    {
+     "id": "name:sudeshna-sarkar-dblpgbxdbjh",
+     "as_printed": "Sudeshna Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:012",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Fast Decoding and Easy Implementation: Transliteration as Sequential Labeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eiji-aramaki-dblpacxcgej",
+     "as_printed": "Eiji Aramaki"
+    },
+    {
+     "id": "name:takeshi-abekawa-dblpcgxdcab",
+     "as_printed": "Takeshi Abekawa"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:013",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "NEWS 2009 Machine Transliteration Shared Task System Description: Transliteration with Letter-to-Phoneme Technology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:colin-cherry-dblpjjxggab",
+     "as_printed": "Colin Cherry"
+    },
+    {
+     "id": "name:hisami-suzuki-dblpjdxehia",
+     "as_printed": "Hisami Suzuki"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:014",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Combining a Two-step Conditional Random Field Model and a Joint Source Channel Model for Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dong-yang-dblpddxebc",
+     "as_printed": "Dong Yang"
+    },
+    {
+     "id": "name:paul-dixon-dblphixegjj",
+     "as_printed": "Paul Dixon"
+    },
+    {
+     "id": "name:yi-cheng-pan-dblpbdxdcie",
+     "as_printed": "Yi-Cheng Pan"
+    },
+    {
+     "id": "name:tasuku-oonishi-dblpgixhbfh",
+     "as_printed": "Tasuku Oonishi"
+    },
+    {
+     "id": "name:masanobu-nakamura-dblpdaxbhjj",
+     "as_printed": "Masanobu Nakamura"
+    },
+    {
+     "id": "name:sadaoki-furui-dblphjxeag",
+     "as_printed": "Sadaoki Furui"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:015",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Phonological Context Approximation and Homophone Treatment for NEWS 2009 English-Chinese Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oi-yee-kwong-dblpfbxfbj",
+     "as_printed": "Oi Yee Kwong"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:016",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "English to Hindi Machine Transliteration System at NEWS 2009",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:tapabrata-mondal-dblpgdxcdjj",
+     "as_printed": "Tapabrata Mondal"
+    },
+    {
+     "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+     "as_printed": "Sivaji Bandyopadhyay"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:017",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Improving Transliteration Accuracy Using Word-Origin Detection and Lexicon Lookup",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mitesh-m-khapra-dblpjaxhjgh",
+     "as_printed": "Mitesh Khapra"
+    },
+    {
+     "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+     "as_printed": "Pushpak Bhattacharyya"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:018",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A Noisy Channel Model for Grapheme-based Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuxiang-jia-dblphgxhice",
+     "as_printed": "Yuxiang Jia"
+    },
+    {
+     "id": "name:danqing-zhu-dblpbihxajge",
+     "as_printed": "Danqing Zhu"
+    },
+    {
+     "id": "name:shiwen-yu-dblpbbxgfc",
+     "as_printed": "Shiwen Yu"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:019",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Substring-based Transliteration with Conditional Random Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sravana-reddy-dblpadxjabe",
+     "as_printed": "Sravana Reddy"
+    },
+    {
+     "id": "name:sonjia-waxmonsky-dblpiexgcec",
+     "as_printed": "Sonjia Waxmonsky"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:020",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A Syllable-based Name Transliteration System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xue-jiang-dblphaxiafg",
+     "as_printed": "Xue Jiang"
+    },
+    {
+     "id": "name:le-sun-dblphixfijhyb",
+     "as_printed": "Le Sun"
+    },
+    {
+     "id": "name:dakun-zhang-dblpgexeehi",
+     "as_printed": "Dakun Zhang"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:021",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Transliteration System Using Pair HMM with Weighted FSTs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peter-nabende-dblpbaxggae",
+     "as_printed": "Peter Nabende"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:022",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "English-Hindi Transliteration Using Context-Informed PB-SMT: the DCU System for NEWS 2009",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rejwanul-haque-dblpfaxcjec",
+     "as_printed": "Rejwanul Haque"
+    },
+    {
+     "id": "name:sandipan-dandapat-dblphbxeehe",
+     "as_printed": "Sandipan Dandapat"
+    },
+    {
+     "id": "name:ankit-kumar-srivastava-dblpcaexejbd",
+     "as_printed": "Ankit Kumar Srivastava"
+    },
+    {
+     "id": "name:sudip-kumar-naskar-dblpbexjih",
+     "as_printed": "Sudip Kumar Naskar"
+    },
+    {
+     "id": "name:andy-way-dblpgjxfeda",
+     "as_printed": "Andy Way"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:023",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A Hybrid Approach to English-Korean Name Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gumwon-hong-dblpdfxdigd",
+     "as_printed": "Gumwon Hong"
+    },
+    {
+     "id": "name:min-jeong-kim-dblpeixghge",
+     "as_printed": "Min-Jeong Kim"
+    },
+    {
+     "id": "name:do-gil-lee-dblpaaxgefc",
+     "as_printed": "Do-Gil Lee"
+    },
+    {
+     "id": "name:hae-chang-rim-dblpgbxefid",
+     "as_printed": "Hae-Chang Rim"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:024",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Language Independent Transliteration System Using Phrase-based SMT Approach on Substrings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sara-noeman-dblpbchxhdig",
+     "as_printed": "Sara Noeman"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:025",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Combining MDL Transliteration Training with Discriminative Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dmitry-zelenko-dblphfxghid",
+     "as_printed": "Dmitry Zelenko"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:026",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "ε-extension Hidden Markov Models and Weighted Transducers for Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:balakrishnan-varadarajan-dblpaixhech",
+     "as_printed": "Balakrishnan Varadarajan"
+    },
+    {
+     "id": "name:delip-rao-dblpgfxehhg",
+     "as_printed": "Delip Rao"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:027",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Modeling Machine Transliteration as a Phrase Based Statistical Machine Translation Problem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:taraka-rama-dblpefxibfj",
+     "as_printed": "Taraka Rama"
+    },
+    {
+     "id": "name:karthik-gali-dblpdaxfjgb",
+     "as_printed": "Karthik Gali"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:028",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Maximum n-Gram HMM-based Name Transliteration: Experiment in NEWS 2009 on English-Chinese Corpus",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yilu-zhou-dblpdcxcgj",
+     "as_printed": "Yilu Zhou"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:029",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Name Transliteration with Bidirectional Perceptron Edit Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dayne-freitag-dblpiaxcche",
+     "as_printed": "Dayne Freitag"
+    },
+    {
+     "id": "name:zhiqiang-wang-dblpghxbih",
+     "as_printed": "Zhiqiang Wang"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:030",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Bridging Languages by SuperSense Entity Tagging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:davide-picca-dblpiixfgfh",
+     "as_printed": "Davide Picca"
+    },
+    {
+     "id": "name:alfio-massimiliano-gliozzo-dblpfhxcdih",
+     "as_printed": "Alfio Massimiliano Gliozzo"
+    },
+    {
+     "id": "name:simone-campora-dblpcbcxieah",
+     "as_printed": "Simone Campora"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:031",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Chinese-English Organization Name Translation Based on Correlative Expansion",
+   "session": "",
+   "people": [
+    {
+     "id": "name:feiliang-ren-dblpjaxdggj",
+     "as_printed": "Feiliang Ren"
+    },
+    {
+     "id": "name:muhua-zhu-dblpcexcehh",
+     "as_printed": "Muhua Zhu"
+    },
+    {
+     "id": "name:huizhen-wang-dblphexhei",
+     "as_printed": "Huizhen Wang"
+    },
+    {
+     "id": "name:jingbo-zhu-dblphdxcbcj",
+     "as_printed": "Jingbo Zhu"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:032",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Name Matching between Roman and Chinese Scripts: Machine Complements Human",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ken-samuel-dblpdjxibfe",
+     "as_printed": "Ken Samuel"
+    },
+    {
+     "id": "name:alan-rubenstein-dblpjdxibga",
+     "as_printed": "Alan Rubenstein"
+    },
+    {
+     "id": "name:sherri-condon-dblpdjxghh",
+     "as_printed": "Sherri Condon"
+    },
+    {
+     "id": "name:alex-yeh-dblpcbcxiahc",
+     "as_printed": "Alex Yeh"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:033",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Analysis and Robust Extraction of Changing Named Entities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masatoshi-tsuchiya-dblpfbxbbjf",
+     "as_printed": "Masatoshi Tsuchiya"
+    },
+    {
+     "id": "name:shoko-endo-dblpcbcxhiid",
+     "as_printed": "Shoko Endo"
+    },
+    {
+     "id": "name:seiichi-nakagawa-dblpbhxbcbj",
+     "as_printed": "Seiichi Nakagawa"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:034",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Tag Confidence Measure for Semi-Automatically Updating Named Entity Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kuniko-saito-dblpafxfj",
+     "as_printed": "Kuniko Saito"
+    },
+    {
+     "id": "name:kenji-imamura-dblpbcxebbd",
+     "as_printed": "Kenji Imamura"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:035",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A Hybrid Model for Urdu Hindi Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abbas-malik-dblpbicxhjaa",
+     "as_printed": "Abbas Malik"
+    },
+    {
+     "id": "name:laurent-besacier-dblpghxdiib",
+     "as_printed": "Laurent Besacier"
+    },
+    {
+     "id": "name:christian-boitet-dblpjjxcefj",
+     "as_printed": "Christian Boitet"
+    },
+    {
+     "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+     "as_printed": "Pushpak Bhattacharyya"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:036",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Graphemic Approximation of Phonological Context for English-Chinese Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oi-yee-kwong-dblpfbxfbj",
+     "as_printed": "Oi Yee Kwong"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:037",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Czech Named Entity Corpus and SVM-based Recognizer",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jana-kravalova-dblpbixibfj",
+     "as_printed": "Jana Kravalová"
+    },
+    {
+     "id": "name:zdenek-zabokrtsky-dblpifxcgih",
+     "as_printed": "Zdeněk Žabokrtský"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:038",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Voted NER System using Appropriate Unlabeled Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+     "as_printed": "Sivaji Bandyopadhyay"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2009:039",
+   "edition": 1,
+   "year": 2009,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "newsnamed2009:040",
+   "edition": 1,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:haizhou-li",
+     "as_printed": "Haizhou Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:000",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Report of NEWS 2010 Transliteration Generation Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:vladimir-pervouchine-dblpjixgeha",
+     "as_printed": "Vladimir Pervouchine"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:001",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Whitepaper of NEWS 2010 Shared Task on Transliteration Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:vladimir-pervouchine-dblpjixgeha",
+     "as_printed": "Vladimir Pervouchine"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:002",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Report of NEWS 2010 Transliteration Mining Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:mitesh-m-khapra-dblpjaxhjgh",
+     "as_printed": "Mitesh M. Khapra"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:003",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Whitepaper of NEWS 2010 Shared Task on Transliteration Mining",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:mitesh-m-khapra-dblpjaxhjgh",
+     "as_printed": "Mitesh M. Khapra"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:004",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Transliteration Generation and Mining with Limited Training Resources",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sittichai-jiampojamarn-dblpdfxfgji",
+     "as_printed": "Sittichai Jiampojamarn"
+    },
+    {
+     "id": "name:kenneth-dwyer-dblpfixici",
+     "as_printed": "Kenneth Dwyer"
+    },
+    {
+     "id": "name:shane-bergsma-dblpfhxcfea",
+     "as_printed": "Shane Bergsma"
+    },
+    {
+     "id": "name:aditya-bhargava-dblpajxibfj",
+     "as_printed": "Aditya Bhargava"
+    },
+    {
+     "id": "name:qing-dou-dblpecxciih",
+     "as_printed": "Qing Dou"
+    },
+    {
+     "id": "name:mi-young-kim-dblpjfxcgdg",
+     "as_printed": "Mi-Young Kim"
+    },
+    {
+     "id": "name:grzegorz-kondrak-dblpeaxdhhe",
+     "as_printed": "Grzegorz Kondrak"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:005",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Transliteration Using a Phrase-Based Statistical Machine Translation System to Re-Score the Output of a Joint Multigram Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-finch-dblpacxcdfe",
+     "as_printed": "Andrew Finch"
+    },
+    {
+     "id": "name:eiichiro-sumita-dblpjfxfegf",
+     "as_printed": "Eiichiro Sumita"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:006",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Transliteration Mining with Phonetic Conflation and Iterative Training",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kareem-darwish-dblpbdxfjbd",
+     "as_printed": "Kareem Darwish"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:007",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Language Independent Transliteration Mining System Using Finite State Automata Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sara-noeman-dblpbchxhdig",
+     "as_printed": "Sara Noeman"
+    },
+    {
+     "id": "name:amgad-madkour-dblpigxcjij",
+     "as_printed": "Amgad Madkour"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:008",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Reranking with Multiple Features for Better Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yan-song-dblpajxbdjiyd",
+     "as_printed": "Yan Song"
+    },
+    {
+     "id": "name:chunyu-kit-dblpeixdiii",
+     "as_printed": "Chunyu Kit"
+    },
+    {
+     "id": "name:hai-zhao-dblpcfxbbefyb",
+     "as_printed": "Hai Zhao"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:009",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Syllable-Based Thai-English Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chai-wutiwiwatchai-dblpafxgbji",
+     "as_printed": "Chai Wutiwiwatchai"
+    },
+    {
+     "id": "name:ausdang-thangthai-dblpdgxjcdg",
+     "as_printed": "Ausdang Thangthai"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:010",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "English to Indian Languages Machine Transliteration System at NEWS 2010",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:tanik-saikh-dblpaaxjabj",
+     "as_printed": "Tanik Saikh"
+    },
+    {
+     "id": "name:tapabrata-mondal-dblpgdxcdjj",
+     "as_printed": "Tapabrata Mondal"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:sivaji-bandyopadhyay-dblpaexcijh",
+     "as_printed": "Sivaji Bandyopadhyay"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:011",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Mining Transliterations from Wikipedia Using Pair HMMs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peter-nabende-dblpbaxggae",
+     "as_printed": "Peter Nabende"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:012",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Phrase-Based Transliteration with Simple Heuristics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:avinesh-pvs",
+     "as_printed": "Avinesh PVS"
+    },
+    {
+     "id": "name:ankur-parikh-dblpbaxbaigd",
+     "as_printed": "Ankur Parikh"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:013",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Classifying Wikipedia Articles into NE’s Using SVM’s with Threshold Adjustment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:iman-saleh-dblpcixddgeyb",
+     "as_printed": "Iman Saleh"
+    },
+    {
+     "id": "name:kareem-darwish-dblpbdxfjbd",
+     "as_printed": "Kareem Darwish"
+    },
+    {
+     "id": "name:aly-fahmy-dblpdexccad",
+     "as_printed": "Aly Fahmy"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:014",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Assessing the Challenge of Fine-Grained Named Entity Recognition and Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:eva-sourjikova-dblpcbcxicbb",
+     "as_printed": "Eva Sourjikova"
+    },
+    {
+     "id": "name:anette-frank-dblpicxgfhc",
+     "as_printed": "Anette Frank"
+    },
+    {
+     "id": "name:simone-paolo-ponzetto-dblpaexcfdc",
+     "as_printed": "Simone Paolo Ponzetto"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:015",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Using Deep Belief Nets for Chinese Named Entity Categorization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-chen-dblpihxbcfeycc",
+     "as_printed": "Yu Chen"
+    },
+    {
+     "id": "name:you-ouyang-dblpcbcxicjc",
+     "as_printed": "You Ouyang"
+    },
+    {
+     "id": "name:wenjie-li-dblpddxdjjjyc",
+     "as_printed": "Wenjie Li"
+    },
+    {
+     "id": "name:dequan-zheng-dblpijxihg",
+     "as_printed": "Dequan Zheng"
+    },
+    {
+     "id": "name:tiejun-zhao-dblpdfxbhih",
+     "as_printed": "Tiejun Zhao"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:016",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Simplified Feature Set for Arabic Named Entity Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ahmed-abdul-hamid-dblpddxhefi",
+     "as_printed": "Ahmed Abdul-Hamid"
+    },
+    {
+     "id": "name:kareem-darwish-dblpbdxfjbd",
+     "as_printed": "Kareem Darwish"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:017",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Think Globally, Apply Locally: Using Distributional Characteristics for Hindi Named Entity Identification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shalini-gupta-dblpbcxbhdi",
+     "as_printed": "Shalini Gupta"
+    },
+    {
+     "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+     "as_printed": "Pushpak Bhattacharyya"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:018",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Rule-Based Named Entity Recognition in Urdu",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kashif-riaz-dblpegxhabi",
+     "as_printed": "Kashif Riaz"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:019",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "CONE: Metrics for Automatic Evaluation of Named Entity Co-Reference Resolution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bo-lin-dblpjhxddj",
+     "as_printed": "Bo Lin"
+    },
+    {
+     "id": "name:rushin-shah-dblpdjxjabd",
+     "as_printed": "Rushin Shah"
+    },
+    {
+     "id": "name:robert-frederking-dblpaaxeieh",
+     "as_printed": "Robert Frederking"
+    },
+    {
+     "id": "name:anatole-gershman-dblphhxdiic",
+     "as_printed": "Anatole Gershman"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2010:020",
+   "edition": 2,
+   "year": 2010,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "newsnamed2010:021",
+   "edition": 2,
+   "year": 2010,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:000",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Whitepaper of NEWS 2012 Shared Task on Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:ming-liu-dblpcaxcadj",
+     "as_printed": "Ming Liu"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:001",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Report of NEWS 2012 Machine Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:min-zhang-dblpidxfdecyec",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    },
+    {
+     "id": "name:ming-liu-dblpcaxcadj",
+     "as_printed": "Ming Liu"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:002",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Accurate Unsupervised Joint Named-Entity Extraction from Unaligned Parallel Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-munro-dblpggxgdfa",
+     "as_printed": "Robert Munro"
+    },
+    {
+     "id": "name:christopher-d-manning-dblpmxchristopherdmanning",
+     "as_printed": "Christopher D. Manning"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:003",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Latent Semantic Transliteration using Dirichlet Mixture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masato-hagiwara-dblpadxeghj",
+     "as_printed": "Masato Hagiwara"
+    },
+    {
+     "id": "name:satoshi-sekine-dblpbaxbgd",
+     "as_printed": "Satoshi Sekine"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:004",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Automatically generated NE tagged corpora for English and Hungarian",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eszter-simon-dblpaixhfei",
+     "as_printed": "Eszter Simon"
+    },
+    {
+     "id": "name:david-mark-nemeskey-dblpihxiecg",
+     "as_printed": "Dávid Márk Nemeskey"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:005",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Rescoring a Phrase-based Machine Transliteration System with Recurrent Neural Network Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-finch-dblpacxcdfe",
+     "as_printed": "Andrew Finch"
+    },
+    {
+     "id": "name:paul-dixon-dblphixegjj",
+     "as_printed": "Paul Dixon"
+    },
+    {
+     "id": "name:eiichiro-sumita-dblpjfxfegf",
+     "as_printed": "Eiichiro Sumita"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:006",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Syllable-based Machine Transliteration with Extra Phrase Features",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chunyue-zhang-dblpbdgxigfd",
+     "as_printed": "Chunyue Zhang"
+    },
+    {
+     "id": "name:tingting-li-dblpafxcafd",
+     "as_printed": "Tingting Li"
+    },
+    {
+     "id": "name:tiejun-zhao-dblpdfxbhih",
+     "as_printed": "Tiejun Zhao"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:007",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "English-Korean Named Entity Transliteration Using Substring Alignment and Re-ranking Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chun-kai-wu-dblpbdgxdcea",
+     "as_printed": "Chun-Kai Wu"
+    },
+    {
+     "id": "name:yu-chun-wang-dblpcbxcjc",
+     "as_printed": "Yu-Chun Wang"
+    },
+    {
+     "id": "name:richard-tzong-han-tsai-dblptxtzonghantsai",
+     "as_printed": "Richard Tzong-Han Tsai"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:008",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Applying mpaligner to Machine Transliteration with Japanese-Specific Heuristics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yoh-okuno-dblpcafxijjc",
+     "as_printed": "Yoh Okuno"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:009",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Transliteration by Sequence Labeling with Lattice Encodings and Reranking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:waleed-ammar-dblpdixgab",
+     "as_printed": "Waleed Ammar"
+    },
+    {
+     "id": "name:chris-dyer-dblpebxgijf",
+     "as_printed": "Chris Dyer"
+    },
+    {
+     "id": "name:noah-smith-dblpjaxfcae",
+     "as_printed": "Noah Smith"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:010",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Transliteration Experiments on Chinese and Arabic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:grzegorz-kondrak-dblpeaxdhhe",
+     "as_printed": "Grzegorz Kondrak"
+    },
+    {
+     "id": "name:xingkai-li-dblpbfbxeihd",
+     "as_printed": "Xingkai Li"
+    },
+    {
+     "id": "name:mohammad-salameh-dblpjbxjeac",
+     "as_printed": "Mohammad Salameh"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:011",
+   "edition": 3,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Cost-benefit Analysis of Two-Stage Conditional Random Fields based English-to-Chinese Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chan-hung-kuo-dblpghxbafah",
+     "as_printed": "Chan-Hung Kuo"
+    },
+    {
+     "id": "name:shih-hung-liu-dblpfgxbadj",
+     "as_printed": "Shih-Hung Liu"
+    },
+    {
+     "id": "name:mike-tian-jian-jiang-dblpiixbhab",
+     "as_printed": "Mike Tian-Jian Jiang"
+    },
+    {
+     "id": "name:cheng-wei-lee-dblpedxcbbhyb",
+     "as_printed": "Cheng-Wei Lee"
+    },
+    {
+     "id": "name:wen-lian-hsu-dblpbaxehfh",
+     "as_printed": "Wen-Lian Hsu"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2012:012",
+   "edition": 3,
+   "year": 2012,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "newsnamed2012:013",
+   "edition": 3,
+   "year": 2012,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:min-zhang",
+     "as_printed": "Min Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haizhou-li",
+     "as_printed": "Haizhou Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:000",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Whitepaper of NEWS 2015 Shared Task on Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:001",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Report of NEWS 2015 Machine Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyec",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A. Kumaran"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:002",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "How do you spell that? A journey through word representations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:greg-kondrak-dblpcafxijjj",
+     "as_printed": "Greg Kondrak"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:003",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Boosting Named Entity Recognition with Neural Character Embeddings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cicero-dos-santos-dblpbexfchi",
+     "as_printed": "Cícero dos Santos"
+    },
+    {
+     "id": "name:victor-guimaraes-dblpbbxihehyb",
+     "as_printed": "Victor Guimarães"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:004",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Regularity and Flexibility in English-Chinese Name Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oi-yee-kwong-dblpfbxfbj",
+     "as_printed": "Oi Yee Kwong"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:005",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "HAREM and Klue: how to put two tagsets for named entities annotation together",
+   "session": "",
+   "people": [
+    {
+     "id": "name:livy-real-dblpbeaxhdcc",
+     "as_printed": "Livy Real"
+    },
+    {
+     "id": "name:alexandre-rademaker-dblpfjxcehj",
+     "as_printed": "Alexandre Rademaker"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:006",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Semi-supervised Learning for Vietnamese Named Entity Recognition using Online Conditional Random Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:quang-hong-pham-dblpcafxjadb",
+     "as_printed": "Quang Hong Pham"
+    },
+    {
+     "id": "name:minh-le-nguyen-dblpnxminhlenguyen",
+     "as_printed": "Minh-Le Nguyen"
+    },
+    {
+     "id": "name:binh-thanh-nguyen-dblpagxcfef",
+     "as_printed": "Binh Thanh Nguyen"
+    },
+    {
+     "id": "name:nguyen-viet-cuong-dblpdgxjbcf",
+     "as_printed": "Nguyen Viet Cuong"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:007",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Boosting English-Chinese Machine Transliteration via High Quality Alignment and Multilingual Resources",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yan-shao-dblphaxiehg",
+     "as_printed": "Yan Shao"
+    },
+    {
+     "id": "name:jorg-tiedemann-dblpbfxgha",
+     "as_printed": "Jörg Tiedemann"
+    },
+    {
+     "id": "name:joakim-nivre-dblpnxjoakimnivre",
+     "as_printed": "Joakim Nivre"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:008",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Neural Network Transduction Models in Transliteration Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-finch-dblpacxcdfe",
+     "as_printed": "Andrew Finch"
+    },
+    {
+     "id": "name:lemao-liu-dblpebxbaiih",
+     "as_printed": "Lemao Liu"
+    },
+    {
+     "id": "name:xiaolin-wang-dblpcjxecebyc",
+     "as_printed": "Xiaolin Wang"
+    },
+    {
+     "id": "name:eiichiro-sumita-dblpjfxfegf",
+     "as_printed": "Eiichiro Sumita"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:009",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Hybrid Transliteration Model for Chinese/English Named Entities —BJTU-NLP Report for the 5th Named Entities Workshop",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dandan-wang-dblpdbxdgic",
+     "as_printed": "Dandan Wang"
+    },
+    {
+     "id": "name:xiaohui-yang-dblpfexbaja",
+     "as_printed": "Xiaohui Yang"
+    },
+    {
+     "id": "name:jinan-xu-dblpghxdbce",
+     "as_printed": "Jinan Xu"
+    },
+    {
+     "id": "name:yufeng-chen-dblpgexfhbfyf",
+     "as_printed": "Yufeng Chen"
+    },
+    {
+     "id": "name:nan-wang-dblpiexige",
+     "as_printed": "Nan Wang"
+    },
+    {
+     "id": "name:bojia-liu-dblpcafxjada",
+     "as_printed": "Bojia Liu"
+    },
+    {
+     "id": "name:jian-yang-dblpbibxcife",
+     "as_printed": "Jian Yang"
+    },
+    {
+     "id": "name:yujie-zhang-dblpddxbgif",
+     "as_printed": "Yujie Zhang"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:010",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Multiple System Combination for Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:garrett-nicolai-dblpfbxfegb",
+     "as_printed": "Garrett Nicolai"
+    },
+    {
+     "id": "name:bradley-hauer-dblpbchxgjgh",
+     "as_printed": "Bradley Hauer"
+    },
+    {
+     "id": "name:mohammad-salameh-dblpjbxjeac",
+     "as_printed": "Mohammad Salameh"
+    },
+    {
+     "id": "name:adam-st-arnaud-dblpbdjxjbdb",
+     "as_printed": "Adam St Arnaud"
+    },
+    {
+     "id": "name:ying-xu-dblpbibxcgbjyd",
+     "as_printed": "Ying Xu"
+    },
+    {
+     "id": "name:lei-yao-dblpjaxdfhc",
+     "as_printed": "Lei Yao"
+    },
+    {
+     "id": "name:grzegorz-kondrak-dblpeaxdhhe",
+     "as_printed": "Grzegorz Kondrak"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:011",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Data representation methods and use of mined corpora for Indian language transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anoop-kunchukuttan-dblpbcgxigdb",
+     "as_printed": "Anoop Kunchukuttan"
+    },
+    {
+     "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+     "as_printed": "Pushpak Bhattacharyya"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:012",
+   "edition": 4,
+   "year": 2015,
+   "kind": "paper",
+   "title": "NCU IISR English-Korean and English-Chinese Named Entity Transliteration Using Different Grapheme Segmentation Approaches",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-chun-wang-dblpcbxcjc",
+     "as_printed": "Yu-Chun Wang"
+    },
+    {
+     "id": "name:chun-kai-wu-dblpbdgxdcea",
+     "as_printed": "Chun-Kai Wu"
+    },
+    {
+     "id": "name:richard-tzong-han-tsai-dblptxtzonghantsai",
+     "as_printed": "Richard Tzong-Han Tsai"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2015:013",
+   "edition": 4,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "newsnamed2015:014",
+   "edition": 4,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:min-zhang",
+     "as_printed": "Min Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:000",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Leveraging Entity Linking and Related Language Projection to Improve Name Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ying-lin-dblpcexddjc",
+     "as_printed": "Ying Lin"
+    },
+    {
+     "id": "name:xiaoman-pan-dblpbeixjcba",
+     "as_printed": "Xiaoman Pan"
+    },
+    {
+     "id": "name:aliya-deri-dblpbgfxahfe",
+     "as_printed": "Aliya Deri"
+    },
+    {
+     "id": "name:heng-ji-dblpgbxceaiyb",
+     "as_printed": "Heng Ji"
+    },
+    {
+     "id": "name:kevin-knight-dblphhxbgba",
+     "as_printed": "Kevin Knight"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:001",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Multi-source named entity typing for social media",
+   "session": "",
+   "people": [
+    {
+     "id": "name:reuth-vexler-dblpcafxjafe",
+     "as_printed": "Reuth Vexler"
+    },
+    {
+     "id": "name:einat-minkov-dblpcfxffj",
+     "as_printed": "Einat Minkov"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:002",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Evaluating and Combining Name Entity Recognition Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ridong-jiang-dblpegxfacg",
+     "as_printed": "Ridong Jiang"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:003",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "German NER with a Multilingual Rule Based Information Extraction System: Analysis and Issues",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anna-druzhkina-dblpcafxijgh",
+     "as_printed": "Anna Druzhkina"
+    },
+    {
+     "id": "name:alexey-leontyev-dblpcafxijii",
+     "as_printed": "Alexey Leontyev"
+    },
+    {
+     "id": "name:maria-stepanova-dblpcixfgfj",
+     "as_printed": "Maria Stepanova"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:004",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Spanish NER with Word Representations and Conditional Random Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jenny-linet-copara-zea",
+     "as_printed": "Jenny Linet Copara Zea"
+    },
+    {
+     "id": "name:jose-eduardo-ochoa-luna-dblpfdxghgd",
+     "as_printed": "Jose Eduardo Ochoa Luna"
+    },
+    {
+     "id": "name:camilo-thorne-dblpegxeaeg",
+     "as_printed": "Camilo Thorne"
+    },
+    {
+     "id": "name:goran-glavas-dblpfaxbbafj",
+     "as_printed": "Goran Glavaš"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:005",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Constructing a Japanese Basic Named Entity Corpus of Various Genres",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tomoya-iwakura-dblpabxdf",
+     "as_printed": "Tomoya Iwakura"
+    },
+    {
+     "id": "name:kanako-komiya-dblpjcxdjad",
+     "as_printed": "Kanako Komiya"
+    },
+    {
+     "id": "name:ryuichi-tachibana-dblpbehxhecg",
+     "as_printed": "Ryuichi Tachibana"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:006",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Linguistic Issues in the Machine Transliteration of Chinese, Japanese and Arabic Names",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jack-halpern-dblphxjackhalpern",
+     "as_printed": "Jack Halpern"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:007",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Whitepaper of NEWS 2016 Shared Task on Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael Banchs"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:008",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Report of NEWS 2016 Machine Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael Banchs"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyec",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A. Kumaran"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:009",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Applying Neural Networks to English-Chinese Named Entity Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yan-shao-dblphaxiehg",
+     "as_printed": "Yan Shao"
+    },
+    {
+     "id": "name:joakim-nivre-dblpnxjoakimnivre",
+     "as_printed": "Joakim Nivre"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:010",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Target-Bidirectional Neural Models for Machine Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-finch-dblpacxcdfe",
+     "as_printed": "Andrew Finch"
+    },
+    {
+     "id": "name:lemao-liu-dblpebxbaiih",
+     "as_printed": "Lemao Liu"
+    },
+    {
+     "id": "name:xiaolin-wang-dblpcjxecebyc",
+     "as_printed": "Xiaolin Wang"
+    },
+    {
+     "id": "name:eiichiro-sumita-dblpjfxfegf",
+     "as_printed": "Eiichiro Sumita"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:011",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Regulating Orthography-Phonology Relationship for English to Thai Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:binh-minh-nguyen-dblpdixbacce",
+     "as_printed": "Binh Minh Nguyen"
+    },
+    {
+     "id": "name:gia-h-ngo-dblpbeixjgji",
+     "as_printed": "Hoang Gia Ngo"
+    },
+    {
+     "id": "name:nancy-chen-dblpiexihgb",
+     "as_printed": "Nancy F. Chen"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:012",
+   "edition": 5,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Moses-based official baseline for NEWS 2016",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marta-r-costa-jussa-dblpbhxcbid",
+     "as_printed": "Marta R. Costa-jussà"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2016:013",
+   "edition": 5,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "newsnamed2016:014",
+   "edition": 5,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:min-zhang",
+     "as_printed": "Min Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li",
+     "role": "organizer"
+    },
+    {
+     "id": "name:a-kumaran-dblpcbxfiib",
+     "as_printed": "A Kumaran",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:000",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Automatic Extraction of Entities and Relation from Legal Documents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:judith-jeyafreeda-andrew-dblpccdxaaga",
+     "as_printed": "Judith Jeyafreeda Andrew"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:001",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Connecting Distant Entities with Induction through Conditional Random Fields for Named Entity Recognition: Precursor-Induced CRF",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wangjin-lee-dblpccaxebjh",
+     "as_printed": "Wangjin Lee"
+    },
+    {
+     "id": "name:jinwook-choi-dblpfgxbace",
+     "as_printed": "Jinwook Choi"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:002",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Sequence Learning Method for Domain-Specific Entity Linking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emrah-inan-dblpbdfxbead",
+     "as_printed": "Emrah Inan"
+    },
+    {
+     "id": "name:oguz-dikenelli-dblpgixggbd",
+     "as_printed": "Oguz Dikenelli"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:003",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Attention-based Semantic Priming for Slot-filling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jiewen-wu-dblpjixibj",
+     "as_printed": "Jiewen Wu"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs"
+    },
+    {
+     "id": "name:luis-fernando-d-haro-dblpfhxbebj",
+     "as_printed": "Luis Fernando D’Haro"
+    },
+    {
+     "id": "name:pavitra-krishnaswamy-dblpbhxbajji",
+     "as_printed": "Pavitra Krishnaswamy"
+    },
+    {
+     "id": "name:nancy-chen-dblpiexihgb",
+     "as_printed": "Nancy Chen"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:004",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Named Entity Recognition for Hindi-English Code-Mixed Social Media Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vinay-singh-dblpdixefad",
+     "as_printed": "Vinay Singh"
+    },
+    {
+     "id": "name:deepanshu-vijay-dblpccaxccgi",
+     "as_printed": "Deepanshu Vijay"
+    },
+    {
+     "id": "name:syed-sarfaraz-akhtar-dblpcafxhhhe",
+     "as_printed": "Syed Sarfaraz Akhtar"
+    },
+    {
+     "id": "name:manish-shrivastava-dblpgfxdiib",
+     "as_printed": "Manish Shrivastava"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:005",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Forms of Anaphoric Reference to Organisational Named Entities: Hoping to widen appeal, they diversified",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-hardmeier-dblpbjxbbeda",
+     "as_printed": "Christian Hardmeier"
+    },
+    {
+     "id": "name:luca-bevacqua-dblpccdxaagh",
+     "as_printed": "Luca Bevacqua"
+    },
+    {
+     "id": "name:sharid-loaiciga-dblpadxbbecg",
+     "as_printed": "Sharid Loáiciga"
+    },
+    {
+     "id": "name:hannah-rohde-dblpbeixeehf",
+     "as_printed": "Hannah Rohde"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:006",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Named-Entity Tagging and Domain adaptation for Better Customized Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhongwei-li-dblphaxdbd",
+     "as_printed": "Zhongwei Li"
+    },
+    {
+     "id": "name:xuancong-wang-dblpbcaxebdd",
+     "as_printed": "Xuancong Wang"
+    },
+    {
+     "id": "name:ai-ti-aw-dblpeaxdfh",
+     "as_printed": "Ai Ti Aw"
+    },
+    {
+     "id": "name:eng-siong-chng-dblpcxchngengsiong",
+     "as_printed": "Eng Siong Chng"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:007",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "NEWS 2018 Whitepaper",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nancy-chen-dblpiexihgb",
+     "as_printed": "Nancy Chen"
+    },
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyf",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:008",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Report of NEWS 2018 Named Entity Transliteration Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nancy-chen-dblpiexihgb",
+     "as_printed": "Nancy Chen"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs"
+    },
+    {
+     "id": "name:min-zhang-dblpidxfdecyec",
+     "as_printed": "Min Zhang"
+    },
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:009",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Statistical Machine Transliteration Baselines for NEWS 2018",
+   "session": "",
+   "people": [
+    {
+     "id": "name:snigdha-singhania-dblpccdxaagb",
+     "as_printed": "Snigdha Singhania"
+    },
+    {
+     "id": "name:minh-nguyen-dblpidxciddyc",
+     "as_printed": "Minh Nguyen"
+    },
+    {
+     "id": "name:gia-h-ngo-dblpbeixjgji",
+     "as_printed": "Gia H. Ngo"
+    },
+    {
+     "id": "name:nancy-chen-dblpiexihgb",
+     "as_printed": "Nancy Chen"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:010",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Deep Learning Based Approach to Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:soumyadeep-kundu-dblpccdxaage",
+     "as_printed": "Soumyadeep Kundu"
+    },
+    {
+     "id": "name:sayantan-paul-dblpccdxaafj",
+     "as_printed": "Sayantan Paul"
+    },
+    {
+     "id": "name:santanu-pal-dblpfaxiecg",
+     "as_printed": "Santanu Pal"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:011",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Comparison of Assorted Models for Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saeed-najafi-dblpcaexbbeh",
+     "as_printed": "Saeed Najafi"
+    },
+    {
+     "id": "name:bradley-hauer-dblpbchxgjgh",
+     "as_printed": "Bradley Hauer"
+    },
+    {
+     "id": "name:rashed-rubby-riyadh-dblpccdxaagd",
+     "as_printed": "Rashed Rubby Riyadh"
+    },
+    {
+     "id": "name:leyuan-yu-dblpccdxaagf",
+     "as_printed": "Leyuan Yu"
+    },
+    {
+     "id": "name:grzegorz-kondrak-dblpeaxdhhe",
+     "as_printed": "Grzegorz Kondrak"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:012",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Neural Machine Translation Techniques for Named Entity Transliteration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roman-grundkiewicz-dblpbddxbccf",
+     "as_printed": "Roman Grundkiewicz"
+    },
+    {
+     "id": "name:kenneth-heafield-dblpibxdfea",
+     "as_printed": "Kenneth Heafield"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:013",
+   "edition": 6,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Low-Resource Machine Transliteration Using Recurrent Neural Networks of Asian Languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ngoc-tan-le-dblpcagxbfbh",
+     "as_printed": "Ngoc Tan Le"
+    },
+    {
+     "id": "name:fatiha-sadat-dblpbfxbfgc",
+     "as_printed": "Fatiha Sadat"
+    }
+   ]
+  },
+  {
+   "id": "newsnamed2018:014",
+   "edition": 6,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "newsnamed2018:015",
+   "edition": 6,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:nancy-chen-dblpiexihgb",
+     "as_printed": "Nancy Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rafael-e-banchs-dblpdaxcfaa",
+     "as_printed": "Rafael E. Banchs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiangyu-duan-dblpajxfebc",
+     "as_printed": "Xiangyu Duan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:min-zhang",
+     "as_printed": "Min Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haizhou-li-dblpdgxebbi",
+     "as_printed": "Haizhou Li",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

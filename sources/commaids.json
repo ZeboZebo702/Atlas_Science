@@ -1,0 +1,579 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "commaids",
+  "short": "Communication Aids",
+  "name": "Workshop on Natural Language Processing for Communication Aids",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/commaids/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1997,
+   "dates": "July 7-12, 1997",
+   "place": "Madrid, Spain",
+   "web": "https://aclanthology.org/volumes/W97-05/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:kathleen-f-mccoy-dblpbebxdjcg",
+   "name": "Kathleen F. McCoy",
+   "aliases": [],
+   "dblp": [
+    "141/3926"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ann-a-copestake-dblphdxfiab",
+   "name": "Ann A. Copestake",
+   "aliases": [
+    "Ann Copestake"
+   ],
+   "dblp": [
+    "73/5801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sira-e-palazuelos-cagigas-dblpgbxchei",
+   "name": "Sira E. Palazuelos-Cagigas",
+   "aliases": [
+    "Sira Palazuelos-Cagigas"
+   ],
+   "dblp": [
+    "61/2748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-langer-dblphhxeabc",
+   "name": "Stefan Langer",
+   "aliases": [],
+   "dblp": [
+    "77/4012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alice-carlberger-dblpgdxjdbf",
+   "name": "Alice Carlberger",
+   "aliases": [],
+   "dblp": [
+    "63/9315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eiji-sawamura-dblpcexfagc",
+   "name": "Eiji Sawamura",
+   "aliases": [],
+   "dblp": [
+    "24/5062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elisabeth-godbert-dblpcjbxggai",
+   "name": "Elisabeth Godbert",
+   "aliases": [],
+   "dblp": [
+    "291/6608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johan-carlberger-dblpjgxfdbb",
+   "name": "Johan Carlberger",
+   "aliases": [],
+   "dblp": [
+    "96/5311"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-todman-dblpbhxefaf",
+   "name": "John Todman",
+   "aliases": [],
+   "dblp": [
+    "17/4505"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julio-g-abascal-dblpaxjulioabascal",
+   "name": "Julio G. Abascal",
+   "aliases": [],
+   "dblp": [
+    "a/JulioAbascal"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katsuhiko-shirai-dblpdjxiii",
+   "name": "Katsuhiko Shirai",
+   "aliases": [],
+   "dblp": [
+    "39/888"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leona-elder-dblpfixejcc",
+   "name": "Leona Elder",
+   "aliases": [],
+   "dblp": [
+    "58/4922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lisa-n-masterman-dblpfexcdfa",
+   "name": "Lisa N. Masterman",
+   "aliases": [],
+   "dblp": [
+    "54/2350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-sharon-hunnicutt",
+   "name": "M. Sharon Hunnicutt",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marianne-hickey-dblpihxghie",
+   "name": "Marianne Hickey",
+   "aliases": [],
+   "dblp": [
+    "87/6784"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:monique-rolbert-dblphfxfegi",
+   "name": "Monique Rolbert",
+   "aliases": [],
+   "dblp": [
+    "75/5468"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nestor-garay-vitoria-dblpgxnestorgarayvitoria",
+   "name": "Nestor Garay-Vitoria",
+   "aliases": [],
+   "dblp": [
+    "g/NestorGarayVitoria"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:norman-alm-dblpcjxbgd",
+   "name": "Norman Alm",
+   "aliases": [],
+   "dblp": [
+    "29/163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pascal-mouret-dblpchxcggf",
+   "name": "Pascal Mouret",
+   "aliases": [],
+   "dblp": [
+    "27/2665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:portia-file",
+   "name": "Portia File",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-pasero-dblpfixgghb",
+   "name": "Robert Pasero",
+   "aliases": [],
+   "dblp": [
+    "58/6671"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santiago-aguilera-navarro-dblpgixjdaj",
+   "name": "Santiago Aguilera Navarro",
+   "aliases": [],
+   "dblp": [
+    "68/9309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takahiro-wakao-dblpchxgifc",
+   "name": "Takahiro Wakao",
+   "aliases": [],
+   "dblp": [
+    "27/6852"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terumasa-ehara-dblpaixbggf",
+   "name": "Terumasa Ehara",
+   "aliases": [],
+   "dblp": [
+    "08/1665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tina-magnuson",
+   "name": "Tina Magnuson",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshiharu-abe-dblpgcxjdaj",
+   "name": "Yoshiharu Abe",
+   "aliases": [],
+   "dblp": [
+    "62/9309"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "commaids1997:000",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Pragmatics and AAC approaches to conversational goals",
+   "session": "",
+   "people": [
+    {
+     "id": "name:john-todman-dblpbhxefaf",
+     "as_printed": "John Todman"
+    },
+    {
+     "id": "name:norman-alm-dblpcjxbgd",
+     "as_printed": "Norman Alm"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:001",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Automatic Message Indexing and Full Text Retrieval for a Communication Aid",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-langer-dblphhxeabc",
+     "as_printed": "Stefan Langer"
+    },
+    {
+     "id": "name:marianne-hickey-dblpihxghie",
+     "as_printed": "Marianne Hickey"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:002",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Simple NLP Techniques for Expanding Telegraphic Sentences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kathleen-f-mccoy-dblpbebxdjcg",
+     "as_printed": "Kathleen F. McCoy"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:003",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Profet, A New Generation of Word Prediction: An Evaluation Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alice-carlberger-dblpgdxjdbf",
+     "as_printed": "Alice Carlberger"
+    },
+    {
+     "id": "name:johan-carlberger-dblpjgxfdbb",
+     "as_printed": "Johan Carlberger"
+    },
+    {
+     "id": "name:tina-magnuson",
+     "as_printed": "Tina Magnuson"
+    },
+    {
+     "id": "name:m-sharon-hunnicutt",
+     "as_printed": "M. Sharon Hunnicutt"
+    },
+    {
+     "id": "name:sira-e-palazuelos-cagigas-dblpgbxchei",
+     "as_printed": "Sira E. Palazuelos-Cagigas"
+    },
+    {
+     "id": "name:santiago-aguilera-navarro-dblpgixjdaj",
+     "as_printed": "Santiago Aguilera Navarro"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:004",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Word Prediction for Inflected Languages. Application to Basque Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nestor-garay-vitoria-dblpgxnestorgarayvitoria",
+     "as_printed": "Nestor Garay-Vitoria"
+    },
+    {
+     "id": "name:julio-g-abascal-dblpaxjulioabascal",
+     "as_printed": "Julio G. Abascal"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:005",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Augmented and alternative NLP techniques for augmentative and alternative communication",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ann-a-copestake-dblphdxfiab",
+     "as_printed": "Ann Copestake"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:006",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Using NLP in the design of a conversation aid for non-speaking children",
+   "session": "",
+   "people": [
+    {
+     "id": "name:portia-file",
+     "as_printed": "Portia File"
+    },
+    {
+     "id": "name:leona-elder-dblpfixejcc",
+     "as_printed": "Leona Elder"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:007",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "A Tutor for Teaching English as a Second Language for Deaf Users of American Sign Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kathleen-f-mccoy-dblpbebxdjcg",
+     "as_printed": "Kathleen F. McCoy"
+    },
+    {
+     "id": "name:lisa-n-masterman-dblpfexcdfa",
+     "as_printed": "Lisa N. Masterman"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:008",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Application of NLP technologyto production of closed-caption TV. programs in Japanese for the hearing impaired",
+   "session": "",
+   "people": [
+    {
+     "id": "name:takahiro-wakao-dblpchxgifc",
+     "as_printed": "Takahiro Wakao"
+    },
+    {
+     "id": "name:terumasa-ehara-dblpaixbggf",
+     "as_printed": "Terumasa Ehara"
+    },
+    {
+     "id": "name:eiji-sawamura-dblpcexfagc",
+     "as_printed": "Eiji Sawamura"
+    },
+    {
+     "id": "name:yoshiharu-abe-dblpgcxjdaj",
+     "as_printed": "Yoshiharu Abe"
+    },
+    {
+     "id": "name:katsuhiko-shirai-dblpdjxiii",
+     "as_printed": "Katsuhiko Shirai"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:009",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "A software for language education and rehabilitation of autistic-like children",
+   "session": "",
+   "people": [
+    {
+     "id": "name:elisabeth-godbert-dblpcjbxggai",
+     "as_printed": "Elisabeth Godbert"
+    },
+    {
+     "id": "name:pascal-mouret-dblpchxcggf",
+     "as_printed": "Pascal Mouret"
+    },
+    {
+     "id": "name:robert-pasero-dblpfixgghb",
+     "as_printed": "Robert Pasero"
+    },
+    {
+     "id": "name:monique-rolbert-dblphfxfegi",
+     "as_printed": "Monique Rolbert"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:010",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "commaids1997:011",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ann-a-copestake-dblphdxfiab",
+     "as_printed": "Ann A. Copestake",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-langer-dblphhxeabc",
+     "as_printed": "Stefan Langer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sira-e-palazuelos-cagigas-dblpgbxchei",
+     "as_printed": "Sira Palazuelos-Cagigas",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

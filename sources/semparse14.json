@@ -1,0 +1,929 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "semparse14",
+  "short": "Semantic Parsing",
+  "name": "Workshop on Semantic Parsing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/semparse14/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "June 22-27, 2014",
+   "place": "Baltimore, MD, USA",
+   "web": "https://aclanthology.org/volumes/W14-24/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jonathan-berant-dblpdbxibhi",
+   "name": "Jonathan Berant",
+   "aliases": [],
+   "dblp": [
+    "31/8178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-symeonidis-dblpabxcihc",
+   "name": "Andreas Symeonidis",
+   "aliases": [],
+   "dblp": [
+    "01/2872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angel-chang-dblpegxbaeij",
+   "name": "Angel Chang",
+   "aliases": [],
+   "dblp": [
+    "46/10489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-van-durme-dblpagxehhf",
+   "name": "Benjamin Van Durme",
+   "aliases": [],
+   "dblp": [
+    "06/4775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-manning-dblpmxchristopherdmanning",
+   "name": "Christopher Manning",
+   "aliases": [],
+   "dblp": [
+    "m/ChristopherDManning"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:earl-wagner-dblphhxdggj",
+   "name": "Earl Wagner",
+   "aliases": [],
+   "dblp": [
+    "77/3669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edward-grefenstette-dblpijxjafi",
+   "name": "Edward Grefenstette",
+   "aliases": [],
+   "dblp": [
+    "89/9058"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ellen-k-dodge-dblpbdixcegd",
+   "name": "Ellen K. Dodge",
+   "aliases": [],
+   "dblp": [
+    "138/2463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ewan-klein-dblpjexfhjg",
+   "name": "Ewan Klein",
+   "aliases": [],
+   "dblp": [
+    "94/5796"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-stanovsky-dblpbggxbhea",
+   "name": "Gabriel Stanovsky",
+   "aliases": [],
+   "dblp": [
+    "166/1740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ido-dagan-dblpjfxcie",
+   "name": "Ido Dagan",
+   "aliases": [],
+   "dblp": [
+    "95/284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:islam-beltagy-dblpcbxbacdi",
+   "name": "Islam Beltagy",
+   "aliases": [],
+   "dblp": [
+    "21/10238"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-allen-dblpaxjfallen",
+   "name": "James Allen",
+   "aliases": [],
+   "dblp": [
+    "a/JFAllen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-white-dblpjcxcgbc",
+   "name": "James White",
+   "aliases": [],
+   "dblp": [
+    "92/2612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jessica-ficler-dblpbedxdffj",
+   "name": "Jessica Ficler",
+   "aliases": [],
+   "dblp": [
+    "143/3559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-malmaud-dblpbcjxbfia",
+   "name": "Jonathan Malmaud",
+   "aliases": [],
+   "dblp": [
+    "129/1580"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-moritz-hermann-dblpbchxacci",
+   "name": "Karl Moritz Hermann",
+   "aliases": [],
+   "dblp": [
+    "127/0228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katrin-erk-dblpcdxffg",
+   "name": "Katrin Erk",
+   "aliases": [],
+   "dblp": [
+    "23/556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-murphy",
+   "name": "Kevin Murphy",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lenhart-schubert-dblpsxlenhartkschubert",
+   "name": "Lenhart Schubert",
+   "aliases": [],
+   "dblp": [
+    "s/LenhartKSchubert"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manolis-savva-dblpcbxjjce",
+   "name": "Manolis Savva",
+   "aliases": [],
+   "dblp": [
+    "21/9924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-steedman-dblpsxmarksteedman",
+   "name": "Mark Steedman",
+   "aliases": [],
+   "dblp": [
+    "s/MarkSteedman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matko-bosnjak-dblpdjxbaich",
+   "name": "Matko Bosnjak",
+   "aliases": [],
+   "dblp": [
+    "39/10827"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-roth",
+   "name": "Michael Roth",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mike-lewis-dblpbjxgcbe",
+   "name": "Mike Lewis",
+   "aliases": [],
+   "dblp": [
+    "19/6214"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:miriam-r-l-petruck-dblpabxjif",
+   "name": "Miriam R. L. Petruck",
+   "aliases": [],
+   "dblp": [
+    "01/985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-chang-dblphhxjb",
+   "name": "Nancy Chang",
+   "aliases": [],
+   "dblp": [
+    "77/91"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nando-de-freitas-dblpecxgdb",
+   "name": "Nando de Freitas",
+   "aliases": [],
+   "dblp": [
+    "42/631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalie-schluter-dblpbbxedhf",
+   "name": "Natalie Schluter",
+   "aliases": [],
+   "dblp": [
+    "11/4375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:phil-blunsom-dblpjgxehaf",
+   "name": "Phil Blunsom",
+   "aliases": [],
+   "dblp": [
+    "96/4705"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ran-tian-dblpedxfiec",
+   "name": "Ran Tian",
+   "aliases": [],
+   "dblp": [
+    "43/5842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-mooney-dblpmxraymondjmooney",
+   "name": "Raymond Mooney",
+   "aliases": [],
+   "dblp": [
+    "m/RaymondJMooney"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sameer-singh-dblpbdxdfgiyb",
+   "name": "Sameer Singh",
+   "aliases": [],
+   "dblp": [
+    "13/3568-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-beschke-dblpbeixccgi",
+   "name": "Sebastian Beschke",
+   "aliases": [],
+   "dblp": [
+    "148/2268"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-riedel-dblpbixddeiyb",
+   "name": "Sebastian Riedel",
+   "aliases": [],
+   "dblp": [
+    "18/3348-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:takuya-matsuzaki-dblpdgxbgcb",
+   "name": "Takuya Matsuzaki",
+   "aliases": [],
+   "dblp": [
+    "36/1621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:themistoklis-diamantopoulos-dblpbdexheic",
+   "name": "Themistoklis Diamantopoulos",
+   "aliases": [],
+   "dblp": [
+    "134/7482"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-rocktaschel-dblpedxbbfdh",
+   "name": "Tim Rocktäschel",
+   "aliases": [],
+   "dblp": [
+    "43/11537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfgang-menzel-dblpmxwolfgangmenzel",
+   "name": "Wolfgang Menzel",
+   "aliases": [],
+   "dblp": [
+    "m/WolfgangMenzel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuchen-yao-dblpebxibfg",
+   "name": "Xuchen Yao",
+   "aliases": [],
+   "dblp": [
+    "41/8156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yang-liu-dblpfbxdhbayf",
+   "name": "Yang Liu",
+   "aliases": [],
+   "dblp": [
+    "51/3710-5"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoav-goldberg-dblpgixfcjg",
+   "name": "Yoav Goldberg",
+   "aliases": [],
+   "dblp": [
+    "68/5296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yusuke-miyao-dblpdexegh",
+   "name": "Yusuke Miyao",
+   "aliases": [],
+   "dblp": [
+    "34/467"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tom-kwiatkowski-dblpddxjabc",
+   "name": "Tom Kwiatkowski",
+   "aliases": [],
+   "dblp": [
+    "33/9012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoav-artzi-dblpdcxbaeij",
+   "name": "Yoav Artzi",
+   "aliases": [],
+   "dblp": [
+    "32/10489"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "semparse142014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Learning a Lexicon for Broad-coverage Semantic Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:james-allen-dblpaxjfallen",
+     "as_printed": "James Allen"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Semantic Parsing using Distributional Semantics and Probabilistic Logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:islam-beltagy-dblpcbxbacdi",
+     "as_printed": "Islam Beltagy"
+    },
+    {
+     "id": "name:katrin-erk-dblpcdxffg",
+     "as_printed": "Katrin Erk"
+    },
+    {
+     "id": "name:raymond-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond Mooney"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:002",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Large-scale CCG Induction from the Groningen Meaning Bank",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastian-beschke-dblpbeixccgi",
+     "as_printed": "Sebastian Beschke"
+    },
+    {
+     "id": "name:yang-liu-dblpfbxdhbayf",
+     "as_printed": "Yang Liu"
+    },
+    {
+     "id": "name:wolfgang-menzel-dblpmxwolfgangmenzel",
+     "as_printed": "Wolfgang Menzel"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:003",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Semantic Parsing for Text to 3D Scene Generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:angel-chang-dblpegxbaeij",
+     "as_printed": "Angel Chang"
+    },
+    {
+     "id": "name:manolis-savva-dblpcbxjjce",
+     "as_printed": "Manolis Savva"
+    },
+    {
+     "id": "name:christopher-manning-dblpmxchristopherdmanning",
+     "as_printed": "Christopher Manning"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:004",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Deep Architecture for Semantic Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:edward-grefenstette-dblpijxjafi",
+     "as_printed": "Edward Grefenstette"
+    },
+    {
+     "id": "name:phil-blunsom-dblpjgxehaf",
+     "as_printed": "Phil Blunsom"
+    },
+    {
+     "id": "name:nando-de-freitas-dblpecxgdb",
+     "as_printed": "Nando de Freitas"
+    },
+    {
+     "id": "name:karl-moritz-hermann-dblpbchxacci",
+     "as_printed": "Karl Moritz Hermann"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:005",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Combining Formal and Distributional Models of Temporal and Intensional Semantics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mike-lewis-dblpbjxgcbe",
+     "as_printed": "Mike Lewis"
+    },
+    {
+     "id": "name:mark-steedman-dblpsxmarksteedman",
+     "as_printed": "Mark Steedman"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:006",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Cooking with Semantics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonathan-malmaud-dblpbcjxbfia",
+     "as_printed": "Jonathan Malmaud"
+    },
+    {
+     "id": "name:earl-wagner-dblphhxdggj",
+     "as_printed": "Earl Wagner"
+    },
+    {
+     "id": "name:nancy-chang-dblphhxjb",
+     "as_printed": "Nancy Chang"
+    },
+    {
+     "id": "name:kevin-murphy",
+     "as_printed": "Kevin Murphy"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:007",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Representing Caused Motion in Embodied Construction Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ellen-k-dodge-dblpbdixcegd",
+     "as_printed": "Ellen K. Dodge"
+    },
+    {
+     "id": "name:miriam-r-l-petruck-dblpabxjif",
+     "as_printed": "Miriam R. L. Petruck"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:008",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Low-Dimensional Embeddings of Logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tim-rocktaschel-dblpedxbbfdh",
+     "as_printed": "Tim Rocktäschel"
+    },
+    {
+     "id": "name:matko-bosnjak-dblpdjxbaich",
+     "as_printed": "Matko Bosnjak"
+    },
+    {
+     "id": "name:sameer-singh-dblpbdxdfgiyb",
+     "as_printed": "Sameer Singh"
+    },
+    {
+     "id": "name:sebastian-riedel-dblpbixddeiyb",
+     "as_printed": "Sebastian Riedel"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:009",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Software Requirements: A new Domain for Semantic Parsers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-roth",
+     "as_printed": "Michael Roth"
+    },
+    {
+     "id": "name:themistoklis-diamantopoulos-dblpbdexheic",
+     "as_printed": "Themistoklis Diamantopoulos"
+    },
+    {
+     "id": "name:ewan-klein-dblpjexfhjg",
+     "as_printed": "Ewan Klein"
+    },
+    {
+     "id": "name:andreas-symeonidis-dblpabxcihc",
+     "as_printed": "Andreas Symeonidis"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:010",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "From Treebank Parses to Episodic Logic and Commonsense Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lenhart-schubert-dblpsxlenhartkschubert",
+     "as_printed": "Lenhart Schubert"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:011",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "On maximum spanning DAG algorithms for semantic DAG parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:natalie-schluter-dblpbbxedhf",
+     "as_printed": "Natalie Schluter"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:012",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Intermediary Semantic Representation through Proposition Structures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriel-stanovsky-dblpbggxbhea",
+     "as_printed": "Gabriel Stanovsky"
+    },
+    {
+     "id": "name:jessica-ficler-dblpbedxdffj",
+     "as_printed": "Jessica Ficler"
+    },
+    {
+     "id": "name:ido-dagan-dblpjfxcie",
+     "as_printed": "Ido Dagan"
+    },
+    {
+     "id": "name:yoav-goldberg-dblpgixfcjg",
+     "as_printed": "Yoav Goldberg"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:013",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Efficient Logical Inference for Semantic Processing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ran-tian-dblpedxfiec",
+     "as_printed": "Ran Tian"
+    },
+    {
+     "id": "name:yusuke-miyao-dblpdexegh",
+     "as_printed": "Yusuke Miyao"
+    },
+    {
+     "id": "name:takuya-matsuzaki-dblpdgxbgcb",
+     "as_printed": "Takuya Matsuzaki"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:014",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Towards README-EVAL : Interpreting README File Instructions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:james-white-dblpjcxcgbc",
+     "as_printed": "James White"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:015",
+   "edition": 1,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Freebase QA: Information Extraction or Semantic Parsing?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xuchen-yao-dblpebxibfg",
+     "as_printed": "Xuchen Yao"
+    },
+    {
+     "id": "name:jonathan-berant-dblpdbxibhi",
+     "as_printed": "Jonathan Berant"
+    },
+    {
+     "id": "name:benjamin-van-durme-dblpagxehhf",
+     "as_printed": "Benjamin Van Durme"
+    }
+   ]
+  },
+  {
+   "id": "semparse142014:016",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "semparse142014:017",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yoav-artzi-dblpdcxbaeij",
+     "as_printed": "Yoav Artzi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tom-kwiatkowski-dblpddxjabc",
+     "as_printed": "Tom Kwiatkowski",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jonathan-berant-dblpdbxibhi",
+     "as_printed": "Jonathan Berant",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

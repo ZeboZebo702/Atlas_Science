@@ -1,0 +1,922 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "disctag",
+  "short": "Discourse Tagging",
+  "name": "Workshop Towards Standards and Tools for Discourse Tagging",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/disctag/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1999,
+   "dates": "June 20-26, 1999",
+   "place": "College Park, MD, USA",
+   "web": "https://aclanthology.org/volumes/W99-03/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:a-ichikawa",
+   "name": "A. Ichikawa",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-kurematsu",
+   "name": "A. Kurematsu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alon-lavie-dblpgexcdgj",
+   "name": "Alon Lavie",
+   "aliases": [],
+   "dblp": [
+    "64/2369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amy-isard-dblphaxbcij",
+   "name": "Amy Isard",
+   "aliases": [],
+   "dblp": [
+    "70/1289"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ann-thyme-gobbel-dblpbcbxadbd",
+   "name": "Ann Thyme-Gobbel",
+   "aliases": [],
+   "dblp": [
+    "121/0313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christine-h-nakatani-dblpehxeheg",
+   "name": "Christine H. Nakatani",
+   "aliases": [],
+   "dblp": [
+    "47/4746"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-soria-dblpjfxdbhj",
+   "name": "Claudia Soria",
+   "aliases": [],
+   "dblp": [
+    "95/3179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-marcu-dblpafxfdcg",
+   "name": "Daniel Marcu",
+   "aliases": [],
+   "dblp": [
+    "05/5326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-r-traum-dblpeixcjdc",
+   "name": "David R. Traum",
+   "aliases": [],
+   "dblp": [
+    "48/2932"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:estibaliz-amorrortu",
+   "name": "Estibaliz Amorrortu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:f-bruneseaux",
+   "name": "F. Bruneseaux",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:graziella-tonfoni-dblpacxgada",
+   "name": "Graziella Tonfoni",
+   "aliases": [],
+   "dblp": [
+    "02/6030"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:h-kashioka-dblpjcxgjhi",
+   "name": "H Kashioka",
+   "aliases": [],
+   "dblp": [
+    "92/6978"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:h-kikuchi",
+   "name": "H. Kikuchi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:h-koiso",
+   "name": "H. Koiso",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-carletta-dblpghxfdec",
+   "name": "Jean Carletta",
+   "aliases": [],
+   "dblp": [
+    "67/5342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-francois-delannoy-dblpjaxefja",
+   "name": "Jean-Francois Delannoy",
+   "aliases": [],
+   "dblp": [
+    "90/4590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jon-david-patrick-dblpbfxfjgf",
+   "name": "Jon David Patrick",
+   "aliases": [],
+   "dblp": [
+    "15/5965"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-kato",
+   "name": "K. Kato",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-maekawa",
+   "name": "K. Maekawa",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:klaus-ries-dblpgbxjijyb",
+   "name": "Klaus Ries",
+   "aliases": [],
+   "dblp": [
+    "61/989-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:l-romary-dblpcbxecci",
+   "name": "L. Romary",
+   "aliases": [],
+   "dblp": [
+    "21/4228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lori-levin-dblpchxcigd",
+   "name": "Lori Levin",
+   "aliases": [],
+   "dblp": [
+    "27/2863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-araki-dblpjjxgjig",
+   "name": "M. Araki",
+   "aliases": [],
+   "dblp": [
+    "99/6986"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-ishizaki-dblpfjxgdff",
+   "name": "M. Ishizaki",
+   "aliases": [],
+   "dblp": [
+    "59/6355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-poesio-dblpgaxgdde",
+   "name": "M. Poesio",
+   "aliases": [],
+   "dblp": [
+    "60/6334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-tamoto",
+   "name": "M. Tamoto",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magdalena-romera",
+   "name": "Magdalena Romera",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-moens-dblpcixbdcc",
+   "name": "Marc Moens",
+   "aliases": [],
+   "dblp": [
+    "28/1322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marion-klein-dblphcxgjif",
+   "name": "Marion Klein",
+   "aliases": [],
+   "dblp": [
+    "72/6985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-core-dblpgaxbiej",
+   "name": "Mark Core",
+   "aliases": [],
+   "dblp": [
+    "60/1849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-liberman-dblplxmarkliberman",
+   "name": "Mark Liberman",
+   "aliases": [],
+   "dblp": [
+    "l/MarkLiberman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-itabashi",
+   "name": "S. Itabashi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-nakazato-dblpbexjdea",
+   "name": "S. Nakazato",
+   "aliases": [],
+   "dblp": [
+    "14/9340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-tutiya",
+   "name": "S. Tutiya",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-teufel-dblpgbxgece",
+   "name": "Simone Teufel",
+   "aliases": [],
+   "dblp": [
+    "61/6424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-bird-dblpaixddba",
+   "name": "Steven Bird",
+   "aliases": [],
+   "dblp": [
+    "08/3310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:t-kumagai",
+   "name": "T. Kumagai",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:teresa-zollo",
+   "name": "Teresa Zollo",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vito-pirrelli-dblpccxjcj",
+   "name": "Vito Pirrelli",
+   "aliases": [],
+   "dblp": [
+    "22/929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:w-itoh",
+   "name": "W. Itoh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:w-yoshimura",
+   "name": "W. Yoshimura",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:y-horiuchi",
+   "name": "Y. Horiuchi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:y-yamashita",
+   "name": "Y. Yamashita",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-di-eugenio-dblpddxfdie",
+   "name": "Barbara Di Eugenio",
+   "aliases": [],
+   "dblp": [
+    "33/5384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:johanna-d-moore-dblpmxjohannadmoore",
+   "name": "Johanna D. Moore",
+   "aliases": [],
+   "dblp": [
+    "m/JohannaDMoore"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marilyn-a-walker-dblpwxmarilynawalker",
+   "name": "Marilyn A. Walker",
+   "aliases": [],
+   "dblp": [
+    "w/MarilynAWalker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:morena-danieli-dblpcdxciff",
+   "name": "Morena Danieli",
+   "aliases": [],
+   "dblp": [
+    "23/2855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "disctag1999:000",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Annotation Graphs as a Framework for Multidimensional Linguistic Data Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steven-bird-dblpaixddba",
+     "as_printed": "Steven Bird"
+    },
+    {
+     "id": "name:mark-liberman-dblplxmarkliberman",
+     "as_printed": "Mark Liberman"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:001",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "The MATE Annotation Workbench: User Requirements",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jean-carletta-dblpghxfdec",
+     "as_printed": "Jean Carletta"
+    },
+    {
+     "id": "name:amy-isard-dblphaxbcij",
+     "as_printed": "Amy Isard"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:002",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Argumentation Mark-Up: A Proposal",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jean-francois-delannoy-dblpjaxefja",
+     "as_printed": "Jean-Francois Delannoy"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:003",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Evaluation of Annotation Schemes for Japanese Discourse Japanese Discourse Tagging Working Group",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-ichikawa",
+     "as_printed": "A. Ichikawa"
+    },
+    {
+     "id": "name:m-araki-dblpjjxgjig",
+     "as_printed": "M. Araki"
+    },
+    {
+     "id": "name:y-horiuchi",
+     "as_printed": "Y. Horiuchi"
+    },
+    {
+     "id": "name:m-ishizaki-dblpfjxgdff",
+     "as_printed": "M. Ishizaki"
+    },
+    {
+     "id": "name:s-itabashi",
+     "as_printed": "S. Itabashi"
+    },
+    {
+     "id": "name:w-itoh",
+     "as_printed": "W. Itoh"
+    },
+    {
+     "id": "name:h-kashioka-dblpjcxgjhi",
+     "as_printed": "H Kashioka"
+    },
+    {
+     "id": "name:k-kato",
+     "as_printed": "K. Kato"
+    },
+    {
+     "id": "name:h-kikuchi",
+     "as_printed": "H. Kikuchi"
+    },
+    {
+     "id": "name:h-koiso",
+     "as_printed": "H. Koiso"
+    },
+    {
+     "id": "name:t-kumagai",
+     "as_printed": "T. Kumagai"
+    },
+    {
+     "id": "name:a-kurematsu",
+     "as_printed": "A. Kurematsu"
+    },
+    {
+     "id": "name:k-maekawa",
+     "as_printed": "K. Maekawa"
+    },
+    {
+     "id": "name:s-nakazato-dblpbexjdea",
+     "as_printed": "S. Nakazato"
+    },
+    {
+     "id": "name:m-tamoto",
+     "as_printed": "M. Tamoto"
+    },
+    {
+     "id": "name:s-tutiya",
+     "as_printed": "S. Tutiya"
+    },
+    {
+     "id": "name:y-yamashita",
+     "as_printed": "Y. Yamashita"
+    },
+    {
+     "id": "name:w-yoshimura",
+     "as_printed": "W. Yoshimura"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:004",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Standardisation Efforts on the Level of Dialogue Act in the MATE Project",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marion-klein-dblphcxgjif",
+     "as_printed": "Marion Klein"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:005",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Tagging of Speech Acts and Dialogue Games in Spanish Call Home",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lori-levin-dblpchxcigd",
+     "as_printed": "Lori Levin"
+    },
+    {
+     "id": "name:klaus-ries-dblpgbxjijyb",
+     "as_printed": "Klaus Ries"
+    },
+    {
+     "id": "name:ann-thyme-gobbel-dblpbcbxadbd",
+     "as_printed": "Ann Thyme-Gobbel"
+    },
+    {
+     "id": "name:alon-lavie-dblpgexcdgj",
+     "as_printed": "Alon Lavie"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:006",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Experiments in Constructing a Corpus of Discourse Trees",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-marcu-dblpafxfdcg",
+     "as_printed": "Daniel Marcu"
+    },
+    {
+     "id": "name:estibaliz-amorrortu",
+     "as_printed": "Estibaliz Amorrortu"
+    },
+    {
+     "id": "name:magdalena-romera",
+     "as_printed": "Magdalena Romera"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:007",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Tagging Psychotherapeutic Interviews for Linguistic Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jon-david-patrick-dblpbfxfjgf",
+     "as_printed": "Jon David Patrick"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:008",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "The MATE meta-scheme for coreference in dialogues in multiple languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:m-poesio-dblpgaxgdde",
+     "as_printed": "M. Poesio"
+    },
+    {
+     "id": "name:f-bruneseaux",
+     "as_printed": "F. Bruneseaux"
+    },
+    {
+     "id": "name:l-romary-dblpcbxecci",
+     "as_printed": "L. Romary"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:009",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "A recognition-based meta-scheme for dialogue acts annotation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:claudia-soria-dblpjfxdbhj",
+     "as_printed": "Claudia Soria"
+    },
+    {
+     "id": "name:vito-pirrelli-dblpccxjcj",
+     "as_printed": "Vito Pirrelli"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:010",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Discourse-level argumentation in scientific articles: human and automatic annotation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simone-teufel-dblpgbxgece",
+     "as_printed": "Simone Teufel"
+    },
+    {
+     "id": "name:marc-moens-dblpcixbdcc",
+     "as_printed": "Marc Moens"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:011",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "A mark up language for tagging discourse and annotating documents in context sensitive interpretation environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:graziella-tonfoni-dblpacxgada",
+     "as_printed": "Graziella Tonfoni"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:012",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "A Two-level Approach to Coding Dialogue for Discourse Structure: Activities of the 1998 DRI Working Group on Higher-level Structures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-r-traum-dblpeixcjdc",
+     "as_printed": "David R. Traum"
+    },
+    {
+     "id": "name:christine-h-nakatani-dblpehxeheg",
+     "as_printed": "Christine H. Nakatani"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:013",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Automatically Extracting Grounding Tags from BF Tags",
+   "session": "",
+   "people": [
+    {
+     "id": "name:teresa-zollo",
+     "as_printed": "Teresa Zollo"
+    },
+    {
+     "id": "name:mark-core-dblpgaxbiej",
+     "as_printed": "Mark Core"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:014",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "disctag1999:015",
+   "edition": 1,
+   "year": 1999,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marilyn-a-walker-dblpwxmarilynawalker",
+     "as_printed": "Marilyn A. Walker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:morena-danieli-dblpcdxciff",
+     "as_printed": "Morena Danieli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:barbara-di-eugenio-dblpddxfdie",
+     "as_printed": "Barbara Di Eugenio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:johanna-d-moore-dblpmxjohannadmoore",
+     "as_printed": "Johanna D. Moore",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,872 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "wac",
+  "short": "WAC",
+  "name": "Web as Corpus Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/wac/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "August 7-12, 2016",
+   "place": "Berlin, Germany",
+   "web": "https://aclanthology.org/volumes/W16-26/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:roland-schafer-dblpghxbbabd",
+   "name": "Roland Schäfer",
+   "aliases": [],
+   "dblp": [
+    "67/11013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:egon-stemle-dblpiexcgb",
+   "name": "Egon Stemle",
+   "aliases": [],
+   "dblp": [
+    "84/261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-evert-dblpacxdddd",
+   "name": "Stefan Evert",
+   "aliases": [],
+   "dblp": [
+    "02/3333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrien-barbaresi-dblpbdgxigeb",
+   "name": "Adrien Barbaresi",
+   "aliases": [],
+   "dblp": [
+    "136/8641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-horbach-dblpbegxdicc",
+   "name": "Andrea Horbach",
+   "aliases": [],
+   "dblp": [
+    "146/3822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-salway-dblpjdxfiji",
+   "name": "Andrew Salway",
+   "aliases": [],
+   "dblp": [
+    "93/5898"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anne-krause-dblpcbcxcgcj",
+   "name": "Anne Krause",
+   "aliases": [],
+   "dblp": [
+    "212/2629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-biemann-dblpcaxgbaa",
+   "name": "Chris Biemann",
+   "aliases": [],
+   "dblp": [
+    "20/6100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-m-meyer-dblpbixhjda",
+   "name": "Christian M. Meyer",
+   "aliases": [],
+   "dblp": [
+    "18/7930"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dag-elgesem-dblpjexfdda",
+   "name": "Dag Elgesem",
+   "aliases": [],
+   "dblp": [
+    "94/5330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darina-benikova-dblpbegxeaag",
+   "name": "Darina Benikova",
+   "aliases": [],
+   "dblp": [
+    "146/4006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darja-fiser-dblpjfxegbe",
+   "name": "Darja Fišer",
+   "aliases": [],
+   "dblp": [
+    "95/4614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:desislava-zhekova-dblpcgxidgb",
+   "name": "Desislava Zhekova",
+   "aliases": [],
+   "dblp": [
+    "26/8361"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erica-cooper-dblpadxhbie",
+   "name": "Erica Cooper",
+   "aliases": [],
+   "dblp": [
+    "03/7184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erika-dalan-dblpcbcxcfdb",
+   "name": "Erika Dalan",
+   "aliases": [],
+   "dblp": [
+    "212/2531"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felix-bildhauer-dblpbcgxihgc",
+   "name": "Felix Bildhauer",
+   "aliases": [],
+   "dblp": [
+    "126/8762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerold-hintz-dblpbeexecbc",
+   "name": "Gerold Hintz",
+   "aliases": [],
+   "dblp": [
+    "144/4212"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gideon-mendels-dblpbhdxgejg",
+   "name": "Gideon Mendels",
+   "aliases": [],
+   "dblp": [
+    "173/6496"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hans-jorg-schmid-dblpcbcxcghh",
+   "name": "Hans-Jörg Schmid",
+   "aliases": [],
+   "dblp": [
+    "212/2677"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jakob-prange-dblpbiexigig",
+   "name": "Jakob Prange",
+   "aliases": [],
+   "dblp": [
+    "184/8686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-eckle-kohler-dblpjdxhbfi",
+   "name": "Judith Eckle-Kohler",
+   "aliases": [],
+   "dblp": [
+    "93/7158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julia-hirschberg-dblphxjuliahirschberg",
+   "name": "Julia Hirschberg",
+   "aliases": [],
+   "dblp": [
+    "h/JuliaHirschberg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kay-michael-wurzner-dblpfgxhhdh",
+   "name": "Kay-Michael Würzner",
+   "aliases": [],
+   "dblp": [
+    "56/7737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:knut-hofland-dblpbbgxaafc",
+   "name": "Knut Hofland",
+   "aliases": [],
+   "dblp": [
+    "116/0052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lubos-steskal-dblpjdxehgf",
+   "name": "Lubos Steskal",
+   "aliases": [],
+   "dblp": [
+    "93/4765"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:margot-mieskes-dblpejxcbhf",
+   "name": "Margot Mieskes",
+   "aliases": [],
+   "dblp": [
+    "49/2175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-beisswenger-dblpbixgfg",
+   "name": "Michael Beißwenger",
+   "aliases": [],
+   "dblp": [
+    "18/656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-fazleh-elahi-dblpbcgxiiab",
+   "name": "Mohammad Fazleh Elahi",
+   "aliases": [],
+   "dblp": [
+    "126/8801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikola-ljubesic-dblpeaxibfe",
+   "name": "Nikola Ljubešić",
+   "aliases": [],
+   "dblp": [
+    "40/8154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-uhrig-dblpbcgxiggc",
+   "name": "Peter Uhrig",
+   "aliases": [],
+   "dblp": [
+    "126/8662"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:quirin-wurschinger-dblpcbcxcjch",
+   "name": "Quirin Würschinger",
+   "aliases": [],
+   "dblp": [
+    "212/2927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sabine-bartsch-dblpbbgxadbh",
+   "name": "Sabine Bartsch",
+   "aliases": [],
+   "dblp": [
+    "116/0317"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:serge-sharoff-dblpejxgah",
+   "name": "Serge Sharoff",
+   "aliases": [],
+   "dblp": [
+    "49/607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-thater-dblpghxcfh",
+   "name": "Stefan Thater",
+   "aliases": [],
+   "dblp": [
+    "67/257"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steffen-remus-dblpbdgxjcee",
+   "name": "Steffen Remus",
+   "aliases": [],
+   "dblp": [
+    "136/9244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-arnold-dblpebxdhdhyc",
+   "name": "Thomas Arnold",
+   "aliases": [],
+   "dblp": [
+    "41/3737-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-proisl-dblpiixibfi",
+   "name": "Thomas Proisl",
+   "aliases": [],
+   "dblp": [
+    "88/8158"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-horsmann-dblphfxbacee",
+   "name": "Tobias Horsmann",
+   "aliases": [],
+   "dblp": [
+    "75/10244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:torsten-zesch-dblpdjxeaec",
+   "name": "Torsten Zesch",
+   "aliases": [],
+   "dblp": [
+    "39/4042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ystein-reigem-dblpcagxbieg",
+   "name": "Øystein Reigem",
+   "aliases": [],
+   "dblp": [
+    "206/1846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-cook-dblpgbxhccd",
+   "name": "Paul Cook",
+   "aliases": [],
+   "dblp": [
+    "61/7223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "wac2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automatic Classification by Topic Domain for Meta Data Generation, Web Corpus Evaluation, and Corpus Comparison",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roland-schafer-dblpghxbbabd",
+     "as_printed": "Roland Schäfer"
+    },
+    {
+     "id": "name:felix-bildhauer-dblpbcgxihgc",
+     "as_printed": "Felix Bildhauer"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Efficient construction of metadata-enhanced web corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrien-barbaresi-dblpbdgxigeb",
+     "as_printed": "Adrien Barbaresi"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Topically-focused Blog Corpora for Multiple Languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-salway-dblpjdxfiji",
+     "as_printed": "Andrew Salway"
+    },
+    {
+     "id": "name:dag-elgesem-dblpjexfdda",
+     "as_printed": "Dag Elgesem"
+    },
+    {
+     "id": "name:knut-hofland-dblpbbgxaafc",
+     "as_printed": "Knut Hofland"
+    },
+    {
+     "id": "name:ystein-reigem-dblpcagxbieg",
+     "as_printed": "Øystein Reigem"
+    },
+    {
+     "id": "name:lubos-steskal-dblpjdxehgf",
+     "as_printed": "Lubos Steskal"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The Challenges and Joys of Analysing Ongoing Language Change in Web-based Corpora: a Case Study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anne-krause-dblpcbcxcgcj",
+     "as_printed": "Anne Krause"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Using the Web and Social Media as Corpora for Monitoring the Spread of Neologisms. The case of ‘rapefugee’, ‘rapeugee’, and ‘rapugee’",
+   "session": "",
+   "people": [
+    {
+     "id": "name:quirin-wurschinger-dblpcbcxcjch",
+     "as_printed": "Quirin Würschinger"
+    },
+    {
+     "id": "name:mohammad-fazleh-elahi-dblpbcgxiiab",
+     "as_printed": "Mohammad Fazleh Elahi"
+    },
+    {
+     "id": "name:desislava-zhekova-dblpcgxidgb",
+     "as_printed": "Desislava Zhekova"
+    },
+    {
+     "id": "name:hans-jorg-schmid-dblpcbcxcghh",
+     "as_printed": "Hans-Jörg Schmid"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "EmpiriST 2015: A Shared Task on the Automatic Linguistic Annotation of Computer-Mediated Communication and Web Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-beisswenger-dblpbixgfg",
+     "as_printed": "Michael Beißwenger"
+    },
+    {
+     "id": "name:sabine-bartsch-dblpbbgxadbh",
+     "as_printed": "Sabine Bartsch"
+    },
+    {
+     "id": "name:stefan-evert-dblpacxdddd",
+     "as_printed": "Stefan Evert"
+    },
+    {
+     "id": "name:kay-michael-wurzner-dblpfgxhhdh",
+     "as_printed": "Kay-Michael Würzner"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "SoMaJo: State-of-the-art tokenization for German web and social media texts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-proisl-dblpiixibfi",
+     "as_printed": "Thomas Proisl"
+    },
+    {
+     "id": "name:peter-uhrig-dblpbcgxiggc",
+     "as_printed": "Peter Uhrig"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "UdS-(retrain/distributional/surface): Improving POS Tagging for OOV Words in German CMC and Web Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jakob-prange-dblpbiexigig",
+     "as_printed": "Jakob Prange"
+    },
+    {
+     "id": "name:andrea-horbach-dblpbegxdicc",
+     "as_printed": "Andrea Horbach"
+    },
+    {
+     "id": "name:stefan-thater-dblpghxcfh",
+     "as_printed": "Stefan Thater"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Babler - Data Collection from the Web to Support Speech Recognition and Keyword Search",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gideon-mendels-dblpbhdxgejg",
+     "as_printed": "Gideon Mendels"
+    },
+    {
+     "id": "name:erica-cooper-dblpadxhbie",
+     "as_printed": "Erica Cooper"
+    },
+    {
+     "id": "name:julia-hirschberg-dblphxjuliahirschberg",
+     "as_printed": "Julia Hirschberg"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Global Analysis of Emoji Usage",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nikola-ljubesic-dblpeaxibfe",
+     "as_printed": "Nikola Ljubešić"
+    },
+    {
+     "id": "name:darja-fiser-dblpjfxegbe",
+     "as_printed": "Darja Fišer"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Genre classification for a corpus of academic webpages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:erika-dalan-dblpcbcxcfdb",
+     "as_printed": "Erika Dalan"
+    },
+    {
+     "id": "name:serge-sharoff-dblpejxgah",
+     "as_printed": "Serge Sharoff"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:011",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "On Bias-free Crawling and Representative Web Corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roland-schafer-dblpghxbbabd",
+     "as_printed": "Roland Schäfer"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:012",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "EmpiriST: AIPHES - Robust Tokenization and POS-Tagging for Different Genres",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steffen-remus-dblpbdgxjcee",
+     "as_printed": "Steffen Remus"
+    },
+    {
+     "id": "name:gerold-hintz-dblpbeexecbc",
+     "as_printed": "Gerold Hintz"
+    },
+    {
+     "id": "name:chris-biemann-dblpcaxgbaa",
+     "as_printed": "Chris Biemann"
+    },
+    {
+     "id": "name:christian-m-meyer-dblpbixhjda",
+     "as_printed": "Christian M. Meyer"
+    },
+    {
+     "id": "name:darina-benikova-dblpbegxeaag",
+     "as_printed": "Darina Benikova"
+    },
+    {
+     "id": "name:judith-eckle-kohler-dblpjdxhbfi",
+     "as_printed": "Judith Eckle-Kohler"
+    },
+    {
+     "id": "name:margot-mieskes-dblpejxcbhf",
+     "as_printed": "Margot Mieskes"
+    },
+    {
+     "id": "name:thomas-arnold-dblpebxdhdhyc",
+     "as_printed": "Thomas Arnold"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:013",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "bot.zen @ EmpiriST 2015 - A minimally-deep learning PoS-tagger (trained for German CMC and Web data)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:egon-stemle-dblpiexcgb",
+     "as_printed": "Egon Stemle"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:014",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "LTL-UDE @ EmpiriST 2015: Tokenization and PoS Tagging of Social Media Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tobias-horsmann-dblphfxbacee",
+     "as_printed": "Tobias Horsmann"
+    },
+    {
+     "id": "name:torsten-zesch-dblpdjxeaec",
+     "as_printed": "Torsten Zesch"
+    }
+   ]
+  },
+  {
+   "id": "wac2016:015",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wac2016:016",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:paul-cook-dblpgbxhccd",
+     "as_printed": "Paul Cook",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-evert-dblpacxdddd",
+     "as_printed": "Stefan Evert",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roland-schafer-dblpghxbbabd",
+     "as_printed": "Roland Schäfer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:egon-stemle-dblpiexcgb",
+     "as_printed": "Egon Stemle",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

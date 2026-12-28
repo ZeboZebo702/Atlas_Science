@@ -1,0 +1,719 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bioasq",
+  "short": "BioASQ",
+  "name": "BioASQ Workshop on Large-Scale Biomedical Semantic Indexing and Question Answering",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/bioasq/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "August 7-12, 2016",
+   "place": "Berlin, Germany",
+   "web": "https://aclanthology.org/volumes/W16-31/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:anastasia-krithara-dblpdcxgdfe",
+   "name": "Anastasia Krithara",
+   "aliases": [],
+   "dblp": [
+    "32/6354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-paliouras-dblpffxcadj",
+   "name": "Georgios Paliouras",
+   "aliases": [
+    "George Paliouras"
+   ],
+   "dblp": [
+    "55/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+   "name": "Ioannis A. Kakadiaris",
+   "aliases": [
+    "Ioannis Kakadiaris"
+   ],
+   "dblp": [
+    "29/1088"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-carruana-dblpcbjxhcah",
+   "name": "Adrián Carruana",
+   "aliases": [],
+   "dblp": [
+    "219/7207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-ernst-dblpbhcxhbhf",
+   "name": "Alexander Ernst",
+   "aliases": [],
+   "dblp": [
+    "172/7175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anastasios-nentidis-dblpcaexhcdh",
+   "name": "Anastasios Nentidis",
+   "aliases": [],
+   "dblp": [
+    "204/7237"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cindy-perscheid-dblpbhexafcg",
+   "name": "Cindy Perscheid",
+   "aliases": [],
+   "dblp": [
+    "174/0526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-dummer-dblpbhjxicfd",
+   "name": "Daniel Dummer",
+   "aliases": [],
+   "dblp": [
+    "179/8253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dimitris-dimitriadis-dblpibxjcjf",
+   "name": "Dimitris Dimitriadis",
+   "aliases": [],
+   "dblp": [
+    "81/9295"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dina-demner-fushman-dblpfjxcacj",
+   "name": "Dina Demner-Fushman",
+   "aliases": [],
+   "dblp": [
+    "59/2029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eirini-papagiannopoulou-dblpbgcxhdag",
+   "name": "Eirini Papagiannopoulou",
+   "aliases": [],
+   "dblp": [
+    "162/7306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-nyberg-dblpafxfjf",
+   "name": "Eric Nyberg",
+   "aliases": [],
+   "dblp": [
+    "05/595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederik-schulze-dblpbhjxicaj",
+   "name": "Frederik Schulze",
+   "aliases": [],
+   "dblp": [
+    "179/8209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grigorios-tsoumakas-dblpdixgcfd",
+   "name": "Grigorios Tsoumakas",
+   "aliases": [],
+   "dblp": [
+    "38/6253"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harksoo-kim-dblphfxchje",
+   "name": "Harksoo Kim",
+   "aliases": [],
+   "dblp": [
+    "75/2794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyeon-gu-lee-dblpbicxjhda",
+   "name": "Hyeon-gu Lee",
+   "aliases": [],
+   "dblp": [
+    "182/9730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilya-zavorin-dblpjexechf",
+   "name": "Ilya Zavorin",
+   "aliases": [],
+   "dblp": [
+    "94/4275"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioannis-vlahavas-dblpvxioannispvlahavas",
+   "name": "Ioannis Vlahavas",
+   "aliases": [],
+   "dblp": [
+    "v/IoannisPVlahavas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isabel-segura-bedmar-dblphfxcejh",
+   "name": "Isabel Segura-Bedmar",
+   "aliases": [],
+   "dblp": [
+    "75/2497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-mork-dblphixdjci",
+   "name": "James Mork",
+   "aliases": [],
+   "dblp": [
+    "78/3928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:juae-kim-dblpcccxjhgh",
+   "name": "Juae Kim",
+   "aliases": [],
+   "dblp": [
+    "222/9767"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jung-kyu-choi-dblpbhaxjfaj",
+   "name": "Jung-Kyu Choi",
+   "aliases": [],
+   "dblp": [
+    "170/9509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jungyun-seo-dblphaxejfi",
+   "name": "Jungyun Seo",
+   "aliases": [],
+   "dblp": [
+    "70/4958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manos-laliotis-dblpbdixaehf",
+   "name": "Manos Laliotis",
+   "aliases": [],
+   "dblp": [
+    "138/0475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariana-neves-dblpjjxcghe",
+   "name": "Mariana Neves",
+   "aliases": [],
+   "dblp": [
+    "99/2674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minkyoung-kim-dblpagxhbac",
+   "name": "Minkyoung Kim",
+   "aliases": [],
+   "dblp": [
+    "06/7102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikos-markantonatos-dblpbdixaehd",
+   "name": "Nikos Markantonatos",
+   "aliases": [],
+   "dblp": [
+    "138/0473"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paloma-martinez-dblpmxpalomamartinez",
+   "name": "Paloma Martínez",
+   "aliases": [],
+   "dblp": [
+    "m/PalomaMartinez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pedro-flemming-dblpbgixdbfb",
+   "name": "Pedro Flemming",
+   "aliases": [],
+   "dblp": [
+    "168/3151"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ricarda-schuler-dblpbddxgiff",
+   "name": "Ricarda Schüler",
+   "aliases": [],
+   "dblp": [
+    "133/6855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sakis-lagopoulos",
+   "name": "Sakis Lagopoulos",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sunjae-kwon-dblpcahxjjhg",
+   "name": "Sunjae Kwon",
+   "aliases": [],
+   "dblp": [
+    "207/9976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-draeger",
+   "name": "Tim Draeger",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-reun-kim-dblpdcgxcdce",
+   "name": "Yi-reun Kim",
+   "aliases": [],
+   "dblp": [
+    "326/2324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiannis-papanikolaou",
+   "name": "Yiannis Papanikolaou",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yue-zhou",
+   "name": "Yue Zhou",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zi-yang-dblpefxdbia",
+   "name": "Zi Yang",
+   "aliases": [],
+   "dblp": [
+    "45/3180"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bioasq2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Results of the 4th edition of BioASQ Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anastasia-krithara-dblpdcxgdfe",
+     "as_printed": "Anastasia Krithara"
+    },
+    {
+     "id": "name:anastasios-nentidis-dblpcaexhcdh",
+     "as_printed": "Anastasios Nentidis"
+    },
+    {
+     "id": "name:george-paliouras-dblpffxcadj",
+     "as_printed": "Georgios Paliouras"
+    },
+    {
+     "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+     "as_printed": "Ioannis Kakadiaris"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Using Learning-To-Rank to Enhance NLM Medical Text Indexer Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ilya-zavorin-dblpjexechf",
+     "as_printed": "Ilya Zavorin"
+    },
+    {
+     "id": "name:james-mork-dblphixdjci",
+     "as_printed": "James Mork"
+    },
+    {
+     "id": "name:dina-demner-fushman-dblpfjxcacj",
+     "as_printed": "Dina Demner-Fushman"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "LABDA at the 2016 BioASQ challenge task 4a: Semantic Indexing by using ElasticSearch",
+   "session": "",
+   "people": [
+    {
+     "id": "name:isabel-segura-bedmar-dblphfxcejh",
+     "as_printed": "Isabel Segura-Bedmar"
+    },
+    {
+     "id": "name:adrian-carruana-dblpcbjxhcah",
+     "as_printed": "Adrián Carruana"
+    },
+    {
+     "id": "name:paloma-martinez-dblpmxpalomamartinez",
+     "as_printed": "Paloma Martínez"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Learning to Answer Biomedical Questions: OAQA at BioASQ 4B",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zi-yang-dblpefxdbia",
+     "as_printed": "Zi Yang"
+    },
+    {
+     "id": "name:yue-zhou",
+     "as_printed": "Yue Zhou"
+    },
+    {
+     "id": "name:eric-nyberg-dblpafxfjf",
+     "as_printed": "Eric Nyberg"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "HPI Question Answering System in BioASQ 2016",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frederik-schulze-dblpbhjxicaj",
+     "as_printed": "Frederik Schulze"
+    },
+    {
+     "id": "name:ricarda-schuler-dblpbddxgiff",
+     "as_printed": "Ricarda Schüler"
+    },
+    {
+     "id": "name:tim-draeger",
+     "as_printed": "Tim Draeger"
+    },
+    {
+     "id": "name:daniel-dummer-dblpbhjxicfd",
+     "as_printed": "Daniel Dummer"
+    },
+    {
+     "id": "name:alexander-ernst-dblpbhcxhbhf",
+     "as_printed": "Alexander Ernst"
+    },
+    {
+     "id": "name:pedro-flemming-dblpbgixdbfb",
+     "as_printed": "Pedro Flemming"
+    },
+    {
+     "id": "name:cindy-perscheid-dblpbhexafcg",
+     "as_printed": "Cindy Perscheid"
+    },
+    {
+     "id": "name:mariana-neves-dblpjjxcghe",
+     "as_printed": "Mariana Neves"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "KSAnswer: Question-answering System of Kangwon National University and Sogang University in the 2016 BioASQ Challenge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hyeon-gu-lee-dblpbicxjhda",
+     "as_printed": "Hyeon-gu Lee"
+    },
+    {
+     "id": "name:minkyoung-kim-dblpagxhbac",
+     "as_printed": "Minkyoung Kim"
+    },
+    {
+     "id": "name:harksoo-kim-dblphfxchje",
+     "as_printed": "Harksoo Kim"
+    },
+    {
+     "id": "name:juae-kim-dblpcccxjhgh",
+     "as_printed": "Juae Kim"
+    },
+    {
+     "id": "name:sunjae-kwon-dblpcahxjjhg",
+     "as_printed": "Sunjae Kwon"
+    },
+    {
+     "id": "name:jungyun-seo-dblphaxejfi",
+     "as_printed": "Jungyun Seo"
+    },
+    {
+     "id": "name:yi-reun-kim-dblpdcgxcdce",
+     "as_printed": "Yi-reun Kim"
+    },
+    {
+     "id": "name:jung-kyu-choi-dblpbhaxjfaj",
+     "as_printed": "Jung-Kyu Choi"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Large-Scale Semantic Indexing and Question Answering in Biomedicine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eirini-papagiannopoulou-dblpbgcxhdag",
+     "as_printed": "Eirini Papagiannopoulou"
+    },
+    {
+     "id": "name:yiannis-papanikolaou",
+     "as_printed": "Yiannis Papanikolaou"
+    },
+    {
+     "id": "name:dimitris-dimitriadis-dblpibxjcjf",
+     "as_printed": "Dimitris Dimitriadis"
+    },
+    {
+     "id": "name:sakis-lagopoulos",
+     "as_printed": "Sakis Lagopoulos"
+    },
+    {
+     "id": "name:grigorios-tsoumakas-dblpdixgcfd",
+     "as_printed": "Grigorios Tsoumakas"
+    },
+    {
+     "id": "name:manos-laliotis-dblpbdixaehf",
+     "as_printed": "Manos Laliotis"
+    },
+    {
+     "id": "name:nikos-markantonatos-dblpbdixaehd",
+     "as_printed": "Nikos Markantonatos"
+    },
+    {
+     "id": "name:ioannis-vlahavas-dblpvxioannispvlahavas",
+     "as_printed": "Ioannis Vlahavas"
+    }
+   ]
+  },
+  {
+   "id": "bioasq2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bioasq2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ioannis-a-kakadiaris-dblpcjxbaii",
+     "as_printed": "Ioannis A. Kakadiaris",
+     "role": "organizer"
+    },
+    {
+     "id": "name:george-paliouras-dblpffxcadj",
+     "as_printed": "George Paliouras",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anastasia-krithara-dblpdcxgdfe",
+     "as_printed": "Anastasia Krithara",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1261,7 +1261,7 @@ conferences:
   - id: enlsp
     exchange: https://raw.githubusercontent.com/ATLAS-science/NeurIPS_atlas/main/docs/enlsp/exchange.json
   - id: evaleval
-    exchange: https://raw.githubusercontent.com/ATLAS-science/NeurIPS_atlas/main/docs/evaleval/exchange.json
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ML-Workshops_atlas/main/docs/evaleval/exchange.json
   - id: ewm
     exchange: https://raw.githubusercontent.com/ATLAS-science/NeurIPS_atlas/main/docs/ewm/exchange.json
   - id: fairfin
@@ -1333,7 +1333,7 @@ conferences:
   - id: intai
     exchange: https://raw.githubusercontent.com/ATLAS-science/NeurIPS_atlas/main/docs/intai/exchange.json
   - id: internlp
-    exchange: https://raw.githubusercontent.com/ATLAS-science/NeurIPS_atlas/main/docs/internlp/exchange.json
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ML-Workshops_atlas/main/docs/internlp/exchange.json
   - id: interpolate
     exchange: https://raw.githubusercontent.com/ATLAS-science/NeurIPS_atlas/main/docs/interpolate/exchange.json
   - id: itif
@@ -3264,3 +3264,503 @@ conferences:
     exchange: https://raw.githubusercontent.com/ATLAS-science/ICCV_atlas/main/docs/wslavd/exchange.json
   - id: xsanim
     exchange: https://raw.githubusercontent.com/ATLAS-science/ICCV_atlas/main/docs/xsanim/exchange.json
+  - id: acl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/exchange.json
+  - id: aclsoftware
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/aclsoftware/exchange.json
+  - id: acqlex
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/acqlex/exchange.json
+  - id: anaphora97
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/anaphora97/exchange.json
+  - id: annomodel
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/annomodel/exchange.json
+  - id: arte
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/arte/exchange.json
+  - id: autosum
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/autosum/exchange.json
+  - id: autotrans
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/autotrans/exchange.json
+  - id: balancing
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/balancing/exchange.json
+  - id: bigscience
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/bigscience/exchange.json
+  - id: cdl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/cdl/exchange.json
+  - id: challengehml
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/challengehml/exchange.json
+  - id: cliir
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/cliir/exchange.json
+  - id: cmlassess
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/cmlassess/exchange.json
+  - id: commaids
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/commaids/exchange.json
+  - id: companion
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/companion/exchange.json
+  - id: comparingcorpora
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/comparingcorpora/exchange.json
+  - id: conceptspeech
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/conceptspeech/exchange.json
+  - id: corefapp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/corefapp/exchange.json
+  - id: csrrnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/csrrnlp/exchange.json
+  - id: cvir
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/cvir/exchange.json
+  - id: danlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/danlp/exchange.json
+  - id: ddmt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/ddmt/exchange.json
+  - id: deeplexacq
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/deeplexacq/exchange.json
+  - id: deepling
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/deepling/exchange.json
+  - id: depgram
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/depgram/exchange.json
+  - id: dialdoc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/dialdoc/exchange.json
+  - id: discanno
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/discanno/exchange.json
+  - id: discmarkers
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/discmarkers/exchange.json
+  - id: disco
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/disco/exchange.json
+  - id: discref
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/discref/exchange.json
+  - id: disctag
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/disctag/exchange.json
+  - id: dlfl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/dlfl/exchange.json
+  - id: dssd
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/dssd/exchange.json
+  - id: embodied
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/embodied/exchange.json
+  - id: envgram
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/envgram/exchange.json
+  - id: evaldial
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/evaldial/exchange.json
+  - id: feateng
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/feateng/exchange.json
+  - id: framesem
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/framesem/exchange.json
+  - id: hltkm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/hltkm/exchange.json
+  - id: hucllm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/hucllm/exchange.json
+  - id: iebeyond
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/iebeyond/exchange.json
+  - id: illvi
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/illvi/exchange.json
+  - id: incparse
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/incparse/exchange.json
+  - id: infoextlex
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/infoextlex/exchange.json
+  - id: intentdisc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/intentdisc/exchange.json
+  - id: iscats
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/iscats/exchange.json
+  - id: isds
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/isds/exchange.json
+  - id: keyphrase
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/keyphrase/exchange.json
+  - id: l2m2
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/l2m2/exchange.json
+  - id: langmol
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/langmol/exchange.json
+  - id: lexfig
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/lexfig/exchange.json
+  - id: lexsemkr
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/lexsemkr/exchange.json
+  - id: lingdist
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/lingdist/exchange.json
+  - id: llmsecnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/llmsecnlp/exchange.json
+  - id: lnls
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/lnls/exchange.json
+  - id: ltcss
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/ltcss/exchange.json
+  - id: magmar
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/magmar/exchange.json
+  - id: matchdata
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/matchdata/exchange.json
+  - id: mellm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/mellm/exchange.json
+  - id: metanlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/metanlp/exchange.json
+  - id: ml4al
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/ml4al/exchange.json
+  - id: mlner
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/mlner/exchange.json
+  - id: mobilelp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/mobilelp/exchange.json
+  - id: mrqa
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/mrqa/exchange.json
+  - id: mtse
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/mtse/exchange.json
+  - id: multimref
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/multimref/exchange.json
+  - id: nespnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nespnlp/exchange.json
+  - id: nliface
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nliface/exchange.json
+  - id: nlp4prog
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nlp4prog/exchange.json
+  - id: nlpir00
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nlpir00/exchange.json
+  - id: nlpir4dl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nlpir4dl/exchange.json
+  - id: nlpling
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nlpling/exchange.json
+  - id: nlppower
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nlppower/exchange.json
+  - id: nlrse
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nlrse/exchange.json
+  - id: nominals
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/nominals/exchange.json
+  - id: opendomqa
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/opendomqa/exchange.json
+  - id: pagerman
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/pagerman/exchange.json
+  - id: patentcorpus
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/patentcorpus/exchange.json
+  - id: r50
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/r50/exchange.json
+  - id: rag4reports
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/rag4reports/exchange.json
+  - id: refres
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/refres/exchange.json
+  - id: relms
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/relms/exchange.json
+  - id: relnln
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/relnln/exchange.json
+  - id: researchcom
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/researchcom/exchange.json
+  - id: reversgram
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/reversgram/exchange.json
+  - id: rteworkshop
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/rteworkshop/exchange.json
+  - id: s2st
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/s2st/exchange.json
+  - id: sdpasm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/sdpasm/exchange.json
+  - id: semequiv
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/semequiv/exchange.json
+  - id: semlex
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/semlex/exchange.json
+  - id: semparse14
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/semparse14/exchange.json
+  - id: sentsubj
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/sentsubj/exchange.json
+  - id: sharingtools
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/sharingtools/exchange.json
+  - id: siglex99
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/siglex99/exchange.json
+  - id: slt97
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/slt97/exchange.json
+  - id: smiae
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/smiae/exchange.json
+  - id: spanlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/spanlp/exchange.json
+  - id: speechgram
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/speechgram/exchange.json
+  - id: statfsm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/statfsm/exchange.json
+  - id: stereacult
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/stereacult/exchange.json
+  - id: summgenres
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/summgenres/exchange.json
+  - id: surgellm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/surgellm/exchange.json
+  - id: t2tgen
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/t2tgen/exchange.json
+  - id: tempspatial
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/tempspatial/exchange.json
+  - id: tfsumqa
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/tfsumqa/exchange.json
+  - id: tsbo
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/tsbo/exchange.json
+  - id: unsuplex
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/unsuplex/exchange.json
+  - id: unsupnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/unsupnlp/exchange.json
+  - id: wordnetuse
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/wordnetuse/exchange.json
+  - id: wsdfuture
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/wsdfuture/exchange.json
+  - id: xllm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/ACL_atlas/main/docs/xllm/exchange.json
+  - id: alr
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/alr/exchange.json
+  - id: alvr
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/alvr/exchange.json
+  - id: americasnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/americasnlp/exchange.json
+  - id: analogyangle
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/analogyangle/exchange.json
+  - id: arabicnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/arabicnlp/exchange.json
+  - id: argmining
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/argmining/exchange.json
+  - id: atanlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/atanlp/exchange.json
+  - id: autosimtrans
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/autosimtrans/exchange.json
+  - id: bea
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/bea/exchange.json
+  - id: bigpicture
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/bigpicture/exchange.json
+  - id: bioasq
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/bioasq/exchange.json
+  - id: bionlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/bionlp/exchange.json
+  - id: blackboxnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/blackboxnlp/exchange.json
+  - id: bsnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/bsnlp/exchange.json
+  - id: bucc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/bucc/exchange.json
+  - id: c3nlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/c3nlp/exchange.json
+  - id: calcs
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/calcs/exchange.json
+  - id: casework
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/casework/exchange.json
+  - id: cawl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/cawl/exchange.json
+  - id: chum
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/chum/exchange.json
+  - id: climatenlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/climatenlp/exchange.json
+  - id: clinicalnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/clinicalnlp/exchange.json
+  - id: clpsych
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/clpsych/exchange.json
+  - id: cmcl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/cmcl/exchange.json
+  - id: codi
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/codi/exchange.json
+  - id: cogacll
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/cogacll/exchange.json
+  - id: computel
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/computel/exchange.json
+  - id: conll
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/conll/exchange.json
+  - id: constraintws
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/constraintws/exchange.json
+  - id: corpusfront
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/corpusfront/exchange.json
+  - id: cslp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/cslp/exchange.json
+  - id: customnlp4u
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/customnlp4u/exchange.json
+  - id: cvsc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/cvsc/exchange.json
+  - id: deelio
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/deelio/exchange.json
+  - id: deeplo
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/deeplo/exchange.json
+  - id: discomt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/discomt/exchange.json
+  - id: dmr
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/dmr/exchange.json
+  - id: dravidianlangtech
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/dravidianlangtech/exchange.json
+  - id: ecnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/ecnlp/exchange.json
+  - id: econlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/econlp/exchange.json
+  - id: enlg
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/enlg/exchange.json
+  - id: eventsws
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/eventsws/exchange.json
+  - id: exprom
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/exprom/exchange.json
+  - id: fever
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/fever/exchange.json
+  - id: fieldmatters
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/fieldmatters/exchange.json
+  - id: figlang
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/figlang/exchange.json
+  - id: geaf
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/geaf/exchange.json
+  - id: gebnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/gebnlp/exchange.json
+  - id: gemnlg
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/gemnlg/exchange.json
+  - id: gems
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/gems/exchange.json
+  - id: humeval
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/humeval/exchange.json
+  - id: hytra
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/hytra/exchange.json
+  - id: in2writing
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/in2writing/exchange.json
+  - id: inlg
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/inlg/exchange.json
+  - id: insightsnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/insightsnlp/exchange.json
+  - id: iral
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/iral/exchange.json
+  - id: iwp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/iwp/exchange.json
+  - id: iwpt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/iwpt/exchange.json
+  - id: iwslt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/iwslt/exchange.json
+  - id: kallm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/kallm/exchange.json
+  - id: knowledgenlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/knowledgenlp/exchange.json
+  - id: knowllm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/knowllm/exchange.json
+  - id: kraq
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/kraq/exchange.json
+  - id: latech
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/latech/exchange.json
+  - id: lchange
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/lchange/exchange.json
+  - id: lingannot
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/lingannot/exchange.json
+  - id: linkedling
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/linkedling/exchange.json
+  - id: loresmt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/loresmt/exchange.json
+  - id: lsm
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/lsm/exchange.json
+  - id: ltedi
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/ltedi/exchange.json
+  - id: mlri
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/mlri/exchange.json
+  - id: mol
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/mol/exchange.json
+  - id: msrws
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/msrws/exchange.json
+  - id: multiling
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/multiling/exchange.json
+  - id: mwe
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/mwe/exchange.json
+  - id: newsnamed
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/newsnamed/exchange.json
+  - id: newsstory
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/newsstory/exchange.json
+  - id: ngt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/ngt/exchange.json
+  - id: nlp4convai
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlp4convai/exchange.json
+  - id: nlp4dh
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlp4dh/exchange.json
+  - id: nlp4pi
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlp4pi/exchange.json
+  - id: nlpcovid
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlpcovid/exchange.json
+  - id: nlpcss
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlpcss/exchange.json
+  - id: nlpmc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlpmc/exchange.json
+  - id: nlposs
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlposs/exchange.json
+  - id: nlptea
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlptea/exchange.json
+  - id: nlpxml
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/nlpxml/exchange.json
+  - id: olp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/olp/exchange.json
+  - id: paralleltexts
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/paralleltexts/exchange.json
+  - id: peoplesweb
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/peoplesweb/exchange.json
+  - id: pitr
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/pitr/exchange.json
+  - id: prepsem
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/prepsem/exchange.json
+  - id: privatenlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/privatenlp/exchange.json
+  - id: psychocomp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/psychocomp/exchange.json
+  - id: qard
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/qard/exchange.json
+  - id: realmagents
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/realmagents/exchange.json
+  - id: repeval
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/repeval/exchange.json
+  - id: repl4nlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/repl4nlp/exchange.json
+  - id: robonlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/robonlp/exchange.json
+  - id: scil
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/scil/exchange.json
+  - id: sdproc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sdproc/exchange.json
+  - id: semeval
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/semeval/exchange.json
+  - id: semitic
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/semitic/exchange.json
+  - id: setqanlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/setqanlp/exchange.json
+  - id: sicon
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sicon/exchange.json
+  - id: sigdial
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sigdial/exchange.json
+  - id: sighan
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sighan/exchange.json
+  - id: sigmorphon
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sigmorphon/exchange.json
+  - id: sigturk
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sigturk/exchange.json
+  - id: sigtyp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sigtyp/exchange.json
+  - id: slpat
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/slpat/exchange.json
+  - id: smm4h
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/smm4h/exchange.json
+  - id: socialnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/socialnlp/exchange.json
+  - id: spmrl
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/spmrl/exchange.json
+  - id: spnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/spnlp/exchange.json
+  - id: ssst
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/ssst/exchange.json
+  - id: starsem
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/starsem/exchange.json
+  - id: storynlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/storynlp/exchange.json
+  - id: sustainlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/sustainlp/exchange.json
+  - id: tagplus
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/tagplus/exchange.json
+  - id: teachingnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/teachingnlp/exchange.json
+  - id: textgraphs
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/textgraphs/exchange.json
+  - id: textinfer
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/textinfer/exchange.json
+  - id: textmeaning
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/textmeaning/exchange.json
+  - id: trustnlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/trustnlp/exchange.json
+  - id: ucnlg
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/ucnlg/exchange.json
+  - id: unimplicit
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/unimplicit/exchange.json
+  - id: unlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/unlp/exchange.json
+  - id: visionlang
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/visionlang/exchange.json
+  - id: vlc
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/vlc/exchange.json
+  - id: wac
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/wac/exchange.json
+  - id: wassa
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/wassa/exchange.json
+  - id: wat
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/wat/exchange.json
+  - id: winlp
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/winlp/exchange.json
+  - id: wmt
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/wmt/exchange.json
+  - id: wnu
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/wnu/exchange.json
+  - id: wnut
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/wnut/exchange.json
+  - id: woah
+    exchange: https://raw.githubusercontent.com/ATLAS-science/NLP-Workshops_atlas/main/docs/woah/exchange.json

@@ -1,0 +1,692 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ddmt",
+  "short": "Data-Driven MT",
+  "name": "Workshop on Data-Driven Methods in Machine Translation",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/ddmt/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2001,
+   "dates": "July 6-11, 2001",
+   "place": "Toulouse, France",
+   "web": "https://aclanthology.org/volumes/W01-14/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hermann-ney-dblpnxhermannney",
+   "name": "Hermann Ney",
+   "aliases": [],
+   "dblp": [
+    "n/HermannNey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arul-menezes-dblpijxcigj",
+   "name": "Arul Menezes",
+   "aliases": [],
+   "dblp": [
+    "89/2869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:monica-corston-oliver-dblpcbdxffjf",
+   "name": "Monica Corston-Oliver",
+   "aliases": [],
+   "dblp": [
+    "213/5595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-d-richardson-dblpiaxfdci",
+   "name": "Stephen D. Richardson",
+   "aliases": [],
+   "dblp": [
+    "80/5328"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franz-josef-och-dblpfexbef",
+   "name": "Franz Josef Och",
+   "aliases": [],
+   "dblp": [
+    "54/145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jessie-pinkham-dblphgxdcjg",
+   "name": "Jessie Pinkham",
+   "aliases": [],
+   "dblp": [
+    "76/3296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benoit-lavoie-dblpbbxfagb",
+   "name": "Benoit Lavoie",
+   "aliases": [],
+   "dblp": [
+    "11/5061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eiichiro-sumita-dblpjfxfegf",
+   "name": "Eiichiro Sumita",
+   "aliases": [],
+   "dblp": [
+    "95/5465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federico-prat-dblpbaxdb",
+   "name": "Federico Prat",
+   "aliases": [],
+   "dblp": [
+    "10/31"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hitoshi-isahara-dblpaixdgcd",
+   "name": "Hitoshi Isahara",
+   "aliases": [],
+   "dblp": [
+    "08/3623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaoru-yamamoto-dblpcixdbga",
+   "name": "Kaoru Yamamoto",
+   "aliases": [],
+   "dblp": [
+    "28/3160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-suzuki-dblpjjxfeeb",
+   "name": "Kenji Suzuki",
+   "aliases": [],
+   "dblp": [
+    "99/5441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiyotaka-uchimoto-dblpejxbggg",
+   "name": "Kiyotaka Uchimoto",
+   "aliases": [],
+   "dblp": [
+    "49/1666"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-jan-nederhof-dblpidxbgf",
+   "name": "Mark-Jan Nederhof",
+   "aliases": [],
+   "dblp": [
+    "83/165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masaaki-nagata-dblpbgxdfca",
+   "name": "Masaaki Nagata",
+   "aliases": [],
+   "dblp": [
+    "16/3520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masaki-murata-dblpijxcbff",
+   "name": "Masaki Murata",
+   "aliases": [],
+   "dblp": [
+    "89/2155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-white-dblphgxghgdyb",
+   "name": "Michael White",
+   "aliases": [],
+   "dblp": [
+    "76/6763-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihoko-kitamura-dblpccxeiag",
+   "name": "Mihoko Kitamura",
+   "aliases": [],
+   "dblp": [
+    "22/4806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-ueffing-dblpiixdjdi",
+   "name": "Nicola Ueffing",
+   "aliases": [],
+   "dblp": [
+    "88/3938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qing-ma-dblpdaxeffg",
+   "name": "Qing Ma",
+   "aliases": [],
+   "dblp": [
+    "30/4556"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-c-moore-dblpdbxjhj",
+   "name": "Robert C. Moore",
+   "aliases": [],
+   "dblp": [
+    "31/979"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sonja-niessen-dblpbjxffgg",
+   "name": "Sonja Niessen",
+   "aliases": [],
+   "dblp": [
+    "19/5566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanya-korelsky-dblpeixbfid",
+   "name": "Tanya Korelsky",
+   "aliases": [],
+   "dblp": [
+    "48/1583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:teruka-saito-dblpcbdxfgdh",
+   "name": "Teruka Saito",
+   "aliases": [],
+   "dblp": [
+    "213/5637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulrich-germann-dblphixecj",
+   "name": "Ulrich Germann",
+   "aliases": [],
+   "dblp": [
+    "78/429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-b-dolan-dblpbdxeig",
+   "name": "William B. Dolan",
+   "aliases": [],
+   "dblp": [
+    "13/486"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuji-matsumoto-dblpbbxegbj",
+   "name": "Yuji Matsumoto",
+   "aliases": [],
+   "dblp": [
+    "11/4619"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deborah-coughlin-dblpbbxefef",
+   "name": "Deborah Coughlin",
+   "aliases": [],
+   "dblp": [
+    "11/4545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-knight-dblphhxbgba",
+   "name": "Kevin Knight",
+   "aliases": [],
+   "dblp": [
+    "77/1610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ddmt2001:000",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Example-based machine translation using DP-matching between work sequences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eiichiro-sumita-dblpjfxfegf",
+     "as_printed": "Eiichiro Sumita"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:001",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Overcoming the customization bottleneck using example-based MT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephen-d-richardson-dblpiaxfdci",
+     "as_printed": "Stephen D. Richardson"
+    },
+    {
+     "id": "name:william-b-dolan-dblpbdxeig",
+     "as_printed": "William B. Dolan"
+    },
+    {
+     "id": "name:arul-menezes-dblpijxcigj",
+     "as_printed": "Arul Menezes"
+    },
+    {
+     "id": "name:monica-corston-oliver-dblpcbdxffjf",
+     "as_printed": "Monica Corston-Oliver"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:002",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Inducing Lexico-Structural Transfer Rules from Parsed Bi-texts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:benoit-lavoie-dblpbbxfagb",
+     "as_printed": "Benoit Lavoie"
+    },
+    {
+     "id": "name:michael-white-dblphgxghgdyb",
+     "as_printed": "Michael White"
+    },
+    {
+     "id": "name:tanya-korelsky-dblpeixbfid",
+     "as_printed": "Tanya Korelsky"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:003",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Approximating Context-Free by Rational Transduction for Example-Based MT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-jan-nederhof-dblpidxbgf",
+     "as_printed": "Mark-Jan Nederhof"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:004",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Stochastic Modelling: From Pattern Classification to Language Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hermann-ney-dblpnxhermannney",
+     "as_printed": "Hermann Ney"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:005",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "A best-first alignment algorithm for automatic extraction of transfer mappings from bilingual corpora",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arul-menezes-dblpijxcigj",
+     "as_printed": "Arul Menezes"
+    },
+    {
+     "id": "name:stephen-d-richardson-dblpiaxfdci",
+     "as_printed": "Stephen D. Richardson"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:006",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Toward hierarchical models for statistical machine translation of inflected languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sonja-niessen-dblpbjxffgg",
+     "as_printed": "Sonja Niessen"
+    },
+    {
+     "id": "name:hermann-ney-dblpnxhermannney",
+     "as_printed": "Hermann Ney"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:007",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "An Efficient A* Search Algorithm for Statistical Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:franz-josef-och-dblpfexbef",
+     "as_printed": "Franz Josef Och"
+    },
+    {
+     "id": "name:nicola-ueffing-dblpiixdjdi",
+     "as_printed": "Nicola Ueffing"
+    },
+    {
+     "id": "name:hermann-ney-dblpnxhermannney",
+     "as_printed": "Hermann Ney"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:008",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Building a Statistical Machine Translation System from Scratch: How Much Bang for the Buck Can We Expect?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ulrich-germann-dblphixecj",
+     "as_printed": "Ulrich Germann"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:009",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Machine Translation with Grammar Association: Some Improvements and the Loco_C Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:federico-prat-dblpbaxdb",
+     "as_printed": "Federico Prat"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:010",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Towards a Simple and Accurate Statistical Approach to Learning Translation Relationships among Words",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-c-moore-dblpdbxjhj",
+     "as_printed": "Robert C. Moore"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:011",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "A Comparative Study on Translation Units for Bilingual Lexicon Extraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kaoru-yamamoto-dblpcixdbga",
+     "as_printed": "Kaoru Yamamoto"
+    },
+    {
+     "id": "name:yuji-matsumoto-dblpbbxegbj",
+     "as_printed": "Yuji Matsumoto"
+    },
+    {
+     "id": "name:mihoko-kitamura-dblpccxeiag",
+     "as_printed": "Mihoko Kitamura"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:012",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Using the Web as a Bilingual Dictionary",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masaaki-nagata-dblpbgxdfca",
+     "as_printed": "Masaaki Nagata"
+    },
+    {
+     "id": "name:teruka-saito-dblpcbdxfgdh",
+     "as_printed": "Teruka Saito"
+    },
+    {
+     "id": "name:kenji-suzuki-dblpjjxfeeb",
+     "as_printed": "Kenji Suzuki"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:013",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Adding Domain Specificity to an MT System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jessie-pinkham-dblphgxdcjg",
+     "as_printed": "Jessie Pinkham"
+    },
+    {
+     "id": "name:monica-corston-oliver-dblpcbdxffjf",
+     "as_printed": "Monica Corston-Oliver"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:014",
+   "edition": 1,
+   "year": 2001,
+   "kind": "paper",
+   "title": "Using a Support-Vector Machine for Japanese-to-English Translation of Tense, Aspect, and Modality",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masaki-murata-dblpijxcbff",
+     "as_printed": "Masaki Murata"
+    },
+    {
+     "id": "name:kiyotaka-uchimoto-dblpejxbggg",
+     "as_printed": "Kiyotaka Uchimoto"
+    },
+    {
+     "id": "name:qing-ma-dblpdaxeffg",
+     "as_printed": "Qing Ma"
+    },
+    {
+     "id": "name:hitoshi-isahara-dblpaixdgcd",
+     "as_printed": "Hitoshi Isahara"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:015",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ddmt2001:016",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kevin-knight-dblphhxbgba",
+     "as_printed": "Kevin Knight",
+     "role": "organizer"
+    },
+    {
+     "id": "name:franz-josef-och-dblpfexbef",
+     "as_printed": "Franz Josef Och",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jessie-pinkham-dblphgxdcjg",
+     "as_printed": "Jessie Pinkham",
+     "role": "organizer"
+    },
+    {
+     "id": "name:deborah-coughlin-dblpbbxefef",
+     "as_printed": "Deborah Coughlin",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

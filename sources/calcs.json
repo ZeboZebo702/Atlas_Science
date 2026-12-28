@@ -1,0 +1,1372 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "calcs",
+  "short": "CALCS",
+  "name": "Workshop on Computational Approaches to Linguistic Code-Switching",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/calcs/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2018,
+   "dates": "July 15-20, 2018",
+   "place": "Melbourne, Australia",
+   "web": "https://aclanthology.org/volumes/W18-32/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alan-w-black-dblpbxalanwblack",
+   "name": "Alan W Black",
+   "aliases": [
+    "Alan W. Black"
+   ],
+   "dblp": [
+    "b/AlanWBlack"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khyathi-chandu-dblpbgcxjabh",
+   "name": "Khyathi Chandu",
+   "aliases": [],
+   "dblp": [
+    "162/9017"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julia-hirschberg-dblphxjuliahirschberg",
+   "name": "Julia Hirschberg",
+   "aliases": [],
+   "dblp": [
+    "h/JuliaHirschberg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thamar-solorio-dblphjxdfda",
+   "name": "Thamar Solorio",
+   "aliases": [],
+   "dblp": [
+    "79/3530"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-soto-dblpdhxjidj",
+   "name": "Victor Soto",
+   "aliases": [],
+   "dblp": [
+    "37/9839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:almeida-jacqueline-toribio-dblpbjdxjibd",
+   "name": "Almeida Jacqueline Toribio",
+   "aliases": [],
+   "dblp": [
+    "193/9813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-madotto-dblpbhexcjaf",
+   "name": "Andrea Madotto",
+   "aliases": [],
+   "dblp": [
+    "174/2905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-bullock-dblpdhxgibe",
+   "name": "Barbara Bullock",
+   "aliases": [],
+   "dblp": [
+    "37/6814"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chien-sheng-wu-dblpbiaxffdh",
+   "name": "Chien-Sheng Wu",
+   "aliases": [],
+   "dblp": [
+    "180/5537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:genta-indra-winata-dblpcbcxgdbi",
+   "name": "Genta Indra Winata",
+   "aliases": [],
+   "dblp": [
+    "212/6318"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kalika-bali-dblpbjxfhbh",
+   "name": "Kalika Bali",
+   "aliases": [],
+   "dblp": [
+    "19/5717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manoj-chinnakotla-dblpfixgagg",
+   "name": "Manoj Chinnakotla",
+   "aliases": [],
+   "dblp": [
+    "58/6066"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:monojit-choudhury-dblpcjxfieb",
+   "name": "Monojit Choudhury",
+   "aliases": [],
+   "dblp": [
+    "29/5841"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pascale-fung-dblpcjxebih",
+   "name": "Pascale Fung",
+   "aliases": [],
+   "dblp": [
+    "29/4187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sunayana-sitaram-dblpchxhgec",
+   "name": "Sunayana Sitaram",
+   "aliases": [],
+   "dblp": [
+    "27/7642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vishal-gupta-dblpggxgbha",
+   "name": "Vishal Gupta",
+   "aliases": [],
+   "dblp": [
+    "66/6170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fahad-alghamdi-dblpbiexjafc",
+   "name": "Fahad AlGhamdi",
+   "aliases": [],
+   "dblp": [
+    "184/9052"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gustavo-aguilar-dblpcafxjahe",
+   "name": "Gustavo Aguilar",
+   "aliases": [],
+   "dblp": [
+    "205/9074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mona-diab-dblpbfxedaf",
+   "name": "Mona Diab",
+   "aliases": [],
+   "dblp": [
+    "15/4305"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anil-kumar-singh-dblpdfxbdfeyb",
+   "name": "Anil Kumar Singh",
+   "aliases": [],
+   "dblp": [
+    "35/1354-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anshul-bawa-dblpcccxjfie",
+   "name": "Anshul Bawa",
+   "aliases": [],
+   "dblp": [
+    "222/9584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:biswanath-barik-dblpbfexieaj",
+   "name": "Biswanath Barik",
+   "aliases": [],
+   "dblp": [
+    "154/8409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjorn-gamback-dblpffxfadc",
+   "name": "Björn Gambäck",
+   "aliases": [],
+   "dblp": [
+    "55/5032"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brij-mohan-lal-srivastava-dblpbgjxjigg",
+   "name": "Brij Mohan Lal Srivastava",
+   "aliases": [],
+   "dblp": [
+    "169/9866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:changhan-wang-dblpbefxfdba",
+   "name": "Changhan Wang",
+   "aliases": [],
+   "dblp": [
+    "145/5310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-claeser-dblpcbcxaaif",
+   "name": "Daniel Claeser",
+   "aliases": [],
+   "dblp": [
+    "212/0085"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepthi-mave-dblpcccxjfic",
+   "name": "Deepthi Mave",
+   "aliases": [],
+   "dblp": [
+    "222/9582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dennis-felske-dblpcbcxadeh",
+   "name": "Dennis Felske",
+   "aliases": [],
+   "dblp": [
+    "212/0347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:devanshu-jain-dblpbghxegfd",
+   "name": "Devanshu Jain",
+   "aliases": [],
+   "dblp": [
+    "167/4653"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:douwe-kiela-dblpbdgxjbea",
+   "name": "Douwe Kiela",
+   "aliases": [],
+   "dblp": [
+    "136/9140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ekaterina-loginova-dblpcccxjfgd",
+   "name": "Ekaterina Loginova",
+   "aliases": [],
+   "dblp": [
+    "222/9563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-nyberg-dblpafxfjf",
+   "name": "Eric Nyberg",
+   "aliases": [],
+   "dblp": [
+    "05/595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-rincon-dblpcccxjfhh",
+   "name": "Eric Rincón",
+   "aliases": [],
+   "dblp": [
+    "222/9577"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-janke-dblpcccxjfge",
+   "name": "Florian Janke",
+   "aliases": [],
+   "dblp": [
+    "222/9564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gualberto-guzman-dblpbjdxjhig",
+   "name": "Gualberto Guzmán",
+   "aliases": [],
+   "dblp": [
+    "193/9786"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gunter-neumann-dblpjexcfbj",
+   "name": "Günter Neumann",
+   "aliases": [],
+   "dblp": [
+    "94/2519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:harsh-rangwani-dblpccaxajjb",
+   "name": "Harsh Rangwani",
+   "aliases": [],
+   "dblp": [
+    "220/0991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacqueline-serigos-dblpbjdxjgeg",
+   "name": "Jacqueline Serigos",
+   "aliases": [],
+   "dblp": [
+    "193/9646"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-philippe-bernardy-dblpehxjcj",
+   "name": "Jean-Philippe Bernardy",
+   "aliases": [],
+   "dblp": [
+    "47/929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:josef-van-genabith-dblpicxdeeh",
+   "name": "Josef van Genabith",
+   "aliases": [],
+   "dblp": [
+    "82/3447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyunghyun-cho-dblpebxjhdg",
+   "name": "Kyunghyun Cho",
+   "aliases": [],
+   "dblp": [
+    "41/9736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manish-shrivastava-dblpgfxdiib",
+   "name": "Manish Shrivastava",
+   "aliases": [],
+   "dblp": [
+    "65/3881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-kustikova-dblpcccxjfha",
+   "name": "Maria Kustikova",
+   "aliases": [],
+   "dblp": [
+    "222/9570"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mayank-darbari-dblpbdhxjiif",
+   "name": "Mayank Darbari",
+   "aliases": [],
+   "dblp": [
+    "137/9885"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammed-attia-dblpfjxibfd",
+   "name": "Mohammed Attia",
+   "aliases": [],
+   "dblp": [
+    "59/8153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parvathy-geetha-dblpcccxjfhj",
+   "name": "Parvathy Geetha",
+   "aliases": [],
+   "dblp": [
+    "222/9579"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rishabh-gupta-dblpidxgfff",
+   "name": "Rishabh Gupta",
+   "aliases": [],
+   "dblp": [
+    "83/6555"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saikrishna-rallabandi-dblpbghxedei",
+   "name": "SaiKrishna Rallabandi",
+   "aliases": [],
+   "dblp": [
+    "167/4348"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samantha-kent-dblpcbcxacjc",
+   "name": "Samantha Kent",
+   "aliases": [],
+   "dblp": [
+    "212/0292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shashwat-trivedi-dblpcccxjfgi",
+   "name": "Shashwat Trivedi",
+   "aliases": [],
+   "dblp": [
+    "222/9568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-dobnik-dblpjjxiede",
+   "name": "Simon Dobnik",
+   "aliases": [],
+   "dblp": [
+    "99/8434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-mayhew-dblpcccxjfifyb",
+   "name": "Stephen Mayhew",
+   "aliases": [],
+   "dblp": [
+    "222/9585-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sumeet-singh-dblpjdxcfdg",
+   "name": "Sumeet Singh",
+   "aliases": [],
+   "dblp": [
+    "93/2536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sunit-sivasankaran-dblpbecxebde",
+   "name": "Sunit Sivasankaran",
+   "aliases": [],
+   "dblp": [
+    "142/4134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suraj-maharjan-dblpbfaxfdij",
+   "name": "Suraj Maharjan",
+   "aliases": [],
+   "dblp": [
+    "150/5389"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-manzini-dblpbhexibie",
+   "name": "Thomas Manzini",
+   "aliases": [],
+   "dblp": [
+    "174/8184"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tongrui-li-dblpcccxjfgg",
+   "name": "Tongrui Li",
+   "aliases": [],
+   "dblp": [
+    "222/9566"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:utpal-kumar-sikdar-dblpaixiihg",
+   "name": "Utpal Kumar Sikdar",
+   "aliases": [],
+   "dblp": [
+    "08/8876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-sharath-dblpcccxjfhi",
+   "name": "Vivek Sharath",
+   "aliases": [],
+   "dblp": [
+    "222/9578"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wafia-adouane-dblpbiexihbe",
+   "name": "Wafia Adouane",
+   "aliases": [],
+   "dblp": [
+    "184/8714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wally-guzman-dblpcccxjfhf",
+   "name": "Wally Guzmán",
+   "aliases": [],
+   "dblp": [
+    "222/9575"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wolfgang-maier-dblpchxbjcb",
+   "name": "Wolfgang Maier",
+   "aliases": [],
+   "dblp": [
+    "27/1921"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:younes-samih-dblpabxbajfd",
+   "name": "Younes Samih",
+   "aliases": [],
+   "dblp": [
+    "01/10953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "calcs2018:000",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Joint Part-of-Speech and Language ID Tagging for Code-Switched Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:victor-soto-dblpdhxjidj",
+     "as_printed": "Victor Soto"
+    },
+    {
+     "id": "name:julia-hirschberg-dblphxjuliahirschberg",
+     "as_printed": "Julia Hirschberg"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:001",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Phone Merging For Code-Switched Speech Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sunit-sivasankaran-dblpbecxebde",
+     "as_printed": "Sunit Sivasankaran"
+    },
+    {
+     "id": "name:brij-mohan-lal-srivastava-dblpbgjxjigg",
+     "as_printed": "Brij Mohan Lal Srivastava"
+    },
+    {
+     "id": "name:sunayana-sitaram-dblpchxhgec",
+     "as_printed": "Sunayana Sitaram"
+    },
+    {
+     "id": "name:kalika-bali-dblpbjxfhbh",
+     "as_printed": "Kalika Bali"
+    },
+    {
+     "id": "name:monojit-choudhury-dblpcjxfieb",
+     "as_printed": "Monojit Choudhury"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:002",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Improving Neural Network Performance by Injecting Background Knowledge: Detecting Code-switching and Borrowing in Algerian texts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wafia-adouane-dblpbiexihbe",
+     "as_printed": "Wafia Adouane"
+    },
+    {
+     "id": "name:jean-philippe-bernardy-dblpehxjcj",
+     "as_printed": "Jean-Philippe Bernardy"
+    },
+    {
+     "id": "name:simon-dobnik-dblpjjxiede",
+     "as_printed": "Simon Dobnik"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:003",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Code-Mixed Question Answering Challenge: Crowd-sourcing Data and Techniques",
+   "session": "",
+   "people": [
+    {
+     "id": "name:khyathi-chandu-dblpbgcxjabh",
+     "as_printed": "Khyathi Chandu"
+    },
+    {
+     "id": "name:ekaterina-loginova-dblpcccxjfgd",
+     "as_printed": "Ekaterina Loginova"
+    },
+    {
+     "id": "name:vishal-gupta-dblpggxgbha",
+     "as_printed": "Vishal Gupta"
+    },
+    {
+     "id": "name:josef-van-genabith-dblpicxdeeh",
+     "as_printed": "Josef van Genabith"
+    },
+    {
+     "id": "name:gunter-neumann-dblpjexcfbj",
+     "as_printed": "Günter Neumann"
+    },
+    {
+     "id": "name:manoj-chinnakotla-dblpfixgagg",
+     "as_printed": "Manoj Chinnakotla"
+    },
+    {
+     "id": "name:eric-nyberg-dblpafxfjf",
+     "as_printed": "Eric Nyberg"
+    },
+    {
+     "id": "name:alan-w-black-dblpbxalanwblack",
+     "as_printed": "Alan W. Black"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:004",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Transliteration Better than Translation? Answering Code-mixed Questions over a Knowledge Base",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vishal-gupta-dblpggxgbha",
+     "as_printed": "Vishal Gupta"
+    },
+    {
+     "id": "name:manoj-chinnakotla-dblpfixgagg",
+     "as_printed": "Manoj Chinnakotla"
+    },
+    {
+     "id": "name:manish-shrivastava-dblpgfxdiib",
+     "as_printed": "Manish Shrivastava"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:005",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Language Identification and Analysis of Code-Switched Social Media Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:deepthi-mave-dblpcccxjfic",
+     "as_printed": "Deepthi Mave"
+    },
+    {
+     "id": "name:suraj-maharjan-dblpbfaxfdij",
+     "as_printed": "Suraj Maharjan"
+    },
+    {
+     "id": "name:thamar-solorio-dblphjxdfda",
+     "as_printed": "Thamar Solorio"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:006",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Code-Switching Language Modeling using Syntax-Aware Multi-Task Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:genta-indra-winata-dblpcbcxgdbi",
+     "as_printed": "Genta Indra Winata"
+    },
+    {
+     "id": "name:andrea-madotto-dblpbhexcjaf",
+     "as_printed": "Andrea Madotto"
+    },
+    {
+     "id": "name:chien-sheng-wu-dblpbiaxffdh",
+     "as_printed": "Chien-Sheng Wu"
+    },
+    {
+     "id": "name:pascale-fung-dblpcjxebih",
+     "as_printed": "Pascale Fung"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:007",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Predicting the presence of a Matrix Language in code-switching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:barbara-bullock-dblpdhxgibe",
+     "as_printed": "Barbara Bullock"
+    },
+    {
+     "id": "name:wally-guzman-dblpcccxjfhf",
+     "as_printed": "Wally Guzmán"
+    },
+    {
+     "id": "name:jacqueline-serigos-dblpbjdxjgeg",
+     "as_printed": "Jacqueline Serigos"
+    },
+    {
+     "id": "name:vivek-sharath-dblpcccxjfhi",
+     "as_printed": "Vivek Sharath"
+    },
+    {
+     "id": "name:almeida-jacqueline-toribio-dblpbjdxjibd",
+     "as_printed": "Almeida Jacqueline Toribio"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:008",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Automatic Detection of Code-switching Style from Acoustics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saikrishna-rallabandi-dblpbghxedei",
+     "as_printed": "SaiKrishna Rallabandi"
+    },
+    {
+     "id": "name:sunayana-sitaram-dblpchxhgec",
+     "as_printed": "Sunayana Sitaram"
+    },
+    {
+     "id": "name:alan-w-black-dblpbxalanwblack",
+     "as_printed": "Alan W Black"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:009",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Accommodation of Conversational Code-Choice",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anshul-bawa-dblpcccxjfie",
+     "as_printed": "Anshul Bawa"
+    },
+    {
+     "id": "name:monojit-choudhury-dblpcjxfieb",
+     "as_printed": "Monojit Choudhury"
+    },
+    {
+     "id": "name:kalika-bali-dblpbjxfhbh",
+     "as_printed": "Kalika Bali"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:010",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Language Informed Modeling of Code-Switched Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:khyathi-chandu-dblpbgcxjabh",
+     "as_printed": "Khyathi Chandu"
+    },
+    {
+     "id": "name:thomas-manzini-dblpbhexibie",
+     "as_printed": "Thomas Manzini"
+    },
+    {
+     "id": "name:sumeet-singh-dblpjdxcfdg",
+     "as_printed": "Sumeet Singh"
+    },
+    {
+     "id": "name:alan-w-black-dblpbxalanwblack",
+     "as_printed": "Alan W. Black"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:011",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "GHHT at CALCS 2018: Named Entity Recognition for Dialectal Arabic Using Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammed-attia-dblpfjxibfd",
+     "as_printed": "Mohammed Attia"
+    },
+    {
+     "id": "name:younes-samih-dblpabxbajfd",
+     "as_printed": "Younes Samih"
+    },
+    {
+     "id": "name:wolfgang-maier-dblpchxbjcb",
+     "as_printed": "Wolfgang Maier"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:012",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Simple Features for Strong Performance on Named Entity Recognition in Code-Switched Twitter Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:devanshu-jain-dblpbghxegfd",
+     "as_printed": "Devanshu Jain"
+    },
+    {
+     "id": "name:maria-kustikova-dblpcccxjfha",
+     "as_printed": "Maria Kustikova"
+    },
+    {
+     "id": "name:mayank-darbari-dblpbdhxjiif",
+     "as_printed": "Mayank Darbari"
+    },
+    {
+     "id": "name:rishabh-gupta-dblpidxgfff",
+     "as_printed": "Rishabh Gupta"
+    },
+    {
+     "id": "name:stephen-mayhew-dblpcccxjfifyb",
+     "as_printed": "Stephen Mayhew"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:013",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Bilingual Character Representation for Efficiently Addressing Out-of-Vocabulary Words in Code-Switching Named Entity Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:genta-indra-winata-dblpcbcxgdbi",
+     "as_printed": "Genta Indra Winata"
+    },
+    {
+     "id": "name:chien-sheng-wu-dblpbiaxffdh",
+     "as_printed": "Chien-Sheng Wu"
+    },
+    {
+     "id": "name:andrea-madotto-dblpbhexcjaf",
+     "as_printed": "Andrea Madotto"
+    },
+    {
+     "id": "name:pascale-fung-dblpcjxebih",
+     "as_printed": "Pascale Fung"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:014",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Named Entity Recognition on Code-Switched Data Using Conditional Random Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:utpal-kumar-sikdar-dblpaixiihg",
+     "as_printed": "Utpal Kumar Sikdar"
+    },
+    {
+     "id": "name:biswanath-barik-dblpbfexieaj",
+     "as_printed": "Biswanath Barik"
+    },
+    {
+     "id": "name:bjorn-gamback-dblpffxfadc",
+     "as_printed": "Björn Gambäck"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:015",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "The University of Texas System Submission for the Code-Switching Workshop Shared Task 2018",
+   "session": "",
+   "people": [
+    {
+     "id": "name:florian-janke-dblpcccxjfge",
+     "as_printed": "Florian Janke"
+    },
+    {
+     "id": "name:tongrui-li-dblpcccxjfgg",
+     "as_printed": "Tongrui Li"
+    },
+    {
+     "id": "name:eric-rincon-dblpcccxjfhh",
+     "as_printed": "Eric Rincón"
+    },
+    {
+     "id": "name:gualberto-guzman-dblpbjdxjhig",
+     "as_printed": "Gualberto Guzmán"
+    },
+    {
+     "id": "name:barbara-bullock-dblpdhxgibe",
+     "as_printed": "Barbara Bullock"
+    },
+    {
+     "id": "name:almeida-jacqueline-toribio-dblpbjdxjibd",
+     "as_printed": "Almeida Jacqueline Toribio"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:016",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Tackling Code-Switched NER: Participation of CMU",
+   "session": "",
+   "people": [
+    {
+     "id": "name:parvathy-geetha-dblpcccxjfhj",
+     "as_printed": "Parvathy Geetha"
+    },
+    {
+     "id": "name:khyathi-chandu-dblpbgcxjabh",
+     "as_printed": "Khyathi Chandu"
+    },
+    {
+     "id": "name:alan-w-black-dblpbxalanwblack",
+     "as_printed": "Alan W Black"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:017",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Multilingual Named Entity Recognition on Spanish-English Code-switched Tweets using Support Vector Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-claeser-dblpcbcxaaif",
+     "as_printed": "Daniel Claeser"
+    },
+    {
+     "id": "name:samantha-kent-dblpcbcxacjc",
+     "as_printed": "Samantha Kent"
+    },
+    {
+     "id": "name:dennis-felske-dblpcbcxadeh",
+     "as_printed": "Dennis Felske"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:018",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Named Entity Recognition on Code-Switched Data: Overview of the CALCS 2018 Shared Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gustavo-aguilar-dblpcafxjahe",
+     "as_printed": "Gustavo Aguilar"
+    },
+    {
+     "id": "name:fahad-alghamdi-dblpbiexjafc",
+     "as_printed": "Fahad AlGhamdi"
+    },
+    {
+     "id": "name:victor-soto-dblpdhxjidj",
+     "as_printed": "Victor Soto"
+    },
+    {
+     "id": "name:mona-diab-dblpbfxedaf",
+     "as_printed": "Mona Diab"
+    },
+    {
+     "id": "name:julia-hirschberg-dblphxjuliahirschberg",
+     "as_printed": "Julia Hirschberg"
+    },
+    {
+     "id": "name:thamar-solorio-dblphjxdfda",
+     "as_printed": "Thamar Solorio"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:019",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "IIT (BHU) Submission for the ACL Shared Task on Named Entity Recognition on Code-switched Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shashwat-trivedi-dblpcccxjfgi",
+     "as_printed": "Shashwat Trivedi"
+    },
+    {
+     "id": "name:harsh-rangwani-dblpccaxajjb",
+     "as_printed": "Harsh Rangwani"
+    },
+    {
+     "id": "name:anil-kumar-singh-dblpdfxbdfeyb",
+     "as_printed": "Anil Kumar Singh"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:020",
+   "edition": 1,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Code-Switched Named Entity Recognition with Embedding Attention",
+   "session": "",
+   "people": [
+    {
+     "id": "name:changhan-wang-dblpbefxfdba",
+     "as_printed": "Changhan Wang"
+    },
+    {
+     "id": "name:kyunghyun-cho-dblpebxjhdg",
+     "as_printed": "Kyunghyun Cho"
+    },
+    {
+     "id": "name:douwe-kiela-dblpbdgxjbea",
+     "as_printed": "Douwe Kiela"
+    }
+   ]
+  },
+  {
+   "id": "calcs2018:021",
+   "edition": 1,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "calcs2018:022",
+   "edition": 1,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:gustavo-aguilar-dblpcafxjahe",
+     "as_printed": "Gustavo Aguilar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fahad-alghamdi-dblpbiexjafc",
+     "as_printed": "Fahad AlGhamdi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:victor-soto-dblpdhxjidj",
+     "as_printed": "Victor Soto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thamar-solorio-dblphjxdfda",
+     "as_printed": "Thamar Solorio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mona-diab-dblpbfxedaf",
+     "as_printed": "Mona Diab",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julia-hirschberg-dblphxjuliahirschberg",
+     "as_printed": "Julia Hirschberg",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,688 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "iscats",
+  "short": "Scalable Summarization",
+  "name": "Workshop on Intelligent Scalable Text Summarization",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/iscats/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1997,
+   "dates": "July 7-12, 1997",
+   "place": "Madrid, Spain",
+   "web": "https://aclanthology.org/volumes/W97-07/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amit-singhal",
+   "name": "Amit Singhal",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bjornar-larsen-dblpejxfhei",
+   "name": "Bjornar Larsen",
+   "aliases": [],
+   "dblp": [
+    "49/5748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:branimir-boguraev-dblpagxcibd",
+   "name": "Branimir Boguraev",
+   "aliases": [],
+   "dblp": [
+    "06/2813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brigitte-endres-niggemeyer-dblpexbendresn",
+   "name": "Brigitte Endres-Niggemeyer",
+   "aliases": [],
+   "dblp": [
+    "e/BEndresN"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chinyew-lin-dblpgexgied",
+   "name": "ChinYew Lin",
+   "aliases": [],
+   "dblp": [
+    "64/6843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chinatsu-aone-dblphgxfjff",
+   "name": "Chinatsu Aone",
+   "aliases": [],
+   "dblp": [
+    "76/5955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-buckley-dblpfjxccca",
+   "name": "Chris Buckley",
+   "aliases": [],
+   "dblp": [
+    "59/2220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-kennedy-dblpafxdbgd",
+   "name": "Christopher Kennedy",
+   "aliases": [],
+   "dblp": [
+    "05/3163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-marcu-dblpafxfdcg",
+   "name": "Daniel Marcu",
+   "aliases": [],
+   "dblp": [
+    "05/5326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduard-hovy-dblpehxcefe",
+   "name": "Eduard Hovy",
+   "aliases": [],
+   "dblp": [
+    "47/2454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fumihito-nishino-dblpdexdeaf",
+   "name": "Fumihito Nishino",
+   "aliases": [],
+   "dblp": [
+    "34/3405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-pereira-lopes-dblpffxe",
+   "name": "Gabriel Pereira Lopes",
+   "aliases": [],
+   "dblp": [
+    "55/4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gerald-piat",
+   "name": "Gerald Piat",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-gorlinsky-dblpfgxgbi",
+   "name": "James Gorlinsky",
+   "aliases": [],
+   "dblp": [
+    "56/618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-luc-minel-dblpabxcjbj",
+   "name": "Jean-Luc Minel",
+   "aliases": [],
+   "dblp": [
+    "01/2919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-abracos-dblpahxgejd",
+   "name": "Jose Abracos",
+   "aliases": [],
+   "dblp": [
+    "07/6493"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karen-sparck-jones-dblpjxkarensparckjones",
+   "name": "Karen Sparck Jones",
+   "aliases": [],
+   "dblp": [
+    "j/KarenSparckJones"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mandar-mitra-dblpifxcaac",
+   "name": "Mandar Mitra",
+   "aliases": [],
+   "dblp": [
+    "85/2002"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-aretoulaki-dblpbixdcgj",
+   "name": "Maria Aretoulaki",
+   "aliases": [],
+   "dblp": [
+    "18/3269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mary-ellen-okurowski-dblpaaxfdfh",
+   "name": "Mary Ellen Okurowski",
+   "aliases": [],
+   "dblp": [
+    "00/5357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-elhadad-dblpgjxbhee",
+   "name": "Michael Elhadad",
+   "aliases": [],
+   "dblp": [
+    "69/1744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:regina-barzilay-dblpbxreginabarzilay",
+   "name": "Regina Barzilay",
+   "aliases": [],
+   "dblp": [
+    "b/ReginaBarzilay"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryo-ochitani-dblpiixbhf",
+   "name": "Ryo Ochitani",
+   "aliases": [],
+   "dblp": [
+    "88/175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simone-teufel-dblpgbxgece",
+   "name": "Simone Teufel",
+   "aliases": [],
+   "dblp": [
+    "61/6424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sylvaine-nugier-dblpgjxdceh",
+   "name": "Sylvaine Nugier",
+   "aliases": [],
+   "dblp": [
+    "69/3247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:therese-firmin-hand",
+   "name": "Therese Firmin Hand",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:udo-hahn-dblphxudohahn",
+   "name": "Udo Hahn",
+   "aliases": [],
+   "dblp": [
+    "h/UdoHahn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulrich-reimer-dblprxulrichreimer",
+   "name": "Ulrich Reimer",
+   "aliases": [],
+   "dblp": [
+    "r/UlrichReimer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshio-nakao-dblpabxfbff",
+   "name": "Yoshio Nakao",
+   "aliases": [],
+   "dblp": [
+    "01/5155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inderjeet-mani-dblphixbdda",
+   "name": "Inderjeet Mani",
+   "aliases": [],
+   "dblp": [
+    "78/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-maybury-dblpbjxcec",
+   "name": "Mark Maybury",
+   "aliases": [],
+   "dblp": [
+    "19/242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "iscats1997:000",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Summarising: Where are we now? Where should we go?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karen-sparck-jones-dblpjxkarensparckjones",
+     "as_printed": "Karen Sparck Jones"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:001",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Salience-based Content Characterisation of Text Documents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:branimir-boguraev-dblpagxcibd",
+     "as_printed": "Branimir Boguraev"
+    },
+    {
+     "id": "name:christopher-kennedy-dblpafxdbgd",
+     "as_printed": "Christopher Kennedy"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:002",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Using Lexical Chains for Text Summarization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:regina-barzilay-dblpbxreginabarzilay",
+     "as_printed": "Regina Barzilay"
+    },
+    {
+     "id": "name:michael-elhadad-dblpgjxbhee",
+     "as_printed": "Michael Elhadad"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:003",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Automated Text Summarization in SUMMARIST",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eduard-hovy-dblpehxcefe",
+     "as_printed": "Eduard Hovy"
+    },
+    {
+     "id": "name:chinyew-lin-dblpgexgied",
+     "as_printed": "ChinYew Lin"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:004",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "How to Appreciate the Quality of Automatic Text Summarization? Examples of FAN and MLUCE Protocols and their Results on SERAPHIN",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jean-luc-minel-dblpabxcjbj",
+     "as_printed": "Jean-Luc Minel"
+    },
+    {
+     "id": "name:sylvaine-nugier-dblpgjxdceh",
+     "as_printed": "Sylvaine Nugier"
+    },
+    {
+     "id": "name:gerald-piat",
+     "as_printed": "Gerald Piat"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:005",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "A Proposal for Task-based Evaluation of Text Summarization Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:therese-firmin-hand",
+     "as_printed": "Therese Firmin Hand"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:006",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Automatic Text Summarization by Paragraph Extraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mandar-mitra-dblpifxcaac",
+     "as_printed": "Mandar Mitra"
+    },
+    {
+     "id": "name:amit-singhal",
+     "as_printed": "Amit Singhal"
+    },
+    {
+     "id": "name:chris-buckley-dblpfjxccca",
+     "as_printed": "Chris Buckley"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:007",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Goal-Directed Approach for Text Summarization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ryo-ochitani-dblpiixbhf",
+     "as_printed": "Ryo Ochitani"
+    },
+    {
+     "id": "name:yoshio-nakao-dblpabxfbff",
+     "as_printed": "Yoshio Nakao"
+    },
+    {
+     "id": "name:fumihito-nishino-dblpdexdeaf",
+     "as_printed": "Fumihito Nishino"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:008",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Statistical methods for retrieving most significant paragraphs in newspaper articles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jose-abracos-dblpahxgejd",
+     "as_printed": "Jose Abracos"
+    },
+    {
+     "id": "name:gabriel-pereira-lopes-dblpffxe",
+     "as_printed": "Gabriel Pereira Lopes"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:009",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "Sentence extraction as a classification task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simone-teufel-dblpgbxgece",
+     "as_printed": "Simone Teufel"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:010",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "A Scalable Summarization System Using Robust NLP",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chinatsu-aone-dblphgxfjff",
+     "as_printed": "Chinatsu Aone"
+    },
+    {
+     "id": "name:mary-ellen-okurowski-dblpaaxfdfh",
+     "as_printed": "Mary Ellen Okurowski"
+    },
+    {
+     "id": "name:james-gorlinsky-dblpfgxgbi",
+     "as_printed": "James Gorlinsky"
+    },
+    {
+     "id": "name:bjornar-larsen-dblpejxfhei",
+     "as_printed": "Bjornar Larsen"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:011",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "COSY-MATS: An Intelligent and Scalable Summarisation Shell",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maria-aretoulaki-dblpbixdcgj",
+     "as_printed": "Maria Aretoulaki"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:012",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "From discourse structures to text summaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-marcu-dblpafxfdcg",
+     "as_printed": "Daniel Marcu"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:013",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "SimSum: Simulation of summarizing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brigitte-endres-niggemeyer-dblpexbendresn",
+     "as_printed": "Brigitte Endres-Niggemeyer"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:014",
+   "edition": 1,
+   "year": 1997,
+   "kind": "paper",
+   "title": "A Formal Model of Text Summarization Based on Condensation Operators of a Terminological Logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ulrich-reimer-dblprxulrichreimer",
+     "as_printed": "Ulrich Reimer"
+    },
+    {
+     "id": "name:udo-hahn-dblphxudohahn",
+     "as_printed": "Udo Hahn"
+    }
+   ]
+  },
+  {
+   "id": "iscats1997:015",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iscats1997:016",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:inderjeet-mani-dblphixbdda",
+     "as_printed": "Inderjeet Mani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-maybury-dblpbjxcec",
+     "as_printed": "Mark Maybury",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "psychocomp",
+  "short": "PsychoCompLA",
+  "name": "Workshop on Psychocomputational Models of Human Language Acquisition",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/psychocomp/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2005,
+   "dates": "June 25-30, 2005",
+   "place": "Ann Arbor, MI, USA",
+   "web": "https://aclanthology.org/volumes/W05-05/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:colin-sprague",
+   "name": "Colin Sprague",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:irina-matveeva-dblpafxdbdi",
+   "name": "Irina Matveeva",
+   "aliases": [],
+   "dblp": [
+    "05/3138"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-goldsmith-dblpeixfcjh",
+   "name": "John Goldsmith",
+   "aliases": [],
+   "dblp": [
+    "48/5297"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-hu",
+   "name": "Yu Hu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-gregory-sakas-dblpfcxffbg",
+   "name": "William Gregory Sakas",
+   "aliases": [],
+   "dblp": [
+    "52/5516"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:afra-alishahi-dblpgjxigjj",
+   "name": "Afra Alishahi",
+   "aliases": [],
+   "dblp": [
+    "69/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-lenci-dblpacxchab",
+   "name": "Alessandro Lenci",
+   "aliases": [],
+   "dblp": [
+    "02/2701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ari-rappoport-dblpaexebc",
+   "name": "Ari Rappoport",
+   "aliases": [],
+   "dblp": [
+    "04/412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-macwhinney-dblpdjxecd",
+   "name": "Brian MacWhinney",
+   "aliases": [],
+   "dblp": [
+    "39/423"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felice-dell-orletta-dblpdexibbe",
+   "name": "Felice Dell’Orletta",
+   "aliases": [],
+   "dblp": [
+    "34/8114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:iglika-stoyneshka-dblpgbxigjj",
+   "name": "Iglika Stoyneshka",
+   "aliases": [],
+   "dblp": [
+    "61/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:janet-dean-fodor-dblpedxigjj",
+   "name": "Janet Dean Fodor",
+   "aliases": [],
+   "dblp": [
+    "43/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lidiya-tornyova-dblpgdxigjj",
+   "name": "Lidiya Tornyova",
+   "aliases": [],
+   "dblp": [
+    "63/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lisa-pearl-dblpfexbddd",
+   "name": "Lisa Pearl",
+   "aliases": [],
+   "dblp": [
+    "54/1333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marshall-r-mayberry-dblpfgxegah",
+   "name": "Marshall R. Mayberry",
+   "aliases": [],
+   "dblp": [
+    "56/4607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-w-crocker-dblpcxmatthewwcrocker",
+   "name": "Matthew W. Crocker",
+   "aliases": [],
+   "dblp": [
+    "c/MatthewWCrocker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pia-knoeferle-dblpdbxgfib",
+   "name": "Pia Knoeferle",
+   "aliases": [],
+   "dblp": [
+    "31/6581"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simonetta-montemagni-dblpifxbbhg",
+   "name": "Simonetta Montemagni",
+   "aliases": [],
+   "dblp": [
+    "85/1176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sourabh-niyogi-dblpdcxddde",
+   "name": "Sourabh Niyogi",
+   "aliases": [],
+   "dblp": [
+    "32/3334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suzanne-stevenson-dblpjjxeaab",
+   "name": "Suzanne Stevenson",
+   "aliases": [],
+   "dblp": [
+    "99/4001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vera-sheinman-dblpjaxbefe",
+   "name": "Vera Sheinman",
+   "aliases": [],
+   "dblp": [
+    "90/1454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vito-pirrelli-dblpccxjcj",
+   "name": "Vito Pirrelli",
+   "aliases": [],
+   "dblp": [
+    "22/929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:w-garrett-mitchener",
+   "name": "W. Garrett Mitchener",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuan-nga-cao-kam-dblpiexigjj",
+   "name": "Xuân-Nga Cao Kam",
+   "aliases": [],
+   "dblp": [
+    "84/8699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-clark-dblpcbxbgf",
+   "name": "Alexander Clark",
+   "aliases": [],
+   "dblp": [
+    "21/165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aris-xanthos-dblpgfxifb",
+   "name": "Aris Xanthos",
+   "aliases": [],
+   "dblp": [
+    "65/851"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-cussens-dblpjhxbeea",
+   "name": "James Cussens",
+   "aliases": [],
+   "dblp": [
+    "97/1440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:royal-holloway-dblpagxjafh",
+   "name": "Royal Holloway",
+   "aliases": [],
+   "dblp": [
+    "06/9057"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "psychocomp2005:000",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "The Input for Syntactic Acquisition: Solutions from Language Change Modeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lisa-pearl-dblpfexbddd",
+     "as_printed": "Lisa Pearl"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:001",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Simulating Language Change in the Presence of Non-Idealized Syntax",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-garrett-mitchener",
+     "as_printed": "W. Garrett Mitchener"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:002",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Using Morphology and Syntax Together in Unsupervised Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-hu",
+     "as_printed": "Yu Hu"
+    },
+    {
+     "id": "name:irina-matveeva-dblpafxdbdi",
+     "as_printed": "Irina Matveeva"
+    },
+    {
+     "id": "name:john-goldsmith-dblpeixfcjh",
+     "as_printed": "John Goldsmith"
+    },
+    {
+     "id": "name:colin-sprague",
+     "as_printed": "Colin Sprague"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:003",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Refining the SED Heuristic for Morpheme Discovery: Another Look at Swahili",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-hu",
+     "as_printed": "Yu Hu"
+    },
+    {
+     "id": "name:irina-matveeva-dblpafxdbdi",
+     "as_printed": "Irina Matveeva"
+    },
+    {
+     "id": "name:john-goldsmith-dblpeixfcjh",
+     "as_printed": "John Goldsmith"
+    },
+    {
+     "id": "name:colin-sprague",
+     "as_printed": "Colin Sprague"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:004",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A Connectionist Model of Language-Scene Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marshall-r-mayberry-dblpfgxegah",
+     "as_printed": "Marshall R. Mayberry"
+    },
+    {
+     "id": "name:matthew-w-crocker-dblpcxmatthewwcrocker",
+     "as_printed": "Matthew W. Crocker"
+    },
+    {
+     "id": "name:pia-knoeferle-dblpdbxgfib",
+     "as_printed": "Pia Knoeferle"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:005",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A Second Language Acquisition Model Using Example Generalization and Concept Categories",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ari-rappoport-dblpaexebc",
+     "as_printed": "Ari Rappoport"
+    },
+    {
+     "id": "name:vera-sheinman-dblpjaxbefe",
+     "as_printed": "Vera Sheinman"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:006",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Item Based Constructions and the Logical Problem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brian-macwhinney-dblpdjxecd",
+     "as_printed": "Brian MacWhinney"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:007",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Statistics vs. UG in Language Acquisition: Does a Bigram Analysis Predict Auxiliary Inversion?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xuan-nga-cao-kam-dblpiexigjj",
+     "as_printed": "Xuân-Nga Cao Kam"
+    },
+    {
+     "id": "name:iglika-stoyneshka-dblpgbxigjj",
+     "as_printed": "Iglika Stoyneshka"
+    },
+    {
+     "id": "name:lidiya-tornyova-dblpgdxigjj",
+     "as_printed": "Lidiya Tornyova"
+    },
+    {
+     "id": "name:william-gregory-sakas-dblpfcxffbg",
+     "as_printed": "William Gregory Sakas"
+    },
+    {
+     "id": "name:janet-dean-fodor-dblpedxigjj",
+     "as_printed": "Janet Dean Fodor"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:008",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Climbing the Path to Grammar: A Maximum Entropy Model of Subject/Object Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:felice-dell-orletta-dblpdexibbe",
+     "as_printed": "Felice Dell’Orletta"
+    },
+    {
+     "id": "name:alessandro-lenci-dblpacxchab",
+     "as_printed": "Alessandro Lenci"
+    },
+    {
+     "id": "name:simonetta-montemagni-dblpifxbbhg",
+     "as_printed": "Simonetta Montemagni"
+    },
+    {
+     "id": "name:vito-pirrelli-dblpccxjcj",
+     "as_printed": "Vito Pirrelli"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:009",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "The Acquisition and Use of Argument Structure Constructions: A Bayesian Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:afra-alishahi-dblpgjxigjj",
+     "as_printed": "Afra Alishahi"
+    },
+    {
+     "id": "name:suzanne-stevenson-dblpjjxeaab",
+     "as_printed": "Suzanne Stevenson"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:010",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Steps Toward Deep Lexical Acquisition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sourabh-niyogi-dblpdcxddde",
+     "as_printed": "Sourabh Niyogi"
+    }
+   ]
+  },
+  {
+   "id": "psychocomp2005:011",
+   "edition": 1,
+   "year": 2005,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "psychocomp2005:012",
+   "edition": 1,
+   "year": 2005,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:william-gregory-sakas-dblpfcxffbg",
+     "as_printed": "William Gregory Sakas",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alexander-clark-dblpcbxbgf",
+     "as_printed": "Alexander Clark",
+     "role": "organizer"
+    },
+    {
+     "id": "name:royal-holloway-dblpagxjafh",
+     "as_printed": "Royal Holloway",
+     "role": "organizer"
+    },
+    {
+     "id": "name:james-cussens-dblpjhxbeea",
+     "as_printed": "James Cussens",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aris-xanthos-dblpgfxifb",
+     "as_printed": "Aris Xanthos",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

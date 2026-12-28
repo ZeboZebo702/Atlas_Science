@@ -1,0 +1,624 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mtse",
+  "short": "Evaluation Measures",
+  "name": "Workshop on Intrinsic and Extrinsic Evaluation Measures for Machine Translation and/or Summarization",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ACL_atlas",
+  "site": "https://atlas-science.github.io/ACL_atlas/mtse/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2005,
+   "dates": "June 25-30, 2005",
+   "place": "Ann Arbor, MI, USA",
+   "web": "https://aclanthology.org/volumes/W05-09/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alon-lavie-dblpgexcdgj",
+   "name": "Alon Lavie",
+   "aliases": [],
+   "dblp": [
+    "64/2369"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anselmo-penas-dblpihxccih",
+   "name": "Anselmo Peñas",
+   "aliases": [],
+   "dblp": [
+    "87/2287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:balakrishna-kolluru-dblpfaxbiei",
+   "name": "BalaKrishna Kolluru",
+   "aliases": [],
+   "dblp": [
+    "50/1848"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bonnie-dorr-dblpdxbonniejdorr",
+   "name": "Bonnie Dorr",
+   "aliases": [],
+   "dblp": [
+    "d/BonnieJDorr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christof-monz-dblpmxchristofmonz",
+   "name": "Christof Monz",
+   "aliases": [],
+   "dblp": [
+    "m/ChristofMonz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-gildea-dblpfbxiee",
+   "name": "Daniel Gildea",
+   "aliases": [],
+   "dblp": [
+    "51/844"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-vilar-dblpagxgiid",
+   "name": "David Vilar",
+   "aliases": [],
+   "dblp": [
+    "06/6883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-zajic-dblphcxdgdi",
+   "name": "David Zajic",
+   "aliases": [],
+   "dblp": [
+    "72/3638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dina-demner-fushman-dblpfjxcacj",
+   "name": "Dina Demner-Fushman",
+   "aliases": [],
+   "dblp": [
+    "59/2029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ding-liu-dblpcgxfcaa",
+   "name": "Ding Liu",
+   "aliases": [],
+   "dblp": [
+    "26/5200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrique-amigo-dblphbxfbhe",
+   "name": "Enrique Amigó",
+   "aliases": [],
+   "dblp": [
+    "71/5174"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:felisa-verdejo-dblpvxmfelisaverdejo",
+   "name": "Felisa Verdejo",
+   "aliases": [],
+   "dblp": [
+    "v/MFelisaVerdejo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-murray-dblpgjxejgb",
+   "name": "Gabriel Murray",
+   "aliases": [],
+   "dblp": [
+    "69/4961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregor-leusch-dblpbbxbdhc",
+   "name": "Gregor Leusch",
+   "aliases": [],
+   "dblp": [
+    "11/1372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hermann-ney-dblpnxhermannney",
+   "name": "Hermann Ney",
+   "aliases": [],
+   "dblp": [
+    "n/HermannNey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-carletta-dblpghxfdec",
+   "name": "Jean Carletta",
+   "aliases": [],
+   "dblp": [
+    "67/5342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jimmy-lin-dblpaaxhhdj",
+   "name": "Jimmy Lin",
+   "aliases": [],
+   "dblp": [
+    "00/7739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:johanna-moore-dblpmxjohannadmoore",
+   "name": "Johanna Moore",
+   "aliases": [],
+   "dblp": [
+    "m/JohannaDMoore"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-t-maxwell-dblphbxbidi",
+   "name": "John T. Maxwell",
+   "aliases": [],
+   "dblp": [
+    "71/1838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julio-gonzalo-dblpfcxdffj",
+   "name": "Julio Gonzalo",
+   "aliases": [],
+   "dblp": [
+    "52/3559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-ueffing-dblpiixdjdi",
+   "name": "Nicola Ueffing",
+   "aliases": [],
+   "dblp": [
+    "88/3938"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-schwartz-dblpfhxbgfi",
+   "name": "Richard Schwartz",
+   "aliases": [],
+   "dblp": [
+    "57/1658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:satanjeev-banerjee-dblphgxbgfj",
+   "name": "Satanjeev Banerjee",
+   "aliases": [],
+   "dblp": [
+    "76/1659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stacy-president-dblpdhxfdcc",
+   "name": "Stacy President",
+   "aliases": [],
+   "dblp": [
+    "37/5322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-riezler-dblpddxcgdb",
+   "name": "Stefan Riezler",
+   "aliases": [],
+   "dblp": [
+    "33/2631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steve-renals-dblpddxdhjc",
+   "name": "Steve Renals",
+   "aliases": [],
+   "dblp": [
+    "33/3792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+   "name": "Yoshihiko Gotoh",
+   "aliases": [],
+   "dblp": [
+    "52/6271"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chin-yew-lin-dblpgexgied",
+   "name": "Chin-Yew Lin",
+   "aliases": [],
+   "dblp": [
+    "64/6843"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:clare-voss-dblpebxdhjc",
+   "name": "Clare Voss",
+   "aliases": [],
+   "dblp": [
+    "41/3792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jade-goldstein-dblpehxeiib",
+   "name": "Jade Goldstein",
+   "aliases": [],
+   "dblp": [
+    "47/4881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mtse2005:000",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "A Methodology for Extrinsic Evaluation of Text Summarization: Does ROUGE Correlate?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bonnie-dorr-dblpdxbonniejdorr",
+     "as_printed": "Bonnie Dorr"
+    },
+    {
+     "id": "name:christof-monz-dblpmxchristofmonz",
+     "as_printed": "Christof Monz"
+    },
+    {
+     "id": "name:stacy-president-dblpdhxfdcc",
+     "as_printed": "Stacy President"
+    },
+    {
+     "id": "name:richard-schwartz-dblpfhxbgfi",
+     "as_printed": "Richard Schwartz"
+    },
+    {
+     "id": "name:david-zajic-dblphcxdgdi",
+     "as_printed": "David Zajic"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:001",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "On the Subjectivity of Human Authored Summaries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:balakrishna-kolluru-dblpfaxbiei",
+     "as_printed": "BalaKrishna Kolluru"
+    },
+    {
+     "id": "name:yoshihiko-gotoh-dblpfcxgchb",
+     "as_printed": "Yoshihiko Gotoh"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:002",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Preprocessing and Normalization for Automatic Evaluation of Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gregor-leusch-dblpbbxbdhc",
+     "as_printed": "Gregor Leusch"
+    },
+    {
+     "id": "name:nicola-ueffing-dblpiixdjdi",
+     "as_printed": "Nicola Ueffing"
+    },
+    {
+     "id": "name:david-vilar-dblpagxgiid",
+     "as_printed": "David Vilar"
+    },
+    {
+     "id": "name:hermann-ney-dblpnxhermannney",
+     "as_printed": "Hermann Ney"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:003",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Syntactic Features for Evaluation of Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ding-liu-dblpcgxfcaa",
+     "as_printed": "Ding Liu"
+    },
+    {
+     "id": "name:daniel-gildea-dblpfbxiee",
+     "as_printed": "Daniel Gildea"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:004",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Evaluating Automatic Summaries of Meeting Recordings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriel-murray-dblpgjxejgb",
+     "as_printed": "Gabriel Murray"
+    },
+    {
+     "id": "name:steve-renals-dblpddxdhjc",
+     "as_printed": "Steve Renals"
+    },
+    {
+     "id": "name:jean-carletta-dblpghxfdec",
+     "as_printed": "Jean Carletta"
+    },
+    {
+     "id": "name:johanna-moore-dblpmxjohannadmoore",
+     "as_printed": "Johanna Moore"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:005",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Evaluating Summaries and Answers: Two Sides of the Same Coin?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jimmy-lin-dblpaaxhhdj",
+     "as_printed": "Jimmy Lin"
+    },
+    {
+     "id": "name:dina-demner-fushman-dblpfjxcacj",
+     "as_printed": "Dina Demner-Fushman"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:006",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "Evaluating DUC 2004 Tasks with the QARLA Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:enrique-amigo-dblphbxfbhe",
+     "as_printed": "Enrique Amigó"
+    },
+    {
+     "id": "name:julio-gonzalo-dblpfcxdffj",
+     "as_printed": "Julio Gonzalo"
+    },
+    {
+     "id": "name:anselmo-penas-dblpihxccih",
+     "as_printed": "Anselmo Peñas"
+    },
+    {
+     "id": "name:felisa-verdejo-dblpvxmfelisaverdejo",
+     "as_printed": "Felisa Verdejo"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:007",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "On Some Pitfalls in Automatic Evaluation and Significance Testing for MT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefan-riezler-dblpddxcgdb",
+     "as_printed": "Stefan Riezler"
+    },
+    {
+     "id": "name:john-t-maxwell-dblphbxbidi",
+     "as_printed": "John T. Maxwell"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:008",
+   "edition": 1,
+   "year": 2005,
+   "kind": "paper",
+   "title": "METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:satanjeev-banerjee-dblphgxbgfj",
+     "as_printed": "Satanjeev Banerjee"
+    },
+    {
+     "id": "name:alon-lavie-dblpgexcdgj",
+     "as_printed": "Alon Lavie"
+    }
+   ]
+  },
+  {
+   "id": "mtse2005:009",
+   "edition": 1,
+   "year": 2005,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mtse2005:010",
+   "edition": 1,
+   "year": 2005,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jade-goldstein-dblpehxeiib",
+     "as_printed": "Jade Goldstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alon-lavie-dblpgexcdgj",
+     "as_printed": "Alon Lavie",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chin-yew-lin-dblpgexgied",
+     "as_printed": "Chin-Yew Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:clare-voss-dblpebxdhjc",
+     "as_printed": "Clare Voss",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

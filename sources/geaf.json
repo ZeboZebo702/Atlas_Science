@@ -1,0 +1,911 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "geaf",
+  "short": "GEAF",
+  "name": "Grammar Engineering Across Frameworks Workshop",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/geaf/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2009,
+   "dates": "August 2-7, 2009",
+   "place": "Singapore",
+   "web": "https://aclanthology.org/volumes/W09-26/",
+   "programme": true,
+   "host": "acl"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "July 26-31, 2015",
+   "place": "Beijing, China",
+   "web": "https://aclanthology.org/volumes/W15-33/",
+   "programme": true,
+   "host": "acl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:aarne-ranta-dblphfxdgcc",
+   "name": "Aarne Ranta",
+   "aliases": [],
+   "dblp": [
+    "75/3622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sanghoun-song-dblpefxjhha",
+   "name": "Sanghoun Song",
+   "aliases": [],
+   "dblp": [
+    "45/9770"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:berthold-crysmann-dblpgexbddj",
+   "name": "Berthold Crysmann",
+   "aliases": [],
+   "dblp": [
+    "64/1339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francis-bond-dblpgbxbiai",
+   "name": "Francis Bond",
+   "aliases": [],
+   "dblp": [
+    "61/1808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tracy-holloway-king-dblpfjxghic",
+   "name": "Tracy Holloway King",
+   "aliases": [],
+   "dblp": [
+    "59/6782"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+   "name": "Anoop Sarkar",
+   "aliases": [],
+   "dblp": [
+    "s/AnoopSarkar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ascander-dost-dblpcbdxdfcd",
+   "name": "Ascander Dost",
+   "aliases": [],
+   "dblp": [
+    "213/3523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bart-cramer-dblpdbxdbbi",
+   "name": "Bart Cramer",
+   "aliases": [],
+   "dblp": [
+    "31/3118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-lyngfelt-dblpbfexgcci",
+   "name": "Benjamin Lyngfelt",
+   "aliases": [],
+   "dblp": [
+    "154/6228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beth-ann-hockey-dblpffxcgbc",
+   "name": "Beth Ann Hockey",
+   "aliases": [],
+   "dblp": [
+    "55/2612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christina-unger-dblpfaxjhgg",
+   "name": "Christina Unger",
+   "aliases": [],
+   "dblp": [
+    "50/9766"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dana-dannells-dblpgbxcadj",
+   "name": "Dana Dannélls",
+   "aliases": [],
+   "dblp": [
+    "61/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-vidal-hussey",
+   "name": "Daniel Vidal Hussey",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-de-kok-dblpjcxjabi",
+   "name": "Daniël de Kok",
+   "aliases": [],
+   "dblp": [
+    "92/9018"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-moeljadi-dblpcbexchjb",
+   "name": "David Moeljadi",
+   "aliases": [],
+   "dblp": [
+    "214/2791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eva-banik-dblpcdxibga",
+   "name": "Eva Banik",
+   "aliases": [],
+   "dblp": [
+    "23/8160"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gertjan-van-noord-dblpajxebed",
+   "name": "Gertjan van Noord",
+   "aliases": [],
+   "dblp": [
+    "09/4143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jianqiang-ma-dblpfbxchjb",
+   "name": "Jianqiang Ma",
+   "aliases": [],
+   "dblp": [
+    "51/2791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krasimir-angelov-dblphcxedde",
+   "name": "Krasimir Angelov",
+   "aliases": [],
+   "dblp": [
+    "72/4334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manjuan-duan-dblpbeixjded",
+   "name": "Manjuan Duan",
+   "aliases": [],
+   "dblp": [
+    "148/9343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manny-rayner-dblpaaxbghf",
+   "name": "Manny Rayner",
+   "aliases": [],
+   "dblp": [
+    "00/1675"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:normunds-gruzitis-dblpehxebbe",
+   "name": "Normunds Gruzitis",
+   "aliases": [],
+   "dblp": [
+    "47/4114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:olga-gurevich-dblpbjxfded",
+   "name": "Olga Gurevich",
+   "aliases": [],
+   "dblp": [
+    "19/5343"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paula-estrella-dblpfgxfcic",
+   "name": "Paula Estrella",
+   "aliases": [],
+   "dblp": [
+    "56/5282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pierrette-bouillon-dblpjixgfcb",
+   "name": "Pierrette Bouillon",
+   "aliases": [],
+   "dblp": [
+    "98/6521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ramona-enache-dblphcxhjcj",
+   "name": "Ramona Enache",
+   "aliases": [],
+   "dblp": [
+    "72/7929"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-waterman-dblpaexceej",
+   "name": "Scott Waterman",
+   "aliases": [],
+   "dblp": [
+    "04/2449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sina-zarriess-dblpejxibff",
+   "name": "Sina Zarrieß",
+   "aliases": [],
+   "dblp": [
+    "49/8155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-hallgren-dblpibxfci",
+   "name": "Thomas Hallgren",
+   "aliases": [],
+   "dblp": [
+    "81/528"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-schuler-dblpcbxeb",
+   "name": "William Schuler",
+   "aliases": [],
+   "dblp": [
+    "21/41"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-zhang",
+   "name": "Yi Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yudong-liu-dblpaexcbbi",
+   "name": "Yudong Liu",
+   "aliases": [],
+   "dblp": [
+    "04/2118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yukie-nakao-dblpdfxfjde",
+   "name": "Yukie Nakao",
+   "aliases": [],
+   "dblp": [
+    "35/5934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenzhen-fan",
+   "name": "Zhenzhen Fan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emily-m-bender-dblpffxfgdi",
+   "name": "Emily M. Bender",
+   "aliases": [],
+   "dblp": [
+    "55/5638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lori-levin-dblpchxcigd",
+   "name": "Lori Levin",
+   "aliases": [],
+   "dblp": [
+    "27/2863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marianne-santaholma-dblpjhxcadj",
+   "name": "Marianne Santaholma",
+   "aliases": [],
+   "dblp": [
+    "97/2039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefan-muller-dblpcgxeibh",
+   "name": "Stefan Müller",
+   "aliases": [],
+   "dblp": [
+    "26/4817"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yannick-parmentier-dblpabxfjdbyb",
+   "name": "Yannick Parmentier",
+   "aliases": [],
+   "dblp": [
+    "01/5931-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "geaf2009:000",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Exploration of the LTAG-Spinal Formalism and Treebank for Semantic Role Labeling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yudong-liu-dblpaexcbbi",
+     "as_printed": "Yudong Liu"
+    },
+    {
+     "id": "name:anoop-sarkar-dblpsxanoopsarkar",
+     "as_printed": "Anoop Sarkar"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:001",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Developing German Semantics on the basis of Parallel LFG Grammars",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sina-zarriess-dblpejxibff",
+     "as_printed": "Sina Zarrieß"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:002",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Mining of Parsed Data to Derive Deverbal Argument Structure",
+   "session": "",
+   "people": [
+    {
+     "id": "name:olga-gurevich-dblpbjxfded",
+     "as_printed": "Olga Gurevich"
+    },
+    {
+     "id": "name:scott-waterman-dblpaexceej",
+     "as_printed": "Scott Waterman"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:003",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Autosegmental representations in an HPSG of Hausa",
+   "session": "",
+   "people": [
+    {
+     "id": "name:berthold-crysmann-dblpgexbddj",
+     "as_printed": "Berthold Crysmann"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:004",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Construction of a German HPSG grammar from a detailed treebank",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bart-cramer-dblpdbxdbbi",
+     "as_printed": "Bart Cramer"
+    },
+    {
+     "id": "name:yi-zhang",
+     "as_printed": "Yi Zhang"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:005",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Parenthetical Constructions - an Argument against Modularity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eva-banik-dblpcdxibga",
+     "as_printed": "Eva Banik"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:006",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Using Artificially Generated Data to Evaluate Statistical Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manny-rayner-dblpaaxbghf",
+     "as_printed": "Manny Rayner"
+    },
+    {
+     "id": "name:paula-estrella-dblpfgxfcic",
+     "as_printed": "Paula Estrella"
+    },
+    {
+     "id": "name:pierrette-bouillon-dblpjixgfcb",
+     "as_printed": "Pierrette Bouillon"
+    },
+    {
+     "id": "name:beth-ann-hockey-dblpffxcgbc",
+     "as_printed": "Beth Ann Hockey"
+    },
+    {
+     "id": "name:yukie-nakao-dblpdfxfjde",
+     "as_printed": "Yukie Nakao"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:007",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Using Large-scale Parser Output to Guide Grammar Development",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ascander-dost-dblpcbdxdfcd",
+     "as_printed": "Ascander Dost"
+    },
+    {
+     "id": "name:tracy-holloway-king-dblpfjxghic",
+     "as_printed": "Tracy Holloway King"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:008",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "A generalized method for iterative error mining in parsing results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-de-kok-dblpjcxjabi",
+     "as_printed": "Daniël de Kok"
+    },
+    {
+     "id": "name:jianqiang-ma-dblpfbxchjb",
+     "as_printed": "Jianqiang Ma"
+    },
+    {
+     "id": "name:gertjan-van-noord-dblpajxebed",
+     "as_printed": "Gertjan van Noord"
+    }
+   ]
+  },
+  {
+   "id": "geaf2009:009",
+   "edition": 1,
+   "year": 2009,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "geaf2009:010",
+   "edition": 1,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tracy-holloway-king-dblpfjxghic",
+     "as_printed": "Tracy Holloway King",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marianne-santaholma-dblpjhxcadj",
+     "as_printed": "Marianne Santaholma",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Grammar Engineering for a Customer: a Case Study with Five Languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aarne-ranta-dblphfxdgcc",
+     "as_printed": "Aarne Ranta"
+    },
+    {
+     "id": "name:christina-unger-dblpfaxjhgg",
+     "as_printed": "Christina Unger"
+    },
+    {
+     "id": "name:daniel-vidal-hussey",
+     "as_printed": "Daniel Vidal Hussey"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Building an HPSG-based Indonesian Resource Grammar (INDRA)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-moeljadi-dblpcbexchjb",
+     "as_printed": "David Moeljadi"
+    },
+    {
+     "id": "name:francis-bond-dblpgbxbiai",
+     "as_printed": "Francis Bond"
+    },
+    {
+     "id": "name:sanghoun-song-dblpefxjhha",
+     "as_printed": "Sanghoun Song"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:002",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "An HPSG-based Shared-Grammar for the Chinese Languages: ZHONG [/]",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhenzhen-fan",
+     "as_printed": "Zhenzhen Fan"
+    },
+    {
+     "id": "name:sanghoun-song-dblpefxjhha",
+     "as_printed": "Sanghoun Song"
+    },
+    {
+     "id": "name:francis-bond-dblpgbxbiai",
+     "as_printed": "Francis Bond"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:003",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Parsing Chinese with a Generalized Categorial Grammar",
+   "session": "",
+   "people": [
+    {
+     "id": "name:manjuan-duan-dblpbeixjded",
+     "as_printed": "Manjuan Duan"
+    },
+    {
+     "id": "name:william-schuler-dblpcbxeb",
+     "as_printed": "William Schuler"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:004",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Orthography Engineering in Grammatical Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:krasimir-angelov-dblphcxedde",
+     "as_printed": "Krasimir Angelov"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:005",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Cloud-Based Editor for Multilingual Grammars",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-hallgren-dblpibxfci",
+     "as_printed": "Thomas Hallgren"
+    },
+    {
+     "id": "name:ramona-enache-dblphcxhjcj",
+     "as_printed": "Ramona Enache"
+    },
+    {
+     "id": "name:aarne-ranta-dblphfxdgcc",
+     "as_printed": "Aarne Ranta"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:006",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Formalising the Swedish Constructicon in Grammatical Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:normunds-gruzitis-dblpehxebbe",
+     "as_printed": "Normunds Gruzitis"
+    },
+    {
+     "id": "name:dana-dannells-dblpgbxcadj",
+     "as_printed": "Dana Dannélls"
+    },
+    {
+     "id": "name:benjamin-lyngfelt-dblpbfexgcci",
+     "as_printed": "Benjamin Lyngfelt"
+    },
+    {
+     "id": "name:aarne-ranta-dblphfxdgcc",
+     "as_printed": "Aarne Ranta"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:007",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Representing Honorifics via Individual Constraints",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sanghoun-song-dblpefxjhha",
+     "as_printed": "Sanghoun Song"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:008",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Resumption and Extraction in an Implemented HPSG of Hausa",
+   "session": "",
+   "people": [
+    {
+     "id": "name:berthold-crysmann-dblpgexbddj",
+     "as_printed": "Berthold Crysmann"
+    }
+   ]
+  },
+  {
+   "id": "geaf2015:009",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "geaf2015:010",
+   "edition": 2,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:emily-m-bender-dblpffxfgdi",
+     "as_printed": "Emily M. Bender",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lori-levin-dblpchxcigd",
+     "as_printed": "Lori Levin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-muller-dblpcgxeibh",
+     "as_printed": "Stefan Müller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yannick-parmentier-dblpabxfjdbyb",
+     "as_printed": "Yannick Parmentier",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aarne-ranta-dblphfxdgcc",
+     "as_printed": "Aarne Ranta",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
