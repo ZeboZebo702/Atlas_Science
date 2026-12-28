@@ -1,0 +1,57 @@
+# One run only (Danila said yes on 2026-12-28): puts the "readers" mark of the visit counter into the pages of the other atlases.
+# It adds the same few lines after the counter's line in every docs/**/index.html and changes nothing else.
+# It is not kept on main.
+name: readers-mark
+on:
+  push:
+    branches: [claude/project-thread-vd57sf]
+    paths: [.github/workflows/readers-mark.yml]
+permissions: {}
+jobs:
+  mark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.ATLAS_ADMIN_TOKEN }}
+        run: |
+          set -u
+          git config --global user.name "atlas-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global credential.helper '!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f'
+          cat > /tmp/mark.py <<'PY'
+          import pathlib, sys
+          src = pathlib.Path("/tmp/joint.html").read_text(encoding="utf-8")
+          a = src.index("<!-- Readers: many robots"); b = src.index("</script>\n", a) + len("</script>\n")
+          snip = src[a:b]
+          assert "person for a minute" in snip and len(snip) < 6000
+          line = 'src="https://gc.zgo.at/count.js"></script>\n'
+          n = 0
+          for f in sorted(pathlib.Path("docs").rglob("index.html")):
+              h = f.read_bytes().decode("utf-8")
+              if "person for a minute" in h or h.count(line) != 1:
+                  continue
+              f.write_bytes(h.replace(line, line + snip).encode("utf-8")); n += 1
+          print(n)
+          PY
+          curl -fsSL "https://raw.githubusercontent.com/ZeboZebo702/Atlas_Science/${GITHUB_SHA}/docs/index.html" -o /tmp/joint.html
+          one() {
+            r=$1
+            for try in 1 2 3; do
+              rm -rf "/tmp/w/$r"
+              git clone -q --depth 1 --filter=blob:none --no-checkout -b main "https://github.com/ATLAS-science/$r" "/tmp/w/$r" || { echo "$r: NO CLONE"; return; }
+              cd "/tmp/w/$r"
+              git sparse-checkout set --no-cone '/docs/**/index.html' && git checkout -q main
+              n=$(python3 -I /tmp/mark.py) || { echo "$r: FAILED"; return; }
+              [ "$n" = 0 ] && { echo "$r: nothing to do"; return; }
+              git commit -qam "Count readers apart from robots" && git push -q origin main 2>/dev/null && { echo "$r: $n pages"; cd /; rm -rf "/tmp/w/$r"; return; }
+              sleep 5
+            done
+            echo "$r: NOT PUSHED"
+          }
+          export -f one; mkdir -p /tmp/w
+          gh api --paginate "orgs/ATLAS-science/repos?per_page=100" --jq '.[]|select(.archived|not)|.name' \
+            | grep -vxE 'Screensaver|IJCAI_atlas|\.github|IWLS_ATLAS|IWSBP_Atlas|RM_Atlas|DATE_atlas|DAC_atlas|ARITH_Atlas|ICCAD_atlas|ASP-DAC_atlas|ISCAS_atlas|FPL_atlas|ISMVL_atlas|DSD_atlas|SEAA_atlas|SAC_atlas|VLSI-SOC|HPDC_atlas|VTDC_atlas|FTXS_atlas|ROSS_atlas|WORKS_atlas|SC_atlas' | sort > /tmp/list
+          wc -l < /tmp/list
+          xargs -P 4 -I{} bash -c 'one {}' < /tmp/list | tee /tmp/out
+          echo "---"; grep -E 'NO CLONE|FAILED|NOT PUSHED' /tmp/out && exit 1 || echo "all fine"
