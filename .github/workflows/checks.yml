@@ -12,10 +12,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml networkx scipy igraph==1.0.0 pillow==13.0.0
-      - name: The coming meetings and their deadlines
-        run: python3 tools/check_calls.py
       - name: Build the combined atlas from the saved exchange files
         run: python3 tools/build_combined.py
+      - name: The coming meetings and their deadlines (needs the built docs/atlas.js)
+        run: python3 tools/check_calls.py
       - name: The committed data and places must be up to date
         run: git add -A -N . && git diff --stat --exit-code
       - name: The site must fit into the 1000 MB of GitHub Pages
