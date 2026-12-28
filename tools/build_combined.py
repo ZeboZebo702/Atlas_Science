@@ -4,12 +4,15 @@ Input:  data/sources.yaml       which conference atlases to read
         sources/<id>.json       their exchange files (tools/fetch_sources.py copies them)
         data/people.yaml        our own decisions about people of DIFFERENT conferences
         data/layout.json        positions of the circles (kept between builds)
-        data/galaxies.json      the same for the "galaxies" layout (layout: galaxies in sources.yaml)
+        data/galaxies.json, data/places/   the same for the "galaxies" layout (layout: galaxies in sources.yaml)
         data/petals.json        places of a group of conferences found by a long search (see ready_plans)
-Output: docs/atlas.js           data for the viewer (the same page as in every conference atlas)
+Output: docs/atlas.js, docs/parts/   data for the viewer (the same page as in every conference atlas)
         data/people.csv         one line per person: conferences, papers, other spellings
         data/across.md          people who took part in more than one conference
+        docs/tables/*.gz        these two again, packed, for the site
         data/stats.json         totals
+Of these only data/stats.json is kept in the repository (with the places in data/): GitHub makes the rest when it
+publishes the site (.github/workflows/publish.yml), because every new conference changes nearly all of it.
 
 How people of two conferences become one person (in simple words):
 1. Inside one conference the conference atlas has already decided who is who.
@@ -33,6 +36,7 @@ import concurrent.futures
 import csv
 import gzip
 import hashlib
+import itertools
 import json
 import math
 import os
@@ -1291,7 +1295,7 @@ def write_split(docs, atlas):
     docs/atlas.js            the index: conferences, meetings, galaxies, the numbers of the start card, and
                              where the parts are (no people, no papers)
     docs/parts/<id>.json.gz  one conference: its papers, the people who took part in it (each with only the
-                             papers of this conference) and the co-author links of its papers
+                             papers of this conference)
     docs/parts/<id>.webp     the far picture of its galaxy (dots and lines, white on transparent), shown
                              before the part is loaded
     docs/parts/names.json.gz every name (for the search box), loaded at the first search
@@ -1332,17 +1336,21 @@ def write_split(docs, atlas):
     pack_of = [0] * len(P)
     for n, i in enumerate(order):
         pack_of[i] = n // PACK
+    web = {(w["c"], w["n"]): w["web"] for w in atlas["workshops"]}     # the address of a meeting
     files = {}
     packing = {}                                # the packed files of this build: path -> the job that writes it
     pool = concurrent.futures.ThreadPoolExecutor(os.cpu_count())    # packing 500 pictures is the slowest step
     gal = {g["c"]: g for g in atlas.get("galaxies") or []}
+    of_conf = collections.defaultdict(list)     # conference -> its papers
+    for k, q in enumerate(PP):
+        of_conf[q["c"]].append(k)
     for c, conf in enumerate(confs):
-        ks = [k for k, q in enumerate(PP) if q["c"] == c]
+        ks = of_conf[c]
         part = piece(c, ks, P, PP, cs_of, totals, talk, pack_of)
         who = [i for i, _q in part["people"]]
-        ed = {(a, b): w for a, b, w in part["edges"]}
+        ed = dict(sorted(links_in(ks, PP, talk).items()))
         name = conf["id"]
-        src, size = pack(parts_dir / f"{name}.json.gz", js(tables(part)), pool, packing)
+        src, size = pack(parts_dir / f"{name}.json.gz", js(columns(part, web)), pool, packing)
         entry = {"js": src, "bytes": size, "people": len(who),
                  "papers": sum(1 for k in ks if PP[k]["k"] == "paper"), "works": sum(1 for k in ks if not talk(PP[k]))}
         g = gal.get(c)
@@ -1360,10 +1368,12 @@ def write_split(docs, atlas):
     packs = []
     for b, mem in enumerate(members):
         kset = {k for i in mem for k in P[i]["p"]}
-        body = js(tables(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem))))
+        body = js(columns(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem)), web))
         packs.append(pack(pack_dir / f"{b}.json.gz", body, pool, packing)[0])
     # every name, for the search box (and for an address that names a person): number = place in this list
-    names = [[q["id"], q["name"], q["al"], totals[i][4], len(q["p"]), cs_of[i], pack_of[i]] for i, q in enumerate(P)]
+    # (columns too: id null = plain_id of the name; w works, n items, pk people pack)
+    names = {"v": 2, "id": [None if q["id"] == plain_id(q["name"]) else q["id"][7:] for q in P], "name": [q["name"] for q in P],
+             "al": [q["al"] or None for q in P], "w": [t[4] for t in totals], "n": [len(q["p"]) for q in P], "pk": pack_of}
     names_src = pack(parts_dir / "names.json.gz", js(names), pool, packing)[0]
     for job in packing.values():
         job.result()
@@ -1398,7 +1408,7 @@ def pack(path, body, pool, jobs):
     return f"{where}?v={hashlib.md5(data).hexdigest()[:10]}", len(data)
 
 
-PACK = 300          # people per people pack (docs/parts/people/<n>.json.gz)
+PACK = 600          # people per people pack (docs/parts/people/<n>.json.gz)
 
 
 SLIM = ("why", "dblp", "orcid", "aff")     # not needed to draw a co-author who is not chosen
@@ -1418,65 +1428,119 @@ def piece(c, ks, P, PP, cs_of, totals, talk, pack_of, slim=None):
     these papers. slim: a people pack, where only its own people come with everything (sl = slim)."""
     kset = set(ks)
     who = sorted({a for k in ks for a in PP[k]["a"]} | {r[0] for k in ks for r in PP[k].get("r", [])})
-    ed = collections.Counter()
-    for k in ks if slim is None else ():
-        if not talk(PP[k]):
-            a = PP[k]["a"]
-            ed.update((min(x, y), max(x, y)) for n, x in enumerate(a) for y in a[n + 1:] if x != y)
+    met = collections.defaultdict(set)          # person -> the conferences of his or her papers in this part
+    for k in ks:
+        for a in PP[k]["a"]:
+            met[a].add(PP[k]["c"])
 
     def person(i):
-        q = dict(P[i], p=[k for k in P[i]["p"] if k in kset], cs=cs_of[i], t=totals[i], pk=pack_of[i])
-        if len(cs_of[i]) > 1:                   # topics of all the person's papers: [conference, topic, number]
-            n = collections.Counter((PP[k]["c"], PP[k]["tp"]) for k in P[i]["p"] if "tp" in PP[k])
-            q["tq"] = [[c, tp, m] for (c, tp), m in sorted(n.items())]
-        if slim is not None and i not in slim:
+        q = dict(P[i], p=[k for k in P[i]["p"] if k in kset], sv=len(cs_of[i]), t=totals[i], pk=pack_of[i])
+        whole = slim is not None and i in slim
+        if not whole and "cp" in q:             # the circles in galaxies of other conferences come with their parts
+            q["cp"] = [x for x in q["cp"] if x[0] in met[i]]
+        if len(cs_of[i]) > 1:                   # topics of all the person's papers: topic, number, topic, number...
+            n = collections.Counter(PP[k]["tp"] for k in P[i]["p"] if "tp" in PP[k])
+            q["tm"] = [v for x in sorted(n.items()) for v in x]
+        if slim is not None and not whole:
             for f in SLIM:
                 q.pop(f, None)
             q["sl"] = 1
         return q
     return {"c": c,
             "people": [[i, person(i)] for i in who],
-            "papers": [[k, PP[k]] for k in ks],
-            "edges": [[a, b, w] for (a, b), w in sorted(ed.items())]}
+            "papers": [[k, PP[k]] for k in ks]}
 
 
-def tables(part):
-    """A part as it is written: every field name once (pf, kf), then only the values, which saves about 30% of the
-    whole site. The page (ATLAS_PART) puts the same part together again. What it can work out is left out: the
-    papers of a person (p, from the papers of the part) and his or her conferences (cs = home + copies)."""
+def links_in(ks, PP, talk):
+    """The co-author links of these papers: {(person, person): joint works}."""
+    ed = collections.Counter()
+    for k in ks:
+        if not talk(PP[k]):
+            a = PP[k]["a"]
+            ed.update((min(x, y), max(x, y)) for n, x in enumerate(a) for y in a[n + 1:] if x != y)
+    return ed
+
+
+def plain_id(name):
+    """The id most people have: their name in small letters. The page works it out by the same rule."""
+    return "person:" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def columns(part, web):
+    """A part as it is written: not person after person, but column after column (all names, all x, all y...).
+    Values of one kind next to each other pack much better: with what is left out here, a part is half as big.
+    The page (columns() in docs/index.html) and read_part() put the same part together again.
+
+    {"v": 2, "c": the conference (or "p<n>", a people pack),
+     "i": numbers of the people, each as the step from the one before; "own": places of the people who come with
+          everything (left out: all of them); "P": {field: column}; "D": {field: column, only for the own ones};
+     "j": numbers of the papers, as steps; "K": {field: column}}
+    A column is a list, or one value when all are the same; a column of nothing is left out; null = no value.
+    In "a" and "r" a person is his or her place in this part, a small number. Left out, because the page can work it
+    out: the papers of a person, an id made from the name (plain_id), the address of a meeting (web)."""
+    ids, ks = [i for i, _ in part["people"]], [k for k, _ in part["papers"]]
+    P, K = [q for _, q in part["people"]], [q for _, q in part["papers"]]
+    at = {i: n for n, i in enumerate(ids)}
     on = collections.defaultdict(list)
     for k, q in part["papers"]:
         for a in dict.fromkeys(q["a"] + [r[0] for r in q.get("r", [])]):
             on[a].append(k)
+    assert all(q["p"] == on[i] for i, q in part["people"]), "a person has other papers than the part"
+    assert all(q["u"] == web[q["c"], q["n"]] for q in K), "a paper has another address than its meeting"
 
-    def short(i, q):
-        q = dict(q)
-        if q["p"] == on[i]:
-            del q["p"]
-        if "h" in q and q["cs"] == sorted({q["h"]} | {c[0] for c in q.get("cp", [])}):
-            del q["cs"]
-        if not q["al"]:
-            del q["al"]
-        if q["id"].startswith("name:"):
-            q["id"] = q["id"][5:]
-        else:
-            q["id"] = ":" + q["id"]
-        return q
+    def table(**cols):
+        out = {}
+        for f, v in cols.items():
+            v = [None if x in ([], "") else x for x in v]
+            if v and not isinstance(v[0], list) and all(x == v[0] for x in v):
+                v = v[0]
+            if v is not None and v != []:
+                out[f] = v
+        return out
 
-    def table(rows):
-        count = collections.Counter(f for _, q in rows for f in q)
-        fields = sorted(count, key=lambda f: (-count[f], f))
-        out = []
-        for i, q in rows:
-            assert None not in q.values(), q        # null means: this field is not there
-            v = [q.get(f) for f in fields]
-            while v and v[-1] is None:
-                v.pop()
-            out.append([i] + v)
-        return fields, out
-    pf, people = table([[i, short(i, q)] for i, q in part["people"]])
-    kf, papers = table(part["papers"])
-    return {**part, "pf": pf, "people": people, "kf": kf, "papers": papers}
+    def field(rows, f):
+        return [q.get(f) for q in rows]
+    steps = lambda v: [b - a for a, b in zip([0] + v, v)]                       # noqa: E731
+    own = [n for n, q in enumerate(P) if "sl" not in q]
+    out = {"v": 2, "c": part["c"], "i": steps(ids), "j": steps(ks)}
+    if len(own) < len(P):
+        out["own"] = steps(own)
+    out["P"] = table(**{f: field(P, f) for f in ("name", "al", "c", "g", "h", "pk", "sv", "tm")},
+                     id=[None if q["id"] == plain_id(q["name"]) else q["id"][7:] for q in P],
+                     x=[round(q["x"]) for q in P], y=[round(q["y"]) for q in P],
+                     cp=[[round(v) for x in q.get("cp", []) for v in x] for q in P],
+                     **{f"t{n}": [q["t"][n] if n < len(q["t"]) else None for q in P] for n in range(8 + len(OTHER_WORK))})
+    out["D"] = table(**{f: field([P[n] for n in own], f) for f in SLIM})
+    out["K"] = table(**{f: field(K, f) for f in ("t", "c", "n", "y", "k", "s", "tr", "tp")},
+                     a=[[at[a] for a in q["a"]] for q in K], r=[[[at[a], role] for a, role in q.get("r", [])] for q in K])
+    return out
+
+
+def read_part(d, web):
+    """The part that columns() wrote, put together again: ({number: person}, {number: paper}), with whole map units.
+    web: {(conference, meeting): address}, from the meetings ("workshops") in docs/atlas.js. For other programs too."""
+    ids, ks = list(itertools.accumulate(d["i"])), list(itertools.accumulate(d["j"]))
+    own = list(itertools.accumulate(d["own"])) if "own" in d else range(len(ids))
+
+    def rows(cols, n):
+        return [{f: x for f, v in cols.items() if (x := v[j] if isinstance(v, list) else v) is not None} for j in range(n)]
+    P, K = rows(d["P"], len(ids)), rows(d["K"], len(ks))
+    for q in P:
+        q["id"] = "person:" + q["id"] if "id" in q else plain_id(q["name"])
+        q["t"] = [q.pop(f"t{n}") for n in range(8 + len(OTHER_WORK)) if f"t{n}" in q]
+        q["cp"] = [q["cp"][n:n + 3] for n in range(0, len(q["cp"]), 3)] if "cp" in q else []
+        q.update(al=q.get("al", []), p=[], sl=1)
+    for n, more in zip(own, rows(d["D"], len(own))):
+        P[n].update({"dblp": [], "aff": [], "orcid": "", **more})
+        del P[n]["sl"]
+    for k, q in zip(ks, K):
+        q.update(u=web[q["c"], q["n"]], s=q.get("s", ""), a=q.get("a", []), t=q.get("t", ""))
+        if "r" in q:
+            q["r"] = [[ids[a], role] for a, role in q["r"]]
+        for n in q["a"]:
+            P[n]["p"].append(k)
+        q["a"] = [ids[a] for a in q["a"]]
+    return dict(zip(ids, P)), dict(zip(ks, K))
 
 
 def far_picture(g, c, P, PP, ks, ed, Image, ImageDraw):
@@ -1546,6 +1610,37 @@ def start_numbers(atlas, totals, cs_of, pack_of):
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, SOURCES = ROOT / "data", ROOT / "sources"
+
+
+def load_places():
+    """The places of the galaxies (data/galaxies.json) and of the people in them (data/places/<conference>.json, one file
+    for the people at home in one conference: a file for everybody would soon be larger than the 100 MB GitHub allows)."""
+    file = DATA / "galaxies.json"
+    if not file.exists():
+        return {}
+    saved = json.loads(file.read_text(encoding="utf-8"))
+    if "pos" not in saved:                      # (until the end of December 2026 everything was in galaxies.json)
+        saved.update(home={}, pos={})
+        for c, name in enumerate(saved["confs"]):
+            path = DATA / "places" / f"{name}.json"
+            for p, xy in json.loads(path.read_text(encoding="utf-8")).items() if path.exists() else ():
+                saved["home"][p], saved["pos"][p] = c, xy
+        saved.update(home=dict(sorted(saved["home"].items())), pos=dict(sorted(saved["pos"].items())))
+    return saved
+
+
+def save_places(ids, home, pos, galaxies):
+    write_json(DATA / "galaxies.json", {"confs": ids, "galaxies": galaxies})
+    folder = DATA / "places"
+    folder.mkdir(exist_ok=True)
+    of = collections.defaultdict(list)
+    for p in sorted(pos):
+        of[ids[home[p]]].append(f"{js(p)}:{js(pos[p])}")
+    for name, lines in of.items():              # one person a line: a small change stays small in the history
+        (folder / f"{name}.json").write_text("{\n" + ",\n".join(lines) + "\n}\n", encoding="utf-8")
+    for old in folder.glob("*.json"):
+        if old.stem not in of:
+            old.unlink()
 
 
 def load_sources():
@@ -1847,8 +1942,7 @@ def main():
             home[p] = min(per, key=lambda c: (-per[c], conferences[c]["short"])) if per else 0
         # the galaxies are kept in data/galaxies.json and laid out again only when people or homes change
         # (or with --layout), so a build without new data gives the same page
-        gfile = DATA / "galaxies.json"
-        saved = json.loads(gfile.read_text(encoding="utf-8")) if gfile.exists() else {}
+        saved = load_places()
         ids = [c["id"] for c in conferences]
         ties = galaxy_ties(people, items, papers_of, talks_of)
         hosts = galaxy_hosts(confs, ids)       # workshops held inside a conference
@@ -1874,8 +1968,7 @@ def main():
         pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved, ties, hosts, members,
                                         settle=recompute or "--settle" in sys.argv, visitors=visitors)
         links = [[a, b, w] for a, b, w in ties]
-        write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
-                           "galaxies": galaxies})
+        save_places(ids, home, pos, galaxies)
         pos, middle = squeeze_hosts(pos, home, galaxies)     # a host full of workshops: its people in the middle
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle)
         pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
@@ -1950,6 +2043,10 @@ def main():
         "largest_group": max(comp.values()) if comp else 0,
     }
     write_json(DATA / "stats.json", stats)
+    tables = ROOT / "docs" / "tables"           # the two big tables are read on the site, not in the repository
+    tables.mkdir(exist_ok=True)
+    for name in ("people.csv", "across.md"):
+        (tables / f"{name}.gz").write_bytes(gzip.compress((DATA / name).read_bytes(), 6, mtime=0))
     print(f"{len(conferences)} conferences, {stats['papers']} papers, {len(people)} people, "
           f"{len(multi)} in several conferences, {len(edges)} links, largest group {stats['largest_group']} -> docs/atlas.js")
 

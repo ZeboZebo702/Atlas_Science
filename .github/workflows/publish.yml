@@ -1,9 +1,15 @@
 # Builds the joint atlas and publishes it at https://zebozebo702.github.io/Atlas_Science/
-# The finished files of the site (docs/atlas.js, docs/parts/) are made here and go straight to GitHub Pages. They are not
-# kept in the repository: there every new conference added more than 500 MB to its history.
+# After every change on main, and once a week with the newest data of every conference atlas (also by hand: Actions >
+# publish > Run workflow).
+# The finished files of the site (docs/atlas.js, docs/parts/, docs/tables/) are made here and go straight to GitHub Pages.
+# They are not kept in the repository: there every new conference added more than 500 MB to its history.
 # Needs Settings > Pages > Source: "GitHub Actions".
 name: publish
 on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * 1"        # Mondays 05:17 UTC
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,15 +21,55 @@ concurrency:
 jobs:
   site:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml networkx scipy igraph==1.0.0 pillow==13.0.0
+      - name: Read the exchange files of all conference atlases
+        if: github.event_name != 'push'
+        run: python3 tools/fetch_sources.py
+        env:
+          ATLAS_READ_TOKEN: ${{ secrets.ATLAS_READ_TOKEN }}   # only needed for private conference repositories
+      # A change of the page alone (docs/index.html, docs/calls.json) needs no new build: the files made last time
+      # from the same data by the same programs are taken again
+      - id: made
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            docs/atlas.js
+            docs/parts
+            docs/tables
+          key: site-${{ hashFiles('sources/*.json', 'data/*.yaml', 'data/*.json', 'data/places/*.json', 'tools/*.py') }}
+      - name: Build the joint atlas
+        if: steps.made.outputs.cache-hit != 'true'
+        run: python3 tools/build_combined.py
+      - name: Keep the files for the next change of the page
+        if: steps.made.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            docs/atlas.js
+            docs/parts
+            docs/tables
+          key: site-${{ hashFiles('sources/*.json', 'data/*.yaml', 'data/*.json', 'data/places/*.json', 'tools/*.py') }}
+      - name: Save the new data and places if something changed
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -qm "Update the joint atlas from the conference atlases"
+          git push || { git pull --rebase && git push; }
       - name: Size of the site
         run: |
           mb=$(du -sm docs | cut -f1); echo "The site takes $mb MB of the 1000 MB that GitHub Pages allows" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$mb" -lt 800 ] || echo "::warning::The site takes $mb MB of 1000 MB"
           [ "$mb" -lt 1000 ]
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

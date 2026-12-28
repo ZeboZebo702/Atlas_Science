@@ -146,8 +146,9 @@ one person can be followed **across conferences**, and co-author links can be se
 ## What is inside
 
 The numbers of the current build are in [`data/stats.json`](data/stats.json).
-The people who took part in more than one conference are listed in [`data/across.md`](data/across.md),
-with the reason they were joined; all people are in [`data/people.csv`](data/people.csv).
+Two big tables are on the site, packed: the people who took part in more than one conference, with the reason they were
+joined ([across.md.gz](https://zebozebo702.github.io/Atlas_Science/tables/across.md.gz)), and all people
+([people.csv.gz](https://zebozebo702.github.io/Atlas_Science/tables/people.csv.gz)).
 
 ## How it works
 
@@ -165,7 +166,12 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 
 1. Make its atlas in its own public repository with the same tools (see `CONFERENCE-ATLAS.md`).
 2. Add two lines to [`data/sources.yaml`](data/sources.yaml): its id and the address of its `exchange.json`.
-3. Run the *update* workflow (or wait for Monday).
+3. Run `python3 tools/fetch_sources.py` and `python3 tools/build_combined.py`, and commit `sources/` and `data/`.
+   After every change on `main` the *publish* workflow builds the site and publishes it; every Monday it also reads the
+   newest data of all conferences.
+
+The finished files of the site are **not** in the repository: they are made by the build, and nearly all of them change with
+every new conference (before December 2026 they were committed, about 500 MB each time).
 
 ## Files
 
@@ -174,12 +180,13 @@ with the reason they were joined; all people are in [`data/people.csv`](data/peo
 | `data/sources.yaml` | settings and the list of conference atlases that are read |
 | `sources/<id>.json` | copies of their exchange files |
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
-| `data/people.csv`, `data/across.md`, `data/stats.json` | results of the build |
+| `data/stats.json` | the totals of the build |
+| `data/people.csv`, `data/across.md` | tables of the build: all people; people of more than one conference (not in the repository, on the site as `docs/tables/*.gz`) |
 | `data/layout.json` | positions of the circles (kept between builds) |
-| `data/galaxies.json` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places, except that conferences with common workshops are moved next to each other (`--settle` works these places out again, `--layout` lays out the whole universe again) |
+| `data/galaxies.json`, `data/places/` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). `places/<id>.json` holds the people at home in one conference. A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places, except that conferences with common workshops are moved next to each other (`--settle` works these places out again, `--layout` lays out the whole universe again) |
 | `data/petals.json` | places found by a long search for groups of conferences with common workshops that the build cannot place well by itself (SC, HPDC, ICS, SIGMETRICS, ACSOS, SASO, MICRO; and NeurIPS, ICLR, ICML, CVPR); used only while the group has the same conferences and the same common workshops |
-| `docs/index.html`, `docs/atlas.js` | the web page (the same page as in every conference atlas) |
-| `docs/parts/` | the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.json.gz` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.json.gz` holds every name for the search box. The parts are written as tables (the field names once, then only the values), which makes them 30% smaller, and packed with gzip, which makes them about 4 times smaller; the page unpacks them and puts them together again (old phones too) |
+| `docs/index.html` | the web page (the same page as in every conference atlas); `docs/atlas.js`, made by the build, is its index |
+| `docs/parts/` | (made by the build, not in the repository) the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.json.gz` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.json.gz` holds every name for the search box. `parts/people/<n>.json.gz` holds 600 people who are near each other, with all their papers, for a click on a person. The parts are written column after column (all names, then all places...; see `columns()` in `tools/build_combined.py`) and packed with gzip; the page unpacks them and puts them together again (old phones too). Another program can read them with `read_part()` |
 | `tools/fetch_sources.py`, `tools/build_combined.py`, `tools/together.py` | the scripts (`together.py`: places for conferences with common workshops); `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |
 
 ## Private conference repositories
