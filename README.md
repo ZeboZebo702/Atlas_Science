@@ -165,6 +165,10 @@ joined ([across.md.gz](https://zebozebo702.github.io/Atlas_Science/tables/across
    We never join two people that a conference atlas keeps apart.
 4. Our own checked decisions about people of different conferences are in
    [`data/people.yaml`](data/people.yaml) (`same` / `different`, with the evidence).
+5. One person often stood twice under two spellings ("Tsutomu Sasao" with and without a dblp id, "Hinrich Schütze" and
+   "Hinrich Schuetze"). [`data/same-people.json`](data/same-people.json) lists those found by evidence: the same ORCID, or
+   two and more shared co-authors who make up a good part of all co-authors. These are joined last, also inside one
+   conference. In doubt two circles stay two circles.
 
 ## Adding a conference
 
@@ -184,6 +188,7 @@ every new conference (before December 2026 they were committed, about 500 MB eac
 | `data/sources.yaml` | settings and the list of conference atlases that are read |
 | `sources/<id>.json` | copies of their exchange files |
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
+| `data/same-people.json` | people who stood twice and were found by shared co-authors or ORCID, with the evidence |
 | `data/stats.json` | the totals of the build |
 | `data/people.csv`, `data/across.md` | tables of the build: all people; people of more than one conference (not in the repository, on the site as `docs/tables/*.gz`) |
 | `data/layout.json` | positions of the circles (kept between builds) |

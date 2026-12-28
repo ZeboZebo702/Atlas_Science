@@ -100,7 +100,8 @@ one person when:
 2. their names fold to the same key, or a short spelling fits exactly one full name
    (the same rule as inside one atlas: "B. Steinbach" = "Bernd Steinbach"); or
 3. the combined atlas's own `people.yaml` says `same` (with evidence); it can also say
-   `different` to keep namesakes apart.
+   `different` to keep namesakes apart; or
+4. the combined atlas's `same-people.json` lists them: people found by the same ORCID or by shared co-authors.
 
 The viewer then shows, for every person, the conferences they took part in, and can colour
 the circles by conference.

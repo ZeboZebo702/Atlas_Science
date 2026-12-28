@@ -1798,11 +1798,41 @@ def join_people(confs, decisions):
     return nodes, info, {n: uf.find(n) for n in nodes}, how
 
 
+def join_found(confs, info, root, how, found):
+    """Join the people that the search for duplicates found to be one person (data/same-people.json).
+
+    This comes after join_people and joins whole people, so it cannot break a group that is already there. Unlike
+    there, two people of ONE conference may be one person: "Tsutomu Sasao" stood twice in one atlas, once with his dblp
+    number and once with the name only. Returns the new {node: root} and {new root: the old roots, the busiest first}.
+    A person who is not there any more (a conference atlas was corrected) is left out."""
+    by_ref = {f"{confs[c]['conference']['id']}/{pid}": (c, pid) for c, pid in info}
+    works = collections.Counter(root[(c, x["id"])] for c, ex in enumerate(confs) for it in ex["items"] for x in it["people"])
+    uf, gone = Union(), 0
+    for d in found:
+        rs = [root[by_ref[r]] for r in d["ids"] if r in by_ref]
+        gone += len(d["ids"]) - len(rs)
+        for r in rs[1:]:
+            uf.join(rs[0], r)
+    if gone:
+        print(f"data/same-people.json: {gone} people are not in the sources any more, left out")
+    olds = collections.defaultdict(list)
+    for r in sorted(set(root.values())):
+        olds[uf.find(r)].append(r)
+    for r, rs in olds.items():
+        if len(rs) > 1:
+            how[r] = set().union(*(how.get(x) or set() for x in rs)) | {"shared co-authors or ORCID"}
+            rs.sort(key=lambda x: (-works[x], x))
+    return {n: uf.find(r) for n, r in root.items()}, olds
+
+
 def main():
     recompute = "--layout" in sys.argv
     cfg, confs = load_sources()
     decisions = load_yaml(DATA / "people.yaml", {})
     nodes, info, root, how = join_people(confs, decisions)
+    found = DATA / "same-people.json"
+    before = root
+    root, olds = join_found(confs, info, root, how, json.loads(found.read_text(encoding="utf-8"))["joined"] if found.exists() else [])
 
     conferences = [{"id": ex["conference"]["id"], "short": ex["conference"]["short"], "name": ex["conference"]["name"],
                     "site": ex["conference"]["site"], "repo": ex["conference"]["repo"],
@@ -1810,7 +1840,7 @@ def main():
     # one combined person per root
     groups = collections.defaultdict(list)
     for n in nodes:
-        groups[root[n]].append(n)
+        groups[before[n]].append(n)
     pid_of = {r: "person:" + name_key(info[max(ns, key=lambda n: len(fold(info[n]["name"])))]["name"])[5:]
               for r, ns in groups.items()}
     # two different roots may get the same id ("person:y-li"): number them
@@ -1821,6 +1851,12 @@ def main():
         if count[p] > 1:
             seen[p] += 1
             pid_of[r] = f"{p}-{seen[p]}"
+    # the ids are given before the found duplicates are joined, so that nobody else gets another number (and another
+    # place on the map); the joined person keeps the id of the busiest of them
+    pid_of = {r: pid_of[rs[0]] for r, rs in olds.items()}
+    groups = collections.defaultdict(list)
+    for n in nodes:
+        groups[root[n]].append(n)
     person_of = {n: pid_of[root[n]] for n in nodes}
 
     order_conf = {r: sorted({c for c, _ in ns}) for r, ns in groups.items()}
