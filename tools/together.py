@@ -491,8 +491,10 @@ def arrange(bodies, frame=1.6, starts=40):
 # ---------------------------------------------------------------- the size of a galaxy follows the number of its people
 PERSON = 13000     # room on the map (area) for one person of a conference; people of its workshops count too, everyone once
 PLAIN = 0.68       # the outline of a conference without a ring of workshops has about this share of the full circle
-AIR = 700          # empty space between two groups of galaxies when they are pushed apart (see even_sizes)
-GROW = 60          # they get larger in this many small steps
+AIR = 5000         # empty space between conferences without common workshops: they stand loosely, not in one heap (the
+                   # owner's wish of 2026-12-28); for all of them see even_sizes, for a new one free_spot in build_combined.py
+ENOUGH = 1.05      # a galaxy that would grow by less than this stays as it is
+GROW = 200         # they get larger in this many small steps
 
 
 def fair_size(n):
@@ -509,8 +511,9 @@ def outline_area(g):
 
 def even_sizes(saved, visitors):
     """Make the galaxies that are drawn too small for their people larger (the owner's wish of 2026-12-27: sizes in
-    proportion to the number of people), and push the others apart to make room. Run once with
+    proportion to the number of people), and push the others apart until all have AIR around them. Run with
     `python3 tools/build_combined.py --sizes`; later builds keep the result, and a new conference gets its fair size at once.
+    Run it again when conferences with common workshops got new places: only those too close to each other move.
 
     In simple words: conferences that belong together (common workshops, a common event) and all their workshops are one
     piece. A piece with too little room for its people is enlarged like a photograph: everything in it keeps its
@@ -542,21 +545,23 @@ def even_sizes(saved, visitors):
         pieces.append({"all": tops_in + shops, "x0": x, "y0": y, "x": x, "y": y, "n": n, "body": body,
                        "u": np.array([v[0] for v in body]), "v": np.array([v[1] for v in body]), "q": np.array([v[2].max() for v in body]),
                        "f": max(1.0, math.sqrt(PERSON * n / sum(size.values())))})
-    big = max(pieces, key=lambda p: p["n"])
+    for p in pieces:
+        p["f"] = p["f"] if p["f"] > ENOUGH else 1.0
+    big, air = max(pieces, key=lambda p: p["n"]), 0.0
     want = [p["f"] for p in pieces]
 
     def deepest(p, q):
         """How far two pieces are too close, and in which direction the second one has to go."""
         dx = (q["x"] + q["f"] * q["u"])[None, :] - (p["x"] + p["f"] * p["u"])[:, None]
         dy = (q["y"] + q["f"] * q["v"])[None, :] - (p["y"] + p["f"] * p["v"])[:, None]
-        close = np.hypot(dx, dy) < p["f"] * p["q"][:, None] + q["f"] * q["q"][None, :] + AIR
+        close = np.hypot(dx, dy) < p["f"] * p["q"][:, None] + q["f"] * q["q"][None, :] + air
         best = (0.0, 1.0, 0.0)
         for i, j in zip(*np.nonzero(close)):
             a, b, d = p["f"] * p["body"][i][2], q["f"] * q["body"][j][2], math.hypot(dx[i, j], dy[i, j]) or 1.0
             for one, two, ox, oy in ((a, b, -dx[i, j], -dy[i, j]), (b, a, dx[i, j], dy[i, j])):      # rim of one inside two?
                 u, v = one * np.cos(t) + ox, one * np.sin(t) + oy
                 rim = np.interp(np.arctan2(v, u) % (2 * math.pi), np.append(t, 2 * math.pi), np.append(two, two[0]))
-                deep = float((rim + AIR - np.hypot(u, v)).max())
+                deep = float((rim + air - np.hypot(u, v)).max())
                 if deep > best[0]:
                     best = (deep, dx[i, j] / d, dy[i, j] / d)
         return best
@@ -565,6 +570,7 @@ def even_sizes(saved, visitors):
         grown = min(1.0, (turn + 1) / GROW)
         for p, f in zip(pieces, want):
             p["f"] = 1 + (f - 1) * grown
+        air = AIR * grown
         moved = grown < 1
         for i, p in enumerate(pieces):
             for q in pieces[i + 1:]:

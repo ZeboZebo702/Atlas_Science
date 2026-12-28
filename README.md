@@ -209,7 +209,7 @@ python3 tools/fetch_sources.py              # copy the newest exchange files
 python3 tools/build_combined.py             # build docs/atlas.js, docs/parts/ and data/*
 python3 tools/build_combined.py --settle    # the same, with new places for the conferences with common workshops
 python3 tools/build_combined.py --layout    # the same, with new positions for everyone
-python3 tools/build_combined.py --sizes     # the same, with larger galaxies where they are too small for their number of people
+python3 tools/build_combined.py --sizes     # the same; galaxies too small for their number of people get larger, those too close to each other go apart
 ```
 
 ## Suggestions and corrections

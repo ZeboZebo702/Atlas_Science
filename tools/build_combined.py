@@ -29,7 +29,7 @@ Run:  python3 tools/build_combined.py            (keeps old positions; a new con
       python3 tools/build_combined.py --settle   (new places for the conferences with common workshops and for the
                                                   workshops inside the crowded ones; the people stay as they are)
       python3 tools/build_combined.py --layout   (new positions for everyone, the whole universe; needs networkx)
-      python3 tools/build_combined.py --sizes    (galaxies too small for their people get larger, the others make room)
+      python3 tools/build_combined.py --sizes    (galaxies too small for their people get larger, those too close go apart)
 """
 import collections
 import concurrent.futures
@@ -49,7 +49,7 @@ import numpy as np
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
 from build_atlas import OTHER_WORK, PAIR, Union, given_compatible, has_initial, layout, short_given, stamp_page
-from together import (GAP as BETWEEN, IN_MIN, PLAIN, arrange, components, core_shape, edge, even_sizes, fair_size, free_shape, holds, off_edge, outline, oval, overlap,
+from together import (AIR, GAP as BETWEEN, IN_MIN, PLAIN, arrange, components, core_shape, edge, even_sizes, fair_size, free_shape, holds, off_edge, outline, oval, overlap,
                       part_inside, petals, spread, stretched)
 
 
@@ -537,7 +537,7 @@ def free_spot(r, placed, ties):
     and the place with the smallest score wins. Example: a place just above the top galaxy makes the
     map taller (growth > 0), a place at the same distance on the left side, where the screen still has
     room, does not (growth 0): the left side wins.
-    We try points on rings around every galaxy (72 directions, rings 0.5 r apart)."""
+    We try points on rings around every galaxy (72 directions, rings 0.5 r apart), AIR away from all others."""
     me = {"r": r}
     near = {t: w for t, w in sorted(ties.items()) if t in placed and w > 0}
     tw = sum(near.values())
@@ -550,11 +550,11 @@ def free_spot(r, placed, ties):
     for c in sorted(placed, key=lambda c: (-ties.get(c, 0), -placed[c]["r"], c)):
         g = placed[c]
         for ring in range(40):
-            d = apart(g, me) + ring * 0.5 * r
+            d = apart(g, me) + AIR + ring * 0.5 * r
             for k in range(72):
                 a = 2 * math.pi * k / 72
                 x, y = g["x"] + d * math.cos(a), g["y"] + d * math.sin(a)
-                if any(math.hypot(x - h["x"], y - h["y"]) < apart(h, me) for h in placed.values()):
+                if any(math.hypot(x - h["x"], y - h["y"]) < apart(h, me) + AIR for h in placed.values()):
                     continue
                 b = glow(x, y, r)
                 grow = frame_height([box, b]) - f0
