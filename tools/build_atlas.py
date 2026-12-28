@@ -277,11 +277,14 @@ def layout(people, edges, old, recompute):
     return pos
 
 
-def stamp_page(root, title, desc):
-    """The page docs/index.html is the same in every atlas; only its title and description differ."""
+def stamp_page(root, title, desc, joint=False):
+    """The page docs/index.html is the same in every atlas; only its title and description differ.
+    The logo for links to the page belongs to the joint atlas alone, a conference atlas leaves it out."""
     page = (root if root == DOCS or root.name == "docs" else root / "docs") / "index.html"   # a repository or its page folder
     html = page.read_text(encoding="utf-8")
     t = title.replace("&", "&amp;")
+    if not joint:
+        html = re.sub(r"<!-- joint atlas only.*?<!-- /joint atlas only -->\n", "", html, flags=re.S)
     html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1)
     html = re.sub(r'<meta property="og:title" content="[^"]*">',
                   '<meta property="og:title" content="' + t.replace('"', "&quot;") + '">', html, count=1)

@@ -2037,7 +2037,7 @@ def main():
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)
-    stamp_page(ROOT, cfg["name"], f"Who wrote with whom at {names}: one map of authors across scientific conferences.")
+    stamp_page(ROOT, cfg["name"], f"Who wrote with whom at {names}: one map of authors across scientific conferences.", joint=True)
     if galaxies:
         write_split(ROOT / "docs", atlas)       # a small index + one file per conference, loaded when needed
     else:
