@@ -69,6 +69,9 @@ one person can be followed **across conferences**, and co-author links can be se
 | ACL: Annual Meeting of the Association for Computational Linguistics (1963-2026) | [site](https://atlas-science.github.io/ACL_atlas/) · [repository](https://github.com/ATLAS-science/ACL_atlas) |
 | 111 workshops held only with ACL (1991-2026) | [list](https://github.com/ATLAS-science/ACL_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ACL_atlas) (a folder for each) |
 | 138 language technology workshops held with ACL and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
+| APCCAS: IEEE Asia Pacific Conference on Circuits and Systems (1994-2026) | [site](https://atlas-science.github.io/APCCAS_atlas/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
+| Memory-Centric Design: Workshop on Memory-Centric Design for Next-Generation AI Systems, held with APCCAS (2026) | [site](https://atlas-science.github.io/APCCAS_atlas/memcentric/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
+| PrimeAsia: IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics (2009-2023, held with APCCAS since 2018) | [site](https://atlas-science.github.io/PrimeAsia_atlas/) · [repository](https://github.com/ATLAS-science/PrimeAsia_atlas) |
 
 ## What you see
 
