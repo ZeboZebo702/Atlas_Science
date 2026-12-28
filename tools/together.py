@@ -486,3 +486,129 @@ def arrange(bodies, frame=1.6, starts=40):
         best = min((least(cost, start(s), 150) for s in range(starts)), key=lambda m: m.fun)
         z = least(cost, best.x, 1500).x.reshape(n, 3)
     return {b: tuple(float(v) for v in (*mid[b], z[i, 0] * UNIT, z[i, 1] * UNIT, z[i, 2] * turns[i])) for i, b in enumerate(names)}
+
+
+# ---------------------------------------------------------------- the size of a galaxy follows the number of its people
+PERSON = 13000     # room on the map (area) for one person of a conference; people of its workshops count too, everyone once
+PLAIN = 0.68       # the outline of a conference without a ring of workshops has about this share of the full circle
+AIR = 700          # empty space between two groups of galaxies when they are pushed apart (see even_sizes)
+GROW = 60          # they get larger in this many small steps
+
+
+def fair_size(n):
+    """The size (root of half the length x half the width) of a conference with n people. Example: ISCAS with 50 232
+    people gets 14 418; SAC with 20 339 people, 2.5 times fewer, gets 2.5 times less area: 9174."""
+    return math.sqrt(PERSON * n / math.pi)
+
+
+def outline_area(g):
+    """The area inside the outline of a galaxy of galaxies.json."""
+    s = np.array(g["shape"])
+    return float(0.5 * (s * np.roll(s, -1)).sum() * math.sin(2 * math.pi / len(s)) * g["r"] ** 2)
+
+
+def even_sizes(saved, visitors):
+    """Make the galaxies that are drawn too small for their people larger (the owner's wish of 2026-12-27: sizes in
+    proportion to the number of people), and push the others apart to make room. Run once with
+    `python3 tools/build_combined.py --sizes`; later builds keep the result, and a new conference gets its fair size at once.
+
+    In simple words: conferences that belong together (common workshops, a common event) and all their workshops are one
+    piece. A piece with too little room for its people is enlarged like a photograph: everything in it keeps its
+    place inside the picture. Nothing gets smaller. Then pieces that would cover each other are pushed apart, both by the
+    same way; the biggest piece stays where it is.
+    `saved`: galaxies.json; `visitors`: {conference: number of its people with those of its workshops}.
+    Returns `saved` with the new places and sizes."""
+    gal = {g["c"]: g for g in saved["galaxies"]}
+    lies_in = {c: [g[k] for k in ("in", "in2") if k in g] + g.get("ins", []) for c, g in gal.items()}
+    tops = [c for c in sorted(gal) if not lies_in[c]]
+    groups = components({c: hs for c, hs in lies_in.items() if hs} | {("one", c): [c] for c in tops})
+    pieces, t = [], 2 * math.pi * np.arange(STEPS) / STEPS
+    for group in groups:
+        tops_in = [c for c in sorted(group) if not lies_in[c]]
+        shops = [c for c in sorted(gal) if lies_in[c] and lies_in[c][0] in group]
+        size = {c: outline_area(gal[c]) for c in tops_in}
+        x, y = (sum(gal[c][k] * size[c] for c in tops_in) / sum(size.values()) for k in "xy")
+        # what others must keep away from: the conferences, and the workshops that stick out of all of them
+        body = []
+        for c in tops_in:
+            g, k = gal[c], len(gal[c]["shape"])
+            rim = np.interp(t, 2 * math.pi * np.arange(k + 1) / k, [*g["shape"], g["shape"][0]])
+            body.append((g["x"] - x, g["y"] - y, g["r"] * rim))
+        for c in shops:
+            g = gal[c]
+            if any(not any(holds(gal[h], g["x"] + g["r"] * math.cos(v), g["y"] + g["r"] * math.sin(v)) for h in tops_in) for v in t[::6]):
+                body.append((g["x"] - x, g["y"] - y, np.full(STEPS, g["r"])))
+        n = sum(visitors.get(c, 0) for c in tops_in)
+        pieces.append({"all": tops_in + shops, "x0": x, "y0": y, "x": x, "y": y, "n": n, "body": body,
+                       "u": np.array([v[0] for v in body]), "v": np.array([v[1] for v in body]), "q": np.array([v[2].max() for v in body]),
+                       "f": max(1.0, math.sqrt(PERSON * n / sum(size.values())))})
+    big = max(pieces, key=lambda p: p["n"])
+    want = [p["f"] for p in pieces]
+
+    def deepest(p, q):
+        """How far two pieces are too close, and in which direction the second one has to go."""
+        dx = (q["x"] + q["f"] * q["u"])[None, :] - (p["x"] + p["f"] * p["u"])[:, None]
+        dy = (q["y"] + q["f"] * q["v"])[None, :] - (p["y"] + p["f"] * p["v"])[:, None]
+        close = np.hypot(dx, dy) < p["f"] * p["q"][:, None] + q["f"] * q["q"][None, :] + AIR
+        best = (0.0, 1.0, 0.0)
+        for i, j in zip(*np.nonzero(close)):
+            a, b, d = p["f"] * p["body"][i][2], q["f"] * q["body"][j][2], math.hypot(dx[i, j], dy[i, j]) or 1.0
+            for one, two, ox, oy in ((a, b, -dx[i, j], -dy[i, j]), (b, a, dx[i, j], dy[i, j])):      # rim of one inside two?
+                u, v = one * np.cos(t) + ox, one * np.sin(t) + oy
+                rim = np.interp(np.arctan2(v, u) % (2 * math.pi), np.append(t, 2 * math.pi), np.append(two, two[0]))
+                deep = float((rim + AIR - np.hypot(u, v)).max())
+                if deep > best[0]:
+                    best = (deep, dx[i, j] / d, dy[i, j] / d)
+        return best
+    for turn in range(3000):
+        # they grow little by little, so that neighbours stay neighbours
+        grown = min(1.0, (turn + 1) / GROW)
+        for p, f in zip(pieces, want):
+            p["f"] = 1 + (f - 1) * grown
+        moved = grown < 1
+        for i, p in enumerate(pieces):
+            for q in pieces[i + 1:]:
+                deep, dx, dy = deepest(p, q)
+                if deep <= 1:
+                    continue
+                moved, step = True, min(deep, 1500) * 0.6 + 1
+                share = 0.0 if p is big else 1.0 if q is big else 0.5
+                p["x"] -= dx * step * share; p["y"] -= dy * step * share
+                q["x"] += dx * step * (1 - share); q["y"] += dy * step * (1 - share)
+        if not moved:
+            break
+        if turn >= 3 * GROW and turn % GROW == 0:
+            # still too close: the one with less people is shut in between others (IWQoS between ICCAD, NeurIPS and ACL on
+            # 2026-12-28). It goes to the free place nearest to where it was
+            p, q = min(((p, q) for i, p in enumerate(pieces) for q in pieces[i + 1:] if deepest(p, q)[0] > 1),
+                       key=lambda two: min(two[0]["n"], two[1]["n"]), default=(None, None))
+            if p:
+                p = min((p, q), key=lambda v: v["n"])
+                x, y = p["x0"], p["y0"]
+                for far in range(1, 200):
+                    for k in range(48):
+                        p["x"], p["y"] = x + 500 * far * math.cos(math.pi * k / 24), y + 500 * far * math.sin(math.pi * k / 24)
+                        if all(q is p or deepest(p, q)[0] <= 1 for q in pieces):
+                            break
+                    else:
+                        continue
+                    break
+    else:
+        print("WARNING: even_sizes found no room for all galaxies")
+    out, how = {}, {}
+    for p in pieces:
+        for c in p["all"]:
+            g, f = dict(gal[c]), p["f"]
+            g["x"], g["y"] = (round(float(p[k] + (g[k] - p[k + "0"]) * f), 1) for k in "xy")
+            g["r"] = round(g["r"] * f, 1)
+            # ("own" of a conference with a ring of workshops tells how its people were laid out: it stays)
+            ring = "own" in g and not lies_in[c]
+            if "own" in g and not ring:
+                g["own"] = round(g["own"] * f, 1)
+            out[c], how[c] = g, 1.0 if ring else f
+    pos = {}
+    for k, (x, y) in saved["pos"].items():
+        c = saved["home"][k]
+        g, h, f = gal[c], out[c], how[c]
+        pos[k] = [round(h["x"] + (x - g["x"]) * f, 1), round(h["y"] + (y - g["y"]) * f, 1)]
+    return {**saved, "pos": pos, "galaxies": [out[g["c"]] for g in saved["galaxies"]]}
