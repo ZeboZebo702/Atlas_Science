@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2014,
+   "dates": "July 27-31, 2014",
+   "place": "Québec City, Canada",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
    "year": 2015,
    "dates": "July 6-11, 2015",
    "place": "Lille, France",
@@ -27,6 +36,54 @@
    "aliases": [],
    "dblp": [
     "58/6269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heriberto-cuayahuitl-dblphhxcfa",
+   "name": "Heriberto Cuayáhuitl",
+   "aliases": [],
+   "dblp": [
+    "77/250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lutz-frommberger-dblpicxccaa",
+   "name": "Lutz Frommberger",
+   "aliases": [],
+   "dblp": [
+    "82/2200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martijn-van-otterlo-dblpcfxhddi",
+   "name": "Martijn van Otterlo",
+   "aliases": [],
+   "dblp": [
+    "25/7338"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nina-dethlefs-dblpgdxideb",
+   "name": "Nina Dethlefs",
+   "aliases": [],
+   "dblp": [
+    "63/8341"
    ],
    "orcid": "",
    "affiliations": [],
@@ -166,18 +223,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:heriberto-cuayahuitl-dblphhxcfa",
-   "name": "Heriberto Cuayáhuitl",
-   "aliases": [],
-   "dblp": [
-    "77/250"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:kalle-ilves-dblpbddxhbfb",
    "name": "Kalle Ilves",
    "aliases": [],
@@ -226,30 +271,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:lutz-frommberger-dblpicxccaa",
-   "name": "Lutz Frommberger",
-   "aliases": [],
-   "dblp": [
-    "82/2200"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:martijn-van-otterlo-dblpcfxhddi",
-   "name": "Martijn van Otterlo",
-   "aliases": [],
-   "dblp": [
-    "25/7338"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:matthias-rolf-dblpgbxiffg",
    "name": "Matthias Rolf",
    "aliases": [],
@@ -279,18 +300,6 @@
    "aliases": [],
    "dblp": [
     "01/1390"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:nina-dethlefs-dblpgdxideb",
-   "name": "Nina Dethlefs",
-   "aliases": [],
-   "dblp": [
-    "63/8341"
    ],
    "orcid": "",
    "affiliations": [],
@@ -396,8 +405,47 @@
  ],
  "items": [
   {
-   "id": "mlis2015:000",
+   "id": "mlis2014:000",
    "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mlis2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:heriberto-cuayahuitl-dblphhxcfa",
+     "as_printed": "Heriberto Cuayáhuitl",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lutz-frommberger-dblpicxccaa",
+     "as_printed": "Lutz Frommberger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nina-dethlefs-dblpgdxideb",
+     "as_printed": "Nina Dethlefs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:martijn-van-otterlo-dblpcfxhddi",
+     "as_printed": "Martijn van Otterlo",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "mlis2015:000",
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Efficient Real-Time Pixelwise Object Class Labeling for Safe Human-Robot Collaboration in Industrial Domain",
@@ -423,7 +471,7 @@
   },
   {
    "id": "mlis2015:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Iterative Embedding with Robust Correction using Feedback of Error Observed",
@@ -441,7 +489,7 @@
   },
   {
    "id": "mlis2015:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Proceedings of the 4th Workshop on Machine Learning for Interactive Systems (MLIS-2015)",
@@ -471,7 +519,7 @@
   },
   {
    "id": "mlis2015:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Teaching iCub to recognize objects using deep Convolutional Neural Networks",
@@ -501,7 +549,7 @@
   },
   {
    "id": "mlis2015:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Latent Goal Analysis for Dimension Reduction in Reinforcement Learning",
@@ -519,7 +567,7 @@
   },
   {
    "id": "mlis2015:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Human-Guided Learning of Social Action Selection for Robot-Assisted Therapy",
@@ -541,7 +589,7 @@
   },
   {
    "id": "mlis2015:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Visualizing User Model in Exploratory Search Tasks",
@@ -563,7 +611,7 @@
   },
   {
    "id": "mlis2015:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Imitation Learning Applied to Embodied Conversational Agents",
@@ -585,7 +633,7 @@
   },
   {
    "id": "mlis2015:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Online Mean Field Approximation for Automated Experimentation",
@@ -603,7 +651,7 @@
   },
   {
    "id": "mlis2015:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2015,
    "kind": "paper",
    "title": "Coactive Learning for Interactive Machine Translation",

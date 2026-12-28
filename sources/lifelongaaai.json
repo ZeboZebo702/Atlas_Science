@@ -1,0 +1,779 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "lifelongaaai",
+  "short": "Lifelong Learning",
+  "name": "AAAI Workshop on Lifelong Learning from Sensorimotor Experience",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/lifelongaaai/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "August 7-11, 2011",
+   "place": "San Francisco, CA, USA",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3898",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ian-r-fasel-dblpbjxcegd",
+   "name": "Ian R. Fasel",
+   "aliases": [],
+   "dblp": [
+    "19/2463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexander-stoytchev-dblpcgxdief",
+   "name": "Alexander Stoytchev",
+   "aliases": [],
+   "dblp": [
+    "26/3845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-g-barto-dblpaxandrewgbarto",
+   "name": "Andrew G. Barto",
+   "aliases": [],
+   "dblp": [
+    "a/AndrewGBarto"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angel-p-del-pobil-dblppxapdpobil",
+   "name": "Angel P. del Pobil",
+   "aliases": [],
+   "dblp": [
+    "p/APDPobil"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antons-rebguns-dblpbfxbajca",
+   "name": "Antons Rebguns",
+   "aliases": [],
+   "dblp": [
+    "15/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arjan-gijsberts-dblpcixhjjb",
+   "name": "Arjan Gijsberts",
+   "aliases": [],
+   "dblp": [
+    "28/7991"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avneesh-singh-saluja-dblpahxbajca",
+   "name": "Avneesh Singh Saluja",
+   "aliases": [],
+   "dblp": [
+    "07/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beata-j-grzyb-dblpdgxfjci",
+   "name": "Beata J. Grzyb",
+   "aliases": [],
+   "dblp": [
+    "36/5928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-goertzel-dblpjhxfhid",
+   "name": "Ben Goertzel",
+   "aliases": [],
+   "dblp": [
+    "97/5783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:branislav-kveton-dblpjcxffcg",
+   "name": "Branislav Kveton",
+   "aliases": [],
+   "dblp": [
+    "92/5526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-lebiere-dblpfhxceb",
+   "name": "Christian Lebiere",
+   "aliases": [],
+   "dblp": [
+    "57/241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-ford-dblpfexbaabe",
+   "name": "Daniel Ford",
+   "aliases": [],
+   "dblp": [
+    "54/10014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dirk-ruiken-dblpijxbahca",
+   "name": "Dirk Ruiken",
+   "aliases": [],
+   "dblp": [
+    "89/10720"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-eaton-dblpccxcddg",
+   "name": "Eric Eaton",
+   "aliases": [],
+   "dblp": [
+    "22/2336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:farnaz-abtahi-dblpbaxbajca",
+   "name": "Farnaz Abtahi",
+   "aliases": [],
+   "dblp": [
+    "10/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-mokaya-dblpfjxjggb",
+   "name": "Frank Mokaya",
+   "aliases": [],
+   "dblp": [
+    "59/9661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgio-metta-dblpddxfdec",
+   "name": "Giorgio Metta",
+   "aliases": [],
+   "dblp": [
+    "33/5342"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grant-sherrick-dblpbfxbahcc",
+   "name": "Grant Sherrick",
+   "aliases": [],
+   "dblp": [
+    "15/10722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joschka-boedecker-dblpiexfefh",
+   "name": "Joschka Boedecker",
+   "aliases": [],
+   "dblp": [
+    "84/5457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+   "name": "Jürgen Schmidhuber",
+   "aliases": [],
+   "dblp": [
+    "s/JurgenSchmidhuber"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linda-b-smith-dblpicxgdbc",
+   "name": "Linda B. Smith",
+   "aliases": [],
+   "dblp": [
+    "82/6312"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lisa-torrey-dblpejxehjc",
+   "name": "Lisa Torrey",
+   "aliases": [],
+   "dblp": [
+    "49/4792"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariano-phielipp-dblpcdxefbi",
+   "name": "Mariano Phielipp",
+   "aliases": [],
+   "dblp": [
+    "23/4518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-ring-dblphdxbefa",
+   "name": "Mark Ring",
+   "aliases": [],
+   "dblp": [
+    "73/1450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:minoru-asada-dblpabxbdja",
+   "name": "Minoru Asada",
+   "aliases": [],
+   "dblp": [
+    "01/1390"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:randall-c-o-reilly-dblpegxgdfa",
+   "name": "Randall C. O'Reilly",
+   "aliases": [],
+   "dblp": [
+    "46/6350"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roderic-a-grupen-dblpgxrodericagrupen",
+   "name": "Roderic A. Grupen",
+   "aliases": [],
+   "dblp": [
+    "g/RodericAGrupen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-niekum-dblpgcxidjj",
+   "name": "Scott Niekum",
+   "aliases": [],
+   "dblp": [
+    "62/8399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seth-a-herd-dblpecxicgh",
+   "name": "Seth A. Herd",
+   "aliases": [],
+   "dblp": [
+    "42/8267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shiraj-sen-dblpefxfedb",
+   "name": "Shiraj Sen",
+   "aliases": [],
+   "dblp": [
+    "45/5431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:terran-lane-dblpabxgfca",
+   "name": "Terran Lane",
+   "aliases": [],
+   "dblp": [
+    "01/6520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoonsuck-choe-dblpibxeddb",
+   "name": "Yoonsuck Choe",
+   "aliases": [],
+   "dblp": [
+    "81/4331"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yury-vinokurov-dblpcexbajca",
+   "name": "Yury Vinokurov",
+   "aliases": [],
+   "dblp": [
+    "24/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:doina-precup-dblppxdoinaprecup",
+   "name": "Doina Precup",
+   "aliases": [],
+   "dblp": [
+    "p/DoinaPrecup"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joseph-modayil-dblpagxgjfb",
+   "name": "Joseph Modayil",
+   "aliases": [],
+   "dblp": [
+    "06/6951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:satinder-singh-dblpajxdafi",
+   "name": "Satinder Singh",
+   "aliases": [],
+   "dblp": [
+    "09/3058"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "lifelongaaai2011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Deep Belief Nets as Function Approximators for Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:farnaz-abtahi-dblpbaxbajca",
+     "as_printed": "Farnaz Abtahi"
+    },
+    {
+     "id": "name:ian-r-fasel-dblpbjxcegd",
+     "as_printed": "Ian R. Fasel"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Action-Based Autonomous Grounding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yoonsuck-choe-dblpibxeddb",
+     "as_printed": "Yoonsuck Choe"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "The Importance of Selective Knowledge Transfer for Lifelong Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-eaton-dblpccxcddg",
+     "as_printed": "Eric Eaton"
+    },
+    {
+     "id": "name:terran-lane-dblpabxgfca",
+     "as_printed": "Terran Lane"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Incremental Sensorimotor Learning with Constant Update Complexity",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arjan-gijsberts-dblpcixhjjb",
+     "as_printed": "Arjan Gijsberts"
+    },
+    {
+     "id": "name:giorgio-metta-dblpddxfdec",
+     "as_printed": "Giorgio Metta"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Lifelong Forgetting: A Critical Ingredient of Lifelong Learning, and Its Implementation in the OpenCog Integrative AI Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ben-goertzel-dblpjhxfhid",
+     "as_printed": "Ben Goertzel"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Between Frustration and Elation: Sense of Control Regulates the lntrinsic Motivation for Motor Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:beata-j-grzyb-dblpdgxfjci",
+     "as_printed": "Beata J. Grzyb"
+    },
+    {
+     "id": "name:joschka-boedecker-dblpiexfefh",
+     "as_printed": "Joschka Boedecker"
+    },
+    {
+     "id": "name:minoru-asada-dblpabxbdja",
+     "as_printed": "Minoru Asada"
+    },
+    {
+     "id": "name:angel-p-del-pobil-dblppxapdpobil",
+     "as_printed": "Angel P. del Pobil"
+    },
+    {
+     "id": "name:linda-b-smith-dblpicxgdbc",
+     "as_printed": "Linda B. Smith"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Clustering via Dirichlet Process Mixture Models for Portable Skill Discovery",
+   "session": "",
+   "people": [
+    {
+     "id": "name:scott-niekum-dblpgcxidjj",
+     "as_printed": "Scott Niekum"
+    },
+    {
+     "id": "name:andrew-g-barto-dblpaxandrewgbarto",
+     "as_printed": "Andrew G. Barto"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:007",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "InfoMax Control for Acoustic Exploration of Objects by a Mobile Robot",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antons-rebguns-dblpbfxbajca",
+     "as_printed": "Antons Rebguns"
+    },
+    {
+     "id": "name:daniel-ford-dblpfexbaabe",
+     "as_printed": "Daniel Ford"
+    },
+    {
+     "id": "name:ian-r-fasel-dblpbjxcegd",
+     "as_printed": "Ian R. Fasel"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:008",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Recurrent Transition Hierarchies for Continual Learning: A General Overview",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-ring-dblphdxbefa",
+     "as_printed": "Mark Ring"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:009",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Automatic Identity Inference for Smart TVs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:avneesh-singh-saluja-dblpahxbajca",
+     "as_printed": "Avneesh Singh Saluja"
+    },
+    {
+     "id": "name:frank-mokaya-dblpfjxjggb",
+     "as_printed": "Frank Mokaya"
+    },
+    {
+     "id": "name:mariano-phielipp-dblpcdxefbi",
+     "as_printed": "Mariano Phielipp"
+    },
+    {
+     "id": "name:branislav-kveton-dblpjcxffcg",
+     "as_printed": "Branislav Kveton"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:010",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Lifelong Credit Assignment with the Success-Story Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jurgen-schmidhuber-dblpsxjurgenschmidhuber",
+     "as_printed": "Jürgen Schmidhuber"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:011",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Hierarchical Skills and Skill-based Representation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shiraj-sen-dblpefxfedb",
+     "as_printed": "Shiraj Sen"
+    },
+    {
+     "id": "name:grant-sherrick-dblpbfxbahcc",
+     "as_printed": "Grant Sherrick"
+    },
+    {
+     "id": "name:dirk-ruiken-dblpijxbahca",
+     "as_printed": "Dirk Ruiken"
+    },
+    {
+     "id": "name:roderic-a-grupen-dblpgxrodericagrupen",
+     "as_printed": "Roderic A. Grupen"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:012",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Baby Gym For Robots: A New Platform For Testing Developmental Learning Algorithms",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexander-stoytchev-dblpcgxdief",
+     "as_printed": "Alexander Stoytchev"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:013",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Lightweight Adaptation in Model-Based Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lisa-torrey-dblpejxehjc",
+     "as_printed": "Lisa Torrey"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:014",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A Metacognitive Classifier Using a Hybrid ACT-R/Leabra Architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yury-vinokurov-dblpcexbajca",
+     "as_printed": "Yury Vinokurov"
+    },
+    {
+     "id": "name:christian-lebiere-dblpfhxceb",
+     "as_printed": "Christian Lebiere"
+    },
+    {
+     "id": "name:seth-a-herd-dblpecxicgh",
+     "as_printed": "Seth A. Herd"
+    },
+    {
+     "id": "name:randall-c-o-reilly-dblpegxgdfa",
+     "as_printed": "Randall C. O'Reilly"
+    }
+   ]
+  },
+  {
+   "id": "lifelongaaai2011:015",
+   "edition": 1,
+   "year": 2011,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lifelongaaai2011:016",
+   "edition": 1,
+   "year": 2011,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:joseph-modayil-dblpagxgjfb",
+     "as_printed": "Joseph Modayil",
+     "role": "organizer"
+    },
+    {
+     "id": "name:doina-precup-dblppxdoinaprecup",
+     "as_printed": "Doina Precup",
+     "role": "organizer"
+    },
+    {
+     "id": "name:satinder-singh-dblpajxdafi",
+     "as_printed": "Satinder Singh",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

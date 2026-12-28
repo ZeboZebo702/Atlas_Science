@@ -1,0 +1,646 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ketext",
+  "short": "Knowledge Extraction from Text",
+  "name": "AAAI Workshop on Knowledge Extraction from Text",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/ketext/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "February 12-17, 2016",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://aaai.org/papers/aaaiw-ws0260-16-12678/",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jane-yung-jen-hsu-dblpffxigg",
+   "name": "Jane Yung-jen Hsu",
+   "aliases": [],
+   "dblp": [
+    "55/866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditya-joshi-dblpidxjhgjyb",
+   "name": "Aditya Joshi",
+   "aliases": [],
+   "dblp": [
+    "83/9769-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amandalynne-paullada-dblpbicxgcji",
+   "name": "Amandalynne Paullada",
+   "aliases": [],
+   "dblp": [
+    "182/6298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arpit-sharma-dblpgixbbafeyb",
+   "name": "Arpit Sharma",
+   "aliases": [],
+   "dblp": [
+    "68/11054-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arthur-g-de-paula-dblpbiexegde",
+   "name": "Arthur G. de Paula",
+   "aliases": [],
+   "dblp": [
+    "184/4634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chitta-baral-dblpbxchittabaral",
+   "name": "Chitta Baral",
+   "aliases": [],
+   "dblp": [
+    "b/ChittaBaral"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-a-mattmann-dblpmxchrismattmann",
+   "name": "Chris A. Mattmann",
+   "aliases": [],
+   "dblp": [
+    "m/ChrisMattmann"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-d-mcdonald-dblpecxdjedyc",
+   "name": "David D. McDonald",
+   "aliases": [],
+   "dblp": [
+    "42/3943-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ellen-riloff-dblprxeriloff",
+   "name": "Ellen Riloff",
+   "aliases": [],
+   "dblp": [
+    "r/ERiloff"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-gagliardi-cozman-dblpgxfabiogagliardicozman",
+   "name": "Fábio Gagliardi Cozman",
+   "aliases": [],
+   "dblp": [
+    "g/FabioGagliardiCozman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kiri-l-wagstaff-dblphfxedgg",
+   "name": "Kiri L. Wagstaff",
+   "aliases": [],
+   "dblp": [
+    "75/4366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leeheng-ma-dblpbiexegcj",
+   "name": "Leeheng Ma",
+   "aliases": [],
+   "dblp": [
+    "184/4629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lipika-dey-dblpajxdhdh",
+   "name": "Lipika Dey",
+   "aliases": [],
+   "dblp": [
+    "09/3737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-h-burstein-dblpbcxhdh",
+   "name": "Mark H. Burstein",
+   "aliases": [],
+   "dblp": [
+    "12/737"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-james-carman-dblpdixdihe",
+   "name": "Mark James Carman",
+   "aliases": [],
+   "dblp": [
+    "38/3874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nina-l-lanza-dblpbddxbhhi",
+   "name": "Nina L. Lanza",
+   "aliases": [],
+   "dblp": [
+    "133/1778"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-m-ramirez-dblpjbxdijd",
+   "name": "Paul M. Ramirez",
+   "aliases": [],
+   "dblp": [
+    "91/3893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+   "name": "Pushpak Bhattacharyya",
+   "aliases": [],
+   "dblp": [
+    "p/PushpakBhattacharyya"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ravindra-soni-dblpbiexegdd",
+   "name": "Ravindra Soni",
+   "aliases": [],
+   "dblp": [
+    "184/4633"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rogerio-bonatti-dblpbiexegdb",
+   "name": "Rogerio Bonatti",
+   "aliases": [],
+   "dblp": [
+    "184/4631"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rusty-bobrow-dblpebxefbj",
+   "name": "Rusty Bobrow",
+   "aliases": [],
+   "dblp": [
+    "41/4519"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-e-friedman-dblpfhxjjce",
+   "name": "Scott E. Friedman",
+   "aliases": [],
+   "dblp": [
+    "57/9924"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tirthankar-dasgupta-dblphcxdg",
+   "name": "Tirthankar Dasgupta",
+   "aliases": [],
+   "dblp": [
+    "72/36"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaibhav-tripathi-dblpbdhxbefd",
+   "name": "Vaibhav Tripathi",
+   "aliases": [],
+   "dblp": [
+    "137/1453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-s-lamarca-dblpbiexegdc",
+   "name": "Victor S. Lamarca",
+   "aliases": [],
+   "dblp": [
+    "184/4632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yen-ling-kuo-dblpbcaxdbhc",
+   "name": "Yen-Ling Kuo",
+   "aliases": [],
+   "dblp": [
+    "120/3172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yi-ting-tsao-dblpgfxfjgb",
+   "name": "Yi-Ting Tsao",
+   "aliases": [],
+   "dblp": [
+    "65/5961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-ju-chen-dblpghxgiga",
+   "name": "Yu-Ju Chen",
+   "aliases": [],
+   "dblp": [
+    "67/6860"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:blaz-fortuna-dblpjixfjaj",
+   "name": "Blaz Fortuna",
+   "aliases": [],
+   "dblp": [
+    "98/5909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:estevam-r-hruschka-jr-dblpcjexbfji",
+   "name": "Estevam R. Hruschka Jr.",
+   "aliases": [],
+   "dblp": [
+    "294/1598"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marko-grobelnik-dblpdgxghfh",
+   "name": "Marko Grobelnik",
+   "aliases": [],
+   "dblp": [
+    "36/6757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-witbrock-dblpwxmichaeljwitbrock",
+   "name": "Michael Witbrock",
+   "aliases": [],
+   "dblp": [
+    "w/MichaelJWitbrock"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ketext2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Effect of Part-of-Speech and Lemmatization Filtering in Email Classification for Automatic Reply",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rogerio-bonatti-dblpbiexegdb",
+     "as_printed": "Rogerio Bonatti"
+    },
+    {
+     "id": "name:arthur-g-de-paula-dblpbiexegde",
+     "as_printed": "Arthur G. de Paula"
+    },
+    {
+     "id": "name:victor-s-lamarca-dblpbiexegdc",
+     "as_printed": "Victor S. Lamarca"
+    },
+    {
+     "id": "name:fabio-gagliardi-cozman-dblpgxfabiogagliardicozman",
+     "as_printed": "Fábio Gagliardi Cozman"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Chinese Relation Extraction by Multiple Instance Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-ju-chen-dblpghxgiga",
+     "as_printed": "Yu-Ju Chen"
+    },
+    {
+     "id": "name:jane-yung-jen-hsu-dblpffxigg",
+     "as_printed": "Jane Yung-jen Hsu"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automatic Scoring for Innovativeness of Textual Ideas",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tirthankar-dasgupta-dblphcxdg",
+     "as_printed": "Tirthankar Dasgupta"
+    },
+    {
+     "id": "name:lipika-dey-dblpajxdhdh",
+     "as_printed": "Lipika Dey"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "EmoGram: An Open-Source Time Sequence-Based Emotion Tracker and Its Innovative Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aditya-joshi-dblpidxjhgjyb",
+     "as_printed": "Aditya Joshi"
+    },
+    {
+     "id": "name:vaibhav-tripathi-dblpbdhxbefd",
+     "as_printed": "Vaibhav Tripathi"
+    },
+    {
+     "id": "name:ravindra-soni-dblpbiexegdd",
+     "as_printed": "Ravindra Soni"
+    },
+    {
+     "id": "name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya",
+     "as_printed": "Pushpak Bhattacharyya"
+    },
+    {
+     "id": "name:mark-james-carman-dblpdixdihe",
+     "as_printed": "Mark James Carman"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Coupled Semi-Supervised Learning for Chinese Knowledge Extraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leeheng-ma-dblpbiexegcj",
+     "as_printed": "Leeheng Ma"
+    },
+    {
+     "id": "name:yi-ting-tsao-dblpgfxfjgb",
+     "as_printed": "Yi-Ting Tsao"
+    },
+    {
+     "id": "name:yen-ling-kuo-dblpbcaxdbhc",
+     "as_printed": "Yen-Ling Kuo"
+    },
+    {
+     "id": "name:jane-yung-jen-hsu-dblpffxigg",
+     "as_printed": "Jane Yung-jen Hsu"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Extending Biology Models with Deep NLP over Scientific Articles",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-d-mcdonald-dblpecxdjedyc",
+     "as_printed": "David D. McDonald"
+    },
+    {
+     "id": "name:scott-e-friedman-dblpfhxjjce",
+     "as_printed": "Scott E. Friedman"
+    },
+    {
+     "id": "name:amandalynne-paullada-dblpbicxgcji",
+     "as_printed": "Amandalynne Paullada"
+    },
+    {
+     "id": "name:rusty-bobrow-dblpebxefbj",
+     "as_printed": "Rusty Bobrow"
+    },
+    {
+     "id": "name:mark-h-burstein-dblpbcxhdh",
+     "as_printed": "Mark H. Burstein"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automatic Extraction of Events-Based Conditional Commonsense Knowledge",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arpit-sharma-dblpgixbbafeyb",
+     "as_printed": "Arpit Sharma"
+    },
+    {
+     "id": "name:chitta-baral-dblpbxchittabaral",
+     "as_printed": "Chitta Baral"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Creating a Mars Target Encyclopedia by Extracting Information from the Planetary Science Literature",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kiri-l-wagstaff-dblphfxedgg",
+     "as_printed": "Kiri L. Wagstaff"
+    },
+    {
+     "id": "name:ellen-riloff-dblprxeriloff",
+     "as_printed": "Ellen Riloff"
+    },
+    {
+     "id": "name:nina-l-lanza-dblpbddxbhhi",
+     "as_printed": "Nina L. Lanza"
+    },
+    {
+     "id": "name:chris-a-mattmann-dblpmxchrismattmann",
+     "as_printed": "Chris A. Mattmann"
+    },
+    {
+     "id": "name:paul-m-ramirez-dblpjbxdijd",
+     "as_printed": "Paul M. Ramirez"
+    }
+   ]
+  },
+  {
+   "id": "ketext2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ketext2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:blaz-fortuna-dblpjixfjaj",
+     "as_printed": "Blaz Fortuna",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marko-grobelnik-dblpdgxghfh",
+     "as_printed": "Marko Grobelnik",
+     "role": "organizer"
+    },
+    {
+     "id": "name:estevam-r-hruschka-jr-dblpcjexbfji",
+     "as_printed": "Estevam R. Hruschka Jr.",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-witbrock-dblpwxmichaeljwitbrock",
+     "as_printed": "Michael Witbrock",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

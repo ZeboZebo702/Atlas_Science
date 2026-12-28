@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2007,
+   "dates": "July 22-26, 2007",
+   "place": "Vancouver, Canada",
+   "web": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2006-December/022703.html",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
    "year": 2008,
    "dates": "July 5-9, 2008",
    "place": "Helsinki, Finland",
@@ -212,12 +221,75 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sofus-a-macskassy-dblpbfxgagb",
+   "name": "Sofus A. Macskassy",
+   "aliases": [],
+   "dblp": [
+    "15/6061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:william-elazmeh-dblpdhxeaag",
+   "name": "William Elazmeh",
+   "aliases": [],
+   "dblp": [
+    "37/4006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
   {
-   "id": "evalml2008:000",
+   "id": "evalml2007:000",
    "edition": 1,
+   "year": 2007,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "evalml2007:001",
+   "edition": 1,
+   "year": 2007,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:chris-drummond-dblpgixejde",
+     "as_printed": "Chris Drummond",
+     "role": "organizer"
+    },
+    {
+     "id": "name:william-elazmeh-dblpdhxeaag",
+     "as_printed": "William Elazmeh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nathalie-japkowicz-dblpjxnjapkowicz",
+     "as_printed": "Nathalie Japkowicz",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sofus-a-macskassy-dblpbfxgagb",
+     "as_printed": "Sofus A. Macskassy",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "evalml2008:000",
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Evaluation in Machine Learning: High Level Questions",
@@ -239,7 +311,7 @@
   },
   {
    "id": "evalml2008:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "On the Appropriateness of Statistical Tests in Machine Learning",
@@ -253,7 +325,7 @@
   },
   {
    "id": "evalml2008:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "The Problem of Accuracy as an Evaluation Criterion",
@@ -267,7 +339,7 @@
   },
   {
    "id": "evalml2008:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Towards Application-specific Evaluation Metrics",
@@ -285,7 +357,7 @@
   },
   {
    "id": "evalml2008:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Soft Receiver Operating Characteristics Curves",
@@ -303,7 +375,7 @@
   },
   {
    "id": "evalml2008:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Risk Bounds for Classifier Evaluation: Possibilities and Challenges",
@@ -317,7 +389,7 @@
   },
   {
    "id": "evalml2008:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Utility-based Performance Measures for Regression",
@@ -335,7 +407,7 @@
   },
   {
    "id": "evalml2008:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Evaluation of Learning from Screened Positive Examples",
@@ -353,7 +425,7 @@
   },
   {
    "id": "evalml2008:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Evaluating Algorithms that Learn from Data Streams",
@@ -375,7 +447,7 @@
   },
   {
    "id": "evalml2008:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Finding a Balance between Anarchy and Orthodoxy",
@@ -389,7 +461,7 @@
   },
   {
    "id": "evalml2008:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2008,
    "kind": "paper",
    "title": "Classifier Evaluation: A Need for Better Education and Restructuring",

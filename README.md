@@ -28,7 +28,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | 197 workshops held with two or more conferences: CVPR, ICCV, ECCV and others (2001-2026) | [list](https://atlas-science.github.io/CV-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/CV-Workshops_atlas) (a folder for each) |
 | NeurIPS: Conference on Neural Information Processing Systems (NIPS until 2017; 1987-2026) | [site](https://atlas-science.github.io/NeurIPS_atlas/) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) |
 | 196 workshops held only with NeurIPS (1998-2026) | [list](https://github.com/ATLAS-science/NeurIPS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) (a folder for each) |
-| 84 workshops held with two or more conferences: NeurIPS, ICML, ICLR, CVPR, ACL and others (2005-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
+| 102 workshops held with two or more conferences: NeurIPS, ICML, ICLR, CVPR, ACL, AAAI and others (2005-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
 | ISFPGA: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (1995-2026) | [site](https://atlas-science.github.io/ISFPGA_atlas/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | Spatial ML: a workshop held inside ISFPGA (2024) | [site](https://atlas-science.github.io/ISFPGA_atlas/spatialml/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | DS-FPGA: Workshop on Domain-Specialized FPGAs (2025-2026, held inside ISFPGA) | [site](https://atlas-science.github.io/ISFPGA_atlas/dsfpga/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
@@ -68,10 +68,14 @@ one person can be followed **across conferences**, and co-author links can be se
 | 129 workshops held only with ICCV (1998-2025) | [list](https://github.com/ATLAS-science/ICCV_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICCV_atlas) (a folder for each) |
 | ACL: Annual Meeting of the Association for Computational Linguistics (1963-2026) | [site](https://atlas-science.github.io/ACL_atlas/) · [repository](https://github.com/ATLAS-science/ACL_atlas) |
 | 111 workshops held only with ACL (1991-2026) | [list](https://github.com/ATLAS-science/ACL_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ACL_atlas) (a folder for each) |
-| 138 language technology workshops held with ACL and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
+| 139 language technology workshops held with ACL and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
 | APCCAS: IEEE Asia Pacific Conference on Circuits and Systems (1994-2026) | [site](https://atlas-science.github.io/APCCAS_atlas/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
 | Memory-Centric Design: Workshop on Memory-Centric Design for Next-Generation AI Systems, held with APCCAS (2026) | [site](https://atlas-science.github.io/APCCAS_atlas/memcentric/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
 | PrimeAsia: IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics (2009-2023, held with APCCAS since 2018) | [site](https://atlas-science.github.io/PrimeAsia_atlas/) · [repository](https://github.com/ATLAS-science/PrimeAsia_atlas) |
+| AAAI: AAAI Conference on Artificial Intelligence (1980-2026) | [site](https://atlas-science.github.io/AAAI_atlas/) · [repository](https://github.com/ATLAS-science/AAAI_atlas) |
+| EAAI and 53 workshops held only with AAAI (1991-2026) | [list](https://github.com/ATLAS-science/AAAI_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/AAAI_atlas) (a folder for each) |
+| IAAI: Conference on Innovative Applications of Artificial Intelligence (1989-2026, held with AAAI) | [site](https://atlas-science.github.io/IAAI_atlas/) · [repository](https://github.com/ATLAS-science/IAAI_atlas) |
+| AIES: AAAI/ACM Conference on AI, Ethics, and Society (2018-2025, held with AAAI until 2020) | [site](https://atlas-science.github.io/AIES_atlas/) · [repository](https://github.com/ATLAS-science/AIES_atlas) |
 
 ## What you see
 

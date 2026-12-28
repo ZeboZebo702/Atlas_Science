@@ -1,0 +1,570 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "latcaa",
+  "short": "Language-Action Tools",
+  "name": "AAAI Workshop on Language-Action Tools for Cognitive Artificial Agents",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/latcaa/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "August 7-11, 2011",
+   "place": "San Francisco, CA, USA",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3851",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+   "name": "Cornelia Fermüller",
+   "aliases": [],
+   "dblp": [
+    "f/CorneliaFermuller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+   "name": "Yiannis Aloimonos",
+   "aliases": [],
+   "dblp": [
+    "a/YiannisAloimonos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katerina-pastra-dblpcjxfdd",
+   "name": "Katerina Pastra",
+   "aliases": [],
+   "dblp": [
+    "29/533"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:agnes-swadzba-dblpgdxfgid",
+   "name": "Agnes Swadzba",
+   "aliases": [],
+   "dblp": [
+    "63/5683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandro-d-ausilio-dblpcexbabdf",
+   "name": "Alessandro D'Ausilio",
+   "aliases": [],
+   "dblp": [
+    "24/10135"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-sapp-dblpfexffic",
+   "name": "Benjamin Sapp",
+   "aliases": [],
+   "dblp": [
+    "54/5582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ching-lik-teo-dblpbcxiid",
+   "name": "Ching Lik Teo",
+   "aliases": [],
+   "dblp": [
+    "12/883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ed-bachta-dblpbaxcdjh",
+   "name": "Ed Bachta",
+   "aliases": [],
+   "dblp": [
+    "10/2397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eirini-balta-dblpdfxccfj",
+   "name": "Eirini Balta",
+   "aliases": [],
+   "dblp": [
+    "35/2259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:evelyne-tzoukermann-dblpfaxdebc",
+   "name": "Evelyne Tzoukermann",
+   "aliases": [],
+   "dblp": [
+    "50/3412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-ferraro-dblpcixffcg",
+   "name": "Frank Ferraro",
+   "aliases": [],
+   "dblp": [
+    "28/5526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gautam-singh-dblpdfxcgec",
+   "name": "Gautam Singh",
+   "aliases": [],
+   "dblp": [
+    "35/2642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgos-karakatsiotis-dblpjjxbajbj",
+   "name": "Giorgos Karakatsiotis",
+   "aliases": [],
+   "dblp": [
+    "99/10919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hal-daume-iii-dblphhxcifg",
+   "name": "Hal Daumé III",
+   "aliases": [],
+   "dblp": [
+    "77/2856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-perera-dblpbcxjhbh",
+   "name": "Ian Perera",
+   "aliases": [],
+   "dblp": [
+    "12/9717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-neumann-dblpebxdfje",
+   "name": "Jan Neumann",
+   "aliases": [],
+   "dblp": [
+    "41/3594"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jana-kosecka-dblpjxjanakosecka",
+   "name": "Jana Kosecka",
+   "aliases": [],
+   "dblp": [
+    "j/JanaKosecka"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-l-klavans-dblpkxjudithklavans",
+   "name": "Judith L. Klavans",
+   "aliases": [],
+   "dblp": [
+    "k/JudithKlavans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luciano-fadiga-dblpddxihjh",
+   "name": "Luciano Fadiga",
+   "aliases": [],
+   "dblp": [
+    "33/8797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:panagiotis-dimitrakis-dblpaaxbajca",
+   "name": "Panagiotis Dimitrakis",
+   "aliases": [],
+   "dblp": [
+    "00/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raul-guerra-dblpacxbajca",
+   "name": "Raul Guerra",
+   "aliases": [],
+   "dblp": [
+    "02/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rebecca-laplante-dblpadxbajca",
+   "name": "Rebecca LaPlante",
+   "aliases": [],
+   "dblp": [
+    "03/10920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rizwan-chaudhry-dblpgaxhgfj",
+   "name": "Rizwan Chaudhry",
+   "aliases": [],
+   "dblp": [
+    "60/7659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-stein-dblphaxegcc",
+   "name": "Robert Stein",
+   "aliases": [],
+   "dblp": [
+    "70/4622"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sven-wachsmuth-dblpibxggga",
+   "name": "Sven Wachsmuth",
+   "aliases": [],
+   "dblp": [
+    "81/6660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaodong-yu-dblpjhxeeadyc",
+   "name": "Xiaodong Yu",
+   "aliases": [],
+   "dblp": [
+    "97/4403-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yezhou-yang-dblphixheff",
+   "name": "Yezhou Yang",
+   "aliases": [],
+   "dblp": [
+    "78/7455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "latcaa2011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "The Common Origins of Language and Action",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alessandro-d-ausilio-dblpcexbabdf",
+     "as_printed": "Alessandro D'Ausilio"
+    },
+    {
+     "id": "name:luciano-fadiga-dblpddxihjh",
+     "as_printed": "Luciano Fadiga"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Beyond Flickr: Not All Image Tagging Is Created Equal",
+   "session": "",
+   "people": [
+    {
+     "id": "name:judith-l-klavans-dblpkxjudithklavans",
+     "as_printed": "Judith L. Klavans"
+    },
+    {
+     "id": "name:raul-guerra-dblpacxbajca",
+     "as_printed": "Raul Guerra"
+    },
+    {
+     "id": "name:rebecca-laplante-dblpadxbajca",
+     "as_printed": "Rebecca LaPlante"
+    },
+    {
+     "id": "name:ed-bachta-dblpbaxcdjh",
+     "as_printed": "Ed Bachta"
+    },
+    {
+     "id": "name:robert-stein-dblphaxegcc",
+     "as_printed": "Robert Stein"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Embodied Language Processing: A New Generation of Language Technology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:katerina-pastra-dblpcjxfdd",
+     "as_printed": "Katerina Pastra"
+    },
+    {
+     "id": "name:eirini-balta-dblpdfxccfj",
+     "as_printed": "Eirini Balta"
+    },
+    {
+     "id": "name:panagiotis-dimitrakis-dblpaaxbajca",
+     "as_printed": "Panagiotis Dimitrakis"
+    },
+    {
+     "id": "name:giorgos-karakatsiotis-dblpjjxbajbj",
+     "as_printed": "Giorgos Karakatsiotis"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Aligned Scene Modeling of a Robot's Vista Space - An Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:agnes-swadzba-dblpgdxfgid",
+     "as_printed": "Agnes Swadzba"
+    },
+    {
+     "id": "name:sven-wachsmuth-dblpibxggga",
+     "as_printed": "Sven Wachsmuth"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "A Corpus-Guided Framework for Robotic Visual Perception",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ching-lik-teo-dblpbcxiid",
+     "as_printed": "Ching Lik Teo"
+    },
+    {
+     "id": "name:yezhou-yang-dblphixheff",
+     "as_printed": "Yezhou Yang"
+    },
+    {
+     "id": "name:hal-daume-iii-dblphhxcifg",
+     "as_printed": "Hal Daumé III"
+    },
+    {
+     "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+     "as_printed": "Cornelia Fermüller"
+    },
+    {
+     "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+     "as_printed": "Yiannis Aloimonos"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Language Models for Semantic Extraction and Filtering in Video Action Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:evelyne-tzoukermann-dblpfaxdebc",
+     "as_printed": "Evelyne Tzoukermann"
+    },
+    {
+     "id": "name:jan-neumann-dblpebxdfje",
+     "as_printed": "Jan Neumann"
+    },
+    {
+     "id": "name:jana-kosecka-dblpjxjanakosecka",
+     "as_printed": "Jana Kosecka"
+    },
+    {
+     "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+     "as_printed": "Cornelia Fermüller"
+    },
+    {
+     "id": "name:ian-perera-dblpbcxjhbh",
+     "as_printed": "Ian Perera"
+    },
+    {
+     "id": "name:frank-ferraro-dblpcixffcg",
+     "as_printed": "Frank Ferraro"
+    },
+    {
+     "id": "name:benjamin-sapp-dblpfexffic",
+     "as_printed": "Benjamin Sapp"
+    },
+    {
+     "id": "name:rizwan-chaudhry-dblpgaxhgfj",
+     "as_printed": "Rizwan Chaudhry"
+    },
+    {
+     "id": "name:gautam-singh-dblpdfxcgec",
+     "as_printed": "Gautam Singh"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Visual Scene Interpretation as a Dialogue between Vision and Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaodong-yu-dblpjhxeeadyc",
+     "as_printed": "Xiaodong Yu"
+    },
+    {
+     "id": "name:cornelia-fermuller-dblpfxcorneliafermuller",
+     "as_printed": "Cornelia Fermüller"
+    },
+    {
+     "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+     "as_printed": "Yiannis Aloimonos"
+    }
+   ]
+  },
+  {
+   "id": "latcaa2011:007",
+   "edition": 1,
+   "year": 2011,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "latcaa2011:008",
+   "edition": 1,
+   "year": 2011,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:katerina-pastra-dblpcjxfdd",
+     "as_printed": "Katerina Pastra",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yiannis-aloimonos-dblpaxyiannisaloimonos",
+     "as_printed": "Yiannis Aloimonos",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
