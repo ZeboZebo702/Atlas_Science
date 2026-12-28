@@ -98,7 +98,8 @@ one person when:
 
 1. they have the same ORCID or the same dblp id; or
 2. their names fold to the same key, or a short spelling fits exactly one full name
-   (the same rule as inside one atlas: "B. Steinbach" = "Bernd Steinbach"); or
+   (the same rule as inside one atlas: "B. Steinbach" = "Bernd Steinbach"); a name or a short
+   spelling that fits several people of dblp needs a shared co-author too; or
 3. the combined atlas's own `people.yaml` says `same` (with evidence); it can also say
    `different` to keep namesakes apart; or
 4. the combined atlas's `same-people.json` lists them: people found by the same ORCID or by shared co-authors.

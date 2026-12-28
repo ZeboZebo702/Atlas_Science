@@ -161,7 +161,9 @@ joined ([across.md.gz](https://zebozebo702.github.io/Atlas_Science/tables/across
 2. Once a week (and by hand: *Actions > update > Run workflow*) this repository copies these files
    into [`sources/`](sources/), builds the combined atlas and saves it. Nothing has to be copied by hand.
 3. People of two conferences are joined by ORCID or dblp id when known; otherwise by the same name,
-   or by a short spelling ("R. Drechsler") that fits exactly one full name ("Rolf Drechsler").
+   or by a short spelling ("R. Drechsler") that fits a full name ("Rolf Drechsler"). A name or a short
+   spelling that fits several people of dblp ([`data/common-names.txt.gz`](data/common-names.txt.gz)) needs a shared co-author too:
+   David Andrews (FPGAs) and David Andrews (water pollution) are two people. "Matthew J." and "Matthew W." are never one.
    We never join two people that a conference atlas keeps apart.
 4. Our own checked decisions about people of different conferences are in
    [`data/people.yaml`](data/people.yaml) (`same` / `different`, with the evidence).
@@ -189,6 +191,8 @@ every new conference (before December 2026 they were committed, about 500 MB eac
 | `sources/<id>.json` | copies of their exchange files |
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
 | `data/same-people.json` | people who stood twice and were found by shared co-authors or ORCID, with the evidence |
+| `data/common-names.txt.gz` | names and short spellings ("J. Kim") that fit two or more people of dblp: such a name alone joins nobody |
+| `data/other-person.json` | single papers that stood under a wrong person, for example under one dblp page "J. Kim" for several people |
 | `data/stats.json` | the totals of the build |
 | `data/people.csv`, `data/across.md` | tables of the build: all people; people of more than one conference (not in the repository, on the site as `docs/tables/*.gz`) |
 | `data/layout.json` | positions of the circles (kept between builds) |

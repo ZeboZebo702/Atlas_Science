@@ -1660,7 +1660,49 @@ def load_sources():
         if ex["conference"]["id"] != s["id"]:
             raise SystemExit(f"sources/{s['id']}.json is the atlas of '{ex['conference']['id']}'")
         confs.append(ex)
+    give_papers_back(confs)
     return cfg, confs
+
+
+def give_papers_back(confs):
+    """Take single papers away from the wrong person (data/other-person.json).
+
+    Example: dblp has one page "J. Kim" for Jung Hyoun Kim, Jongsik Kim and others. The atlas of the conference gives all
+    their papers to one person, who is then "also written as Jongsik Kim". Here every one of them becomes a person of
+    his or her own, without the dblp page. An entry is left out when the conference atlas is corrected."""
+    file = DATA / "other-person.json"
+    gone = 0
+    by = {ex["conference"]["id"]: ex for ex in confs}
+    for d in json.loads(file.read_text(encoding="utf-8"))["papers"] if file.exists() else ():
+        ex = by.get(d["conference"])
+        hits = [x for it in ex["items"] if it["id"] == d["paper"] for x in it["people"]
+                if x["id"] == d["person"] and x["as_printed"] == d["name"]] if ex else []
+        if not hits:
+            gone += 1
+            continue
+        old = next(p for p in ex["people"] if p["id"] == d["person"])
+        new = name_key(d["name"])
+        same = next((p for p in ex["people"] if p["id"] == new), None)
+        if same is not None and (same["dblp"] or same is old):
+            new += "-other"
+            same = next((p for p in ex["people"] if p["id"] == new), None)
+        if same is None:
+            ex["people"].append({"id": new, "name": d["name"], "aliases": [], "dblp": [], "orcid": "", "affiliations": [],
+                                 "confidence": "medium", "why": "not the person of the dblp page"})
+        for x in hits:
+            x["id"] = new
+        left = {x["as_printed"] for it in ex["items"] for x in it["people"] if x["id"] == old["id"]}
+        old["aliases"] = [a for a in old["aliases"] if a != d["name"]]
+        if not left:
+            ex["people"].remove(old)
+        elif old["name"] == d["name"]:
+            old["name"] = max(sorted(left), key=len)
+            old["aliases"] = [a for a in old["aliases"] if a != old["name"]]
+    if gone:
+        print(f"data/other-person.json: {gone} papers are not there any more, left out")
+
+
+MANY_AUTHORS = 60       # a paper of more authors says little about who knows whom
 
 
 def join_people(confs, decisions):
@@ -1702,6 +1744,45 @@ def join_people(confs, decisions):
         return not any((x, y) in blocked for x in ma for y in mb)
 
     how = {}
+    # The same name is not yet the same person. Example: David Andrews (FPGAs, Arkansas) and David Andrews (water
+    # pollution). A name that several people of dblp have (data/common-names.txt.gz) needs a shared co-author too.
+    # The file has whole names ("david-andrews"), first names with surnames ("mark-hill" is common: Mark D. and Mark J.)
+    # and first letters with surnames ("~j-kim" is common, "~k-keutzer" is not)
+    file = DATA / "common-names.txt.gz"
+    common = set(gzip.decompress(file.read_bytes()).decode().split("\n")) if file.exists() else set()
+    keys = {n: name_key(info[n]["name"])[5:] for n in nodes}
+    wrote_with = {n: set() for n in nodes}     # root -> the names of the co-authors
+    for c, ex in enumerate(confs):
+        for it in ex["items"]:
+            if 1 < len(it["people"]) <= MANY_AUTHORS:
+                ks = {keys[(c, x["id"])] for x in it["people"]}
+                for x in it["people"]:
+                    wrote_with[(c, x["id"])] |= ks - {keys[(c, x["id"])]}
+
+    def shared(ra, rb):
+        """How many co-authors two people have in common; 0 when they say little: a single one with a common name, or
+        one or two of a long list (two busy people called Yue Zhang may well have both written with somebody)."""
+        both = wrote_with[ra] & wrote_with[rb]
+        few = min(len(wrote_with[ra]), len(wrote_with[rb]))
+        return len(both) if (len(both) > 1 or both - common) and (len(both) > 2 or 4 * len(both) >= few) else 0
+
+    def says_little(*ns):
+        """Is this name too common to join people by the name alone? For two people of the same name: is the name
+        common; for one of two spellings ("K. Keutzer", "Kurt Keutzer"): does the spelling fit several people?"""
+        given, sur = name_parts(info[ns[0]]["name"])
+        if not given:
+            return True
+        if len(given[0]) < 2:
+            return f"~{given[0]}-{sur.replace(' ', '-')}" in common
+        return any(keys[n] in common for n in ns) if len(ns) > 1 else f"{given[0]}-{sur.replace(' ', '-')}" in common
+
+    def spellings(r):
+        return {tuple(name_parts(x)[0]) for n in members[r] for x in [info[n]["name"]] + info[n]["aliases"]}
+
+    def contradict(ra, rb):
+        """'Matthew J. Hoffman' and 'Matthew W. Hoffman' are two people, whoever 'Matthew Hoffman' is."""
+        a, b = ([{w[0] for w in g} for g in spellings(r) if len(g) > 1] for r in (ra, rb))
+        return any(x - y and y - x for x in a for y in b) and not any(x == y for x in a for y in b)
 
     def first_names(r):
         """The first names written in full in all spellings of the person r: {("alan",), ("alan", "j")}."""
@@ -1719,9 +1800,14 @@ def join_people(confs, decisions):
             fa, fb = first_names(ra), first_names(rb)
             if fa and fb and not any(given_compatible(x, y) or {w for w in x if len(w) > 1} & set(y) for x in fa for y in fb):
                 return False
+            if contradict(ra, rb):
+                return False
+            if (says_little(a, b) if why == "same name" else says_little(a) or says_little(b)) and not shared(ra, rb):
+                return False
         uf.join(ra, rb)
         r = uf.find(ra)
         members[r] = members.pop(ra, set()) | members.pop(rb, set()) | members.get(r, set())
+        wrote_with[r] = wrote_with[ra] | wrote_with[rb]
         how[r] = how.get(ra) or how.get(rb) or set()
         how[r] = set(how[r]) | {why}
         return True
@@ -1748,9 +1834,13 @@ def join_people(confs, decisions):
     for n in nodes:
         for name in [info[n]["name"]] + info[n]["aliases"]:
             by_key[name_key(name)].append(n)
-    for key, ns in sorted(by_key.items()):
-        for b in ns[1:]:
-            join(ns[0], b, "same name")
+    for _, ns in sorted(by_key.items()):
+        # first those with the most co-authors in common; a joined person has more co-authors, so look again
+        again = len(ns) > 1
+        while again:
+            rs = sorted({uf.find(n) for n in ns})
+            pairs = sorted((-shared(a, b), a, b) for i, a in enumerate(rs) for b in rs[i + 1:] if can_join(a, b))
+            again = any([join(a, b, "same name") for _, a, b in pairs])
     # 4. short and long spellings, only when there is exactly one way
     by_sur = collections.defaultdict(list)
     for n in nodes:
@@ -1790,6 +1880,11 @@ def join_people(confs, decisions):
             return root is not None
         for n, g in lst:
             if not one_person(n):
+                # several people fit: only one of them may have written with the same people, two of them or more
+                near = {uf.find(m): (m, g2) for m, g2 in cand(n) if uf.find(m) != uf.find(n) and shared(uf.find(n), uf.find(m)) > 1}
+                if len(near) == 1:
+                    m, g2 = next(iter(near.values()))
+                    join(n, m, "initials" if has_initial(g) or has_initial(g2) else "middle name")
                 continue
             m, g2 = next(cand(n))
             mine = {tuple(x[1]) for x in cand(n)}
