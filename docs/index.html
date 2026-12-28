@@ -467,9 +467,12 @@ function atlasBoot(A, API) {
     return mixMemo.get(key);
   }
   // a person's topics in the ticked conferences: [[topic, papers], ...], most first
-  // (a universe in parts: tq has the topics of all the person's papers, also in conferences not loaded yet)
-  const topicsOf = i => { const n = new Map(), tq = P[i].tq;
-    if (tq) tq.forEach(([c, tp, m]) => { if (CF.has(c)) n.set(tp, (n.get(tp) || 0) + m); });
+  // (a universe in parts: tm has the topics of all the person's papers, also in conferences not loaded yet, as
+  // topic, number, topic, number...; once some conferences are not ticked, all the ticked ones are loaded.
+  // tq is the same with the conference, as parts had it until December 2026)
+  const topicsOf = i => { const n = new Map(), tq = P[i].tq, tm = P[i].tm;
+    if (tm && CF.size === CONFS.length) for (let j = 0; j < tm.length; j += 2) n.set(tm[j], tm[j + 1]);
+    else if (tq) tq.forEach(([c, tp, m]) => { if (CF.has(c)) n.set(tp, (n.get(tp) || 0) + m); });
     else P[i].p.forEach(k => { const q = PP[k]; if (q.tp !== undefined && CF.has(q.c || 0)) n.set(q.tp, (n.get(q.tp) || 0) + 1); });
     return [...n.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0]); };
   function slots() { SLOT = new Map(CF.size <= MAXC ? ABC.filter(x => CF.has(x)).map((x, k) => [x, k]) : []); cfMemo = new Map(); }
@@ -613,6 +616,7 @@ function atlasBoot(A, API) {
       if (cfMemo.has(i)) return cfMemo.get(i);
       let c;
       if (byTopic()) { const tp = topicsOf(i); c = css(tp.length && tp[0][0] < TOPIC_TOKENS.length ? TOPIC_TOKENS[tp[0][0]] : "--gx"); }
+      else if (p.sv && CF.size === CONFS.length) c = p.sv > 1 ? css("--fg") : confColor(p.h);     // sv: in how many conferences
       else { const cs = new Set((p.cs || p.p.map(k => PP[k].c || 0)).filter(x => CF.has(x)));
         c = cs.size > 1 ? css("--fg") : cs.size ? confColor([...cs][0]) : css("--gx"); }
       cfMemo.set(i, c);
@@ -805,7 +809,7 @@ function atlasBoot(A, API) {
     const row = { id: v, label: labelFor(i), x, y,
       title: `${nameWith(i)} · ${workCounts(i)}` +
         (nTalk[i] && (KON.has("talk") || KON.has("panel")) ? ` + ${both(cnt(i, k => isTalk(k) && !isChair(k), 2))} ${t().talksShort}` : "") + (nWork[i] ? ` · ${both(cnt(i, isLead(i), 3))} as first author` : "") +
-        (GAL && (p.cp || []).length ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
+        (GAL && (p.sv ? p.sv > 1 : (p.cp || []).length) ? ` · ${CONFS[gOf(v)].short} circle` : "") + (partCf() ? ` · ${t().partNote}` : "") + topicLine(i),
       borderWidth: i === focus ? 3 : 1,
       color: { background: c, border: rim, highlight: { background: c, border: fg }, hover: { background: c, border: fg } },
       font: { color: fg, face: "Instrument Sans, system-ui, sans-serif", strokeWidth: 3, strokeColor: surface,
@@ -1404,6 +1408,8 @@ function atlasBoot(A, API) {
     };
     const vec = P.map(p => vecOf(p.p));
     const adj = P.map(() => new Set()); A.edges.forEach(([a, b]) => { adj[a].add(b); adj[b].add(a); });
+    // (the parts of a universe bring no links: they follow from the papers)
+    if (SP) PP.forEach((q, k) => { if (!isTalk(k)) q.a.forEach(a => q.a.forEach(b => { if (a !== b) adj[a].add(b); })); });
     return (REV = { vec, vecOf, adj });
   }
   // T: one author, or all authors of a paper (a list). A possible reviewer has no joint paper with ANY of them.
@@ -2208,6 +2214,7 @@ function atlasBoot(A, API) {
   // of each person and paper; what the page can work out is left out: papers and conferences of a person
   const rows = (F, R) => R.map(r => { const q = {}; F.forEach((f, j) => { const v = r[j + 1]; if (v !== null && v !== undefined) q[f] = v; }); return [r[0], q]; });
   function unpack(d) {
+    if (d.v === 2) return columns(d);
     if (!d.pf) return d;
     const people = rows(d.pf, d.people), papers = rows(d.kf, d.papers), on = new Map(people.map(([i]) => [i, []]));
     papers.forEach(([k, q]) => new Set(q.a.concat((q.r || []).map(x => x[0]))).forEach(a => on.get(a).push(k)));
@@ -2219,9 +2226,36 @@ function atlasBoot(A, API) {
     });
     return Object.assign({}, d, { people, papers });
   }
+  // Since the end of December 2026 a part is written column after column (columns() in build_combined.py says how): all names,
+  // then all x, all y... That packs into half the size. A column is a list, or one value when all are the same.
+  const sums = v => { let s = 0; return v.map(x => s += x); };
+  const table = (cols, n) => { const F = Object.entries(cols);
+    return Array.from({ length: n }, (_, j) => { const q = {}; for (const [f, v] of F) { const x = Array.isArray(v) ? v[j] : v; if (x !== null && x !== undefined) q[f] = x; } return q; }); };
+  // the id of most people is made from the name (plain_id() in build_combined.py)
+  const idOf = (id, name) => "person:" + (id || name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+  const WEB = new Map(IDX.workshops.map(w => [w.c + "/" + w.n, w.web]));
+  function columns(d) {
+    const ids = sums(d.i), ks = sums(d.j), P = table(d.P, ids.length), K = table(d.K, ks.length), T = Object.keys(d.P).filter(f => /^t\d+$/.test(f));
+    T.sort((a, b) => a.slice(1) - b.slice(1));
+    P.forEach(q => {
+      q.id = idOf(q.id, q.name); q.p = []; q.sl = 1; q.al = q.al || [];
+      q.t = T.filter(f => f in q).map(f => { const x = q[f]; delete q[f]; return x; });
+      if (q.cp) q.cp = Array.from({ length: q.cp.length / 3 }, (_, j) => q.cp.slice(3 * j, 3 * j + 3));
+    });
+    const own = d.own ? sums(d.own) : P.map((_, j) => j);
+    table(d.D, own.length).forEach((more, j) => { const q = P[own[j]]; Object.assign(q, { dblp: [], aff: [], orcid: "" }, more); delete q.sl; });
+    K.forEach((q, j) => {
+      q.t = q.t || ""; q.s = q.s || ""; q.u = WEB.get(q.c + "/" + q.n) || ""; q.a = q.a || [];
+      q.a.forEach(a => P[a].p.push(ks[j]));
+      q.a = q.a.map(a => ids[a]);
+      if (q.r) q.r = q.r.map(([a, role]) => [ids[a], role]);
+    });
+    return { c: d.c, people: P.map((q, j) => [ids[j], q]), papers: K.map((q, j) => [ks[j], q]), edges: [] };
+  }
   window.ATLAS_PART = d => parts.set(d.c, unpack(d));       // d.c: a conference number, or "p<n>" for a people pack
   let names = null, namesP = null;
-  window.ATLAS_NAMES = rows => { names = rows; };
+  // a row for each person: id, name, other spellings, works, items, (not used), people pack
+  window.ATLAS_NAMES = d => { names = d.v === 2 ? d.name.map((x, i) => [idOf(d.id[i], x), x, d.al[i] || [], d.w[i], d.n[i], null, d.pk[i]]) : d; };
   const script = src => new Promise((ok, bad) => {
     const s = document.createElement("script"); s.src = src; s.async = true;
     s.onload = () => ok(); s.onerror = () => bad(new Error("could not load " + src));
@@ -2307,7 +2341,7 @@ function atlasBoot(A, API) {
     if (!r.ok) throw new Error("could not load " + src);
     const b = new Uint8Array(await r.arrayBuffer());
     const d = JSON.parse(b[0] === 31 && b[1] === 139 ? await unzip(b) : new TextDecoder().decode(b));     // a server may unpack it on the way
-    if (Array.isArray(d)) window.ATLAS_NAMES(d); else window.ATLAS_PART(d);
+    if (Array.isArray(d) || d.name) window.ATLAS_NAMES(d); else window.ATLAS_PART(d);
   };
   const images = new Map();
   const image = src => {
@@ -2326,8 +2360,12 @@ function atlasBoot(A, API) {
       d.people.forEach(([i, q]) => {
         const o = pm.get(i);
         if (!o) pm.set(i, Object.assign({}, q));
-        else if (o.sl && !q.sl) pm.set(i, Object.assign({}, q, { p: o.p.concat(q.p) }));   // the full record wins
-        else o.p = o.p.concat(q.p);
+        else {
+          // every part brings the circles (cp) in the galaxies it knows of: put them together
+          const cp = !q.cp || !q.cp.length ? o.cp : !o.cp ? q.cp : o.cp.concat(q.cp.filter(x => !o.cp.some(y => y[0] === x[0]))).sort((a, b) => a[0] - b[0]);
+          if (o.sl && !q.sl) pm.set(i, Object.assign({}, q, { p: o.p.concat(q.p), cp }));   // the full record wins
+          else { o.p = o.p.concat(q.p); if (cp) o.cp = cp; }
+        }
       });
       // a link counts once per conference; a pack only adds the links of papers no loaded conference has
       d.edges.forEach(([a, b, w]) => { const key = a * NPG + b; if (!pack) ew.set(key, (ew.get(key) || 0) + w); else if (!ew.has(key)) ew.set(key, -w); });

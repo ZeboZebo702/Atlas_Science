@@ -1,0 +1,32 @@
+# Builds the joint atlas and publishes it at https://zebozebo702.github.io/Atlas_Science/
+# The finished files of the site (docs/atlas.js, docs/parts/) are made here and go straight to GitHub Pages. They are not
+# kept in the repository: there every new conference added more than 500 MB to its history.
+# Needs Settings > Pages > Source: "GitHub Actions".
+name: publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Size of the site
+        run: |
+          mb=$(du -sm docs | cut -f1); echo "The site takes $mb MB of the 1000 MB that GitHub Pages allows" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$mb" -lt 1000 ]
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: docs}
+      - id: deploy
+        uses: actions/deploy-pages@v4
