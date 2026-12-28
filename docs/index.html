@@ -225,6 +225,40 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
 </style>
 <!-- Visit counter: GoatCounter, no cookies, no personal data. -->
 <script data-goatcounter="https://atlas-science.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- Readers: many robots open a page and leave. The counter also notes, once per visit, that the visitor
+     moved about the page like a person, stayed for a minute, or opened an author's card. It never notes which
+     author, nor what was typed. -->
+<script>
+(function () {
+  var t0 = Date.now(), moments = {}, n = 0, sent = {};
+  function author() { var m = /[#&]a=([^&]*)/.exec(location.hash); return m ? m[1] : ""; }
+  var first = author();   // a link may lead straight to an author: that is not a choice made here
+  function note(what, title) {
+    var g = window.goatcounter;
+    if (sent[what] || !g || !g.count) return;   // the counter is not there (yet), or a blocker stopped it
+    sent[what] = true;
+    g.count({ event: true, title: title,
+      path: function () { return what + ": " + location.pathname.replace(/index\.html$/, "").replace(/^\/+|\/+$/g, ""); } });
+  }
+  function look() {
+    var s = (Date.now() - t0) / 1000;
+    if (n < 3 || s < 5) return;                 // moved at three different seconds, five seconds after the page opened
+    note("reader", "A person looked at the atlas");
+    if (s >= 60 && n >= 10) note("reader for a minute", "A person used the atlas for a minute or more");
+    if (author() && author() !== first) note("author opened", "A person opened an author's card");
+  }
+  function act(ev) {
+    if (!ev.isTrusted || document.visibilityState !== "visible") return;
+    var s = Math.floor((Date.now() - t0) / 1000);
+    if (!moments[s]) { moments[s] = true; n++; }
+    look();
+    if (ev.type === "pointerdown" || ev.type === "keydown") setTimeout(look, 1500);   // the card opens after the click
+  }
+  ["pointermove", "pointerdown", "touchmove", "wheel", "keydown"].forEach(function (t) {
+    window.addEventListener(t, act, { passive: true, capture: true });
+  });
+})();
+</script>
 </head>
 <body>
 <div class="app">
