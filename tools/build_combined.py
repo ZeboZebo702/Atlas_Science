@@ -26,6 +26,7 @@ Run:  python3 tools/build_combined.py            (keeps old positions; a new con
       python3 tools/build_combined.py --settle   (new places for the conferences with common workshops and for the
                                                   workshops inside the crowded ones; the people stay as they are)
       python3 tools/build_combined.py --layout   (new positions for everyone, the whole universe; needs networkx)
+      python3 tools/build_combined.py --sizes    (galaxies too small for their people get larger, the others make room)
 """
 import collections
 import concurrent.futures
@@ -44,7 +45,7 @@ import numpy as np
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
 from build_atlas import OTHER_WORK, PAIR, Union, given_compatible, has_initial, layout, short_given, stamp_page
-from together import (GAP as BETWEEN, IN_MIN, arrange, components, core_shape, edge, free_shape, holds, off_edge, outline, oval, overlap,
+from together import (GAP as BETWEEN, IN_MIN, PLAIN, arrange, components, core_shape, edge, even_sizes, fair_size, free_shape, holds, off_edge, outline, oval, overlap,
                       part_inside, petals, spread, stretched)
 
 
@@ -617,7 +618,7 @@ def push_free(placed, free, pairs=None, near=()):
             break
 
 
-def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, redo, room, move, settle, plans=()):
+def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, redo, room, move, settle, plans=(), fair=None):
     """Places and shapes for the conferences with common workshops and for the crowded hosts (`groups`, each laid out as one
     piece: see petals in together.py), and places for the workshops inside them. Changes `placed`.
 
@@ -636,7 +637,8 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
             w in old_gal and abs(old_gal[w]["r"] - placed[w]["r"]) < 0.05
             and [move(c) for c in hosts_in(old_gal[w])] == list(hs) for w, hs in shared.items())
         have = {h: old_gal[h]["r"] * math.sqrt(old_gal[h]["core"][1]) for h in group} if good else {}
-        good = good and all(0.98 * size[h] <= have[h] <= ROOMY * size[h] for h in group)
+        fair_now = {h: max(size[h], (fair or {}).get(h, 0)) for h in group}      # (see fair_size in together.py)
+        good = good and all(0.98 * size[h] <= have[h] <= max(ROOMY * size[h], 1.3 * fair_now[h]) for h in group)
         start = None
         plan = next((p for p in plans if set(p[0]) == set(group)), None) if not good else None
         if plan:
@@ -646,6 +648,8 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
                 size = have
             else:
                 plan = None
+        if not good and not plan:
+            size = fair_now
         if good:
             size = have
             start = ({h: old_gal[h] for h in group}, {w: (old_gal[w]["x"], old_gal[w]["y"]) for w in shared})
@@ -733,7 +737,7 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
     return seated
 
 
-def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=None, settle=False):
+def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=None, settle=False, visitors=None):
     """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
 
     In simple words: when a new conference comes, only its own galaxy is laid out (this is the slow
@@ -752,6 +756,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     inside all of them (see common_workshops, together.py). When these places are not good any more (a new
     conference, a new common workshop, a conference that grew), they are worked out again: this may move galaxies.
     `settle`: work them out again in any case, and give the crowded hosts new sizes too.
+    `visitors`: conference -> number of its people with those of its workshops: a conference laid out now gets a size in
+    proportion to it (see fair_size in together.py); its people are moved apart evenly.
     Returns the positions and the galaxies."""
     old_ids = saved.get("confs") or ids     # files from before 2026-12-07 have no list: the order was the same as now
     index = {cid: i for i, cid in enumerate(ids)}
@@ -781,6 +787,12 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
     common = common_workshops(hosts)
     many = crowded(hosts, common)
+    fair = {c: fair_size(n) for c, n in (visitors or {}).items() if c in count and c not in hosts}
+    for c in redo:
+        if c in fair and c not in many and not any(c in hs for hs in common.values()):
+            f = max(1.0, fair[c] / math.sqrt(PLAIN) / size[c])
+            local[c] = ({p: (x * f, y * f) for p, (x, y) in local[c][0].items()}, local[c][1] * f)
+            size[c] = local[c][1]
     # a common workshop may be larger than its people need (see ready_plans); `need` is the radius that they need
     plans = ready_plans(common, ids)
     wide = {w: g["r"] for _, shops in plans for w, g in shops.items()}
@@ -881,7 +893,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
             for p in lives[c]:
                 club[clubs[c].find(p)].append(local[c][0][p])
             free_form[c] = free_shape(max(club.values(), key=lambda v: (len(v), sorted(v))) if club else [])
-    seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle, plans)
+    seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle, plans, fair)
     for c in placed:
         if c in petal:
             core[c], size[c] = placed[c]["core"], placed[c]["r"]
@@ -1840,14 +1852,27 @@ def main():
         ids = [c["id"] for c in conferences]
         ties = galaxy_ties(people, items, papers_of, talks_of)
         hosts = galaxy_hosts(confs, ids)       # workshops held inside a conference
+        # conference -> all people of it and of the workshops held with it, everyone once
+        inner = collections.defaultdict(set)
+        for w, hs in hosts.items():
+            for h in {hs[0], *getattr(hs, "others", {}), *([hs.also] if getattr(hs, "also", None) is not None else [])}:
+                inner[w].add(h)
+        seen = collections.defaultdict(set)
+        for p in people:
+            for c in {items[k]["c"] for k in papers_of[p] + talks_of[p]}:
+                for h in {c} | inner.get(c, set()):
+                    seen[h].add(p)
+        visitors = {c: len(v) for c, v in seen.items() if c not in hosts}
         if recompute or not saved:
             # --layout (or the very first build): the whole universe is laid out again
             pos, galaxies, _ = galaxy_layout(people, edges + talk_edges, home, len(conferences), ties, hosts)
             saved = {"confs": ids, "home": home, "pos": pos, "galaxies": galaxies}
+        if "--sizes" in sys.argv:
+            saved = even_sizes(saved, visitors)
         # new people or a new conference: only what changed is laid out, the rest keeps its place
         members = collections.Counter(c for p in people for c in {items[k]["c"] for k in papers_of[p] + talks_of[p]})
         pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved, ties, hosts, members,
-                                        settle=recompute or "--settle" in sys.argv)
+                                        settle=recompute or "--settle" in sys.argv, visitors=visitors)
         links = [[a, b, w] for a, b, w in ties]
         write_json(gfile, {"confs": ids, "home": dict(sorted(home.items())), "pos": dict(sorted(pos.items())),
                            "galaxies": galaxies})
