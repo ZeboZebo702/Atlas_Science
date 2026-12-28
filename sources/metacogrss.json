@@ -1,0 +1,598 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "metacogrss",
+  "short": "Metacognition",
+  "name": "AAAI Workshop on Metacognition for Robust Social Systems",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/metacogrss/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2008,
+   "dates": "July 13-17, 2008",
+   "place": "Chicago, IL, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2196",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2010,
+   "dates": "July 11-15, 2010",
+   "place": "Atlanta, GA, USA",
+   "web": "http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2009",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:anita-raja-dblpjdxfije",
+   "name": "Anita Raja",
+   "aliases": [],
+   "dblp": [
+    "93/5894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:darsana-josyula-dblpiaxfbb",
+   "name": "Darsana P. Josyula",
+   "aliases": [
+    "Darsana Josyula"
+   ],
+   "dblp": [
+    "80/511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexei-v-samsonovich-dblphgxdehj",
+   "name": "Alexei V. Samsonovich",
+   "aliases": [],
+   "dblp": [
+    "76/3479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bette-j-donahue-dblpbhxjdce",
+   "name": "Bette J. Donahue",
+   "aliases": [],
+   "dblp": [
+    "17/9324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bo-morgan-dblpjexbgga",
+   "name": "Bo Morgan",
+   "aliases": [],
+   "dblp": [
+    "94/1660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-scassellati-dblpdcxibi",
+   "name": "Brian Scassellati",
+   "aliases": [],
+   "dblp": [
+    "32/818"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:catherine-havasi-dblpfaxbfgi",
+   "name": "Catherine Havasi",
+   "aliases": [],
+   "dblp": [
+    "50/1568"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:catriona-m-kennedy-dblpajxjbhj",
+   "name": "Catriona M. Kennedy",
+   "aliases": [],
+   "dblp": [
+    "09/9179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donald-perlis-dblppxdperlis",
+   "name": "Donald Perlis",
+   "aliases": [],
+   "dblp": [
+    "p/DPerlis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dustin-a-smith-dblpajxgigi",
+   "name": "Dustin A. Smith",
+   "aliases": [],
+   "dblp": [
+    "09/6868"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-bernardino-alonso-dblpejxhchc",
+   "name": "Jason Bernardino Alonso",
+   "aliases": [],
+   "dblp": [
+    "49/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-b-gordon-dblpiixibff",
+   "name": "Joshua B. Gordon",
+   "aliases": [],
+   "dblp": [
+    "88/8155"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-w-hart-dblpcjxfhce",
+   "name": "Justin W. Hart",
+   "aliases": [],
+   "dblp": [
+    "29/5724"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenneth-c-arnold-dblpgexhgbe",
+   "name": "Kenneth C. Arnold",
+   "aliases": [],
+   "dblp": [
+    "64/7614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-d-schmill-dblpbexhff",
+   "name": "Matthew D. Schmill",
+   "aliases": [],
+   "dblp": [
+    "14/755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-mccaslin-dblpdixbbaec",
+   "name": "Matthew McCaslin",
+   "aliases": [],
+   "dblp": [
+    "38/11042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-l-anderson-dblpadxbgic",
+   "name": "Michael L. Anderson",
+   "aliases": [],
+   "dblp": [
+    "03/1682"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michelle-snowden-dblpgbxjibf",
+   "name": "Michelle Snowden",
+   "aliases": [],
+   "dblp": [
+    "61/9815"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rebecca-j-passonneau-dblpaexgjg",
+   "name": "Rebecca J. Passonneau",
+   "aliases": [],
+   "dblp": [
+    "04/696"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:santiago-arango-munoz-dblpjexbbaec",
+   "name": "Santiago Arango Munoz",
+   "aliases": [],
+   "dblp": [
+    "94/11042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shanjun-cheng-dblphgxidjj",
+   "name": "Shanjun Cheng",
+   "aliases": [],
+   "dblp": [
+    "76/8399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:susan-l-epstein-dblphjxedfd",
+   "name": "Susan L. Epstein",
+   "aliases": [],
+   "dblp": [
+    "79/4353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-oates-dblpdexdice",
+   "name": "Tim Oates",
+   "aliases": [],
+   "dblp": [
+    "34/3824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiziana-ligorio-dblpddxdgbd",
+   "name": "Tiziana Ligorio",
+   "aliases": [],
+   "dblp": [
+    "33/3613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-r-lesser-dblplxvrlesser",
+   "name": "Victor R. Lesser",
+   "aliases": [],
+   "dblp": [
+    "l/VRLesser"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-t-cox-dblpdbxbhfi",
+   "name": "Michael T. Cox",
+   "aliases": [],
+   "dblp": [
+    "31/1758"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "metacogrss2008:000",
+   "edition": 1,
+   "year": 2008,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "metacogrss2008:001",
+   "edition": 1,
+   "year": 2008,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-t-cox-dblpdbxbhfi",
+     "as_printed": "Michael T. Cox",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anita-raja-dblpjdxfije",
+     "as_printed": "Anita Raja",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:000",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Envisioning a Robust, Scalable Metacognitive Architecture Built on Dimensionality Reduction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jason-bernardino-alonso-dblpejxhchc",
+     "as_printed": "Jason Bernardino Alonso"
+    },
+    {
+     "id": "name:kenneth-c-arnold-dblpgexhgbe",
+     "as_printed": "Kenneth C. Arnold"
+    },
+    {
+     "id": "name:catherine-havasi-dblpfaxbfgi",
+     "as_printed": "Catherine Havasi"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:001",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Multiagent Meta-Level Control for Predicting Meteorological Phenomena",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shanjun-cheng-dblphgxidjj",
+     "as_printed": "Shanjun Cheng"
+    },
+    {
+     "id": "name:anita-raja-dblpjdxfije",
+     "as_printed": "Anita Raja"
+    },
+    {
+     "id": "name:victor-r-lesser-dblplxvrlesser",
+     "as_printed": "Victor R. Lesser"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:002",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Toward Spoken Dialogue as Mutual Agreement",
+   "session": "",
+   "people": [
+    {
+     "id": "name:susan-l-epstein-dblphjxedfd",
+     "as_printed": "Susan L. Epstein"
+    },
+    {
+     "id": "name:joshua-b-gordon-dblpiixibff",
+     "as_printed": "Joshua B. Gordon"
+    },
+    {
+     "id": "name:rebecca-j-passonneau-dblpaexgjg",
+     "as_printed": "Rebecca J. Passonneau"
+    },
+    {
+     "id": "name:tiziana-ligorio-dblpddxdgbd",
+     "as_printed": "Tiziana Ligorio"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:003",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Robotic Self-Models Inspired by Human Development",
+   "session": "",
+   "people": [
+    {
+     "id": "name:justin-w-hart-dblpcjxfhce",
+     "as_printed": "Justin W. Hart"
+    },
+    {
+     "id": "name:brian-scassellati-dblpdcxibi",
+     "as_printed": "Brian Scassellati"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:004",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Metacognition for Detecting and Resolving Conflicts in Operational Policies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:darsana-josyula-dblpiaxfbb",
+     "as_printed": "Darsana P. Josyula"
+    },
+    {
+     "id": "name:bette-j-donahue-dblpbhxjdce",
+     "as_printed": "Bette J. Donahue"
+    },
+    {
+     "id": "name:matthew-mccaslin-dblpdixbbaec",
+     "as_printed": "Matthew McCaslin"
+    },
+    {
+     "id": "name:michelle-snowden-dblpgbxjibf",
+     "as_printed": "Michelle Snowden"
+    },
+    {
+     "id": "name:michael-l-anderson-dblpadxbgic",
+     "as_printed": "Michael L. Anderson"
+    },
+    {
+     "id": "name:tim-oates-dblpdexdice",
+     "as_printed": "Tim Oates"
+    },
+    {
+     "id": "name:matthew-d-schmill-dblpbexhff",
+     "as_printed": "Matthew D. Schmill"
+    },
+    {
+     "id": "name:donald-perlis-dblppxdperlis",
+     "as_printed": "Donald Perlis"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:005",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Decentralised Metacognition in Context-Aware Autonomic Systems: Some Key Challenges",
+   "session": "",
+   "people": [
+    {
+     "id": "name:catriona-m-kennedy-dblpajxjbhj",
+     "as_printed": "Catriona M. Kennedy"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:006",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Metarepresentational Versus Control Theories of Metacognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:santiago-arango-munoz-dblpjexbbaec",
+     "as_printed": "Santiago Arango Munoz"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:007",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "A Human-Inspired Cognitive Architecture Supporting Self Regulated Learning in Problem Solving",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexei-v-samsonovich-dblphgxdehj",
+     "as_printed": "Alexei V. Samsonovich"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:008",
+   "edition": 2,
+   "year": 2010,
+   "kind": "paper",
+   "title": "IsisWorld: An Open Source Commonsense Simulator for AI Researchers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dustin-a-smith-dblpajxgigi",
+     "as_printed": "Dustin A. Smith"
+    },
+    {
+     "id": "name:bo-morgan-dblpjexbgga",
+     "as_printed": "Bo Morgan"
+    }
+   ]
+  },
+  {
+   "id": "metacogrss2010:009",
+   "edition": 2,
+   "year": 2010,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "metacogrss2010:010",
+   "edition": 2,
+   "year": 2010,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:anita-raja-dblpjdxfije",
+     "as_printed": "Anita Raja",
+     "role": "organizer"
+    },
+    {
+     "id": "name:darsana-josyula-dblpiaxfbb",
+     "as_printed": "Darsana Josyula",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

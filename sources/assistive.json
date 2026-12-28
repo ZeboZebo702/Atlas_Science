@@ -1,0 +1,1796 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "assistive",
+  "short": "Assistive Technologies",
+  "name": "AAAI Workshop on Artificial Intelligence Applied to Assistive Technologies and Smart Environments",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/assistive/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "July 27-31, 2014",
+   "place": "Québec City, Canada",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "January 25-30, 2015",
+   "place": "Austin, TX, USA",
+   "web": "http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10197",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 3,
+   "year": 2016,
+   "dates": "February 12-17, 2016",
+   "place": "Phoenix, AZ, USA",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12575",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 4,
+   "year": 2018,
+   "dates": "February 2-7, 2018",
+   "place": "New Orleans, LA, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:bruno-bouchard-dblpgdxcbiayb",
+   "name": "Bruno Bouchard",
+   "aliases": [],
+   "dblp": [
+    "63/2180-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+   "name": "Sébastien Gaboury",
+   "aliases": [],
+   "dblp": [
+    "117/1729"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abdenour-bouzouane-dblpbaxchfd",
+   "name": "Abdenour Bouzouane",
+   "aliases": [],
+   "dblp": [
+    "10/2753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sylvain-giroux-dblpdixedei",
+   "name": "Sylvain Giroux",
+   "aliases": [],
+   "dblp": [
+    "38/4348"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-bouchard-dblpbexidee",
+   "name": "Kevin Bouchard",
+   "aliases": [],
+   "dblp": [
+    "14/8344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bonnie-j-dorr-dblpdxbonniejdorr",
+   "name": "Bonnie J. Dorr",
+   "aliases": [],
+   "dblp": [
+    "d/BonnieJDorr"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-guillet-dblpicxjigb",
+   "name": "Sébastien Guillet",
+   "aliases": [],
+   "dblp": [
+    "82/9861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-heller-dblpfhxcgfi",
+   "name": "Aaron Heller",
+   "aliases": [],
+   "dblp": [
+    "57/2658"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aarti-malhotra-dblpbfdxgfec",
+   "name": "Aarti Malhotra",
+   "aliases": [],
+   "dblp": [
+    "153/6542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-selim-dblpcixebaj",
+   "name": "Ahmed Selim",
+   "aliases": [],
+   "dblp": [
+    "28/4109"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aman-behal-dblpbaxgbea",
+   "name": "Aman Behal",
+   "aliases": [],
+   "dblp": [
+    "10/6140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anara-sandygulova-dblpfdxbbafa",
+   "name": "Anara Sandygulova",
+   "aliases": [],
+   "dblp": [
+    "53/11050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-h-fagg-dblpfhxecjf",
+   "name": "Andrew H. Fagg",
+   "aliases": [],
+   "dblp": [
+    "57/4295"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ayanna-m-howard-dblpbbxdjj",
+   "name": "Ayanna M. Howard",
+   "aliases": [],
+   "dblp": [
+    "11/399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bonny-banerjee-dblpefxdifg",
+   "name": "Bonny Banerjee",
+   "aliases": [],
+   "dblp": [
+    "45/3856"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:boris-a-galitsky-dblpbdhxdgbb",
+   "name": "Boris A. Galitsky",
+   "aliases": [],
+   "dblp": [
+    "137/3611"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-burns-dblpbdfxbbhg",
+   "name": "Brian Burns",
+   "aliases": [],
+   "dblp": [
+    "135/1176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-d-ziebart-dblpdjxbaeib",
+   "name": "Brian D. Ziebart",
+   "aliases": [],
+   "dblp": [
+    "39/10481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chung-hyuk-park-dblpdfxfjbi",
+   "name": "Chung Hyuk Park",
+   "aliases": [],
+   "dblp": [
+    "35/5918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:damir-doszhan-dblpbiexcdjg",
+   "name": "Damir Doszhan",
+   "aliases": [],
+   "dblp": [
+    "184/2396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-sanchez-dblpghxcadayg",
+   "name": "Daniel Sánchez",
+   "aliases": [],
+   "dblp": [
+    "67/2030-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dany-fortin-simard-dblpbchxdafa",
+   "name": "Dany Fortin-Simard",
+   "aliases": [],
+   "dblp": [
+    "127/3050"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-p-miller-dblpfbxfhda",
+   "name": "David P. Miller",
+   "aliases": [],
+   "dblp": [
+    "51/5730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diane-j-cook-dblpcxdianejcook",
+   "name": "Diane J. Cook",
+   "aliases": [],
+   "dblp": [
+    "c/DianeJCook"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dusit-niyato-dblphgxeea",
+   "name": "Dusit Niyato",
+   "aliases": [],
+   "dblp": [
+    "76/440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edward-j-golob-dblpbfhxfhae",
+   "name": "Edward J. Golob",
+   "aliases": [],
+   "dblp": [
+    "157/5704"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erika-blackburn-verreault-dblpbigxbfge",
+   "name": "Erika Blackburn-Verreault",
+   "aliases": [],
+   "dblp": [
+    "186/1564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florent-de-lamotte-dblpicxedce",
+   "name": "Florent de Lamotte",
+   "aliases": [],
+   "dblp": [
+    "82/4324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frederic-bergeron-dblpfgxdcaa",
+   "name": "Frédéric Bergéron",
+   "aliases": [],
+   "dblp": [
+    "56/3200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:german-ignacio-parisi-dblpbdjxfidd",
+   "name": "German Ignacio Parisi",
+   "aliases": [],
+   "dblp": [
+    "139/5833"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:goldie-nejat-dblpbexdidf",
+   "name": "Goldie Nejat",
+   "aliases": [],
+   "dblp": [
+    "14/3835"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guillaume-glon-dblpbigxbgah",
+   "name": "Guillaume Glon",
+   "aliases": [],
+   "dblp": [
+    "186/1607"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hasti-shabani-dblpbigxbfec",
+   "name": "Hasti Shabani",
+   "aliases": [],
+   "dblp": [
+    "186/1542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heesik-jeon-dblpbhgxafgj",
+   "name": "Heesik Jeon",
+   "aliases": [],
+   "dblp": [
+    "176/0569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hwee-pink-tan-dblpedxegaa",
+   "name": "Hwee-Pink Tan",
+   "aliases": [],
+   "dblp": [
+    "43/4600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyung-rai-oh-dblpaaxddfj",
+   "name": "Hyung Rai Oh",
+   "aliases": [],
+   "dblp": [
+    "00/3359"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ian-perera-dblpbcxjhbh",
+   "name": "Ian Perera",
+   "aliases": [],
+   "dblp": [
+    "12/9717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:igor-spitsberg-dblpfgxbajai",
+   "name": "Igor Spitsberg",
+   "aliases": [],
+   "dblp": [
+    "56/10908"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inchul-hwang-dblpbfbxeade",
+   "name": "Inchul Hwang",
+   "aliases": [],
+   "dblp": [
+    "151/4034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-christopher-beck-dblpedxcbgf",
+   "name": "J. Christopher Beck",
+   "aliases": [],
+   "dblp": [
+    "43/2165"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-m-jasiewicz-dblpbfgxbfai",
+   "name": "Jan M. Jasiewicz",
+   "aliases": [],
+   "dblp": [
+    "156/1508"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayahasan-bakthachalam-dblpbigxbgci",
+   "name": "Jayahasan Bakthachalam",
+   "aliases": [],
+   "dblp": [
+    "186/1628"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayanta-kumar-dutta-dblpbddxideg",
+   "name": "Jayanta Kumar Dutta",
+   "aliases": [],
+   "dblp": [
+    "133/8346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jean-luc-philippe-dblpghxbcee",
+   "name": "Jean Luc Philippe",
+   "aliases": [],
+   "dblp": [
+    "67/1244"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jesse-hoey-dblpdfxbccc",
+   "name": "Jesse Hoey",
+   "aliases": [],
+   "dblp": [
+    "35/1222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jihie-kim-dblpaixech",
+   "name": "Jihie Kim",
+   "aliases": [],
+   "dblp": [
+    "08/427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julien-maitre-dblpbgjxcgda",
+   "name": "Julien Maitre",
+   "aliases": [],
+   "dblp": [
+    "169/2630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-brent-venable-dblpvxkristenbrentvenable",
+   "name": "K. Brent Venable",
+   "aliases": [],
+   "dblp": [
+    "v/KristenBrentVenable"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ladislau-boloni-dblpbxladislauboloni",
+   "name": "Ladislau Bölöni",
+   "aliases": [],
+   "dblp": [
+    "b/LadislauBoloni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lawrence-b-holder-dblphxlawrencebholder",
+   "name": "Lawrence B. Holder",
+   "aliases": [],
+   "dblp": [
+    "h/LawrenceBHolder"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lei-ding-dblpfjxcdfdye",
+   "name": "Lei Ding",
+   "aliases": [],
+   "dblp": [
+    "59/2353-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lifei-yu-dblpbfdxghdf",
+   "name": "Lifei Yu",
+   "aliases": [],
+   "dblp": [
+    "153/6735"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linda-doyle-dblpdxlindadoyle",
+   "name": "Linda Doyle",
+   "aliases": [],
+   "dblp": [
+    "d/LindaDoyle"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lisa-lucks-mendel-dblpbigxbgcb",
+   "name": "Lisa Lucks Mendel",
+   "aliases": [],
+   "dblp": [
+    "186/1621"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucian-galescu-dblpbaxbafj",
+   "name": "Lucian Galescu",
+   "aliases": [],
+   "dblp": [
+    "10/1059"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-anderson-dblpfjxeajfyb",
+   "name": "Michael Anderson",
+   "aliases": [],
+   "dblp": [
+    "59/4095-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-freed-dblpjfxfcaj",
+   "name": "Michael Freed",
+   "aliases": [],
+   "dblp": [
+    "95/5209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-abu-alsheikh-dblpbegxaihi",
+   "name": "Mohammad Abu Alsheikh",
+   "aliases": [],
+   "dblp": [
+    "146/0878"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mustafa-a-ghazi-dblpbhjxafie",
+   "name": "Mustafa A. Ghazi",
+   "aliases": [],
+   "dblp": [
+    "179/0584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:myounghoon-jeon-dblpcexhfcb",
+   "name": "Myounghoon Jeon",
+   "aliases": [],
+   "dblp": [
+    "24/7521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neetha-pai-dblpbigxbhbe",
+   "name": "Neetha Pai",
+   "aliases": [],
+   "dblp": [
+    "186/1714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicola-kuijpers-dblpbiexcdhg",
+   "name": "Nicola Kuijpers",
+   "aliases": [],
+   "dblp": [
+    "184/2376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pooya-abolghasemi-dblpbhhxjbdd",
+   "name": "Pooya Abolghasemi",
+   "aliases": [],
+   "dblp": [
+    "177/9133"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rouhollah-rahmatizadeh-dblpbfaxfhde",
+   "name": "Rouhollah Rahmatizadeh",
+   "aliases": [],
+   "dblp": [
+    "150/5734"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:samuel-phillips-dblpbigxbgia",
+   "name": "Samuel Phillips",
+   "aliases": [],
+   "dblp": [
+    "186/1680"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shamima-najnin-dblpbddxedid",
+   "name": "Shamima Najnin",
+   "aliases": [],
+   "dblp": [
+    "133/4383"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaowei-lin-dblpaaxbaag",
+   "name": "Shaowei Lin",
+   "aliases": [],
+   "dblp": [
+    "00/1006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharaf-christopher-mohamed-dblpbigxbgdc",
+   "name": "Sharaf Christopher Mohamed",
+   "aliases": [],
+   "dblp": [
+    "186/1632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharon-beaumont-bowman-dblpbidxajei",
+   "name": "Sharon Beaumont-Bowman",
+   "aliases": [],
+   "dblp": [
+    "183/0948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sima-behpour-dblpbhfxbahj",
+   "name": "Sima Behpour",
+   "aliases": [],
+   "dblp": [
+    "175/1079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:susan-leigh-anderson-dblpcaxdfch",
+   "name": "Susan Leigh Anderson",
+   "aliases": [],
+   "dblp": [
+    "20/3527"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sylvain-halle-dblpibxhbf",
+   "name": "Sylvain Hallé",
+   "aliases": [],
+   "dblp": [
+    "81/715"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastien-tremblay-dblpihxhjfi",
+   "name": "Sébastien Tremblay",
+   "aliases": [],
+   "dblp": [
+    "87/7958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-e-allen-dblpbdhxeijg",
+   "name": "Thomas E. Allen",
+   "aliases": [],
+   "dblp": [
+    "137/4896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thubi-h-a-kolobe-dblpbhbxhdhh",
+   "name": "Thubi H. A. Kolobe",
+   "aliases": [],
+   "dblp": [
+    "171/7377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tiago-stegun-vaquero-dblphjxfbjj",
+   "name": "Tiago Stegun Vaquero",
+   "aliases": [],
+   "dblp": [
+    "79/5199"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tobias-schroder-dblpidxbfaa",
+   "name": "Tobias Schröder",
+   "aliases": [],
+   "dblp": [
+    "83/1500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-berenz-dblpghxhcdb",
+   "name": "Vincent Berenz",
+   "aliases": [],
+   "dblp": [
+    "67/7231"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yaojie-li-dblpbigxbfga",
+   "name": "Yaojie Li",
+   "aliases": [],
+   "dblp": [
+    "186/1560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yerdaulet-absattar-dblpbiexcecc",
+   "name": "Yerdaulet Absattar",
+   "aliases": [],
+   "dblp": [
+    "184/2422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yorick-wilks-dblpwxyorickwilks",
+   "name": "Yorick Wilks",
+   "aliases": [],
+   "dblp": [
+    "w/YorickWilks"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alex-mihailidis-dblpjdxbggi",
+   "name": "Alex Mihailidis",
+   "aliases": [],
+   "dblp": [
+    "93/1668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "assistive2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "assistive2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sylvain-giroux-dblpdixedei",
+     "as_printed": "Sylvain Giroux",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abdenour-bouzouane-dblpbaxchfd",
+     "as_printed": "Abdenour Bouzouane",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-mihailidis-dblpjdxbggi",
+     "as_printed": "Alex Mihailidis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sebastien-guillet-dblpicxjigb",
+     "as_printed": "Sébastien Guillet",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "I Prefer to Eat ...",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thomas-e-allen-dblpbdhxeijg",
+     "as_printed": "Thomas E. Allen"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Identifying Hearing Deficiencies from Statistically Learned Speech Features for Personalized Tuning of Cochlear Implants",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bonny-banerjee-dblpefxdifg",
+     "as_printed": "Bonny Banerjee"
+    },
+    {
+     "id": "name:lisa-lucks-mendel-dblpbigxbgcb",
+     "as_printed": "Lisa Lucks Mendel"
+    },
+    {
+     "id": "name:jayanta-kumar-dutta-dblpbddxideg",
+     "as_printed": "Jayanta Kumar Dutta"
+    },
+    {
+     "id": "name:hasti-shabani-dblpbigxbfec",
+     "as_printed": "Hasti Shabani"
+    },
+    {
+     "id": "name:shamima-najnin-dblpbddxedid",
+     "as_printed": "Shamima Najnin"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:002",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Minimax Robust Approach for Learning to Assist Users with Pointing Tasks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sima-behpour-dblpbhfxbahj",
+     "as_printed": "Sima Behpour"
+    },
+    {
+     "id": "name:brian-d-ziebart-dblpdjxbaeib",
+     "as_printed": "Brian D. Ziebart"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:003",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Companion-Based Ambient Robust Intelligence (CARING)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bonnie-j-dorr-dblpdxbonniejdorr",
+     "as_printed": "Bonnie J. Dorr"
+    },
+    {
+     "id": "name:lucian-galescu-dblpbaxbafj",
+     "as_printed": "Lucian Galescu"
+    },
+    {
+     "id": "name:edward-j-golob-dblpbfhxfhae",
+     "as_printed": "Edward J. Golob"
+    },
+    {
+     "id": "name:k-brent-venable-dblpvxkristenbrentvenable",
+     "as_printed": "K. Brent Venable"
+    },
+    {
+     "id": "name:yorick-wilks-dblpwxyorickwilks",
+     "as_printed": "Yorick Wilks"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:004",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Deterioration of Speech as an Indicator of Physiological Degeneration (DESIPHER)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bonnie-j-dorr-dblpdxbonniejdorr",
+     "as_printed": "Bonnie J. Dorr"
+    },
+    {
+     "id": "name:ian-perera-dblpbcxjhbh",
+     "as_printed": "Ian Perera"
+    },
+    {
+     "id": "name:samuel-phillips-dblpbigxbgia",
+     "as_printed": "Samuel Phillips"
+    },
+    {
+     "id": "name:jan-m-jasiewicz-dblpbfgxbfai",
+     "as_printed": "Jan M. Jasiewicz"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:005",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Evaluating Assistance to Individuals with Autism in Reasoning about Mental World",
+   "session": "",
+   "people": [
+    {
+     "id": "name:boris-a-galitsky-dblpbdhxdgbb",
+     "as_printed": "Boris A. Galitsky"
+    },
+    {
+     "id": "name:igor-spitsberg-dblpfgxbajai",
+     "as_printed": "Igor Spitsberg"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:006",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Reconfiguration Control and Decision, Application to Smart Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastien-guillet-dblpicxjigb",
+     "as_printed": "Sébastien Guillet"
+    },
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard"
+    },
+    {
+     "id": "name:abdenour-bouzouane-dblpbaxchfd",
+     "as_printed": "Abdenour Bouzouane"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:007",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Efficient Appliances Recognition in Smart Homes Based on Active and Reactive Power, Fast Fourier Transform and Decision Trees",
+   "session": "",
+   "people": [
+    {
+     "id": "name:julien-maitre-dblpbgjxcgda",
+     "as_printed": "Julien Maitre"
+    },
+    {
+     "id": "name:guillaume-glon-dblpbigxbgah",
+     "as_printed": "Guillaume Glon"
+    },
+    {
+     "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+     "as_printed": "Sébastien Gaboury"
+    },
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard"
+    },
+    {
+     "id": "name:abdenour-bouzouane-dblpbaxchfd",
+     "as_printed": "Abdenour Bouzouane"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:008",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "An Exploratory Study into the Use of an Emotionally Aware Cognitive Assistant",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aarti-malhotra-dblpbfdxgfec",
+     "as_printed": "Aarti Malhotra"
+    },
+    {
+     "id": "name:lifei-yu-dblpbfdxghdf",
+     "as_printed": "Lifei Yu"
+    },
+    {
+     "id": "name:tobias-schroder-dblpidxbfaa",
+     "as_printed": "Tobias Schröder"
+    },
+    {
+     "id": "name:jesse-hoey-dblpdfxbccc",
+     "as_printed": "Jesse Hoey"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:009",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Robotic Crawling Assistance for Infants with Cerebral Palsy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-p-miller-dblpfbxfhda",
+     "as_printed": "David P. Miller"
+    },
+    {
+     "id": "name:andrew-h-fagg-dblpfhxecjf",
+     "as_printed": "Andrew H. Fagg"
+    },
+    {
+     "id": "name:lei-ding-dblpfjxcdfdye",
+     "as_printed": "Lei Ding"
+    },
+    {
+     "id": "name:thubi-h-a-kolobe-dblpbhbxhdhh",
+     "as_printed": "Thubi H. A. Kolobe"
+    },
+    {
+     "id": "name:mustafa-a-ghazi-dblpbhjxafie",
+     "as_printed": "Mustafa A. Ghazi"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:010",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Robotic Framework for Music-Based Emotional and Social Engagement with Children with Autism",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chung-hyuk-park-dblpdfxfjbi",
+     "as_printed": "Chung Hyuk Park"
+    },
+    {
+     "id": "name:neetha-pai-dblpbigxbhbe",
+     "as_printed": "Neetha Pai"
+    },
+    {
+     "id": "name:jayahasan-bakthachalam-dblpbigxbgci",
+     "as_printed": "Jayahasan Bakthachalam"
+    },
+    {
+     "id": "name:yaojie-li-dblpbigxbfga",
+     "as_printed": "Yaojie Li"
+    },
+    {
+     "id": "name:myounghoon-jeon-dblpcexhfcb",
+     "as_printed": "Myounghoon Jeon"
+    },
+    {
+     "id": "name:ayanna-m-howard-dblpbbxdjj",
+     "as_printed": "Ayanna M. Howard"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:011",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Exploiting Environmental Sounds for Activity Recognition in Smart Homes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastien-tremblay-dblpihxhjfi",
+     "as_printed": "Sébastien Tremblay"
+    },
+    {
+     "id": "name:dany-fortin-simard-dblpbchxdafa",
+     "as_printed": "Dany Fortin-Simard"
+    },
+    {
+     "id": "name:erika-blackburn-verreault-dblpbigxbfge",
+     "as_printed": "Erika Blackburn-Verreault"
+    },
+    {
+     "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+     "as_printed": "Sébastien Gaboury"
+    },
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard"
+    },
+    {
+     "id": "name:abdenour-bouzouane-dblpbaxchfd",
+     "as_printed": "Abdenour Bouzouane"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:012",
+   "edition": 2,
+   "year": 2015,
+   "kind": "paper",
+   "title": "The Implementation of a Planning and Scheduling Architecture for Multiple Robots Assisting Multiple Users in a Retirement Home Setting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tiago-stegun-vaquero-dblphjxfbjj",
+     "as_printed": "Tiago Stegun Vaquero"
+    },
+    {
+     "id": "name:sharaf-christopher-mohamed-dblpbigxbgdc",
+     "as_printed": "Sharaf Christopher Mohamed"
+    },
+    {
+     "id": "name:goldie-nejat-dblpbexdidf",
+     "as_printed": "Goldie Nejat"
+    },
+    {
+     "id": "name:j-christopher-beck-dblpedxcbgf",
+     "as_printed": "J. Christopher Beck"
+    }
+   ]
+  },
+  {
+   "id": "assistive2015:013",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "assistive2015:014",
+   "edition": 2,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sylvain-giroux-dblpdixedei",
+     "as_printed": "Sylvain Giroux",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abdenour-bouzouane-dblpbaxchfd",
+     "as_printed": "Abdenour Bouzouane",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sebastien-guillet-dblpicxjigb",
+     "as_printed": "Sébastien Guillet",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:000",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Real-Time Technique for Positioning a Wheelchair-Mounted Robotic Arm for Household Manipulation Tasks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pooya-abolghasemi-dblpbhhxjbdd",
+     "as_printed": "Pooya Abolghasemi"
+    },
+    {
+     "id": "name:rouhollah-rahmatizadeh-dblpbfaxfhde",
+     "as_printed": "Rouhollah Rahmatizadeh"
+    },
+    {
+     "id": "name:aman-behal-dblpbaxgbea",
+     "as_printed": "Aman Behal"
+    },
+    {
+     "id": "name:ladislau-boloni-dblpbxladislauboloni",
+     "as_printed": "Ladislau Bölöni"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:001",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Deep Activity Recognition Models with Triaxial Accelerometers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammad-abu-alsheikh-dblpbegxaihi",
+     "as_printed": "Mohammad Abu Alsheikh"
+    },
+    {
+     "id": "name:ahmed-selim-dblpcixebaj",
+     "as_printed": "Ahmed Selim"
+    },
+    {
+     "id": "name:dusit-niyato-dblphgxeea",
+     "as_printed": "Dusit Niyato"
+    },
+    {
+     "id": "name:linda-doyle-dblpdxlindadoyle",
+     "as_printed": "Linda Doyle"
+    },
+    {
+     "id": "name:shaowei-lin-dblpaaxbaag",
+     "as_printed": "Shaowei Lin"
+    },
+    {
+     "id": "name:hwee-pink-tan-dblpedxegaa",
+     "as_printed": "Hwee-Pink Tan"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:002",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Ensuring Ethical Behavior from Autonomous Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-anderson-dblpfjxeajfyb",
+     "as_printed": "Michael Anderson"
+    },
+    {
+     "id": "name:susan-leigh-anderson-dblpcaxdfch",
+     "as_printed": "Susan Leigh Anderson"
+    },
+    {
+     "id": "name:vincent-berenz-dblpghxhcdb",
+     "as_printed": "Vincent Berenz"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:003",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Qualitative RFID Tracking for ADL Recognition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:frederic-bergeron-dblpfgxdcaa",
+     "as_printed": "Frédéric Bergéron"
+    },
+    {
+     "id": "name:kevin-bouchard-dblpbexidee",
+     "as_printed": "Kevin Bouchard"
+    },
+    {
+     "id": "name:sylvain-giroux-dblpdixedei",
+     "as_printed": "Sylvain Giroux"
+    },
+    {
+     "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+     "as_printed": "Sébastien Gaboury"
+    },
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:004",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Extracting Generalizable Spatial Features from Smart Phones Datasets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-bouchard-dblpbexidee",
+     "as_printed": "Kevin Bouchard"
+    },
+    {
+     "id": "name:lawrence-b-holder-dblphxlawrencebholder",
+     "as_printed": "Lawrence B. Holder"
+    },
+    {
+     "id": "name:diane-j-cook-dblpcxdianejcook",
+     "as_printed": "Diane J. Cook"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:005",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Prototype Intelligent Assistant to Help Dysphagia Patients Eat Safely At Home",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-freed-dblpjfxfcaj",
+     "as_printed": "Michael Freed"
+    },
+    {
+     "id": "name:brian-burns-dblpbdfxbbhg",
+     "as_printed": "Brian Burns"
+    },
+    {
+     "id": "name:aaron-heller-dblpfhxcgfi",
+     "as_printed": "Aaron Heller"
+    },
+    {
+     "id": "name:daniel-sanchez-dblpghxcadayg",
+     "as_printed": "Daniel Sánchez"
+    },
+    {
+     "id": "name:sharon-beaumont-bowman-dblpbidxajei",
+     "as_printed": "Sharon Beaumont-Bowman"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:006",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Activity Recognition Through Complex Event Processing: First Findings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sylvain-halle-dblpibxhbf",
+     "as_printed": "Sylvain Hallé"
+    },
+    {
+     "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+     "as_printed": "Sébastien Gaboury"
+    },
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:007",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "An Intelligent Dialogue Agent for the IoT Home",
+   "session": "",
+   "people": [
+    {
+     "id": "name:heesik-jeon-dblpbhgxafgj",
+     "as_printed": "Heesik Jeon"
+    },
+    {
+     "id": "name:hyung-rai-oh-dblpaaxddfj",
+     "as_printed": "Hyung Rai Oh"
+    },
+    {
+     "id": "name:inchul-hwang-dblpbfbxeade",
+     "as_printed": "Inchul Hwang"
+    },
+    {
+     "id": "name:jihie-kim-dblpaixech",
+     "as_printed": "Jihie Kim"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:008",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Proposal of an Adaptive Service Providing System for a Multi-User Smart Home",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nicola-kuijpers-dblpbiexcdhg",
+     "as_printed": "Nicola Kuijpers"
+    },
+    {
+     "id": "name:sylvain-giroux-dblpdixedei",
+     "as_printed": "Sylvain Giroux"
+    },
+    {
+     "id": "name:florent-de-lamotte-dblpicxedce",
+     "as_printed": "Florent de Lamotte"
+    },
+    {
+     "id": "name:jean-luc-philippe-dblpghxbcee",
+     "as_printed": "Jean Luc Philippe"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:009",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Child-Centred Motion-Based Age and Gender Estimation with Neural Network Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anara-sandygulova-dblpfdxbbafa",
+     "as_printed": "Anara Sandygulova"
+    },
+    {
+     "id": "name:yerdaulet-absattar-dblpbiexcecc",
+     "as_printed": "Yerdaulet Absattar"
+    },
+    {
+     "id": "name:damir-doszhan-dblpbiexcdjg",
+     "as_printed": "Damir Doszhan"
+    },
+    {
+     "id": "name:german-ignacio-parisi-dblpbdjxfidd",
+     "as_printed": "German Ignacio Parisi"
+    }
+   ]
+  },
+  {
+   "id": "assistive2016:010",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "assistive2016:011",
+   "edition": 3,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sylvain-giroux-dblpdixedei",
+     "as_printed": "Sylvain Giroux",
+     "role": "organizer"
+    },
+    {
+     "id": "name:abdenour-bouzouane-dblpbaxchfd",
+     "as_printed": "Abdenour Bouzouane",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+     "as_printed": "Sébastien Gaboury",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "assistive2018:000",
+   "edition": 4,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "assistive2018:001",
+   "edition": 4,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:bruno-bouchard-dblpgdxcbiayb",
+     "as_printed": "Bruno Bouchard",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sebastien-gaboury-dblpbbhxbhcj",
+     "as_printed": "Sébastien Gaboury",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kevin-bouchard-dblpbexidee",
+     "as_printed": "Kevin Bouchard",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

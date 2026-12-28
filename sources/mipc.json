@@ -1,0 +1,518 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mipc",
+  "short": "MIPC",
+  "name": "Workshop on Multiagent Interaction without Prior Coordination",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/mipc/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2014,
+   "dates": "July 27-31, 2014",
+   "place": "Québec City, Canada",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2015,
+   "dates": "January 25-30, 2015",
+   "place": "Austin, TX, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2590",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 3,
+   "year": 2016,
+   "dates": "February 12-17, 2016",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://aaai.org/papers/aaaiw-ws0255-16-12673/",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:arnav-jhala-dblpdjxdida",
+   "name": "Arnav Jhala",
+   "aliases": [],
+   "dblp": [
+    "39/3830"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-rosman-dblpefxefjb",
+   "name": "Benjamin Rosman",
+   "aliases": [],
+   "dblp": [
+    "45/4591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrique-munoz-de-cote-dblpajxfjbf",
+   "name": "Enrique Munoz de Cote",
+   "aliases": [],
+   "dblp": [
+    "09/5915"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-hexmoor-dblpaexfia",
+   "name": "Henry Hexmoor",
+   "aliases": [],
+   "dblp": [
+    "04/580"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-enrique-sucar-dblpsxluisenriquesucar",
+   "name": "Luis Enrique Sucar",
+   "aliases": [],
+   "dblp": [
+    "s/LuisEnriqueSucar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-e-taylor-dblpegxecih",
+   "name": "Matthew E. Taylor",
+   "aliases": [],
+   "dblp": [
+    "46/4287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:muthukumaran-chandrasekaran-dblpaixigj",
+   "name": "Muthukumaran Chandrasekaran",
+   "aliases": [],
+   "dblp": [
+    "08/869"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pablo-hernandez-leal-dblpfcxjhjj",
+   "name": "Pablo Hernandez-Leal",
+   "aliases": [],
+   "dblp": [
+    "52/9799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prashant-doshi-dblpdxprashantdoshi",
+   "name": "Prashant Doshi",
+   "aliases": [],
+   "dblp": [
+    "d/PrashantDoshi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saad-alqithami-dblpbcbxcdhb",
+   "name": "Saad Alqithami",
+   "aliases": [],
+   "dblp": [
+    "121/2371"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subbarao-kambhampati-dblpkxskambhampati",
+   "name": "Subbarao Kambhampati",
+   "aliases": [],
+   "dblp": [
+    "k/SKambhampati"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tathagata-chakraborti-dblpbdxbagaf",
+   "name": "Tathagata Chakraborti",
+   "aliases": [],
+   "dblp": [
+    "13/10605"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trevor-sarratt-dblpbhxghag",
+   "name": "Trevor Sarratt",
+   "aliases": [],
+   "dblp": [
+    "17/6706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:venkata-vamsikrishna-meduri-dblpbbhxcgbe",
+   "name": "Venkata Vamsikrishna Meduri",
+   "aliases": [],
+   "dblp": [
+    "117/2614"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-dondeti-dblpbigxaabb",
+   "name": "Vivek Dondeti",
+   "aliases": [],
+   "dblp": [
+    "186/0011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yingke-chen-dblpchxbachj",
+   "name": "Yingke Chen",
+   "aliases": [],
+   "dblp": [
+    "27/10279"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somchaya-liemhetcharat-dblpafxcjfj",
+   "name": "Somchaya Liemhetcharat",
+   "aliases": [],
+   "dblp": [
+    "05/2959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefano-v-albrecht-dblpbbixdjhf",
+   "name": "Stefano V. Albrecht",
+   "aliases": [],
+   "dblp": [
+    "118/3975"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jacob-w-crandall-dblpjexgeaf",
+   "name": "Jacob W. Crandall",
+   "aliases": [],
+   "dblp": [
+    "94/6405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:katie-genter-dblpbexjhjj",
+   "name": "Katie Genter",
+   "aliases": [],
+   "dblp": [
+    "14/9799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samuel-barrett-dblpdjxcjef",
+   "name": "Samuel Barrett",
+   "aliases": [],
+   "dblp": [
+    "39/2945"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mipc2014:000",
+   "edition": 1,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mipc2014:001",
+   "edition": 1,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:stefano-v-albrecht-dblpbbixdjhf",
+     "as_printed": "Stefano V. Albrecht",
+     "role": "organizer"
+    },
+    {
+     "id": "name:samuel-barrett-dblpdjxcjef",
+     "as_printed": "Samuel Barrett",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jacob-w-crandall-dblpjexgeaf",
+     "as_printed": "Jacob W. Crandall",
+     "role": "organizer"
+    },
+    {
+     "id": "name:somchaya-liemhetcharat-dblpafxcjfj",
+     "as_printed": "Somchaya Liemhetcharat",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "mipc2015:000",
+   "edition": 2,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mipc2015:001",
+   "edition": 2,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:stefano-v-albrecht-dblpbbixdjhf",
+     "as_printed": "Stefano V. Albrecht",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jacob-w-crandall-dblpjexgeaf",
+     "as_printed": "Jacob W. Crandall",
+     "role": "organizer"
+    },
+    {
+     "id": "name:somchaya-liemhetcharat-dblpafxcjfj",
+     "as_printed": "Somchaya Liemhetcharat",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "mipc2016:000",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Measuring Synergy from Benevolence in a Network Organization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saad-alqithami-dblpbcbxcdhb",
+     "as_printed": "Saad Alqithami"
+    },
+    {
+     "id": "name:henry-hexmoor-dblpaexfia",
+     "as_printed": "Henry Hexmoor"
+    }
+   ]
+  },
+  {
+   "id": "mipc2016:001",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Game Theoretic Approach to Ad-Hoc Coalitions in Human-Robot Societies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tathagata-chakraborti-dblpbdxbagaf",
+     "as_printed": "Tathagata Chakraborti"
+    },
+    {
+     "id": "name:venkata-vamsikrishna-meduri-dblpbbhxcgbe",
+     "as_printed": "Venkata Vamsikrishna Meduri"
+    },
+    {
+     "id": "name:vivek-dondeti-dblpbigxaabb",
+     "as_printed": "Vivek Dondeti"
+    },
+    {
+     "id": "name:subbarao-kambhampati-dblpkxskambhampati",
+     "as_printed": "Subbarao Kambhampati"
+    }
+   ]
+  },
+  {
+   "id": "mipc2016:002",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Bayesian Markov Games with Explicit Finite-Level Types",
+   "session": "",
+   "people": [
+    {
+     "id": "name:muthukumaran-chandrasekaran-dblpaixigj",
+     "as_printed": "Muthukumaran Chandrasekaran"
+    },
+    {
+     "id": "name:yingke-chen-dblpchxbachj",
+     "as_printed": "Yingke Chen"
+    },
+    {
+     "id": "name:prashant-doshi-dblpdxprashantdoshi",
+     "as_printed": "Prashant Doshi"
+    }
+   ]
+  },
+  {
+   "id": "mipc2016:003",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Identifying and Tracking Switching, Non-Stationary Opponents: A Bayesian Approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pablo-hernandez-leal-dblpfcxjhjj",
+     "as_printed": "Pablo Hernandez-Leal"
+    },
+    {
+     "id": "name:matthew-e-taylor-dblpegxecih",
+     "as_printed": "Matthew E. Taylor"
+    },
+    {
+     "id": "name:benjamin-rosman-dblpefxefjb",
+     "as_printed": "Benjamin Rosman"
+    },
+    {
+     "id": "name:luis-enrique-sucar-dblpsxluisenriquesucar",
+     "as_printed": "Luis Enrique Sucar"
+    },
+    {
+     "id": "name:enrique-munoz-de-cote-dblpajxfjbf",
+     "as_printed": "Enrique Munoz de Cote"
+    }
+   ]
+  },
+  {
+   "id": "mipc2016:004",
+   "edition": 3,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Policy Communication for Coordination with Unknown Teammates",
+   "session": "",
+   "people": [
+    {
+     "id": "name:trevor-sarratt-dblpbhxghag",
+     "as_printed": "Trevor Sarratt"
+    },
+    {
+     "id": "name:arnav-jhala-dblpdjxdida",
+     "as_printed": "Arnav Jhala"
+    }
+   ]
+  },
+  {
+   "id": "mipc2016:005",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mipc2016:006",
+   "edition": 3,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:stefano-v-albrecht-dblpbbixdjhf",
+     "as_printed": "Stefano V. Albrecht",
+     "role": "organizer"
+    },
+    {
+     "id": "name:katie-genter-dblpbexjhjj",
+     "as_printed": "Katie Genter",
+     "role": "organizer"
+    },
+    {
+     "id": "name:somchaya-liemhetcharat-dblpafxcjfj",
+     "as_printed": "Somchaya Liemhetcharat",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

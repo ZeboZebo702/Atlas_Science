@@ -1,0 +1,536 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "richrep",
+  "short": "Rich Representations",
+  "name": "AAAI Workshop on Learning Rich Representations from Low-Level Sensors",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/richrep/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "July 14-18, 2013",
+   "place": "Bellevue, WA, USA",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7024",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:marc-pickett-dblpbcxcdbe",
+   "name": "Marc Pickett",
+   "aliases": [],
+   "dblp": [
+    "12/2314"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:song-chun-zhu-dblpbaxbadbd",
+   "name": "Song Chun Zhu",
+   "aliases": [
+    "Song-Chun Zhu"
+   ],
+   "dblp": [
+    "10/10313"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-barbu-dblpfjxdgaa",
+   "name": "Adrian Barbu",
+   "aliases": [],
+   "dblp": [
+    "59/3600"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amy-sue-fire-dblpbdixfgbd",
+   "name": "Amy Sue Fire",
+   "aliases": [],
+   "dblp": [
+    "138/5613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashique-rupam-mahmood-dblpbcaxgjdf",
+   "name": "Ashique Rupam Mahmood",
+   "aliases": [],
+   "dblp": [
+    "120/6935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:george-dimitri-konidaris-dblpfgxghgc",
+   "name": "George Dimitri Konidaris",
+   "aliases": [],
+   "dblp": [
+    "56/6762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonathan-mugan-dblpjixheeb",
+   "name": "Jonathan Mugan",
+   "aliases": [],
+   "dblp": [
+    "98/7441"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joseph-modayil-dblpagxgjfb",
+   "name": "Joseph Modayil",
+   "aliases": [],
+   "dblp": [
+    "06/6951"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leslie-pack-kaelbling-dblpkxlesliepackkaelbling",
+   "name": "Leslie Pack Kaelbling",
+   "aliases": [],
+   "dblp": [
+    "k/LesliePackKaelbling"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-pavlovskaia-dblpbdixffjh",
+   "name": "Maria Pavlovskaia",
+   "aliases": [],
+   "dblp": [
+    "138/5597"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-desjardins-dblpjhxbijd",
+   "name": "Marie desJardins",
+   "aliases": [],
+   "dblp": [
+    "97/1893"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-s-p-miller-dblpbbhxiahf",
+   "name": "Michael S. P. Miller",
+   "aliases": [],
+   "dblp": [
+    "117/8075"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-james-rohwer-dblpbdixfgac",
+   "name": "Richard James Rohwer",
+   "aliases": [],
+   "dblp": [
+    "138/5602"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:richard-s-sutton-dblpeixgaha",
+   "name": "Richard S. Sutton",
+   "aliases": [],
+   "dblp": [
+    "48/6070"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ross-w-gayler-dblpbaxefed",
+   "name": "Ross W. Gayler",
+   "aliases": [],
+   "dblp": [
+    "10/4543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shawn-squire-dblpbdixffjb",
+   "name": "Shawn Squire",
+   "aliases": [],
+   "dblp": [
+    "138/5591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:simon-d-levy-dblphhxgbec",
+   "name": "Simon D. Levy",
+   "aliases": [],
+   "dblp": [
+    "77/6142"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:suraj-bajracharya-dblpbdixfgai",
+   "name": "Suraj Bajracharya",
+   "aliases": [],
+   "dblp": [
+    "138/5608"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomas-lozano-perez-dblpjaxhfc",
+   "name": "Tomás Lozano-Pérez",
+   "aliases": [],
+   "dblp": [
+    "90/752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-kuipers-dblpkxbenjaminkuipers",
+   "name": "Benjamin Kuipers",
+   "aliases": [],
+   "dblp": [
+    "k/BenjaminKuipers"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:clayton-morrison-dblpdifxbbgb",
+   "name": "Clayton Morrison",
+   "aliases": [],
+   "dblp": [
+    "385/1161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yann-lecun-dblplxyannlecun",
+   "name": "Yann LeCun",
+   "aliases": [],
+   "dblp": [
+    "l/YannLeCun"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "richrep2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Rates for Inductive Learning of Compositional Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:adrian-barbu-dblpfjxdgaa",
+     "as_printed": "Adrian Barbu"
+    },
+    {
+     "id": "name:maria-pavlovskaia-dblpbdixffjh",
+     "as_printed": "Maria Pavlovskaia"
+    },
+    {
+     "id": "name:song-chun-zhu-dblpbaxbadbd",
+     "as_printed": "Song Chun Zhu"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Learning Perceptual Causality from Video",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amy-sue-fire-dblpbdixfgbd",
+     "as_printed": "Amy Sue Fire"
+    },
+    {
+     "id": "name:song-chun-zhu-dblpbaxbadbd",
+     "as_printed": "Song-Chun Zhu"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:002",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Symbol Acquisition for Task-Level Planning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:george-dimitri-konidaris-dblpfgxghgc",
+     "as_printed": "George Dimitri Konidaris"
+    },
+    {
+     "id": "name:leslie-pack-kaelbling-dblpkxlesliepackkaelbling",
+     "as_printed": "Leslie Pack Kaelbling"
+    },
+    {
+     "id": "name:tomas-lozano-perez-dblpjaxhfc",
+     "as_printed": "Tomás Lozano-Pérez"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:003",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Learning Behavior Hierarchies via High-Dimensional Sensor Projection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:simon-d-levy-dblphhxgbec",
+     "as_printed": "Simon D. Levy"
+    },
+    {
+     "id": "name:suraj-bajracharya-dblpbdixfgai",
+     "as_printed": "Suraj Bajracharya"
+    },
+    {
+     "id": "name:ross-w-gayler-dblpbaxefed",
+     "as_printed": "Ross W. Gayler"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:004",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Representation Search through Generate and Test",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ashique-rupam-mahmood-dblpbcaxgjdf",
+     "as_printed": "Ashique Rupam Mahmood"
+    },
+    {
+     "id": "name:richard-s-sutton-dblpeixgaha",
+     "as_printed": "Richard S. Sutton"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:005",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "The Construction of Reality in a Cognitive System",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-s-p-miller-dblpbbhxiahf",
+     "as_printed": "Michael S. P. Miller"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:006",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Two Perspectives on Learning Rich Representations from Robot Experience",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joseph-modayil-dblpagxgjfb",
+     "as_printed": "Joseph Modayil"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:007",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Top-Down Abstraction Learning Using Prediction as a Supervisory Signal",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonathan-mugan-dblpjixheeb",
+     "as_printed": "Jonathan Mugan"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:008",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Organizers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marc-pickett-dblpbcxcdbe",
+     "as_printed": "Marc Pickett"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:009",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Building on Deep Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marc-pickett-dblpbcxcdbe",
+     "as_printed": "Marc Pickett"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:010",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Events, Interest, Segmentation, Binding and Hierarchy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:richard-james-rohwer-dblpbdixfgac",
+     "as_printed": "Richard James Rohwer"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:011",
+   "edition": 1,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Autonomous Hierarchical POMDP Planning from Low-Level Sensors",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shawn-squire-dblpbdixffjb",
+     "as_printed": "Shawn Squire"
+    },
+    {
+     "id": "name:marie-desjardins-dblpjhxbijd",
+     "as_printed": "Marie desJardins"
+    }
+   ]
+  },
+  {
+   "id": "richrep2013:012",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "richrep2013:013",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marc-pickett-dblpbcxcdbe",
+     "as_printed": "Marc Pickett",
+     "role": "organizer"
+    },
+    {
+     "id": "name:benjamin-kuipers-dblpkxbenjaminkuipers",
+     "as_printed": "Benjamin Kuipers",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yann-lecun-dblplxyannlecun",
+     "as_printed": "Yann LeCun",
+     "role": "organizer"
+    },
+    {
+     "id": "name:clayton-morrison-dblpdifxbbgb",
+     "as_printed": "Clayton Morrison",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

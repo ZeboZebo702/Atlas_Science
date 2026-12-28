@@ -1,0 +1,2888 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "starai",
+  "short": "StarAI",
+  "name": "Workshop on Statistical Relational Artificial Intelligence",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/starai/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2010,
+   "dates": "July 11-15, 2010",
+   "place": "Atlanta, GA, USA",
+   "web": "http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2037",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2013,
+   "dates": "July 14-18, 2013",
+   "place": "Bellevue, WA, USA",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7052",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 3,
+   "year": 2014,
+   "dates": "July 27-31, 2014",
+   "place": "Québec City, Canada",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8823",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+   "name": "Pedro M. Domingos",
+   "aliases": [],
+   "dblp": [
+    "d/PedroDomingos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristian-kersting-dblpeaxdhjd",
+   "name": "Kristian Kersting",
+   "aliases": [],
+   "dblp": [
+    "40/3793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sriraam-natarajan-dblpbjxbadi",
+   "name": "Sriraam Natarajan",
+   "aliases": [],
+   "dblp": [
+    "19/1038"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+   "name": "Guy Van den Broeck",
+   "aliases": [],
+   "dblp": [
+    "96/7521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vibhav-gogate-dblpbexeccj",
+   "name": "Vibhav Gogate",
+   "aliases": [],
+   "dblp": [
+    "14/4229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aniruddh-nath-dblpajxidjj",
+   "name": "Aniruddh Nath",
+   "aliases": [],
+   "dblp": [
+    "09/8399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+   "name": "Raymond J. Mooney",
+   "aliases": [],
+   "dblp": [
+    "m/RaymondJMooney"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-poole-dblppxdavidpoole",
+   "name": "David Poole",
+   "aliases": [],
+   "dblp": [
+    "p/DavidPoole"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eyal-amir-dblpbhxbbed",
+   "name": "Eyal Amir",
+   "aliases": [],
+   "dblp": [
+    "17/1143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jaesik-choi-dblpbdxbeac",
+   "name": "Jaesik Choi",
+   "aliases": [],
+   "dblp": [
+    "13/1402"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jude-w-shavlik-dblpsxjudewshavlik",
+   "name": "Jude W. Shavlik",
+   "aliases": [],
+   "dblp": [
+    "s/JudeWShavlik"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tushar-khot-dblpidxibbh",
+   "name": "Tushar Khot",
+   "aliases": [],
+   "dblp": [
+    "83/8117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:babak-ahmadi-dblphhxcehg",
+   "name": "Babak Ahmadi",
+   "aliases": [],
+   "dblp": [
+    "77/2476"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-lowd-dblpiaxdjab",
+   "name": "Daniel Lowd",
+   "aliases": [],
+   "dblp": [
+    "80/3901"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabian-hadiji-dblpbdxidjj",
+   "name": "Fabian Hadiji",
+   "aliases": [],
+   "dblp": [
+    "13/8399"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henry-a-kautz-dblpkxhenryakautz",
+   "name": "Henry A. Kautz",
+   "aliases": [],
+   "dblp": [
+    "k/HenryAKautz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-noessner-dblphgxibhg",
+   "name": "Jan Noessner",
+   "aliases": [],
+   "dblp": [
+    "76/8176"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jesse-davis-dblpdxjessedavis",
+   "name": "Jesse Davis",
+   "aliases": [],
+   "dblp": [
+    "d/JesseDavis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lise-getoor-dblpgxlisegetoor",
+   "name": "Lise Getoor",
+   "aliases": [],
+   "dblp": [
+    "g/LiseGetoor"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luc-de-raedt-dblprxlucderaedt",
+   "name": "Luc De Raedt",
+   "aliases": [],
+   "dblp": [
+    "r/LucDeRaedt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-mladenov-dblpjfxgei",
+   "name": "Martin Mladenov",
+   "aliases": [],
+   "dblp": [
+    "95/648"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathias-niepert-dblpnxmathiasniepert",
+   "name": "Mathias Niepert",
+   "aliases": [],
+   "dblp": [
+    "n/MathiasNiepert"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prasad-tadepalli-dblpecxedhf",
+   "name": "Prasad Tadepalli",
+   "aliases": [],
+   "dblp": [
+    "42/4375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roni-khardon-dblpgcxbhij",
+   "name": "Roni Khardon",
+   "aliases": [],
+   "dblp": [
+    "62/1789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-riedel-dblpbixddeiyb",
+   "name": "Sebastian Riedel",
+   "aliases": [],
+   "dblp": [
+    "18/3348-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sindhu-raghavan-dblpgixdbgj",
+   "name": "Sindhu Raghavan",
+   "aliases": [],
+   "dblp": [
+    "68/3169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wannes-meert-dblpicxdde",
+   "name": "Wannes Meert",
+   "aliases": [],
+   "dblp": [
+    "82/334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stuart-russell-dblprxsjrussell",
+   "name": "Stuart Russell",
+   "aliases": [],
+   "dblp": [
+    "r/SJRussell"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abraham-bernstein-dblpbxabrahambernstein",
+   "name": "Abraham Bernstein",
+   "aliases": [],
+   "dblp": [
+    "b/AbrahamBernstein"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:akihiro-yamamoto-dblpcexfjga",
+   "name": "Akihiro Yamamoto",
+   "aliases": [],
+   "dblp": [
+    "24/5960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-fern-dblpejxghge",
+   "name": "Alan Fern",
+   "aliases": [],
+   "dblp": [
+    "49/6764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:albert-j-valocchi-dblpebxchcb",
+   "name": "Albert J. Valocchi",
+   "aliases": [],
+   "dblp": [
+    "41/2721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-pohoreckyj-danyluk-dblpihxebgc",
+   "name": "Andrea Pohoreckyj Danyluk",
+   "aliases": [],
+   "dblp": [
+    "87/4162"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-bamber-dblpbfdxghfd",
+   "name": "Andrew Bamber",
+   "aliases": [],
+   "dblp": [
+    "153/6753"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-csinger-dblpifxbjci",
+   "name": "Andrew Csinger",
+   "aliases": [],
+   "dblp": [
+    "85/1928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angelika-kimmig-dblpbhxdiib",
+   "name": "Angelika Kimmig",
+   "aliases": [],
+   "dblp": [
+    "17/3881"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anon-plangprasopchok-dblphaxdbdb",
+   "name": "Anon Plangprasopchok",
+   "aliases": [],
+   "dblp": [
+    "70/3131"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anton-chechetka-dblpddxfahd",
+   "name": "Anton Chechetka",
+   "aliases": [],
+   "dblp": [
+    "33/5073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aswin-raghavan-dblpbbhxeija",
+   "name": "Aswin Raghavan",
+   "aliases": [],
+   "dblp": [
+    "117/4890"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:avi-pfeffer-dblppxavipfeffer",
+   "name": "Avi Pfeffer",
+   "aliases": [],
+   "dblp": [
+    "p/AviPfeffer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernd-gutmann-dblphexdbhi",
+   "name": "Bernd Gutmann",
+   "aliases": [],
+   "dblp": [
+    "74/3178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brenton-lessley-dblpbfdxghfg",
+   "name": "Brenton Lessley",
+   "aliases": [],
+   "dblp": [
+    "153/6756"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brian-e-ruttenberg-dblpicxbafea",
+   "name": "Brian E. Ruttenberg",
+   "aliases": [],
+   "dblp": [
+    "82/10540"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chia-li-kuo-dblpbddxbjjg",
+   "name": "Chia-Li Kuo",
+   "aliases": [],
+   "dblp": [
+    "133/1996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chloe-kiddon-dblpaixbajah",
+   "name": "Chloé Kiddon",
+   "aliases": [],
+   "dblp": [
+    "08/10907"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-re-dblprxchristopherre",
+   "name": "Christopher Ré",
+   "aliases": [],
+   "dblp": [
+    "r/ChristopherRe"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daan-fierens-dblpidxfcdf",
+   "name": "Daan Fierens",
+   "aliases": [],
+   "dblp": [
+    "83/5235"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dan-suciu-dblpsxdansuciu",
+   "name": "Dan Suciu",
+   "aliases": [],
+   "dblp": [
+    "s/DanSuciu"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-andrew-moore-dblpbddxgidi",
+   "name": "David Andrew Moore",
+   "aliases": [],
+   "dblp": [
+    "133/6838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-buchman-dblpchxbagcd",
+   "name": "David Buchman",
+   "aliases": [],
+   "dblp": [
+    "27/10623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-j-hill-dblpbexfbfayc",
+   "name": "David J. Hill",
+   "aliases": [],
+   "dblp": [
+    "14/5150-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deepak-venugopal-dblpbgxcdcb",
+   "name": "Deepak Venugopal",
+   "aliases": [],
+   "dblp": [
+    "16/2321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:denver-dash-dblpbjxbbgh",
+   "name": "Denver Dash",
+   "aliases": [],
+   "dblp": [
+    "19/1167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-gribkoff-dblpbchxgdhg",
+   "name": "Eric Gribkoff",
+   "aliases": [],
+   "dblp": [
+    "127/6376"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erik-b-sudderth-dblpccxdjcd",
+   "name": "Erik B. Sudderth",
+   "aliases": [],
+   "dblp": [
+    "22/3923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fatemeh-riahi-dblpjgxdjje",
+   "name": "Fatemeh Riahi",
+   "aliases": [],
+   "dblp": [
+    "96/3994"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:golnoosh-farnadi-dblpbeixbdjh",
+   "name": "Golnoosh Farnadi",
+   "aliases": [],
+   "dblp": [
+    "148/1397"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heiner-stuckenschmidt-dblpfaxfijf",
+   "name": "Heiner Stuckenschmidt",
+   "aliases": [],
+   "dblp": [
+    "50/5895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hendrik-blockeel-dblpgjxgbdg",
+   "name": "Hendrik Blockeel",
+   "aliases": [],
+   "dblp": [
+    "69/6136"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hoifung-poon-dblphixegaj",
+   "name": "Hoifung Poon",
+   "aliases": [],
+   "dblp": [
+    "78/4609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongwei-hao-dblpbcxejeh",
+   "name": "Hongwei Hao",
+   "aliases": [],
+   "dblp": [
+    "12/4947"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ingo-thon-dblpcgxfgga",
+   "name": "Ingo Thon",
+   "aliases": [],
+   "dblp": [
+    "26/5660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:islam-beltagy-dblpcbxbacdi",
+   "name": "Islam Beltagy",
+   "aliases": [],
+   "dblp": [
+    "21/10238"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ismail-ilkan-ceylan-dblpbehxgbbb",
+   "name": "Ismail Ilkan Ceylan",
+   "aliases": [],
+   "dblp": [
+    "147/6111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiebo-luo-dblpcfxffef",
+   "name": "Jiebo Luo",
+   "aliases": [],
+   "dblp": [
+    "25/5545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jonas-vlasselaer-dblpbfaxfjac",
+   "name": "Jonas Vlasselaer",
+   "aliases": [],
+   "dblp": [
+    "150/5902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joris-renkens-dblpbbixdgde",
+   "name": "Joris Renkens",
+   "aliases": [],
+   "dblp": [
+    "118/3634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jose-picado-dblpbdixffic",
+   "name": "Jose Picado",
+   "aliases": [],
+   "dblp": [
+    "138/5582"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jue-wang-dblpgjxdjdye",
+   "name": "Jue Wang",
+   "aliases": [],
+   "dblp": [
+    "69/393-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:junkyu-lee-dblpgfxgcebyb",
+   "name": "Junkyu Lee",
+   "aliases": [],
+   "dblp": [
+    "65/6241-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kathryn-mazaitis-dblpbdaxdhdd",
+   "name": "Kathryn Mazaitis",
+   "aliases": [],
+   "dblp": [
+    "130/3733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kristina-lerman-dblpjjxedd",
+   "name": "Kristina Lerman",
+   "aliases": [],
+   "dblp": [
+    "99/433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:larysa-visengeriyeva-dblpbchxacfg",
+   "name": "Larysa Visengeriyeva",
+   "aliases": [],
+   "dblp": [
+    "127/0256"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+   "name": "Marie-Francine Moens",
+   "aliases": [],
+   "dblp": [
+    "m/MarieFrancineMoens"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martine-de-cock-dblphjxecej",
+   "name": "Martine De Cock",
+   "aliases": [],
+   "dblp": [
+    "79/4249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masaaki-nagata-dblpbgxdfca",
+   "name": "Masaaki Nagata",
+   "aliases": [],
+   "dblp": [
+    "16/3520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masaaki-nishino-dblpjaxbahi",
+   "name": "Masaaki Nishino",
+   "aliases": [],
+   "dblp": [
+    "90/1078"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthai-philipose-dblppxmphilipose",
+   "name": "Matthai Philipose",
+   "aliases": [],
+   "dblp": [
+    "p/MPhilipose"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-c-dirks-dblpbfdxghfh",
+   "name": "Matthew C. Dirks",
+   "aliases": [],
+   "dblp": [
+    "153/6757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-p-wilkins-dblpbfdxghfe",
+   "name": "Matthew P. Wilkins",
+   "aliases": [],
+   "dblp": [
+    "153/6754"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihaela-verman-dblpbdexggbc",
+   "name": "Mihaela Verman",
+   "aliases": [],
+   "dblp": [
+    "134/6612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mino-de-raj-dblpbfdxghhb",
+   "name": "Mino De Raj",
+   "aliases": [],
+   "dblp": [
+    "153/6771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nima-taghipour-dblpffxdgbf",
+   "name": "Nima Taghipour",
+   "aliases": [],
+   "dblp": [
+    "55/3615"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nimar-s-arora-dblphfxdgcd",
+   "name": "Nimar S. Arora",
+   "aliases": [],
+   "dblp": [
+    "75/3623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oliver-schulte-dblpsxoliverschulte",
+   "name": "Oliver Schulte",
+   "aliases": [],
+   "dblp": [
+    "s/OliverSchulte"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parag-singla-dblpbexbgh",
+   "name": "Parag Singla",
+   "aliases": [],
+   "dblp": [
+    "14/167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:paul-s-rosenbloom-dblphfxbjf",
+   "name": "Paul S. Rosenbloom",
+   "aliases": [],
+   "dblp": [
+    "75/195"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-stutz-dblpfdxiidi",
+   "name": "Philip Stutz",
+   "aliases": [],
+   "dblp": [
+    "53/8838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qing-li-dblpbibxcgij",
+   "name": "Qing Li",
+   "aliases": [],
+   "dblp": [
+    "181/2689"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:radu-marinescu-dblpmxradumarinescuc",
+   "name": "Radu Marinescu",
+   "aliases": [],
+   "dblp": [
+    "m/RaduMarinescu2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafael-penaloza-dblpfgxdjga",
+   "name": "Rafael Peñaloza",
+   "aliases": [],
+   "dblp": [
+    "56/3960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rina-dechter-dblpdxrdechter",
+   "name": "Rina Dechter",
+   "aliases": [],
+   "dblp": [
+    "d/RDechter"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saket-joshi-dblpdcxegga",
+   "name": "Saket Joshi",
+   "aliases": [],
+   "dblp": [
+    "32/4660"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sameer-singh-dblpbdxdfgiyb",
+   "name": "Sameer Singh",
+   "aliases": [],
+   "dblp": [
+    "13/3568-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:seyed-mehran-kazemi-dblpbejxbcid",
+   "name": "Seyed Mehran Kazemi",
+   "aliases": [],
+   "dblp": [
+    "149/1283"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shrutika-poyrekar-dblpbfdxghia",
+   "name": "Shrutika Poyrekar",
+   "aliases": [],
+   "dblp": [
+    "153/6780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:somdeb-sarkhel-dblpbdixffid",
+   "name": "Somdeb Sarkhel",
+   "aliases": [],
+   "dblp": [
+    "138/5583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stanley-kok-dblphexccge",
+   "name": "Stanley Kok",
+   "aliases": [],
+   "dblp": [
+    "74/2264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-h-bach-dblpjaxbahh",
+   "name": "Stephen H. Bach",
+   "aliases": [],
+   "dblp": [
+    "90/1077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianfang-xu-dblpfdxccgj",
+   "name": "Tianfang Xu",
+   "aliases": [],
+   "dblp": [
+    "53/2269"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-rocktaschel-dblpedxbbfdh",
+   "name": "Tim Rocktäschel",
+   "aliases": [],
+   "dblp": [
+    "43/11537"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tivadar-papai-dblpjgxbaafg",
+   "name": "Tivadar Papai",
+   "aliases": [],
+   "dblp": [
+    "96/10056"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tuyen-n-huynh-dblpgexccgd",
+   "name": "Tuyen N. Huynh",
+   "aliases": [],
+   "dblp": [
+    "64/2263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:udi-apsel-dblphaxbagca",
+   "name": "Udi Apsel",
+   "aliases": [],
+   "dblp": [
+    "70/10620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vivek-srikumar-dblpdhxee",
+   "name": "Vivek Srikumar",
+   "aliases": [],
+   "dblp": [
+    "37/44"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-pu-dblphgxgidi",
+   "name": "Wen Pu",
+   "aliases": [],
+   "dblp": [
+    "76/6838"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-austin-webb-dblpgixbaefd",
+   "name": "William Austin Webb",
+   "aliases": [],
+   "dblp": [
+    "68/10453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-w-cohen-dblpcxwwcohen",
+   "name": "William W. Cohen",
+   "aliases": [],
+   "dblp": [
+    "c/WWCohen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-yang-wang-dblpaixjcic",
+   "name": "William Yang Wang",
+   "aliases": [],
+   "dblp": [
+    "08/9282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:young-chol-song-dblpjfxihdc",
+   "name": "Young Chol Song",
+   "aliases": [],
+   "dblp": [
+    "95/8732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuncheng-li-dblpfhxhidb",
+   "name": "Yuncheng Li",
+   "aliases": [],
+   "dblp": [
+    "57/7831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhengya-sun-dblpgcxhbid",
+   "name": "Zhengya Sun",
+   "aliases": [],
+   "dblp": [
+    "62/7183"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhuoyu-wei-dblpbfdxghga",
+   "name": "Zhuoyu Wei",
+   "aliases": [],
+   "dblp": [
+    "153/6760"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alon-halevy-dblphxalonyhalevy",
+   "name": "Alon Halevy",
+   "aliases": [],
+   "dblp": [
+    "h/AlonYHalevy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leslie-pack-kaelbling-dblpkxlesliepackkaelbling",
+   "name": "Leslie Pack Kaelbling",
+   "aliases": [],
+   "dblp": [
+    "k/LesliePackKaelbling"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lilyana-mihalkova-dblpgdxcfja",
+   "name": "Lilyana Mihalkova",
+   "aliases": [],
+   "dblp": [
+    "63/2590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "starai2010:000",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Automatic Inference in BLOG",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nimar-s-arora-dblphfxdgcd",
+     "as_printed": "Nimar S. Arora"
+    },
+    {
+     "id": "name:stuart-russell-dblprxsjrussell",
+     "as_printed": "Stuart Russell"
+    },
+    {
+     "id": "name:erik-b-sudderth-dblpccxdjcd",
+     "as_printed": "Erik B. Sudderth"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:001",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Relational Learning for Collective Classification of Entities in Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anton-chechetka-dblpddxfahd",
+     "as_printed": "Anton Chechetka"
+    },
+    {
+     "id": "name:denver-dash-dblpbjxbbgh",
+     "as_printed": "Denver Dash"
+    },
+    {
+     "id": "name:matthai-philipose-dblppxmphilipose",
+     "as_printed": "Matthai Philipose"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:002",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Lifted Inference for Relational Continuous Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jaesik-choi-dblpbdxbeac",
+     "as_printed": "Jaesik Choi"
+    },
+    {
+     "id": "name:david-j-hill-dblpbexfbfayc",
+     "as_printed": "David J. Hill"
+    },
+    {
+     "id": "name:eyal-amir-dblpbhxbbed",
+     "as_printed": "Eyal Amir"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:003",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Exploiting Logical Structure in Lifted Probabilistic Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vibhav-gogate-dblpbexeccj",
+     "as_printed": "Vibhav Gogate"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:004",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Lifted Message Passing for Satisfiability",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fabian-hadiji-dblpbdxidjj",
+     "as_printed": "Fabian Hadiji"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    },
+    {
+     "id": "name:babak-ahmadi-dblphhxcehg",
+     "as_printed": "Babak Ahmadi"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:005",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Online Max-Margin Weight Learning with Markov Logic Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tuyen-n-huynh-dblpgexccgd",
+     "as_printed": "Tuyen N. Huynh"
+    },
+    {
+     "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond J. Mooney"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:006",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Stochastic Planning and Lifted Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roni-khardon-dblpgcxbhij",
+     "as_printed": "Roni Khardon"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:007",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Leveraging Ontologies for Lifted Probabilistic Inference and Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chloe-kiddon-dblpaixbajah",
+     "as_printed": "Chloé Kiddon"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:008",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Using Structural Motifs for Learning Markov Logic Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stanley-kok-dblphexccge",
+     "as_printed": "Stanley Kok"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:009",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Deep Transfer as Structure Learning in Markov Logic Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-andrew-moore-dblpbddxgidi",
+     "as_printed": "David Andrew Moore"
+    },
+    {
+     "id": "name:andrea-pohoreckyj-danyluk-dblpihxebgc",
+     "as_printed": "Andrea Pohoreckyj Danyluk"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:010",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Exploiting Causal Independence in Markov Logic Networks: Combining Undirected and Directed Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    },
+    {
+     "id": "name:tushar-khot-dblpidxibbh",
+     "as_printed": "Tushar Khot"
+    },
+    {
+     "id": "name:daniel-lowd-dblpiaxdjab",
+     "as_printed": "Daniel Lowd"
+    },
+    {
+     "id": "name:prasad-tadepalli-dblpecxedhf",
+     "as_printed": "Prasad Tadepalli"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    },
+    {
+     "id": "name:jude-w-shavlik-dblpsxjudewshavlik",
+     "as_printed": "Jude W. Shavlik"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:011",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Efficient Lifting for Online Probabilistic Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aniruddh-nath-dblpajxidjj",
+     "as_printed": "Aniruddh Nath"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:012",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Integrating Structured Metadata with Relational Affinity Propagation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anon-plangprasopchok-dblphaxdbdb",
+     "as_printed": "Anon Plangprasopchok"
+    },
+    {
+     "id": "name:kristina-lerman-dblpjjxedd",
+     "as_printed": "Kristina Lerman"
+    },
+    {
+     "id": "name:lise-getoor-dblpgxlisegetoor",
+     "as_printed": "Lise Getoor"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:013",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Machine Reading: A \"Killer App\" for Statistical Relational AI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hoifung-poon-dblphixegaj",
+     "as_printed": "Hoifung Poon"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:014",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Bayesian Abductive Logic Programs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sindhu-raghavan-dblpgixdbgj",
+     "as_printed": "Sindhu Raghavan"
+    },
+    {
+     "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond J. Mooney"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:015",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Declarative Probabilistic Programming for Undirected Graphical Models: Open Up to Scale Up",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastian-riedel-dblpbixddeiyb",
+     "as_printed": "Sebastian Riedel"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:016",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "An Architectural Approach to Statistical Relational AI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:paul-s-rosenbloom-dblphfxbjf",
+     "as_printed": "Paul S. Rosenbloom"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:017",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Approximate Lifted Belief Propagation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:parag-singla-dblpbexbgh",
+     "as_printed": "Parag Singla"
+    },
+    {
+     "id": "name:aniruddh-nath-dblpajxidjj",
+     "as_printed": "Aniruddh Nath"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:018",
+   "edition": 1,
+   "year": 2010,
+   "kind": "paper",
+   "title": "Probabilistic Programming for Planning Problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ingo-thon-dblpcgxfgga",
+     "as_printed": "Ingo Thon"
+    },
+    {
+     "id": "name:bernd-gutmann-dblphexdbhi",
+     "as_printed": "Bernd Gutmann"
+    },
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    }
+   ]
+  },
+  {
+   "id": "starai2010:019",
+   "edition": 1,
+   "year": 2010,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "starai2010:020",
+   "edition": 1,
+   "year": 2010,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stuart-russell-dblprxsjrussell",
+     "as_printed": "Stuart Russell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leslie-pack-kaelbling-dblpkxlesliepackkaelbling",
+     "as_printed": "Leslie Pack Kaelbling",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alon-halevy-dblphxalonyhalevy",
+     "as_printed": "Alon Halevy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lilyana-mihalkova-dblpgdxcfja",
+     "as_printed": "Lilyana Mihalkova",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:000",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "MapReduce Lifting for Belief Propagation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:babak-ahmadi-dblphhxcehg",
+     "as_printed": "Babak Ahmadi"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:001",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "On the Complexity and Approximation of Binary Evidence in Lifted Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:002",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Lifted Generative Parameter Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    },
+    {
+     "id": "name:wannes-meert-dblpicxdde",
+     "as_printed": "Wannes Meert"
+    },
+    {
+     "id": "name:jesse-davis-dblpdxjessedavis",
+     "as_printed": "Jesse Davis"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:003",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Organizers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vibhav-gogate-dblpbexeccj",
+     "as_printed": "Vibhav Gogate"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:004",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Reduce and Re-Lift: Bootstrapped Lifted Likelihood Maximization for MAP",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fabian-hadiji-dblpbdxidjj",
+     "as_printed": "Fabian Hadiji"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:005",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Relational Markov Decision Processes: Promise and Prospects",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saket-joshi-dblpdcxegga",
+     "as_printed": "Saket Joshi"
+    },
+    {
+     "id": "name:roni-khardon-dblpgcxbhij",
+     "as_printed": "Roni Khardon"
+    },
+    {
+     "id": "name:prasad-tadepalli-dblpecxedhf",
+     "as_printed": "Prasad Tadepalli"
+    },
+    {
+     "id": "name:alan-fern-dblpejxghge",
+     "as_printed": "Alan Fern"
+    },
+    {
+     "id": "name:aswin-raghavan-dblpbbhxeija",
+     "as_printed": "Aswin Raghavan"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:006",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "On Integrating Ontologies with Relational Probabilistic Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chia-li-kuo-dblpbddxbjjg",
+     "as_printed": "Chia-Li Kuo"
+    },
+    {
+     "id": "name:david-poole-dblppxdavidpoole",
+     "as_printed": "David Poole"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:007",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Lifted Inference via k-Locality",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-mladenov-dblpjfxgei",
+     "as_printed": "Martin Mladenov"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:008",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Using Commonsense Knowledge to Automatically Create (Noisy) Training Examples from Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    },
+    {
+     "id": "name:jose-picado-dblpbdixffic",
+     "as_printed": "Jose Picado"
+    },
+    {
+     "id": "name:tushar-khot-dblpidxibbh",
+     "as_printed": "Tushar Khot"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    },
+    {
+     "id": "name:christopher-re-dblprxchristopherre",
+     "as_printed": "Christopher Ré"
+    },
+    {
+     "id": "name:jude-w-shavlik-dblpsxjudewshavlik",
+     "as_printed": "Jude W. Shavlik"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:009",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "RockIt: Exploiting Parallelism and Symmetry for MAP Inference in Statistical Relational Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-noessner-dblphgxibhg",
+     "as_printed": "Jan Noessner"
+    },
+    {
+     "id": "name:mathias-niepert-dblpnxmathiasniepert",
+     "as_printed": "Mathias Niepert"
+    },
+    {
+     "id": "name:heiner-stuckenschmidt-dblpfaxfijf",
+     "as_printed": "Heiner Stuckenschmidt"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:010",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Modal Markov Logic for Multiple Agents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tivadar-papai-dblpjgxbaafg",
+     "as_printed": "Tivadar Papai"
+    },
+    {
+     "id": "name:henry-a-kautz-dblpkxhenryakautz",
+     "as_printed": "Henry A. Kautz"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:011",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Lifted Inference on Transitive Relations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wen-pu-dblphgxgidi",
+     "as_printed": "Wen Pu"
+    },
+    {
+     "id": "name:jaesik-choi-dblpbdxbeac",
+     "as_printed": "Jaesik Choi"
+    },
+    {
+     "id": "name:eyal-amir-dblpbhxbbed",
+     "as_printed": "Eyal Amir"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:012",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Online Inference-Rule Learning from Natural-Language Extractions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sindhu-raghavan-dblpgixdbgj",
+     "as_printed": "Sindhu Raghavan"
+    },
+    {
+     "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond J. Mooney"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:013",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Lifting WALKSAT-Based Local Search Algorithms for MAP Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:somdeb-sarkhel-dblpbdixffid",
+     "as_printed": "Somdeb Sarkhel"
+    },
+    {
+     "id": "name:vibhav-gogate-dblpbexeccj",
+     "as_printed": "Vibhav Gogate"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:014",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "A General Framework for Recognizing Complex Events in Markov Logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:young-chol-song-dblpjfxihdc",
+     "as_printed": "Young Chol Song"
+    },
+    {
+     "id": "name:henry-a-kautz-dblpkxhenryakautz",
+     "as_printed": "Henry A. Kautz"
+    },
+    {
+     "id": "name:yuncheng-li-dblpfhxhidb",
+     "as_printed": "Yuncheng Li"
+    },
+    {
+     "id": "name:jiebo-luo-dblpcfxffef",
+     "as_printed": "Jiebo Luo"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:015",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "On the Completeness of Lifted Variable Elimination",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nima-taghipour-dblpffxdgbf",
+     "as_printed": "Nima Taghipour"
+    },
+    {
+     "id": "name:daan-fierens-dblpidxfcdf",
+     "as_printed": "Daan Fierens"
+    },
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    },
+    {
+     "id": "name:jesse-davis-dblpdxjessedavis",
+     "as_printed": "Jesse Davis"
+    },
+    {
+     "id": "name:hendrik-blockeel-dblpgjxgbdg",
+     "as_printed": "Hendrik Blockeel"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:016",
+   "edition": 2,
+   "year": 2013,
+   "kind": "paper",
+   "title": "Tractable Probabilistic Knowledge Bases with Existence Uncertainty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:william-austin-webb-dblpgixbaefd",
+     "as_printed": "William Austin Webb"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2013:017",
+   "edition": 2,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "starai2013:018",
+   "edition": 2,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vibhav-gogate-dblpbexeccj",
+     "as_printed": "Vibhav Gogate",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-poole-dblppxdavidpoole",
+     "as_printed": "David Poole",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:000",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Lifting Relational MAP-LPs using Cluster Signatures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:udi-apsel-dblphaxbagca",
+     "as_printed": "Udi Apsel"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    },
+    {
+     "id": "name:martin-mladenov-dblpjfxgei",
+     "as_printed": "Martin Mladenov"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:001",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Efficient Markov Logic Inference for Natural Language Semantics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:islam-beltagy-dblpcbxbacdi",
+     "as_printed": "Islam Beltagy"
+    },
+    {
+     "id": "name:raymond-j-mooney-dblpmxraymondjmooney",
+     "as_printed": "Raymond J. Mooney"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:002",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Reasoning in the Description Logic BEL Using Bayesian Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ismail-ilkan-ceylan-dblpbehxgbbb",
+     "as_printed": "Ismail Ilkan Ceylan"
+    },
+    {
+     "id": "name:rafael-penaloza-dblpfgxdjga",
+     "as_printed": "Rafael Peñaloza"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:003",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Parameter Estimation for Relational Kalman Filtering",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jaesik-choi-dblpbdxbeac",
+     "as_printed": "Jaesik Choi"
+    },
+    {
+     "id": "name:eyal-amir-dblpbhxbbed",
+     "as_printed": "Eyal Amir"
+    },
+    {
+     "id": "name:tianfang-xu-dblpfdxccgj",
+     "as_printed": "Tianfang Xu"
+    },
+    {
+     "id": "name:albert-j-valocchi-dblpebxchcb",
+     "as_printed": "Albert J. Valocchi"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:004",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Representation, Reasoning, and Learning for a Relational Influence Diagram Applied to a Real-Time Geological Domain",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-c-dirks-dblpbfdxghfh",
+     "as_printed": "Matthew C. Dirks"
+    },
+    {
+     "id": "name:andrew-csinger-dblpifxbjci",
+     "as_printed": "Andrew Csinger"
+    },
+    {
+     "id": "name:andrew-bamber-dblpbfdxghfd",
+     "as_printed": "Andrew Bamber"
+    },
+    {
+     "id": "name:david-poole-dblppxdavidpoole",
+     "as_printed": "David Poole"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:005",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Extending PSL with Fuzzy Quantifiers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:golnoosh-farnadi-dblpbeixbdjh",
+     "as_printed": "Golnoosh Farnadi"
+    },
+    {
+     "id": "name:stephen-h-bach-dblpjaxbahh",
+     "as_printed": "Stephen H. Bach"
+    },
+    {
+     "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+     "as_printed": "Marie-Francine Moens"
+    },
+    {
+     "id": "name:lise-getoor-dblpgxlisegetoor",
+     "as_printed": "Lise Getoor"
+    },
+    {
+     "id": "name:martine-de-cock-dblphjxecej",
+     "as_printed": "Martine De Cock"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:006",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Understanding the Complexity of Lifted Inference and Asymmetric Weighted Model Counting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-gribkoff-dblpbchxgdhg",
+     "as_printed": "Eric Gribkoff"
+    },
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    },
+    {
+     "id": "name:dan-suciu-dblpsxdansuciu",
+     "as_printed": "Dan Suciu"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:007",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Relational Logistic Regression: The Directed Analog of Markov Logic Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:seyed-mehran-kazemi-dblpbejxbcid",
+     "as_printed": "Seyed Mehran Kazemi"
+    },
+    {
+     "id": "name:david-buchman-dblpchxbagcd",
+     "as_printed": "David Buchman"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    },
+    {
+     "id": "name:david-poole-dblppxdavidpoole",
+     "as_printed": "David Poole"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:008",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Classification from One Class of Examples for Relational Domains",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tushar-khot-dblpidxibbh",
+     "as_printed": "Tushar Khot"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    },
+    {
+     "id": "name:jude-w-shavlik-dblpsxjudewshavlik",
+     "as_printed": "Jude W. Shavlik"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:009",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Applying Marginal MAP Search to Probabilistic Conformant Planning: Initial Results",
+   "session": "",
+   "people": [
+    {
+     "id": "name:junkyu-lee-dblpgfxgcebyb",
+     "as_printed": "Junkyu Lee"
+    },
+    {
+     "id": "name:radu-marinescu-dblpmxradumarinescuc",
+     "as_printed": "Radu Marinescu"
+    },
+    {
+     "id": "name:rina-dechter-dblpdxrdechter",
+     "as_printed": "Rina Dechter"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:010",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Towards Adversarial Reasoning in Statistical Relational Domains",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-lowd-dblpiaxdjab",
+     "as_printed": "Daniel Lowd"
+    },
+    {
+     "id": "name:brenton-lessley-dblpbfdxghfg",
+     "as_printed": "Brenton Lessley"
+    },
+    {
+     "id": "name:mino-de-raj-dblpbfdxghhb",
+     "as_printed": "Mino De Raj"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:011",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Organizers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:012",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Automated Debugging with Tractable Probabilistic Programming",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aniruddh-nath-dblpajxidjj",
+     "as_printed": "Aniruddh Nath"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:013",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Learning Tractable Statistical Relational Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aniruddh-nath-dblpajxidjj",
+     "as_printed": "Aniruddh Nath"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:014",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Tractable Probabilistic Knowledge Bases: Wikipedia and Beyond",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mathias-niepert-dblpnxmathiasniepert",
+     "as_printed": "Mathias Niepert"
+    },
+    {
+     "id": "name:pedro-m-domingos-dblpdxpedrodomingos",
+     "as_printed": "Pedro M. Domingos"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:015",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Sparse Parameter Learning Method for Probabilistic Logic Programs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masaaki-nishino-dblpjaxbahi",
+     "as_printed": "Masaaki Nishino"
+    },
+    {
+     "id": "name:akihiro-yamamoto-dblpcexfjga",
+     "as_printed": "Akihiro Yamamoto"
+    },
+    {
+     "id": "name:masaaki-nagata-dblpbgxdfca",
+     "as_printed": "Masaaki Nagata"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:016",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Deeper Empirical Analysis of CBP Algorithm: Grounding Is the Bottleneck",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shrutika-poyrekar-dblpbfdxghia",
+     "as_printed": "Shrutika Poyrekar"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:017",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Explanation-Based Approximate Weighted Model Counting for Probabilistic Logics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joris-renkens-dblpbbixdgde",
+     "as_printed": "Joris Renkens"
+    },
+    {
+     "id": "name:angelika-kimmig-dblpbhxdiib",
+     "as_printed": "Angelika Kimmig"
+    },
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    },
+    {
+     "id": "name:luc-de-raedt-dblprxlucderaedt",
+     "as_printed": "Luc De Raedt"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:018",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "A Proposal for Statistical Outlier Detection in Relational Structures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fatemeh-riahi-dblpjgxdjje",
+     "as_printed": "Fatemeh Riahi"
+    },
+    {
+     "id": "name:oliver-schulte-dblpsxoliverschulte",
+     "as_printed": "Oliver Schulte"
+    },
+    {
+     "id": "name:qing-li-dblpbibxcgij",
+     "as_printed": "Qing Li"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:019",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "WOLFE: Strength Reduction and Approximate Programming for Probabilistic Programming",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sebastian-riedel-dblpbixddeiyb",
+     "as_printed": "Sebastian Riedel"
+    },
+    {
+     "id": "name:sameer-singh-dblpbdxdfgiyb",
+     "as_printed": "Sameer Singh"
+    },
+    {
+     "id": "name:vivek-srikumar-dblpdhxee",
+     "as_printed": "Vivek Srikumar"
+    },
+    {
+     "id": "name:tim-rocktaschel-dblpedxbbfdh",
+     "as_printed": "Tim Rocktäschel"
+    },
+    {
+     "id": "name:larysa-visengeriyeva-dblpbchxacfg",
+     "as_printed": "Larysa Visengeriyeva"
+    },
+    {
+     "id": "name:jan-noessner-dblphgxibhg",
+     "as_printed": "Jan Noessner"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:020",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Hierarchical Reasoning with Probabilistic Programming",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brian-e-ruttenberg-dblpicxbafea",
+     "as_printed": "Brian E. Ruttenberg"
+    },
+    {
+     "id": "name:matthew-p-wilkins-dblpbfdxghfe",
+     "as_printed": "Matthew P. Wilkins"
+    },
+    {
+     "id": "name:avi-pfeffer-dblppxavipfeffer",
+     "as_printed": "Avi Pfeffer"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:021",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Scalable Learning for Structure in Markov Logic Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhengya-sun-dblpgcxhbid",
+     "as_printed": "Zhengya Sun"
+    },
+    {
+     "id": "name:zhuoyu-wei-dblpbfdxghga",
+     "as_printed": "Zhuoyu Wei"
+    },
+    {
+     "id": "name:jue-wang-dblpgjxdjdye",
+     "as_printed": "Jue Wang"
+    },
+    {
+     "id": "name:hongwei-hao-dblpbcxejeh",
+     "as_printed": "Hongwei Hao"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:022",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Evidence-Based Clustering for Scalable Inference in Markov Logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:deepak-venugopal-dblpbgxcdcb",
+     "as_printed": "Deepak Venugopal"
+    },
+    {
+     "id": "name:vibhav-gogate-dblpbexeccj",
+     "as_printed": "Vibhav Gogate"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:023",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Solving Distributed Constraint Optimization Problems Using Ranks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mihaela-verman-dblpbdexggbc",
+     "as_printed": "Mihaela Verman"
+    },
+    {
+     "id": "name:philip-stutz-dblpfdxiidi",
+     "as_printed": "Philip Stutz"
+    },
+    {
+     "id": "name:abraham-bernstein-dblpbxabrahambernstein",
+     "as_printed": "Abraham Bernstein"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:024",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "Efficient Probabilistic Inference for Dynamic Relational Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jonas-vlasselaer-dblpbfaxfjac",
+     "as_printed": "Jonas Vlasselaer"
+    },
+    {
+     "id": "name:wannes-meert-dblpicxdde",
+     "as_printed": "Wannes Meert"
+    },
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck"
+    },
+    {
+     "id": "name:luc-de-raedt-dblprxlucderaedt",
+     "as_printed": "Luc De Raedt"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:025",
+   "edition": 3,
+   "year": 2014,
+   "kind": "paper",
+   "title": "ProPPR: Efficient First-Order Probabilistic Logic Programming for Structure Discovery, Parameter Learning, and Scalable Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:william-yang-wang-dblpaixjcic",
+     "as_printed": "William Yang Wang"
+    },
+    {
+     "id": "name:kathryn-mazaitis-dblpbdaxdhdd",
+     "as_printed": "Kathryn Mazaitis"
+    },
+    {
+     "id": "name:william-w-cohen-dblpcxwwcohen",
+     "as_printed": "William W. Cohen"
+    }
+   ]
+  },
+  {
+   "id": "starai2014:026",
+   "edition": 3,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "starai2014:027",
+   "edition": 3,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:guy-van-den-broeck-dblpjgxhfcb",
+     "as_printed": "Guy Van den Broeck",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kristian-kersting-dblpeaxdhjd",
+     "as_printed": "Kristian Kersting",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sriraam-natarajan-dblpbjxbadi",
+     "as_printed": "Sriraam Natarajan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-poole-dblppxdavidpoole",
+     "as_printed": "David Poole",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

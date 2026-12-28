@@ -1,0 +1,551 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "hiai",
+  "short": "HIAI",
+  "name": "AAAI Workshop on Expanding the Boundaries of Health Informatics Using AI",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/hiai/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "July 14-18, 2013",
+   "place": "Bellevue, WA, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2511",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2016,
+   "dates": "February 12-17, 2016",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://aaai.org/papers/aaaiw-ws0173-16-12585/",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hongyan-li-dblpgcxfjajyc",
+   "name": "Hongyan Li",
+   "aliases": [],
+   "dblp": [
+    "62/5909-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shenda-hong-dblpbegxicgc",
+   "name": "Shenda Hong",
+   "aliases": [],
+   "dblp": [
+    "146/8262"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhen-qiu-dblpbfxchh",
+   "name": "Zhen Qiu",
+   "aliases": [],
+   "dblp": [
+    "15/277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aftab-hasan-dblpbgaxfjic",
+   "name": "Aftab Hasan",
+   "aliases": [],
+   "dblp": [
+    "160/5982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amulya-yadav-dblpbcbxdfbb",
+   "name": "Amulya Yadav",
+   "aliases": [],
+   "dblp": [
+    "121/3511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankur-teredesai-dblptxankurteredesai",
+   "name": "Ankur Teredesai",
+   "aliases": [],
+   "dblp": [
+    "t/AnkurTeredesai"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aravind-s-lakshminarayanan-dblpbhaxfgeb",
+   "name": "Aravind S. Lakshminarayanan",
+   "aliases": [],
+   "dblp": [
+    "170/5641"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cem-tekin-dblpjixhgfj",
+   "name": "Cem Tekin",
+   "aliases": [],
+   "dblp": [
+    "98/7659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:feifei-li-dblpbbxhhfcyd",
+   "name": "Feifei Li",
+   "aliases": [],
+   "dblp": [
+    "11/7752-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:garima-khulbe-dblpbiexegda",
+   "name": "Garima Khulbe",
+   "aliases": [],
+   "dblp": [
+    "184/4630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinbo-zhang-dblpdgxibbj",
+   "name": "Jinbo Zhang",
+   "aliases": [],
+   "dblp": [
+    "36/8119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jinsung-yoon-dblpbhdxfeaj",
+   "name": "Jinsung Yoon",
+   "aliases": [],
+   "dblp": [
+    "173/5409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leandro-soriano-marcolino-dblpdfxbbcg",
+   "name": "Leandro Soriano Marcolino",
+   "aliases": [],
+   "dblp": [
+    "35/1126"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martine-de-cock-dblphjxecej",
+   "name": "Martine De Cock",
+   "aliases": [],
+   "dblp": [
+    "79/4249"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mihaela-van-der-schaar-dblpsxmihaelavanderschaar",
+   "name": "Mihaela van der Schaar",
+   "aliases": [],
+   "dblp": [
+    "s/MihaelavanderSchaar"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:milind-tambe-dblpghxcggh",
+   "name": "Milind Tambe",
+   "aliases": [],
+   "dblp": [
+    "67/2667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:padmashree-ravindra-dblpddxhfcc",
+   "name": "Padmashree Ravindra",
+   "aliases": [],
+   "dblp": [
+    "33/7522"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:senjuti-basu-roy-dblpjhxddab",
+   "name": "Senjuti Basu Roy",
+   "aliases": [],
+   "dblp": [
+    "97/3301"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shanu-sushmita-dblpgexdbgh",
+   "name": "Shanu Sushmita",
+   "aliases": [],
+   "dblp": [
+    "64/3167"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stacey-newman-dblpbgaxgacd",
+   "name": "Stacey Newman",
+   "aliases": [],
+   "dblp": [
+    "160/6023"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-michalowski-dblpiaxdgfa",
+   "name": "Martin Michalowski",
+   "aliases": [],
+   "dblp": [
+    "80/3650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:szymon-wilk-dblphhxedaf",
+   "name": "Szymon Wilk",
+   "aliases": [],
+   "dblp": [
+    "77/4305"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dympna-o-sullivan-dblpfgxfjhb",
+   "name": "Dympna O'Sullivan",
+   "aliases": [],
+   "dblp": [
+    "56/5971"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jay-m-tenenbaum-dblpibxghd",
+   "name": "Jay M. Tenenbaum",
+   "aliases": [],
+   "dblp": [
+    "81/673"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wojtek-michalowski-dblpbexebee",
+   "name": "Wojtek Michalowski",
+   "aliases": [],
+   "dblp": [
+    "14/4144"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "hiai2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hiai2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-michalowski-dblpiaxdgfa",
+     "as_printed": "Martin Michalowski",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wojtek-michalowski-dblpbexebee",
+     "as_printed": "Wojtek Michalowski",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dympna-o-sullivan-dblpfgxfjhb",
+     "as_printed": "Dympna O'Sullivan",
+     "role": "organizer"
+    },
+    {
+     "id": "name:szymon-wilk-dblphhxedaf",
+     "as_printed": "Szymon Wilk",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hiai2016:000",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Combining Multiple Concurrent Physiological Streams to Assessing Patients Condition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shenda-hong-dblpbegxicgc",
+     "as_printed": "Shenda Hong"
+    },
+    {
+     "id": "name:zhen-qiu-dblpbfxchh",
+     "as_printed": "Zhen Qiu"
+    },
+    {
+     "id": "name:jinbo-zhang-dblpdgxibbj",
+     "as_printed": "Jinbo Zhang"
+    },
+    {
+     "id": "name:hongyan-li-dblpgcxfjajyc",
+     "as_printed": "Hongyan Li"
+    }
+   ]
+  },
+  {
+   "id": "hiai2016:001",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Simultaneous Influencing and Mapping for Health Interventions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leandro-soriano-marcolino-dblpdfxbbcg",
+     "as_printed": "Leandro Soriano Marcolino"
+    },
+    {
+     "id": "name:aravind-s-lakshminarayanan-dblpbhaxfgeb",
+     "as_printed": "Aravind S. Lakshminarayanan"
+    },
+    {
+     "id": "name:amulya-yadav-dblpbcbxdfbb",
+     "as_printed": "Amulya Yadav"
+    },
+    {
+     "id": "name:milind-tambe-dblpghxcggh",
+     "as_printed": "Milind Tambe"
+    }
+   ]
+  },
+  {
+   "id": "hiai2016:002",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "A Novel Method for Mining Semantics from Patterns over ECG Data",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhen-qiu-dblpbfxchh",
+     "as_printed": "Zhen Qiu"
+    },
+    {
+     "id": "name:feifei-li-dblpbbxhhfcyd",
+     "as_printed": "Feifei Li"
+    },
+    {
+     "id": "name:shenda-hong-dblpbegxicgc",
+     "as_printed": "Shenda Hong"
+    },
+    {
+     "id": "name:hongyan-li-dblpgcxfjajyc",
+     "as_printed": "Hongyan Li"
+    }
+   ]
+  },
+  {
+   "id": "hiai2016:003",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Predicting 30-Day Risk and Cost of \"All-Cause\" Hospital Readmissions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shanu-sushmita-dblpgexdbgh",
+     "as_printed": "Shanu Sushmita"
+    },
+    {
+     "id": "name:garima-khulbe-dblpbiexegda",
+     "as_printed": "Garima Khulbe"
+    },
+    {
+     "id": "name:aftab-hasan-dblpbgaxfjic",
+     "as_printed": "Aftab Hasan"
+    },
+    {
+     "id": "name:stacey-newman-dblpbgaxgacd",
+     "as_printed": "Stacey Newman"
+    },
+    {
+     "id": "name:padmashree-ravindra-dblpddxhfcc",
+     "as_printed": "Padmashree Ravindra"
+    },
+    {
+     "id": "name:senjuti-basu-roy-dblpjhxddab",
+     "as_printed": "Senjuti Basu Roy"
+    },
+    {
+     "id": "name:martine-de-cock-dblphjxecej",
+     "as_printed": "Martine De Cock"
+    },
+    {
+     "id": "name:ankur-teredesai-dblptxankurteredesai",
+     "as_printed": "Ankur Teredesai"
+    }
+   ]
+  },
+  {
+   "id": "hiai2016:004",
+   "edition": 2,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Adaptive Ensemble Learning with Confidence Bounds for Personalized Diagnosis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:cem-tekin-dblpjixhgfj",
+     "as_printed": "Cem Tekin"
+    },
+    {
+     "id": "name:jinsung-yoon-dblpbhdxfeaj",
+     "as_printed": "Jinsung Yoon"
+    },
+    {
+     "id": "name:mihaela-van-der-schaar-dblpsxmihaelavanderschaar",
+     "as_printed": "Mihaela van der Schaar"
+    }
+   ]
+  },
+  {
+   "id": "hiai2016:005",
+   "edition": 2,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hiai2016:006",
+   "edition": 2,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-michalowski-dblpiaxdgfa",
+     "as_printed": "Martin Michalowski",
+     "role": "organizer"
+    },
+    {
+     "id": "name:szymon-wilk-dblphhxedaf",
+     "as_printed": "Szymon Wilk",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jay-m-tenenbaum-dblpibxghd",
+     "as_printed": "Jay M. Tenenbaum",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

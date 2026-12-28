@@ -1,0 +1,1018 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "poker",
+  "short": "Computer Poker",
+  "name": "AAAI Workshop on Computer Poker and Imperfect Information Games",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/poker/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2013,
+   "dates": "July 14-18, 2013",
+   "place": "Bellevue, WA, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2511",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2014,
+   "dates": "July 27-31, 2014",
+   "place": "Québec City, Canada",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 3,
+   "year": 2015,
+   "dates": "January 25-30, 2015",
+   "place": "Austin, TX, USA",
+   "web": "http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10201",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 4,
+   "year": 2016,
+   "dates": "February 12-17, 2016",
+   "place": "Phoenix, AZ, USA",
+   "web": "https://aaai.org/papers/aaaiw-ws0231-16-12647/",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 5,
+   "year": 2017,
+   "dates": "February 4-9, 2017",
+   "place": "San Francisco, CA, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 6,
+   "year": 2018,
+   "dates": "February 2-7, 2018",
+   "place": "New Orleans, LA, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sam-ganzfried-dblpaaxhee",
+   "name": "Sam Ganzfried",
+   "aliases": [],
+   "dblp": [
+    "00/744"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-andrew-bagnell-dblpgfxcacb",
+   "name": "James Andrew Bagnell",
+   "aliases": [],
+   "dblp": [
+    "65/2021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kevin-waugh-dblpjgxeahe",
+   "name": "Kevin Waugh",
+   "aliases": [],
+   "dblp": [
+    "96/4074"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-bowling-dblphbxfbgb",
+   "name": "Michael Bowling",
+   "aliases": [],
+   "dblp": [
+    "71/5161"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tuomas-sandholm-dblpsxtuomassandholm",
+   "name": "Tuomas Sandholm",
+   "aliases": [],
+   "dblp": [
+    "s/TuomasSandholm"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-thielscher-dblptxmichaelthielscher",
+   "name": "Michael Thielscher",
+   "aliases": [],
+   "dblp": [
+    "t/MichaelThielscher"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noam-brown-dblpbejxbdcj",
+   "name": "Noam Brown",
+   "aliases": [],
+   "dblp": [
+    "149/1329"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thanh-hong-nguyen-dblpbbhxejdf",
+   "name": "Thanh Hong Nguyen",
+   "aliases": [
+    "Thanh Nguyen"
+   ],
+   "dblp": [
+    "117/4935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aggrey-rwetsiba-dblpbhaxfgdc",
+   "name": "Aggrey Rwetsiba",
+   "aliases": [],
+   "dblp": [
+    "170/5632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-j-plumptre-dblpbhaxffhg",
+   "name": "Andrew J. Plumptre",
+   "aliases": [],
+   "dblp": [
+    "170/5576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arunesh-sinha-dblpcgxjaij",
+   "name": "Arunesh Sinha",
+   "aliases": [],
+   "dblp": [
+    "26/9089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chun-yen-ho-dblpbigxgfjf",
+   "name": "Chun-Yen Ho",
+   "aliases": [],
+   "dblp": [
+    "186/6595"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:colin-m-beale-dblpigxigdi",
+   "name": "Colin M. Beale",
+   "aliases": [],
+   "dblp": [
+    "86/8638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:csaba-szepesvari-dblpgcxfgh",
+   "name": "Csaba Szepesvári",
+   "aliases": [],
+   "dblp": [
+    "62/567"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deon-nicholas-dblpbgcxfaej",
+   "name": "Deon Nicholas",
+   "aliases": [],
+   "dblp": [
+    "162/5049"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dustin-morrill-dblpbfexggib",
+   "name": "Dustin Morrill",
+   "aliases": [],
+   "dblp": [
+    "154/6681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-griffin-jackson-dblpbiexcebj",
+   "name": "Eric Griffin Jackson",
+   "aliases": [],
+   "dblp": [
+    "184/2419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-wisser-dblpiaxiihf",
+   "name": "Florian Wisser",
+   "aliases": [],
+   "dblp": [
+    "80/8875"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fred-wanyama-dblpbhaxffjb",
+   "name": "Fred Wanyama",
+   "aliases": [],
+   "dblp": [
+    "170/5591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hirotaka-osawa-dblpgjxfaj",
+   "name": "Hirotaka Osawa",
+   "aliases": [],
+   "dblp": [
+    "69/509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hsuan-tien-lin-dblpbaxdhbi",
+   "name": "Hsuan-Tien Lin",
+   "aliases": [],
+   "dblp": [
+    "10/3718"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jon-parker-dblpiixchdc",
+   "name": "Jon Parker",
+   "aliases": [],
+   "dblp": [
+    "88/2732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucas-joppa-dblpbgaxbahj",
+   "name": "Lucas Joppa",
+   "aliases": [],
+   "dblp": [
+    "160/1079"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:margaret-driciru-dblpbhaxfghe",
+   "name": "Margaret Driciru",
+   "aliases": [],
+   "dblp": [
+    "170/5674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-schmid-dblpjgxdgfeyd",
+   "name": "Martin Schmid",
+   "aliases": [],
+   "dblp": [
+    "96/3654-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matej-moravcik-dblpbejxbchg",
+   "name": "Matej Moravcik",
+   "aliases": [],
+   "dblp": [
+    "149/1276"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-john-schofield-dblpbbhxeigb",
+   "name": "Michael John Schofield",
+   "aliases": [],
+   "dblp": [
+    "117/4861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:milan-hladik-dblpihxfefb",
+   "name": "Milan Hladík",
+   "aliases": [],
+   "dblp": [
+    "87/5451"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:milind-tambe-dblpghxcggh",
+   "name": "Milind Tambe",
+   "aliases": [],
+   "dblp": [
+    "67/2667"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nolan-bard-dblpicxcfed",
+   "name": "Nolan Bard",
+   "aliases": [],
+   "dblp": [
+    "82/2543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rob-critchlow-dblpbiaxbeci",
+   "name": "Rob Critchlow",
+   "aliases": [],
+   "dblp": [
+    "180/1428"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shahrzad-gholami-dblpbiaxbebg",
+   "name": "Shahrzad Gholami",
+   "aliases": [],
+   "dblp": [
+    "180/1416"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-j-gaukrodger-dblpbhixighj",
+   "name": "Stephen J. Gaukrodger",
+   "aliases": [],
+   "dblp": [
+    "178/8679"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viliam-lisy-dblphgxfbba",
+   "name": "Viliam Lisý",
+   "aliases": [],
+   "dblp": [
+    "76/5110"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christopher-archibald-dblpecxhbbi",
+   "name": "Christopher Archibald",
+   "aliases": [],
+   "dblp": [
+    "42/7118"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eric-jackson-dblpbfxedii",
+   "name": "Eric Jackson",
+   "aliases": [],
+   "dblp": [
+    "15/4388"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haifeng-xu",
+   "name": "Haifeng Xu",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marc-lanctot-dblpgexbaaje",
+   "name": "Marc Lanctot",
+   "aliases": [],
+   "dblp": [
+    "64/10094"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-johanson-dblpdajxgagb",
+   "name": "Michael Johanson",
+   "aliases": [],
+   "dblp": [
+    "309/6061"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thanh-nguyen-dblpahxgghe",
+   "name": "Thanh Nguyen",
+   "aliases": [],
+   "dblp": [
+    "07/6674"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "poker2013:000",
+   "edition": 1,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "poker2013:001",
+   "edition": 1,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:christopher-archibald-dblpecxhbbi",
+     "as_printed": "Christopher Archibald",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-johanson-dblpdajxgagb",
+     "as_printed": "Michael Johanson",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "poker2014:000",
+   "edition": 2,
+   "year": 2014,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "poker2014:001",
+   "edition": 2,
+   "year": 2014,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sam-ganzfried-dblpaaxhee",
+     "as_printed": "Sam Ganzfried",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eric-jackson-dblpbfxedii",
+     "as_printed": "Eric Jackson",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:000",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Decision-Theoretic Clustering of Strategies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nolan-bard-dblpicxcfed",
+     "as_printed": "Nolan Bard"
+    },
+    {
+     "id": "name:deon-nicholas-dblpbgcxfaej",
+     "as_printed": "Deon Nicholas"
+    },
+    {
+     "id": "name:csaba-szepesvari-dblpgcxfgh",
+     "as_printed": "Csaba Szepesvári"
+    },
+    {
+     "id": "name:michael-bowling-dblphbxfbgb",
+     "as_printed": "Michael Bowling"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:001",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Hierarchical Abstraction, Distributed Equilibrium Computation, and Post-Processing, with Application to a Champion No-Limit Texas Hold'em Agent",
+   "session": "",
+   "people": [
+    {
+     "id": "name:noam-brown-dblpbejxbdcj",
+     "as_printed": "Noam Brown"
+    },
+    {
+     "id": "name:sam-ganzfried-dblpaaxhee",
+     "as_printed": "Sam Ganzfried"
+    },
+    {
+     "id": "name:tuomas-sandholm-dblpsxtuomassandholm",
+     "as_printed": "Tuomas Sandholm"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:002",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Endgame Solving in Large Imperfect-Information Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sam-ganzfried-dblpaaxhee",
+     "as_printed": "Sam Ganzfried"
+    },
+    {
+     "id": "name:tuomas-sandholm-dblpsxtuomassandholm",
+     "as_printed": "Tuomas Sandholm"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:003",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Contract Bridge Bidding by Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chun-yen-ho-dblpbigxgfjf",
+     "as_printed": "Chun-Yen Ho"
+    },
+    {
+     "id": "name:hsuan-tien-lin-dblpbaxdhbi",
+     "as_printed": "Hsuan-Tien Lin"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:004",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Solving Hanabi: Estimating Hands by Opponent's Actions in Cooperative Game with Incomplete Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hirotaka-osawa-dblpgjxfaj",
+     "as_printed": "Hirotaka Osawa"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:005",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Using Linear Programming and Divide and Conquer to Solve Large Games of Imperfect Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jon-parker-dblpiixchdc",
+     "as_printed": "Jon Parker"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:006",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Automatic Public State Space Abstraction in Imperfect Information Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:martin-schmid-dblpjgxdgfeyd",
+     "as_printed": "Martin Schmid"
+    },
+    {
+     "id": "name:matej-moravcik-dblpbejxbchg",
+     "as_printed": "Matej Moravcik"
+    },
+    {
+     "id": "name:milan-hladik-dblpihxfefb",
+     "as_printed": "Milan Hladík"
+    },
+    {
+     "id": "name:stephen-j-gaukrodger-dblpbhixighj",
+     "as_printed": "Stephen J. Gaukrodger"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:007",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "A Unified View of Large-Scale Zero-Sum Equilibrium Computation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-waugh-dblpjgxeahe",
+     "as_printed": "Kevin Waugh"
+    },
+    {
+     "id": "name:james-andrew-bagnell-dblpgfxcacb",
+     "as_printed": "James Andrew Bagnell"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:008",
+   "edition": 3,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Solving Games with Functional Regret Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kevin-waugh-dblpjgxeahe",
+     "as_printed": "Kevin Waugh"
+    },
+    {
+     "id": "name:dustin-morrill-dblpbfexggib",
+     "as_printed": "Dustin Morrill"
+    },
+    {
+     "id": "name:james-andrew-bagnell-dblpgfxcacb",
+     "as_printed": "James Andrew Bagnell"
+    },
+    {
+     "id": "name:michael-bowling-dblphbxfbgb",
+     "as_printed": "Michael Bowling"
+    }
+   ]
+  },
+  {
+   "id": "poker2015:009",
+   "edition": 3,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "poker2015:010",
+   "edition": 3,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sam-ganzfried-dblpaaxhee",
+     "as_printed": "Sam Ganzfried",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "poker2016:000",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Compact CFR",
+   "session": "",
+   "people": [
+    {
+     "id": "name:eric-griffin-jackson-dblpbiexcebj",
+     "as_printed": "Eric Griffin Jackson"
+    }
+   ]
+  },
+  {
+   "id": "poker2016:001",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Protecting Wildlife under Imperfect Observation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thanh-hong-nguyen-dblpbbhxejdf",
+     "as_printed": "Thanh Hong Nguyen"
+    },
+    {
+     "id": "name:arunesh-sinha-dblpcgxjaij",
+     "as_printed": "Arunesh Sinha"
+    },
+    {
+     "id": "name:shahrzad-gholami-dblpbiaxbebg",
+     "as_printed": "Shahrzad Gholami"
+    },
+    {
+     "id": "name:andrew-j-plumptre-dblpbhaxffhg",
+     "as_printed": "Andrew J. Plumptre"
+    },
+    {
+     "id": "name:lucas-joppa-dblpbgaxbahj",
+     "as_printed": "Lucas Joppa"
+    },
+    {
+     "id": "name:milind-tambe-dblpghxcggh",
+     "as_printed": "Milind Tambe"
+    },
+    {
+     "id": "name:margaret-driciru-dblpbhaxfghe",
+     "as_printed": "Margaret Driciru"
+    },
+    {
+     "id": "name:fred-wanyama-dblpbhaxffjb",
+     "as_printed": "Fred Wanyama"
+    },
+    {
+     "id": "name:aggrey-rwetsiba-dblpbhaxfgdc",
+     "as_printed": "Aggrey Rwetsiba"
+    },
+    {
+     "id": "name:rob-critchlow-dblpbiaxbeci",
+     "as_printed": "Rob Critchlow"
+    },
+    {
+     "id": "name:colin-m-beale-dblpigxigdi",
+     "as_printed": "Colin M. Beale"
+    }
+   ]
+  },
+  {
+   "id": "poker2016:002",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "The Scalability of the HyperPlay Technique for Imperfect-Information Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-john-schofield-dblpbbhxeigb",
+     "as_printed": "Michael John Schofield"
+    },
+    {
+     "id": "name:michael-thielscher-dblptxmichaelthielscher",
+     "as_printed": "Michael Thielscher"
+    }
+   ]
+  },
+  {
+   "id": "poker2016:003",
+   "edition": 4,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Evaluating the Performance of Presumed Payoff Perfect Information Monte Carlo Sampling Against Optimal Strategies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:florian-wisser-dblpiaxiihf",
+     "as_printed": "Florian Wisser"
+    }
+   ]
+  },
+  {
+   "id": "poker2016:004",
+   "edition": 4,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "poker2016:005",
+   "edition": 4,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:viliam-lisy-dblphgxfbba",
+     "as_printed": "Viliam Lisý",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-thielscher-dblptxmichaelthielscher",
+     "as_printed": "Michael Thielscher",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thanh-nguyen-dblpahxgghe",
+     "as_printed": "Thanh Nguyen",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "poker2017:000",
+   "edition": 5,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "poker2017:001",
+   "edition": 5,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:viliam-lisy-dblphgxfbba",
+     "as_printed": "Viliam Lisý",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-thielscher-dblptxmichaelthielscher",
+     "as_printed": "Michael Thielscher",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thanh-hong-nguyen-dblpbbhxejdf",
+     "as_printed": "Thanh Nguyen",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "poker2018:000",
+   "edition": 6,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "poker2018:001",
+   "edition": 6,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:noam-brown-dblpbejxbdcj",
+     "as_printed": "Noam Brown",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marc-lanctot-dblpgexbaaje",
+     "as_printed": "Marc Lanctot",
+     "role": "organizer"
+    },
+    {
+     "id": "name:haifeng-xu",
+     "as_printed": "Haifeng Xu",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

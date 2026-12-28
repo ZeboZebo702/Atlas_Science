@@ -1,0 +1,766 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "smartgrid",
+  "short": "AI for Smart Grids",
+  "name": "AAAI Workshop on AI for Smart Grids and Smart Buildings",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/smartgrid/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "February 12-17, 2016",
+   "place": "Phoenix, AZ, USA",
+   "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12600",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2017,
+   "dates": "February 4-9, 2017",
+   "place": "San Francisco, CA, USA",
+   "web": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:rodney-martin-dblpacxbajai",
+   "name": "Rodney Martin",
+   "aliases": [],
+   "dblp": [
+    "02/10908"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aniruddha-basak-dblpagxifgj",
+   "name": "Aniruddha Basak",
+   "aliases": [],
+   "dblp": [
+    "06/8569"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ole-j-mengshoel-dblpfixciab",
+   "name": "Ole J. Mengshoel",
+   "aliases": [],
+   "dblp": [
+    "58/2801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-hosein-dblpbicxcbhe",
+   "name": "Stefan Hosein",
+   "aliases": [],
+   "dblp": [
+    "182/2174"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:caner-komurlu-dblpbfbxejch",
+   "name": "Caner Komurlu",
+   "aliases": [],
+   "dblp": [
+    "151/4927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charalampos-chelmis-dblphcxhgji",
+   "name": "Charalampos Chelmis",
+   "aliases": [],
+   "dblp": [
+    "72/7698"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-urieli-dblpjfxggjj",
+   "name": "Daniel Urieli",
+   "aliases": [],
+   "dblp": [
+    "95/6699"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:erwin-walraven-dblpbhfxbahh",
+   "name": "Erwin Walraven",
+   "aliases": [],
+   "dblp": [
+    "175/1077"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ferdinando-fioretto-dblpbbjxgeae",
+   "name": "Ferdinando Fioretto",
+   "aliases": [],
+   "dblp": [
+    "119/6404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henning-lange-dblpbiexcech",
+   "name": "Henning Lange",
+   "aliases": [],
+   "dblp": [
+    "184/2427"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ishwari-aghav-dblpbiexcedj",
+   "name": "Ishwari Aghav",
+   "aliases": [],
+   "dblp": [
+    "184/2439"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jayasudha-jayakumaran-dblpbiexcebf",
+   "name": "Jayasudha Jayakumaran",
+   "aliases": [],
+   "dblp": [
+    "184/2415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jennifer-mankoff-dblpiexghcb",
+   "name": "Jennifer Mankoff",
+   "aliases": [],
+   "dblp": [
+    "84/6721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:khoi-d-hoang-dblpbiaxbead",
+   "name": "Khoi D. Hoang",
+   "aliases": [],
+   "dblp": [
+    "180/1403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kirstin-early-dblpbiexcedg",
+   "name": "Kirstin Early",
+   "aliases": [],
+   "dblp": [
+    "184/2436"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:makoto-yokoo-dblpdcxcebg",
+   "name": "Makoto Yokoo",
+   "aliases": [],
+   "dblp": [
+    "32/2416"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-l-gini-dblpgxmarialgini",
+   "name": "Maria L. Gini",
+   "aliases": [],
+   "dblp": [
+    "g/MariaLGini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-berges-dblpicxiaha",
+   "name": "Mario Berges",
+   "aliases": [],
+   "dblp": [
+    "82/8070"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mario-gurrola-morga-dblpbiexceaj",
+   "name": "Mario Gurrola Morga",
+   "aliases": [],
+   "dblp": [
+    "184/2409"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mark-valovage-dblpbiexcdic",
+   "name": "Mark Valovage",
+   "aliases": [],
+   "dblp": [
+    "184/2382"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthijs-t-j-spaan-dblpchxgedb",
+   "name": "Matthijs T. J. Spaan",
+   "aliases": [],
+   "dblp": [
+    "27/6431"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mustafa-bilgic-dblpghxfaa",
+   "name": "Mustafa Bilgic",
+   "aliases": [],
+   "dblp": [
+    "67/500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-stone-dblpsxpeterstone",
+   "name": "Peter Stone",
+   "aliases": [],
+   "dblp": [
+    "s/PeterStone"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ping-hou-dblpcdxbjeg",
+   "name": "Ping Hou",
+   "aliases": [],
+   "dblp": [
+    "23/1946"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roie-zivan-dblpdixcaeb",
+   "name": "Roie Zivan",
+   "aliases": [],
+   "dblp": [
+    "38/2041"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saima-aman-dblpebxgbai",
+   "name": "Saima Aman",
+   "aliases": [],
+   "dblp": [
+    "41/6108"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-e-fienberg-dblpfxstephenefienberg",
+   "name": "Stephen E. Fienberg",
+   "aliases": [],
+   "dblp": [
+    "f/StephenEFienberg"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:viktor-k-prasanna-dblppxviktorkprasanna",
+   "name": "Viktor K. Prasanna",
+   "aliases": [],
+   "dblp": [
+    "p/ViktorKPrasanna"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-yeoh-dblpjhxecidyb",
+   "name": "William Yeoh",
+   "aliases": [],
+   "dblp": [
+    "97/4283-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrico-pontelli-dblppxenricopontelli",
+   "name": "Enrico Pontelli",
+   "aliases": [],
+   "dblp": [
+    "p/EnricoPontelli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alex-rogers-dblpdhxeiej",
+   "name": "Alex Rogers",
+   "aliases": [],
+   "dblp": [
+    "37/4849"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:long-tran-thanh-dblpegxiddd",
+   "name": "Long Tran-Thanh",
+   "aliases": [],
+   "dblp": [
+    "46/8333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:son-cao-tran-dblpcjixhgig",
+   "name": "Son Cao Tran",
+   "aliases": [],
+   "dblp": [
+    "298/7686"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sylvie-thiebaux-dblpgexdbac",
+   "name": "Sylvie Thiébaux",
+   "aliases": [],
+   "dblp": [
+    "64/3102"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tran-cao-son-dblpsxtrancaoson",
+   "name": "Tran Cao Son",
+   "aliases": [],
+   "dblp": [
+    "s/TranCaoSon"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "smartgrid2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Learning to REDUCE: A Reduced Electricity Consumption Prediction Ensemble",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saima-aman-dblpebxgbai",
+     "as_printed": "Saima Aman"
+    },
+    {
+     "id": "name:charalampos-chelmis-dblphcxhgji",
+     "as_printed": "Charalampos Chelmis"
+    },
+    {
+     "id": "name:viktor-k-prasanna-dblppxviktorkprasanna",
+     "as_printed": "Viktor K. Prasanna"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Scalable Causal Learning for Predicting Adverse Events in Smart Buildings",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aniruddha-basak-dblpagxifgj",
+     "as_printed": "Aniruddha Basak"
+    },
+    {
+     "id": "name:ole-j-mengshoel-dblpfixciab",
+     "as_printed": "Ole J. Mengshoel"
+    },
+    {
+     "id": "name:stefan-hosein-dblpbicxcbhe",
+     "as_printed": "Stefan Hosein"
+    },
+    {
+     "id": "name:rodney-martin-dblpacxbajai",
+     "as_printed": "Rodney Martin"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Identifying Contributing Factors of Occupant Thermal Discomfort in a Smart Building",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aniruddha-basak-dblpagxifgj",
+     "as_printed": "Aniruddha Basak"
+    },
+    {
+     "id": "name:ole-j-mengshoel-dblpfixciab",
+     "as_printed": "Ole J. Mengshoel"
+    },
+    {
+     "id": "name:stefan-hosein-dblpbicxcbhe",
+     "as_printed": "Stefan Hosein"
+    },
+    {
+     "id": "name:rodney-martin-dblpacxbajai",
+     "as_printed": "Rodney Martin"
+    },
+    {
+     "id": "name:jayasudha-jayakumaran-dblpbiexcebf",
+     "as_printed": "Jayasudha Jayakumaran"
+    },
+    {
+     "id": "name:mario-gurrola-morga-dblpbiexceaj",
+     "as_printed": "Mario Gurrola Morga"
+    },
+    {
+     "id": "name:ishwari-aghav-dblpbiexcedj",
+     "as_printed": "Ishwari Aghav"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Cost-Effective Feature Selection and Ordering for Personalized Energy Estimates",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kirstin-early-dblpbiexcedg",
+     "as_printed": "Kirstin Early"
+    },
+    {
+     "id": "name:stephen-e-fienberg-dblpfxstephenefienberg",
+     "as_printed": "Stephen E. Fienberg"
+    },
+    {
+     "id": "name:jennifer-mankoff-dblpiexghcb",
+     "as_printed": "Jennifer Mankoff"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Proactive Dynamic DCOPs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:khoi-d-hoang-dblpbiaxbead",
+     "as_printed": "Khoi D. Hoang"
+    },
+    {
+     "id": "name:ferdinando-fioretto-dblpbbjxgeae",
+     "as_printed": "Ferdinando Fioretto"
+    },
+    {
+     "id": "name:ping-hou-dblpcdxbjeg",
+     "as_printed": "Ping Hou"
+    },
+    {
+     "id": "name:makoto-yokoo-dblpdcxcebg",
+     "as_printed": "Makoto Yokoo"
+    },
+    {
+     "id": "name:william-yeoh-dblpjhxecidyb",
+     "as_printed": "William Yeoh"
+    },
+    {
+     "id": "name:roie-zivan-dblpdixcaeb",
+     "as_printed": "Roie Zivan"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Active Inference and Dynamic Gaussian Bayesian Networks for Battery Optimization in Wireless Sensor Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:caner-komurlu-dblpbfbxejch",
+     "as_printed": "Caner Komurlu"
+    },
+    {
+     "id": "name:mustafa-bilgic-dblpghxfaa",
+     "as_printed": "Mustafa Bilgic"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Efficient Inference in Dual-Emission FHMM for Energy Disaggregation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:henning-lange-dblpbiexcech",
+     "as_printed": "Henning Lange"
+    },
+    {
+     "id": "name:mario-berges-dblpicxiaha",
+     "as_printed": "Mario Berges"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "An MDP-Based Winning Approach to Autonomous Power Trading: Formalization and Empirical Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-urieli-dblpjfxggjj",
+     "as_printed": "Daniel Urieli"
+    },
+    {
+     "id": "name:peter-stone-dblpsxpeterstone",
+     "as_printed": "Peter Stone"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automatic Label Correction and Appliance Prioritization in Single Household Electricity Disaggregation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mark-valovage-dblpbiexcdic",
+     "as_printed": "Mark Valovage"
+    },
+    {
+     "id": "name:maria-l-gini-dblpgxmarialgini",
+     "as_printed": "Maria L. Gini"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Planning under Uncertainty for Aggregated Electric Vehicle Charging Using Markov Decision Processes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:erwin-walraven-dblpbhfxbahh",
+     "as_printed": "Erwin Walraven"
+    },
+    {
+     "id": "name:matthijs-t-j-spaan-dblpchxgedb",
+     "as_printed": "Matthijs T. J. Spaan"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "smartgrid2016:011",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:enrico-pontelli-dblppxenricopontelli",
+     "as_printed": "Enrico Pontelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-rogers-dblpdhxeiej",
+     "as_printed": "Alex Rogers",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sylvie-thiebaux-dblpgexdbac",
+     "as_printed": "Sylvie Thiébaux",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tran-cao-son-dblpsxtrancaoson",
+     "as_printed": "Tran Cao Son",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "smartgrid2017:000",
+   "edition": 2,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "smartgrid2017:001",
+   "edition": 2,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rodney-martin-dblpacxbajai",
+     "as_printed": "Rodney Martin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:enrico-pontelli-dblppxenricopontelli",
+     "as_printed": "Enrico Pontelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:son-cao-tran-dblpcjixhgig",
+     "as_printed": "Son Cao Tran",
+     "role": "organizer"
+    },
+    {
+     "id": "name:long-tran-thanh-dblpegxiddd",
+     "as_printed": "Long Tran-Thanh",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

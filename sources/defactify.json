@@ -1,0 +1,2575 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "defactify",
+  "short": "De-Factify",
+  "name": "Workshop on Multimodal Fact Checking and Hate Speech Detection",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/AAAI_atlas",
+  "site": "https://atlas-science.github.io/AAAI_atlas/defactify/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "February 22 - March 1, 2022",
+   "place": "online",
+   "web": "https://ceur-ws.org/Vol-3199",
+   "programme": true,
+   "host": "aaai"
+  },
+  {
+   "n": 2,
+   "year": 2023,
+   "dates": "February 7-14, 2023",
+   "place": "Washington, DC, USA",
+   "web": "https://ceur-ws.org/Vol-3555",
+   "programme": true,
+   "host": "aaai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:amit-p-sheth-dblpsxamitpsheth",
+   "name": "Amit P. Sheth",
+   "aliases": [],
+   "dblp": [
+    "s/AmitPSheth"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amitava-das-dblphfxfaacyb",
+   "name": "Amitava Das",
+   "aliases": [],
+   "dblp": [
+    "75/5002-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asif-ekbal-dblpbbxdfja",
+   "name": "Asif Ekbal",
+   "aliases": [],
+   "dblp": [
+    "11/3590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+   "name": "Aishwarya Naresh Reganti",
+   "aliases": [
+    "Aishwarya N. Reganti"
+   ],
+   "dblp": [
+    "194/4692"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parth-patwa-dblpcgaxjdef",
+   "name": "Parth Patwa",
+   "aliases": [],
+   "dblp": [
+    "260/9345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shreyash-mishra-dblpdcixajjg",
+   "name": "Shreyash Mishra",
+   "aliases": [],
+   "dblp": [
+    "328/0996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-suryavardan-dblpdcixahgf",
+   "name": "Suryavardan S",
+   "aliases": [
+    "S. Suryavardan"
+   ],
+   "dblp": [
+    "328/0765"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aman-chadha-dblpffxbadga",
+   "name": "Aman Chadha",
+   "aliases": [],
+   "dblp": [
+    "55/10360"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anku-rani-dblpcjexfcef",
+   "name": "Anku Rani",
+   "aliases": [],
+   "dblp": [
+    "294/5245"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manoj-chinnakotla-dblpcccxjdhj",
+   "name": "Manoj Chinnakotla",
+   "aliases": [],
+   "dblp": [
+    "222/9379"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:megha-chakraborty-dblpdecxiajd",
+   "name": "Megha Chakraborty",
+   "aliases": [],
+   "dblp": [
+    "342/8093"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:srijan-kumar-dblpbdbxjgci",
+   "name": "Srijan Kumar",
+   "aliases": [],
+   "dblp": [
+    "131/9628"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+   "name": "Tanmoy Chakraborty",
+   "aliases": [],
+   "dblp": [
+    "65/2136-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yanru-zhang-dblpjaxhacb",
+   "name": "Yanru Zhang",
+   "aliases": [],
+   "dblp": [
+    "90/7021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anil-bandhakavi-dblpbigxifaj",
+   "name": "Anil Bandhakavi",
+   "aliases": [],
+   "dblp": [
+    "186/8509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaitanya-ahuja-dblpbeixjije",
+   "name": "Chaitanya Ahuja",
+   "aliases": [],
+   "dblp": [
+    "148/9894"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-chih-peng-dblpjcxbgcd",
+   "name": "Wen-Chih Peng",
+   "aliases": [],
+   "dblp": [
+    "92/1623"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amrit-bhaskar-dblpdcixahhg",
+   "name": "Amrit Bhaskar",
+   "aliases": [],
+   "dblp": [
+    "328/0776"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-gao-dblpbibxchje",
+   "name": "Jie Gao",
+   "aliases": [],
+   "dblp": [
+    "181/2794"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nethra-gunti-dblpdagxbedd",
+   "name": "Nethra Gunti",
+   "aliases": [],
+   "dblp": [
+    "306/1433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parul-chopra-dblpcdixejbj",
+   "name": "Parul Chopra",
+   "aliases": [],
+   "dblp": [
+    "238/4919"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sathyanarayanan-ramamoorthy-dblpdagxbcjd",
+   "name": "Sathyanarayanan Ramamoorthy",
+   "aliases": [],
+   "dblp": [
+    "306/1293"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stylianos-oikonomou-dblpdajxfihe",
+   "name": "Stylianos Oikonomou",
+   "aliases": [],
+   "dblp": [
+    "309/5874"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-yao-wang-dblpcgjxjfhb",
+   "name": "Wei-Yao Wang",
+   "aliases": [],
+   "dblp": [
+    "269/9571"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-zhuang-dblpacxfbjeyc",
+   "name": "Yan Zhuang",
+   "aliases": [],
+   "dblp": [
+    "02/5194-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-dhankar-dblpcbdxaeaf",
+   "name": "Abhishek Dhankar",
+   "aliases": [],
+   "dblp": [
+    "213/0405"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adelize-van-eeden-dblpddhxcfge",
+   "name": "Adelize van Eeden",
+   "aliases": [],
+   "dblp": [
+    "337/2564"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:adrian-cosma-dblpcdcxddcg",
+   "name": "Adrian Cosma",
+   "aliases": [],
+   "dblp": [
+    "232/3326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ali-asgar-saifee-dblpdcixbaba",
+   "name": "Ali Asgar Saifee",
+   "aliases": [],
+   "dblp": [
+    "328/1010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ana-maria-bucur-dblpchhxjfde",
+   "name": "Ana-Maria Bucur",
+   "aliases": [],
+   "dblp": [
+    "277/9534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankesh-raj-dblpcdhxaccd",
+   "name": "Ankesh Raj",
+   "aliases": [],
+   "dblp": [
+    "237/0223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ankit-yadav-dblpbjbxecbi",
+   "name": "Ankit Yadav",
+   "aliases": [],
+   "dblp": [
+    "191/4218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arkaitz-zubiaga-dblpdexhdhe",
+   "name": "Arkaitz Zubiaga",
+   "aliases": [],
+   "dblp": [
+    "34/7374"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ashkan-kazemi-dblpchhxjeaa",
+   "name": "Ashkan Kazemi",
+   "aliases": [],
+   "dblp": [
+    "277/9400"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:baishan-duan-dblpdcixaaga",
+   "name": "Baishan Duan",
+   "aliases": [],
+   "dblp": [
+    "328/0060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhagyashree-gaikwad-dblpdahxiffa",
+   "name": "Bhagyashree Gaikwad",
+   "aliases": [],
+   "dblp": [
+    "307/8550"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bharath-raj-siv-dblpdcixajgh",
+   "name": "Bharath Raj Siv",
+   "aliases": [],
+   "dblp": [
+    "328/0967"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bhargav-kurma-dblpcgixbecj",
+   "name": "Bhargav Kurma",
+   "aliases": [],
+   "dblp": [
+    "268/1429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaitanya-b-s-n-v-dblpdcixafde",
+   "name": "Chaitanya B. S. N. V",
+   "aliases": [],
+   "dblp": [
+    "328/0534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chenghao-huang-dblpchgxdcai",
+   "name": "Chenghao Huang",
+   "aliases": [],
+   "dblp": [
+    "276/3208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-kiskovski-dblpdajxfjac",
+   "name": "David Kiskovski",
+   "aliases": [],
+   "dblp": [
+    "309/5902"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dorothea-kolossa-dblpeexdegd",
+   "name": "Dorothea Kolossa",
+   "aliases": [],
+   "dblp": [
+    "44/3463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:esther-sun-dblpdfjxebif",
+   "name": "Esther Sun",
+   "aliases": [],
+   "dblp": [
+    "359/4185"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fanrui-zhang-dblpdcbxideh",
+   "name": "Fanrui Zhang",
+   "aliases": [],
+   "dblp": [
+    "321/8347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:filip-trhlik-dblpddgxbhji",
+   "name": "Filip Trhlík",
+   "aliases": [],
+   "dblp": [
+    "336/1798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-bolduc-dblpcchxbbad",
+   "name": "François Bolduc",
+   "aliases": [],
+   "dblp": [
+    "227/1103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guee-sang-lee-dblpaexbabe",
+   "name": "Guee-Sang Lee",
+   "aliases": [],
+   "dblp": [
+    "04/1014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gwang-gook-lee-dblphaxficc",
+   "name": "Gwang-Gook Lee",
+   "aliases": [],
+   "dblp": [
+    "70/5822"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gyanendra-das-dblpdaaxbecb",
+   "name": "Gyanendra Das",
+   "aliases": [],
+   "dblp": [
+    "300/1421"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hai-nguyen-dblphaxbffc",
+   "name": "Hai Nguyen",
+   "aliases": [],
+   "dblp": [
+    "70/1552"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hella-franziska-hoffmann-dblpgjxjggi",
+   "name": "Hella-Franziska Hoffmann",
+   "aliases": [],
+   "dblp": [
+    "69/9668"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hong-wei-wu-dblpdeaxebhc",
+   "name": "Hong-Wei Wu",
+   "aliases": [],
+   "dblp": [
+    "340/4172"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:huabin-yang-dblpdcexbbej",
+   "name": "Huabin Yang",
+   "aliases": [],
+   "dblp": [
+    "324/1149"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hyung-jeong-yang-dblpfdxbjjh",
+   "name": "Hyung-Jeong Yang",
+   "aliases": [],
+   "dblp": [
+    "53/1997"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ioan-bogdan-iordache-dblpdafxjgjd",
+   "name": "Ioan-Bogdan Iordache",
+   "aliases": [],
+   "dblp": [
+    "305/9693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-kocon-dblpbbhxcijg",
+   "name": "Jan Kocon",
+   "aliases": [],
+   "dblp": [
+    "117/2896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jiawei-liu-dblpbcxicciyb",
+   "name": "Jiawei Liu",
+   "aliases": [],
+   "dblp": [
+    "12/8228-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jing-ma-dblpjgxgbcjyh",
+   "name": "Jing Ma",
+   "aliases": [],
+   "dblp": [
+    "96/6129-7"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joanna-baran-dblpdccxjbab",
+   "name": "Joanna Baran",
+   "aliases": [],
+   "dblp": [
+    "322/9101"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kamil-kanclerz-dblpchhxigib",
+   "name": "Kamil Kanclerz",
+   "aliases": [],
+   "dblp": [
+    "277/8681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kangshuai-guo-dblpdfbxdejd",
+   "name": "Kangshuai Guo",
+   "aliases": [],
+   "dblp": [
+    "351/3493"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kim-ngan-phan-dblpdbbxdice",
+   "name": "Kim Ngan Phan",
+   "aliases": [],
+   "dblp": [
+    "311/3824"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuang-da-wang-dblpddexagdc",
+   "name": "Kuang-Da Wang",
+   "aliases": [],
+   "dblp": [
+    "334/0632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:long-h-nguyen-dblpcehxafjd",
+   "name": "Long H. Nguyen",
+   "aliases": [],
+   "dblp": [
+    "247/0593"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manasi-patwardhan-dblpbhhxhdbf",
+   "name": "Manasi Patwardhan",
+   "aliases": [],
+   "dblp": [
+    "177/7315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matyas-bohacek-dblpdaaxhdja",
+   "name": "Matyás Bohácek",
+   "aliases": [],
+   "dblp": [
+    "300/7390"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michal-bravansky-dblpcidxfgfg",
+   "name": "Michal Bravansky",
+   "aliases": [],
+   "dblp": [
+    "283/5656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mingwei-shen-dblpehxbaaiayb",
+   "name": "Mingwei Shen",
+   "aliases": [],
+   "dblp": [
+    "47/10080-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nainesh-hulke-dblpdchxjijg",
+   "name": "Nainesh Hulke",
+   "aliases": [],
+   "dblp": [
+    "327/9896"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ngoc-duy-nguyen-dblphbxiddd",
+   "name": "Ngoc Duy Nguyen",
+   "aliases": [],
+   "dblp": [
+    "71/8333"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nhat-truong-pham-dblpcjaxjcae",
+   "name": "Nhat Truong Pham",
+   "aliases": [],
+   "dblp": [
+    "290/9204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niranjan-pedanekar-dblpbdbxjdfe",
+   "name": "Niranjan Pedanekar",
+   "aliases": [],
+   "dblp": [
+    "131/9354"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:osmar-zaiane-dblpzxosmarrzaiane",
+   "name": "Osmar Zaïane",
+   "aliases": [],
+   "dblp": [
+    "z/OsmarRZaiane"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pawan-kumar-sahu-dblpcbdxjaei",
+   "name": "Pawan Kumar Sahu",
+   "aliases": [],
+   "dblp": [
+    "213/9048"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pim-jordi-verschuuren-dblpddhxbiea",
+   "name": "Pim Jordi Verschuuren",
+   "aliases": [],
+   "dblp": [
+    "337/1840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prathyush-potluri-dblpchjxgcfe",
+   "name": "Prathyush Potluri",
+   "aliases": [],
+   "dblp": [
+    "279/6254"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qiang-zhang-dblphcxdfchyfb",
+   "name": "Qiang Zhang",
+   "aliases": [],
+   "dblp": [
+    "72/3527-51"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rada-mihalcea-dblpmxradamihalcea",
+   "name": "Rada Mihalcea",
+   "aliases": [],
+   "dblp": [
+    "m/RadaMihalcea"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ruipeng-ma-dblpdcjxjhhb",
+   "name": "Ruipeng Ma",
+   "aliases": [],
+   "dblp": [
+    "329/9771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rutvik-vijjali-dblpchjxgcad",
+   "name": "Rutvik Vijjali",
+   "aliases": [],
+   "dblp": [
+    "279/6203"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saksham-aggarwal-dblpdaaxahid",
+   "name": "Saksham Aggarwal",
+   "aliases": [],
+   "dblp": [
+    "300/0783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:scott-a-hale-dblpdcxbaiea",
+   "name": "Scott A. Hale",
+   "aliases": [],
+   "dblp": [
+    "32/10840"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shichao-luo-dblpdaexehji",
+   "name": "Shichao Luo",
+   "aliases": [],
+   "dblp": [
+    "304/4798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shirish-karande-dblpbdgxidhh",
+   "name": "Shirish Karande",
+   "aliases": [],
+   "dblp": [
+    "136/8377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shubham-chandel-dblpcgixbcge",
+   "name": "Shubham Chandel",
+   "aliases": [],
+   "dblp": [
+    "268/1264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:soo-hyung-kim-dblpbfxfhfj",
+   "name": "Soo-Hyung Kim",
+   "aliases": [],
+   "dblp": [
+    "15/5759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sushant-chatufale-dblpdcixahed",
+   "name": "Sushant Chatufale",
+   "aliases": [],
+   "dblp": [
+    "328/0743"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taneesh-gupta-dblpdcdxfgdi",
+   "name": "Taneesh Gupta",
+   "aliases": [],
+   "dblp": [
+    "323/5638"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thanh-tin-nguyen-dblpdabxhhch",
+   "name": "Thanh Tin Nguyen",
+   "aliases": [],
+   "dblp": [
+    "301/7727"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ting-yun-ou-dblpdeaxdhbj",
+   "name": "Ting-Yun Ou",
+   "aliases": [],
+   "dblp": [
+    "340/3719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tong-chen-dblpccxbfbc",
+   "name": "Tong Chen",
+   "aliases": [],
+   "dblp": [
+    "22/1512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tongyue-wang-dblpchjxjhge",
+   "name": "Tongyue Wang",
+   "aliases": [],
+   "dblp": [
+    "279/9764"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:veronica-perez-rosas-dblpfdxjgie",
+   "name": "Verónica Pérez-Rosas",
+   "aliases": [],
+   "dblp": [
+    "53/9684"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaclav-moravec-dblpcjjxjeji",
+   "name": "Václav Moravec",
+   "aliases": [],
+   "dblp": [
+    "299/9498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-bai-dblpefxggb",
+   "name": "Wei Bai",
+   "aliases": [],
+   "dblp": [
+    "45/661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wei-wei-du-dblpdcfxecje",
+   "name": "Wei-Wei Du",
+   "aliases": [],
+   "dblp": [
+    "325/4294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wentao-yu-dblpjaxedhf",
+   "name": "Wentao Yu",
+   "aliases": [],
+   "dblp": [
+    "90/4375"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xi-wang-dblpaixfhgaybe",
+   "name": "Xi Wang",
+   "aliases": [],
+   "dblp": [
+    "08/5760-14"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoyu-guo-dblpddxiejh",
+   "name": "Xiaoyu Guo",
+   "aliases": [],
+   "dblp": [
+    "33/8497"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yan-wang-dblpfjxccch",
+   "name": "Yan Wang",
+   "aliases": [],
+   "dblp": [
+    "59/2227"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yinuo-zhang-dblpjaxhecc",
+   "name": "Yinuo Zhang",
+   "aliases": [],
+   "dblp": [
+    "90/7422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yong-guk-kim-dblpaexbidb",
+   "name": "Yong-Guk Kim",
+   "aliases": [],
+   "dblp": [
+    "04/1831"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-chien-tang-dblpegxbbcba",
+   "name": "Yu-Chien Tang",
+   "aliases": [],
+   "dblp": [
+    "46/11210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuesheng-zhu-dblpdfxihfh",
+   "name": "Yuesheng Zhu",
+   "aliases": [],
+   "dblp": [
+    "35/8757"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zehua-li-dblpcbaxggjiyb",
+   "name": "Zehua Li",
+   "aliases": [],
+   "dblp": [
+    "210/6698-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zheng-wang-dblpbibxcideyee",
+   "name": "Zheng Wang",
+   "aliases": [],
+   "dblp": [
+    "181/2834-44"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenwei-gao-dblpbiixaccf",
+   "name": "Zhenwei Gao",
+   "aliases": [],
+   "dblp": [
+    "188/0225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhongjian-zhang-dblpdaexhajf",
+   "name": "Zhongjian Zhang",
+   "aliases": [],
+   "dblp": [
+    "304/7095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhulin-tao-dblpcfdxhjec",
+   "name": "Zhulin Tao",
+   "aliases": [],
+   "dblp": [
+    "253/7942"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tanmay-chakraborty-dblpcdaxbdgd",
+   "name": "Tanmay Chakraborty",
+   "aliases": [],
+   "dblp": [
+    "230/1363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "defactify2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "GPTs at Factify 2022: Prompt Aided Fact-Verification (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saksham-aggarwal-dblpdaaxahid",
+     "as_printed": "Saksham Aggarwal"
+    },
+    {
+     "id": "name:pawan-kumar-sahu-dblpcbdxjaei",
+     "as_printed": "Pawan Kumar Sahu"
+    },
+    {
+     "id": "name:taneesh-gupta-dblpdcdxfgdi",
+     "as_printed": "Taneesh Gupta"
+    },
+    {
+     "id": "name:gyanendra-das-dblpdaaxbecb",
+     "as_printed": "Gyanendra Das"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Greeny at Factify 2022: Ensemble Model with Optimized RoBERTa for Multi-Modal Fact Verification (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-bai-dblpefxggb",
+     "as_printed": "Wei Bai"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "BLUE at Memotion 2.0 2022: You have my Image, my Text and my Transformer",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ana-maria-bucur-dblpchhxjfde",
+     "as_printed": "Ana-Maria Bucur"
+    },
+    {
+     "id": "name:adrian-cosma-dblpcdcxddcg",
+     "as_printed": "Adrian Cosma"
+    },
+    {
+     "id": "name:ioan-bogdan-iordache-dblpdafxjgjd",
+     "as_printed": "Ioan-Bogdan Iordache"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "UofA-Truth at Factify 2022 : A Simple Approach to Multi-Modal Fact-Checking",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhishek-dhankar-dblpcbdxaeaf",
+     "as_printed": "Abhishek Dhankar"
+    },
+    {
+     "id": "name:osmar-zaiane-dblpzxosmarrzaiane",
+     "as_printed": "Osmar Zaïane"
+    },
+    {
+     "id": "name:francois-bolduc-dblpcchxbbad",
+     "as_printed": "François Bolduc"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "BROWALLIA at Memotion 2.0 2022 : Multimodal Memotion Analysis with Modified OGB Strategies (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:baishan-duan-dblpdcixaaga",
+     "as_printed": "Baishan Duan"
+    },
+    {
+     "id": "name:yuesheng-zhu-dblpdfxihfh",
+     "as_printed": "Yuesheng Zhu"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Can a Pretrained Language Model Make Sense with Pretrained Neural Extractors? An Application to Multimodal Classification (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bhagyashree-gaikwad-dblpdahxiffa",
+     "as_printed": "Bhagyashree Gaikwad"
+    },
+    {
+     "id": "name:bhargav-kurma-dblpcgixbecj",
+     "as_printed": "Bhargav Kurma"
+    },
+    {
+     "id": "name:manasi-patwardhan-dblpbhhxhdbf",
+     "as_printed": "Manasi Patwardhan"
+    },
+    {
+     "id": "name:shirish-karande-dblpbdgxidhh",
+     "as_printed": "Shirish Karande"
+    },
+    {
+     "id": "name:niranjan-pedanekar-dblpbdbxjdfe",
+     "as_printed": "Niranjan Pedanekar"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Logically at Factify 2022: Multimodal Fact Verfication",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jie-gao-dblpbibxchje",
+     "as_printed": "Jie Gao"
+    },
+    {
+     "id": "name:hella-franziska-hoffmann-dblpgjxjggi",
+     "as_printed": "Hella-Franziska Hoffmann"
+    },
+    {
+     "id": "name:stylianos-oikonomou-dblpdajxfihe",
+     "as_printed": "Stylianos Oikonomou"
+    },
+    {
+     "id": "name:david-kiskovski-dblpdajxfjac",
+     "as_printed": "David Kiskovski"
+    },
+    {
+     "id": "name:anil-bandhakavi-dblpbigxifaj",
+     "as_printed": "Anil Bandhakavi"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Matching Tweets with Applicable Fact-Checks Across Languages",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ashkan-kazemi-dblpchhxjeaa",
+     "as_printed": "Ashkan Kazemi"
+    },
+    {
+     "id": "name:zehua-li-dblpcbaxggjiyb",
+     "as_printed": "Zehua Li"
+    },
+    {
+     "id": "name:veronica-perez-rosas-dblpfdxjgie",
+     "as_printed": "Verónica Pérez-Rosas"
+    },
+    {
+     "id": "name:scott-a-hale-dblpdcxbaiea",
+     "as_printed": "Scott A. Hale"
+    },
+    {
+     "id": "name:rada-mihalcea-dblpmxradamihalcea",
+     "as_printed": "Rada Mihalcea"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Amazon PARS at Memotion 2.0 2022: Multi-modal Multi-task Learning for Memotion 2.0 Challenge (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gwang-gook-lee-dblphaxficc",
+     "as_printed": "Gwang-Gook Lee"
+    },
+    {
+     "id": "name:mingwei-shen-dblpehxbaaiayb",
+     "as_printed": "Mingwei Shen"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "FACTIFY: A Multi-Modal Fact Verification Dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "Suryavardan S"
+    },
+    {
+     "id": "name:amrit-bhaskar-dblpdcixahhg",
+     "as_printed": "Amrit Bhaskar"
+    },
+    {
+     "id": "name:parul-chopra-dblpcdixejbj",
+     "as_printed": "Parul Chopra"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya N. Reganti"
+    },
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+     "as_printed": "Tanmoy Chakraborty"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "HCILab at Memotion 2.0 2022: Analysis of Sentiment, Emotion and Intensity of Emotion Classes from Meme Images using Single and Multi Modalities (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:thanh-tin-nguyen-dblpdabxhhch",
+     "as_printed": "Thanh Tin Nguyen"
+    },
+    {
+     "id": "name:nhat-truong-pham-dblpcjaxjcae",
+     "as_printed": "Nhat Truong Pham"
+    },
+    {
+     "id": "name:ngoc-duy-nguyen-dblphbxiddd",
+     "as_printed": "Ngoc Duy Nguyen"
+    },
+    {
+     "id": "name:hai-nguyen-dblphaxbffc",
+     "as_printed": "Hai Nguyen"
+    },
+    {
+     "id": "name:long-h-nguyen-dblpcehxafjd",
+     "as_printed": "Long H. Nguyen"
+    },
+    {
+     "id": "name:yong-guk-kim-dblpaexbidb",
+     "as_printed": "Yong-Guk Kim"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Benchmarking Multi-Modal Entailment for Fact Verification (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "Suryavardan S"
+    },
+    {
+     "id": "name:amrit-bhaskar-dblpdcixahhg",
+     "as_printed": "Amrit Bhaskar"
+    },
+    {
+     "id": "name:parul-chopra-dblpcdixejbj",
+     "as_printed": "Parul Chopra"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya Naresh Reganti"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+     "as_printed": "Tanmoy Chakraborty"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:chaitanya-ahuja-dblpbeixjije",
+     "as_printed": "Chaitanya Ahuja"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Findings of Memotion 2: Sentiment and Emotion Analysis of Memes (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:sathyanarayanan-ramamoorthy-dblpdagxbcjd",
+     "as_printed": "Sathyanarayanan Ramamoorthy"
+    },
+    {
+     "id": "name:nethra-gunti-dblpdagxbedd",
+     "as_printed": "Nethra Gunti"
+    },
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "Suryavardan S"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya N. Reganti"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+     "as_printed": "Tanmoy Chakraborty"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:chaitanya-ahuja-dblpbeixjije",
+     "as_printed": "Chaitanya Ahuja"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:013",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Little Flower at Memotion 2.0 2022 : Ensemble of Multi-Modal Model using Attention Mechanism in MEMOTION Analysis (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kim-ngan-phan-dblpdbbxdice",
+     "as_printed": "Kim Ngan Phan"
+    },
+    {
+     "id": "name:guee-sang-lee-dblpaexbabe",
+     "as_printed": "Guee-Sang Lee"
+    },
+    {
+     "id": "name:hyung-jeong-yang-dblpfdxbjjh",
+     "as_printed": "Hyung-Jeong Yang"
+    },
+    {
+     "id": "name:soo-hyung-kim-dblpbfxfhfj",
+     "as_printed": "Soo-Hyung Kim"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:014",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Tyche at Factify 2022: Fusion Networks for Multi-Modal Fact-Checking (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ankesh-raj-dblpcdhxaccd",
+     "as_printed": "Ankesh Raj"
+    },
+    {
+     "id": "name:nainesh-hulke-dblpdchxjijg",
+     "as_printed": "Nainesh Hulke"
+    },
+    {
+     "id": "name:ali-asgar-saifee-dblpdcixbaba",
+     "as_printed": "Ali Asgar Saifee"
+    },
+    {
+     "id": "name:bharath-raj-siv-dblpdcixajgh",
+     "as_printed": "Bharath Raj Siv"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:015",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Memotion 2: Dataset on Sentiment and Emotion Analysis of Memes (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sathyanarayanan-ramamoorthy-dblpdagxbcjd",
+     "as_printed": "Sathyanarayanan Ramamoorthy"
+    },
+    {
+     "id": "name:nethra-gunti-dblpdagxbedd",
+     "as_printed": "Nethra Gunti"
+    },
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "Suryavardan S"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya N. Reganti"
+    },
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:tanmoy-chakraborty-dblpgfxcbdgyc",
+     "as_printed": "Tanmoy Chakraborty"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:chaitanya-ahuja-dblpbeixjije",
+     "as_printed": "Chaitanya Ahuja"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:016",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Truthformers at Factify 2022 : Evidence aware Transformer based Model for Multimodal Fact Checking (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chaitanya-b-s-n-v-dblpdcixafde",
+     "as_printed": "Chaitanya B. S. N. V"
+    },
+    {
+     "id": "name:prathyush-potluri-dblpchjxgcfe",
+     "as_printed": "Prathyush Potluri"
+    },
+    {
+     "id": "name:rutvik-vijjali-dblpchjxgcad",
+     "as_printed": "Rutvik Vijjali"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:017",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Team Yao at Factify 2022: Utilizing Pre-trained Models and Co-attention Networks for Multi-Modal Fact Verification (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-yao-wang-dblpcgjxjfhb",
+     "as_printed": "Wei-Yao Wang"
+    },
+    {
+     "id": "name:wen-chih-peng-dblpjcxbgcd",
+     "as_printed": "Wen-Chih Peng"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:018",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "LAHM : Large Annotated Dataset for Multilingual & Multi-Domain Hate Speech Identification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ankit-yadav-dblpbjbxecbi",
+     "as_printed": "Ankit Yadav"
+    },
+    {
+     "id": "name:shubham-chandel-dblpcgixbcge",
+     "as_printed": "Shubham Chandel"
+    },
+    {
+     "id": "name:sushant-chatufale-dblpdcixahed",
+     "as_printed": "Sushant Chatufale"
+    },
+    {
+     "id": "name:anil-bandhakavi-dblpbigxifaj",
+     "as_printed": "Anil Bandhakavi"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:019",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Yet at Memotion 2.0 2022 : Hate Speech Detection Combining BiLSTM and Fully Connected Layers (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yan-zhuang-dblpacxfbjeyc",
+     "as_printed": "Yan Zhuang"
+    },
+    {
+     "id": "name:yanru-zhang-dblpjaxhacb",
+     "as_printed": "Yanru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:020",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Yet at Factify 2022 : Unimodal and Bimodal RoBERTa-based models for Fact Checking (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yan-zhuang-dblpacxfbjeyc",
+     "as_printed": "Yan Zhuang"
+    },
+    {
+     "id": "name:yanru-zhang-dblpjaxhacb",
+     "as_printed": "Yanru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "defactify2022:021",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "defactify2022:022",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tanmay-chakraborty-dblpcdaxbdgd",
+     "as_printed": "Tanmay Chakraborty",
+     "role": "organizer"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:000",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Fine-grained Czech News Article Dataset: An Interdisciplinary Approach to Trustworthiness Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matyas-bohacek-dblpdaaxhdja",
+     "as_printed": "Matyás Bohácek"
+    },
+    {
+     "id": "name:michal-bravansky-dblpcidxfgfg",
+     "as_printed": "Michal Bravansky"
+    },
+    {
+     "id": "name:filip-trhlik-dblpddgxbhji",
+     "as_printed": "Filip Trhlík"
+    },
+    {
+     "id": "name:vaclav-moravec-dblpcjjxjeji",
+     "as_printed": "Václav Moravec"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:001",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Team Triple-Check at Factify 2: Parameter-Efficient Large Foundation Models with Feature Representations for Multi-Modal Fact Verification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wei-wei-du-dblpdcfxecje",
+     "as_printed": "Wei-Wei Du"
+    },
+    {
+     "id": "name:hong-wei-wu-dblpdeaxebhc",
+     "as_printed": "Hong-Wei Wu"
+    },
+    {
+     "id": "name:wei-yao-wang-dblpcgjxjfhb",
+     "as_printed": "Wei-Yao Wang"
+    },
+    {
+     "id": "name:wen-chih-peng-dblpjcxbgcd",
+     "as_printed": "Wen-Chih Peng"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:002",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Team gzw at Factify 2: Multimodal Attention and Fusion Networks for Multi-Modal Fact Verification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhenwei-gao-dblpbiixaccf",
+     "as_printed": "Zhenwei Gao"
+    },
+    {
+     "id": "name:tong-chen-dblpccxbfbc",
+     "as_printed": "Tong Chen"
+    },
+    {
+     "id": "name:zheng-wang-dblpbibxcideyee",
+     "as_printed": "Zheng Wang"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:003",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Team coco at Factify 2: Optimizing Modality Representation and Multimodal Fusion for Multimodal Fact Verification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kangshuai-guo-dblpdfbxdejd",
+     "as_printed": "Kangshuai Guo"
+    },
+    {
+     "id": "name:shichao-luo-dblpdaexehji",
+     "as_printed": "Shichao Luo"
+    },
+    {
+     "id": "name:ruipeng-ma-dblpdcjxjhhb",
+     "as_printed": "Ruipeng Ma"
+    },
+    {
+     "id": "name:yan-wang-dblpfjxccch",
+     "as_printed": "Yan Wang"
+    },
+    {
+     "id": "name:yanru-zhang-dblpjaxhacb",
+     "as_printed": "Yanru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:004",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "NUAA-QMUL-AIIT at Memotion 3: Multi-modal Fusion with Squeeze-and-Excitation for Internet Meme Emotion Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiaoyu-guo-dblpddxiejh",
+     "as_printed": "Xiaoyu Guo"
+    },
+    {
+     "id": "name:jing-ma-dblpjgxgbcjyh",
+     "as_printed": "Jing Ma"
+    },
+    {
+     "id": "name:arkaitz-zubiaga-dblpdexhdhe",
+     "as_printed": "Arkaitz Zubiaga"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:005",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Multi-Modal Personalized Hate Speech Analysis using Differential Dataset Cartography",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-kocon-dblpbbhxcijg",
+     "as_printed": "Jan Kocon"
+    },
+    {
+     "id": "name:joanna-baran-dblpdccxjbab",
+     "as_printed": "Joanna Baran"
+    },
+    {
+     "id": "name:kamil-kanclerz-dblpchhxigib",
+     "as_printed": "Kamil Kanclerz"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:006",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Overview of Memotion 3: Sentiment and Emotion Analysis of Codemixed Hinglish Memes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "S. Suryavardan"
+    },
+    {
+     "id": "name:megha-chakraborty-dblpdecxiajd",
+     "as_printed": "Megha Chakraborty"
+    },
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:anku-rani-dblpcjexfcef",
+     "as_printed": "Anku Rani"
+    },
+    {
+     "id": "name:aman-chadha-dblpffxbadga",
+     "as_printed": "Aman Chadha"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya Naresh Reganti"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:manoj-chinnakotla-dblpcccxjdhj",
+     "as_printed": "Manoj Chinnakotla"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:srijan-kumar-dblpbdbxjgci",
+     "as_printed": "Srijan Kumar"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:007",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Memotion 3: Dataset on sentiment and emotion analysis of codemixed Hindi-English Memes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "S. Suryavardan"
+    },
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:megha-chakraborty-dblpdecxiajd",
+     "as_printed": "Megha Chakraborty"
+    },
+    {
+     "id": "name:anku-rani-dblpcjexfcef",
+     "as_printed": "Anku Rani"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya Naresh Reganti"
+    },
+    {
+     "id": "name:aman-chadha-dblpffxbadga",
+     "as_printed": "Aman Chadha"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:manoj-chinnakotla-dblpcccxjdhj",
+     "as_printed": "Manoj Chinnakotla"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:srijan-kumar-dblpbdbxjgci",
+     "as_printed": "Srijan Kumar"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:008",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Findings of factify 2: multimodal fake news detection",
+   "session": "",
+   "people": [
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "S. Suryavardan"
+    },
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:megha-chakraborty-dblpdecxiajd",
+     "as_printed": "Megha Chakraborty"
+    },
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:anku-rani-dblpcjexfcef",
+     "as_printed": "Anku Rani"
+    },
+    {
+     "id": "name:aman-chadha-dblpffxbadga",
+     "as_printed": "Aman Chadha"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya Naresh Reganti"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:manoj-chinnakotla-dblpcccxjdhj",
+     "as_printed": "Manoj Chinnakotla"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:srijan-kumar-dblpbdbxjgci",
+     "as_printed": "Srijan Kumar"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:009",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Factify 2: A multimodal fake news and satire news dataset",
+   "session": "",
+   "people": [
+    {
+     "id": "name:s-suryavardan-dblpdcixahgf",
+     "as_printed": "S. Suryavardan"
+    },
+    {
+     "id": "name:shreyash-mishra-dblpdcixajjg",
+     "as_printed": "Shreyash Mishra"
+    },
+    {
+     "id": "name:parth-patwa-dblpcgaxjdef",
+     "as_printed": "Parth Patwa"
+    },
+    {
+     "id": "name:megha-chakraborty-dblpdecxiajd",
+     "as_printed": "Megha Chakraborty"
+    },
+    {
+     "id": "name:anku-rani-dblpcjexfcef",
+     "as_printed": "Anku Rani"
+    },
+    {
+     "id": "name:aishwarya-naresh-reganti-dblpbjexegjc",
+     "as_printed": "Aishwarya Naresh Reganti"
+    },
+    {
+     "id": "name:aman-chadha-dblpffxbadga",
+     "as_printed": "Aman Chadha"
+    },
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth"
+    },
+    {
+     "id": "name:manoj-chinnakotla-dblpcccxjdhj",
+     "as_printed": "Manoj Chinnakotla"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal"
+    },
+    {
+     "id": "name:srijan-kumar-dblpbdbxjgci",
+     "as_printed": "Srijan Kumar"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:010",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "NYCU-TWO at Memotion 3: Good Foundation, Good Teacher, then you have Good Meme Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-chien-tang-dblpegxbbcba",
+     "as_printed": "Yu-Chien Tang"
+    },
+    {
+     "id": "name:kuang-da-wang-dblpddexagdc",
+     "as_printed": "Kuang-Da Wang"
+    },
+    {
+     "id": "name:ting-yun-ou-dblpdeaxdhbj",
+     "as_printed": "Ting-Yun Ou"
+    },
+    {
+     "id": "name:wen-chih-peng-dblpjcxbgcd",
+     "as_printed": "Wen-Chih Peng"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:011",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Logically at Factify 2: A Multi-Modal Fact Checking System Based on Evidence Retrieval techniques and Transformer Encoder Architecture",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pim-jordi-verschuuren-dblpddhxbiea",
+     "as_printed": "Pim Jordi Verschuuren"
+    },
+    {
+     "id": "name:jie-gao-dblpbibxchje",
+     "as_printed": "Jie Gao"
+    },
+    {
+     "id": "name:adelize-van-eeden-dblpddhxcfge",
+     "as_printed": "Adelize van Eeden"
+    },
+    {
+     "id": "name:stylianos-oikonomou-dblpdajxfihe",
+     "as_printed": "Stylianos Oikonomou"
+    },
+    {
+     "id": "name:anil-bandhakavi-dblpbigxifaj",
+     "as_printed": "Anil Bandhakavi"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:012",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "wentaorub at Memotion 3: Ensemble learning for Multi-modal MEME classification (short paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wentao-yu-dblpjaxedhf",
+     "as_printed": "Wentao Yu"
+    },
+    {
+     "id": "name:dorothea-kolossa-dblpeexdegd",
+     "as_printed": "Dorothea Kolossa"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:013",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "INO at Factify 2: Structure Coherence based Multi-Modal Fact Verification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yinuo-zhang-dblpjaxhecc",
+     "as_printed": "Yinuo Zhang"
+    },
+    {
+     "id": "name:zhulin-tao-dblpcfdxhjec",
+     "as_printed": "Zhulin Tao"
+    },
+    {
+     "id": "name:xi-wang-dblpaixfhgaybe",
+     "as_printed": "Xi Wang"
+    },
+    {
+     "id": "name:tongyue-wang-dblpchjxjhge",
+     "as_printed": "Tongyue Wang"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:014",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Team Noir at Factify 2: Multimodal Fake News Detection with Pre-trained CLIP and Fusion Network",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhongjian-zhang-dblpdaexhajf",
+     "as_printed": "Zhongjian Zhang"
+    },
+    {
+     "id": "name:huabin-yang-dblpdcexbbej",
+     "as_printed": "Huabin Yang"
+    },
+    {
+     "id": "name:chenghao-huang-dblpchgxdcai",
+     "as_printed": "Chenghao Huang"
+    },
+    {
+     "id": "name:yanru-zhang-dblpjaxhacb",
+     "as_printed": "Yanru Zhang"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:015",
+   "edition": 2,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Team Zhang at Factify 2: Unimodal Feature-enhanced and Cross-modal Correlation learning for Multi-Modal Fact Verification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:fanrui-zhang-dblpdcbxideh",
+     "as_printed": "Fanrui Zhang"
+    },
+    {
+     "id": "name:qiang-zhang-dblphcxdfchyfb",
+     "as_printed": "Qiang Zhang"
+    },
+    {
+     "id": "name:jiawei-liu-dblpbcxicciyb",
+     "as_printed": "Jiawei Liu"
+    },
+    {
+     "id": "name:esther-sun-dblpdfjxebif",
+     "as_printed": "Esther Sun"
+    }
+   ]
+  },
+  {
+   "id": "defactify2023:016",
+   "edition": 2,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "defactify2023:017",
+   "edition": 2,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:amitava-das-dblphfxfaacyb",
+     "as_printed": "Amitava Das",
+     "role": "organizer"
+    },
+    {
+     "id": "name:amit-p-sheth-dblpsxamitpsheth",
+     "as_printed": "Amit P. Sheth",
+     "role": "organizer"
+    },
+    {
+     "id": "name:asif-ekbal-dblpbbxdfja",
+     "as_printed": "Asif Ekbal",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
