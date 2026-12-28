@@ -733,6 +733,43 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
     return seated
 
 
+def stretch_galaxies(saved, wanted):
+    """Draw some galaxies larger than their people were laid out (the owner's wish of 2026-12-27: the size of a galaxy
+    should follow the number of its people). `wanted`: {conference: {"times": 1.41, "x": ..., "y": ...}}, from
+    `stretch` in data/sources.yaml: how many times as long and as wide, and (if given) where its centre goes. The people
+    move apart evenly, nothing else changes. "times" in galaxies.json remembers what is done already, so a second
+    build changes nothing. Example: ISCAS with 50 232 people was half as large as CVPR with 53 410; with 1.41 it covers
+    twice the area. Only for galaxies without workshops in a ring (these have "own": see petal_size).
+    Returns `saved` with the new sizes."""
+    at = {cid: c for c, cid in enumerate(saved.get("confs", []))}
+    todo = {}
+    galaxies = []
+    for g in saved["galaxies"]:
+        want = next((v for cid, v in wanted.items() if at.get(cid) == g["c"]), None)
+        if want is None and "times" not in g:
+            galaxies.append(g)
+            continue
+        want = want or {}
+        if "own" in g or "in" in g:
+            raise SystemExit(f"stretch: {saved['confs'][g['c']]} has workshops or is one; its size comes from petal_size")
+        times, x, y = float(want.get("times", 1.0)), float(want.get("x", g["x"])), float(want.get("y", g["y"]))
+        f = times / g.get("times", 1.0)
+        if f != 1 or (x, y) != (g["x"], g["y"]):
+            todo[g["c"]] = (g["x"], g["y"], f, x, y)
+        g = {**g, "x": x, "y": y, "r": round(g["r"] * f, 1), "times": times}
+        if times == 1:
+            g.pop("times")
+        galaxies.append(g)
+    if not todo:
+        return saved
+    pos = dict(saved["pos"])
+    for p, c in saved["home"].items():
+        if c in todo and p in pos:
+            x0, y0, f, x, y = todo[c]
+            pos[p] = [round(x + (pos[p][0] - x0) * f, 1), round(y + (pos[p][1] - y0) * f, 1)]
+    return {**saved, "pos": pos, "galaxies": galaxies}
+
+
 def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=None, settle=False):
     """Add new conferences to the universe WITHOUT moving the galaxies that are already there.
 
@@ -777,6 +814,9 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         if members:
             at0, r0 = local[c] or ({}, 0)
             local[c] = (at0, max(r0, 30 + MIN_STEP * math.sqrt(members.get(c, 0))))
+        times = old_gal.get(c, {}).get("times", 1)          # (see stretch_galaxies)
+        if times != 1:
+            local[c] = ({p: (x * times, y * times) for p, (x, y) in local[c][0].items()}, local[c][1] * times)
     hosts = {w: hs for w, hs in (hosts or {}).items() if w in count and hs[0] in count}
     size = {c: (local[c][1] if c in redo else old_gal[c]["r"]) for c in count}
     common = common_workshops(hosts)
@@ -915,6 +955,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
                 core[c], placed[c], [placed[w] for w in lies_in if c in lies_in[w]], free_form.get(c))
             if c in free_form:
                 placed[c]["free"] = free_form[c]
+        if "times" in old_gal.get(c, {}):
+            placed[c]["times"] = old_gal[c]["times"]
     # a kept galaxy that moved (a host, a workshop put into its host) takes its people along
     shift = {c: (placed[c]["x"] - old_gal[c]["x"], placed[c]["y"] - old_gal[c]["y"])
              for c in placed if c in old_gal and c not in redo}
@@ -943,7 +985,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
     # (always in the same order of fields, so that a build without changes gives the same files)
-    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "free", "turn", "shape")
+    fields = ("c", "x", "y", "r", "times", "own", "n", "in", "share", "in2", "ins", "core", "free", "turn", "shape")
     full = {c: {**placed[c], "n": count[c], **inside(c, hosts, common)} for c in order}
     galaxies = [{k: full[c][k] for k in fields if k in full[c]} for c in order]
     return pos, galaxies
@@ -1842,6 +1884,7 @@ def main():
             # --layout (or the very first build): the whole universe is laid out again
             pos, galaxies, _ = galaxy_layout(people, edges + talk_edges, home, len(conferences), ties, hosts)
             saved = {"confs": ids, "home": home, "pos": pos, "galaxies": galaxies}
+        saved = stretch_galaxies(saved, cfg.get("stretch") or {})
         # new people or a new conference: only what changed is laid out, the rest keeps its place
         members = collections.Counter(c for p in people for c in {items[k]["c"] for k in papers_of[p] + talks_of[p]})
         pos, galaxies = update_galaxies(people, edges + talk_edges, home, ids, saved, ties, hosts, members,
@@ -1877,7 +1920,7 @@ def main():
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
-        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "free", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
+        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "free", "turn", "times")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)
