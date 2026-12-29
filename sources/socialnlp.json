@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2016,
+   "dates": "July 9-15, 2016",
+   "place": "New York, NY, USA",
+   "web": "http://ijcai-16.org",
+   "programme": true,
+   "host": "ijcai"
+  },
+  {
+   "n": 2,
    "year": 2018,
    "dates": "July 15-20, 2018",
    "place": "Melbourne, Australia",
@@ -20,7 +29,7 @@
    "host": "acl"
   },
   {
-   "n": 2,
+   "n": 3,
    "year": 2020,
    "dates": "July 5-10, 2020",
    "place": "online",
@@ -893,12 +902,58 @@
    "affiliations": [],
    "confidence": "medium",
    "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jane-yung-jen-hsu-dblpffxigg",
+   "name": "Jane Yung-jen Hsu",
+   "aliases": [],
+   "dblp": [
+    "55/866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
   {
-   "id": "socialnlp2018:000",
+   "id": "socialnlp2016:000",
    "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "socialnlp2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jane-yung-jen-hsu-dblpffxigg",
+     "as_printed": "Jane Yung-jen Hsu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lun-wei-ku-dblpicxcafe",
+     "as_printed": "Lun-Wei Ku",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cheng-te-li-dblpjaxfjgb",
+     "as_printed": "Cheng-Te Li",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "socialnlp2018:000",
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Sociolinguistic Corpus of WhatsApp Chats in Spanish among College Students",
@@ -928,7 +983,7 @@
   },
   {
    "id": "socialnlp2018:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "A Crowd-Annotated Spanish Corpus for Humor Analysis",
@@ -958,7 +1013,7 @@
   },
   {
    "id": "socialnlp2018:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "A Twitter Corpus for Hindi-English Code Mixed POS Tagging",
@@ -980,7 +1035,7 @@
   },
   {
    "id": "socialnlp2018:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Detecting Offensive Tweets in Hindi-English Code-Switched Language",
@@ -1006,7 +1061,7 @@
   },
   {
    "id": "socialnlp2018:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "SocialNLP 2018 EmotionX Challenge Overview: Recognizing Emotions in Dialogues",
@@ -1024,7 +1079,7 @@
   },
   {
    "id": "socialnlp2018:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "EmotionX-DLC: Self-Attentive BiLSTM for Detecting Sequential Emotions in Dialogues",
@@ -1046,7 +1101,7 @@
   },
   {
    "id": "socialnlp2018:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "EmotionX-AR: CNN-DCNN autoencoder based Emotion Classifier",
@@ -1060,7 +1115,7 @@
   },
   {
    "id": "socialnlp2018:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "EmotionX-SmartDubai_NLP: Detecting User Emotions In Social Media Text",
@@ -1082,7 +1137,7 @@
   },
   {
    "id": "socialnlp2018:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "EmotionX-Area66: Predicting Emotions in Dialogues using Hierarchical Attention Network with Sequence Labeling",
@@ -1104,7 +1159,7 @@
   },
   {
    "id": "socialnlp2018:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "EmotionX-JTML: Detecting emotions with Attention",
@@ -1118,7 +1173,7 @@
   },
   {
    "id": "socialnlp2018:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Towards Automation of Sense-type Identification of Verbs in OntoSenseNet",
@@ -1140,7 +1195,7 @@
   },
   {
    "id": "socialnlp2018:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Improving Classification of Twitter Behavior During Hurricane Events",
@@ -1170,7 +1225,7 @@
   },
   {
    "id": "socialnlp2018:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "paper",
    "title": "Political discourse classification in social networks using context sensitive convolutional neural networks",
@@ -1188,7 +1243,7 @@
   },
   {
    "id": "socialnlp2018:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "session",
    "title": "Organizers",
@@ -1197,7 +1252,7 @@
   },
   {
    "id": "socialnlp2018:014",
-   "edition": 1,
+   "edition": 2,
    "year": 2018,
    "kind": "talk",
    "title": "Organizing committee",
@@ -1217,7 +1272,7 @@
   },
   {
    "id": "socialnlp2020:000",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "Enhancing Bias Detection in Political News Using Pragmatic Presupposition",
@@ -1239,7 +1294,7 @@
   },
   {
    "id": "socialnlp2020:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "Demoting Racial Bias in Hate Speech Detection",
@@ -1261,7 +1316,7 @@
   },
   {
    "id": "socialnlp2020:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "NARMADA: Need and Available Resource Managing Assistant for Disasters and Adversities",
@@ -1295,7 +1350,7 @@
   },
   {
    "id": "socialnlp2020:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "BEEP! Korean Corpus of Online News Comments for Toxic Speech Detection",
@@ -1317,7 +1372,7 @@
   },
   {
    "id": "socialnlp2020:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "Stance Prediction for Contemporary Issues: Data and Experiments",
@@ -1339,7 +1394,7 @@
   },
   {
    "id": "socialnlp2020:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "Challenges in Emotion Style Transfer: An Exploration with a Lexical Substitution Pipeline",
@@ -1361,7 +1416,7 @@
   },
   {
    "id": "socialnlp2020:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "Incorporating Uncertain Segmentation Information into Chinese NER for Social Media Text",
@@ -1391,7 +1446,7 @@
   },
   {
    "id": "socialnlp2020:007",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "paper",
    "title": "Multi-Task Supervised Pretraining for Neural Domain Adaptation",
@@ -1425,7 +1480,7 @@
   },
   {
    "id": "socialnlp2020:008",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "session",
    "title": "Organizers",
@@ -1434,7 +1489,7 @@
   },
   {
    "id": "socialnlp2020:009",
-   "edition": 2,
+   "edition": 3,
    "year": 2020,
    "kind": "talk",
    "title": "Organizing committee",

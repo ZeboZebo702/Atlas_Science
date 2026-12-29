@@ -28,7 +28,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | 197 workshops held with two or more conferences: CVPR, ICCV, ECCV and others (2001-2026) | [list](https://atlas-science.github.io/CV-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/CV-Workshops_atlas) (a folder for each) |
 | NeurIPS: Conference on Neural Information Processing Systems (NIPS until 2017; 1987-2026) | [site](https://atlas-science.github.io/NeurIPS_atlas/) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) |
 | 196 workshops held only with NeurIPS (1998-2026) | [list](https://github.com/ATLAS-science/NeurIPS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/NeurIPS_atlas) (a folder for each) |
-| 102 workshops held with two or more conferences: NeurIPS, ICML, ICLR, CVPR, ACL, AAAI and others (2005-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
+| 138 workshops held with two or more conferences: NeurIPS, ICML, ICLR, CVPR, ACL, AAAI, IJCAI and others (2005-2026) | [list](https://atlas-science.github.io/ML-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/ML-Workshops_atlas) (a folder for each) |
 | ISFPGA: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (1995-2026) | [site](https://atlas-science.github.io/ISFPGA_atlas/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | Spatial ML: a workshop held inside ISFPGA (2024) | [site](https://atlas-science.github.io/ISFPGA_atlas/spatialml/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
 | DS-FPGA: Workshop on Domain-Specialized FPGAs (2025-2026, held inside ISFPGA) | [site](https://atlas-science.github.io/ISFPGA_atlas/dsfpga/) · [repository](https://github.com/ATLAS-science/ISFPGA_atlas) |
@@ -68,7 +68,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | 129 workshops held only with ICCV (1998-2025) | [list](https://github.com/ATLAS-science/ICCV_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICCV_atlas) (a folder for each) |
 | ACL: Annual Meeting of the Association for Computational Linguistics (1963-2026) | [site](https://atlas-science.github.io/ACL_atlas/) · [repository](https://github.com/ATLAS-science/ACL_atlas) |
 | 111 workshops held only with ACL (1991-2026) | [list](https://github.com/ATLAS-science/ACL_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ACL_atlas) (a folder for each) |
-| 139 language technology workshops held with ACL and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
+| 143 language technology workshops held with ACL and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
 | APCCAS: IEEE Asia Pacific Conference on Circuits and Systems (1994-2026) | [site](https://atlas-science.github.io/APCCAS_atlas/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
 | Memory-Centric Design: Workshop on Memory-Centric Design for Next-Generation AI Systems, held with APCCAS (2026) | [site](https://atlas-science.github.io/APCCAS_atlas/memcentric/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
 | PrimeAsia: IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics (2009-2023, held with APCCAS since 2018) | [site](https://atlas-science.github.io/PrimeAsia_atlas/) · [repository](https://github.com/ATLAS-science/PrimeAsia_atlas) |
@@ -76,6 +76,8 @@ one person can be followed **across conferences**, and co-author links can be se
 | EAAI and 53 workshops held only with AAAI (1991-2026) | [list](https://github.com/ATLAS-science/AAAI_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/AAAI_atlas) (a folder for each) |
 | IAAI: Conference on Innovative Applications of Artificial Intelligence (1989-2026, held with AAAI) | [site](https://atlas-science.github.io/IAAI_atlas/) · [repository](https://github.com/ATLAS-science/IAAI_atlas) |
 | AIES: AAAI/ACM Conference on AI, Ethics, and Society (2018-2025, held with AAAI until 2020) | [site](https://atlas-science.github.io/AIES_atlas/) · [repository](https://github.com/ATLAS-science/AIES_atlas) |
+| IJCAI: International Joint Conference on Artificial Intelligence (1969-2026) | [site](https://atlas-science.github.io/IJCAI_atlas/) · [repository](https://github.com/ATLAS-science/IJCAI_atlas) |
+| 41 workshops held only with IJCAI (1991-2025) | [list](https://github.com/ATLAS-science/IJCAI_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/IJCAI_atlas) (a folder for each) |
 
 ## What you see
 
@@ -99,7 +101,8 @@ one person can be followed **across conferences**, and co-author links can be se
   conference shares workshops with one on the map, they are moved together (`tools/together.py`).
 - **Galaxies have different shapes.** Most are not round: each one is a smooth oval that follows its inner part, the biggest group of co-authors.
   Conferences with common workshops are longer and thinner: they lie side by side like the petals of a flower, with
-  their common workshops in a row between them. The other workshops of a conference lie evenly around its middle.
+  their common workshops in a row between them. The other workshops of a conference lie evenly around its middle. Where the neighbours
+  reach far over a conference (IJCAI has common workshops with eight others), its people live in the biggest free oval beside them.
   NeurIPS, ICLR and ICML have fifty common workshops, four of them held with all three. Three galaxies that only touch have
   room for two circles that lie in all three, so these galaxies overlap in a narrow belt. Only common workshops
   lie in the belt: no person and no other workshop of one conference lies inside another.
@@ -197,7 +200,7 @@ every new conference (before December 2026 they were committed, about 500 MB eac
 | `data/people.csv`, `data/across.md` | tables of the build: all people; people of more than one conference (not in the repository, on the site as `docs/tables/*.gz`) |
 | `data/layout.json` | positions of the circles (kept between builds) |
 | `data/galaxies.json`, `data/places/` | the same for the universe of galaxies (`layout: galaxies` in `data/sources.yaml`). `places/<id>.json` holds the people at home in one conference. A new conference gets its own galaxy in a free place near the galaxies it shares most people with; the galaxies already there keep their places, except that conferences with common workshops are moved next to each other (`--settle` works these places out again, `--layout` lays out the whole universe again) |
-| `data/petals.json` | places found by a long search for groups of conferences with common workshops that the build cannot place well by itself (SC, HPDC, ICS, SIGMETRICS, ACSOS, SASO, MICRO; and NeurIPS, ICLR, ICML, CVPR); used only while the group has the same conferences and the same common workshops |
+| `data/petals.json` | places found by a long search for groups of conferences with common workshops that the build cannot place well by itself (SC, HPDC, ICS, SIGMETRICS, ACSOS, SASO, MICRO; and NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, ACL, AAAI, IJCAI); used only while the group has the same conferences and the same common workshops |
 | `docs/index.html` | the web page (the same page as in every conference atlas); `docs/atlas.js`, made by the build, is its index |
 | `docs/parts/` | (made by the build, not in the repository) the universe in parts, so that a phone does not load everybody at once: `docs/atlas.js` holds only the conferences, the galaxies and the numbers of the start card; `parts/<id>.json.gz` holds the people and papers of one conference and is loaded when you come close to its galaxy, choose a person, tick a conference or change an option; `parts/<id>.webp` is the picture of a galaxy seen from far away; `parts/names.json.gz` holds every name for the search box. `parts/people/<n>.json.gz` holds 600 people who are near each other, with all their papers, for a click on a person. The parts are written column after column (all names, then all places...; see `columns()` in `tools/build_combined.py`) and packed with gzip; the page unpacks them and puts them together again (old phones too). Another program can read them with `read_part()` |
 | `tools/fetch_sources.py`, `tools/build_combined.py`, `tools/together.py` | the scripts (`together.py`: places for conferences with common workshops); `atlas_lib.py` and `build_atlas.py` are shared with the conference atlases |

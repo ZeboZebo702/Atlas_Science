@@ -1,0 +1,588 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ethaics",
+  "short": "ETHAICS",
+  "name": "Workshop on Ethics and Trust in Human-AI Collaboration: Socio-Technical Approaches",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/IJCAI_atlas",
+  "site": "https://atlas-science.github.io/IJCAI_atlas/ethaics/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2023,
+   "dates": "August 19-25, 2023",
+   "place": "Macao, China",
+   "web": "https://ceur-ws.org/Vol-3547",
+   "programme": true,
+   "host": "ijcai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andrea-loreggia-dblpbchxhddc",
+   "name": "Andrea Loreggia",
+   "aliases": [],
+   "dblp": [
+    "127/7332"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:biplav-srivastava-dblpddxeebb",
+   "name": "Biplav Srivastava",
+   "aliases": [],
+   "dblp": [
+    "33/4411"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesca-rossi-dblprxfrancescarossi",
+   "name": "Francesca Rossi",
+   "aliases": [],
+   "dblp": [
+    "r/FrancescaRossi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:k-brent-venable-dblpvxkristenbrentvenable",
+   "name": "K. Brent Venable",
+   "aliases": [],
+   "dblp": [
+    "v/KristenBrentVenable"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marianna-bergamaschi-ganapini-dblpcgixfgae",
+   "name": "Marianna Bergamaschi Ganapini",
+   "aliases": [],
+   "dblp": [
+    "268/5604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nicholas-mattei-dblpfexhbbf",
+   "name": "Nicholas Mattei",
+   "aliases": [],
+   "dblp": [
+    "54/7115"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-fabiano-dblpccbxgbbc",
+   "name": "Francesco Fabiano",
+   "aliases": [],
+   "dblp": [
+    "221/6112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gillian-dobbie-dblpdxgdobbie",
+   "name": "Gillian Dobbie",
+   "aliases": [],
+   "dblp": [
+    "d/GDobbie"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-bensemann-dblpdbaxbgdj",
+   "name": "Joshua Bensemann",
+   "aliases": [],
+   "dblp": [
+    "310/1639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keerthiram-murugesan-dblpbhixcihh",
+   "name": "Keerthiram Murugesan",
+   "aliases": [],
+   "dblp": [
+    "178/2877"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-araki-dblpacxceed",
+   "name": "Kenji Araki",
+   "aliases": [],
+   "dblp": [
+    "02/2443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kobe-knowles-dblpdegxfgag",
+   "name": "Kobe Knowles",
+   "aliases": [],
+   "dblp": [
+    "346/5606"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-spillner-dblpbifxcaec",
+   "name": "Laura Spillner",
+   "aliases": [],
+   "dblp": [
+    "185/2042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lior-horesh-dblpbexbadie",
+   "name": "Lior Horesh",
+   "aliases": [],
+   "dblp": [
+    "14/10384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luca-nannini-dblpdcdxibbj",
+   "name": "Luca Nannini",
+   "aliases": [],
+   "dblp": [
+    "323/8119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masashi-takeshita-dblpdbfxjbea",
+   "name": "Masashi Takeshita",
+   "aliases": [],
+   "dblp": [
+    "315/9140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-muller-dblpihxfei",
+   "name": "Michael Muller",
+   "aliases": [],
+   "dblp": [
+    "87/548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rachel-ringe-dblpdgdxbjjg",
+   "name": "Rachel Ringe",
+   "aliases": [],
+   "dblp": [
+    "363/1996"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rafal-rzepka-dblpbhxdejd",
+   "name": "Rafal Rzepka",
+   "aliases": [],
+   "dblp": [
+    "17/3493"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rainer-malaka-dblpmxrainermalaka",
+   "name": "Rainer Malaka",
+   "aliases": [],
+   "dblp": [
+    "m/RainerMalaka"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-porzel-dblppxrobertporzel",
+   "name": "Robert Porzel",
+   "aliases": [],
+   "dblp": [
+    "p/RobertPorzel"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rostam-j-neuwirth-dblpdejxbdcc",
+   "name": "Rostam J. Neuwirth",
+   "aliases": [],
+   "dblp": [
+    "349/1322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-migliorini-dblpdbfxajjfyc",
+   "name": "Sara Migliorini",
+   "aliases": [],
+   "dblp": [
+    "315/0995-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:timothy-pistotti-dblpdfhxbifc",
+   "name": "Timothy Pistotti",
+   "aliases": [],
+   "dblp": [
+    "357/1852"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+   "name": "Vincent Conitzer",
+   "aliases": [],
+   "dblp": [
+    "c/VincentConitzer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vishal-pallagani-dblpcdhxaejc",
+   "name": "Vishal Pallagani",
+   "aliases": [],
+   "dblp": [
+    "237/0492"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vithya-yogarajan-dblpccixhibj",
+   "name": "Vithya Yogarajan",
+   "aliases": [],
+   "dblp": [
+    "228/7819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ethaics2023:000",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Automated Moral Decision Making by Learning from Humans: Why and How (invited paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-conitzer-dblpcxvincentconitzer",
+     "as_printed": "Vincent Conitzer"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:001",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Value-based Fast and Slow AI Nudging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marianna-bergamaschi-ganapini-dblpcgixfgae",
+     "as_printed": "Marianna Bergamaschi Ganapini"
+    },
+    {
+     "id": "name:francesco-fabiano-dblpccbxgbbc",
+     "as_printed": "Francesco Fabiano"
+    },
+    {
+     "id": "name:lior-horesh-dblpbexbadie",
+     "as_printed": "Lior Horesh"
+    },
+    {
+     "id": "name:andrea-loreggia-dblpbchxhddc",
+     "as_printed": "Andrea Loreggia"
+    },
+    {
+     "id": "name:nicholas-mattei-dblpfexhbbf",
+     "as_printed": "Nicholas Mattei"
+    },
+    {
+     "id": "name:keerthiram-murugesan-dblpbhixcihh",
+     "as_printed": "Keerthiram Murugesan"
+    },
+    {
+     "id": "name:vishal-pallagani-dblpcdhxaejc",
+     "as_printed": "Vishal Pallagani"
+    },
+    {
+     "id": "name:francesca-rossi-dblprxfrancescarossi",
+     "as_printed": "Francesca Rossi"
+    },
+    {
+     "id": "name:biplav-srivastava-dblpddxeebb",
+     "as_printed": "Biplav Srivastava"
+    },
+    {
+     "id": "name:k-brent-venable-dblpvxkristenbrentvenable",
+     "as_printed": "K. Brent Venable"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:002",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Exploring Human-AI Co-Creativity under Human Control: Framing, Reframing, Brainstorming, and Future Challenges (invited paper)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-muller-dblpihxfei",
+     "as_printed": "Michael Muller"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:003",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Voluminous yet Vacuous? Semantic Capital in an Age of Large Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luca-nannini-dblpdcdxibbj",
+     "as_printed": "Luca Nannini"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:004",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Unacceptable Risks in Human-AI Collaboration: Legal Prohibitions in Light of Cognition, Trust and Harm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rostam-j-neuwirth-dblpdejxbdcc",
+     "as_printed": "Rostam J. Neuwirth"
+    },
+    {
+     "id": "name:sara-migliorini-dblpdbfxajjfyc",
+     "as_printed": "Sara Migliorini"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:005",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "\"My, my, how can I resist you?\" - Examining User Reactions to Bogus Explanations of AI",
+   "session": "",
+   "people": [
+    {
+     "id": "name:laura-spillner-dblpbifxcaec",
+     "as_printed": "Laura Spillner"
+    },
+    {
+     "id": "name:rachel-ringe-dblpdgdxbjjg",
+     "as_printed": "Rachel Ringe"
+    },
+    {
+     "id": "name:robert-porzel-dblppxrobertporzel",
+     "as_printed": "Robert Porzel"
+    },
+    {
+     "id": "name:rainer-malaka-dblpmxrainermalaka",
+     "as_printed": "Rainer Malaka"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:006",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Towards Theory-based Moral AI: Moral AI with Aggregating Models Based on Normative Ethical Theory",
+   "session": "",
+   "people": [
+    {
+     "id": "name:masashi-takeshita-dblpdbfxjbea",
+     "as_printed": "Masashi Takeshita"
+    },
+    {
+     "id": "name:rafal-rzepka-dblpbhxdejd",
+     "as_printed": "Rafal Rzepka"
+    },
+    {
+     "id": "name:kenji-araki-dblpacxceed",
+     "as_printed": "Kenji Araki"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:007",
+   "edition": 1,
+   "year": 2023,
+   "kind": "paper",
+   "title": "Challenges in Annotating Datasets to Quantify Bias in Under-represented Society",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vithya-yogarajan-dblpccixhibj",
+     "as_printed": "Vithya Yogarajan"
+    },
+    {
+     "id": "name:gillian-dobbie-dblpdxgdobbie",
+     "as_printed": "Gillian Dobbie"
+    },
+    {
+     "id": "name:timothy-pistotti-dblpdfhxbifc",
+     "as_printed": "Timothy Pistotti"
+    },
+    {
+     "id": "name:joshua-bensemann-dblpdbaxbgdj",
+     "as_printed": "Joshua Bensemann"
+    },
+    {
+     "id": "name:kobe-knowles-dblpdegxfgag",
+     "as_printed": "Kobe Knowles"
+    }
+   ]
+  },
+  {
+   "id": "ethaics2023:008",
+   "edition": 1,
+   "year": 2023,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ethaics2023:009",
+   "edition": 1,
+   "year": 2023,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marianna-bergamaschi-ganapini-dblpcgixfgae",
+     "as_printed": "Marianna Bergamaschi Ganapini",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andrea-loreggia-dblpbchxhddc",
+     "as_printed": "Andrea Loreggia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicholas-mattei-dblpfexhbbf",
+     "as_printed": "Nicholas Mattei",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francesca-rossi-dblprxfrancescarossi",
+     "as_printed": "Francesca Rossi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:biplav-srivastava-dblpddxeebb",
+     "as_printed": "Biplav Srivastava",
+     "role": "organizer"
+    },
+    {
+     "id": "name:k-brent-venable-dblpvxkristenbrentvenable",
+     "as_printed": "K. Brent Venable",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -21,6 +21,15 @@
   },
   {
    "n": 2,
+   "year": 2009,
+   "dates": "July 11-17, 2009",
+   "place": "Pasadena, CA, USA",
+   "web": "http://www.ijcai.org/past/ijcai-09/",
+   "programme": true,
+   "host": "ijcai"
+  },
+  {
+   "n": 3,
    "year": 2010,
    "dates": "July 11-15, 2010",
    "place": "Atlanta, GA, USA",
@@ -331,18 +340,6 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:fei-wu-dblpiexdcfeyd",
-   "name": "Fei Wu",
-   "aliases": [],
-   "dblp": [
-    "84/3254-3"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:rada-mihalcea-dblpmxradamihalcea",
    "name": "Rada Mihalcea",
    "aliases": [],
@@ -356,22 +353,12 @@
   },
   {
    "id": "name:razvan-bunescu-dblpbbxjdg",
-   "name": "Razvan Bunescu",
-   "aliases": [],
+   "name": "Razvan C. Bunescu",
+   "aliases": [
+    "Razvan Bunescu"
+   ],
    "dblp": [
     "11/936"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:roberto-navigli-dblpnxrobertonavigli",
-   "name": "Roberto Navigli",
-   "aliases": [],
-   "dblp": [
-    "n/RobertoNavigli"
    ],
    "orcid": "",
    "affiliations": [],
@@ -384,6 +371,30 @@
    "aliases": [],
    "dblp": [
     "05/2290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fei-wu-dblpiexdcfeyd",
+   "name": "Fei Wu",
+   "aliases": [],
+   "dblp": [
+    "84/3254-3"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roberto-navigli-dblpnxrobertonavigli",
+   "name": "Roberto Navigli",
+   "aliases": [],
+   "dblp": [
+    "n/RobertoNavigli"
    ],
    "orcid": "",
    "affiliations": [],
@@ -427,8 +438,47 @@
    ]
   },
   {
-   "id": "wikiai2010:000",
+   "id": "wikiai2009:000",
    "edition": 2,
+   "year": 2009,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wikiai2009:001",
+   "edition": 2,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:razvan-bunescu-dblpbbxjdg",
+     "as_printed": "Razvan C. Bunescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:evgeniy-gabrilovich-dblpiexbeej",
+     "as_printed": "Evgeniy Gabrilovich",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rada-mihalcea-dblpmxradamihalcea",
+     "as_printed": "Rada Mihalcea",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vivi-nastase-dblpafxccja",
+     "as_printed": "Vivi Nastase",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "wikiai2010:000",
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Learning to Extract Quality Discourse in Online Communities",
@@ -450,7 +500,7 @@
   },
   {
    "id": "wikiai2010:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Aligning WordNet Synsets and Wikipedia Articles",
@@ -468,7 +518,7 @@
   },
   {
    "id": "wikiai2010:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Learning from the Web: Extracting General World Knowledge from Noisy Text",
@@ -490,7 +540,7 @@
   },
   {
    "id": "wikiai2010:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Reducing the Dimensionality of Data Streams using Common Sense",
@@ -512,7 +562,7 @@
   },
   {
    "id": "wikiai2010:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Open Mind Common Sense: Crowd-sourcing for Common Sense",
@@ -546,7 +596,7 @@
   },
   {
    "id": "wikiai2010:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Bridging Common Sense Knowledge Bases with Analogy by Graph Similarity",
@@ -564,7 +614,7 @@
   },
   {
    "id": "wikiai2010:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Treating Expert Knowledge as Common Sense",
@@ -578,7 +628,7 @@
   },
   {
    "id": "wikiai2010:007",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Mixed-Initiative, Entity-Centric Data Aggregation using Assistopedia",
@@ -600,7 +650,7 @@
   },
   {
    "id": "wikiai2010:008",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Constructing Folksonomies by Integrating Structured Metadata with Relational Clustering",
@@ -622,7 +672,7 @@
   },
   {
    "id": "wikiai2010:009",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Can We (and Should We) Make Formal Sense of General Knowledge Expressed in Ordinary Language?",
@@ -636,7 +686,7 @@
   },
   {
    "id": "wikiai2010:010",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "paper",
    "title": "Approaches for Automatically Enriching Wikipedia",
@@ -654,7 +704,7 @@
   },
   {
    "id": "wikiai2010:011",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "session",
    "title": "Organizers",
@@ -663,7 +713,7 @@
   },
   {
    "id": "wikiai2010:012",
-   "edition": 2,
+   "edition": 3,
    "year": 2010,
    "kind": "talk",
    "title": "Organizing committee",
