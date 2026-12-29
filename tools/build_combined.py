@@ -31,6 +31,7 @@ Run:  python3 tools/build_combined.py            (keeps old positions; a new con
       python3 tools/build_combined.py --layout   (new positions for everyone, the whole universe; needs networkx)
       python3 tools/build_combined.py --sizes    (galaxies too small for their people get larger, those too close go apart)
 """
+import cmath
 import collections
 import concurrent.futures
 import csv
@@ -231,6 +232,7 @@ CROWD = 3          # a host with more workshops than this inside it packs them (
 OVAL = 0.62        # an oval has about this share of the area of the full circle in which its people were laid out
 MIDDLE = 0.72      # ... which is at most this share as long and as wide as the host
 FILL = 0.55        # workshops inside a host cover about this share of the ring around the middle
+RIM = 0.9          # people of a conference with "even" who were laid out further out than this have no co-authors in the big group
 EVEN = 0.6         # how evenly the people of a conference with a "free" outline are spread (0 = as laid out, 1 = fully)
 # A workshop held with a crowded host at least this share of its years is packed inside it like one held with it
 # always (SNTA: 6 of 7 times with HPDC); below it, it sticks out of the edge by the years held elsewhere.
@@ -914,6 +916,9 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
                 club[clubs[c].find(p)].append(local[c][0][p])
             free_form[c] = free_shape(max(club.values(), key=lambda v: (len(v), sorted(v))) if club else [])
     seated = lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_gal, set(redo), room, move, settle, plans, fair)
+    for c in placed:                # its people fill its middle evenly, without an empty ring (see squeeze_hosts)
+        if old_gal.get(c, {}).get("even"):
+            placed[c]["even"] = 1
     for c in placed:
         if c in petal:
             core[c], size[c] = placed[c]["core"], placed[c]["r"]
@@ -980,7 +985,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
     # (always in the same order of fields, so that a build without changes gives the same files)
-    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "room", "free", "thin", "turn", "shape")
+    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "room", "free", "even", "thin", "turn", "shape")
     full = {c: {**placed[c], "n": count[c], **inside(c, hosts, common)} for c in order}
     galaxies = [{k: full[c][k] for k in fields if full[c].get(k) is not None} for c in order]
     return pos, galaxies
@@ -997,6 +1002,19 @@ def heart(pts):
     return complex(x, y)
 
 
+def whole(q):
+    """How far from the centre (1 = the edge) a person of a conference with "even" stands when the share q of its people stands nearer:
+    equally dense nearly everywhere, a little denser in the middle, thinning out at the edge, so that there is no hard line."""
+    return q ** 0.56 * (0.84 + 0.16 * q ** 8)
+
+
+def evenly(g, a):
+    """The direction a (in radians) in a round galaxy -> the direction in the oval of g, so that people who stood evenly in the
+    circle stand evenly in the oval too: without this they would crowd at its two flat sides."""
+    turn, wide = math.radians(g["core"][0]), g["core"][1]
+    return turn + math.atan2(wide * math.sin(a - turn), math.cos(a - turn))
+
+
 def squeeze_hosts(pos, home, galaxies):
     """The people of a galaxy were laid out in a circle; here they are brought into its outline (`shape`, an oval, see
     together.py): everyone comes nearer to the centre by as much as the edge does in that direction.
@@ -1006,6 +1024,8 @@ def squeeze_hosts(pos, home, galaxies):
     an oval of the same form, but smaller. Without this the host's people under the workshops would be pushed
     out of them by clear_workshops, and many would end up outside the galaxy, alone.
     Example: DATE: its people fill an oval 0.7 times as long and as wide as the galaxy, the workshops lie around it.
+    "even" in galaxies.json: the people of this conference fill its free middle evenly, the guests among them, so that there is
+    no empty ring between a dense heart and a rim (the owner's wish of 2026-12-29, about CVPR); a little denser in the middle.
     Only the positions shown are changed; data/galaxies.json keeps the layout itself.
     Returns the new positions and {galaxy: the size of its free middle, compared with the whole galaxy}."""
     out, middle = dict(pos), {}
@@ -1020,14 +1040,23 @@ def squeeze_hosts(pos, home, galaxies):
         if "in" not in g and mine:
             c = heart([(z.real, z.imag) for z in spot.values()])
             spot = {p: (z - c) / (1 - c.conjugate() * z) for p, z in spot.items()}
-            if "free" in g:
+            if "even" in g:
+                # the layout puts people without co-authors on the rim of the circle, away from the big group: here they stand
+                # anywhere among the others, those who stood together (a small group of co-authors) still together
+                for p, z in spot.items():
+                    if abs(z) > RIM:
+                        k = round(cmath.phase(z) / 2 / math.pi * 1500)
+                        h = int(hashlib.md5(f"{g['c']}/{k}".encode()).hexdigest()[:8], 16)
+                        spot[p] = z - cmath.rect(1, k * 2 * math.pi / 1500) + cmath.rect(0.98 * math.sqrt((h // 3600 % 1000) / 1000), h % 3600 * math.pi / 1800)
+            if "free" in g or "even" in g:
                 # spread more evenly: halfway between the distance from the centre and the distance the person would
                 # have if all stood equally close together (then half of the area holds half of the people)
                 order = sorted(spot, key=lambda p: (abs(spot[p]), p))
                 for n, p in enumerate(order):
                     d = abs(spot[p])
                     if d > 1e-9:
-                        spot[p] *= (1 - EVEN + EVEN * math.sqrt((n + 0.5) / len(order)) / d)
+                        spot[p] *= whole((n + 0.5) / len(order)) / d if "even" in g else \
+                            1 - EVEN + EVEN * math.sqrt((n + 0.5) / len(order)) / d
         k, in_ = 1.0, live_in(g)            # (where its people live: usually the same oval as g, smaller; see people_room)
         if ins[g["c"]] > CROWD and "own" in g:
             # how far in do the workshops inside come? (24 points round each of them)
@@ -1048,6 +1077,8 @@ def squeeze_hosts(pos, home, galaxies):
             middle[g["c"]] = k = free
         for p, z in spot.items():
             d = abs(z) or 1.0
+            if "even" in g:
+                z = d * cmath.rect(1, evenly(in_, cmath.phase(z)))
             f = k * edge(in_, z.real / d, z.imag / d)
             out[p] = [round(in_["x"] + z.real * f, 1), round(in_["y"] + z.imag * f, 1)]
     return out, middle
@@ -1282,7 +1313,7 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
                 # the host's own people, on the side facing that workshop (the one with most co-workers)
                 w, g = gal[ws[0][1]], live_in(g)
                 a = math.atan2(w["y"] - g["y"], w["x"] - g["x"]) + ((h % 1000) / 1000 - 0.5) * 0.5
-                rim = 0.93 * middle[c] * edge(g, math.cos(a), math.sin(a))
+                rim = 0.93 * middle[c] * edge(g, math.cos(a), math.sin(a)) * (whole((h // 1000 % 1000) / 1000) if "even" in gal[c] else 1)
                 x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
                 r0 = 8
             elif ws:
@@ -1304,9 +1335,13 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
             else:
                 # near the edge of the galaxy (of its free middle, when it holds many workshops),
                 # turned a little where that spot lies under a workshop inside it
+                # ("even": anywhere in the middle, not only at its edge)
+                part = whole((h // 3600 % 1000) / 1000) if "even" in g else 1
                 a, g = (h % 3600) / 3600 * 2 * math.pi, live_in(g)
+                if "even" in gal[c]:
+                    a = evenly(g, a)
                 for k in range(72):
-                    rim = (0.93 * middle[c] if c in (middle or {}) else 0.88) * edge(g, math.cos(a), math.sin(a))
+                    rim = (0.93 * middle[c] if c in (middle or {}) else 0.88) * edge(g, math.cos(a), math.sin(a)) * part
                     x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
                     if not any(math.hypot(x0 - u, y0 - v) < q + 15 for w in inner.get(c, ()) for u, v, q in body(w)):
                         break
@@ -2140,6 +2175,9 @@ def main():
         links = [[a, b, w] for a, b, w in ties]
         save_places(ids, home, pos, galaxies)
         pos, middle = squeeze_hosts(pos, home, galaxies)     # a host full of workshops: its people in the middle
+        for g in galaxies:                      # for the page (not kept in data/): where the people of such a host begin
+            if g["c"] in middle:
+                g["up"] = round(live_in(g)["y"] - middle[g["c"]] * edge(live_in(g), 0, -1))
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle)
         pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
         pos = pull_lonely(pos, copies, home, galaxies)       # a circle far from everyone: in among the others
@@ -2167,7 +2205,7 @@ def main():
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
-        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "room", "free", "thin", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
+        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "room", "free", "even", "thin", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)

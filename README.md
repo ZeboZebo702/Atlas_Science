@@ -108,6 +108,8 @@ one person can be followed **across conferences**, and co-author links can be se
   NeurIPS, ICLR and ICML have fifty common workshops, four of them held with all three. Three galaxies that only touch have
   room for two circles that lie in all three, so these galaxies overlap in a narrow belt. Only common workshops
   lie in the belt: no person and no other workshop of one conference lies inside another.
+  The people of CVPR fill the free middle of their conference evenly (`even` in `data/galaxies.json`), with no empty ring around a dense
+  heart. Where the top of a conference lies under its neighbours, its name stands right above its people.
   A conference without common workshops that joins the map from now on may be round, oval or roundish with several
   bulges, as its people lie (`free_shape` in `tools/together.py`); its people are then spread more evenly.
 - **Two conferences held together** that share an event **touch each other**, and the shared event lies
