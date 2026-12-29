@@ -29,6 +29,7 @@ SHUT = 0.4         # neighbours leave less than this share of the room its peopl
 IN_MIN = 0.1       # with less than this share of its area inside one of its conferences a common workshop is reported
 STEPS = 72         # an outline is given in this many directions ...
 FINE = 180         # ... and that of a long thin galaxy in this many
+FULL = 2.3         # a long narrow workshop: 2 = an ellipse, more = its ends are rounder
 THIN = (0.55, 0.78)  # an oval is at least and at most this wide, compared with its length
 EGG = 0.16         # ... and one end may be narrower by up to this share
 PETAL = 0.5        # a conference with common workshops is about this wide, compared with its length ...
@@ -124,6 +125,35 @@ def outline(core):
     return oval(core, FINE if core[2] < 0.3 else 2 * FINE)
 
 
+def long_oval(turn, wide):
+    """The outline of a common workshop that is long and narrow (`thin` in galaxies.json, see `chain`): turned by `turn`
+    degrees, `wide` times as wide as long, with round ends (an oval whose sides are a little fuller than those of an ellipse).
+    Example: TTU was held with CVPR, ICLR and ICML, and 468 people came. A round galaxy that reaches all three was as large
+    as a conference with 30 000 people; an oval 5 000 long and 1 200 wide reaches them too."""
+    a, t = math.radians(turn), 2 * math.pi * np.arange(1440) / 1440
+    x, y = (np.sign(f(t)) * np.abs(f(t)) ** (2 / FULL) for f in (np.cos, np.sin))
+    y = wide * y
+    return around(np.stack([x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)], 1), steps=2 * FINE)
+
+
+def chain(x, y, r, turn=0.0, wide=None):
+    """The circles [(x, y, r)] that cover a workshop galaxy, for the question "is there room next to it?": one circle, or, for a
+    long narrow one (see long_oval), a row of small ones along its length."""
+    if not wide:
+        return [(x, y, r)]
+    out, a = [], math.radians(turn)
+    for k in range(-7, 8):
+        u = (1 - wide * wide) * k / 7
+        q = wide * math.sqrt(max(wide * wide, 1 - u * u / (1 - wide * wide)))
+        out.append((x + r * u * math.cos(a), y + r * u * math.sin(a), 1.05 * r * q))
+    return out
+
+
+def body(g):
+    """The same for a workshop of galaxies.json."""
+    return chain(g["x"], g["y"], g["r"], g["turn"], g["thin"][1]) if "thin" in g else [(g["x"], g["y"], g["r"])]
+
+
 def around(P, bow=0.0, steps=STEPS):
     """How far the smallest shape without dents around the points P reaches in `steps` even directions from (0, 0).
     `bow`: its long straight sides are bent outwards, like the sides of a drop, by this share of their length."""
@@ -203,7 +233,11 @@ def part_inside(g, w):
     """The share of the area of the workshop w that lies inside the galaxy g (counted on 300 even points)."""
     n = 300
     pts = [(w["r"] * math.sqrt((k + 0.5) / n), k * 2.399963) for k in range(n)]
-    return sum(holds(g, w["x"] + d * math.cos(a), w["y"] + d * math.sin(a)) for d, a in pts) / n
+    pts = [(d * math.cos(a), d * math.sin(a)) for d, a in pts]
+    if "thin" in w:             # (a long narrow one: the circle is pressed together across its length, then turned)
+        c, s, q = math.cos(math.radians(w["turn"])), math.sin(math.radians(w["turn"])), w["thin"][1]
+        pts = [(u * c - q * v * s, u * s + q * v * c) for u, v in pts]
+    return sum(holds(g, w["x"] + u, w["y"] + v) for u, v in pts) / n
 
 
 def beyond(px, py, x, y, c, s, a, b, egg):
