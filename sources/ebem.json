@@ -1,0 +1,827 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "ebem",
+  "short": "EBeM",
+  "name": "Workshop on AI Evaluation Beyond Metrics",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/IJCAI_atlas",
+  "site": "https://atlas-science.github.io/IJCAI_atlas/ebem/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2022,
+   "dates": "July 23-29, 2022",
+   "place": "Vienna, Austria",
+   "web": "https://ceur-ws.org/Vol-3169",
+   "programme": true,
+   "host": "ijcai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:jose-hernandez-orallo-dblphxjosehernandezorallo",
+   "name": "José Hernández-Orallo",
+   "aliases": [],
+   "dblp": [
+    "h/JoseHernandezOrallo"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fernando-martinez-plumed-dblphgxihhb",
+   "name": "Fernando Martínez-Plumed",
+   "aliases": [],
+   "dblp": [
+    "76/8771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:cesar-ferri-dblpfxcesarferri",
+   "name": "Cèsar Ferri",
+   "aliases": [],
+   "dblp": [
+    "f/CesarFerri"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lexin-zhou-dblpcabxeceh",
+   "name": "Lexin Zhou",
+   "aliases": [],
+   "dblp": [
+    "201/4247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:danaja-rutar-dblpdcfxbefa",
+   "name": "Danaja Rutar",
+   "aliases": [],
+   "dblp": [
+    "325/1450"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-burden-dblpcfjxfhah",
+   "name": "John Burden",
+   "aliases": [],
+   "dblp": [
+    "259/5707"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucy-cheke-dblpceixeddg",
+   "name": "Lucy Cheke",
+   "aliases": [],
+   "dblp": [
+    "248/4336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-burnell-dblpdcfxbdfd",
+   "name": "Ryan Burnell",
+   "aliases": [],
+   "dblp": [
+    "325/1353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wout-schellaert-dblpdcexbhai",
+   "name": "Wout Schellaert",
+   "aliases": [],
+   "dblp": [
+    "324/1708"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anthony-g-cohn-dblpcxanthonygcohn",
+   "name": "Anthony G. Cohn",
+   "aliases": [],
+   "dblp": [
+    "c/AnthonyGCohn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-mawhin-dblpbejxdjia",
+   "name": "Barbara Mawhin",
+   "aliases": [],
+   "dblp": [
+    "149/3980"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaina-santos-oliveira-dblpchdxjgjb",
+   "name": "Chaina Santos Oliveira",
+   "aliases": [],
+   "dblp": [
+    "273/9691"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-van-haaren-dblpbbhxejcd",
+   "name": "Jan Van Haaren",
+   "aliases": [],
+   "dblp": [
+    "117/4923"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jesse-davis-dblpdxjessedavis",
+   "name": "Jesse Davis",
+   "aliases": [],
+   "dblp": [
+    "d/JesseDavis"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jo-plested-dblpcdbxbaci",
+   "name": "Jo Plested",
+   "aliases": [],
+   "dblp": [
+    "231/1028"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julius-sechang-mboli-dblpbigxhhhe",
+   "name": "Julius Sechang Mboli",
+   "aliases": [],
+   "dblp": [
+    "186/7774"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:konstantinos-voudouris-dblpafxjahd",
+   "name": "Konstantinos Voudouris",
+   "aliases": [],
+   "dblp": [
+    "05/9073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurens-devos-dblpcfhxfaeg",
+   "name": "Laurens Devos",
+   "aliases": [],
+   "dblp": [
+    "257/5046"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lotte-bransen-dblpccixjcji",
+   "name": "Lotte Bransen",
+   "aliases": [],
+   "dblp": [
+    "228/9298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-merino-dblpicxdgae",
+   "name": "Luis Merino",
+   "aliases": [],
+   "dblp": [
+    "82/3604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maaike-van-roy-dblpcigxecea",
+   "name": "Maaike Van Roy",
+   "aliases": [],
+   "dblp": [
+    "286/4240"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marina-estevez-almenzar-dblpdcfxjiab",
+   "name": "Marina Estévez-Almenzar",
+   "aliases": [],
+   "dblp": [
+    "325/9801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-jose-ramirez-quintana-dblprxmjoseramirezquintana",
+   "name": "María José Ramírez-Quintana",
+   "aliases": [],
+   "dblp": [
+    "r/MJoseRamirezQuintana"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:melanie-mitchell-dblpgjxbafd",
+   "name": "Melanie Mitchell",
+   "aliases": [],
+   "dblp": [
+    "69/1053"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:natalia-diaz-rodriguez-dblpbaxjjga",
+   "name": "Natalia Díaz Rodríguez",
+   "aliases": [],
+   "dblp": [
+    "10/9960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niall-donnelly-dblpfjxjhbj",
+   "name": "Niall Donnelly",
+   "aliases": [],
+   "dblp": [
+    "59/9719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pieter-robberechts-dblpcdixgdgh",
+   "name": "Pieter Robberechts",
+   "aliases": [],
+   "dblp": [
+    "238/6367"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raul-fabra-boluda-dblpcchxifaa",
+   "name": "Raül Fabra-Boluda",
+   "aliases": [],
+   "dblp": [
+    "227/8500"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ricardo-b-c-prudencio-dblphgxbbce",
+   "name": "Ricardo B. C. Prudêncio",
+   "aliases": [],
+   "dblp": [
+    "76/1124"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ricardo-baeza-yates-dblpbxrabaezayates",
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [],
+   "dblp": [
+    "b/RABaezaYates"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vicky-charisi-dblpbhdxgead",
+   "name": "Vicky Charisi",
+   "aliases": [],
+   "dblp": [
+    "173/6403"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:victor-vikram-odouard-dblpdajxibgd",
+   "name": "Victor Vikram Odouard",
+   "aliases": [],
+   "dblp": [
+    "309/8163"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wannes-meert-dblpicxdde",
+   "name": "Wannes Meert",
+   "aliases": [],
+   "dblp": [
+    "82/334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wenbo-ge-dblpdbbxbdfd",
+   "name": "Wenbo Ge",
+   "aliases": [],
+   "dblp": [
+    "311/1353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yael-moros-daval-dblpdcfxjiac",
+   "name": "Yael Moros-Daval",
+   "aliases": [],
+   "dblp": [
+    "325/9802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yeu-shin-fu-dblpchjxagcj",
+   "name": "Yeu-Shin Fu",
+   "aliases": [],
+   "dblp": [
+    "279/0629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhiliang-xiang-dblpdbjxfggf",
+   "name": "Zhiliang Xiang",
+   "aliases": [],
+   "dblp": [
+    "319/5665"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-b-tenebaum-dblpdeaxdjbi",
+   "name": "Joshua B. Tenebaum",
+   "aliases": [],
+   "dblp": [
+    "340/3918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tomer-d-ullman-dblpgexbaedc",
+   "name": "Tomer D. Ullman",
+   "aliases": [],
+   "dblp": [
+    "64/10432"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "ebem2022:000",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "The Relevance of Non-Human Errors in Machine Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ricardo-baeza-yates-dblpbxrabaezayates",
+     "as_printed": "Ricardo Baeza-Yates"
+    },
+    {
+     "id": "name:marina-estevez-almenzar-dblpdcfxjiab",
+     "as_printed": "Marina Estévez-Almenzar"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "On Young Children's Exploration, Aha! Moments and Explanations in Model Building for Self-Regulated Problem-Solving",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vicky-charisi-dblpbhdxgead",
+     "as_printed": "Vicky Charisi"
+    },
+    {
+     "id": "name:natalia-diaz-rodriguez-dblpbaxjjga",
+     "as_printed": "Natalia Díaz Rodríguez"
+    },
+    {
+     "id": "name:barbara-mawhin-dblpbejxdjia",
+     "as_printed": "Barbara Mawhin"
+    },
+    {
+     "id": "name:luis-merino-dblpicxdgae",
+     "as_printed": "Luis Merino"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "A Framework for Categorising AI Evaluation Instruments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:anthony-g-cohn-dblpcxanthonygcohn",
+     "as_printed": "Anthony G. Cohn"
+    },
+    {
+     "id": "name:jose-hernandez-orallo-dblphxjosehernandezorallo",
+     "as_printed": "José Hernández-Orallo"
+    },
+    {
+     "id": "name:julius-sechang-mboli-dblpbigxhhhe",
+     "as_printed": "Julius Sechang Mboli"
+    },
+    {
+     "id": "name:yael-moros-daval-dblpdcfxjiac",
+     "as_printed": "Yael Moros-Daval"
+    },
+    {
+     "id": "name:zhiliang-xiang-dblpdbjxfggf",
+     "as_printed": "Zhiliang Xiang"
+    },
+    {
+     "id": "name:lexin-zhou-dblpcabxeceh",
+     "as_printed": "Lexin Zhou"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Evaluating Sports Analytics Models: Challenges, Approaches, and Lessons Learned",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jesse-davis-dblpdxjessedavis",
+     "as_printed": "Jesse Davis"
+    },
+    {
+     "id": "name:lotte-bransen-dblpccixjcji",
+     "as_printed": "Lotte Bransen"
+    },
+    {
+     "id": "name:laurens-devos-dblpcfhxfaeg",
+     "as_printed": "Laurens Devos"
+    },
+    {
+     "id": "name:wannes-meert-dblpicxdde",
+     "as_printed": "Wannes Meert"
+    },
+    {
+     "id": "name:pieter-robberechts-dblpcdixgdgh",
+     "as_printed": "Pieter Robberechts"
+    },
+    {
+     "id": "name:jan-van-haaren-dblpbbhxejcd",
+     "as_printed": "Jan Van Haaren"
+    },
+    {
+     "id": "name:maaike-van-roy-dblpcigxecea",
+     "as_printed": "Maaike Van Roy"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Robustness Testing of Machine Learning Families using Instance-Level IRT-Difficulty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raul-fabra-boluda-dblpcchxifaa",
+     "as_printed": "Raül Fabra-Boluda"
+    },
+    {
+     "id": "name:cesar-ferri-dblpfxcesarferri",
+     "as_printed": "Cèsar Ferri"
+    },
+    {
+     "id": "name:fernando-martinez-plumed-dblphgxihhb",
+     "as_printed": "Fernando Martínez-Plumed"
+    },
+    {
+     "id": "name:maria-jose-ramirez-quintana-dblprxmjoseramirezquintana",
+     "as_printed": "María José Ramírez-Quintana"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "FERM: A FEature-space Representation Measure for Improved Model Evaluation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yeu-shin-fu-dblpchjxagcj",
+     "as_printed": "Yeu-Shin Fu"
+    },
+    {
+     "id": "name:wenbo-ge-dblpdbbxbdfd",
+     "as_printed": "Wenbo Ge"
+    },
+    {
+     "id": "name:jo-plested-dblpcdbxbaci",
+     "as_printed": "Jo Plested"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Evaluating Understanding on Conceptual Abstraction Benchmarks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:victor-vikram-odouard-dblpdajxibgd",
+     "as_printed": "Victor Vikram Odouard"
+    },
+    {
+     "id": "name:melanie-mitchell-dblpgjxbafd",
+     "as_printed": "Melanie Mitchell"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Item Response Theory to Evaluate Speech Synthesis: Beyond Synthetic Speech Difficulty",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chaina-santos-oliveira-dblpchdxjgjb",
+     "as_printed": "Chaina Santos Oliveira"
+    },
+    {
+     "id": "name:ricardo-b-c-prudencio-dblphgxbbce",
+     "as_printed": "Ricardo B. C. Prudêncio"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Evaluating Object Permanence in Embodied Agents using the Animal-AI Environment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:konstantinos-voudouris-dblpafxjahd",
+     "as_printed": "Konstantinos Voudouris"
+    },
+    {
+     "id": "name:niall-donnelly-dblpfjxjhbj",
+     "as_printed": "Niall Donnelly"
+    },
+    {
+     "id": "name:danaja-rutar-dblpdcfxbefa",
+     "as_printed": "Danaja Rutar"
+    },
+    {
+     "id": "name:ryan-burnell-dblpdcfxbdfd",
+     "as_printed": "Ryan Burnell"
+    },
+    {
+     "id": "name:john-burden-dblpcfjxfhah",
+     "as_printed": "John Burden"
+    },
+    {
+     "id": "name:jose-hernandez-orallo-dblphxjosehernandezorallo",
+     "as_printed": "José Hernández-Orallo"
+    },
+    {
+     "id": "name:lucy-cheke-dblpceixeddg",
+     "as_printed": "Lucy Cheke"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Reject Before You Run: Small Assessors Anticipate Big Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lexin-zhou-dblpcabxeceh",
+     "as_printed": "Lexin Zhou"
+    },
+    {
+     "id": "name:fernando-martinez-plumed-dblphgxihhb",
+     "as_printed": "Fernando Martínez-Plumed"
+    },
+    {
+     "id": "name:jose-hernandez-orallo-dblphxjosehernandezorallo",
+     "as_printed": "José Hernández-Orallo"
+    },
+    {
+     "id": "name:cesar-ferri-dblpfxcesarferri",
+     "as_printed": "Cèsar Ferri"
+    },
+    {
+     "id": "name:wout-schellaert-dblpdcexbhai",
+     "as_printed": "Wout Schellaert"
+    }
+   ]
+  },
+  {
+   "id": "ebem2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ebem2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jose-hernandez-orallo-dblphxjosehernandezorallo",
+     "as_printed": "José Hernández-Orallo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lucy-cheke-dblpceixeddg",
+     "as_printed": "Lucy Cheke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joshua-b-tenebaum-dblpdeaxdjbi",
+     "as_printed": "Joshua B. Tenebaum",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tomer-d-ullman-dblpgexbaedc",
+     "as_printed": "Tomer D. Ullman",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fernando-martinez-plumed-dblphgxihhb",
+     "as_printed": "Fernando Martínez-Plumed",
+     "role": "organizer"
+    },
+    {
+     "id": "name:danaja-rutar-dblpdcfxbefa",
+     "as_printed": "Danaja Rutar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:john-burden-dblpcfjxfhah",
+     "as_printed": "John Burden",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ryan-burnell-dblpdcfxbdfd",
+     "as_printed": "Ryan Burnell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wout-schellaert-dblpdcexbhai",
+     "as_printed": "Wout Schellaert",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

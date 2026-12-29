@@ -21,12 +21,30 @@
   },
   {
    "n": 2,
+   "year": 2009,
+   "dates": "July 11-17, 2009",
+   "place": "Pasadena, CA, USA",
+   "web": "http://www.ijcai.org/past/ijcai-09/",
+   "programme": true,
+   "host": "ijcai"
+  },
+  {
+   "n": 3,
    "year": 2013,
    "dates": "July 14-18, 2013",
    "place": "Bellevue, WA, USA",
    "web": "http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7104",
    "programme": true,
    "host": "aaai"
+  },
+  {
+   "n": 4,
+   "year": 2016,
+   "dates": "July 9-15, 2016",
+   "place": "New York, NY, USA",
+   "web": "http://ijcai-16.org",
+   "programme": true,
+   "host": "ijcai"
   }
  ],
  "people": [
@@ -259,11 +277,83 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chen-hajaj-dblpbddxbibj",
+   "name": "Chen Hajaj",
+   "aliases": [],
+   "dblp": [
+    "133/1819"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:enrico-h-gerding-dblpgxenricogerding",
+   "name": "Enrico H. Gerding",
+   "aliases": [],
+   "dblp": [
+    "g/EnricoGerding"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:esther-david-dblpdgxiag",
+   "name": "Esther David",
+   "aliases": [],
+   "dblp": [
+    "36/806"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ioannis-a-vetsikas-dblpiaxcfjc",
+   "name": "Ioannis A. Vetsikas",
+   "aliases": [],
+   "dblp": [
+    "80/2592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:norman-m-sadeh-dblpbixffac",
    "name": "Norman M. Sadeh",
    "aliases": [],
    "dblp": [
     "18/5502"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sofia-ceppi-dblpiixheji",
+   "name": "Sofia Ceppi",
+   "aliases": [],
+   "dblp": [
+    "88/7498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:valentin-robu-dblpeaxfbcc",
+   "name": "Valentin Robu",
+   "aliases": [],
+   "dblp": [
+    "40/5122"
    ],
    "orcid": "",
    "affiliations": [],
@@ -319,8 +409,32 @@
    ]
   },
   {
-   "id": "tada2013:000",
+   "id": "tada2009:000",
    "edition": 2,
+   "year": 2009,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tada2009:001",
+   "edition": 2,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:enrico-h-gerding-dblpgxenricogerding",
+     "as_printed": "Enrico H. Gerding",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "tada2013:000",
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "An Analysis of Power TAC 2013 Trial",
@@ -338,7 +452,7 @@
   },
   {
    "id": "tada2013:001",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Electricity Demand Forecasting using Gaussian Processes",
@@ -356,7 +470,7 @@
   },
   {
    "id": "tada2013:002",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Empirical Analysis of Auctioneer Profitability in QuiBids Penny Auctions",
@@ -386,7 +500,7 @@
   },
   {
    "id": "tada2013:003",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Accounting for Price Dependencies in Simultaneous Sealed-Bid Auctions",
@@ -412,7 +526,7 @@
   },
   {
    "id": "tada2013:004",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Initial Exploration of Machine Learning to Predict Customer Demand in an Energy Market Simulation",
@@ -430,7 +544,7 @@
   },
   {
    "id": "tada2013:005",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Organizers",
@@ -444,7 +558,7 @@
   },
   {
    "id": "tada2013:006",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Classification Driven Detection of Opportunistic Bids in TAC-SCM",
@@ -466,7 +580,7 @@
   },
   {
    "id": "tada2013:007",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "paper",
    "title": "Smart Charging of Electric Vehicles using Reinforcement Learning",
@@ -488,7 +602,7 @@
   },
   {
    "id": "tada2013:008",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "session",
    "title": "Organizers",
@@ -497,7 +611,7 @@
   },
   {
    "id": "tada2013:009",
-   "edition": 2,
+   "edition": 3,
    "year": 2013,
    "kind": "talk",
    "title": "Organizing committee",
@@ -506,6 +620,50 @@
     {
      "id": "name:vedran-podobnik-dblpgixbieb",
      "as_printed": "Vedran Podobnik",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "tada2016:000",
+   "edition": 4,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tada2016:001",
+   "edition": 4,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sofia-ceppi-dblpiixheji",
+     "as_printed": "Sofia Ceppi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:esther-david-dblpdgxiag",
+     "as_printed": "Esther David",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chen-hajaj-dblpbddxbibj",
+     "as_printed": "Chen Hajaj",
+     "role": "organizer"
+    },
+    {
+     "id": "name:valentin-robu-dblpeaxfbcc",
+     "as_printed": "Valentin Robu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ioannis-a-vetsikas-dblpiaxcfjc",
+     "as_printed": "Ioannis A. Vetsikas",
      "role": "organizer"
     }
    ]

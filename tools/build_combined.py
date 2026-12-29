@@ -49,8 +49,8 @@ import numpy as np
 
 from atlas_lib import CONFIDENCE, ROLE_KINDS, TALK_KINDS, WORK_KINDS, fold, load_yaml, name_key, name_parts, write_json
 from build_atlas import OTHER_WORK, PAIR, Union, given_compatible, has_initial, layout, short_given, stamp_page
-from together import (AIR, GAP as BETWEEN, IN_MIN, PLAIN, arrange, components, core_shape, edge, even_sizes, fair_size, free_shape, holds, off_edge, outline, oval, overlap,
-                      part_inside, petals, spread, stretched)
+from together import (AIR, GAP as BETWEEN, IN_MIN, PLAIN, arrange, components, core_shape, edge, even_sizes, fair_size, free_shape, holds, live_in, off_edge, outline, oval, overlap,
+                      part_inside, people_room, petals, spread, stretched)
 
 
 def galaxy_layout(people, edges, home, nconf, ties, hosts=None):
@@ -499,8 +499,10 @@ def seat_workshops(h, placed, hosts, stay, seated, nudge=False):
     if rest:
         # the middle for the people of h: as big as in their own layout, a little less when there is no room
         full = math.sqrt(OVAL * g["own"] ** 2 / (g["r"] ** 2 * wide))
-        for f in (1.0, 0.94, 0.88, 0.82, 0.76):
-            found = spread(g, rest, done, min(MIDDLE, full) * f, begin=stay if nudge else None, others=belt)
+        if "room" not in g:             # neighbours that reach far over h: its people live a little aside of the middle
+            g["room"] = people_room(g, OVAL * math.pi * g["own"] ** 2, done, belt) if belt else None
+        for f in (0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.58, 0.52, 0.46) if g["room"] else (1.0, 0.94, 0.88, 0.82, 0.76):
+            found = spread(g, rest, done, (1.0 if g["room"] else min(MIDDLE, full)) * f, begin=stay if nudge else None, others=belt)
             if found:
                 return {**out, **found}
         return None
@@ -670,7 +672,7 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
         for _ in range(40):
             if good:
                 tops, shops = start
-                tops = {h: {k: tops[h][k] for k in ("x", "y", "r", "core")} for h in tops}
+                tops = {h: {**{k: tops[h][k] for k in ("x", "y", "r", "core")}, "room": tops[h].get("room")} for h in tops}
             elif plan:
                 tops, shops = {h: dict(g) for h, g in plan[0].items()}, {w: (g["x"], g["y"]) for w, g in plan[1].items()}
             elif shared:
@@ -959,9 +961,9 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
     # (always in the same order of fields, so that a build without changes gives the same files)
-    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "free", "turn", "shape")
+    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "room", "free", "turn", "shape")
     full = {c: {**placed[c], "n": count[c], **inside(c, hosts, common)} for c in order}
-    galaxies = [{k: full[c][k] for k in fields if k in full[c]} for c in order]
+    galaxies = [{k: full[c][k] for k in fields if full[c].get(k) is not None} for c in order]
     return pos, galaxies
 
 
@@ -1007,27 +1009,27 @@ def squeeze_hosts(pos, home, galaxies):
                     d = abs(spot[p])
                     if d > 1e-9:
                         spot[p] *= (1 - EVEN + EVEN * math.sqrt((n + 0.5) / len(order)) / d)
-        k = 1.0
+        k, in_ = 1.0, live_in(g)            # (where its people live: usually the same oval as g, smaller; see people_room)
         if ins[g["c"]] > CROWD and "own" in g:
             # how far in do the workshops inside come? (24 points round each of them)
             free = 1.0
             for w in galaxies:
                 if g["c"] in hosts_in(w):
                     for a in (2 * math.pi * i / 24 for i in range(24)):
-                        dx, dy = w["x"] + (w["r"] + 40) * math.cos(a) - g["x"], w["y"] + (w["r"] + 40) * math.sin(a) - g["y"]
+                        dx, dy = w["x"] + (w["r"] + 40) * math.cos(a) - in_["x"], w["y"] + (w["r"] + 40) * math.sin(a) - in_["y"]
                         d = math.hypot(dx, dy) or 1.0
-                        free = min(free, d / edge(g, dx / d, dy / d))
+                        free = min(free, d / edge(in_, dx / d, dy / d))
             for o in galaxies:          # nobody stands in a belt where another conference overlaps this one
                 if o is not g and "own" in o and "in" not in o and math.hypot(o["x"] - g["x"], o["y"] - g["y"]) < o["r"] + g["r"]:
                     for x, y in overlap(g, o):
-                        dx, dy = x - g["x"], y - g["y"]
+                        dx, dy = x - in_["x"], y - in_["y"]
                         d = math.hypot(dx, dy) or 1.0
-                        free = min(free, 0.98 * d / edge(g, dx / d, dy / d))
+                        free = min(free, 0.98 * d / edge(in_, dx / d, dy / d))
             middle[g["c"]] = k = free
         for p, z in spot.items():
             d = abs(z) or 1.0
-            f = k * edge(g, z.real / d, z.imag / d)
-            out[p] = [round(g["x"] + z.real * f, 1), round(g["y"] + z.imag * f, 1)]
+            f = k * edge(in_, z.real / d, z.imag / d)
+            out[p] = [round(in_["x"] + z.real * f, 1), round(in_["y"] + z.imag * f, 1)]
     return out, middle
 
 
@@ -1248,7 +1250,7 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
             elif ws and c in (middle or {}):
                 # alone in a host full of workshops, but he or she took part in one of them: at the edge of
                 # the host's own people, on the side facing that workshop (the one with most co-workers)
-                w = gal[ws[0][1]]
+                w, g = gal[ws[0][1]], live_in(g)
                 a = math.atan2(w["y"] - g["y"], w["x"] - g["x"]) + ((h % 1000) / 1000 - 0.5) * 0.5
                 rim = 0.93 * middle[c] * edge(g, math.cos(a), math.sin(a))
                 x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
@@ -1265,7 +1267,7 @@ def galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middl
             else:
                 # near the edge of the galaxy (of its free middle, when it holds many workshops),
                 # turned a little where that spot lies under a workshop inside it
-                a = (h % 3600) / 3600 * 2 * math.pi
+                a, g = (h % 3600) / 3600 * 2 * math.pi, live_in(g)
                 for k in range(72):
                     rim = (0.93 * middle[c] if c in (middle or {}) else 0.88) * edge(g, math.cos(a), math.sin(a))
                     x0, y0 = g["x"] + rim * math.cos(a), g["y"] + rim * math.sin(a)
@@ -2128,7 +2130,7 @@ def main():
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
-        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "free", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
+        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "room", "free", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)

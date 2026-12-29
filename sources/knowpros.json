@@ -1,0 +1,545 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "knowpros",
+  "short": "KnowProS",
+  "name": "Workshop on Knowledge-based Techniques for Problem Solving and Reasoning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/IJCAI_atlas",
+  "site": "https://atlas-science.github.io/IJCAI_atlas/knowpros/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "July 9-15, 2016",
+   "place": "New York, NY, USA",
+   "web": "https://ceur-ws.org/Vol-1648",
+   "programme": true,
+   "host": "ijcai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sheila-a-mcilraith-dblpggxdccb",
+   "name": "Sheila A. McIlraith",
+   "aliases": [],
+   "dblp": [
+    "66/3221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alberto-camacho-dblpbiaxjbgi",
+   "name": "Alberto Camacho",
+   "aliases": [],
+   "dblp": [
+    "180/9168"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-j-muise-dblphaxbigc",
+   "name": "Christian J. Muise",
+   "aliases": [],
+   "dblp": [
+    "70/1862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jorge-a-baier-dblpifxfigg",
+   "name": "Jorge A. Baier",
+   "aliases": [],
+   "dblp": [
+    "85/5866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roman-bartak-dblpaexfdee",
+   "name": "Roman Barták",
+   "aliases": [],
+   "dblp": [
+    "04/5344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:agostino-dovier-dblpdxadovier",
+   "name": "Agostino Dovier",
+   "aliases": [],
+   "dblp": [
+    "d/ADovier"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:brent-mombourquette-dblpbejxbdbb",
+   "name": "Brent Mombourquette",
+   "aliases": [],
+   "dblp": [
+    "149/1311"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eleni-triantafillou-dblpbidxieda",
+   "name": "Eleni Triantafillou",
+   "aliases": [],
+   "dblp": [
+    "183/8430"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabio-fassetti-dblpjaxdjhh",
+   "name": "Fabio Fassetti",
+   "aliases": [],
+   "dblp": [
+    "90/3977"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabrizio-angiulli-dblpaxfabrizioangiulli",
+   "name": "Fabrizio Angiulli",
+   "aliases": [],
+   "dblp": [
+    "a/FabrizioAngiulli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:franz-wotawa-dblpwxfranzwotawa",
+   "name": "Franz Wotawa",
+   "aliases": [],
+   "dblp": [
+    "w/FranzWotawa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ife-adebara-dblpbghxjjci",
+   "name": "Ife Adebara",
+   "aliases": [],
+   "dblp": [
+    "167/9928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leon-illanes-dblpbddxbjbi",
+   "name": "Leon Illanes",
+   "aliases": [],
+   "dblp": [
+    "133/1918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luigi-palopoli-dblppxluigipalopoli",
+   "name": "Luigi Palopoli",
+   "aliases": [],
+   "dblp": [
+    "p/LuigiPalopoli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-gelfond-dblpcdxdag",
+   "name": "Michael Gelfond",
+   "aliases": [],
+   "dblp": [
+    "23/306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohan-sridharan-dblpdcxgbjh",
+   "name": "Mohan Sridharan",
+   "aliases": [],
+   "dblp": [
+    "32/6197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:neng-fa-zhou-dblpzxnengfazhou",
+   "name": "Neng-Fa Zhou",
+   "aliases": [],
+   "dblp": [
+    "z/NengFaZhou"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pamela-calvo-dblpbidxifcd",
+   "name": "Pamela Calvo",
+   "aliases": [],
+   "dblp": [
+    "183/8523"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rachel-ben-eliyahu-zohary-dblpbxrachelbeneliyahuzohary",
+   "name": "Rachel Ben-Eliyahu-Zohary",
+   "aliases": [],
+   "dblp": [
+    "b/RachelBenEliyahuZohary"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roxane-koitz-dblpbfgxjggc",
+   "name": "Roxane Koitz",
+   "aliases": [],
+   "dblp": [
+    "156/9662"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:veronica-dahl-dblpdxvdahl",
+   "name": "Verónica Dahl",
+   "aliases": [],
+   "dblp": [
+    "d/VDahl"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrico-pontelli-dblppxenricopontelli",
+   "name": "Enrico Pontelli",
+   "aliases": [],
+   "dblp": [
+    "p/EnricoPontelli"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:thomas-leo-mccluskey-dblpmxtlmccluskey",
+   "name": "Thomas Leo McCluskey",
+   "aliases": [],
+   "dblp": [
+    "m/TLMcCluskey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "knowpros2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Grammar Induction as Automated Transformation between Constraint Solving Models of Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ife-adebara-dblpbghxjjci",
+     "as_printed": "Ife Adebara"
+    },
+    {
+     "id": "name:veronica-dahl-dblpdxvdahl",
+     "as_printed": "Verónica Dahl"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Multiple-Origin-Multiple-Destination Path Finding with Minimal Arc Usage: Complexity and Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roman-bartak-dblpaexfdee",
+     "as_printed": "Roman Barták"
+    },
+    {
+     "id": "name:neng-fa-zhou-dblpzxnengfazhou",
+     "as_printed": "Neng-Fa Zhou"
+    },
+    {
+     "id": "name:agostino-dovier-dblpdxadovier",
+     "as_printed": "Agostino Dovier"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Decomposing Minimal Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rachel-ben-eliyahu-zohary-dblpbxrachelbeneliyahuzohary",
+     "as_printed": "Rachel Ben-Eliyahu-Zohary"
+    },
+    {
+     "id": "name:fabrizio-angiulli-dblpaxfabrizioangiulli",
+     "as_printed": "Fabrizio Angiulli"
+    },
+    {
+     "id": "name:fabio-fassetti-dblpjaxdjhh",
+     "as_printed": "Fabio Fassetti"
+    },
+    {
+     "id": "name:luigi-palopoli-dblppxluigipalopoli",
+     "as_printed": "Luigi Palopoli"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Assumption-Based Planning with Sensing via Contingent Planning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:pamela-calvo-dblpbidxifcd",
+     "as_printed": "Pamela Calvo"
+    },
+    {
+     "id": "name:jorge-a-baier-dblpifxfigg",
+     "as_printed": "Jorge A. Baier"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Strong-Cyclic Planning when Fairness is Not a Valid Assumption",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alberto-camacho-dblpbiaxjbgi",
+     "as_printed": "Alberto Camacho"
+    },
+    {
+     "id": "name:sheila-a-mcilraith-dblpggxdccb",
+     "as_printed": "Sheila A. McIlraith"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Non-Deterministic Planning with Temporally Extended Goals: Completing the Story for Finite and Infinite LTL (Amended Version)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alberto-camacho-dblpbiaxjbgi",
+     "as_printed": "Alberto Camacho"
+    },
+    {
+     "id": "name:eleni-triantafillou-dblpbidxieda",
+     "as_printed": "Eleni Triantafillou"
+    },
+    {
+     "id": "name:christian-j-muise-dblphaxbigc",
+     "as_printed": "Christian J. Muise"
+    },
+    {
+     "id": "name:jorge-a-baier-dblpifxfigg",
+     "as_printed": "Jorge A. Baier"
+    },
+    {
+     "id": "name:sheila-a-mcilraith-dblpggxdccb",
+     "as_printed": "Sheila A. McIlraith"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Numeric Planning via Search Space Abstraction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leon-illanes-dblpbddxbjbi",
+     "as_printed": "Leon Illanes"
+    },
+    {
+     "id": "name:sheila-a-mcilraith-dblpggxdccb",
+     "as_printed": "Sheila A. McIlraith"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "On Structural Properties to Improve FMEA-Based Abductive Diagnosis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:roxane-koitz-dblpbfgxjggc",
+     "as_printed": "Roxane Koitz"
+    },
+    {
+     "id": "name:franz-wotawa-dblpwxfranzwotawa",
+     "as_printed": "Franz Wotawa"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Belief State Estimation for Planning via Approximate Logical Filtering and Smoothing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:brent-mombourquette-dblpbejxbdbb",
+     "as_printed": "Brent Mombourquette"
+    },
+    {
+     "id": "name:christian-j-muise-dblphaxbigc",
+     "as_printed": "Christian J. Muise"
+    },
+    {
+     "id": "name:sheila-a-mcilraith-dblpggxdccb",
+     "as_printed": "Sheila A. McIlraith"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Using Knowledge Representation and Reasoning Tools in the Design of Robots",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohan-sridharan-dblpdcxgbjh",
+     "as_printed": "Mohan Sridharan"
+    },
+    {
+     "id": "name:michael-gelfond-dblpcdxdag",
+     "as_printed": "Michael Gelfond"
+    }
+   ]
+  },
+  {
+   "id": "knowpros2016:010",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "knowpros2016:011",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:roman-bartak-dblpaexfdee",
+     "as_printed": "Roman Barták",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-leo-mccluskey-dblpmxtlmccluskey",
+     "as_printed": "Thomas Leo McCluskey",
+     "role": "organizer"
+    },
+    {
+     "id": "name:enrico-pontelli-dblppxenricopontelli",
+     "as_printed": "Enrico Pontelli",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "bridgingr",
+  "short": "Bridging",
+  "name": "Workshop on Bridging the Gap between Human and Automated Reasoning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/bridgingr/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2016,
+   "dates": "July 9-15, 2016",
+   "place": "New York, NY, USA",
+   "web": "https://ceur-ws.org/Vol-1651",
+   "programme": true,
+   "host": "ijcai"
+  },
+  {
+   "n": 2,
+   "year": 2018,
+   "dates": "July 13-19, 2018",
+   "place": "Stockholm, Sweden",
+   "web": "https://ceur-ws.org/Vol-2261",
+   "programme": true,
+   "host": "ijcai"
+  },
+  {
+   "n": 3,
+   "year": 2019,
+   "dates": "August 10-16, 2019",
+   "place": "Macao, China",
+   "web": "https://www.ijcai19.org",
+   "programme": true,
+   "host": "ijcai"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:steffen-holldobler-dblpeixebf",
+   "name": "Steffen Hölldobler",
+   "aliases": [],
+   "dblp": [
+    "48/415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulrich-furbach-dblpfxulrichfurbach",
+   "name": "Ulrich Furbach",
+   "aliases": [],
+   "dblp": [
+    "f/UlrichFurbach"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-ragni-dblpjixibd",
+   "name": "Marco Ragni",
+   "aliases": [],
+   "dblp": [
+    "98/813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanuelle-anna-dietz-dblpbdaxidhe",
+   "name": "Emmanuelle-Anna Dietz",
+   "aliases": [],
+   "dblp": [
+    "130/8374"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-schon-dblpddxeihg",
+   "name": "Claudia Schon",
+   "aliases": [],
+   "dblp": [
+    "33/4876"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aaron-sloman-dblpcdxfdch",
+   "name": "Aaron Sloman",
+   "aliases": [],
+   "dblp": [
+    "23/5327"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abeer-dyoub-dblpcafxabad",
+   "name": "Abeer Dyoub",
+   "aliases": [],
+   "dblp": [
+    "205/0103"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexei-lisitsa-dblphdxgbea",
+   "name": "Alexei Lisitsa",
+   "aliases": [],
+   "dblp": [
+    "73/6140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexei-vernitski-dblpjdxbiec",
+   "name": "Alexei Vernitski",
+   "aliases": [],
+   "dblp": [
+    "93/1842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alison-pease-dblphdxceeh",
+   "name": "Alison Pease",
+   "aliases": [],
+   "dblp": [
+    "73/2447"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ana-oliveira-da-costa-dblpcbcxdide",
+   "name": "Ana Oliveira da Costa",
+   "aliases": [],
+   "dblp": [
+    "212/3834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-fish-dblpdexgheb",
+   "name": "Andrew Fish",
+   "aliases": [],
+   "dblp": [
+    "34/6741"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonis-c-kakas-dblpkxantonisckakas",
+   "name": "Antonis C. Kakas",
+   "aliases": [],
+   "dblp": [
+    "k/AntonisCKakas"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:charlotte-raty-dblpcddxedcf",
+   "name": "Charlotte Raty",
+   "aliases": [],
+   "dblp": [
+    "233/4325"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christian-freksa-dblpfxchristianfreksa",
+   "name": "Christian Freksa",
+   "aliases": [],
+   "dblp": [
+    "f/ChristianFreksa"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:florian-furbach-dblpbfhxghag",
+   "name": "Florian Furbach",
+   "aliases": [],
+   "dblp": [
+    "157/6706"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesca-toni-dblptxfrancescatoni",
+   "name": "Francesca Toni",
+   "aliases": [],
+   "dblp": [
+    "t/FrancescaToni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ilir-kola-dblpbidxifad",
+   "name": "Ilir Kola",
+   "aliases": [],
+   "dblp": [
+    "183/8503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lawrence-s-moss-dblpibxhcb",
+   "name": "Lawrence S. Moss",
+   "aliases": [],
+   "dblp": [
+    "81/721"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:loizos-michael-dblpcbxghda",
+   "name": "Loizos Michael",
+   "aliases": [],
+   "dblp": [
+    "21/6730"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcos-cramer-dblpfaxiddg",
+   "name": "Marcos Cramer",
+   "aliases": [],
+   "dblp": [
+    "50/8336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathieu-guillaume-dblpccgxdebf",
+   "name": "Mathieu Guillaume",
+   "aliases": [],
+   "dblp": [
+    "226/3415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:naveen-sundar-govindarajulu-dblpajxdeac",
+   "name": "Naveen Sundar Govindarajulu",
+   "aliases": [],
+   "dblp": [
+    "09/3402"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sangeet-khemlani-dblpggxhjca",
+   "name": "Sangeet Khemlani",
+   "aliases": [],
+   "dblp": [
+    "66/7920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:selmer-bringsjord-dblpjjxdjde",
+   "name": "Selmer Bringsjord",
+   "aliases": [],
+   "dblp": [
+    "99/3934"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sjur-k-dyrkolbotn-dblpghxbbcfb",
+   "name": "Sjur K. Dyrkolbotn",
+   "aliases": [],
+   "dblp": [
+    "67/11251"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefania-costantini-dblpcxstefaniacostantini",
+   "name": "Stefania Costantini",
+   "aliases": [],
+   "dblp": [
+    "c/StefaniaCostantini"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:truls-pedersen-dblpgbxbbcgi",
+   "name": "Truls Pedersen",
+   "aliases": [],
+   "dblp": [
+    "61/11268"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ursula-martin-dblpjexfeee",
+   "name": "Ursula Martin",
+   "aliases": [],
+   "dblp": [
+    "94/5444"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:valentina-pitoni-dblpcaixccff",
+   "name": "Valentina Pitoni",
+   "aliases": [],
+   "dblp": [
+    "208/2255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "bridgingr2016:000",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Automating Human Inference",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sangeet-khemlani-dblpggxhjca",
+     "as_printed": "Sangeet Khemlani"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:001",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Syllogistic Reasoning under the Weak Completion Semantics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ana-oliveira-da-costa-dblpcbcxdide",
+     "as_printed": "Ana Oliveira da Costa"
+    },
+    {
+     "id": "name:emmanuelle-anna-dietz-dblpbdaxidhe",
+     "as_printed": "Emmanuelle-Anna Dietz"
+    },
+    {
+     "id": "name:steffen-holldobler-dblpeixebf",
+     "as_printed": "Steffen Hölldobler"
+    },
+    {
+     "id": "name:marco-ragni-dblpjixibd",
+     "as_printed": "Marco Ragni"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:002",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Relating Strong Spatial Cognition to Symbolic Problem Solving - An Example",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ulrich-furbach-dblpfxulrichfurbach",
+     "as_printed": "Ulrich Furbach"
+    },
+    {
+     "id": "name:florian-furbach-dblpbfhxghag",
+     "as_printed": "Florian Furbach"
+    },
+    {
+     "id": "name:christian-freksa-dblpfxchristianfreksa",
+     "as_printed": "Christian Freksa"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:003",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Crowdsourcing Theorem Proving via Natural Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:naveen-sundar-govindarajulu-dblpajxdeac",
+     "as_printed": "Naveen Sundar Govindarajulu"
+    },
+    {
+     "id": "name:selmer-bringsjord-dblpjjxdjde",
+     "as_printed": "Selmer Bringsjord"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:004",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Argumentation: Reconciling Human and Automated Reasoning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:antonis-c-kakas-dblpkxantonisckakas",
+     "as_printed": "Antonis C. Kakas"
+    },
+    {
+     "id": "name:loizos-michael-dblpcbxghda",
+     "as_printed": "Loizos Michael"
+    },
+    {
+     "id": "name:francesca-toni-dblptxfrancescatoni",
+     "as_printed": "Francesca Toni"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:005",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Two-Valued Logic is Not Sufficient to Model Human Reasoning, but Three-Valued Logic is: A Formal Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marco-ragni-dblpjixibd",
+     "as_printed": "Marco Ragni"
+    },
+    {
+     "id": "name:emmanuelle-anna-dietz-dblpbdaxidhe",
+     "as_printed": "Emmanuelle-Anna Dietz"
+    },
+    {
+     "id": "name:ilir-kola-dblpbidxifad",
+     "as_printed": "Ilir Kola"
+    },
+    {
+     "id": "name:steffen-holldobler-dblpeixebf",
+     "as_printed": "Steffen Hölldobler"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:006",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Commonsense Reasoning Meets Theorem Proving",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ulrich-furbach-dblpfxulrichfurbach",
+     "as_printed": "Ulrich Furbach"
+    },
+    {
+     "id": "name:claudia-schon-dblpddxeihg",
+     "as_printed": "Claudia Schon"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:007",
+   "edition": 1,
+   "year": 2016,
+   "kind": "paper",
+   "title": "Natural Vision and Mathematics: Seeing Impossibilities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:aaron-sloman-dblpcdxfdch",
+     "as_printed": "Aaron Sloman"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2016:008",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bridgingr2016:009",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:claudia-schon-dblpddxeihg",
+     "as_printed": "Claudia Schon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ulrich-furbach-dblpfxulrichfurbach",
+     "as_printed": "Ulrich Furbach",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:000",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Ethical Decision Making under the Weak Completion Semantics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steffen-holldobler-dblpeixebf",
+     "as_printed": "Steffen Hölldobler"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:001",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Automating \"Human-Like\" Example-Use in Mathematics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alison-pease-dblphdxceeh",
+     "as_printed": "Alison Pease"
+    },
+    {
+     "id": "name:ursula-martin-dblpjexfeee",
+     "as_printed": "Ursula Martin"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:002",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "A Formal Analysis of Enthymematic Arguments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sjur-k-dyrkolbotn-dblpghxbbcfb",
+     "as_printed": "Sjur K. Dyrkolbotn"
+    },
+    {
+     "id": "name:truls-pedersen-dblpgbxbbcgi",
+     "as_printed": "Truls Pedersen"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:003",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Reflection and Introspection for Humanized Intelligent Agents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stefania-costantini-dblpcxstefaniacostantini",
+     "as_printed": "Stefania Costantini"
+    },
+    {
+     "id": "name:abeer-dyoub-dblpcafxabad",
+     "as_printed": "Abeer Dyoub"
+    },
+    {
+     "id": "name:valentina-pitoni-dblpcaixccff",
+     "as_printed": "Valentina Pitoni"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:004",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Towards Human Readability of Automated Unknottedness Proofs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrew-fish-dblpdexgheb",
+     "as_printed": "Andrew Fish"
+    },
+    {
+     "id": "name:alexei-lisitsa-dblphdxgbea",
+     "as_printed": "Alexei Lisitsa"
+    },
+    {
+     "id": "name:alexei-vernitski-dblpjdxbiec",
+     "as_printed": "Alexei Vernitski"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:005",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Reasoning About the Sizes of Sets: Progress, Problems, and Prospects",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lawrence-s-moss-dblpibxhcb",
+     "as_printed": "Lawrence S. Moss"
+    },
+    {
+     "id": "name:charlotte-raty-dblpcddxedcf",
+     "as_printed": "Charlotte Raty"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:006",
+   "edition": 2,
+   "year": 2018,
+   "kind": "paper",
+   "title": "Directionality of Attacks in Natural Language Argumentation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marcos-cramer-dblpfaxiddg",
+     "as_printed": "Marcos Cramer"
+    },
+    {
+     "id": "name:mathieu-guillaume-dblpccgxdebf",
+     "as_printed": "Mathieu Guillaume"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2018:007",
+   "edition": 2,
+   "year": 2018,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bridgingr2018:008",
+   "edition": 2,
+   "year": 2018,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:claudia-schon-dblpddxeihg",
+     "as_printed": "Claudia Schon",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "bridgingr2019:000",
+   "edition": 3,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bridgingr2019:001",
+   "edition": 3,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ulrich-furbach-dblpfxulrichfurbach",
+     "as_printed": "Ulrich Furbach",
+     "role": "organizer"
+    },
+    {
+     "id": "name:steffen-holldobler-dblpeixebf",
+     "as_printed": "Steffen Hölldobler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-ragni-dblpjixibd",
+     "as_printed": "Marco Ragni",
+     "role": "organizer"
+    },
+    {
+     "id": "name:claudia-schon-dblpddxeihg",
+     "as_printed": "Claudia Schon",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

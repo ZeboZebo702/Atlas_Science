@@ -25,6 +25,7 @@ import numpy as np
 from scipy.optimize import minimize
 from scipy.spatial import ConvexHull
 
+SHUT = 0.4         # neighbours leave less than this share of the room its people need in the middle of a conference: see people_room
 IN_MIN = 0.1       # with less than this share of its area inside one of its conferences a common workshop is reported
 STEPS = 72         # an outline is given in this many directions ...
 FINE = 180         # ... and that of a long thin galaxy in this many
@@ -314,6 +315,78 @@ def overlap(g, o, steps=FINE):
     return list(zip(x[inside].tolist(), y[inside].tolist()))
 
 
+def people_room(g, need, taken, others):
+    """Where the people of the conference g live when its neighbours cover much of its middle: the biggest oval inside g that
+    keeps out of the conferences `others` overlapping it and of the circles `taken` [(x, y, r)] (common workshops).
+    need: the area its people want; the oval gets no bigger than that. None when the middle of g is free enough: then the
+    people live there, as in all other conferences.
+    Example: IJCAI has common workshops with all its eight neighbours, so NeurIPS and CVPR reach far over it. An oval in the
+    exact middle of IJCAI had room for one seventh of its people; the free part lies a little aside.
+    Returns [along, across, turn, length, width / length]: the place of its centre and its turn as seen from g (in units of
+    its size, along and across g), so that it moves and turns together with g."""
+    turn, wide = math.radians(g["core"][0]), g["core"][1]
+    near = 1.0
+    for o in others:
+        for x, y in overlap(g, o):
+            u, v = x - g["x"], y - g["y"]
+            d = math.hypot(u, v) or 1.0
+            near = min(near, d / edge({**g, "shape": oval(g["core"]).tolist()}, u / d, v / d))
+    if math.pi * g["r"] ** 2 * wide * near ** 2 > SHUT * need:
+        return None
+    t = np.arange(48) * math.pi / 24
+    ring = np.stack([np.cos(t), np.sin(t)])
+    gap = 0.01 * g["r"]
+    at = lambda u, v: (g["x"] + g["r"] * (u * math.cos(turn) - v * math.sin(turn)),                     # noqa: E731
+                       g["y"] + g["r"] * (u * math.sin(turn) + v * math.cos(turn)))
+
+    def free(x, y):
+        room = np.minimum(-off_edge(g, x, y), np.min([off_edge(o, x, y) for o in others], 0))
+        for a, b, r in taken:
+            room = np.minimum(room, np.hypot(x - a, y - b) - r)
+        return room > gap
+
+    def longest(u, v, q, w):
+        """The biggest length of an oval at (u, v), turned by q degrees, of the form w, that stays free (in steps of 1/100)."""
+        a, b = ring[0], w * ring[1]
+        c, d = math.cos(math.radians(q)), math.sin(math.radians(q))
+        size = np.arange(1, 101)[:, None] / 100
+        ok = free(*at(u + size * (a * c - b * d), v + size * (a * d + b * c))).all(1)
+        return (100 if ok.all() else int(np.argmin(ok))) / 100
+    best, most = (0.0,), math.sqrt(need / (math.pi * g["r"] ** 2))
+    us, vs = np.meshgrid(np.arange(-0.9, 0.91, 0.05), np.arange(-0.9, 0.91, 0.1) * wide)
+    inner = free(*at(us, vs))
+    for u, v in zip(us[inner].tolist(), vs[inner].tolist()):
+        for q in range(0, 180, 15):
+            for w in (0.3, 0.45, 0.65, 0.9):
+                n = min(longest(u, v, q, w), most / math.sqrt(w))
+                best = max(best, (n * n * w, u, v, q, w, n))
+    if len(best) == 1:
+        return None
+    for step in (0.02, 0.01, 0.005):                    # and a little better round the best one
+        _, u, v, q, w, _ = best
+        for du in (-step, 0, step):
+            for dv in (-step, 0, step):
+                for dq in (-200 * step, 0, 200 * step):
+                    for dw in (-5 * step, 0, 5 * step):
+                        if 0.2 <= w + dw <= 1:
+                            n = min(longest(u + du, v + dv, q + dq, w + dw), most / math.sqrt(w + dw))
+                            best = max(best, (n * n * (w + dw), u + du, v + dv, q + dq, w + dw, n))
+    _, u, v, q, w, n = best
+    return [round(float(u), 4), round(float(v), 4), round(q % 180, 1), round(float(n), 4), round(float(w), 3)]
+
+
+def live_in(g):
+    """The oval in the middle of the galaxy g where its own people live, as a galaxy of its own (see people_room);
+    g itself (the same form, smaller, is used then) when it has no such place."""
+    if not g.get("room"):
+        return g
+    u, v, q, n, w = g["room"]
+    turn = math.radians(g["core"][0])
+    core = [round((g["core"][0] + q) % 360, 1), w, 0.0]
+    return {"x": g["x"] + g["r"] * (u * math.cos(turn) - v * math.sin(turn)), "y": g["y"] + g["r"] * (u * math.sin(turn) + v * math.cos(turn)),
+            "r": g["r"] * n, "core": core, "shape": oval(core).tolist()}
+
+
 def spread(g, sizes, taken, middle, tries=4, begin=None, others=()):
     """Places for the workshops inside the galaxy g (an egg, see off_edge), spread evenly over the ring between its edge
     and its middle, the same egg `middle` times as big, which belongs to its own people.
@@ -331,6 +404,9 @@ def spread(g, sizes, taken, middle, tries=4, begin=None, others=()):
     T = np.array([[(x - g["x"]) / UNIT, (y - g["y"]) / UNIT, q / UNIT] for x, y, q in taken] or [[1e3, 1e3, 0.0]])
     here = {**g, "x": 0.0, "y": 0.0, "r": g["r"] / UNIT}
     core = {**here, "r": here["r"] * middle}
+    if g.get("room"):           # its people live a little aside (see people_room)
+        core = live_in(here)
+        core["r"] *= middle
     away = [{**o, "x": (o["x"] - g["x"]) / UNIT, "y": (o["y"] - g["y"]) / UNIT, "r": o["r"] / UNIT} for o in others]
     I, J = np.triu_indices(n, 1)
 
