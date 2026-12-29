@@ -31,6 +31,7 @@ Run:  python3 tools/build_combined.py            (keeps old positions; a new con
       python3 tools/build_combined.py --layout   (new positions for everyone, the whole universe; needs networkx)
       python3 tools/build_combined.py --sizes    (galaxies too small for their people get larger, those too close go apart)
 """
+import bisect
 import cmath
 import collections
 import concurrent.futures
@@ -233,6 +234,7 @@ OVAL = 0.62        # an oval has about this share of the area of the full circle
 MIDDLE = 0.72      # ... which is at most this share as long and as wide as the host
 FILL = 0.55        # workshops inside a host cover about this share of the ring around the middle
 RIM = 0.9          # people of a conference with "even" who were laid out further out than this have no co-authors in the big group
+SIDES = 48         # ... and the directions in which they are spread one by one (see nearer)
 EVEN = 0.6         # how evenly the people of a conference with a "free" outline are spread (0 = as laid out, 1 = fully)
 # A workshop held with a crowded host at least this share of its years is packed inside it like one held with it
 # always (SNTA: 6 of 7 times with HPDC); below it, it sticks out of the edge by the years held elsewhere.
@@ -1008,6 +1010,26 @@ def whole(q):
     return q ** 0.56 * (0.84 + 0.16 * q ** 8)
 
 
+def nearer(spot):
+    """{person: the share of the people in the same direction from the centre who stand nearer to it}. By direction, not for the whole
+    circle at once: the big group of co-authors is not round, and beside its short sides an empty crescent would stay (AAAI, NeurIPS).
+    The circle is cut into SIDES sectors, each looks at its neighbours too; a person between the middles of two sectors gets the
+    mean of both, weighted, so that nobody jumps at a border."""
+    side = {p: cmath.phase(z) / 2 / math.pi % 1 * SIDES for p, z in spot.items()}
+    far = [[] for _ in range(SIDES)]
+    for p, z in spot.items():
+        for k in (-1, 0, 1):
+            far[(int(side[p]) + k) % SIDES].append(abs(z))
+    for f in far:
+        f.sort()
+    out = {}
+    for p, z in spot.items():
+        i, t = divmod(side[p] - 0.5, 1)
+        out[p] = sum(w * (bisect.bisect_left(f, abs(z)) + bisect.bisect_right(f, abs(z)) + 1) / 2 / (len(f) + 1)
+                     for w, f in ((1 - t, far[int(i) % SIDES]), (t, far[(int(i) + 1) % SIDES])))
+    return out
+
+
 def evenly(g, a):
     """The direction a (in radians) in a round galaxy -> the direction in the oval of g, so that people who stood evenly in the
     circle stand evenly in the oval too: without this they would crowd at its two flat sides."""
@@ -1052,11 +1074,11 @@ def squeeze_hosts(pos, home, galaxies):
                 # spread more evenly: halfway between the distance from the centre and the distance the person would
                 # have if all stood equally close together (then half of the area holds half of the people)
                 order = sorted(spot, key=lambda p: (abs(spot[p]), p))
+                near = nearer(spot) if "even" in g else {}
                 for n, p in enumerate(order):
                     d = abs(spot[p])
                     if d > 1e-9:
-                        spot[p] *= whole((n + 0.5) / len(order)) / d if "even" in g else \
-                            1 - EVEN + EVEN * math.sqrt((n + 0.5) / len(order)) / d
+                        spot[p] *= whole(near[p]) / d if "even" in g else 1 - EVEN + EVEN * math.sqrt((n + 0.5) / len(order)) / d
         k, in_ = 1.0, live_in(g)            # (where its people live: usually the same oval as g, smaller; see people_room)
         if ins[g["c"]] > CROWD and "own" in g:
             # how far in do the workshops inside come? (24 points round each of them)
@@ -2177,7 +2199,12 @@ def main():
         pos, middle = squeeze_hosts(pos, home, galaxies)     # a host full of workshops: its people in the middle
         for g in galaxies:                      # for the page (not kept in data/): where the people of such a host begin
             if g["c"] in middle:
-                g["up"] = round(live_in(g)["y"] - middle[g["c"]] * edge(live_in(g), 0, -1))
+                l = live_in(g)
+                g["up"] = round(l["y"] - middle[g["c"]] * edge(l, 0, -1))
+                if "even" in g:                 # (one long oval of people: its topmost point, where its name stands)
+                    top = min(((l["y"] + middle[g["c"]] * edge(l, math.cos(a), math.sin(a)) * math.sin(a), a)
+                               for a in (k * math.pi / 180 for k in range(180, 361))))
+                    g["up"], g["upx"] = round(top[0]), round(l["x"] + middle[g["c"]] * edge(l, math.cos(top[1]), math.sin(top[1])) * math.cos(top[1]))
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle)
         pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
         pos = pull_lonely(pos, copies, home, galaxies)       # a circle far from everyone: in among the others
