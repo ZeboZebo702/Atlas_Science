@@ -286,8 +286,6 @@ def stamp_page(root, title, desc, joint=False):
     if not joint:
         html = re.sub(r"<!-- joint atlas only.*?<!-- /joint atlas only -->\n", "", html, flags=re.S)
     html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1)
-    html = re.sub(r'<meta property="og:title" content="[^"]*">',
-                  '<meta property="og:title" content="' + t.replace('"', "&quot;") + '">', html, count=1)
     html = re.sub(r'<meta name="description" content="[^"]*">',
                   '<meta name="description" content="' + desc.replace("&", "&amp;") + '">', html, count=1)
     html = re.sub(r'<h1 id="h1">.*?</h1>', f'<h1 id="h1">{t}</h1>', html, count=1)
