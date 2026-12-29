@@ -617,9 +617,12 @@ function atlasBoot(A, API) {
   // name stood among theirs, and nobody could tell what the big group below was.
   const covered = new Map();
   const isCovered = g => {
-    if (!covered.has(g.c)) covered.set(g.c, g.up !== undefined && GAL.some(o => o !== g && !INSIDE.has(o.c) && within(o, g.x, g.y - reachOf(g, -Math.PI / 2) * 0.92)));
+    if (!covered.has(g.c)) covered.set(g.c, g.upx !== undefined || g.up !== undefined && GAL.some(o => o !== g && !INSIDE.has(o.c) && within(o, g.x, g.y - reachOf(g, -Math.PI / 2) * 0.92)));
     return covered.get(g.c);
   };
+  // (a conference whose people fill one long oval always has its name above the upper end of the oval, not on the people:
+  // "upx" is where that end is. Example: ICML, whose oval goes up to the right.)
+  const nameX = g => g.upx !== undefined && !INSIDE.has(g.c) ? g.upx : g.x;
   const galLabel = (g, sc) => {
     const ws = INSIDE.has(g.c), lines = twoLines(CONFS[g.c].short);
     // (a long thin galaxy gets a name for its width, not for its length)
@@ -645,7 +648,7 @@ function atlasBoot(A, API) {
     GAL.filter(g => !INSIDE.has(g.c)).sort((a, b) => b.r - a.r).forEach(g => {
       const L = galLabel(g, sc), w = Math.max(...L.lines.map(l => l.length)) * L.fs * 0.3, h = L.fs * (1.1 * L.lines.length + 1);
       const top = L.y - L.fs, end = g.y + reachOf(g, Math.PI / 2);
-      const hit = (y, w, h) => taken.some(t => Math.abs(t.x - g.x) < t.w + w && y < t.y + t.h && t.y < y + h);
+      const hit = (y, w, h) => taken.some(t => Math.abs(t.x - nameX(g)) < t.w + w && y < t.y + t.h && t.y < y + h);
       let y = top;
       while (y < end && hit(y, w, h)) y += L.fs * 0.25;
       if (y >= end) {
@@ -653,12 +656,12 @@ function atlasBoot(A, API) {
         if (g.n < 50 && hit(y, w, h)) { lowered.set(g.c, NaN); return; }
       }
       if (y > top) lowered.set(g.c, y - top);
-      taken.push({ x: g.x, y, w, h });
+      taken.push({ x: nameX(g), y, w, h });
       if (L.px >= 14) {
         const under = y + L.fs * (L.lines.length + 0.1);
         taken.pop();
-        if (hit(under, 1.9 * L.fs, 0.6 * L.fs)) NOSUM.add(g.c); else taken.push({ x: g.x, y: under, w: 1.9 * L.fs, h: 0.6 * L.fs });
-        taken.push({ x: g.x, y, w, h });
+        if (hit(under, 1.9 * L.fs, 0.6 * L.fs)) NOSUM.add(g.c); else taken.push({ x: nameX(g), y: under, w: 1.9 * L.fs, h: 0.6 * L.fs });
+        taken.push({ x: nameX(g), y, w, h });
       }
     });
     return lowered;
@@ -1255,7 +1258,7 @@ function atlasBoot(A, API) {
           // the names of the galaxies (and their "... people" line) are taken first, so numbers do not cover them
           const placed = GAL.filter(g => CF.has(g.c) && galLabel(g, scB).show).map(g => {
             const L = galLabel(g, scB), w = Math.max(...L.lines.map(l => l.length));
-            return [g.x, L.y - L.fs * 0.1 + (L.lines.length - 1) * L.fs * 0.5, w * L.fs * 0.4 + 30 / scB, L.fs * (0.8 + 0.5 * L.lines.length)];
+            return [nameX(g), L.y - L.fs * 0.1 + (L.lines.length - 1) * L.fs * 0.5, w * L.fs * 0.4 + 30 / scB, L.fs * (0.8 + 0.5 * L.lines.length)];
           });
           ctx.globalAlpha = fade; ctx.textAlign = "center"; ctx.textBaseline = "middle";
           ctx.font = `600 ${fs}px Instrument Sans, system-ui, sans-serif`;
@@ -1370,11 +1373,11 @@ function atlasBoot(A, API) {
       GAL.forEach(g => {
         if (!behind.has(g.c) || !seen(g)) return;
         const L = galLabel(g, sc), mid = [(lo.x + hi.x) / 2, (lo.y + hi.y) / 2];
-        const own = L.y - L.fs > lo.y && L.y < hi.y && g.x > lo.x && g.x < hi.x;      // its own place is in the view
+        const own = L.y - L.fs > lo.y && L.y < hi.y && nameX(g) > lo.x && nameX(g) < hi.x;      // its own place is in the view
         if (own ? L.px < 7 : !within(g, ...mid, 1.1)) return;
         const fs = own ? L.fs : 18 / sc, y0 = own ? L.y : lo.y + (34 + 24 * row++) / sc;
         const lines = own ? L.lines : [`within ${CONFS[g.c].short}`];
-        drawName(ctx, lines.map((line, i) => ({ y: y0 + i * fs, segs: [[line, fs]] })), own ? g.x : mid[0], { ...L, fs }, sc, css("--muted"), 0.8);
+        drawName(ctx, lines.map((line, i) => ({ y: y0 + i * fs, segs: [[line, fs]] })), own ? nameX(g) : mid[0], { ...L, fs }, sc, css("--muted"), 0.8);
       });
     }
     net.on("afterDrawing", ctx => {
@@ -1398,12 +1401,12 @@ function atlasBoot(A, API) {
           if (i) ty += fs * (L.ws ? 1.05 : 1.0);
           return { y: ty, segs: parts(line) };
         });
-        drawName(ctx, rows, g.x, L, sc, galColor(g.c), a);
+        drawName(ctx, rows, nameX(g), L, sc, galColor(g.c), a);
         ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
         ctx.lineWidth = (L.ws ? 4 : 5) / sc; ctx.strokeStyle = css("--surface");
         ctx.font = `${fs * 0.55}px Instrument Sans, system-ui, sans-serif`; ctx.fillStyle = css("--muted");
         const n = peopleIn(g.c), sub = `${n === null ? "…" : n.toLocaleString("en")} people`;
-        if (L.px >= (L.ws ? 11 : 14) && !NOSUM.has(g.c)) { ctx.strokeText(sub, g.x, ty + fs * 0.7); ctx.fillText(sub, g.x, ty + fs * 0.7); }
+        if (L.px >= (L.ws ? 11 : 14) && !NOSUM.has(g.c)) { ctx.strokeText(sub, nameX(g), ty + fs * 0.7); ctx.fillText(sub, nameX(g), ty + fs * 0.7); }
         ctx.restore();
       });
     });
