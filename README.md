@@ -78,6 +78,8 @@ one person can be followed **across conferences**, and co-author links can be se
 | AIES: AAAI/ACM Conference on AI, Ethics, and Society (2018-2025, held with AAAI until 2020) | [site](https://atlas-science.github.io/AIES_atlas/) · [repository](https://github.com/ATLAS-science/AIES_atlas) |
 | IJCAI: International Joint Conference on Artificial Intelligence (1969-2026) | [site](https://atlas-science.github.io/IJCAI_atlas/) · [repository](https://github.com/ATLAS-science/IJCAI_atlas) |
 | 41 workshops held only with IJCAI (1991-2025) | [list](https://github.com/ATLAS-science/IJCAI_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/IJCAI_atlas) (a folder for each) |
+| AISTATS: International Conference on Artificial Intelligence and Statistics (1995-2026) | [site](https://atlas-science.github.io/AISTATS_atlas/) · [repository](https://github.com/ATLAS-science/AISTATS_atlas) |
+| 4 workshops held only with AISTATS (2010, 2026) | [list](https://github.com/ATLAS-science/AISTATS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/AISTATS_atlas) (a folder for each) |
 
 ## What you see
 
