@@ -1,0 +1,903 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dndialogues",
+  "short": "Dungeons, Neurons & Dialogues",
+  "name": "Workshop on Dungeons, Neurons, and Dialogues: Social Interaction Dynamics in Contextual Games",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/dndialogues/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "September 15-18, 2024",
+   "place": "Glasgow, UK",
+   "web": "https://dnd-sidc.github.io/index2024.html",
+   "programme": true,
+   "host": "acii"
+  },
+  {
+   "n": 2,
+   "year": 2025,
+   "dates": "March 3-6, 2025",
+   "place": "Melbourne, Australia",
+   "web": "https://dnd-sidc.github.io/index2025.html",
+   "programme": true,
+   "host": "hri"
+  },
+  {
+   "n": 3,
+   "year": 2026,
+   "dates": "September 14-17, 2026",
+   "place": "Padua, Italy",
+   "web": "https://dnd-sidc.github.io",
+   "programme": true,
+   "host": "icann"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:pablo-barros-dblpbcjxccig",
+   "name": "Pablo Barros",
+   "aliases": [],
+   "dblp": [
+    "129/2286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bruno-fernandes-dblpbdjxihbe",
+   "name": "Bruno Fernandes",
+   "aliases": [
+    "Bruno J. T. Fernandes"
+   ],
+   "dblp": [
+    "139/8714"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-n-yannakakis-dblpafxcfhg",
+   "name": "Georgios N. Yannakakis",
+   "aliases": [],
+   "dblp": [
+    "05/2576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-pereira-dblpbidxeiai",
+   "name": "Alexandre Pereira",
+   "aliases": [],
+   "dblp": [
+    "183/4808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:antonios-liapis-dblpafxbaijb",
+   "name": "Antonios Liapis",
+   "aliases": [],
+   "dblp": [
+    "05/10891"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-triglia-dblpeaexffhg",
+   "name": "Laura Triglia",
+   "aliases": [],
+   "dblp": [
+    "404/5576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-kerzel-dblphaxbbaed",
+   "name": "Matthias Kerzel",
+   "aliases": [],
+   "dblp": [
+    "70/11043"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandra-sciutti-dblphjxfbd",
+   "name": "Alessandra Sciutti",
+   "aliases": [],
+   "dblp": [
+    "79/513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ahmed-khalifa-dblpcgxbagheyb",
+   "name": "Ahmed Khalifa",
+   "aliases": [],
+   "dblp": [
+    "26/10674-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:connor-gade-dblpcejxiebf",
+   "name": "Connor Gäde",
+   "aliases": [],
+   "dblp": [
+    "249/8415"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-weiner-dblpcadxecac",
+   "name": "Daniel Weiner",
+   "aliases": [],
+   "dblp": [
+    "203/4202"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emmanouil-xylakis-dblpcddxihci",
+   "name": "Emmanouil Xylakis",
+   "aliases": [],
+   "dblp": [
+    "233/8728"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-rea-dblpaexbbadd",
+   "name": "Francesco Rea",
+   "aliases": [],
+   "dblp": [
+    "04/11033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriel-silva-dblpdfxbbdee",
+   "name": "Gabriel Silva",
+   "aliases": [],
+   "dblp": [
+    "35/11344"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:guyonne-rogier-dblpeaexggbi",
+   "name": "Guyonne Rogier",
+   "aliases": [],
+   "dblp": [
+    "404/6618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hauke-bunning",
+   "name": "Hauke Bünning",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jan-gerrit-habekost-dblpdehxcfeg",
+   "name": "Jan-Gerrit Habekost",
+   "aliases": [],
+   "dblp": [
+    "347/2546"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leandro-h-de-s-silva-dblpcgbxbjhe",
+   "name": "Leandro H. de S. Silva",
+   "aliases": [],
+   "dblp": [
+    "261/1974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luciana-machado-lins",
+   "name": "Luciana Machado Lins",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mariana-da-silva-barros-dblpdahxjddj",
+   "name": "Mariana da Silva Barros",
+   "aliases": [],
+   "dblp": [
+    "307/9339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-barthet-dblpdadxahbb",
+   "name": "Matthew Barthet",
+   "aliases": [],
+   "dblp": [
+    "303/0711"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathalia-cauas-dblpdgixibha",
+   "name": "Nathália Cauás",
+   "aliases": [],
+   "dblp": [
+    "368/8170"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raj-korpan-dblpcagxgcaj",
+   "name": "Raj Korpan",
+   "aliases": [],
+   "dblp": [
+    "206/6209"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:roberto-gallotta-dblpdcaxegib",
+   "name": "Roberto Gallotta",
+   "aliases": [],
+   "dblp": [
+    "320/4681"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-wermter-dblpadxdjbe",
+   "name": "Stefan Wermter",
+   "aliases": [],
+   "dblp": [
+    "03/3914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vittorio-guerrieri-dblpeaexgchd",
+   "name": "Vittorio Guerrieri",
+   "aliases": [],
+   "dblp": [
+    "404/6273"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikhil-churamani-dblpcacxgcbf",
+   "name": "Nikhil Churamani",
+   "aliases": [],
+   "dblp": [
+    "202/6215"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pietro-gravino-dblpgfxbbeej",
+   "name": "Pietro Gravino",
+   "aliases": [],
+   "dblp": [
+    "65/11449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eduardo-benitez-sandoval-dblpbexjcff",
+   "name": "Eduardo Benítez Sandoval",
+   "aliases": [],
+   "dblp": [
+    "14/9255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leticia-berto-dblpciexhdeg",
+   "name": "Letícia Berto",
+   "aliases": [],
+   "dblp": [
+    "284/7346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ozge-nilay-yalcin-dblpcaexcdif",
+   "name": "Özge Nilay Yalçin",
+   "aliases": [],
+   "dblp": [
+    "204/2385"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dndialogues2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "The Scream Stream: Multimodal Affect Analysis of Horror Game Spaces",
+   "session": "",
+   "people": [
+    {
+     "id": "name:emmanouil-xylakis-dblpcddxihci",
+     "as_printed": "Emmanouil Xylakis"
+    },
+    {
+     "id": "name:antonios-liapis-dblpafxbaijb",
+     "as_printed": "Antonios Liapis"
+    },
+    {
+     "id": "name:georgios-n-yannakakis-dblpafxcfhg",
+     "as_printed": "Georgios N. Yannakakis"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Mullet's Gambit: Explaining Learned Strategies in the Chef's Hat Multiplayer Card Game",
+   "session": "",
+   "people": [
+    {
+     "id": "name:laura-triglia-dblpeaexffhg",
+     "as_printed": "Laura Triglia"
+    },
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros"
+    },
+    {
+     "id": "name:francesco-rea-dblpaexbbadd",
+     "as_printed": "Francesco Rea"
+    },
+    {
+     "id": "name:alessandra-sciutti-dblphjxfbd",
+     "as_printed": "Alessandra Sciutti"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Affectively Framework: Towards Human-Like Affect-Based Agents",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthew-barthet-dblpdadxahbb",
+     "as_printed": "Matthew Barthet"
+    },
+    {
+     "id": "name:roberto-gallotta-dblpdcaxegib",
+     "as_printed": "Roberto Gallotta"
+    },
+    {
+     "id": "name:ahmed-khalifa-dblpcgxbagheyb",
+     "as_printed": "Ahmed Khalifa"
+    },
+    {
+     "id": "name:antonios-liapis-dblpafxbaijb",
+     "as_printed": "Antonios Liapis"
+    },
+    {
+     "id": "name:georgios-n-yannakakis-dblpafxcfhg",
+     "as_printed": "Georgios N. Yannakakis"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "There's no Human in Charge: Playing Chef's Hat with a Large Language Model Based Agent",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-pereira-dblpbidxeiai",
+     "as_printed": "Alexandre Pereira"
+    },
+    {
+     "id": "name:bruno-fernandes-dblpbdjxihbe",
+     "as_printed": "Bruno Fernandes"
+    },
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Exploring Self-Concept as a Motivational Factor in Tabletop Gaming through Identification Processes: Study Design and Theoretical Framework",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vittorio-guerrieri-dblpeaexgchd",
+     "as_printed": "Vittorio Guerrieri"
+    },
+    {
+     "id": "name:guyonne-rogier-dblpeaexggbi",
+     "as_printed": "Guyonne Rogier"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Nova: A Dynamic Emotion-Based Narrator for Competitive Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathalia-cauas-dblpdgixibha",
+     "as_printed": "Nathália Cauás"
+    },
+    {
+     "id": "name:leandro-h-de-s-silva-dblpcgbxbjhe",
+     "as_printed": "Leandro H. de S. Silva"
+    },
+    {
+     "id": "name:bruno-fernandes-dblpbdjxihbe",
+     "as_printed": "Bruno J. T. Fernandes"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dndialogues2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Keynote by Özge Nilay Yalçin",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ozge-nilay-yalcin-dblpcaexcdif",
+     "as_printed": "Özge Nilay Yalçin"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Keynote by Pietro Gravino",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pietro-gravino-dblpgfxbbeej",
+     "as_printed": "Pietro Gravino"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Keynote by Alessandra Sciutti",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alessandra-sciutti-dblphjxfbd",
+     "as_printed": "Alessandra Sciutti"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:010",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Keynote by Georgios N. Yannakakis",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:georgios-n-yannakakis-dblpafxcfhg",
+     "as_printed": "Georgios N. Yannakakis"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2024:011",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dndialogues2024:012",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikhil-churamani-dblpcacxgcbf",
+     "as_printed": "Nikhil Churamani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laura-triglia-dblpeaexffhg",
+     "as_printed": "Laura Triglia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthias-kerzel-dblphaxbbaed",
+     "as_printed": "Matthias Kerzel",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2025:000",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Health and Engagement Evaluator Model: A Novel Concept to Evaluate a Multi-Person Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:luciana-machado-lins",
+     "as_printed": "Luciana Machado Lins"
+    },
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Hybrid Voting-Based Task Assignment in Role-Playing Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniel-weiner-dblpcadxecac",
+     "as_printed": "Daniel Weiner"
+    },
+    {
+     "id": "name:raj-korpan-dblpcagxgcaj",
+     "as_printed": "Raj Korpan"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "I Am the Upgrade: Surpassing RL Agents on Chef's Hat with a Multi-Step Reasoning LLM Based Agent",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-pereira-dblpbidxeiai",
+     "as_printed": "Alexandre Pereira"
+    },
+    {
+     "id": "name:bruno-fernandes-dblpbdjxihbe",
+     "as_printed": "Bruno Fernandes"
+    },
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2025:003",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Explaining the Performance of Different Reward Strategies for Chef's Hat Players Based on Loss Value and Q-Value",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gabriel-silva-dblpdfxbbdee",
+     "as_printed": "Gabriel Silva"
+    },
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2025:004",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dndialogues2025:005",
+   "edition": 2,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Decision Games in HRI: Limitations and Opportunities",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:eduardo-benitez-sandoval-dblpbexjcff",
+     "as_printed": "Eduardo Benítez Sandoval"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2025:006",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dndialogues2025:007",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikhil-churamani-dblpcacxgcbf",
+     "as_printed": "Nikhil Churamani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laura-triglia-dblpeaexffhg",
+     "as_printed": "Laura Triglia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthias-kerzel-dblphaxbbaed",
+     "as_printed": "Matthias Kerzel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pietro-gravino-dblpgfxbbeej",
+     "as_printed": "Pietro Gravino",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2026:000",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game",
+   "session": "",
+   "people": [
+    {
+     "id": "name:connor-gade-dblpcejxiebf",
+     "as_printed": "Connor Gäde"
+    },
+    {
+     "id": "name:matthias-kerzel-dblphaxbbaed",
+     "as_printed": "Matthias Kerzel"
+    },
+    {
+     "id": "name:hauke-bunning",
+     "as_printed": "Hauke Bünning"
+    },
+    {
+     "id": "name:jan-gerrit-habekost-dblpdehxcfeg",
+     "as_printed": "Jan-Gerrit Habekost"
+    },
+    {
+     "id": "name:mariana-da-silva-barros-dblpdahxjddj",
+     "as_printed": "Mariana da Silva Barros"
+    },
+    {
+     "id": "name:stefan-wermter-dblpadxdjbe",
+     "as_printed": "Stefan Wermter"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2026:001",
+   "edition": 3,
+   "year": 2026,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dndialogues2026:002",
+   "edition": 3,
+   "year": 2026,
+   "kind": "invited",
+   "title": "From Learning to Teamwork: Toward Cognitive Robots That Grow, Adapt, and Collaborate",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:leticia-berto-dblpciexhdeg",
+     "as_printed": "Letícia Berto"
+    }
+   ]
+  },
+  {
+   "id": "dndialogues2026:003",
+   "edition": 3,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dndialogues2026:004",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:pablo-barros-dblpbcjxccig",
+     "as_printed": "Pablo Barros",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nikhil-churamani-dblpcacxgcbf",
+     "as_printed": "Nikhil Churamani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laura-triglia-dblpeaexffhg",
+     "as_printed": "Laura Triglia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthias-kerzel-dblphaxbbaed",
+     "as_printed": "Matthias Kerzel",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pietro-gravino-dblpgfxbbeej",
+     "as_printed": "Pietro Gravino",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
