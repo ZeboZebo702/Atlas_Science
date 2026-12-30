@@ -470,7 +470,8 @@ def seat_workshops(h, placed, hosts, stay, seated, nudge=False):
                                     math.hypot(x - o["x"], y - o["y"]) >= r + o["r"] + top_gap for o in tops))
     ovals = {o["c"] for o in tops if "own" in o}
     # the conferences that overlap h in a belt of common workshops (see together.py): the others stay out of the belt
-    belt = [o for o in tops if "own" in o and math.hypot(o["x"] - g["x"], o["y"] - g["y"]) < o["r"] + g["r"] and overlap(g, o)]
+    # ("over": its people live across the empty tips of its neighbours, so do its workshops: IJCAI)
+    belt = [] if "over" in g else [o for o in tops if "own" in o and math.hypot(o["x"] - g["x"], o["y"] - g["y"]) < o["r"] + g["r"] and overlap(g, o)]
 
     def put(w, x, y):
         out[w] = (round(x, 1), round(y, 1))
@@ -695,7 +696,7 @@ def lay_petals(placed, groups, area, own, core, hosts, common, many, pairs, old_
                 x, y = (placed[h][k] for k in "xy") if h in placed else (0.0, 0.0)
                 tops = {h: {"x": x, "y": y, "r": round(size[h] / math.sqrt(core[h][1]), 1), "core": core[h]}}
             start, crowd = (tops, shops), {}
-            local = {**{w: placed[w] for w in hosts}, **{h: {"c": h, "own": own[h], **tops[h]} for h in group}}
+            local = {**{w: placed[w] for w in hosts}, **{h: {"c": h, "own": own[h], **tops[h], **({"over": 1} if old_gal.get(h, {}).get("over") else {})} for h in group}}
             seats = dict(shops)
             for h in sorted(group & many, key=lambda h: (-tops[h]["r"], h)):
                 spots = seat_workshops(h, local, hosts, stay, seats)
@@ -921,6 +922,8 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
     for c in placed:                # its people fill its middle evenly, without an empty ring (see squeeze_hosts)
         if old_gal.get(c, {}).get("even"):
             placed[c]["even"] = 1
+        if old_gal.get(c, {}).get("over"):
+            placed[c]["over"] = 1
     for c in placed:
         if c in petal:
             core[c], size[c] = placed[c]["core"], placed[c]["r"]
@@ -987,7 +990,7 @@ def update_galaxies(people, edges, home, ids, saved, ties, hosts=None, members=N
         pos[p] = [round(x, 1), round(y, 1)]
     order = sorted(placed, key=lambda c: (-placed[c]["r"], c))
     # (always in the same order of fields, so that a build without changes gives the same files)
-    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "room", "free", "even", "thin", "turn", "shape")
+    fields = ("c", "x", "y", "r", "own", "n", "in", "share", "in2", "ins", "core", "room", "free", "even", "over", "thin", "turn", "shape")
     full = {c: {**placed[c], "n": count[c], **inside(c, hosts, common)} for c in order}
     galaxies = [{k: full[c][k] for k in fields if full[c].get(k) is not None} for c in order]
     return pos, galaxies
@@ -1048,6 +1051,8 @@ def squeeze_hosts(pos, home, galaxies):
     Example: DATE: its people fill an oval 0.7 times as long and as wide as the galaxy, the workshops lie around it.
     "even" in galaxies.json: the people of this conference fill its free middle evenly, the guests among them, so that there is
     no empty ring between a dense heart and a rim (the owner's wish of 2026-12-29, about CVPR); a little denser in the middle.
+    "over": its people may stand where the empty tips of its neighbours reach over it (nobody of the neighbours lives there): the wish
+    of 2026-12-29 about IJCAI, whose people were pressed into a small spot between two empty ends of their own galaxy.
     Only the positions shown are changed; data/galaxies.json keeps the layout itself.
     Returns the new positions and {galaxy: the size of its free middle, compared with the whole galaxy}."""
     out, middle = dict(pos), {}
@@ -1090,7 +1095,7 @@ def squeeze_hosts(pos, home, galaxies):
                         dx, dy = w["x"] + far * math.cos(a) - in_["x"], w["y"] + far * math.sin(a) - in_["y"]
                         d = math.hypot(dx, dy) or 1.0
                         free = min(free, d / edge(in_, dx / d, dy / d))
-            for o in galaxies:          # nobody stands in a belt where another conference overlaps this one
+            for o in [] if "over" in g else galaxies:          # nobody stands in a belt where another conference overlaps this one
                 if o is not g and "own" in o and "in" not in o and math.hypot(o["x"] - g["x"], o["y"] - g["y"]) < o["r"] + g["r"]:
                     for x, y in overlap(g, o):
                         dx, dy = x - in_["x"], y - in_["y"]
@@ -2232,7 +2237,7 @@ def main():
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
-        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "room", "free", "even", "thin", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
+        **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "room", "free", "even", "over", "thin", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }
     shorts = [c["conference"]["short"] for c in confs]
     names = " and ".join([", ".join(shorts[:-1]), shorts[-1]]) if len(shorts) > 1 else "".join(shorts)

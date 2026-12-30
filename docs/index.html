@@ -947,17 +947,22 @@ function atlasBoot(A, API) {
   // where many people stand close together, weaker where there are few, and fades out to nothing at the edge.
   // A small picture (at most 128 points wide) holds how strong the colour is at each point: SKY parts are a
   // plain fade from the middle of the oval to its edge, the rest is the people of the far picture, blurred.
+  // The plain fade lies only where the conference has something: its people and workshops, and a little (REACH, a share of
+  // its size) around them. Its own oval may reach further, far over a neighbour, to a workshop common with a third
+  // conference: that part has no colour (the owner's wish of 2026-12-30, about the two empty green ends of IJCAI).
   const BIGFIRST = GAL ? GAL.slice().sort((a, b) => b.r - a.r) : [];
-  const SKY = 0.45, CLOUD = 0.3, LINES = 0.05, clouds = new Map();
+  const SKY = 0.45, CLOUD = 0.3, LINES = 0.05, REACH = 0.05, clouds = new Map();
   // the workshops held with this conference and others: its colour reaches softly around them (ROSS: SC, HPDC and ICS)
   const sharedOf = g => GAL.filter(w => w.ins && (w.in === g.c || w.ins.includes(g.c)));
+  const shopsOf = new Map();                    // conference -> all workshops that lie in it, its own and the common ones
+  (GAL || []).forEach(w => new Set([w.in, ...(w.ins || [])]).forEach(h => { if (h !== undefined) shopsOf.set(h, [...(shopsOf.get(h) || []), w]); }));
   const fadeAt = (g, x, y, by) => {             // 1 in the middle of the oval g, 0 from `by` times its size on, no edge between
     const dx = x - g.x, dy = y - g.y, q = Math.hypot(dx, dy) / (reachOf(g, Math.atan2(dy, dx)) * by);
     return q >= 1 ? 0 : (1 - q * q) ** 2;
   };
   function cloudBase(g) {
     const friends = sharedOf(g), H = Math.max(g.r * 1.35, ...friends.map(w => Math.max(Math.abs(w.x - g.x), Math.abs(w.y - g.y)) + w.r * 1.6));
-    const S = g.r > 1500 ? 128 : g.r > 500 ? 64 : 40, base = new Float32Array(S * S);
+    const S = g.r > 1500 ? 128 : g.r > 500 ? 64 : 40, base = new Float32Array(S * S), shops = new Float32Array(S * S);
     const step = 2 * H / S, X = i => g.x - H + (i + 0.5) * step, Y = j => g.y - H + (j + 0.5) * step, near = new Float32Array(S * S);
     // each workshop colours only the points around itself (CVPR has 312 of them: all points for each would take a second)
     const clip = v => Math.max(0, Math.min(S - 1, v));
@@ -966,11 +971,16 @@ function atlasBoot(A, API) {
       for (let j = at(w.y - far, g.y); j <= at(w.y + far, g.y); j++) for (let i = at(w.x - far, g.x); i <= at(w.x + far, g.x); i++)
         near[j * S + i] = Math.max(near[j * S + i], fadeAt(w, X(i), Y(j), 1.6));
     });
-    for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) {
-      const own = fadeAt(g, X(i), Y(j), 1.12);
-      base[j * S + i] = own + near[j * S + i] * (1 - own) * 0.45;
-    }
-    return { g, H, S, base, cv: document.createElement("canvas") };
+    // where a workshop of this conference lies (1), its own and the common ones
+    (shopsOf.get(g.c) || []).forEach(w => {
+      const far = w.r * Math.max(1, ...(w.shape || [])) + step / 2, at = (v, o) => clip(Math.floor((v - o + H) / step));
+      for (let j = at(w.y - far, g.y); j <= at(w.y + far, g.y); j++) for (let i = at(w.x - far, g.x); i <= at(w.x + far, g.x); i++) {
+        const dx = X(i) - w.x, dy = Y(j) - w.y;
+        if (Math.hypot(dx, dy) <= reachOf(w, Math.atan2(dy, dx)) + step * 0.7) shops[j * S + i] = 1;
+      }
+    });
+    for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) base[j * S + i] = fadeAt(g, X(i), Y(j), 1.12);
+    return { g, H, S, base, near, shops, cv: document.createElement("canvas") };
   }
   // The average of the points around each point, three times: a soft blur
   function blur(a, S, n) {
@@ -992,7 +1002,7 @@ function atlasBoot(A, API) {
   function makeCloud(g, col, pic) {
     const c = clouds.get(g.c) || cloudBase(g), { S, H, base } = c;
     clouds.set(g.c, c);
-    if (pic !== undefined) c.people = null;
+    if (pic !== undefined) c.people = c.cover = null;
     if (pic) {
       const t = document.createElement("canvas"); t.width = t.height = S;
       const x = t.getContext("2d", { willReadFrequently: true }), w = S * pic.R / H;
@@ -1010,15 +1020,19 @@ function atlasBoot(A, API) {
       try {
         const px = x.getImageData(0, 0, S, S).data, a = new Float32Array(S * S);
         for (let i = 0; i < a.length; i++) a[i] = px[4 * i + 3] / 255;
+        const some = a.map((v, i) => v > 0.004 || c.shops[i] ? 1 : 0);     // (blur() uses `a` up)
         const d = blur(a, S, Math.max(1, Math.round(S / 32))), top = d.reduce((m, v) => Math.max(m, v), 0) || 1;
         c.people = d.map(v => (v / top) ** 0.6);
+        // the part of the oval that is not empty: people and workshops, blurred and cut off at the top
+        c.cover = blur(some, S, Math.max(1, Math.round(REACH * g.r / (2 * H / S)))).map(v => Math.min(1, v * 4));
       } catch (err) { /* the page may not read pictures here: the plain fade is enough */ }
     }
     c.cv.width = c.cv.height = S; c.col = col;
     const x = c.cv.getContext("2d"), im = x.createImageData(S, S);
     for (let i = 0; i < base.length; i++) {
-      const rim = Math.min(1, base[i] * 12);    // the last bit of the way out: down to nothing
-      im.data[4 * i + 3] = 255 * (c.people ? SKY * base[i] + (1 - SKY) * c.people[i] * rim : SKY * base[i]);
+      const own = c.cover ? base[i] * c.cover[i] : base[i], full = own + c.near[i] * (1 - own) * 0.45;
+      const rim = Math.min(1, full * 12);    // the last bit of the way out: down to nothing
+      im.data[4 * i + 3] = 255 * (c.people ? SKY * full + (1 - SKY) * c.people[i] * rim : SKY * full);
     }
     x.putImageData(im, 0, 0);
     x.globalCompositeOperation = "source-in"; x.fillStyle = col; x.fillRect(0, 0, S, S);
