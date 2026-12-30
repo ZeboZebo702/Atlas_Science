@@ -82,6 +82,8 @@ one person can be followed **across conferences**, and co-author links can be se
 | 4 workshops held only with AISTATS (2010, 2026) | [list](https://github.com/ATLAS-science/AISTATS_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/AISTATS_atlas) (a folder for each) |
 | ICANN: International Conference on Artificial Neural Networks (1991-2026) | [site](https://atlas-science.github.io/ICANN_atlas/) · [repository](https://github.com/ATLAS-science/ICANN_atlas) |
 | 24 workshops held only with ICANN (2005-2026) | [list](https://github.com/ATLAS-science/ICANN_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICANN_atlas) (a folder for each) |
+| ICDL: IEEE International Conference on Development and Learning, ICDL-EpiRob in 2011-2020 (2000-2026) | [site](https://atlas-science.github.io/ICDL_atlas/) · [repository](https://github.com/ATLAS-science/ICDL_atlas) |
+| 35 workshops held only with ICDL (2014-2026) | [list](https://github.com/ATLAS-science/ICDL_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICDL_atlas) (a folder for each) |
 
 ## What you see
 

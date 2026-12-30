@@ -1,0 +1,792 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "aicogdev",
+  "short": "AI:CogDev",
+  "name": "Workshop on Architecting Intelligence: Exploring Intersections in Cognitive Robotics and Developmental Learning",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/aicogdev/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "May 20-23, 2024",
+   "place": "Austin, Texas, USA",
+   "web": "https://sites.google.com/view/aicogdev-workshop/",
+   "programme": true,
+   "host": "icdl"
+  },
+  {
+   "n": 2,
+   "year": 2025,
+   "dates": "September 16-19, 2025",
+   "place": "Prague, Czech Republic",
+   "web": "https://sites.google.com/view/aicogdev-workshop/",
+   "programme": true,
+   "host": "icdl"
+  },
+  {
+   "n": 3,
+   "year": 2026,
+   "dates": "September 15-18, 2026",
+   "place": "Kyoto, Japan",
+   "web": "https://sites.google.com/view/aicogdev-workshop/",
+   "programme": true,
+   "host": "icdl"
+  },
+  {
+   "n": 4,
+   "year": 2026,
+   "dates": "September 7-9, 2026",
+   "place": "Manchester, UK",
+   "web": "https://sites.google.com/view/aicogdev-workshop/",
+   "programme": true,
+   "host": "taros"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:ricardo-ribeiro-gudwin-dblpcaxgajc",
+   "name": "Ricardo Ribeiro Gudwin",
+   "aliases": [],
+   "dblp": [
+    "20/6092"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leticia-berto-dblpciexhdeg",
+   "name": "Letícia Berto",
+   "aliases": [],
+   "dblp": [
+    "284/7346"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandra-sciutti-dblphjxfbd",
+   "name": "Alessandra Sciutti",
+   "aliases": [],
+   "dblp": [
+    "79/513"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:esther-luna-colombini-dblpgdxgfig",
+   "name": "Esther Luna Colombini",
+   "aliases": [],
+   "dblp": [
+    "63/6586"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matej-hoffmann-dblpdcxiccj",
+   "name": "Matej Hoffmann",
+   "aliases": [],
+   "dblp": [
+    "32/8229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexandre-pitti-dblpdcxfdff",
+   "name": "Alexandre Pitti",
+   "aliases": [],
+   "dblp": [
+    "32/5355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dario-pasquali-dblpcegxgjif",
+   "name": "Dario Pasquali",
+   "aliases": [],
+   "dblp": [
+    "246/6985"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elisabetta-zibetti-dblpgexgcbj",
+   "name": "Elisabetta Zibetti",
+   "aliases": [],
+   "dblp": [
+    "64/6219"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francesco-rea-dblpaexbbadd",
+   "name": "Francesco Rea",
+   "aliases": [],
+   "dblp": [
+    "04/11033"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francisco-m-lopez-dblpddfxbcif",
+   "name": "Francisco M. López",
+   "aliases": [],
+   "dblp": [
+    "335/1285"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giulio-sandini-dblpfexghc",
+   "name": "Giulio Sandini",
+   "aliases": [],
+   "dblp": [
+    "54/672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-de-lellis-rossi-dblpciexhcjj",
+   "name": "Leonardo de Lellis Rossi",
+   "aliases": [],
+   "dblp": [
+    "284/7299"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lola-canamero-dblpjixijh",
+   "name": "Lola Cañamero",
+   "aliases": [],
+   "dblp": [
+    "98/897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lorenzo-aloe-dblpebdxdbda",
+   "name": "Lorenzo Aloe",
+   "aliases": [],
+   "dblp": [
+    "413/3130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:magdalena-yordanova-dblpdccxdgfj",
+   "name": "Magdalena Yordanova",
+   "aliases": [],
+   "dblp": [
+    "322/3659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raphael-d-urso-dblpebixgbjc",
+   "name": "Raphael D'Urso",
+   "aliases": [],
+   "dblp": [
+    "418/6192"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:salvatore-maria-anzalone-dblpagxcdff",
+   "name": "Salvatore Maria Anzalone",
+   "aliases": [],
+   "dblp": [
+    "06/2355"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sofiane-boucenna-dblpfcxhjja",
+   "name": "Sofiane Boucenna",
+   "aliases": [],
+   "dblp": [
+    "52/7990"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:verena-v-hafner-dblpddxfdef",
+   "name": "Verena V. Hafner",
+   "aliases": [],
+   "dblp": [
+    "33/5345"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marco-gabriele-fedozzi-dblpebhxficd",
+   "name": "Marco Gabriele Fedozzi",
+   "aliases": [],
+   "dblp": [
+    "417/5823"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jochen-triesch-dblpcexcjbi",
+   "name": "Jochen Triesch",
+   "aliases": [],
+   "dblp": [
+    "24/2918"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:renan-lima-baima-dblpbiexcjff",
+   "name": "Renan Lima Baima",
+   "aliases": [],
+   "dblp": [
+    "184/2955"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ana-tanevska-dblpcbfxiidj",
+   "name": "Ana Tanevska",
+   "aliases": [],
+   "dblp": [
+    "215/8839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:francisco-cruz-dblpbexffaj",
+   "name": "Francisco Cruz",
+   "aliases": [],
+   "dblp": [
+    "14/5509"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mehdi-hellou-dblpcgcxbiie",
+   "name": "Mehdi Hellou",
+   "aliases": [],
+   "dblp": [
+    "262/1884"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vieri-giuliano-santucci-dblpbcexaccj",
+   "name": "Vieri Giuliano Santucci",
+   "aliases": [],
+   "dblp": [
+    "124/0229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yukie-nagai-dblpacxgegf",
+   "name": "Yukie Nagai",
+   "aliases": [],
+   "dblp": [
+    "02/6465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "aicogdev2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Memory-Feedback Controllers for Lifelong Sensorimotor Learning in Humanoid Robots",
+   "session": "",
+   "people": [
+    {
+     "id": "name:magdalena-yordanova-dblpdccxdgfj",
+     "as_printed": "Magdalena Yordanova"
+    },
+    {
+     "id": "name:verena-v-hafner-dblpddxfdef",
+     "as_printed": "Verena V. Hafner"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "The Developmental Route to Synthetic Consciousness",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jochen-triesch-dblpcexcjbi",
+     "as_printed": "Jochen Triesch"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Interplay of Learning and Scaffolding in Human and Robot Development",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yukie-nagai-dblpacxgegf",
+     "as_printed": "Yukie Nagai"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:leticia-berto-dblpciexhdeg",
+     "as_printed": "Letícia Berto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-gabriele-fedozzi-dblpebhxficd",
+     "as_printed": "Marco Gabriele Fedozzi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ana-tanevska-dblpcbfxiidj",
+     "as_printed": "Ana Tanevska",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:000",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Touch as a Stress Buffer: A Bio-Inspired Robot Model for Adaptive Social Interaction Based on Hormone Regulation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lorenzo-aloe-dblpebdxdbda",
+     "as_printed": "Lorenzo Aloe"
+    },
+    {
+     "id": "name:salvatore-maria-anzalone-dblpagxcdff",
+     "as_printed": "Salvatore Maria Anzalone"
+    },
+    {
+     "id": "name:elisabetta-zibetti-dblpgexgcbj",
+     "as_printed": "Elisabetta Zibetti"
+    },
+    {
+     "id": "name:lola-canamero-dblpjixijh",
+     "as_printed": "Lola Cañamero"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:001",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Can a Robot Become Addicted? Modeling Addictive Behavior Using Incentive Salience Theory",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leticia-berto-dblpciexhdeg",
+     "as_printed": "Letícia Berto"
+    },
+    {
+     "id": "name:ricardo-ribeiro-gudwin-dblpcaxgajc",
+     "as_printed": "Ricardo Ribeiro Gudwin"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:002",
+   "edition": 2,
+   "year": 2025,
+   "kind": "paper",
+   "title": "Here We Go Again: Social Context Recognition and Prediction for Real-World Social Robots",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dario-pasquali-dblpcegxgjif",
+     "as_printed": "Dario Pasquali"
+    },
+    {
+     "id": "name:francesco-rea-dblpaexbbadd",
+     "as_printed": "Francesco Rea"
+    },
+    {
+     "id": "name:giulio-sandini-dblpfexghc",
+     "as_printed": "Giulio Sandini"
+    },
+    {
+     "id": "name:alessandra-sciutti-dblphjxfbd",
+     "as_printed": "Alessandra Sciutti"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:003",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2025:004",
+   "edition": 2,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Architecting Interaction: Towards a Human-Aware Cognitive Architecture",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alessandra-sciutti-dblphjxfbd",
+     "as_printed": "Alessandra Sciutti"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:005",
+   "edition": 2,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Embodied Predictive World Models for Adaptive Cognitive Robotics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:esther-luna-colombini-dblpgdxgfig",
+     "as_printed": "Esther Luna Colombini"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:006",
+   "edition": 2,
+   "year": 2025,
+   "kind": "invited",
+   "title": "Predictive Coding Light",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:jochen-triesch-dblpcexcjbi",
+     "as_printed": "Jochen Triesch"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2025:007",
+   "edition": 2,
+   "year": 2025,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2025:008",
+   "edition": 2,
+   "year": 2025,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:leticia-berto-dblpciexhdeg",
+     "as_printed": "Letícia Berto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-gabriele-fedozzi-dblpebhxficd",
+     "as_printed": "Marco Gabriele Fedozzi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:renan-lima-baima-dblpbiexcjff",
+     "as_printed": "Renan Lima Baima",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:000",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Learning without Predefined Categories: A Developmental Robotic Approach to Audiovisual Primitives",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raphael-d-urso-dblpebixgbjc",
+     "as_printed": "Raphael D'Urso"
+    },
+    {
+     "id": "name:sofiane-boucenna-dblpfcxhjja",
+     "as_printed": "Sofiane Boucenna"
+    },
+    {
+     "id": "name:alexandre-pitti-dblpdcxfdff",
+     "as_printed": "Alexandre Pitti"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:001",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "Miminko: A Physics-Grounded Synthetic Infant Video Generator",
+   "session": "",
+   "people": [
+    {
+     "id": "name:francisco-m-lopez-dblpddfxbcif",
+     "as_printed": "Francisco M. López"
+    },
+    {
+     "id": "name:matej-hoffmann-dblpdcxiccj",
+     "as_printed": "Matej Hoffmann"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:002",
+   "edition": 3,
+   "year": 2026,
+   "kind": "paper",
+   "title": "CogScore: Developmental Cognitive Benchmarks for Embodied Cognitive Architectures",
+   "session": "",
+   "people": [
+    {
+     "id": "name:leonardo-de-lellis-rossi-dblpciexhcjj",
+     "as_printed": "Leonardo de Lellis Rossi"
+    },
+    {
+     "id": "name:esther-luna-colombini-dblpgdxgfig",
+     "as_printed": "Esther Luna Colombini"
+    },
+    {
+     "id": "name:ricardo-ribeiro-gudwin-dblpcaxgajc",
+     "as_printed": "Ricardo Ribeiro Gudwin"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:003",
+   "edition": 3,
+   "year": 2026,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2026:004",
+   "edition": 3,
+   "year": 2026,
+   "kind": "invited",
+   "title": "Keynote by Matej Hoffmann",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:matej-hoffmann-dblpdcxiccj",
+     "as_printed": "Matej Hoffmann"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:005",
+   "edition": 3,
+   "year": 2026,
+   "kind": "invited",
+   "title": "Keynote by Francisco Cruz",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:francisco-cruz-dblpbexffaj",
+     "as_printed": "Francisco Cruz"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:006",
+   "edition": 3,
+   "year": 2026,
+   "kind": "invited",
+   "title": "Keynote by Vieri Giuliano Santucci",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:vieri-giuliano-santucci-dblpbcexaccj",
+     "as_printed": "Vieri Giuliano Santucci"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026:007",
+   "edition": 3,
+   "year": 2026,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2026:008",
+   "edition": 3,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:leticia-berto-dblpciexhdeg",
+     "as_printed": "Letícia Berto",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marco-gabriele-fedozzi-dblpebhxficd",
+     "as_printed": "Marco Gabriele Fedozzi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:renan-lima-baima-dblpbiexcjff",
+     "as_printed": "Renan Lima Baima",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "aicogdev2026b:000",
+   "edition": 4,
+   "year": 2026,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aicogdev2026b:001",
+   "edition": 4,
+   "year": 2026,
+   "kind": "invited",
+   "title": "Adapt to Humans though Mental States Acquisition",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mehdi-hellou-dblpcgcxbiie",
+     "as_printed": "Mehdi Hellou"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,689 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "persec",
+  "short": "Personal Robotics",
+  "name": "Workshop on Personal Robotics and Secure Human-Robot Collaboration",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ICDL_atlas",
+  "site": "https://atlas-science.github.io/ICDL_atlas/persec/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "August 19-22, 2019",
+   "place": "Oslo, Norway",
+   "web": "https://icdl-epirob2019.org/program/",
+   "programme": true,
+   "host": "icdl"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alexis-billier-dblpcfbxehej",
+   "name": "Alexis Billier",
+   "aliases": [],
+   "dblp": [
+    "251/4749"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-lisa-vollmer-dblpagxedeb",
+   "name": "Anna-Lisa Vollmer",
+   "aliases": [],
+   "dblp": [
+    "06/4341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:asta-danauskiene",
+   "name": "Asta Danauskiene",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:britta-wrede-dblpcfxgaie",
+   "name": "Britta Wrede",
+   "aliases": [],
+   "dblp": [
+    "25/6084"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:egor-lakomkin-dblpcbxbabfe",
+   "name": "Egor Lakomkin",
+   "aliases": [],
+   "dblp": [
+    "21/10154"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-joublin-dblpjhxdeef",
+   "name": "Frank Joublin",
+   "aliases": [],
+   "dblp": [
+    "97/3445"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gregorios-skaltsas",
+   "name": "Gregorios Skaltsas",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lukas-hindemith-dblpcahxcaji",
+   "name": "Lukas Hindemith",
+   "aliases": [],
+   "dblp": [
+    "207/2098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mauricio-machado",
+   "name": "Mauricio Machado",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mohammad-ali-zamani",
+   "name": "Mohammad Ali Zamani",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oksana-hagen-dblpcchxceji",
+   "name": "Oksana Hagen",
+   "aliases": [],
+   "dblp": [
+    "227/2498"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pinar-boyraz-dblpegxjhij",
+   "name": "Pinar Boyraz",
+   "aliases": [],
+   "dblp": [
+    "46/9789"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alban-laflaquiere-dblpbcdxgjaa",
+   "name": "Alban Laflaquière",
+   "aliases": [],
+   "dblp": [
+    "123/6900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alessandra-rossi-dblpbfbxgbedyb",
+   "name": "Alessandra Rossi",
+   "aliases": [],
+   "dblp": [
+    "151/6143-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexandre-antunes-dblpbhfxbadj",
+   "name": "Alexandre Antunes",
+   "aliases": [],
+   "dblp": [
+    "175/1039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:angelo-cangelosi-dblphjxeeea",
+   "name": "Angelo Cangelosi",
+   "aliases": [],
+   "dblp": [
+    "79/4440"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bahar-irfan-dblpbjfxgiid",
+   "name": "Bahar Irfan",
+   "aliases": [],
+   "dblp": [
+    "195/6883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chandrakant-bothe-dblpcafxjecc",
+   "name": "Chandrakant Bothe",
+   "aliases": [],
+   "dblp": [
+    "205/9422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:emre-ugur-dblpcfxgfjg",
+   "name": "Emre Ugur",
+   "aliases": [],
+   "dblp": [
+    "25/6596"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:francois-r-foerster-dblpdecxfeab",
+   "name": "Francois R. Foerster",
+   "aliases": [],
+   "dblp": [
+    "342/5401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marie-charbonneau-dblpbifxaieh",
+   "name": "Marie Charbonneau",
+   "aliases": [],
+   "dblp": [
+    "185/0847"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-spranger-dblpdbxfidg",
+   "name": "Michael Spranger",
+   "aliases": [],
+   "dblp": [
+    "31/5836"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mina-marmpena-dblpbiixcjhg",
+   "name": "Mina Marmpena",
+   "aliases": [],
+   "dblp": [
+    "188/2976"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohammad-thabet-dblpbibxdjaf",
+   "name": "Mohammad Thabet",
+   "aliases": [],
+   "dblp": [
+    "181/3905"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:phuong-d-h-nguyen-dblpbjaxigca",
+   "name": "Phuong D. H. Nguyen",
+   "aliases": [],
+   "dblp": [
+    "190/8620"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pontus-loviken-dblpcbhxdiba",
+   "name": "Pontus Loviken",
+   "aliases": [],
+   "dblp": [
+    "217/3810"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stefan-wermter-dblpadxdjbe",
+   "name": "Stefan Wermter",
+   "aliases": [],
+   "dblp": [
+    "03/3914"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sven-magg-dblpdhxbaij",
+   "name": "Sven Magg",
+   "aliases": [],
+   "dblp": [
+    "37/1089"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "persec2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Design of a Robotic Hand Using the Push-Pull Cable Technology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexis-billier-dblpcfbxehej",
+     "as_printed": "Alexis Billier"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Automatic Discovery of Priors for Robotic Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:oksana-hagen-dblpcchxceji",
+     "as_printed": "Oksana Hagen"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Spoken Emotion Recognition with Deep Neural Networks for Human-Robot Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:egor-lakomkin-dblpcbxbabfe",
+     "as_printed": "Egor Lakomkin"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Can Human Physiological Data Be Used to Safely Adapt Robot Behaviour",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gregorios-skaltsas",
+     "as_printed": "Gregorios Skaltsas"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Safer Human-Robot Interaction: Spoken Language-Modulated Actions Using Deep Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mohammad-ali-zamani",
+     "as_printed": "Mohammad Ali Zamani"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Multimodal Human Intent Recognition System for Collaborative Human-Machine Interaction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:asta-danauskiene",
+     "as_printed": "Asta Danauskiene"
+    },
+    {
+     "id": "name:mauricio-machado",
+     "as_printed": "Mauricio Machado"
+    },
+    {
+     "id": "name:pinar-boyraz-dblpegxjhij",
+     "as_printed": "Pinar Boyraz"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "People Use Interaction Patterns to Teach Robots",
+   "session": "",
+   "people": [
+    {
+     "id": "name:lukas-hindemith-dblpcahxcaji",
+     "as_printed": "Lukas Hindemith"
+    },
+    {
+     "id": "name:anna-lisa-vollmer-dblpagxedeb",
+     "as_printed": "Anna-Lisa Vollmer"
+    },
+    {
+     "id": "name:britta-wrede-dblpcfxgaie",
+     "as_printed": "Britta Wrede"
+    },
+    {
+     "id": "name:frank-joublin-dblpjhxdeef",
+     "as_printed": "Frank Joublin"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "persec2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Learning to IMAGINE and Condition the Action Consequences in Robotic Manipulation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:emre-ugur-dblpcfxgfjg",
+     "as_printed": "Emre Ugur"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Autonomous Meaning Creation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michael-spranger-dblpdbxfidg",
+     "as_printed": "Michael Spranger"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Language Learning for Safety during Human-Robot Interaction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:chandrakant-bothe-dblpcafxjecc",
+     "as_printed": "Chandrakant Bothe"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Investigating Human Perceptions of Trust in Robots for Safe HRI in Home Environments",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alessandra-rossi-dblpbfbxgbedyb",
+     "as_printed": "Alessandra Rossi"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Toward Robots with Peripersonal Space Representation for Adaptive Behaviors",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:phuong-d-h-nguyen-dblpbjaxigca",
+     "as_printed": "Phuong D. H. Nguyen"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:013",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "On Improving the Coping Capacities of Whole-Body Controllers for Humanoid Robots",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:marie-charbonneau-dblpbifxaieh",
+     "as_printed": "Marie Charbonneau"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:014",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Investigation on the Neuronal Mechanisms Involved in Accessing Learned Information in the Human Brain",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:francois-r-foerster-dblpdecxfeab",
+     "as_printed": "Francois R. Foerster"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:015",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Sample-Efficient Deep Reinforcement Learning with Imaginary Rollouts for Human-Robot Interaction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mohammad-thabet-dblpbibxdjaf",
+     "as_printed": "Mohammad Thabet"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:016",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Fast Online Model Learning for Controlling Complex Real-World Robots",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pontus-loviken-dblpcbhxdiba",
+     "as_printed": "Pontus Loviken"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:017",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Robotic Emotional Body Language Generation with Variational Autoencoders",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mina-marmpena-dblpbiixcjhg",
+     "as_printed": "Mina Marmpena"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:018",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Multi-Modal Personalisation in Long-Term Human-Robot Interaction",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:bahar-irfan-dblpbjfxgiid",
+     "as_printed": "Bahar Irfan"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:019",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Hierarchical Recurrent Neural Networks for Action and Language Grounding",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alexandre-antunes-dblpbhfxbadj",
+     "as_printed": "Alexandre Antunes"
+    }
+   ]
+  },
+  {
+   "id": "persec2019:020",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "persec2019:021",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:angelo-cangelosi-dblphjxeeea",
+     "as_printed": "Angelo Cangelosi",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-wermter-dblpadxdjbe",
+     "as_printed": "Stefan Wermter",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alban-laflaquiere-dblpbcdxgjaa",
+     "as_printed": "Alban Laflaquière",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sven-magg-dblpdhxbaij",
+     "as_printed": "Sven Magg",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
