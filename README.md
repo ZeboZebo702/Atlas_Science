@@ -186,8 +186,11 @@ joined ([across.md.gz](https://zebozebo702.github.io/Atlas_Science/tables/across
    "Hinrich Schuetze"). [`data/same-people.json`](data/same-people.json) lists those found by evidence: the same ORCID, or
    two and more shared co-authors who make up a good part of all co-authors. These are joined last, also inside one
    conference. Other lines there (`why`: "points 0.97") come from several signs weighed together: how many people of dblp
-   have this name, shared co-authors (in the atlas and on the person's dblp page), co-authors of co-authors, topic, years.
-   The weights were learned and tested on 40,000 circles whose owner is known from dblp. There are three answers:
+   have this name, shared co-authors (in the atlas and on the person's dblp page), co-authors of co-authors, topic, years,
+   and the affiliation (from OpenAlex, only where it is known on both sides).
+   The weights were learned and tested on 40,000 circles whose owner is known from dblp: 2.4% of the people are split for
+   nothing, 0.4% of the joins are wrong. First names that cannot belong to one person are never joined by points, and a
+   name with initials only needs a shared co-author or the same affiliation. There are three answers:
    *one person* (0.9 and more: joined, list `joined`), *not clear* (list `maybe`: two circles on the map, but the search
    box shows them together in one frame, "Possibly the same person"), *two people* (they stay apart; the list `apart`
    undoes joins by a short spelling such as "J. Lee" that the signs contradict).
