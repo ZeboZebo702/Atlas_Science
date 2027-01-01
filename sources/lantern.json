@@ -1,0 +1,791 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "lantern",
+  "short": "LANTERN",
+  "name": "Workshop Beyond Vision and Language: Integrating Real-world Knowledge",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/lantern/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2019,
+   "dates": "November 3-7, 2019",
+   "place": "Hong Kong",
+   "web": "https://aclanthology.org/volumes/D19-64/",
+   "programme": true,
+   "host": "emnlp"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:sandro-pezzelle-dblpbicxccga",
+   "name": "Sandro Pezzelle",
+   "aliases": [],
+   "dblp": [
+    "182/2260"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhinav-gupta-dblpdgxhaceyc",
+   "name": "Abhinav Gupta",
+   "aliases": [],
+   "dblp": [
+    "36/7024-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alireza-mohammadshahi-dblpcfaxcjjj",
+   "name": "Alireza Mohammadshahi",
+   "aliases": [],
+   "dblp": [
+    "250/2999"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arwin-gansekoele-dblpcdfxbhgj",
+   "name": "Arwin Gansekoele",
+   "aliases": [],
+   "dblp": [
+    "235/1769"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-plank-dblpegxfcb",
+   "name": "Barbara Plank",
+   "aliases": [],
+   "dblp": [
+    "46/521"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:benjamin-kolb-dblpbchxecce",
+   "name": "Benjamin Kolb",
+   "aliases": [],
+   "dblp": [
+    "127/4224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christopher-pal-dblpefxbcbh",
+   "name": "Christopher Pal",
+   "aliases": [],
+   "dblp": [
+    "45/1217"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dalin-wang-dblpchaxdhhj",
+   "name": "Dalin Wang",
+   "aliases": [],
+   "dblp": [
+    "270/3779"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-beck-dblpffxeeba",
+   "name": "Daniel Beck",
+   "aliases": [],
+   "dblp": [
+    "55/4410"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-speck-dblpbgixhdecyc",
+   "name": "David Speck",
+   "aliases": [],
+   "dblp": [
+    "168/7342-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:desmond-elliott-dblpegxhfdg",
+   "name": "Desmond Elliott",
+   "aliases": [],
+   "dblp": [
+    "46/7536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:douwe-kiela-dblpbdgxjbea",
+   "name": "Douwe Kiela",
+   "aliases": [],
+   "dblp": [
+    "136/9140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:elia-bruni-dblpbixbbaae",
+   "name": "Elia Bruni",
+   "aliases": [],
+   "dblp": [
+    "18/11004"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:henning-bartsch-dblpcffxehdj",
+   "name": "Henning Bartsch",
+   "aliases": [],
+   "dblp": [
+    "255/4739"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jakob-foerster-dblpbhgxfajf",
+   "name": "Jakob Foerster",
+   "aliases": [],
+   "dblp": [
+    "176/5095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jie-fu-dblpbgxhfgfyb",
+   "name": "Jie Fu",
+   "aliases": [],
+   "dblp": [
+    "16/7565-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joelle-pineau-dblppxjoellepineau",
+   "name": "Joelle Pineau",
+   "aliases": [],
+   "dblp": [
+    "p/JoellePineau"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karl-aberer-dblpaxkarlaberer",
+   "name": "Karl Aberer",
+   "aliases": [],
+   "dblp": [
+    "a/KarlAberer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:koel-dutta-chowdhury-dblpcafxijha",
+   "name": "Koel Dutta Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "205/8970"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leon-lang-dblpcffxfacb",
+   "name": "Leon Lang",
+   "aliases": [],
+   "dblp": [
+    "255/5021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leonardo-romor-dblpcffxffgd",
+   "name": "Leonardo Romor",
+   "aliases": [],
+   "dblp": [
+    "255/5563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mathijs-mul-dblpcecxhigf",
+   "name": "Mathijs Mul",
+   "aliases": [],
+   "dblp": [
+    "242/7865"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raquel-fernandez-dblpacxfdie",
+   "name": "Raquel Fernández",
+   "aliases": [],
+   "dblp": [
+    "02/5384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raymond-koopmanschap-dblpcffxeieg",
+   "name": "Raymond Koopmanschap",
+   "aliases": [],
+   "dblp": [
+    "255/4846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ryan-lowe-dblpbccxdfgd",
+   "name": "Ryan Lowe",
+   "aliases": [],
+   "dblp": [
+    "122/3563"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:remi-lebret-dblpbdjxbadg",
+   "name": "Rémi Lebret",
+   "aliases": [],
+   "dblp": [
+    "139/1036"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sarath-chandar-dblpefxifec",
+   "name": "Sarath Chandar",
+   "aliases": [],
+   "dblp": [
+    "45/8542"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shu-kai-hsieh-dblpafxige",
+   "name": "Shu-Kai Hsieh",
+   "aliases": [],
+   "dblp": [
+    "05/864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sigrid-klerke-dblpbcgxigfa",
+   "name": "Sigrid Klerke",
+   "aliases": [],
+   "dblp": [
+    "126/8650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:trevor-cohn-dblpggxegbd",
+   "name": "Trevor Cohn",
+   "aliases": [],
+   "dblp": [
+    "66/4613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vardaan-pahuja-dblpbiixddji",
+   "name": "Vardaan Pahuja",
+   "aliases": [],
+   "dblp": [
+    "188/3398"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-hsiang-tseng-dblpjbxihjh",
+   "name": "Yu-Hsiang Tseng",
+   "aliases": [],
+   "dblp": [
+    "91/8797"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aditya-mogadala-dblpbcbxefjc",
+   "name": "Aditya Mogadala",
+   "aliases": [],
+   "dblp": [
+    "121/4592"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dietrich-klakow-dblpaaxbieg",
+   "name": "Dietrich Klakow",
+   "aliases": [],
+   "dblp": [
+    "00/1846"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lucia-specia-dblpcdxcjaa",
+   "name": "Lucia Specia",
+   "aliases": [],
+   "dblp": [
+    "23/2900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+   "name": "Marie-Francine Moens",
+   "aliases": [],
+   "dblp": [
+    "m/MarieFrancineMoens"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohit-bansal-dblpdcxfced",
+   "name": "Mohit Bansal",
+   "aliases": [],
+   "dblp": [
+    "32/5243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:siddharth-narayanaswamy-dblpghxidgg",
+   "name": "Siddharth Narayanaswamy",
+   "aliases": [],
+   "dblp": [
+    "67/8366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "lantern2019:000",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Structure Learning for Neural Module Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vardaan-pahuja-dblpbiixddji",
+     "as_printed": "Vardaan Pahuja"
+    },
+    {
+     "id": "name:jie-fu-dblpbgxhfgfyb",
+     "as_printed": "Jie Fu"
+    },
+    {
+     "id": "name:sarath-chandar-dblpefxifec",
+     "as_printed": "Sarath Chandar"
+    },
+    {
+     "id": "name:christopher-pal-dblpefxbcbh",
+     "as_printed": "Christopher Pal"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:001",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Aligning Multilingual Word Embeddings for Cross-Modal Retrieval Task",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alireza-mohammadshahi-dblpcfaxcjjj",
+     "as_printed": "Alireza Mohammadshahi"
+    },
+    {
+     "id": "name:remi-lebret-dblpbdjxbadg",
+     "as_printed": "Rémi Lebret"
+    },
+    {
+     "id": "name:karl-aberer-dblpaxkarlaberer",
+     "as_printed": "Karl Aberer"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:002",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Big Generalizations with Small Data: Exploring the Role of Training Samples in Learning Adjectives of Size",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sandro-pezzelle-dblpbicxccga",
+     "as_printed": "Sandro Pezzelle"
+    },
+    {
+     "id": "name:raquel-fernandez-dblpacxfdie",
+     "as_printed": "Raquel Fernández"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:003",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Eigencharacter: An Embedding of Chinese Character Orthography",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-hsiang-tseng-dblpjbxihjh",
+     "as_printed": "Yu-Hsiang Tseng"
+    },
+    {
+     "id": "name:shu-kai-hsieh-dblpafxige",
+     "as_printed": "Shu-Kai Hsieh"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:004",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "On the Role of Scene Graphs in Image Captioning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dalin-wang-dblpchaxdhhj",
+     "as_printed": "Dalin Wang"
+    },
+    {
+     "id": "name:daniel-beck-dblpffxeeba",
+     "as_printed": "Daniel Beck"
+    },
+    {
+     "id": "name:trevor-cohn-dblpggxegbd",
+     "as_printed": "Trevor Cohn"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:005",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Understanding the Effect of Textual Adversaries in Multimodal Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:koel-dutta-chowdhury-dblpcafxijha",
+     "as_printed": "Koel Dutta Chowdhury"
+    },
+    {
+     "id": "name:desmond-elliott-dblpegxhfdg",
+     "as_printed": "Desmond Elliott"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:006",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Learning to request guidance in emergent language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:benjamin-kolb-dblpbchxecce",
+     "as_printed": "Benjamin Kolb"
+    },
+    {
+     "id": "name:leon-lang-dblpcffxfacb",
+     "as_printed": "Leon Lang"
+    },
+    {
+     "id": "name:henning-bartsch-dblpcffxehdj",
+     "as_printed": "Henning Bartsch"
+    },
+    {
+     "id": "name:arwin-gansekoele-dblpcdfxbhgj",
+     "as_printed": "Arwin Gansekoele"
+    },
+    {
+     "id": "name:raymond-koopmanschap-dblpcffxeieg",
+     "as_printed": "Raymond Koopmanschap"
+    },
+    {
+     "id": "name:leonardo-romor-dblpcffxffgd",
+     "as_printed": "Leonardo Romor"
+    },
+    {
+     "id": "name:david-speck-dblpbgixhdecyc",
+     "as_printed": "David Speck"
+    },
+    {
+     "id": "name:mathijs-mul-dblpcecxhigf",
+     "as_printed": "Mathijs Mul"
+    },
+    {
+     "id": "name:elia-bruni-dblpbixbbaae",
+     "as_printed": "Elia Bruni"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:007",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "At a Glance: The Impact of Gaze Aggregation Views on Syntactic Tagging",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sigrid-klerke-dblpbcgxigfa",
+     "as_printed": "Sigrid Klerke"
+    },
+    {
+     "id": "name:barbara-plank-dblpegxfcb",
+     "as_printed": "Barbara Plank"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:008",
+   "edition": 1,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Seeded self-play for language learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhinav-gupta-dblpdgxhaceyc",
+     "as_printed": "Abhinav Gupta"
+    },
+    {
+     "id": "name:ryan-lowe-dblpbccxdfgd",
+     "as_printed": "Ryan Lowe"
+    },
+    {
+     "id": "name:jakob-foerster-dblpbhgxfajf",
+     "as_printed": "Jakob Foerster"
+    },
+    {
+     "id": "name:douwe-kiela-dblpbdgxjbea",
+     "as_printed": "Douwe Kiela"
+    },
+    {
+     "id": "name:joelle-pineau-dblppxjoellepineau",
+     "as_printed": "Joelle Pineau"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:009",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lantern2019:010",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mohit-bansal-dblpdcxfced",
+     "as_printed": "Mohit Bansal"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:011",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lucia-specia-dblpcdxcjaa",
+     "as_printed": "Lucia Specia"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:012",
+   "edition": 1,
+   "year": 2019,
+   "kind": "invited",
+   "title": "Invited talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:siddharth-narayanaswamy-dblpghxidgg",
+     "as_printed": "Siddharth Narayanaswamy"
+    }
+   ]
+  },
+  {
+   "id": "lantern2019:013",
+   "edition": 1,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lantern2019:014",
+   "edition": 1,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:aditya-mogadala-dblpbcbxefjc",
+     "as_printed": "Aditya Mogadala",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dietrich-klakow-dblpaaxbieg",
+     "as_printed": "Dietrich Klakow",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sandro-pezzelle-dblpbicxccga",
+     "as_printed": "Sandro Pezzelle",
+     "role": "organizer"
+    },
+    {
+     "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+     "as_printed": "Marie-Francine Moens",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

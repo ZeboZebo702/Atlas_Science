@@ -1,0 +1,499 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "intexsempar",
+  "short": "IntEx-SemPar",
+  "name": "Workshop on Interactive and Executable Semantic Parsing",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/EMNLP_atlas",
+  "site": "https://atlas-science.github.io/EMNLP_atlas/intexsempar/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2020,
+   "dates": "November 16-20, 2020",
+   "place": "online",
+   "web": "https://aclanthology.org/volumes/2020.intexsempar-1/",
+   "programme": true,
+   "host": "emnlp"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:xi-victoria-lin-dblpcbfxfcge",
+   "name": "Xi Victoria Lin",
+   "aliases": [],
+   "dblp": [
+    "215/5264"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-nadgeri-dblpcejxgehj",
+   "name": "Abhishek Nadgeri",
+   "aliases": [],
+   "dblp": [
+    "249/6479"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arvind-srikantan-dblpbhaxeiai",
+   "name": "Arvind Srikantan",
+   "aliases": [],
+   "dblp": [
+    "170/4808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chaoting-xuan-dblpbfxhchc",
+   "name": "Chaoting Xuan",
+   "aliases": [],
+   "dblp": [
+    "15/7272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dorsa-sadigh-dblpbbhxdbhe",
+   "name": "Dorsa Sadigh",
+   "aliases": [],
+   "dblp": [
+    "117/3174"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:emine-yilmaz-dblpdgxdcha",
+   "name": "Emine Yilmaz",
+   "aliases": [],
+   "dblp": [
+    "36/3270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:karthik-radhakrishnan-dblpchhxahea",
+   "name": "Karthik Radhakrishnan",
+   "aliases": [],
+   "dblp": [
+    "277/0740"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kuldeep-singh-dblpibxefdayb",
+   "name": "Kuldeep Singh",
+   "aliases": [],
+   "dblp": [
+    "81/4530-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:percy-liang-dblpaexbhab",
+   "name": "Percy Liang",
+   "aliases": [],
+   "dblp": [
+    "04/1701"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:priyanka-sen-dblpcgcxdecc",
+   "name": "Priyanka Sen",
+   "aliases": [],
+   "dblp": [
+    "262/3422"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saeedeh-shekarpour-dblphgxhhdi",
+   "name": "Saeedeh Shekarpour",
+   "aliases": [],
+   "dblp": [
+    "76/7738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:saptarashmi-bandyopadhyay-dblpbjaxbhia",
+   "name": "Saptarashmi Bandyopadhyay",
+   "aliases": [],
+   "dblp": [
+    "190/1780"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddharth-karamcheti-dblpbjjxbjcc",
+   "name": "Siddharth Karamcheti",
+   "aliases": [],
+   "dblp": [
+    "199/1922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tianyang-zhao",
+   "name": "Tianyang Zhao",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alane-suhr-dblpcadxjdag",
+   "name": "Alane Suhr",
+   "aliases": [],
+   "dblp": [
+    "203/9306"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ben-bogin-dblpcacxcade",
+   "name": "Ben Bogin",
+   "aliases": [],
+   "dblp": [
+    "202/2034"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:caiming-xiong-dblpiaxhcic",
+   "name": "Caiming Xiong",
+   "aliases": [],
+   "dblp": [
+    "80/7282"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:dragomir-radev-dblprxdragomirrradev",
+   "name": "Dragomir Radev",
+   "aliases": [],
+   "dblp": [
+    "r/DragomirRRadev"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:panupong",
+   "name": "Panupong",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pengcheng-yin-dblpbdaxhdif",
+   "name": "Pengcheng Yin",
+   "aliases": [],
+   "dblp": [
+    "130/7385"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rui-zhang-dblpgaxcfdgydh",
+   "name": "Rui Zhang",
+   "aliases": [],
+   "dblp": [
+    "60/2536-37"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:srinivasan-iyer",
+   "name": "Srinivasan Iyer",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tao-yu-dblpghxbabeyj",
+   "name": "Tao Yu",
+   "aliases": [],
+   "dblp": [
+    "67/1014-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:victor-zhong-dblpbicxijdb",
+   "name": "Victor Zhong",
+   "aliases": [],
+   "dblp": [
+    "182/8931"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "intexsempar2020:000",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "QA2Explanation: Generating and Evaluating Explanations for Question Answering Systems over Knowledge Graph",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saeedeh-shekarpour-dblphgxhhdi",
+     "as_printed": "Saeedeh Shekarpour"
+    },
+    {
+     "id": "name:abhishek-nadgeri-dblpcejxgehj",
+     "as_printed": "Abhishek Nadgeri"
+    },
+    {
+     "id": "name:kuldeep-singh-dblpibxefdayb",
+     "as_printed": "Kuldeep Singh"
+    }
+   ]
+  },
+  {
+   "id": "intexsempar2020:001",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Uncertainty and Traffic-Aware Active Learning for Semantic Parsing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:priyanka-sen-dblpcgcxdecc",
+     "as_printed": "Priyanka Sen"
+    },
+    {
+     "id": "name:emine-yilmaz-dblpdgxdcha",
+     "as_printed": "Emine Yilmaz"
+    }
+   ]
+  },
+  {
+   "id": "intexsempar2020:002",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Improving Sequence-to-Sequence Semantic Parser for Task Oriented Dialog",
+   "session": "",
+   "people": [
+    {
+     "id": "name:chaoting-xuan-dblpbfxhchc",
+     "as_printed": "Chaoting Xuan"
+    }
+   ]
+  },
+  {
+   "id": "intexsempar2020:003",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Learning Adaptive Language Interfaces through Decomposition",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddharth-karamcheti-dblpbjjxbjcc",
+     "as_printed": "Siddharth Karamcheti"
+    },
+    {
+     "id": "name:dorsa-sadigh-dblpbbhxdbhe",
+     "as_printed": "Dorsa Sadigh"
+    },
+    {
+     "id": "name:percy-liang-dblpaexbhab",
+     "as_printed": "Percy Liang"
+    }
+   ]
+  },
+  {
+   "id": "intexsempar2020:004",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "ColloQL: Robust Text-to-SQL Over Search Queries",
+   "session": "",
+   "people": [
+    {
+     "id": "name:karthik-radhakrishnan-dblpchhxahea",
+     "as_printed": "Karthik Radhakrishnan"
+    },
+    {
+     "id": "name:arvind-srikantan-dblpbhaxeiai",
+     "as_printed": "Arvind Srikantan"
+    },
+    {
+     "id": "name:xi-victoria-lin-dblpcbfxfcge",
+     "as_printed": "Xi Victoria Lin"
+    }
+   ]
+  },
+  {
+   "id": "intexsempar2020:005",
+   "edition": 1,
+   "year": 2020,
+   "kind": "paper",
+   "title": "Natural Language Response Generation from SQL with Generalization and Back-translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:saptarashmi-bandyopadhyay-dblpbjaxbhia",
+     "as_printed": "Saptarashmi Bandyopadhyay"
+    },
+    {
+     "id": "name:tianyang-zhao",
+     "as_printed": "Tianyang Zhao"
+    }
+   ]
+  },
+  {
+   "id": "intexsempar2020:006",
+   "edition": 1,
+   "year": 2020,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "intexsempar2020:007",
+   "edition": 1,
+   "year": 2020,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ben-bogin-dblpcacxcade",
+     "as_printed": "Ben Bogin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:srinivasan-iyer",
+     "as_printed": "Srinivasan Iyer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xi-victoria-lin-dblpcbfxfcge",
+     "as_printed": "Xi Victoria Lin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dragomir-radev-dblprxdragomirrradev",
+     "as_printed": "Dragomir Radev",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alane-suhr-dblpcadxjdag",
+     "as_printed": "Alane Suhr",
+     "role": "organizer"
+    },
+    {
+     "id": "name:panupong",
+     "as_printed": "Panupong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:caiming-xiong-dblpiaxhcic",
+     "as_printed": "Caiming Xiong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pengcheng-yin-dblpbdaxhdif",
+     "as_printed": "Pengcheng Yin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tao-yu-dblpghxbabeyj",
+     "as_printed": "Tao Yu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rui-zhang-dblpgaxcfdgydh",
+     "as_printed": "Rui Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:victor-zhong-dblpbicxijdb",
+     "as_printed": "Victor Zhong",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

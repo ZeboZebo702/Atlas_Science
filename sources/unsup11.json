@@ -1,0 +1,826 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "unsup11",
+  "short": "Unsupervised Learning",
+  "name": "Workshop on Unsupervised Learning in NLP (2011)",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/EMNLP_atlas",
+  "site": "https://atlas-science.github.io/EMNLP_atlas/unsup11/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2011,
+   "dates": "July 27-31, 2011",
+   "place": "Edinburgh, UK",
+   "web": "https://aclanthology.org/volumes/W11-22/",
+   "programme": true,
+   "host": "emnlp"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:fabrice-lefevre-dblphaxhfbi",
+   "name": "Fabrice Lefèvre",
+   "aliases": [],
+   "dblp": [
+    "70/7518"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:noah-smith-dblpjaxfcae",
+   "name": "Noah Smith",
+   "aliases": [],
+   "dblp": [
+    "90/5204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephane-huet-dblpfixcdcc",
+   "name": "Stéphane Huet",
+   "aliases": [],
+   "dblp": [
+    "58/2322"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-vlachos-dblpbixbahbyb",
+   "name": "Andreas Vlachos",
+   "aliases": [],
+   "dblp": [
+    "18/1071-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:boris-detienne-dblpgdxhaga",
+   "name": "Boris Detienne",
+   "aliases": [],
+   "dblp": [
+    "63/7060"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-dyer-dblpebxgijf",
+   "name": "Chris Dyer",
+   "aliases": [],
+   "dblp": [
+    "41/6895"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:christoph-teichmann-dblpbggxbhdi",
+   "name": "Christoph Teichmann",
+   "aliases": [],
+   "dblp": [
+    "166/1738"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-stein-dblpeexfeae",
+   "name": "Daniel Stein",
+   "aliases": [],
+   "dblp": [
+    "44/5404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-jurgens-dblpeixegbd",
+   "name": "David Jurgens",
+   "aliases": [],
+   "dblp": [
+    "48/4613"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-vilar-dblpagxgiid",
+   "name": "David Vilar",
+   "aliases": [],
+   "dblp": [
+    "06/6883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:desai-chen-dblpcixjabe",
+   "name": "Desai Chen",
+   "aliases": [],
+   "dblp": [
+    "28/9014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dirk-hovy-dblpicxibfj",
+   "name": "Dirk Hovy",
+   "aliases": [],
+   "dblp": [
+    "82/8159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominique-quadri-dblpgjxdcji",
+   "name": "Dominique Quadri",
+   "aliases": [],
+   "dblp": [
+    "69/3298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donald-metzler-dblpjfxcchc",
+   "name": "Donald Metzler",
+   "aliases": [],
+   "dblp": [
+    "95/2272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-xing-dblpdgxdiff",
+   "name": "Eric Xing",
+   "aliases": [],
+   "dblp": [
+    "36/3855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:heng-ji-dblpgbxceaiyb",
+   "name": "Heng Ji",
+   "aliases": [],
+   "dblp": [
+    "61/2408-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hermann-ney-dblpnxhermannney",
+   "name": "Hermann Ney",
+   "aliases": [],
+   "dblp": [
+    "n/HermannNey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jacob-eisenstein-dblpicxcdaf",
+   "name": "Jacob Eisenstein",
+   "aliases": [],
+   "dblp": [
+    "82/2305"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-baldridge-dblpjaxggbh",
+   "name": "Jason Baldridge",
+   "aliases": [],
+   "dblp": [
+    "90/6617"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:keith-stevens-dblpddxjabd",
+   "name": "Keith Stevens",
+   "aliases": [],
+   "dblp": [
+    "33/9013"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marianna-apidianaki-dblpfdxbhbc",
+   "name": "Marianna Apidianaki",
+   "aliases": [],
+   "dblp": [
+    "53/1712"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthew-snover-dblpjcxcabb",
+   "name": "Matthew Snover",
+   "aliases": [],
+   "dblp": [
+    "92/2011"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-huck-dblpjbxbbece",
+   "name": "Matthias Huck",
+   "aliases": [],
+   "dblp": [
+    "91/11424"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-speriosu-dblpbbhxeahb",
+   "name": "Michael Speriosu",
+   "aliases": [],
+   "dblp": [
+    "117/4071"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nathalie-camelin-dblpaixbhbh",
+   "name": "Nathalie Camelin",
+   "aliases": [],
+   "dblp": [
+    "08/1717"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikita-sudan-dblphexefdg",
+   "name": "Nikita Sudan",
+   "aliases": [],
+   "dblp": [
+    "74/4536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharon-goldwater-dblphfxfhjj",
+   "name": "Sharon Goldwater",
+   "aliases": [],
+   "dblp": [
+    "75/5799"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shay-b-cohen-dblpaexfgcj",
+   "name": "Shay B. Cohen",
+   "aliases": [],
+   "dblp": [
+    "04/5629"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sid-upadhyay-dblpccdxcdie",
+   "name": "Sid Upadhyay",
+   "aliases": [],
+   "dblp": [
+    "223/2384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephan-gouws-dblpbbgxagbi",
+   "name": "Stephan Gouws",
+   "aliases": [],
+   "dblp": [
+    "116/0618"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sujith-ravi-dblpdjxfbbb",
+   "name": "Sujith Ravi",
+   "aliases": [],
+   "dblp": [
+    "39/5111"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tae-yano-dblpdfxibfj",
+   "name": "Tae Yano",
+   "aliases": [],
+   "dblp": [
+    "35/8159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:wen-pin-lin-dblpfexjbde",
+   "name": "Wen-Pin Lin",
+   "aliases": [],
+   "dblp": [
+    "54/9134"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-cohen-dblpcxwwcohen",
+   "name": "William Cohen",
+   "aliases": [],
+   "dblp": [
+    "c/WWCohen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zornitsa-kozareva-dblpgdxfdcb",
+   "name": "Zornitsa Kozareva",
+   "aliases": [],
+   "dblp": [
+    "63/5321"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-korhonen-dblpbexgfdc",
+   "name": "Anna Korhonen",
+   "aliases": [],
+   "dblp": [
+    "14/6532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ari-rappoport-dblpaexebc",
+   "name": "Ari Rappoport",
+   "aliases": [],
+   "dblp": [
+    "04/412"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:omri-abend-dblpdaxibfj",
+   "name": "Omri Abend",
+   "aliases": [],
+   "dblp": [
+    "30/8159"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roi-reichart-dblpjgxfecj",
+   "name": "Roi Reichart",
+   "aliases": [],
+   "dblp": [
+    "96/5429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "unsup112011:000",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised NLP and Human Language Acquisition: Making Connections to Make Progress",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sharon-goldwater-dblphfxfhjj",
+     "as_printed": "Sharon Goldwater"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:001",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Structured Databases of Named Entities from Bayesian Nonparametrics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jacob-eisenstein-dblpicxcdaf",
+     "as_printed": "Jacob Eisenstein"
+    },
+    {
+     "id": "name:tae-yano-dblpdfxibfj",
+     "as_printed": "Tae Yano"
+    },
+    {
+     "id": "name:william-cohen-dblpcxwwcohen",
+     "as_printed": "William Cohen"
+    },
+    {
+     "id": "name:noah-smith-dblpjaxfcae",
+     "as_printed": "Noah Smith"
+    },
+    {
+     "id": "name:eric-xing-dblpdgxdiff",
+     "as_printed": "Eric Xing"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:002",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Cross-Lingual Lexical Substitution",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marianna-apidianaki-dblpfdxbhbc",
+     "as_printed": "Marianna Apidianaki"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:003",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Reducing the Size of the Representation for the uDOP-Estimate",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christoph-teichmann-dblpbggxbhdi",
+     "as_printed": "Christoph Teichmann"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:004",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Evaluating unsupervised learning for natural language processing tasks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andreas-vlachos-dblpbixbahbyb",
+     "as_printed": "Andreas Vlachos"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:005",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Language-Independent Name Translation Mining from Wikipedia Infoboxes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wen-pin-lin-dblpfexjbde",
+     "as_printed": "Wen-Pin Lin"
+    },
+    {
+     "id": "name:matthew-snover-dblpjcxcabb",
+     "as_printed": "Matthew Snover"
+    },
+    {
+     "id": "name:heng-ji-dblpgbxceaiyb",
+     "as_printed": "Heng Ji"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:006",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Twitter Polarity Classification with Label Propagation over Lexical Links and the Follower Graph",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-speriosu-dblpbbhxeahb",
+     "as_printed": "Michael Speriosu"
+    },
+    {
+     "id": "name:nikita-sudan-dblphexefdg",
+     "as_printed": "Nikita Sudan"
+    },
+    {
+     "id": "name:sid-upadhyay-dblpccdxcdie",
+     "as_printed": "Sid Upadhyay"
+    },
+    {
+     "id": "name:jason-baldridge-dblpjaxggbh",
+     "as_printed": "Jason Baldridge"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:007",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Bilingual POS Tagging with Markov Random Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:desai-chen-dblpcixjabe",
+     "as_printed": "Desai Chen"
+    },
+    {
+     "id": "name:chris-dyer-dblpebxgijf",
+     "as_printed": "Chris Dyer"
+    },
+    {
+     "id": "name:shay-b-cohen-dblpaexfgcj",
+     "as_printed": "Shay B. Cohen"
+    },
+    {
+     "id": "name:noah-smith-dblpjaxfcae",
+     "as_printed": "Noah Smith"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:008",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Concept Annotation using Latent Dirichlet Allocation and Segmental Methods",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nathalie-camelin-dblpaixbhbh",
+     "as_printed": "Nathalie Camelin"
+    },
+    {
+     "id": "name:boris-detienne-dblpgdxhaga",
+     "as_printed": "Boris Detienne"
+    },
+    {
+     "id": "name:stephane-huet-dblpfixcdcc",
+     "as_printed": "Stéphane Huet"
+    },
+    {
+     "id": "name:dominique-quadri-dblpgjxdcji",
+     "as_printed": "Dominique Quadri"
+    },
+    {
+     "id": "name:fabrice-lefevre-dblphaxhfbi",
+     "as_printed": "Fabrice Lefèvre"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:009",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Mining of Lexical Variants from Noisy Text",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephan-gouws-dblpbbgxagbi",
+     "as_printed": "Stephan Gouws"
+    },
+    {
+     "id": "name:dirk-hovy-dblpicxibfj",
+     "as_printed": "Dirk Hovy"
+    },
+    {
+     "id": "name:donald-metzler-dblpjfxcchc",
+     "as_printed": "Donald Metzler"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:010",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Lightly-Supervised Training for Hierarchical Phrase-Based Machine Translation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthias-huck-dblpjbxbbece",
+     "as_printed": "Matthias Huck"
+    },
+    {
+     "id": "name:david-vilar-dblpagxgiid",
+     "as_printed": "David Vilar"
+    },
+    {
+     "id": "name:daniel-stein-dblpeexfeae",
+     "as_printed": "Daniel Stein"
+    },
+    {
+     "id": "name:hermann-ney-dblpnxhermannney",
+     "as_printed": "Hermann Ney"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:011",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Alignment for Segmental-based Language Understanding",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stephane-huet-dblpfixcdcc",
+     "as_printed": "Stéphane Huet"
+    },
+    {
+     "id": "name:fabrice-lefevre-dblphaxhfbi",
+     "as_printed": "Fabrice Lefèvre"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:012",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Unsupervised Name Ambiguity Resolution Using A Generative Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zornitsa-kozareva-dblpgdxfdcb",
+     "as_printed": "Zornitsa Kozareva"
+    },
+    {
+     "id": "name:sujith-ravi-dblpdjxfbbb",
+     "as_printed": "Sujith Ravi"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:013",
+   "edition": 1,
+   "year": 2011,
+   "kind": "paper",
+   "title": "Measuring the Impact of Sense Similarity on Word Sense Induction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:david-jurgens-dblpeixegbd",
+     "as_printed": "David Jurgens"
+    },
+    {
+     "id": "name:keith-stevens-dblpddxjabd",
+     "as_printed": "Keith Stevens"
+    }
+   ]
+  },
+  {
+   "id": "unsup112011:014",
+   "edition": 1,
+   "year": 2011,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "unsup112011:015",
+   "edition": 1,
+   "year": 2011,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:omri-abend-dblpdaxibfj",
+     "as_printed": "Omri Abend",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-korhonen-dblpbexgfdc",
+     "as_printed": "Anna Korhonen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ari-rappoport-dblpaexebc",
+     "as_printed": "Ari Rappoport",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roi-reichart-dblpjgxfecj",
+     "as_printed": "Roi Reichart",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

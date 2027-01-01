@@ -1,0 +1,860 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "lsdsem",
+  "short": "LSDSem",
+  "name": "Workshop on Linking Models of Lexical, Sentential and Discourse-level Semantics",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/NLP-Workshops_atlas",
+  "site": "https://atlas-science.github.io/NLP-Workshops_atlas/lsdsem/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2015,
+   "dates": "September 17-21, 2015",
+   "place": "Lisbon, Portugal",
+   "web": "https://aclanthology.org/volumes/W15-27/",
+   "programme": true,
+   "host": "emnlp"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:bonnie-webber-dblpjfxehdd",
+   "name": "Bonnie Webber",
+   "aliases": [],
+   "dblp": [
+    "95/4733"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alexis-palmer-dblpbhxbeje",
+   "name": "Alexis Palmer",
+   "aliases": [],
+   "dblp": [
+    "17/1494"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annemarie-friedrich-dblpbcgxihef",
+   "name": "Annemarie Friedrich",
+   "aliases": [],
+   "dblp": [
+    "126/8745"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:annie-louis-dblpjixehaj",
+   "name": "Annie Louis",
+   "aliases": [],
+   "dblp": [
+    "98/4709"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alan-lee-dblpchxdadb",
+   "name": "Alan Lee",
+   "aliases": [],
+   "dblp": [
+    "27/3031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anders-johannsen-dblpjexidea",
+   "name": "Anders Johannsen",
+   "aliases": [],
+   "dblp": [
+    "94/8340"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anette-frank-dblpicxgfhc",
+   "name": "Anette Frank",
+   "aliases": [],
+   "dblp": [
+    "82/6572"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anna-dickinson-dblpacxgjdj",
+   "name": "Anna Dickinson",
+   "aliases": [],
+   "dblp": [
+    "02/6939"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aravind-joshi-dblpjxaravindkjoshi",
+   "name": "Aravind Joshi",
+   "aliases": [],
+   "dblp": [
+    "j/AravindKJoshi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-clark-dblpbifxjhhb",
+   "name": "Chris Clark",
+   "aliases": [],
+   "dblp": [
+    "185/9771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:denis-paperno-dblpbeixijei",
+   "name": "Denis Paperno",
+   "aliases": [],
+   "dblp": [
+    "148/8948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eneko-agirre-dblpaxenekoagirre",
+   "name": "Eneko Agirre",
+   "aliases": [],
+   "dblp": [
+    "a/EnekoAgirre"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gemma-boleda-dblpedxcbhi",
+   "name": "Gemma Boleda",
+   "aliases": [],
+   "dblp": [
+    "43/2178"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannah-rohde-dblpbeixeehf",
+   "name": "Hannah Rohde",
+   "aliases": [],
+   "dblp": [
+    "148/4475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hector-martinez-alonso-dblpbcgxifga",
+   "name": "Héctor Martínez Alonso",
+   "aliases": [],
+   "dblp": [
+    "126/8560"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kleio-isidora-mavridou-dblpcbhxffjh",
+   "name": "Kleio-Isidora Mavridou",
+   "aliases": [],
+   "dblp": [
+    "217/5597"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-rimell-dblpcjxcaag",
+   "name": "Laura Rimell",
+   "aliases": [],
+   "dblp": [
+    "29/2006"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lu-xiao-dblphixfdigyc",
+   "name": "Lu Xiao",
+   "aliases": [],
+   "dblp": [
+    "78/5386-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manfred-pinkal-dblpgdxchcd",
+   "name": "Manfred Pinkal",
+   "aliases": [],
+   "dblp": [
+    "63/2723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maria-pershina-dblpbeixijch",
+   "name": "Maria Pershina",
+   "aliases": [],
+   "dblp": [
+    "148/8927"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:maxine-eskenazi-dblpiixcaab",
+   "name": "Maxine Eskenazi",
+   "aliases": [],
+   "dblp": [
+    "88/2001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:melissa-peate-sorensen-dblpbifxjabj",
+   "name": "Melissa Peate Sørensen",
+   "aliases": [],
+   "dblp": [
+    "185/9019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mengfei-zhou-dblpbigxhcfj",
+   "name": "Mengfei Zhou",
+   "aliases": [],
+   "dblp": [
+    "186/7259"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nuno-mamede-dblpmxnunojmamede",
+   "name": "Nuno Mamede",
+   "aliases": [],
+   "dblp": [
+    "m/NunoJMamede"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oier-lopez-de-lacalle-dblpbbxeegb",
+   "name": "Oier Lopez de Lacalle",
+   "aliases": [],
+   "dblp": [
+    "11/4461"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raffaella-bernardi-dblpbxraffaellabernardi",
+   "name": "Raffaella Bernardi",
+   "aliases": [],
+   "dblp": [
+    "b/RaffaellaBernardi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ralph-grishman-dblpdcxdbhf",
+   "name": "Ralph Grishman",
+   "aliases": [],
+   "dblp": [
+    "32/3175"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raquel-fernandez-dblpacxfdie",
+   "name": "Raquel Fernández",
+   "aliases": [],
+   "dblp": [
+    "02/5384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rashmi-prasad-dblpcaxfjfj",
+   "name": "Rashmi Prasad",
+   "aliases": [],
+   "dblp": [
+    "20/5959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-mercer-dblpmxrobertemercer",
+   "name": "Robert Mercer",
+   "aliases": [],
+   "dblp": [
+    "m/RobertEMercer"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rocco-tripodi-dblpiexbaiid",
+   "name": "Rocco Tripodi",
+   "aliases": [],
+   "dblp": [
+    "84/10883"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rodolfo-delmonte-dblphcxcdbg",
+   "name": "Rodolfo Delmonte",
+   "aliases": [],
+   "dblp": [
+    "72/2316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rui-correia-dblpbdxfcae",
+   "name": "Rui Correia",
+   "aliases": [],
+   "dblp": [
+    "13/5204"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sameer-pradhan-dblppxsameerpradhan",
+   "name": "Sameer Pradhan",
+   "aliases": [],
+   "dblp": [
+    "p/SameerPradhan"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephen-clark-dblpbcxddg",
+   "name": "Stephen Clark",
+   "aliases": [],
+   "dblp": [
+    "12/336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tamara-polajnar-dblpfexhcha",
+   "name": "Tamara Polajnar",
+   "aliases": [],
+   "dblp": [
+    "54/7270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:taraneh-khazaei-dblpbbixdedf",
+   "name": "Taraneh Khazaei",
+   "aliases": [],
+   "dblp": [
+    "118/3435"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yifan-he-dblphaxghahyg",
+   "name": "Yifan He",
+   "aliases": [],
+   "dblp": [
+    "70/6707-6"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoshimasa-tsuruoka-dblpbixdhih",
+   "name": "Yoshimasa Tsuruoka",
+   "aliases": [],
+   "dblp": [
+    "18/3787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuki-murakami-dblpdixbcji",
+   "name": "Yuki Murakami",
+   "aliases": [],
+   "dblp": [
+    "38/1298"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-roth",
+   "name": "Michael Roth",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tim-baldwin-dblpgfxeigd",
+   "name": "Tim Baldwin",
+   "aliases": [],
+   "dblp": [
+    "65/4863"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "lsdsem2015:000",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "An Exploration of Discourse-Based Sentence Spaces for Compositional Distributional Semantics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tamara-polajnar-dblpfexhcha",
+     "as_printed": "Tamara Polajnar"
+    },
+    {
+     "id": "name:laura-rimell-dblpcjxcaag",
+     "as_printed": "Laura Rimell"
+    },
+    {
+     "id": "name:stephen-clark-dblpbcxddg",
+     "as_printed": "Stephen Clark"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:001",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Linking discourse modes and situation entity types in a cross-linguistic corpus study",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kleio-isidora-mavridou-dblpcbhxffjh",
+     "as_printed": "Kleio-Isidora Mavridou"
+    },
+    {
+     "id": "name:annemarie-friedrich-dblpbcgxihef",
+     "as_printed": "Annemarie Friedrich"
+    },
+    {
+     "id": "name:melissa-peate-sorensen-dblpbifxjabj",
+     "as_printed": "Melissa Peate Sørensen"
+    },
+    {
+     "id": "name:alexis-palmer-dblpbhxbeje",
+     "as_printed": "Alexis Palmer"
+    },
+    {
+     "id": "name:manfred-pinkal-dblpgdxchcd",
+     "as_printed": "Manfred Pinkal"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:002",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Recovering discourse relations: Varying influence of discourse adverbials",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hannah-rohde-dblpbeixeehf",
+     "as_printed": "Hannah Rohde"
+    },
+    {
+     "id": "name:anna-dickinson-dblpacxgjdj",
+     "as_printed": "Anna Dickinson"
+    },
+    {
+     "id": "name:chris-clark-dblpbifxjhhb",
+     "as_printed": "Chris Clark"
+    },
+    {
+     "id": "name:annie-louis-dblpjixehaj",
+     "as_printed": "Annie Louis"
+    },
+    {
+     "id": "name:bonnie-webber-dblpjfxehdd",
+     "as_printed": "Bonnie Webber"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:003",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Semantics and Discourse Processing for Expressive TTS",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rodolfo-delmonte-dblphcxcdbg",
+     "as_printed": "Rodolfo Delmonte"
+    },
+    {
+     "id": "name:rocco-tripodi-dblpiexbaiid",
+     "as_printed": "Rocco Tripodi"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:004",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Semantically Enriched Models for Modal Sense Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mengfei-zhou-dblpbigxhcfj",
+     "as_printed": "Mengfei Zhou"
+    },
+    {
+     "id": "name:anette-frank-dblpicxgfhc",
+     "as_printed": "Anette Frank"
+    },
+    {
+     "id": "name:annemarie-friedrich-dblpbcgxihef",
+     "as_printed": "Annemarie Friedrich"
+    },
+    {
+     "id": "name:alexis-palmer-dblpbhxbeje",
+     "as_printed": "Alexis Palmer"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:005",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Identification and Disambiguation of Lexical Cues of Rhetorical Relations across Different Text Genres",
+   "session": "",
+   "people": [
+    {
+     "id": "name:taraneh-khazaei-dblpbbixdedf",
+     "as_printed": "Taraneh Khazaei"
+    },
+    {
+     "id": "name:lu-xiao-dblphixfdigyc",
+     "as_printed": "Lu Xiao"
+    },
+    {
+     "id": "name:robert-mercer-dblpmxrobertemercer",
+     "as_printed": "Robert Mercer"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:006",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Bridging Sentential and Discourse-level Semantics through Clausal Adjuncts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rashmi-prasad-dblpcaxfjfj",
+     "as_printed": "Rashmi Prasad"
+    },
+    {
+     "id": "name:bonnie-webber-dblpjfxehdd",
+     "as_printed": "Bonnie Webber"
+    },
+    {
+     "id": "name:alan-lee-dblpchxdadb",
+     "as_printed": "Alan Lee"
+    },
+    {
+     "id": "name:sameer-pradhan-dblppxsameerpradhan",
+     "as_printed": "Sameer Pradhan"
+    },
+    {
+     "id": "name:aravind-joshi-dblpjxaravindkjoshi",
+     "as_printed": "Aravind Joshi"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:007",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Lexical Level Distribution of Metadiscourse in Spoken Language",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rui-correia-dblpbdxfcae",
+     "as_printed": "Rui Correia"
+    },
+    {
+     "id": "name:maxine-eskenazi-dblpiixcaab",
+     "as_printed": "Maxine Eskenazi"
+    },
+    {
+     "id": "name:nuno-mamede-dblpmxnunojmamede",
+     "as_printed": "Nuno Mamede"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:008",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Idiom Paraphrases: Seventh Heaven vs Cloud Nine",
+   "session": "",
+   "people": [
+    {
+     "id": "name:maria-pershina-dblpbeixijch",
+     "as_printed": "Maria Pershina"
+    },
+    {
+     "id": "name:yifan-he-dblphaxghahyg",
+     "as_printed": "Yifan He"
+    },
+    {
+     "id": "name:ralph-grishman-dblpdcxdbhf",
+     "as_printed": "Ralph Grishman"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:009",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Where Was Alexander the Great in 325 BC? Toward Understanding History Text with a World Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuki-murakami-dblpdixbcji",
+     "as_printed": "Yuki Murakami"
+    },
+    {
+     "id": "name:yoshimasa-tsuruoka-dblpbixdhih",
+     "as_printed": "Yoshimasa Tsuruoka"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:010",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Predicting word sense annotation agreement",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hector-martinez-alonso-dblpbcgxifga",
+     "as_printed": "Héctor Martínez Alonso"
+    },
+    {
+     "id": "name:anders-johannsen-dblpjexidea",
+     "as_printed": "Anders Johannsen"
+    },
+    {
+     "id": "name:oier-lopez-de-lacalle-dblpbbxeegb",
+     "as_printed": "Oier Lopez de Lacalle"
+    },
+    {
+     "id": "name:eneko-agirre-dblpaxenekoagirre",
+     "as_printed": "Eneko Agirre"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:011",
+   "edition": 1,
+   "year": 2015,
+   "kind": "paper",
+   "title": "Distributional Semantics in Use",
+   "session": "",
+   "people": [
+    {
+     "id": "name:raffaella-bernardi-dblpbxraffaellabernardi",
+     "as_printed": "Raffaella Bernardi"
+    },
+    {
+     "id": "name:gemma-boleda-dblpedxcbhi",
+     "as_printed": "Gemma Boleda"
+    },
+    {
+     "id": "name:raquel-fernandez-dblpacxfdie",
+     "as_printed": "Raquel Fernández"
+    },
+    {
+     "id": "name:denis-paperno-dblpbeixijei",
+     "as_printed": "Denis Paperno"
+    }
+   ]
+  },
+  {
+   "id": "lsdsem2015:012",
+   "edition": 1,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lsdsem2015:013",
+   "edition": 1,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-roth",
+     "as_printed": "Michael Roth",
+     "role": "organizer"
+    },
+    {
+     "id": "name:annie-louis-dblpjixehaj",
+     "as_printed": "Annie Louis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bonnie-webber-dblpjfxehdd",
+     "as_printed": "Bonnie Webber",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tim-baldwin-dblpgfxeigd",
+     "as_printed": "Tim Baldwin",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}
