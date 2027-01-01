@@ -183,7 +183,13 @@ joined ([across.md.gz](https://zebozebo702.github.io/Atlas_Science/tables/across
 5. One person often stood twice under two spellings ("Tsutomu Sasao" with and without a dblp id, "Hinrich Schütze" and
    "Hinrich Schuetze"). [`data/same-people.json`](data/same-people.json) lists those found by evidence: the same ORCID, or
    two and more shared co-authors who make up a good part of all co-authors. These are joined last, also inside one
-   conference. In doubt two circles stay two circles.
+   conference. Other lines there (`why`: "points 0.97") come from several signs weighed together: how many people of dblp
+   have this name, shared co-authors (in the atlas and on the person's dblp page), co-authors of co-authors, topic, years.
+   The weights were learned and tested on 40,000 circles whose owner is known from dblp. There are three answers:
+   *one person* (0.9 and more: joined, list `joined`), *not clear* (list `maybe`: two circles on the map, but the search
+   box shows them together in one frame, "Possibly the same person"), *two people* (they stay apart; the list `apart`
+   undoes joins by a short spelling such as "J. Lee" that the signs contradict).
+   The word of the author beats any points (`data/people.yaml`).
 
 ## Adding a conference
 
@@ -203,7 +209,7 @@ every new conference (before December 2026 they were committed, about 500 MB eac
 | `data/sources.yaml` | settings and the list of conference atlases that are read |
 | `sources/<id>.json` | copies of their exchange files |
 | `data/people.yaml` | decisions checked by hand about people of different conferences |
-| `data/same-people.json` | people who stood twice and were found by shared co-authors or ORCID, with the evidence |
+| `data/same-people.json` | people who stood twice and were found by shared co-authors, ORCID or several signs together (`joined`); pairs that are not clear (`maybe`); short spellings that are another person (`apart`) |
 | `data/common-names.txt.gz` | names and short spellings ("J. Kim") that fit two or more people of dblp: such a name alone joins nobody |
 | `data/other-person.json` | single papers that stood under a wrong person, for example under one dblp page "J. Kim" for several people |
 | `data/stats.json` | the totals of the build |

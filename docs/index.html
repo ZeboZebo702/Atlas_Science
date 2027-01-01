@@ -150,6 +150,8 @@ aside a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywh
 .plist .au { color: var(--muted); font-size: 0.85rem; }
 .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .links button { font: inherit; font-size: 0.8rem; padding: 3px 9px; border-radius: 99px; cursor: pointer; border: 1px solid var(--line); background: transparent; color: var(--fg); }
+.links .maybe { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; border: 1px dashed var(--line); border-radius: 12px; padding: 5px 7px; }
+.links .maybe > span { flex-basis: 100%; color: var(--muted); font-size: 0.72rem; }
 .links button small { color: var(--muted); font-family: var(--font-mono); font-size: 0.68rem; margin-right: 4px; }
 .links button:hover { border-color: var(--accent); }
 .kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; margin: 6px 0 4px; }
@@ -422,7 +424,7 @@ function atlasBoot(A, API) {
           missing: "programme not found yet", upcomingH: "Upcoming", upcomingT: d => `start in the next ${d} days`, callH: "Last call", callT: m => `papers are due in the next ${m} months`,
           callNote: d => `Dates from the sites of the events, read there on ${d}. A deadline can move: look at the site before you submit.`,
           due: "Papers due", left: n => n ? `${n} day${n === 1 ? "" : "s"} left` : "last day", now: "on now", planned: d => `to be held: ${d}`,
-          noneSoon: (d, x) => `Nothing starts in the next ${d} days. Next: ${x}.`, dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches",
+          noneSoon: (d, x) => `Nothing starts in the next ${d} days. Next: ${x}.`, dates: "Dates", nk: { industry: "Industry", demo: "Demos", poster: "Posters", journal: "Journal" }, matches: "Matches", maybe: "Possibly the same person", maybeNote: "The same or a similar name, but the papers do not prove that this is one person.",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
           group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
   };
@@ -1447,6 +1449,13 @@ function atlasBoot(A, API) {
     const first = skip !== undefined && !isTalk(k) && p.a[0] === skip && p.a.length > 1 ? `<span class="pill lead">${esc(t().leadPill)}</span>` : "";
     return `<li${partCf() && !cfOn(p) ? ' class="offcf"' : ""}><span class="yr">${yr}</span>${kind}${trk}${ttl}${first}${au ? `<div class="au">${skip === undefined ? "" : "with "}${au}</div>` : ""}${sess}</li>`;
   }
+  // on the card: others who are perhaps the same person (known when the list of names was loaded by a search)
+  function maybeBox(i) {
+    const rows = SP && SP.gid && API && API.namesNow(), L = t(), me = rows && SP.gid[i], g = rows && rows[me] && rows[me][7];
+    if (!g) return "";
+    const rest = g.filter(j => j !== me && (rows[j][3] || talksOn()));
+    return rest.length ? `<div class="links"><div class="maybe" title="${esc(L.maybeNote)}"><span>${L.maybe}</span>${rest.map(j => `<button data-gid="${j}"><small>${rows[j][4]}</small>${esc(rows[j][1])}</button>`).join("")}</div></div>` : "";
+  }
   function show(i) {
     const p = P[i], L = t();
     const co = new Map();
@@ -1469,6 +1478,7 @@ function atlasBoot(A, API) {
       `<div class="eyebrow">${nWork[i] ? L.person : L.participant} <span class="pill ${esc(p.c)}">${esc(L.sure[p.c])}</span></div>` +
       `<h2>${esc(p.name)}${vars.length ? ` <span class="variants">(${vars.map(esc).join(", ")})</span>` : ""}</h2>` +
       (p.al.length ? `<p class="muted">${L.also}: ${p.al.map(esc).join("; ")}</p>` : "") +
+      maybeBox(i) +
       (p.aff && p.aff.length ? `<p>${p.aff.map(esc).join("; ")}</p>` : "") +
       (ids.length ? `<p>${ids.join(" · ")}</p>` : "") +
       (MULTI ? `<p>${L.inConf}: ${ABC.map(x => [x, CONFS[x].short, p.p.filter(k => (PP[k].c || 0) === x).length]).filter(z => z[2]).map(z => `<span class="${CF.has(z[0]) ? "" : "offcf"}"><b>${esc(z[1])}</b> ${z[2]}</span>`).join(" · ")}</p>` : "") +
@@ -2228,6 +2238,14 @@ function atlasBoot(A, API) {
           .sort((a, b) => b[1] - a[1] || NAMES[b[0]][4] - NAMES[a[0]][4]).slice(0, 20)
       : P.map((p, i) => [i, (nWork[i] || talksOn()) ? Math.max(...[p.name].concat(p.al).map(hit)) : 0])
           .filter(x => x[1]).sort((a, b) => b[1] - a[1] || nItems[b[0]] - nItems[a[0]]).slice(0, 20);
+    // people who are perhaps one person stand together in one frame, at the place of the best of them
+    const nameBtn = i => `<button data-gid="${i}"><small>${NAMES[i][4]}</small>${esc(NAMES[i][1])}</button>`, shown = new Set();
+    const nameBtns = () => who.map(([i]) => {
+      if (shown.has(i)) return "";
+      const g = [i].concat((NAMES[i][7] || []).filter(j => j !== i && (NAMES[j][3] || talksOn())));
+      g.forEach(j => shown.add(j));
+      return g.length < 2 ? nameBtn(i) : `<div class="maybe" title="${esc(L.maybeNote)}"><span>${L.maybe}</span>${g.map(nameBtn).join("")}</div>`;
+    }).join("");
     const what = PP.map((p, k) => [k, on(k) && fold(p.t).includes(q)]).filter(x => x[1]).slice(0, 15);
     // the map flies to the best match only when typing pauses, so it does not jump at every letter
     clearTimeout(qT);
@@ -2237,8 +2255,8 @@ function atlasBoot(A, API) {
       qT = setTimeout(() => { setFocus(i); paint(); if (nodes.get(i)) { net.selectNodes([i]); fitFocus(); } }, 350);
     }
     document.getElementById("card").innerHTML = `<h3>${L.matches}: ${esc(ev.target.value)}</h3>` +
-      (who.length ? `<div class="links">${who.map(([i]) => NAMES ? `<button data-gid="${i}"><small>${NAMES[i][4]}</small>${esc(NAMES[i][1])}</button>`
-        : `<button data-go="${i}"><small>${nItems[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
+      (who.length ? `<div class="links">${NAMES ? nameBtns()
+        : who.map(([i]) => `<button data-go="${i}"><small>${nItems[i]}</small>${esc(P[i].name)}</button>`).join("")}</div>` : "") +
       (what.length ? `<h3>${L.papers}</h3><ul class="plist">${what.map(([k]) => paperLine(k)).join("")}</ul>` : "") +
       (NAMES ? `<p class="muted">Paper titles are searched in the events loaded so far: come closer to a galaxy or tick an event to load it.</p>` : "");
   });
@@ -2354,7 +2372,8 @@ function atlasBoot(A, API) {
   window.ATLAS_PART = d => parts.set(d.c, unpack(d));       // d.c: a conference number, or "p<n>" for a people pack
   let names = null, namesP = null;
   // a row for each person: id, name, other spellings, works, items, (not used), people pack
-  window.ATLAS_NAMES = d => { names = d.v === 2 ? d.name.map((x, i) => [idOf(d.id[i], x), x, d.al[i] || [], d.w[i], d.n[i], null, d.pk[i]]) : d; };
+  window.ATLAS_NAMES = d => { names = d.v === 2 ? d.name.map((x, i) => [idOf(d.id[i], x), x, d.al[i] || [], d.w[i], d.n[i], null, d.pk[i]]) : d;
+    (d.mb || []).forEach(g => g.forEach(i => { names[i][7] = g; })); };     // g: people who are perhaps one person
   const script = src => new Promise((ok, bad) => {
     const s = document.createElement("script"); s.src = src; s.async = true;
     s.onload = () => ok(); s.onerror = () => bad(new Error("could not load " + src));

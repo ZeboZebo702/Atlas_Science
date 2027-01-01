@@ -1472,16 +1472,17 @@ def write_split(docs, atlas):
         body = js(columns(piece("p" + str(b), sorted(kset), P, PP, cs_of, totals, talk, pack_of, slim=set(mem)), web))
         packs.append(pack(pack_dir / f"{b}.json.gz", body, pool, packing)[0])
     # every name, for the search box (and for an address that names a person): number = place in this list
-    # (columns too: id null = plain_id of the name; w works, n items, pk people pack)
+    # (columns too: id null = plain_id of the name; w works, n items, pk people pack;
+    # mb: groups of people who are perhaps one person, as places in this list)
     names = {"v": 2, "id": [None if q["id"] == plain_id(q["name"]) else q["id"][7:] for q in P], "name": [q["name"] for q in P],
-             "al": [q["al"] or None for q in P], "w": [t[4] for t in totals], "n": [len(q["p"]) for q in P], "pk": pack_of}
+             "al": [q["al"] or None for q in P], "w": [t[4] for t in totals], "n": [len(q["p"]) for q in P], "pk": pack_of, "mb": atlas.get("maybe", [])}
     names_src = pack(parts_dir / "names.json.gz", js(names), pool, packing)[0]
     for job in packing.values():
         job.result()
     pool.shutdown()
     for old in before - set(packing):           # parts of a conference or a pack that is no longer there
         old.unlink()
-    index = {k: v for k, v in atlas.items() if k not in ("people", "papers", "edges")}
+    index = {k: v for k, v in atlas.items() if k not in ("people", "papers", "edges", "maybe")}
     index.update({"people": [], "papers": [], "edges": [],
                   "split": {"np": len(P), "nk": len(PP), "years": [min(q["y"] for q in PP), max(q["y"] for q in PP)],
                             "parts": {str(c): f for c, f in files.items()},
@@ -1806,7 +1807,7 @@ def give_papers_back(confs):
 MANY_AUTHORS = 60       # a paper of more authors says little about who knows whom
 
 
-def join_people(confs, decisions):
+def join_people(confs, decisions, apart=()):
     """Return {node: root}; a node is (conference index, person id)."""
     nodes = [(c, p["id"]) for c, ex in enumerate(confs) for p in ex["people"]]
     info = {(c, p["id"]): p for c, ex in enumerate(confs) for p in ex["people"]}
@@ -1826,6 +1827,10 @@ def join_people(confs, decisions):
             for b in refs:
                 if a != b:
                     blocked.add((a, b))
+    # the first of each list is not the person the others are ("J. Lee" in one conference, "Jeongho Lee" in others)
+    for d in apart:
+        first, *rest = [by_ref.get(x) for x in d["ids"]]
+        blocked |= {q for b in rest if first and b for q in ((first, b), (b, first))}
 
     def dblp_ids(ms):
         return {d for n in ms for d in info[n]["dblp"]}
@@ -2016,19 +2021,37 @@ def join_found(confs, info, root, how, found):
         olds[uf.find(r)].append(r)
     for r, rs in olds.items():
         if len(rs) > 1:
-            how[r] = set().union(*(how.get(x) or set() for x in rs)) | {"shared co-authors or ORCID"}
+            how[r] = set().union(*(how.get(x) or set() for x in rs)) | {"shared co-authors, topic or ORCID"}
             rs.sort(key=lambda x: (-works[x], x))
     return {n: uf.find(r) for n, r in root.items()}, olds
+
+
+def maybe_same(pairs, by_ref):
+    """Groups of people who are perhaps one person (data/same-people.json, "maybe"): [[place in the list, ...], ...].
+
+    They stay separate circles; only the search box shows them together. by_ref: "<conference id>/<person id>" ->
+    place in the list of people."""
+    uf = Union()
+    for d in pairs:
+        rs = sorted({by_ref[r] for r in d["ids"] if r in by_ref})
+        for r in rs[1:]:
+            uf.join(rs[0], r)
+    groups = collections.defaultdict(list)
+    for d in pairs:
+        for i in {by_ref[r] for r in d["ids"] if r in by_ref}:
+            groups[uf.find(i)].append(i)
+    return sorted(g for g in (sorted(set(x)) for x in groups.values()) if len(g) > 1)
 
 
 def main():
     recompute = "--layout" in sys.argv
     cfg, confs = load_sources()
     decisions = load_yaml(DATA / "people.yaml", {})
-    nodes, info, root, how = join_people(confs, decisions)
-    found = DATA / "same-people.json"
+    same_file = DATA / "same-people.json"
+    checked = json.loads(same_file.read_text(encoding="utf-8")) if same_file.exists() else {}
+    nodes, info, root, how = join_people(confs, decisions, checked.get("apart", []))
     before = root
-    root, olds = join_found(confs, info, root, how, json.loads(found.read_text(encoding="utf-8"))["joined"] if found.exists() else [])
+    root, olds = join_found(confs, info, root, how, checked.get("joined", []))
 
     conferences = [{"id": ex["conference"]["id"], "short": ex["conference"]["short"], "name": ex["conference"]["name"],
                     "site": ex["conference"]["site"], "repo": ex["conference"]["repo"],
@@ -2236,6 +2259,7 @@ def main():
                     **({"cp": copies[p]} if copies.get(p) else {}),
                     "p": sorted(papers_of[p] + talks_of[p])} for p in order],
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
+        "maybe": maybe_same(checked.get("maybe", []), {f"{confs[c]['conference']['id']}/{x}": idx[q] for (c, x), q in person_of.items() if q in idx}),
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
         **({"galaxies": [{k: v for k, v in g.items() if k not in ("core", "room", "free", "even", "over", "thin", "turn")} for g in galaxies], "galaxy_links": links} if galaxies else {}),
     }

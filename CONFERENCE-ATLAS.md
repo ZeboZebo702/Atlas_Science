@@ -102,7 +102,9 @@ one person when:
    spelling that fits several people of dblp needs a shared co-author too; or
 3. the combined atlas's own `people.yaml` says `same` (with evidence); it can also say
    `different` to keep namesakes apart; or
-4. the combined atlas's `same-people.json` lists them: people found by the same ORCID or by shared co-authors.
+4. the combined atlas's `same-people.json` lists them: people found by the same ORCID, by shared
+   co-authors or by several signs weighed together (see the README). Pairs that are not clear stay two circles, and the
+   search box shows them in one frame, "Possibly the same person".
 
 The viewer then shows, for every person, the conferences they took part in, and can colour
 the circles by conference.

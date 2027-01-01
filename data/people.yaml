@@ -67,6 +67,11 @@ same:
     confidence: high
     evidence: "IWLS 'S. Thakur' writes with M. D. F. Wong and S. Krishnamoorthy, as does Shashidhar Thakur at DAC"
 
+  # Told by the author: all three are one person. Papers without co-authors, and dblp has two pages (131/6664, 445/6298).
+  - ids: [iwsbp/name:danila-a-gorodecky, iwls/name:danila-gorodecky, rm/name:danila-gorodecky]
+    confidence: high
+    evidence: "confirmed by the author"
+
 different:
   - ids: [arith/dblp:10/9996, rm/name:m-r-rahman]
     confidence: high
