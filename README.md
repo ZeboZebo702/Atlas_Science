@@ -191,6 +191,7 @@ joined ([across.md.gz](https://zebozebo702.github.io/Atlas_Science/tables/across
    conference. Other lines there (`why`: "points 0.97") come from several signs weighed together: how many people of dblp
    have this name, shared co-authors (in the atlas and on the person's dblp page), co-authors of co-authors, topic, years,
    and the affiliation (from OpenAlex, only where it is known on both sides).
+   The points are the average of several models, so a pair near the limit is not decided by chance.
    The weights were learned and tested on 40,000 circles whose owner is known from dblp: 2.4% of the people are split for
    nothing, 0.4% of the joins are wrong. First names that cannot belong to one person are never joined by points, and a
    name with initials only needs a shared co-author or the same affiliation. There are three answers:
