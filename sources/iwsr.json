@@ -1,0 +1,97 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "iwsr",
+  "short": "IWSR",
+  "name": "International Workshop on Speech Robotics",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/INTERSPEECH_atlas",
+  "site": "https://atlas-science.github.io/INTERSPEECH_atlas/iwsr/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2015,
+   "dates": "September 11, 2015",
+   "place": "Dresden, Germany",
+   "web": "http://iwsr2015.org/",
+   "programme": true,
+   "host": "interspeech"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:hideyuki-sawada-dblpchxgcjc",
+   "name": "Hideyuki Sawada",
+   "aliases": [],
+   "dblp": [
+    "27/6292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthias-scheutz-dblpaaxcbjh",
+   "name": "Matthias Scheutz",
+   "aliases": [],
+   "dblp": [
+    "00/2197"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:michael-brady-dblpcgxjcda",
+   "name": "Michael Brady",
+   "aliases": [],
+   "dblp": [
+    "26/9230"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "iwsr2015:000",
+   "edition": 1,
+   "year": 2015,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsr2015:001",
+   "edition": 1,
+   "year": 2015,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-brady-dblpcgxjcda",
+     "as_printed": "Michael Brady",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hideyuki-sawada-dblpchxgcjc",
+     "as_printed": "Hideyuki Sawada",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthias-scheutz-dblpaaxcbjh",
+     "as_printed": "Matthias Scheutz",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

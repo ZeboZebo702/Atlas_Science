@@ -1,0 +1,679 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "mist",
+  "short": "MIST",
+  "name": "ESCA Workshop on Multi-Lingual Interoperability in Speech Technology",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/INTERSPEECH_atlas",
+  "site": "https://atlas-science.github.io/INTERSPEECH_atlas/mist/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 1999,
+   "dates": "September 13-14, 1999",
+   "place": "Leusden, The Netherlands",
+   "web": "https://www.isca-archive.org/mist_1999/",
+   "programme": true,
+   "host": "interspeech"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:kay-berkling-dblpgexbhjd",
+   "name": "Kay M. Berkling",
+   "aliases": [
+    "Kay Berkling"
+   ],
+   "dblp": [
+    "64/1793"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alessandra-frasca-dblpbbgxabbe",
+   "name": "Alessandra Frasca",
+   "aliases": [],
+   "dblp": [
+    "116/0114"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-cronk-dblpjaxjceb",
+   "name": "Andrew Cronk",
+   "aliases": [],
+   "dblp": [
+    "90/9241"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ben-serridge-dblpfhxjgb",
+   "name": "Ben Serridge",
+   "aliases": [],
+   "dblp": [
+    "57/961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-barras-dblpajxeccc",
+   "name": "C. Barras",
+   "aliases": [],
+   "dblp": [
+    "09/4222"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:chris-cleirigh",
+   "name": "Chris Cleirigh",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-a-van-leeuwen-dblpfhxdiab",
+   "name": "David A. van Leeuwen",
+   "aliases": [],
+   "dblp": [
+    "57/3801"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dirk-van-compernolle-dblpajxceeg",
+   "name": "Dirk van Compernolle",
+   "aliases": [],
+   "dblp": [
+    "09/2446"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:e-bilinski",
+   "name": "E. Bilinski",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ed-kaiser",
+   "name": "Ed Kaiser",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edouard-geoffrois-dblpjbxdahc",
+   "name": "Edouard Geoffrois",
+   "aliases": [],
+   "dblp": [
+    "91/3072"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduardo-sa-marta-dblpdjxjdbj",
+   "name": "Eduardo Sá Marta",
+   "aliases": [],
+   "dblp": [
+    "39/9319"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:enrico-palme",
+   "name": "Enrico Palme",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:francois-pellegrino-dblpdhxcadb",
+   "name": "François Pellegrino",
+   "aliases": [],
+   "dblp": [
+    "37/2031"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geoffrey-durou-dblpfhxhaab",
+   "name": "Geoffrey Durou",
+   "aliases": [],
+   "dblp": [
+    "57/7001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:giorgio-micca-dblpgexcbcc",
+   "name": "Giorgio Micca",
+   "aliases": [],
+   "dblp": [
+    "64/2122"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joachim-kohler-dblpahxdghc",
+   "name": "Joachim Köhler",
+   "aliases": [],
+   "dblp": [
+    "07/3672"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-paul-hosom-dblphgxgih",
+   "name": "John-Paul Hosom",
+   "aliases": [],
+   "dblp": [
+    "76/687"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:julie-vonwiller-dblpadxfacb",
+   "name": "Julie Vonwiller",
+   "aliases": [],
+   "dblp": [
+    "03/5021"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jerome-farinas-dblpbfxefif",
+   "name": "Jérôme Farinas",
+   "aliases": [],
+   "dblp": [
+    "15/4585"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luis-vieira-de-sa-dblpgfxjdbf",
+   "name": "Luis Vieira de Sá",
+   "aliases": [],
+   "dblp": [
+    "65/9315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marc-a-zissman-dblpgcxbjg",
+   "name": "Marc A. Zissman",
+   "aliases": [],
+   "dblp": [
+    "62/196"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martine-adda-decker-dblpedxcbda",
+   "name": "Martine Adda-Decker",
+   "aliases": [],
+   "dblp": [
+    "43/2130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-wanneroy",
+   "name": "R. Wanneroy",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ronald-a-cole-dblpafxjcig",
+   "name": "Ronald A. Cole",
+   "aliases": [],
+   "dblp": [
+    "05/9286"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rosemary-orr-dblpffxgbgg",
+   "name": "Rosemary Orr",
+   "aliases": [],
+   "dblp": [
+    "55/6166"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:regine-andre-obrecht-dblpbdxfdhc",
+   "name": "Régine André-Obrecht",
+   "aliases": [],
+   "dblp": [
+    "13/5372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sander-j-van-wijngaarden-dblpegxhbfg",
+   "name": "Sander J. van Wijngaarden",
+   "aliases": [],
+   "dblp": [
+    "46/7156"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulla-uebler-dblpgbxfeae",
+   "name": "Ulla Uebler",
+   "aliases": [],
+   "dblp": [
+    "61/5404"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:william-d-voiers-dblpbebxebdh",
+   "name": "William D. Voiers",
+   "aliases": [],
+   "dblp": [
+    "141/4137"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  }
+ ],
+ "items": [
+  {
+   "id": "mist1999:000",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Non-native Speech and Accents",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mist1999:001",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Speech recognition by goats, wolves, sheep and ... non-natives",
+   "session": "Non-native Speech and Accents",
+   "people": [
+    {
+     "id": "name:dirk-van-compernolle-dblpajxceeg",
+     "as_printed": "Dirk van Compernolle"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:002",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Acoustic-phonetic modeling of non-native speech for language identification",
+   "session": "Non-native Speech and Accents",
+   "people": [
+    {
+     "id": "name:r-wanneroy",
+     "as_printed": "R. Wanneroy"
+    },
+    {
+     "id": "name:e-bilinski",
+     "as_printed": "E. Bilinski"
+    },
+    {
+     "id": "name:c-barras-dblpajxeccc",
+     "as_printed": "C. Barras"
+    },
+    {
+     "id": "name:martine-adda-decker-dblpedxcbda",
+     "as_printed": "Martine Adda-Decker"
+    },
+    {
+     "id": "name:edouard-geoffrois-dblpjbxdahc",
+     "as_printed": "Edouard Geoffrois"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:003",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Speech recognition of non-native speechusing native and non-native acoustic models",
+   "session": "Non-native Speech and Accents",
+   "people": [
+    {
+     "id": "name:david-a-van-leeuwen-dblpfhxdiab",
+     "as_printed": "David A. van Leeuwen"
+    },
+    {
+     "id": "name:rosemary-orr-dblpffxgbgg",
+     "as_printed": "Rosemary Orr"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:004",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Human Perception and Assessment",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mist1999:005",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "A platform for multilingual research in spoken dialogue systems",
+   "session": "Human Perception and Assessment",
+   "people": [
+    {
+     "id": "name:ronald-a-cole-dblpafxjcig",
+     "as_printed": "Ronald A. Cole"
+    },
+    {
+     "id": "name:ben-serridge-dblpfhxjgb",
+     "as_printed": "Ben Serridge"
+    },
+    {
+     "id": "name:john-paul-hosom-dblphgxgih",
+     "as_printed": "John-Paul Hosom"
+    },
+    {
+     "id": "name:andrew-cronk-dblpjaxjceb",
+     "as_printed": "Andrew Cronk"
+    },
+    {
+     "id": "name:ed-kaiser",
+     "as_printed": "Ed Kaiser"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:006",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Auditory features underlying cross-language human capabilitiesin stop consonant discrimination",
+   "session": "Human Perception and Assessment",
+   "people": [
+    {
+     "id": "name:eduardo-sa-marta-dblpdjxjdbj",
+     "as_printed": "Eduardo Sá Marta"
+    },
+    {
+     "id": "name:luis-vieira-de-sa-dblpgfxjdbf",
+     "as_printed": "Luis Vieira de Sá"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:007",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Uses of the diagnostic rhyme test (English version)for evaluating multilingual operability inaviation communications: An exploratory investigation",
+   "session": "Human Perception and Assessment",
+   "people": [
+    {
+     "id": "name:william-d-voiers-dblpbebxebdh",
+     "as_printed": "William D. Voiers"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:008",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Speech intelligibility of native and non-native speech",
+   "session": "Human Perception and Assessment",
+   "people": [
+    {
+     "id": "name:sander-j-van-wijngaarden-dblpegxhbfg",
+     "as_printed": "Sander J. van Wijngaarden"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:009",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Cross-Language Studies",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mist1999:010",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Multilingual vocabularies in automatic speech recognition",
+   "session": "Cross-Language Studies",
+   "people": [
+    {
+     "id": "name:giorgio-micca-dblpgexcbcc",
+     "as_printed": "Giorgio Micca"
+    },
+    {
+     "id": "name:enrico-palme",
+     "as_printed": "Enrico Palme"
+    },
+    {
+     "id": "name:alessandra-frasca-dblpbbgxabbe",
+     "as_printed": "Alessandra Frasca"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:011",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Speech recognition in 7 languages",
+   "session": "Cross-Language Studies",
+   "people": [
+    {
+     "id": "name:ulla-uebler-dblpgbxfeae",
+     "as_printed": "Ulla Uebler"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:012",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Comparing three methods to create multilingual phone models forvocabulary independent speech recognition tasks",
+   "session": "Cross-Language Studies",
+   "people": [
+    {
+     "id": "name:joachim-kohler-dblpahxdghc",
+     "as_printed": "Joachim Köhler"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:013",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Identification",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mist1999:014",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Automatic Language Identification",
+   "session": "Identification",
+   "people": [
+    {
+     "id": "name:marc-a-zissman-dblpgcxbjg",
+     "as_printed": "Marc A. Zissman"
+    },
+    {
+     "id": "name:kay-berkling-dblpgexbhjd",
+     "as_printed": "Kay M. Berkling"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:015",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Multilingual text-independent speaker identification",
+   "session": "Identification",
+   "people": [
+    {
+     "id": "name:geoffrey-durou-dblpfhxhaab",
+     "as_printed": "Geoffrey Durou"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:016",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "Vowel system modeling: A complement to phoneticmodeling in language identification",
+   "session": "Identification",
+   "people": [
+    {
+     "id": "name:francois-pellegrino-dblpdhxcadb",
+     "as_printed": "François Pellegrino"
+    },
+    {
+     "id": "name:jerome-farinas-dblpbfxefif",
+     "as_printed": "Jérôme Farinas"
+    },
+    {
+     "id": "name:regine-andre-obrecht-dblpbdxfdhc",
+     "as_printed": "Régine André-Obrecht"
+    }
+   ]
+  },
+  {
+   "id": "mist1999:017",
+   "edition": 1,
+   "year": 1999,
+   "kind": "paper",
+   "title": "SCoPE, syllable core and periphery evaluation: automaticsyllabification and application to foreign accentidentification",
+   "session": "Identification",
+   "people": [
+    {
+     "id": "name:kay-berkling-dblpgexbhjd",
+     "as_printed": "Kay Berkling"
+    },
+    {
+     "id": "name:julie-vonwiller-dblpadxfacb",
+     "as_printed": "Julie Vonwiller"
+    },
+    {
+     "id": "name:chris-cleirigh",
+     "as_printed": "Chris Cleirigh"
+    }
+   ]
+  }
+ ]
+}

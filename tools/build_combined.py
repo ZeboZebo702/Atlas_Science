@@ -2233,6 +2233,10 @@ def main():
                     top = min(((l["y"] + middle[g["c"]] * edge(l, math.cos(a), math.sin(a)) * math.sin(a), a)
                                for a in (k * math.pi / 180 for k in range(180, 361))))
                     g["up"], g["upx"] = round(top[0]), round(l["x"] + middle[g["c"]] * edge(l, math.cos(top[1]), math.sin(top[1])) * math.cos(top[1]))
+                    # (the upper edge of these people from left to right: where that topmost point is taken by a neighbour's
+                    # name, the name stands further along the edge. Example: EMNLP beside ACL from far away.)
+                    g["ups"] = [[round(l["x"] + d * math.cos(a)), round(l["y"] + d * math.sin(a))] for k in range(180, 361, 10)
+                                for a in [k * math.pi / 180] for d in [middle[g["c"]] * edge(l, math.cos(a), math.sin(a))]]
         copies = galaxy_copies(people, items, papers_of, talks_of, home, pos, galaxies, middle)
         pos = clear_workshops(pos, copies, home, galaxies)   # host circles out from under a workshop inside
         pos = pull_lonely(pos, copies, home, galaxies)       # a circle far from everyone: in among the others
