@@ -68,7 +68,7 @@ one person can be followed **across conferences**, and co-author links can be se
 | 129 workshops held only with ICCV (1998-2025) | [list](https://github.com/ATLAS-science/ICCV_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICCV_atlas) (a folder for each) |
 | ACL: Annual Meeting of the Association for Computational Linguistics (1963-2026) | [site](https://atlas-science.github.io/ACL_atlas/) · [repository](https://github.com/ATLAS-science/ACL_atlas) |
 | 111 workshops held only with ACL (1991-2026) | [list](https://github.com/ATLAS-science/ACL_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ACL_atlas) (a folder for each) |
-| 169 language technology workshops held with ACL, EMNLP and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
+| 169 language technology workshops held with ACL, EMNLP, INTERSPEECH and also elsewhere (1993-2026) | [list](https://atlas-science.github.io/NLP-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/NLP-Workshops_atlas) (a folder for each) |
 | APCCAS: IEEE Asia Pacific Conference on Circuits and Systems (1994-2026) | [site](https://atlas-science.github.io/APCCAS_atlas/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
 | Memory-Centric Design: Workshop on Memory-Centric Design for Next-Generation AI Systems, held with APCCAS (2026) | [site](https://atlas-science.github.io/APCCAS_atlas/memcentric/) · [repository](https://github.com/ATLAS-science/APCCAS_atlas) |
 | PrimeAsia: IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics (2009-2023, held with APCCAS since 2018) | [site](https://atlas-science.github.io/PrimeAsia_atlas/) · [repository](https://github.com/ATLAS-science/PrimeAsia_atlas) |
@@ -86,6 +86,9 @@ one person can be followed **across conferences**, and co-author links can be se
 | 35 workshops held only with ICDL (2014-2026) | [list](https://github.com/ATLAS-science/ICDL_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/ICDL_atlas) (a folder for each) |
 | EMNLP: Conference on Empirical Methods in Natural Language Processing (1996-2026) | [site](https://atlas-science.github.io/EMNLP_atlas/) · [repository](https://github.com/ATLAS-science/EMNLP_atlas) |
 | 33 workshops held only with EMNLP (2011-2026) | [list](https://github.com/ATLAS-science/EMNLP_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/EMNLP_atlas) (a folder for each) |
+| INTERSPEECH: Annual Conference of the International Speech Communication Association, before 2004 EUROSPEECH and ICSLP (1987-2026) | [site](https://atlas-science.github.io/INTERSPEECH_atlas/) · [repository](https://github.com/ATLAS-science/INTERSPEECH_atlas) |
+| 30 workshops held only with INTERSPEECH (1997-2026) | [list](https://github.com/ATLAS-science/INTERSPEECH_atlas/blob/main/WORKSHOPS.md) · [repository](https://github.com/ATLAS-science/INTERSPEECH_atlas) (a folder for each) |
+| 19 workshops on speech held with INTERSPEECH and also elsewhere or alone (1990-2026) | [list](https://atlas-science.github.io/Speech-Workshops_atlas/) · [repository](https://github.com/ATLAS-science/Speech-Workshops_atlas) (a folder for each) |
 
 ## What you see
 
